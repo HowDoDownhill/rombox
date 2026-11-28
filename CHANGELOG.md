@@ -1,3 +1,30 @@
+RomBox - Version 1.4.93 Changelog (test build)
+
+✨ New Features
+
+    PlayStation 3 (RPCS3): RomBox installs RPCS3 and starts PS3 games in it. Disc images (.iso) from your library start directly. In a local library, a game folder that holds PS3_GAME also appears as one game.
+    PS3 System Software and Disc Keys From Your Library: Put PS3UPDAT.PUP and your disc key files (.dkey or .key) in the PS3 firmware folder of your library. RomBox installs the system software into RPCS3 the first time you start a PS3 game, and copies the keys where RPCS3 looks for them.
+    How Demanding Each System Is: Each system's settings page starts with a note saying how much computer the system needs to emulate.
+    Fix Steam Entry and Restart Steam: Settings > Input Settings has a new button on the Steam Library row. RomBox and Steam close, RomBox writes its Steam library entry again with its artwork, and Steam reopens and starts RomBox.
+
+🔧 Changes
+
+    Emulators Close Without Asking: RetroArch, Azahar and RPCS3 no longer ask you to confirm when you close a game.
+    Tidier System Settings: Settings that RomBox manages for you no longer appear as rows with a label and nothing to change.
+    Smoother Frosted Panels: The blur behind panels is smoother, and dark panels keep a little of the background's color.
+
+⚠️ Good to Know
+
+    PS3 emulation is very demanding. Many games need a fast, recent processor.
+    PS3 games that come as a folder or a .pkg file do not download from a RomM library yet. Disc images do.
+    Installing the PS3 system software takes a few minutes the first time.
+    On Windows, RPCS3 is set up for Xbox-style controllers. Other controllers work when RomBox is started from Steam, or after you set them up in RPCS3.
+    RPCS3 on Linux and macOS is untested.
+    Fix Steam Entry and Restart Steam is new and lightly tested. On a Steam Deck in Game Mode it may not take effect; use Desktop Mode there.
+    An RPCS3 you installed with an earlier test build keeps its exit prompt until you reinstall it from the emulator's settings page.
+
+---
+
 RomBox - Version 1.4.92 Changelog (test build)
 
 ✨ New Features
