@@ -38,6 +38,15 @@
   "launch_args_without_game": "",
   "settings_fields": [
     {
+      "id": "close_without_confirming",
+      "label": "Close Without Confirming",
+      "type": "hidden",
+      "default_value_string": "false",
+      "config_file_relative_path": "user/config/qt-config.ini",
+      "config_section": "UI",
+      "config_key": "confirmClose"
+    },
+    {
       "id": "fullscreen",
       "category": "Display",
       "label": "Start in Fullscreen",

@@ -1,0 +1,91 @@
+using System.Collections.Generic;
+
+// How much computer each system takes to emulate, shown as a note on the system's settings page.
+// A system missing from the table gets no note.
+public static class SystemDemand
+{
+    public enum Level
+    {
+        Light,
+        Moderate,
+        Demanding,
+        VeryDemanding
+    }
+
+    private static readonly Dictionary<string, Level> LevelBySystemSlug = new Dictionary<string, Level>
+    {
+        { "nes", Level.Light },
+        { "snes", Level.Light },
+        { "gb", Level.Light },
+        { "gbc", Level.Light },
+        { "gba", Level.Light },
+        { "nds", Level.Light },
+        { "nintendo-dsi", Level.Light },
+        { "virtual-boy", Level.Light },
+        { "psx", Level.Light },
+        { "genesis", Level.Light },
+        { "sms", Level.Light },
+        { "game-gear", Level.Light },
+        { "sg-1000", Level.Light },
+        { "segacd", Level.Light },
+        { "sega32", Level.Light },
+        { "pce", Level.Light },
+        { "neogeoaes", Level.Light },
+        { "neogeomvs", Level.Light },
+        { "neo-geo-pocket", Level.Light },
+        { "neo-geo-pocket-color", Level.Light },
+        { "atari2600", Level.Light },
+        { "atari5200", Level.Light },
+        { "atari7800", Level.Light },
+        { "lynx", Level.Light },
+        { "wonderswan", Level.Light },
+        { "wonderswan-color", Level.Light },
+        { "colecovision", Level.Light },
+        { "intellivision", Level.Light },
+        { "msx", Level.Light },
+        { "msx2", Level.Light },
+        { "c64", Level.Light },
+        { "amiga", Level.Light },
+        { "vectrex", Level.Light },
+
+        { "n64", Level.Moderate },
+        { "dc", Level.Moderate },
+        { "saturn", Level.Moderate },
+        { "psp", Level.Moderate },
+        { "3do", Level.Moderate },
+        { "jaguar", Level.Moderate },
+        { "pcfx", Level.Moderate },
+        { "arcade", Level.Moderate },
+
+        { "ngc", Level.Demanding },
+        { "wii", Level.Demanding },
+        { "ps2", Level.Demanding },
+        { "new-nintendo-3ds", Level.Demanding },
+
+        { "ps3", Level.VeryDemanding },
+        { "ps4", Level.VeryDemanding }
+    };
+
+    public static string DescribeSystem(string systemSlug)
+    {
+        if (string.IsNullOrEmpty(systemSlug) || !LevelBySystemSlug.TryGetValue(systemSlug, out Level level))
+        {
+            return null;
+        }
+
+        switch (level)
+        {
+            case Level.Light:
+                return "Light to run. Plays well on almost any computer.";
+
+            case Level.Moderate:
+                return "Moderate to run. Plays well on most computers from the last several years.";
+
+            case Level.Demanding:
+                return "Demanding to run. Plays best on a computer with a recent processor and its own graphics card.";
+
+            default:
+                return "Very demanding to run. Needs a fast, recent processor and a graphics card, and some games run slowly even then.";
+        }
+    }
+}

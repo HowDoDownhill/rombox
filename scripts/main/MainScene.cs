@@ -1410,6 +1410,13 @@ public partial class MainScene : Control
             return;
         }
 
+        if (changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.SteamEntryFix)
+        {
+            changelogPanel.Close();
+            SteamHandler.FixEntryAndRestartSteam();
+            return;
+        }
+
         if (changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.SteamShortcutOutcome
             || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.Notice)
         {
@@ -1482,6 +1489,7 @@ public partial class MainScene : Control
         }
 
         if (changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.SteamRestart
+            || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.SteamEntryFix
             || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.SteamShortcutOutcome
             || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.GuestControllerSetup
             || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.Notice)

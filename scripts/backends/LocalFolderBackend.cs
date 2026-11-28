@@ -364,11 +364,69 @@ public static class LocalLibraryScanner
         {
             string name = Path.GetFileName(subfolder);
 
-            if (!name.StartsWith(".") && !IgnoredFolders.Contains(name))
+            if (name.StartsWith(".") || IgnoredFolders.Contains(name))
             {
-                CollectGames(subfolder, rootPath, system, games, usedGameIds, depth + 1);
+                continue;
             }
+
+            string folderGameBootFile = system.Slug == PlayStation3Slug ? FindPlayStation3BootFile(subfolder) : null;
+
+            if (folderGameBootFile != null)
+            {
+                games.Add(BuildFolderGame(subfolder, folderGameBootFile, rootPath, system, usedGameIds));
+                continue;
+            }
+
+            CollectGames(subfolder, rootPath, system, games, usedGameIds, depth + 1);
         }
+    }
+
+    private const string PlayStation3Slug = "ps3";
+
+    private const string FolderGameExtension = ".ps3";
+
+    // A PS3 game is often a folder: a disc copy keeps its program in PS3_GAME/USRDIR, and a game
+    // from the PlayStation Store keeps it in USRDIR. The folder lists as one game, and RPCS3 is
+    // handed the program inside it.
+    private static string FindPlayStation3BootFile(string folder)
+    {
+        string[] candidates =
+        {
+            Path.Combine(folder, "PS3_GAME", "USRDIR", "EBOOT.BIN"),
+            Path.Combine(folder, "USRDIR", "EBOOT.BIN")
+        };
+
+        return candidates.FirstOrDefault(File.Exists);
+    }
+
+    private static Game BuildFolderGame(string folder, string bootFile, string rootPath, GameSystem system, HashSet<int> usedGameIds)
+    {
+        // ES-DE names these folders "Game.ps3". The name is kept in that form so the code that
+        // reads a title out of a file name treats a folder the way it treats a file.
+        string folderName = Path.GetFileName(Path.TrimEndingDirectorySeparator(folder));
+        string title = folderName.EndsWith(FolderGameExtension, StringComparison.OrdinalIgnoreCase)
+            ? folderName.Substring(0, folderName.Length - FolderGameExtension.Length)
+            : folderName;
+        string relativePath = Path.GetRelativePath(rootPath, folder);
+        int id = StableId(relativePath.Replace('\\', '/').ToLowerInvariant());
+
+        while (!usedGameIds.Add(id))
+        {
+            id = id == int.MaxValue ? 1 : id + 1;
+        }
+
+        return new Game
+        {
+            Id = id,
+            Name = CleanName(title),
+            LocalFilename = title + FolderGameExtension,
+            LocalPath = Path.GetFullPath(bootFile),
+            PlatformId = system.Id,
+            PlatformSlug = system.Slug,
+            PlatformDisplayName = system.Name,
+            Files = new List<RomFile> { new RomFile { Id = id, FileName = title + FolderGameExtension, FullPath = Path.GetFullPath(bootFile) } },
+            System = system
+        };
     }
 
     // A disc lists once, through its .cue, .gdi, .ccd or .toc; the track files those point at are

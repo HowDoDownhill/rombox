@@ -1,0 +1,105 @@
+{
+  "name": "RPCS3",
+  "executable_name": {
+    "windows": "rpcs3.exe",
+    "macos": "RPCS3.app/Contents/MacOS/rpcs3"
+  },
+  "executable_regex": {
+    "linux": "rpcs3-v.*_linux64\\.AppImage$"
+  },
+  "emulator_dir_name": {
+    "windows": "rpcs3",
+    "linux": "rpcs3",
+    "macos": "rpcs3"
+  },
+  "emulator_bios_path": {
+    "windows": "data/redump",
+    "linux": "config/rpcs3/data/redump",
+    "macos": "home/Library/Application Support/rpcs3/data/redump"
+  },
+  "emulator_bios_include": ["*.dkey", "*.key"],
+  "launch_env": {
+    "linux": {
+      "XDG_CONFIG_HOME": "{emulator_dir}/config",
+      "XDG_CACHE_HOME": "{emulator_dir}/cache"
+    },
+    "macos": {
+      "HOME": "{emulator_dir}/home"
+    }
+  },
+  "relative_save_path": {
+    "ps3": {
+      "default": "dev_hdd0/home/00000001/savedata",
+      "linux": "config/rpcs3/dev_hdd0/home/00000001/savedata",
+      "macos": "home/Library/Application Support/rpcs3/dev_hdd0/home/00000001/savedata"
+    }
+  },
+  "preserve_on_reinstall": [
+    "dev_hdd0",
+    "dev_flash",
+    "dev_flash2",
+    "dev_flash3",
+    "config",
+    "cache",
+    "data",
+    "GuiConfigs/CurrentSettings.ini",
+    "home"
+  ],
+  "firmware_install": {
+    "args": "--headless --installfw \"{bios_path}\"",
+    "file_pattern": "*.pup",
+    "installed_marker": {
+      "default": "dev_flash/vsh/etc/version.txt",
+      "linux": "config/rpcs3/dev_flash/vsh/etc/version.txt",
+      "macos": "home/Library/Application Support/rpcs3/dev_flash/vsh/etc/version.txt"
+    }
+  },
+  "launch_args_with_game": "--no-gui --fullscreen \"{rom_path}\"",
+  "launch_args_without_game": "",
+  "install_recipe": {
+    "windows": {
+      "type": "github_release",
+      "repo": "RPCS3/rpcs3-binaries-win",
+      "latest_release_only": true,
+      "asset_regex": "rpcs3-v.*_win64_msvc\\.7z$",
+      "extract": true
+    },
+    "linux": {
+      "type": "github_release",
+      "repo": "RPCS3/rpcs3-binaries-linux",
+      "latest_release_only": true,
+      "asset_regex": "rpcs3-v.*_linux64\\.AppImage$",
+      "extract": false
+    },
+    "macos": {
+      "type": "github_release",
+      "repo": "RPCS3/rpcs3-binaries-mac",
+      "latest_release_only": true,
+      "asset_regex": "rpcs3-v.*_macos\\.7z$",
+      "extract": true
+    }
+  },
+  "settings_fields": [
+    {
+      "id": "resolution_scale",
+      "category": "Display",
+      "label": "Internal Resolution",
+      "type": "dropdown",
+      "default_value_string": "100",
+      "apply_on_launch": true,
+      "config_file_relative_path": {
+        "default": "config/config.yml",
+        "linux": "config/rpcs3/config.yml",
+        "macos": "home/Library/Application Support/rpcs3/config.yml"
+      },
+      "config_section": "Video",
+      "config_key": "Resolution Scale",
+      "options": {
+        "720p (Native)": "100",
+        "1080p": "150",
+        "1440p": "200",
+        "4K": "300"
+      }
+    }
+  ]
+}

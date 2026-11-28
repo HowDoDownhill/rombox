@@ -8,6 +8,7 @@ here can be left alone in normal use.
 - [Adding an emulator](#adding-an-emulator)
 - [Emulator settings](#emulator-settings)
 - [Controller bindings](#controller-bindings)
+- [PlayStation 3 (RPCS3)](#playstation-3-rpcs3)
 - [Custom themes](#custom-themes)
 
 ## config.cfg
@@ -145,11 +146,13 @@ Each emulator is a folder under `install_scripts/` with a `meta.json`, and optio
 | `android_system_cores` | RetroArch only: a system's core list on Android, in place of `system_cores`, such as a core that runs without a BIOS |
 | `emulator_dir_name` | Install folder per OS, under `emulators/` |
 | `emulator_bios_path` | Where the chosen BIOS is copied inside the install |
+| `emulator_bios_include` | File name patterns, such as `*.dkey`. Only matching files from the system's BIOS folder are copied. Without it every file is copied. |
 | `relative_save_path` | Save folder inside the install, per system slug or `default`. A string or an array; `{system_slug}` is replaced. Either can also be an object keyed by OS with a `default` entry, for an emulator that keeps saves somewhere else on one OS. |
 | `preserve_on_reinstall` | Files kept when the emulator is reinstalled or updated |
 | `launch_args_with_game` | Arguments with `{rom_path}`, `{bios_path}`, `{system}` and `{settings}` |
 | `launch_args_without_game` | Arguments when opened from the start menu without a game |
 | `launch_env` | Environment variables per OS; `{emulator_dir}` is replaced |
+| `firmware_install` | For an emulator that unpacks firmware into its own folder. `args` is the command line, with `{bios_path}` as the system's firmware file. `installed_marker` is a file inside the install, per OS, that exists once firmware is in place. The command runs before a launch while that file is missing. `file_pattern`, such as `*.pup`, picks the firmware out of a BIOS folder that holds other files too. |
 | `system_flags` | Text substituted for `{system}` per system slug, so one emulator can pick a core or machine per system. A missing slug removes `{system}`. |
 
 ### Install recipes
@@ -170,7 +173,7 @@ a launch argument, a portable marker in `default_config/`, or `launch_env` setti
 
 | Type | Fields | Use for |
 |---|---|---|
-| `github_release` | `repo`, `asset_regex` | Projects attaching builds to GitHub releases |
+| `github_release` | `repo`, `asset_regex`, optional `latest_release_only` | Projects attaching builds to GitHub releases. Set `latest_release_only` for a repository whose release list is out of date order, such as RPCS3's; only the newest build is offered. |
 | `github_tags` | `repo`, `tag_regex`, `url_template` with `{version}` | Projects that tag releases without assets |
 | `web_scrape` | `list_url`, then `version_regex` with `url_template`, or `link_regex` | Projects hosting builds on their own site |
 | `direct_url` | `url` | A fixed link |
@@ -206,7 +209,7 @@ applied as a launch argument or written into the emulator's config file.
 | `operating_systems` | Only show the setting on these OSes. Without it a setting shows everywhere except Android, which needs `android` listed. |
 | `apply_on_launch` | Rewrite the value before every launch, in case the emulator changed it |
 
-Supported config formats: INI, CFG and TOML, JSON, and BML.
+Supported config formats: INI, CFG and TOML, JSON, BML, and YAML (`.yml`, one section deep).
 
 ## Controller bindings
 
@@ -247,6 +250,37 @@ Set the adapter up once before turning it on:
 Dolphin's [Bluetooth Passthrough guide](https://wiki.dolphin-emu.org/index.php?title=Bluetooth_Passthrough)
 has the steps for both. To pair a remote, open Dolphin with **Start > Launch Current Emulator**,
 open **Controllers**, press **Sync**, then press the red button on the remote.
+
+## PlayStation 3 (RPCS3)
+
+**Firmware.** RPCS3 needs Sony's PS3 system software, `PS3UPDAT.PUP`. With a RomM library, add it
+to the PlayStation 3 platform's firmware in RomM. With a local library, put it in `bios/ps3/`.
+RomBox installs it into RPCS3 the first time you start a PS3 game or open RPCS3 from the Start
+menu. This takes a minute or two and shows on the downloads page. The first start of each game is
+slow too, while RPCS3 prepares the game.
+
+**Disc keys.** An encrypted disc image needs its key, a `.dkey` or `.key` file with the same name
+as the image: `Game (USA).iso` uses `Game (USA).dkey`. Keep the keys beside the firmware, in the
+PlayStation 3 platform's firmware on RomM or in `bios/ps3/`. RomBox copies them into RPCS3's
+`data/redump` folder before each launch. A decrypted image needs no key.
+
+**Games.** RPCS3 plays three kinds of copy:
+
+| Copy | Works from |
+|---|---|
+| Disc image, an `.iso` | RomM and a local library |
+| Disc folder, holding `PS3_GAME` | A local library |
+| PlayStation Store folder, holding `USRDIR` and `PARAM.SFO` | A local library |
+
+A game folder in a local library lists as one game, named after the folder. ES-DE's `Game.ps3`
+folder names work as they are. RomM downloads arrive as single files, so keep PS3 games on RomM as
+`.iso` files. A `.pkg` has to be installed inside RPCS3 first (**File > Install Packages**), and
+the installed game then plays from RPCS3's own list.
+
+**Controllers.** On Windows, RPCS3 comes set up for Xbox-style controllers on players 1 to 4, in
+the order Windows numbers them. With Steam Input, every controller reaches RPCS3 that way. For a
+PlayStation controller used without Steam, or on Linux and Mac, open RPCS3 from **Start > Launch
+Current Emulator** and set each player in **Pads**.
 
 ## Recomps
 

@@ -517,6 +517,15 @@ public class EmulatorMeta
     [JsonPropertyName("emulator_bios_path")]
     public Dictionary<string, string> EmulatorBiosPath { get; set; }
 
+    [JsonPropertyName("emulator_bios_include")]
+    public List<string> EmulatorBiosInclude { get; set; }
+
+    public static bool MatchesFilePattern(string fileName, string filePattern)
+    {
+        string expression = "^" + System.Text.RegularExpressions.Regex.Escape(filePattern).Replace("\\*", ".*").Replace("\\?", ".") + "$";
+        return System.Text.RegularExpressions.Regex.IsMatch(fileName ?? "", expression, System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+    }
+
     [JsonPropertyName("relative_save_path")]
     public Dictionary<string, JsonElement> RelativeSavePath { get; set; }
 
@@ -595,6 +604,9 @@ public class EmulatorMeta
 
     [JsonPropertyName("launch_env")]
     public Dictionary<string, Dictionary<string, string>> LaunchEnv { get; set; }
+
+    [JsonPropertyName("firmware_install")]
+    public FirmwareInstallSpec FirmwareInstall { get; set; }
 
     [JsonPropertyName("system_flags")]
     public Dictionary<string, JsonElement> SystemFlags { get; set; }
@@ -834,6 +846,20 @@ public class EmulatorSettingField
     }
 }
 
+// An emulator that unpacks firmware into its own folder with a command of its own, as RPCS3 does
+// with PS3UPDAT.PUP. The command runs once, before a launch, while the marker file is missing.
+public class FirmwareInstallSpec
+{
+    [JsonPropertyName("args")]
+    public string Args { get; set; }
+
+    [JsonPropertyName("installed_marker")]
+    public JsonElement InstalledMarker { get; set; }
+
+    [JsonPropertyName("file_pattern")]
+    public string FilePattern { get; set; }
+}
+
 public class InstallRecipe
 {
     [JsonPropertyName("type")]
@@ -853,6 +879,9 @@ public class InstallRecipe
 
     [JsonPropertyName("extract_folder_regex")]
     public string ExtractFolderRegex { get; set; }
+
+    [JsonPropertyName("latest_release_only")]
+    public bool LatestReleaseOnly { get; set; }
 
     [JsonPropertyName("list_url")]
     public string ListUrl { get; set; }
@@ -1672,6 +1701,8 @@ public partial class EmulatorManager : Node
 
             new BmlConfigurationUpdater(),
 
+            new YamlConfigurationUpdater(),
+
             new QtConfigurationUpdater(),
 
             new IniConfigurationUpdater()
@@ -2167,7 +2198,7 @@ public partial class EmulatorManager : Node
         return null;
     }
 
-    private void CopyBiosFilesToEmulatorDirectory(string biosSourceDirectoryPath, string emulatorBiosDirectoryPath)
+    private void CopyBiosFilesToEmulatorDirectory(string biosSourceDirectoryPath, string emulatorBiosDirectoryPath, List<string> includedFilePatterns)
     {
         if (!DirAccess.DirExistsAbsolute(biosSourceDirectoryPath))
         {
@@ -2183,6 +2214,11 @@ public partial class EmulatorManager : Node
 
         foreach (var biosFileName in biosFileNames)
         {
+            if (includedFilePatterns != null && !includedFilePatterns.Any(filePattern => EmulatorMeta.MatchesFilePattern(biosFileName, filePattern)))
+            {
+                continue;
+            }
+
             string sourceFilePath = Path.Combine(biosSourceDirectoryPath, biosFileName);
             string destinationFilePath = Path.Combine(emulatorBiosDirectoryPath, biosFileName);
 
@@ -2375,7 +2411,7 @@ public partial class EmulatorManager : Node
             {
                 string biosSourceDirectoryPath = Path.GetDirectoryName(firmwarePath);
                 string emulatorBiosDirectoryPath = Path.GetFullPath(Path.Combine(emulatorInstallDirectory, emulatorMetadata.EmulatorBiosPath[currentOperatingSystem]));
-                CopyBiosFilesToEmulatorDirectory(biosSourceDirectoryPath, emulatorBiosDirectoryPath);
+                CopyBiosFilesToEmulatorDirectory(biosSourceDirectoryPath, emulatorBiosDirectoryPath, emulatorMetadata.EmulatorBiosInclude);
             }
         }
 
@@ -2385,6 +2421,102 @@ public partial class EmulatorManager : Node
         }
 
         return launchArguments;
+    }
+
+    private const int FirmwareInstallTimeoutMinutes = 15;
+
+    // The system's firmware folder can hold other files beside the firmware, such as disc keys.
+    // file_pattern names the one the emulator installs.
+    private static string ResolveInstallableFirmwarePath(FirmwareInstallSpec firmwareInstall, string firmwarePath)
+    {
+        if (string.IsNullOrEmpty(firmwarePath) || string.IsNullOrEmpty(firmwareInstall.FilePattern))
+        {
+            return firmwarePath;
+        }
+
+        if (EmulatorMeta.MatchesFilePattern(Path.GetFileName(firmwarePath), firmwareInstall.FilePattern))
+        {
+            return firmwarePath;
+        }
+
+        string firmwareDirectory = Path.GetDirectoryName(firmwarePath);
+
+        return Directory.Exists(firmwareDirectory)
+            ? Directory.GetFiles(firmwareDirectory).FirstOrDefault(filePath => EmulatorMeta.MatchesFilePattern(Path.GetFileName(filePath), firmwareInstall.FilePattern))
+            : null;
+    }
+
+    private async Task EnsureFirmwareInstalled(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string executablePath, string firmwarePath, string currentOperatingSystem)
+    {
+        FirmwareInstallSpec firmwareInstall = emulatorMetadata.FirmwareInstall;
+
+        if (firmwareInstall == null || string.IsNullOrEmpty(firmwareInstall.Args))
+        {
+            return;
+        }
+
+        string markerRelativePath = EmulatorSettingField.ResolveOsScopedValue(firmwareInstall.InstalledMarker, currentOperatingSystem);
+        string markerPath = string.IsNullOrEmpty(markerRelativePath)
+            ? null
+            : Path.GetFullPath(Path.Combine(emulatorInstallDirectory, markerRelativePath));
+
+        if (markerPath != null && System.IO.File.Exists(markerPath))
+        {
+            return;
+        }
+
+        firmwarePath = ResolveInstallableFirmwarePath(firmwareInstall, firmwarePath);
+
+        if (string.IsNullOrEmpty(firmwarePath))
+        {
+            GD.PrintErr($"{emulatorMetadata.Name} has no firmware installed and no firmware file was found for this system.");
+            return;
+        }
+
+        GD.Print($"Installing firmware into {emulatorMetadata.Name} from {firmwarePath}");
+
+        var firmwareTransfer = appInstance.downloadManager?.BeginExternalTransfer($"{emulatorMetadata.Name} firmware");
+        appInstance.downloadManager?.ReportExternalTransferStage(firmwareTransfer, "Installing firmware...");
+
+        bool installationSucceeded = false;
+
+        try
+        {
+            string installArguments = firmwareInstall.Args
+                .Replace("{bios_path}", firmwarePath)
+                .Replace("{emulator_dir}", Path.GetFullPath(emulatorInstallDirectory));
+
+            using Process installProcess = Process.Start(BuildEmulatorStartInfo(executablePath, installArguments, emulatorInstallDirectory, emulatorMetadata));
+
+            if (installProcess != null)
+            {
+                using var installTimeout = new System.Threading.CancellationTokenSource(TimeSpan.FromMinutes(FirmwareInstallTimeoutMinutes));
+
+                try
+                {
+                    await installProcess.WaitForExitAsync(installTimeout.Token);
+                    installationSucceeded = markerPath != null ? System.IO.File.Exists(markerPath) : installProcess.ExitCode == 0;
+                }
+
+                catch (OperationCanceledException)
+                {
+                    GD.PrintErr($"{emulatorMetadata.Name} did not finish installing firmware within {FirmwareInstallTimeoutMinutes} minutes. Closing it.");
+                    installProcess.Kill(true);
+                }
+            }
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"Installing firmware into {emulatorMetadata.Name} failed: {exception.Message}");
+        }
+
+        if (!installationSucceeded)
+        {
+            GD.PrintErr($"{emulatorMetadata.Name} did not install the firmware at {firmwarePath}.");
+        }
+
+        appInstance.downloadManager?.CompleteExternalTransfer(firmwareTransfer, installationSucceeded);
     }
 
     private Process BuildAndStartEmulatorProcess(string executablePath, string launchArguments, string workingDirectory, EmulatorMeta emulatorMetadata = null)
@@ -2789,6 +2921,7 @@ public partial class EmulatorManager : Node
             launchArguments = ResolveSystemPlaceholder(launchArguments, emulatorMetadata, game.System.Slug);
 
             string firmwarePath = ResolveFirmwarePath(game.System);
+            await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem);
             launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem);
             launchArguments = AppendDynamicSettingsToArguments(launchArguments, mappedEmulatorName, emulatorMetadata);
             launchArguments = ApplyNetplayArguments(launchArguments, emulatorMetadata, game.System.Slug);
@@ -2811,7 +2944,7 @@ public partial class EmulatorManager : Node
                         }
 
                         string configFilePath = Path.Combine(emulatorInstallDirectory, hiddenConfigRelativePath);
-                        var updaters = new IConfigurationUpdater[] { new JsonConfigurationUpdater(), new BmlConfigurationUpdater(), new QtConfigurationUpdater(), new IniConfigurationUpdater() };
+                        var updaters = new IConfigurationUpdater[] { new JsonConfigurationUpdater(), new BmlConfigurationUpdater(), new YamlConfigurationUpdater(), new QtConfigurationUpdater(), new IniConfigurationUpdater() };
 
                         foreach (var updater in updaters)
                         {
@@ -3055,6 +3188,7 @@ public partial class EmulatorManager : Node
             if (currentGameSystem != null)
             {
                 string firmwarePath = ResolveFirmwarePath(currentGameSystem);
+                await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem);
                 launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem);
             }
 

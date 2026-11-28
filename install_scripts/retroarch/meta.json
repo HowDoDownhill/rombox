@@ -112,6 +112,15 @@
   "launch_args_without_game": "--config retroarch.cfg",
   "settings_fields": [
     {
+      "id": "quit_without_confirming",
+      "label": "Quit Without Confirming",
+      "type": "hidden",
+      "apply_on_launch": true,
+      "default_value_string": "\"false\"",
+      "config_file_relative_path": "retroarch.cfg",
+      "config_key": "quit_press_twice"
+    },
+    {
       "id": "fullscreen",
       "category": "Display",
       "label": "Start in Fullscreen",

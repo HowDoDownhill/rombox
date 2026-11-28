@@ -63,6 +63,7 @@ Each emulator is described by an `EmulatorMeta` object:
 - `emulator_bios_path` — Per-OS map of relative BIOS directory paths within the emulator
 - `launch_args_with_game` — Launch argument template with `{rom_path}` and `{bios_path}` placeholders
 - `launch_args_without_game` — Launch argument template for standalone emulator launch
+- `firmware_install` — For an emulator that unpacks firmware into its own folder (RPCS3): the command line, and a marker file that exists once firmware is installed
 - `install_recipe` — Per-OS install recipes (`type`: `github_release` or `direct_url`, `url`, `repo`, `asset_regex`, `extract`, `extract_folder_regex`)
 - `settings_fields` — List of per-emulator settings (boolean toggles, dropdowns) with `launch_arg_true`, `launch_arg_false`, `launch_arg_format` for dynamic argument injection. A field can instead target a config file through `config_file_relative_path`, `config_section` and `config_key`; with no `config_section` the file is treated as flat `key = value` (RetroArch). `apply_on_launch` writes the saved value, or the default, into that file at every launch, so a default reaches existing installs. `operating_systems` limits a field to the listed OSes, both in the settings UI and at launch.
 

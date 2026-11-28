@@ -64,7 +64,7 @@ public partial class AppInstance : Node
             return;
         }
 
-        if (SteamShortcuts.RunCommandLineAddIfRequested())
+        if (SteamShortcuts.RunCommandLineAddIfRequested() || SteamShortcuts.RunCommandLineFixIfRequested())
         {
             GetTree().Quit();
             return;

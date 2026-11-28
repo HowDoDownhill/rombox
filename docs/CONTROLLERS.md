@@ -98,6 +98,7 @@ menu (**Start > Launch Current Emulator** opens it without a game); settings liv
 | Flycast | **Settings > Controls**: assign each physical device to a port |
 | melonDS | **Config > Input and hotkeys**: pick the joystick and bind buttons |
 | PPSSPP | **Settings > Controls > Control mapping** |
+| RPCS3 | **Pads**: pick a handler and a device for each player. On Windows it starts out on Xbox-style controllers for players 1 to 4 |
 | Azahar | **Emulation > Configure > Controls** |
 | ares | **Settings > Input** |
 | snes9x | **Input > Input Configuration** |

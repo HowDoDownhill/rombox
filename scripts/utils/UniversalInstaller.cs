@@ -423,7 +423,7 @@ public static class UniversalInstaller
         switch (installRecipe.Type)
         {
             case "github_release":
-                return await ListGithubReleases(installRecipe.Repo, HostPlatform.ApplyArchitecture(installRecipe.AssetRegex));
+                return await ListGithubReleases(installRecipe.Repo, HostPlatform.ApplyArchitecture(installRecipe.AssetRegex), installRecipe.LatestReleaseOnly);
 
             case "github_tags":
                 return await ListGithubTagReleases(installRecipe.Repo, installRecipe.TagRegex, HostPlatform.ApplyArchitecture(installRecipe.UrlTemplate));
@@ -450,11 +450,17 @@ public static class UniversalInstaller
         }
     }
 
-    private static async Task<List<ReleaseOption>> ListGithubReleases(string repositorySlug, string assetNameRegexPattern)
+    // GitHub lists releases by the date of the commit each tag points at. A repository that
+    // tags every build on one old commit, as RPCS3's build repositories do, comes back in tag-name
+    // order, so its first page holds builds from any year. latestReleaseOnly asks GitHub for the
+    // newest release by name instead.
+    private static async Task<List<ReleaseOption>> ListGithubReleases(string repositorySlug, string assetNameRegexPattern, bool latestReleaseOnly = false)
     {
         var stableReleaseOptions = new List<ReleaseOption>();
         var prereleaseOptions = new List<ReleaseOption>();
-        string githubApiUrl = $"https://api.github.com/repos/{repositorySlug}/releases?per_page=30";
+        string githubApiUrl = latestReleaseOnly
+            ? $"https://api.github.com/repos/{repositorySlug}/releases/latest"
+            : $"https://api.github.com/repos/{repositorySlug}/releases?per_page=30";
 
         try
         {
@@ -462,7 +468,11 @@ public static class UniversalInstaller
             using var githubApiResponseDocument = JsonDocument.Parse(githubApiResponse);
             var assetNamePattern = new Regex(assetNameRegexPattern, RegexOptions.IgnoreCase);
 
-            foreach (var release in githubApiResponseDocument.RootElement.EnumerateArray())
+            var listedReleases = githubApiResponseDocument.RootElement.ValueKind == JsonValueKind.Array
+                ? githubApiResponseDocument.RootElement.EnumerateArray().ToList()
+                : new List<JsonElement> { githubApiResponseDocument.RootElement };
+
+            foreach (var release in listedReleases)
             {
                 if (release.TryGetProperty("draft", out var draftProperty) && draftProperty.GetBoolean())
                 {

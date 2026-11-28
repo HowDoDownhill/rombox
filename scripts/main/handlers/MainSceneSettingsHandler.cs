@@ -874,10 +874,17 @@ public class MainSceneSettingsHandler
         addToSteamButton.Pressed += mainScene.SteamHandler.StartThroughSteam;
         steamLibraryBox.AddChild(addToSteamButton);
 
+        Button fixSteamEntryButton = new Button();
+        fixSteamEntryButton.ThemeTypeVariation = "ListButton";
+        fixSteamEntryButton.Text = "Fix Steam Entry and Restart Steam";
+        fixSteamEntryButton.Pressed += mainScene.SteamHandler.OfferToFixEntryAndRestartSteam;
+        steamLibraryBox.AddChild(fixSteamEntryButton);
+
         void ShowSteamLibraryStatus()
         {
             steamLibraryStatus.Text = MainSceneSteamHandler.DescribeLibraryStatus();
             addToSteamButton.Text = MainSceneSteamHandler.DescribeLibraryAction();
+            fixSteamEntryButton.Visible = SteamShortcuts.ContainsThisApp();
         }
 
         mainScene.SteamHandler.ShortcutChanged += ShowSteamLibraryStatus;
@@ -983,6 +990,8 @@ public class MainSceneSettingsHandler
         scrollContainer.AddChild(vbox);
         mainScene.sectionOptionsContainer.AddChild(formContainer);
 
+        AddSystemDemandNote(vbox, system.Slug);
+
         HBoxContainer prefEmulatorBox = new HBoxContainer();
         Label prefLabel = new Label();
         prefLabel.Text = "Preferred Emulator";
@@ -1085,7 +1094,7 @@ public class MainSceneSettingsHandler
 
         string currentOperatingSystem = OS.GetName().ToLower();
 
-        var shownFields = meta.SettingsFields.Where(field => !string.IsNullOrEmpty(field.Id) && field.AppliesTo(currentOperatingSystem)).ToList();
+        var shownFields = meta.SettingsFields.Where(field => !string.IsNullOrEmpty(field.Id) && field.Type != "hidden" && field.AppliesTo(currentOperatingSystem)).ToList();
         var categoryOrder = shownFields.Select(field => field.Category ?? "").Distinct().OrderBy(category => category == "" ? 0 : 1).ToList();
         string shownCategory = "";
 
@@ -1198,6 +1207,25 @@ public class MainSceneSettingsHandler
         categoryMargin.AddThemeConstantOverride("margin_left", 5);
         categoryMargin.AddChild(categoryLabel);
         vbox.AddChild(categoryMargin);
+    }
+
+    private void AddSystemDemandNote(VBoxContainer vbox, string systemSlug)
+    {
+        string demandDescription = SystemDemand.DescribeSystem(systemSlug);
+
+        if (demandDescription == null)
+        {
+            return;
+        }
+
+        Label demandLabel = new Label();
+        demandLabel.Text = demandDescription;
+        demandLabel.AutowrapMode = TextServer.AutowrapMode.WordSmart;
+        demandLabel.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
+
+        var demandEntry = settingsListEntryScene.Instantiate<SettingsListEntry>();
+        demandEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(demandLabel);
+        vbox.AddChild(demandEntry);
     }
 
     private void AddSavesStayWithOtherEmulatorWarning(VBoxContainer vbox, string selectedEmulatorDisplayName, List<string> emulatorsHoldingSaves)

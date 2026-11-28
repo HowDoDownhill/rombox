@@ -161,6 +161,49 @@ public class MainSceneSteamHandler
         await AddAndRelaunch();
     }
 
+    // Asks before closing RomBox and Steam to write the Steam library entry again.
+    public void OfferToFixEntryAndRestartSteam()
+    {
+        if (!SteamShortcuts.IsSupportedPlatform)
+        {
+            return;
+        }
+
+        if (appInstance.downloadManager?.HasUnfinishedTransfers == true)
+        {
+            ShowOutcome("[b]Downloads are still running.[/b]\n\nWait for them to finish, then choose Fix Steam Entry and Restart Steam in Settings > Input Settings.");
+            return;
+        }
+
+        if (SteamShortcuts.GetState() == SteamShortcutState.SteamNotFound)
+        {
+            ShowOutcome("[b]Steam wasn't found.[/b]\n\nInstall Steam and sign in, then choose Add to Steam in Settings > Input Settings.");
+            return;
+        }
+
+        string steamInputPart = ShouldEnableSteamInput() ? ", with its artwork and Steam Input turned on" : ", with its artwork";
+
+        mainScene.changelogPanel?.ShowPrompt(
+            ChangelogPanel.PromptSubject.SteamEntryFix,
+            "[b]Fix the Steam entry and restart Steam?[/b]\n\nRomBox and Steam will close. RomBox writes its Steam library entry again" + steamInputPart + ". Steam then reopens and starts RomBox.",
+            "Fix and Restart Steam",
+            "Cancel");
+    }
+
+    public async void FixEntryAndRestartSteam()
+    {
+        if (!SteamShortcuts.StartFixAndRestartSteam(ShouldEnableSteamInput()))
+        {
+            ShowOutcome("[b]RomBox couldn't start the fix.[/b]\n\nNothing was changed. Close Steam yourself and try again.");
+            return;
+        }
+
+        mainScene.progressPanel?.ShowStatus("Restarting Steam...");
+        await mainScene.ToSignal(mainScene.GetTree().CreateTimer(StatusVisibleSeconds), "timeout");
+        GD.Print("[Steam] quitting so the Steam entry can be fixed.");
+        mainScene.GetTree().Quit();
+    }
+
     private bool ShouldEnableSteamInput()
     {
         return appInstance.configManager.ControllerMappingConsent != ConfigManager.ControllerMappingConsentDeclined;
