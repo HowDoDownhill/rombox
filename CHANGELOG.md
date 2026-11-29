@@ -1,3 +1,33 @@
+RomBox - Version 1.4.94 Changelog (test build)
+
+✨ New Features
+
+    More Emulator Settings: Each system's settings page has more options you can change with a controller.
+        PlayStation 2 (PCSX2): graphics renderer, texture filtering, anisotropic filtering, widescreen patches, remove interlacing flicker, skip the startup screen, FPS counter.
+        PlayStation (DuckStation): graphics renderer, texture filtering, anti-aliasing, PGXP, widescreen rendering, skip the startup screen, FPS counter.
+        GameCube and Wii (Dolphin): internal resolution, aspect ratio, force widescreen, anisotropic filtering, VSync, FPS counter.
+        PlayStation 3 (RPCS3): graphics renderer, aspect ratio, frame rate limit, VSync, anisotropic filtering.
+        RetroArch: VSync, smooth picture, whole-number scaling, FPS counter, rewind, run-ahead.
+        PSP (PPSSPP): internal resolution, anisotropic filtering, texture filtering.
+        3DS (Azahar): screen layout, swap screens, texture filter.
+        DS (melonDS): screen layout, screen sizes, swap screens.
+        Game Boy (mGBA): FPS counter, smooth picture.
+        Dreamcast (Flycast): anisotropic filtering, texture upscaling, widescreen patches.
+    Jump to the Current System's Settings: The menu has a new entry under Settings, named after the system you are on, such as PlayStation 2 Settings. It opens Settings on that system's page.
+
+🔧 Changes
+
+    Updated Guide: The README covers playing together by streaming, recomps, PlayStation 3 and the newer controller options.
+
+⚠️ Good to Know
+
+    The new emulator settings are lightly tested. If one seems to do nothing, please report which one.
+    For RetroArch, RPCS3 and PPSSPP, RomBox writes its settings before each game starts, so a change made inside the emulator for one of these options is replaced the next time you play.
+    On a new PPSSPP install, the new settings take effect from the second time you start a game.
+    The graphics renderer choices for PCSX2 and DuckStation appear on Windows and Linux.
+
+---
+
 RomBox - Version 1.4.93 Changelog (test build)
 
 ✨ New Features

@@ -131,6 +131,47 @@
       "default_value_bool": true,
       "launch_arg_true": "-config config:rend.UseMipmaps=yes",
       "launch_arg_false": "-config config:rend.UseMipmaps=no"
+    },
+    {
+      "id": "anisotropic_filtering",
+      "category": "Display",
+      "label": "Sharper Textures at an Angle (Anisotropic)",
+      "type": "dropdown",
+      "default_value_string": "1",
+      "launch_arg_format": "-config config:rend.AnisotropicFiltering={value}",
+      "options": {
+        "Off": "1",
+        "2x": "2",
+        "4x": "4",
+        "8x": "8",
+        "16x": "16"
+      }
+    },
+    {
+      "id": "texture_upscale",
+      "category": "Display",
+      "label": "Texture Upscaling (xBRZ)",
+      "type": "dropdown",
+      "default_value_string": "1",
+      "launch_arg_format": "-config config:rend.TextureUpscale={value}",
+      "options": {
+        "Off": "1",
+        "2x": "2",
+        "4x": "4",
+        "6x": "6"
+      }
+    },
+    {
+      "id": "widescreen_cheats",
+      "category": "Display",
+      "label": "Widescreen Game Patches",
+      "type": "dropdown",
+      "default_value_string": "no",
+      "launch_arg_format": "-config config:rend.WidescreenGameHacks={value}",
+      "options": {
+        "Off": "no",
+        "On": "yes"
+      }
     }
   ],
   "controller_config": {

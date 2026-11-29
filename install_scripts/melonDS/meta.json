@@ -92,6 +92,53 @@
         "6x": "6",
         "8x": "8"
       }
+    },
+    {
+      "id": "screen_layout",
+      "category": "Display",
+      "label": "Screen Layout",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "config_file_relative_path": "portable/melonDS.toml",
+      "config_section": "Instance0.Window0",
+      "config_key": "ScreenLayout",
+      "options": {
+        "Automatic": "0",
+        "Top Above Bottom": "1",
+        "Side by Side": "2",
+        "Hybrid": "3"
+      }
+    },
+    {
+      "id": "screen_sizing",
+      "category": "Display",
+      "label": "Screen Sizes",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "config_file_relative_path": "portable/melonDS.toml",
+      "config_section": "Instance0.Window0",
+      "config_key": "ScreenSizing",
+      "options": {
+        "Both the Same": "0",
+        "Larger Top Screen": "1",
+        "Larger Bottom Screen": "2",
+        "Top Screen Only": "4",
+        "Bottom Screen Only": "5"
+      }
+    },
+    {
+      "id": "swap_screens",
+      "category": "Display",
+      "label": "Swap the Screens",
+      "type": "dropdown",
+      "default_value_string": "false",
+      "config_file_relative_path": "portable/melonDS.toml",
+      "config_section": "Instance0.Window0",
+      "config_key": "ScreenSwap",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
     }
   ],
   "controller_config": {

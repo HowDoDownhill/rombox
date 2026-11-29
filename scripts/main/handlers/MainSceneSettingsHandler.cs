@@ -26,9 +26,53 @@ public class MainSceneSettingsHandler
         mainScene.SectionHandler.ToggleSettings();
     }
 
+    // The settings page to land on the next time the settings screen takes focus.
+    private string sectionToFocusOnOpen;
+
     public void FocusFirstSettingsEntry()
     {
+        string sectionName = sectionToFocusOnOpen;
+        sectionToFocusOnOpen = null;
+
+        if (sectionName != null && FocusNavEntry(sectionName))
+        {
+            return;
+        }
+
         CycleFocusInContainer(mainScene.settingsSectionsTree, 0);
+    }
+
+    // Opens the settings screen on one page, such as a system's.
+    public void OpenSettingsSection(string sectionName)
+    {
+        if (mainScene.SectionHandler.CurrentSection == MainSceneSectionHandler.Section.Settings)
+        {
+            FocusNavEntry(sectionName);
+            return;
+        }
+
+        sectionToFocusOnOpen = sectionName;
+        mainScene.SectionHandler.ShowSection(MainSceneSectionHandler.Section.Settings);
+    }
+
+    // Focusing a page's entry in the list on the left also shows the page.
+    private bool FocusNavEntry(string sectionName)
+    {
+        if (mainScene.settingsSectionsTree == null)
+        {
+            return false;
+        }
+
+        foreach (Node child in mainScene.settingsSectionsTree.GetChildren())
+        {
+            if (child is SettingsSectionNavEntry navEntry && navEntry.SectionName == sectionName)
+            {
+                navEntry.GrabFocus();
+                return true;
+            }
+        }
+
+        return false;
     }
 
     public void SetupSettingsTree()

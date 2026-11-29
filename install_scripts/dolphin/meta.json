@@ -109,6 +109,99 @@
       "type": "usb_bluetooth_adapter",
       "operating_systems": ["windows", "linux"],
       "launch_arg_format": "-C Dolphin.BluetoothPassthrough.VID={vid} -C Dolphin.BluetoothPassthrough.PID={pid}"
+    },
+    {
+      "id": "internal_resolution",
+      "category": "Display",
+      "label": "Internal Resolution",
+      "type": "dropdown",
+      "default_value_string": "1",
+      "config_file_relative_path": "User/Config/GFX.ini",
+      "config_section": "Settings",
+      "config_key": "InternalResolution",
+      "options": {
+        "Native (1x)": "1",
+        "720p (2x)": "2",
+        "1080p (3x)": "3",
+        "1440p (4x)": "4",
+        "4K (6x)": "6",
+        "8x": "8"
+      }
+    },
+    {
+      "id": "aspect_ratio",
+      "category": "Display",
+      "label": "Aspect Ratio",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "config_file_relative_path": "User/Config/GFX.ini",
+      "config_section": "Settings",
+      "config_key": "AspectRatio",
+      "options": {
+        "Automatic": "0",
+        "Widescreen (16:9)": "1",
+        "Standard (4:3)": "2",
+        "Stretch": "3"
+      }
+    },
+    {
+      "id": "widescreen_hack",
+      "category": "Display",
+      "label": "Force Widescreen in 4:3 Games",
+      "type": "dropdown",
+      "default_value_string": "False",
+      "config_file_relative_path": "User/Config/GFX.ini",
+      "config_section": "Settings",
+      "config_key": "wideScreenHack",
+      "options": {
+        "Off": "False",
+        "On": "True"
+      }
+    },
+    {
+      "id": "anisotropic_filtering",
+      "category": "Display",
+      "label": "Sharper Textures at an Angle (Anisotropic)",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "config_file_relative_path": "User/Config/GFX.ini",
+      "config_section": "Enhancements",
+      "config_key": "MaxAnisotropy",
+      "options": {
+        "Off": "0",
+        "2x": "1",
+        "4x": "2",
+        "8x": "3",
+        "16x": "4"
+      }
+    },
+    {
+      "id": "vsync",
+      "category": "Display",
+      "label": "VSync",
+      "type": "dropdown",
+      "default_value_string": "False",
+      "config_file_relative_path": "User/Config/GFX.ini",
+      "config_section": "Hardware",
+      "config_key": "VSync",
+      "options": {
+        "Off": "False",
+        "On": "True"
+      }
+    },
+    {
+      "id": "show_fps",
+      "category": "Display",
+      "label": "Show FPS Counter",
+      "type": "dropdown",
+      "default_value_string": "False",
+      "config_file_relative_path": "User/Config/GFX.ini",
+      "config_section": "Settings",
+      "config_key": "ShowFPS",
+      "options": {
+        "Off": "False",
+        "On": "True"
+      }
     }
   ],
   "preserve_on_reinstall": [

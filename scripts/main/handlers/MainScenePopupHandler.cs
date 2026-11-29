@@ -594,6 +594,44 @@ public class MainScenePopupHandler
         mainScene.SettingsHandler.ToggleSettingsMenu();
     }
 
+    // The system whose games are showing, or null on a collection such as Favorites.
+    private GameSystem FindCurrentSystemWithSettings()
+    {
+        var gameSystems = mainScene.GameListHandler.gameSystems;
+        int index = mainScene.GameListHandler.currentGameSystemIndex;
+
+        if (gameSystems == null || index < 0 || index >= gameSystems.Count || gameSystems[index].IsCollection)
+        {
+            return null;
+        }
+
+        return gameSystems[index];
+    }
+
+    public void UpdateSystemSettingsMenuOption()
+    {
+        GameSystem currentSystem = FindCurrentSystemWithSettings();
+        mainScene.startMenuPanel.systemSettingsButton.Visible = currentSystem != null;
+
+        if (currentSystem != null)
+        {
+            mainScene.startMenuPanel.systemSettingsButton.Text = currentSystem.Name + " Settings";
+        }
+    }
+
+    public void OnSystemSettingsMenuPressed()
+    {
+        GameSystem currentSystem = FindCurrentSystemWithSettings();
+
+        if (currentSystem == null)
+        {
+            return;
+        }
+
+        mainScene.startMenuPanel?.Close();
+        mainScene.SettingsHandler.OpenSettingsSection(currentSystem.Name);
+    }
+
     public void OnRefreshGamesPressed()
     {
         appInstance.cacheManager?.RebuildGameCache();

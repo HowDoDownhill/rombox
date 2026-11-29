@@ -137,6 +137,166 @@
         "In Port 1": "port1",
         "In Port 2": "port2"
       }
+    },
+    {
+      "id": "renderer",
+      "category": "Display",
+      "label": "Graphics Renderer",
+      "type": "dropdown",
+      "default_value_string": "-1",
+      "operating_systems": [
+        "windows"
+      ],
+      "config_file_relative_path": {
+        "windows": "inis/PCSX2.ini",
+        "linux": "PCSX2/inis/PCSX2.ini",
+        "macos": "inis/PCSX2.ini"
+      },
+      "config_section": "EmuCore/GS",
+      "config_key": "Renderer",
+      "options": {
+        "Automatic": "-1",
+        "Vulkan": "14",
+        "Direct3D 11": "3",
+        "Direct3D 12": "15",
+        "OpenGL": "12",
+        "Software": "13"
+      }
+    },
+    {
+      "id": "renderer_linux",
+      "category": "Display",
+      "label": "Graphics Renderer",
+      "type": "dropdown",
+      "default_value_string": "-1",
+      "operating_systems": [
+        "linux"
+      ],
+      "config_file_relative_path": {
+        "windows": "inis/PCSX2.ini",
+        "linux": "PCSX2/inis/PCSX2.ini",
+        "macos": "inis/PCSX2.ini"
+      },
+      "config_section": "EmuCore/GS",
+      "config_key": "Renderer",
+      "options": {
+        "Automatic": "-1",
+        "Vulkan": "14",
+        "OpenGL": "12",
+        "Software": "13"
+      }
+    },
+    {
+      "id": "texture_filtering",
+      "category": "Display",
+      "label": "Texture Filtering",
+      "type": "dropdown",
+      "default_value_string": "2",
+      "config_file_relative_path": {
+        "windows": "inis/PCSX2.ini",
+        "linux": "PCSX2/inis/PCSX2.ini",
+        "macos": "inis/PCSX2.ini"
+      },
+      "config_section": "EmuCore/GS",
+      "config_key": "filter",
+      "options": {
+        "Sharp Pixels (Nearest)": "0",
+        "Smooth Everything (Bilinear)": "1",
+        "As the PS2 Did": "2"
+      }
+    },
+    {
+      "id": "anisotropic_filtering",
+      "category": "Display",
+      "label": "Sharper Textures at an Angle (Anisotropic)",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "config_file_relative_path": {
+        "windows": "inis/PCSX2.ini",
+        "linux": "PCSX2/inis/PCSX2.ini",
+        "macos": "inis/PCSX2.ini"
+      },
+      "config_section": "EmuCore/GS",
+      "config_key": "MaxAnisotropy",
+      "options": {
+        "Off": "0",
+        "2x": "2",
+        "4x": "4",
+        "8x": "8",
+        "16x": "16"
+      }
+    },
+    {
+      "id": "widescreen_patches",
+      "category": "Display",
+      "label": "Widescreen Patches",
+      "type": "dropdown",
+      "default_value_string": "false",
+      "config_file_relative_path": {
+        "windows": "inis/PCSX2.ini",
+        "linux": "PCSX2/inis/PCSX2.ini",
+        "macos": "inis/PCSX2.ini"
+      },
+      "config_section": "EmuCore",
+      "config_key": "EnableWideScreenPatches",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    },
+    {
+      "id": "no_interlacing_patches",
+      "category": "Display",
+      "label": "Remove Interlacing Flicker (Patches)",
+      "type": "dropdown",
+      "default_value_string": "false",
+      "config_file_relative_path": {
+        "windows": "inis/PCSX2.ini",
+        "linux": "PCSX2/inis/PCSX2.ini",
+        "macos": "inis/PCSX2.ini"
+      },
+      "config_section": "EmuCore",
+      "config_key": "EnableNoInterlacingPatches",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    },
+    {
+      "id": "fast_boot",
+      "category": "System",
+      "label": "Skip the PS2 Startup Screen",
+      "type": "dropdown",
+      "default_value_string": "true",
+      "config_file_relative_path": {
+        "windows": "inis/PCSX2.ini",
+        "linux": "PCSX2/inis/PCSX2.ini",
+        "macos": "inis/PCSX2.ini"
+      },
+      "config_section": "EmuCore",
+      "config_key": "EnableFastBoot",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    },
+    {
+      "id": "show_fps",
+      "category": "Display",
+      "label": "Show FPS Counter",
+      "type": "dropdown",
+      "default_value_string": "false",
+      "config_file_relative_path": {
+        "windows": "inis/PCSX2.ini",
+        "linux": "PCSX2/inis/PCSX2.ini",
+        "macos": "inis/PCSX2.ini"
+      },
+      "config_section": "EmuCore/GS",
+      "config_key": "OsdShowFPS",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
     }
   ],
   "controller_config": {

@@ -21,6 +21,7 @@ public partial class StartMenuPanel : UiPanel
     [Export] public Label netplayInfoLabel;
     [Export] public Button assignControllersButton;
     [Export] public Button settingsButton;
+    [Export] public Button systemSettingsButton;
     [Export] public Button randomGameButton;
     [Export] public Button refreshAllGamesButton;
     [Export] public Button refreshCurrentSystemButton;

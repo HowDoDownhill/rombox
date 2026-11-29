@@ -133,6 +133,158 @@
         "In Port 1": "port1",
         "In Port 2": "port2"
       }
+    },
+    {
+      "id": "renderer",
+      "category": "Display",
+      "label": "Graphics Renderer",
+      "type": "dropdown",
+      "default_value_string": "Automatic",
+      "operating_systems": [
+        "windows"
+      ],
+      "config_file_relative_path": {
+        "default": "settings.ini",
+        "macos": "home/Library/Application Support/DuckStation/settings.ini"
+      },
+      "config_section": "GPU",
+      "config_key": "Renderer",
+      "options": {
+        "Automatic": "Automatic",
+        "Vulkan": "Vulkan",
+        "Direct3D 11": "D3D11",
+        "Direct3D 12": "D3D12",
+        "OpenGL": "OpenGL",
+        "Software": "Software"
+      }
+    },
+    {
+      "id": "renderer_linux",
+      "category": "Display",
+      "label": "Graphics Renderer",
+      "type": "dropdown",
+      "default_value_string": "Automatic",
+      "operating_systems": [
+        "linux"
+      ],
+      "config_file_relative_path": {
+        "default": "settings.ini",
+        "macos": "home/Library/Application Support/DuckStation/settings.ini"
+      },
+      "config_section": "GPU",
+      "config_key": "Renderer",
+      "options": {
+        "Automatic": "Automatic",
+        "Vulkan": "Vulkan",
+        "OpenGL": "OpenGL",
+        "Software": "Software"
+      }
+    },
+    {
+      "id": "texture_filter",
+      "category": "Display",
+      "label": "Texture Filtering",
+      "type": "dropdown",
+      "default_value_string": "Nearest",
+      "config_file_relative_path": {
+        "default": "settings.ini",
+        "macos": "home/Library/Application Support/DuckStation/settings.ini"
+      },
+      "config_section": "GPU",
+      "config_key": "TextureFilter",
+      "options": {
+        "Sharp Pixels (Nearest)": "Nearest",
+        "Smooth (Bilinear)": "Bilinear",
+        "JINC2": "JINC2",
+        "xBR": "xBR"
+      }
+    },
+    {
+      "id": "anti_aliasing",
+      "category": "Display",
+      "label": "Anti-Aliasing (MSAA)",
+      "type": "dropdown",
+      "default_value_string": "1",
+      "config_file_relative_path": {
+        "default": "settings.ini",
+        "macos": "home/Library/Application Support/DuckStation/settings.ini"
+      },
+      "config_section": "GPU",
+      "config_key": "Multisamples",
+      "options": {
+        "Off": "1",
+        "2x": "2",
+        "4x": "4",
+        "8x": "8"
+      }
+    },
+    {
+      "id": "pgxp",
+      "category": "Display",
+      "label": "Steadier 3D Models (PGXP)",
+      "type": "dropdown",
+      "default_value_string": "false",
+      "config_file_relative_path": {
+        "default": "settings.ini",
+        "macos": "home/Library/Application Support/DuckStation/settings.ini"
+      },
+      "config_section": "GPU",
+      "config_key": "PGXPEnable",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    },
+    {
+      "id": "widescreen_rendering",
+      "category": "Display",
+      "label": "Widescreen Rendering",
+      "type": "dropdown",
+      "default_value_string": "false",
+      "config_file_relative_path": {
+        "default": "settings.ini",
+        "macos": "home/Library/Application Support/DuckStation/settings.ini"
+      },
+      "config_section": "GPU",
+      "config_key": "WidescreenHack",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    },
+    {
+      "id": "fast_boot",
+      "category": "System",
+      "label": "Skip the PlayStation Startup Screen",
+      "type": "dropdown",
+      "default_value_string": "true",
+      "config_file_relative_path": {
+        "default": "settings.ini",
+        "macos": "home/Library/Application Support/DuckStation/settings.ini"
+      },
+      "config_section": "BIOS",
+      "config_key": "PatchFastBoot",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    },
+    {
+      "id": "show_fps",
+      "category": "Display",
+      "label": "Show FPS Counter",
+      "type": "dropdown",
+      "default_value_string": "false",
+      "config_file_relative_path": {
+        "default": "settings.ini",
+        "macos": "home/Library/Application Support/DuckStation/settings.ini"
+      },
+      "config_section": "Display",
+      "config_key": "ShowFPS",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
     }
   ],
   "controller_config": {

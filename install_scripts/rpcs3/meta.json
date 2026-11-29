@@ -100,6 +100,108 @@
         "1440p": "200",
         "4K": "300"
       }
+    },
+    {
+      "id": "renderer",
+      "category": "Display",
+      "label": "Graphics Renderer",
+      "type": "dropdown",
+      "default_value_string": "Vulkan",
+      "apply_on_launch": true,
+      "config_file_relative_path": {
+        "default": "config/config.yml",
+        "linux": "config/rpcs3/config.yml",
+        "macos": "home/Library/Application Support/rpcs3/config.yml"
+      },
+      "config_section": "Video",
+      "config_key": "Renderer",
+      "options": {
+        "Vulkan": "Vulkan",
+        "OpenGL": "OpenGL"
+      }
+    },
+    {
+      "id": "aspect_ratio",
+      "category": "Display",
+      "label": "Aspect Ratio",
+      "type": "dropdown",
+      "default_value_string": "16:9",
+      "apply_on_launch": true,
+      "config_file_relative_path": {
+        "default": "config/config.yml",
+        "linux": "config/rpcs3/config.yml",
+        "macos": "home/Library/Application Support/rpcs3/config.yml"
+      },
+      "config_section": "Video",
+      "config_key": "Aspect ratio",
+      "options": {
+        "Widescreen (16:9)": "16:9",
+        "Standard (4:3)": "4:3"
+      }
+    },
+    {
+      "id": "frame_limit",
+      "category": "Display",
+      "label": "Frame Rate Limit",
+      "type": "dropdown",
+      "default_value_string": "Auto",
+      "apply_on_launch": true,
+      "config_file_relative_path": {
+        "default": "config/config.yml",
+        "linux": "config/rpcs3/config.yml",
+        "macos": "home/Library/Application Support/rpcs3/config.yml"
+      },
+      "config_section": "Video",
+      "config_key": "Frame limit",
+      "options": {
+        "Automatic": "Auto",
+        "No Limit": "Off",
+        "30": "30",
+        "50": "50",
+        "60": "60",
+        "120": "120"
+      }
+    },
+    {
+      "id": "vsync",
+      "category": "Display",
+      "label": "VSync",
+      "type": "dropdown",
+      "default_value_string": "false",
+      "apply_on_launch": true,
+      "config_file_relative_path": {
+        "default": "config/config.yml",
+        "linux": "config/rpcs3/config.yml",
+        "macos": "home/Library/Application Support/rpcs3/config.yml"
+      },
+      "config_section": "Video",
+      "config_key": "VSync",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    },
+    {
+      "id": "anisotropic_filtering",
+      "category": "Display",
+      "label": "Sharper Textures at an Angle (Anisotropic)",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "apply_on_launch": true,
+      "config_file_relative_path": {
+        "default": "config/config.yml",
+        "linux": "config/rpcs3/config.yml",
+        "macos": "home/Library/Application Support/rpcs3/config.yml"
+      },
+      "config_section": "Video",
+      "config_key": "Anisotropic Filter Override",
+      "options": {
+        "Automatic": "0",
+        "2x": "2",
+        "4x": "4",
+        "8x": "8",
+        "16x": "16"
+      }
     }
   ]
 }

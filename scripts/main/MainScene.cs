@@ -203,6 +203,12 @@ public partial class MainScene : Control
             if (startMenuPanel.assignControllersButton != null) startMenuPanel.assignControllersButton.Pressed += InputHandler.BeginControllerAssignment;
             startMenuPanel.AboutToOpen += InputHandler.UpdateControllerAssignmentPrompt;
             if (startMenuPanel.settingsButton != null) startMenuPanel.settingsButton.Pressed += PopupHandler.OnSettingsMenuPressed;
+
+            if (startMenuPanel.systemSettingsButton != null)
+            {
+                startMenuPanel.systemSettingsButton.Pressed += PopupHandler.OnSystemSettingsMenuPressed;
+                startMenuPanel.AboutToOpen += PopupHandler.UpdateSystemSettingsMenuOption;
+            }
             if (startMenuPanel.refreshAllGamesButton != null) startMenuPanel.refreshAllGamesButton.Pressed += PopupHandler.OnRefreshGamesPressed;
             if (startMenuPanel.refreshCurrentSystemButton != null) startMenuPanel.refreshCurrentSystemButton.Pressed += PopupHandler.OnRefreshCurrentSystemGamesPressed;
             if (startMenuPanel.openRomsFolderButton != null)

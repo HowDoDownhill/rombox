@@ -11,7 +11,7 @@ script = ExtResource("4_damper")
 [sub_resource type="Resource" id="Resource_drag"]
 script = ExtResource("4_damper")
 
-[node name="StartMenuPanel" type="Control" node_paths=PackedStringArray("ContentRoot", "menuView", "biosView", "optionsList", "biosList", "launchEmulatorButton", "updateEmulatorButton", "uninstallEmulatorButton", "selectBiosButton", "favoriteGameButton", "hostNetplayButton", "joinNetplayButton", "netplayView", "netplayCodeLabel", "netplayInfoLabel", "assignControllersButton", "settingsButton", "randomGameButton", "refreshAllGamesButton", "refreshCurrentSystemButton", "openRomsFolderButton", "openRecompLauncherButton", "getRecompButton", "moveRecompLauncherButton", "quitButton")]
+[node name="StartMenuPanel" type="Control" node_paths=PackedStringArray("ContentRoot", "menuView", "biosView", "optionsList", "biosList", "launchEmulatorButton", "updateEmulatorButton", "uninstallEmulatorButton", "selectBiosButton", "favoriteGameButton", "hostNetplayButton", "joinNetplayButton", "netplayView", "netplayCodeLabel", "netplayInfoLabel", "assignControllersButton", "settingsButton", "systemSettingsButton", "randomGameButton", "refreshAllGamesButton", "refreshCurrentSystemButton", "openRomsFolderButton", "openRecompLauncherButton", "getRecompButton", "moveRecompLauncherButton", "quitButton")]
 visible = false
 layout_mode = 3
 anchors_preset = 11
@@ -39,6 +39,7 @@ netplayCodeLabel = NodePath("Panel/NetplayContainer/NetplayView/NetplayCodeLabel
 netplayInfoLabel = NodePath("Panel/NetplayContainer/NetplayView/NetplayInfoLabel")
 assignControllersButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/AssignControllersButton")
 settingsButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/SettingsButton")
+systemSettingsButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/SystemSettingsButton")
 randomGameButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RandomGameButton")
 refreshAllGamesButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RefreshAllGamesButton")
 refreshCurrentSystemButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RefreshCurrentSystemsGamesButton")
@@ -180,6 +181,13 @@ text = "RomBox"
 theme_type_variation = &"ListButton"
 layout_mode = 2
 text = "Settings"
+
+[node name="SystemSettingsButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
+theme_type_variation = &"ListButton"
+layout_mode = 2
+text = "Settings for This System"
+clip_text = true
+text_overrun_behavior = 3
 
 [node name="QuitButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
 theme_type_variation = &"ListButton"

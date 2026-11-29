@@ -66,6 +66,16 @@ public class IniConfigurationUpdater : IConfigurationUpdater
     {
         if (!System.IO.File.Exists(configurationFilePath))
         {
+            // An emulator can keep some settings in a file it only writes on first exit, such as
+            // Dolphin's GFX.ini. The file is started here when its folder is already in place.
+            string configurationDirectory = Path.GetDirectoryName(configurationFilePath);
+
+            if (string.IsNullOrEmpty(configurationDirectory) || !Directory.Exists(configurationDirectory))
+            {
+                return;
+            }
+
+            System.IO.File.WriteAllLines(configurationFilePath, new[] { $"[{targetSection}]", $"{targetKey} = {stringValue}" });
             return;
         }
 

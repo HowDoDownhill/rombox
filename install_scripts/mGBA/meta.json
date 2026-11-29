@@ -121,6 +121,34 @@
         "Off": "0",
         "On": "1"
       }
+    },
+    {
+      "id": "show_fps",
+      "category": "Display",
+      "label": "Show FPS Counter",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "config_file_relative_path": "config.ini",
+      "config_section": "ports.qt",
+      "config_key": "showFps",
+      "options": {
+        "Off": "0",
+        "On": "1"
+      }
+    },
+    {
+      "id": "smooth_picture",
+      "category": "Display",
+      "label": "Smooth the Picture (Bilinear)",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "config_file_relative_path": "config.ini",
+      "config_section": "ports.qt",
+      "config_key": "resampleVideo",
+      "options": {
+        "Off": "0",
+        "On": "1"
+      }
     }
   ],
   "controller_config": {

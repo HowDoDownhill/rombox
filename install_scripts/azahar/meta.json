@@ -84,6 +84,54 @@
         "On": "true",
         "Off": "false"
       }
+    },
+    {
+      "id": "screen_layout",
+      "category": "Display",
+      "label": "Screen Layout",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "config_file_relative_path": "user/config/qt-config.ini",
+      "config_section": "Layout",
+      "config_key": "layout_option",
+      "options": {
+        "Top Above Bottom": "0",
+        "One Screen": "1",
+        "One Large Screen": "2",
+        "Side by Side": "3"
+      }
+    },
+    {
+      "id": "swap_screens",
+      "category": "Display",
+      "label": "Swap the Screens",
+      "type": "dropdown",
+      "default_value_string": "false",
+      "config_file_relative_path": "user/config/qt-config.ini",
+      "config_section": "Layout",
+      "config_key": "swap_screen",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    },
+    {
+      "id": "texture_filter",
+      "category": "Display",
+      "label": "Texture Filter",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "config_file_relative_path": "user/config/qt-config.ini",
+      "config_section": "Renderer",
+      "config_key": "texture_filter",
+      "options": {
+        "None": "0",
+        "Anime4K": "1",
+        "Bicubic": "2",
+        "ScaleForce": "3",
+        "xBRZ": "4",
+        "MMPX": "5"
+      }
     }
   ],
   "install_recipe": {

@@ -99,6 +99,73 @@
       },
       "config_section": "Network",
       "config_key": "EnableAdhocServer"
+    },
+    {
+      "id": "internal_resolution",
+      "category": "Display",
+      "label": "Internal Resolution",
+      "type": "dropdown",
+      "default_value_string": "0",
+      "apply_on_launch": true,
+      "config_file_relative_path": {
+        "windows": "memstick/PSP/SYSTEM/ppsspp.ini",
+        "linux": "memstick/ppsspp/PSP/SYSTEM/ppsspp.ini",
+        "macos": "home/.config/ppsspp/PSP/SYSTEM/ppsspp.ini"
+      },
+      "config_section": "Graphics",
+      "config_key": "InternalResolution",
+      "options": {
+        "Automatic": "0",
+        "Native (1x)": "1",
+        "2x": "2",
+        "3x": "3",
+        "4x": "4",
+        "5x": "5",
+        "6x": "6",
+        "8x": "8"
+      }
+    },
+    {
+      "id": "anisotropic_filtering",
+      "category": "Display",
+      "label": "Sharper Textures at an Angle (Anisotropic)",
+      "type": "dropdown",
+      "default_value_string": "4",
+      "apply_on_launch": true,
+      "config_file_relative_path": {
+        "windows": "memstick/PSP/SYSTEM/ppsspp.ini",
+        "linux": "memstick/ppsspp/PSP/SYSTEM/ppsspp.ini",
+        "macos": "home/.config/ppsspp/PSP/SYSTEM/ppsspp.ini"
+      },
+      "config_section": "Graphics",
+      "config_key": "AnisotropyLevel",
+      "options": {
+        "Off": "0",
+        "2x": "1",
+        "4x": "2",
+        "8x": "3",
+        "16x": "4"
+      }
+    },
+    {
+      "id": "texture_filtering",
+      "category": "Display",
+      "label": "Texture Filtering",
+      "type": "dropdown",
+      "default_value_string": "1",
+      "apply_on_launch": true,
+      "config_file_relative_path": {
+        "windows": "memstick/PSP/SYSTEM/ppsspp.ini",
+        "linux": "memstick/ppsspp/PSP/SYSTEM/ppsspp.ini",
+        "macos": "home/.config/ppsspp/PSP/SYSTEM/ppsspp.ini"
+      },
+      "config_section": "Graphics",
+      "config_key": "TextureFiltering",
+      "options": {
+        "Automatic": "1",
+        "Sharp Pixels (Nearest)": "2",
+        "Smooth (Linear)": "3"
+      }
     }
   ]
 }

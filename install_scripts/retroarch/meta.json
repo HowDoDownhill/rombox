@@ -164,6 +164,90 @@
       },
       "config_file_relative_path": "retroarch.cfg",
       "config_key": "input_menu_toggle_gamepad_combo"
+    },
+    {
+      "id": "vsync",
+      "category": "Display",
+      "label": "VSync",
+      "type": "dropdown",
+      "default_value_string": "\"true\"",
+      "apply_on_launch": true,
+      "config_file_relative_path": "retroarch.cfg",
+      "config_key": "video_vsync",
+      "options": {
+        "Off": "\"false\"",
+        "On": "\"true\""
+      }
+    },
+    {
+      "id": "smooth_picture",
+      "category": "Display",
+      "label": "Smooth the Picture (Bilinear)",
+      "type": "dropdown",
+      "default_value_string": "\"false\"",
+      "apply_on_launch": true,
+      "config_file_relative_path": "retroarch.cfg",
+      "config_key": "video_smooth",
+      "options": {
+        "Off": "\"false\"",
+        "On": "\"true\""
+      }
+    },
+    {
+      "id": "integer_scaling",
+      "category": "Display",
+      "label": "Whole-Number Scaling",
+      "type": "dropdown",
+      "default_value_string": "\"false\"",
+      "apply_on_launch": true,
+      "config_file_relative_path": "retroarch.cfg",
+      "config_key": "video_scale_integer",
+      "options": {
+        "Off": "\"false\"",
+        "On": "\"true\""
+      }
+    },
+    {
+      "id": "show_fps",
+      "category": "Display",
+      "label": "Show FPS Counter",
+      "type": "dropdown",
+      "default_value_string": "\"false\"",
+      "apply_on_launch": true,
+      "config_file_relative_path": "retroarch.cfg",
+      "config_key": "fps_show",
+      "options": {
+        "Off": "\"false\"",
+        "On": "\"true\""
+      }
+    },
+    {
+      "id": "rewind",
+      "category": "System",
+      "label": "Rewind",
+      "type": "dropdown",
+      "default_value_string": "\"false\"",
+      "apply_on_launch": true,
+      "config_file_relative_path": "retroarch.cfg",
+      "config_key": "rewind_enable",
+      "options": {
+        "Off": "\"false\"",
+        "On": "\"true\""
+      }
+    },
+    {
+      "id": "run_ahead",
+      "category": "System",
+      "label": "Reduce Input Lag (Run-Ahead)",
+      "type": "dropdown",
+      "default_value_string": "\"false\"",
+      "apply_on_launch": true,
+      "config_file_relative_path": "retroarch.cfg",
+      "config_key": "run_ahead_enabled",
+      "options": {
+        "Off": "\"false\"",
+        "On": "\"true\""
+      }
     }
   ],
   "core_launch_arg": "-L \"{core_path}\"",

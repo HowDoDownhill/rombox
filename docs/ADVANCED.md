@@ -243,8 +243,11 @@ were set up before and are unplugged now.
 
 Set the adapter up once before turning it on:
 
-- Windows: install the WinUSB driver for the adapter with [Zadig](https://zadig.akeo.ie/). Windows
-  stops using that adapter for its own Bluetooth.
+- Windows: install the WinUSB driver for the adapter with [Zadig](https://zadig.akeo.ie/). In
+  Zadig, choose **Options > List All Devices**, pick the adapter you are giving to Dolphin, and
+  replace its driver with WinUSB. Windows stops using that adapter for its own Bluetooth, so use a
+  second adapter for this and leave your computer's usual one alone. Headphones and other
+  Bluetooth devices keep working through the usual adapter.
 - Linux: add a udev rule that gives your user access to the adapter.
 
 Dolphin's [Bluetooth Passthrough guide](https://wiki.dolphin-emu.org/index.php?title=Bluetooth_Passthrough)
