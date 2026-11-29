@@ -89,7 +89,7 @@ public partial class MainSceneGameListHandler
     {
         string status = null;
 
-        if (appInstance.Library.Has(LibraryFeatures.Downloads) || game.IsRecomp)
+        if (appInstance.Library.Has(LibraryFeatures.Downloads) || game.IsRecomp || PcGames.IsPcGame(game))
         {
             status = CheckIfGameIsDownloaded(game) ? "Installed" : "Not Installed";
         }
@@ -102,7 +102,7 @@ public partial class MainSceneGameListHandler
         // A disc index is only a few bytes, which says nothing about the game's size.
         string extension = System.IO.Path.GetExtension(game.LocalFilename ?? "").ToLowerInvariant();
         bool sizeIsMeaningful = game.FileSizeBytes > 0 && extension != ".cue" && extension != ".m3u" && extension != ".gdi";
-        string mappedEmulator = game.IsRecomp ? null : appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
+        string mappedEmulator = game.IsRecomp || PcGames.IsPcGame(game) ? null : appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
 
         DetailsLayout.SetFacts(status, status == "Installed", new[]
         {
@@ -806,6 +806,11 @@ public partial class MainSceneGameListHandler
             return true;
         }
 
+        if (PcGames.IsPcGame(game))
+        {
+            return PcGames.IsInstalled(appInstance.configManager, game);
+        }
+
         if (game.Files == null || !game.Files.Any())
         {
             return false;
@@ -1490,6 +1495,42 @@ public partial class MainSceneGameListHandler
         return new GameActionState { Kind = GameActionKind.LaunchGame, Label = "Play", Disabled = false };
     }
 
+    // A PC game needs no emulator: it is installed from its archive, then started directly.
+    private GameActionState ResolvePcGameAction(Game game)
+    {
+        if (!PcGames.IsSupportedHere)
+        {
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = PcGames.WhyUnsupportedHere(), Disabled = true };
+        }
+
+        if (appInstance.emulatorManager.IsEmulatorLaunching)
+        {
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Starting...", Disabled = true };
+        }
+
+        if (appInstance.emulatorManager.IsEmulatorRunning)
+        {
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Running", Disabled = true };
+        }
+
+        if (mainScene.DownloadHandler.IsInstallingPcGame(game))
+        {
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Installing...", Disabled = true };
+        }
+
+        if (appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
+        {
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Downloading...", Disabled = true };
+        }
+
+        if (!PcGames.IsInstalled(appInstance.configManager, game))
+        {
+            return new GameActionState { Kind = GameActionKind.InstallPcGame, Label = "Install", Disabled = false };
+        }
+
+        return new GameActionState { Kind = GameActionKind.LaunchGame, Label = "Play", Disabled = false };
+    }
+
     public GameActionState ResolveGameAction(Game game)
     {
         if (game == null)
@@ -1500,6 +1541,11 @@ public partial class MainSceneGameListHandler
         if (game.IsRecomp)
         {
             return ResolveRecompAction();
+        }
+
+        if (PcGames.IsPcGame(game))
+        {
+            return ResolvePcGameAction(game);
         }
 
         string mappedEmulator = appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
@@ -1607,7 +1653,7 @@ public partial class MainSceneGameListHandler
 
         if (mainScene.deleteBtn != null)
         {
-            SetFooterButtonVisible(mainScene.deleteBtn, appInstance.Library.Has(LibraryFeatures.Downloads) || game.IsRecomp);
+            SetFooterButtonVisible(mainScene.deleteBtn, appInstance.Library.Has(LibraryFeatures.Downloads) || game.IsRecomp || PcGames.IsPcGame(game));
             mainScene.deleteBtn.Disabled = isInLobby
                 || !isGameDownloadedLocally
                 || appInstance.emulatorManager.IsEmulatorLaunching
@@ -1754,6 +1800,7 @@ public enum GameActionKind
     Unavailable,
     InstallEmulator,
     DownloadGame,
+    InstallPcGame,
     LaunchGame
 }
 

@@ -1,3 +1,40 @@
+RomBox - Version 1.4.95 Changelog (test build)
+
+✨ New Features
+
+    PC Games: RomBox installs and starts Windows games with no emulator. Keep each game as one .zip or .7z of its folder under the Windows platform in RomM, or in a windows or pc folder of a local library. Install downloads and unpacks the game, and Play starts it.
+    Picks the Program for You: When one program in the game's folder clearly matches the game, RomBox starts it. Otherwise it lists the programs once and remembers your choice. The menu has Choose the Program That Starts This Game to change it.
+    PC Games on Linux and Steam Deck: PC games run through the Proton that Steam installed. Each game gets its own Windows environment.
+    Xbox (xbased): RomBox installs xbased and starts Xbox games in it. xbased needs no BIOS files. It plays .iso, XISO and .chd images.
+    Xbox (xemu): xemu is the other choice on the Xbox settings page. It needs the MCPX boot ROM and a flash BIOS in the Xbox firmware folder of your library. RomBox downloads the empty hard disk image it needs.
+    Xbox 360 (Xenia Canary): RomBox installs Xenia Canary and starts Xbox 360 disc images, .zar archives and Xbox Live Arcade packages.
+
+🔧 Changes
+
+    Steam Entries You Added Yourself: RomBox now recognises a Steam library entry you added by hand. It offers to fix it, which gives it the RomBox name, artwork and Steam Input. The fix also takes over an entry that points at rombox.console.exe.
+    Dolphin Anisotropic Filtering: The setting has a new choice, Let the Game Decide, and starts on it.
+
+🐛 Fixes
+
+    Flycast Texture Upscaling: The setting added in 1.4.94 did nothing. It now takes effect.
+
+⚠️ Good to Know
+
+    Xbox, Xbox 360 and PC games are new and lightly tested. Xbox and Xbox 360 have not been tried with real games yet.
+    Saves for Xbox, Xbox 360 and PC games do not sync with RomM.
+    xbased is a new emulator with frequent releases. A game that fails in it may run in xemu.
+    xemu plays XISO images. A full Redump disc image needs converting first.
+    Xenia asks you to create a profile the first time it opens.
+    Xbox 360 emulation is very demanding.
+    A PC game that comes as a setup program needs installing on a PC first. Archive the installed folder.
+    .rar archives of PC games unpack on Linux only.
+    PC games in a local library have no box art. They are hidden while Hide Games Without Box Art is on.
+    Installing a PC game from RomM needs about twice the game's size in free space.
+    A PC game that starts through its own launcher may look closed to RomBox once the launcher exits.
+    On Linux, install Proton from Steam's library under Tools before starting a PC game.
+
+---
+
 RomBox - Version 1.4.94 Changelog (test build)
 
 ✨ New Features

@@ -153,6 +153,9 @@ RomBox installs the emulator a system needs the first time you play one of its g
 | 3DS | Azahar | |
 | PlayStation 2 | PCSX2 | |
 | PlayStation 3 (test builds) | RPCS3 | |
+| Xbox (test builds) | xbased | xemu |
+| Xbox 360 (test builds) | Xenia Canary | |
+| PC games (test builds) | none needed | |
 | PSP | PPSSPP | RetroArch |
 | Dreamcast | Flycast | RetroArch |
 
@@ -163,6 +166,15 @@ PlayStation 3 needs Sony's system software file and, for encrypted disc images, 
 installs both for you once they are in your library.
 [Advanced configuration](docs/ADVANCED.md#playstation-3-rpcs3) explains where to put them and
 which kinds of PS3 game copy work.
+
+Xbox games start in xbased, which needs no BIOS files. xemu is the alternative and needs two files
+from a console. Xbox 360 asks you to make a profile the first time.
+[Advanced configuration](docs/ADVANCED.md#xbox) covers all three.
+
+**PC games** need no emulator. Keep each game as one `.zip` or `.7z` of its folder under the
+Windows platform. **Install** downloads and unpacks it, and **Play** starts it. On Linux and Steam
+Deck it runs through the Proton that Steam installed. See
+[Advanced configuration](docs/ADVANCED.md#pc-games).
 
 ## Saves and BIOS
 

@@ -1,0 +1,185 @@
+{
+  "name": "xemu",
+  "executable_name": {
+    "windows": "xemu.exe",
+    "macos": "xemu.app/Contents/MacOS/xemu"
+  },
+  "executable_regex": {
+    "linux": "xemu-.*-x86_64\\.AppImage$"
+  },
+  "emulator_dir_name": {
+    "windows": "xemu",
+    "linux": "xemu",
+    "macos": "xemu"
+  },
+  "emulator_bios_path": {
+    "windows": "bios",
+    "linux": "bios",
+    "macos": "bios"
+  },
+  "preserve_on_reinstall": [
+    "xemu.toml",
+    "bios",
+    "eeprom.bin",
+    "xbox_hdd.qcow2"
+  ],
+  "firmware_file_config": {
+    "config_file_relative_path": "xemu.toml",
+    "entries": [
+      {
+        "config_section": "sys.files",
+        "config_key": "bootrom_path",
+        "file_pattern": "*.bin",
+        "size_bytes": [
+          512
+        ]
+      },
+      {
+        "config_section": "sys.files",
+        "config_key": "flashrom_path",
+        "file_pattern": "*.bin",
+        "size_bytes": [
+          262144,
+          1048576
+        ]
+      },
+      {
+        "config_section": "sys.files",
+        "config_key": "hdd_path",
+        "value": "{emulator_dir}/xbox_hdd.qcow2"
+      },
+      {
+        "config_section": "sys.files",
+        "config_key": "eeprom_path",
+        "value": "{emulator_dir}/eeprom.bin"
+      }
+    ]
+  },
+  "launch_args_with_game": "-config_path \"{emulator_dir}/xemu.toml\" -full-screen -dvd_path \"{rom_path}\"",
+  "launch_args_without_game": "-config_path \"{emulator_dir}/xemu.toml\"",
+  "install_recipe": {
+    "windows": {
+      "type": "github_release",
+      "repo": "xemu-project/xemu",
+      "asset_regex": "^xemu-\\d+\\.\\d+\\.\\d+-windows-x86_64\\.zip$",
+      "extract": true,
+      "extra_downloads": [
+        {
+          "url": "https://github.com/xemu-project/xemu-dashboard/releases/latest/download/xbox_hdd.qcow2",
+          "destination": "",
+          "extract": false,
+          "keep_existing": true
+        }
+      ]
+    },
+    "linux": {
+      "type": "github_release",
+      "repo": "xemu-project/xemu",
+      "asset_regex": "^xemu-\\d+\\.\\d+\\.\\d+-x86_64\\.AppImage$",
+      "extract": false,
+      "extra_downloads": [
+        {
+          "url": "https://github.com/xemu-project/xemu-dashboard/releases/latest/download/xbox_hdd.qcow2",
+          "destination": "",
+          "extract": false,
+          "keep_existing": true
+        }
+      ]
+    },
+    "macos": {
+      "type": "github_release",
+      "repo": "xemu-project/xemu",
+      "asset_regex": "^xemu-\\d+\\.\\d+\\.\\d+-macos-universal\\.zip$",
+      "extract": true,
+      "extra_downloads": [
+        {
+          "url": "https://github.com/xemu-project/xemu-dashboard/releases/latest/download/xbox_hdd.qcow2",
+          "destination": "",
+          "extract": false,
+          "keep_existing": true
+        }
+      ]
+    }
+  },
+  "settings_fields": [
+    {
+      "id": "internal_resolution",
+      "category": "Display",
+      "label": "Internal Resolution",
+      "type": "dropdown",
+      "default_value_string": "1",
+      "apply_on_launch": true,
+      "config_file_relative_path": "xemu.toml",
+      "config_section": "display.quality",
+      "config_key": "surface_scale",
+      "options": {
+        "Native (480p)": "1",
+        "960p (2x)": "2",
+        "1440p (3x)": "3",
+        "4x": "4",
+        "6x": "6"
+      }
+    },
+    {
+      "id": "renderer",
+      "category": "Display",
+      "label": "Graphics Renderer",
+      "type": "dropdown",
+      "default_value_string": "\"OPENGL\"",
+      "apply_on_launch": true,
+      "config_file_relative_path": "xemu.toml",
+      "config_section": "display",
+      "config_key": "renderer",
+      "options": {
+        "OpenGL": "\"OPENGL\"",
+        "Vulkan": "\"VULKAN\""
+      }
+    },
+    {
+      "id": "aspect_ratio",
+      "category": "Display",
+      "label": "Aspect Ratio",
+      "type": "dropdown",
+      "default_value_string": "\"auto\"",
+      "apply_on_launch": true,
+      "config_file_relative_path": "xemu.toml",
+      "config_section": "display.ui",
+      "config_key": "aspect_ratio",
+      "options": {
+        "Automatic": "\"auto\"",
+        "Standard (4:3)": "\"4x3\"",
+        "Widescreen (16:9)": "\"16x9\""
+      }
+    },
+    {
+      "id": "vsync",
+      "category": "Display",
+      "label": "VSync",
+      "type": "dropdown",
+      "default_value_string": "true",
+      "apply_on_launch": true,
+      "config_file_relative_path": "xemu.toml",
+      "config_section": "display.window",
+      "config_key": "vsync",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    },
+    {
+      "id": "skip_startup_animation",
+      "category": "System",
+      "label": "Skip the Xbox Startup Animation",
+      "type": "dropdown",
+      "default_value_string": "false",
+      "apply_on_launch": true,
+      "config_file_relative_path": "xemu.toml",
+      "config_section": "general",
+      "config_key": "skip_boot_anim",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    }
+  ]
+}

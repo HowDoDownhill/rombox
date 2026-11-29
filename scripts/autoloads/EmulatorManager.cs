@@ -618,6 +618,9 @@ public class EmulatorMeta
     [JsonPropertyName("firmware_install")]
     public FirmwareInstallSpec FirmwareInstall { get; set; }
 
+    [JsonPropertyName("firmware_file_config")]
+    public FirmwareFileConfigSpec FirmwareFileConfig { get; set; }
+
     [JsonPropertyName("system_flags")]
     public Dictionary<string, JsonElement> SystemFlags { get; set; }
 
@@ -870,6 +873,36 @@ public class FirmwareInstallSpec
     public string FilePattern { get; set; }
 }
 
+// For an emulator whose config names its firmware files by full path. Before each launch every
+// entry writes one path: `value` with {emulator_dir} filled in, or the first file in the
+// emulator's BIOS folder that matches `file_pattern` and, when given, one of `size_bytes`.
+public class FirmwareFileConfigSpec
+{
+    [JsonPropertyName("config_file_relative_path")]
+    public string ConfigFileRelativePath { get; set; }
+
+    [JsonPropertyName("entries")]
+    public List<FirmwareFileConfigEntry> Entries { get; set; }
+}
+
+public class FirmwareFileConfigEntry
+{
+    [JsonPropertyName("config_section")]
+    public string ConfigSection { get; set; }
+
+    [JsonPropertyName("config_key")]
+    public string ConfigKey { get; set; }
+
+    [JsonPropertyName("value")]
+    public string Value { get; set; }
+
+    [JsonPropertyName("file_pattern")]
+    public string FilePattern { get; set; }
+
+    [JsonPropertyName("size_bytes")]
+    public List<long> SizeBytes { get; set; }
+}
+
 public class InstallRecipe
 {
     [JsonPropertyName("type")]
@@ -964,6 +997,10 @@ public class ExtraDownload
 
     [JsonPropertyName("extract_folder_regex")]
     public string ExtractFolderRegex { get; set; }
+
+    // The file is fetched once. A copy already in place is left alone, such as a disk image that holds saves.
+    [JsonPropertyName("keep_existing")]
+    public bool KeepExisting { get; set; }
 }
 
 public class ReleaseOption
@@ -1127,6 +1164,7 @@ public partial class EmulatorManager : Node
     private Process activeEmulatorProcess = null;
     private Game activeGame = null;
     private bool activeSessionIsRecomp;
+    private bool activeSessionIsPcGame;
     private DateTime activeSessionStart;
 
     private AppInstance appInstance;
@@ -1182,7 +1220,7 @@ public partial class EmulatorManager : Node
         DateTime sessionEnd = DateTime.UtcNow;
         GD.Print(activeGame != null
             ? $"[Emulator] session ended for {activeGame.Name} after {(sessionEnd - activeSessionStart).TotalSeconds:0}s."
-            : activeSessionIsRecomp ? "[Recomps] the recomp closed." : "[Emulator] session ended (launched without a game).");
+            : activeSessionIsRecomp ? "[Recomps] the recomp closed." : activeSessionIsPcGame ? "[PC] the game closed." : "[Emulator] session ended (launched without a game).");
 
         bool joinedSomeoneElsesSession = appInstance.netplayManager?.Role == NetplayRole.Join;
 
@@ -1201,6 +1239,7 @@ public partial class EmulatorManager : Node
         activeEmulatorProcess = null;
         activeGame = null;
         activeSessionIsRecomp = false;
+        activeSessionIsPcGame = false;
         SetFrontendBackgrounded(false);
         appInstance.inputLayer?.EndSession();
         appInstance.netplayManager?.EndSession();
@@ -1253,7 +1292,7 @@ public partial class EmulatorManager : Node
             return true;
         }
 
-        if (OperatingSystem.IsWindows() || activeSessionIsRecomp)
+        if (OperatingSystem.IsWindows() || activeSessionIsRecomp || activeSessionIsPcGame)
         {
             return false;
         }
@@ -1728,8 +1767,65 @@ public partial class EmulatorManager : Node
         }
     }
 
+    private void ApplyFirmwareFileConfig(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string operatingSystem)
+    {
+        FirmwareFileConfigSpec spec = emulatorMetadata.FirmwareFileConfig;
+
+        if (spec?.Entries == null || string.IsNullOrEmpty(spec.ConfigFileRelativePath))
+        {
+            return;
+        }
+
+        try
+        {
+            string installDirectory = Path.GetFullPath(emulatorInstallDirectory);
+            string configFilePath = Path.Combine(installDirectory, spec.ConfigFileRelativePath);
+            string biosDirectory = emulatorMetadata.EmulatorBiosPath != null && emulatorMetadata.EmulatorBiosPath.TryGetValue(operatingSystem, out string biosRelativePath)
+                ? Path.Combine(installDirectory, biosRelativePath)
+                : null;
+
+            foreach (FirmwareFileConfigEntry entry in spec.Entries)
+            {
+                string filePath = !string.IsNullOrEmpty(entry.Value)
+                    ? Path.GetFullPath(entry.Value.Replace("{emulator_dir}", installDirectory))
+                    : FindFirmwareFile(biosDirectory, entry);
+
+                if (filePath == null)
+                {
+                    GD.Print($"[Firmware] no file for {entry.ConfigSection}.{entry.ConfigKey} was found in {biosDirectory}.");
+                    continue;
+                }
+
+                // A TOML literal string takes a Windows path as it is.
+                string quotedPath = filePath.Contains("'") ? "\"" + filePath.Replace("\\", "\\\\") + "\"" : "'" + filePath + "'";
+                WriteSettingToConfigFile(configFilePath, entry.ConfigSection, entry.ConfigKey, quotedPath, quotedPath);
+            }
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Firmware] could not write firmware paths: {exception.Message}");
+        }
+    }
+
+    private static string FindFirmwareFile(string biosDirectory, FirmwareFileConfigEntry entry)
+    {
+        if (string.IsNullOrEmpty(biosDirectory) || !Directory.Exists(biosDirectory) || string.IsNullOrEmpty(entry.FilePattern))
+        {
+            return null;
+        }
+
+        return Directory.GetFiles(biosDirectory)
+            .Where(file => EmulatorMeta.MatchesFilePattern(Path.GetFileName(file), entry.FilePattern))
+            .Where(file => entry.SizeBytes == null || entry.SizeBytes.Count == 0 || entry.SizeBytes.Contains(new FileInfo(file).Length))
+            .OrderBy(file => file, StringComparer.OrdinalIgnoreCase)
+            .FirstOrDefault();
+    }
+
     private void ApplyLaunchTimeSettings(string emulatorName, EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string operatingSystem)
     {
+        ApplyFirmwareFileConfig(emulatorMetadata, emulatorInstallDirectory, operatingSystem);
+
         if (emulatorMetadata.SettingsFields == null)
         {
             return;
@@ -2628,6 +2724,11 @@ public partial class EmulatorManager : Node
                 LaunchRecomp(game);
             }
 
+            else if (PcGames.IsPcGame(game))
+            {
+                LaunchPcGame(game);
+            }
+
             else
             {
                 await LaunchEmulatorWithGameInternal(game);
@@ -2637,6 +2738,43 @@ public partial class EmulatorManager : Node
         finally
         {
             SetEmulatorLaunching(false);
+        }
+    }
+
+    // A PC game is its own program. On Linux it runs through Proton, and that process stays open
+    // until the game closes.
+    private void LaunchPcGame(Game game)
+    {
+        try
+        {
+            ProcessStartInfo startInfo = PcGames.BuildStartInfo(appInstance.configManager, game);
+
+            if (startInfo == null)
+            {
+                GD.PrintErr($"[PC] cannot start {game.Name}: no program has been chosen for it, or Proton was not found.");
+                return;
+            }
+
+            GD.Print($"[PC] starting {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}");
+            Process gameProcess = Process.Start(startInfo);
+
+            if (gameProcess == null)
+            {
+                GD.PrintErr($"[PC] {game.Name} did not start. Process.Start returned null.");
+                return;
+            }
+
+            activeEmulatorProcess = gameProcess;
+            activeGame = null;
+            activeSessionIsPcGame = true;
+            activeSessionStart = DateTime.UtcNow;
+            BeginEmulatorLivenessGrace();
+            SetFrontendBackgrounded(true);
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[PC] an exception occurred while starting {game.Name}: {exception.Message}");
         }
     }
 
@@ -3066,6 +3204,22 @@ public partial class EmulatorManager : Node
             return;
         }
 
+        if (activeSessionIsPcGame && !OperatingSystem.IsWindows())
+        {
+            // The process is Proton. Ending its tree ends the game it runs.
+            try
+            {
+                closingProcess.Kill(true);
+            }
+
+            catch (Exception killFailure)
+            {
+                GD.PrintErr($"Could not close the game: {killFailure.Message}");
+            }
+
+            return;
+        }
+
         RequestEmulatorShutdown(closingProcess);
         ForceCloseEmulatorAfterGrace(closingProcess);
     }
@@ -3255,6 +3409,8 @@ public partial class EmulatorManager : Node
             {"ps2", new List<string>{"pcsx2"}},
             {"ps3", new List<string>{"rpcs3"}},
             {"ps4", new List<string>{"shadPS4"}},
+            {"xbox", new List<string>{"xbased", "xemu"}},
+            {"xbox360", new List<string>{"xenia"}},
             {"psp", new List<string>{"ppsspp", "retroarch"}},
             {"sega32", new List<string>{"retroarch", "ares"}},
             {"segacd", new List<string>{"retroarch", "ares"}},

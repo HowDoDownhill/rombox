@@ -1,0 +1,117 @@
+{
+  "name": "xbased",
+  "executable_name": {
+    "windows": "xbased.exe"
+  },
+  "executable_regex": {
+    "linux": "xbased-.*-x86_64\\.AppImage$"
+  },
+  "emulator_dir_name": {
+    "windows": "xbased",
+    "linux": "xbased"
+  },
+  "launch_env": {
+    "linux": {
+      "XDG_DATA_HOME": "{emulator_dir}/data"
+    }
+  },
+  "preserve_on_reinstall": [
+    "xbased.ini",
+    "window.txt",
+    "games",
+    "hdd",
+    "states",
+    "shots",
+    "screenshots",
+    "covers",
+    "cache",
+    "data"
+  ],
+  "launch_args_with_game": "\"{rom_path}\" fullscreen=1 {settings}",
+  "launch_args_without_game": "",
+  "install_recipe": {
+    "windows": {
+      "type": "github_release",
+      "repo": "crazyriddler/xbased",
+      "asset_regex": "^xbased-[\\d.]+-windows-x64\\.zip$",
+      "extract": true
+    },
+    "linux": {
+      "type": "github_release",
+      "repo": "crazyriddler/xbased",
+      "asset_regex": "^xbased-[\\d.]+-x86_64\\.AppImage$",
+      "extract": false
+    }
+  },
+  "settings_fields": [
+    {
+      "id": "internal_resolution",
+      "category": "Display",
+      "label": "Internal Resolution",
+      "type": "dropdown",
+      "default_value_string": "2",
+      "launch_arg_format": "scale={value}",
+      "options": {
+        "Native (480p)": "1",
+        "960p (2x)": "2",
+        "1440p (3x)": "3",
+        "4x": "4",
+        "6x": "6",
+        "8x": "8"
+      }
+    },
+    {
+      "id": "aspect_ratio",
+      "category": "Display",
+      "label": "Aspect Ratio",
+      "type": "dropdown",
+      "default_value_string": "auto",
+      "launch_arg_format": "aspect={value}",
+      "options": {
+        "Automatic": "auto",
+        "Standard (4:3)": "4:3",
+        "Widescreen (16:9)": "16:9",
+        "Stretch": "stretch"
+      }
+    },
+    {
+      "id": "upscaling",
+      "category": "Display",
+      "label": "Upscaling",
+      "type": "dropdown",
+      "default_value_string": "bilinear",
+      "launch_arg_format": "upscale={value}",
+      "options": {
+        "Bilinear": "bilinear",
+        "AMD FSR 1": "fsr"
+      }
+    },
+    {
+      "id": "fxaa",
+      "category": "Display",
+      "label": "Smooth Edges (FXAA)",
+      "type": "boolean",
+      "default_value_bool": false,
+      "launch_arg_true": "fxaa=1",
+      "launch_arg_false": "fxaa=0"
+    },
+    {
+      "id": "vsync",
+      "category": "Display",
+      "label": "VSync",
+      "type": "boolean",
+      "default_value_bool": true,
+      "launch_arg_true": "vsync=1",
+      "launch_arg_false": "vsync=0"
+    },
+    {
+      "id": "show_fps",
+      "category": "Display",
+      "label": "Show FPS Counter",
+      "type": "boolean",
+      "default_value_bool": false,
+      "launch_arg_true": "showfps=1",
+      "launch_arg_false": "showfps=0"
+    }
+  ]
+}

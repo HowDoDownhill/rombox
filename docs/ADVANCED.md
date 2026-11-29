@@ -86,6 +86,9 @@ default. It is created on first run:
 | N64 | gopher64 | RetroArch |
 | 3DS | Azahar | |
 | PS2 / PS3 / PS4 | PCSX2 / RPCS3 / shadPS4 | |
+| Xbox | xbased | xemu |
+| Xbox 360 | Xenia Canary | |
+| PC (Windows) | none: games run directly, or through Proton on Linux | |
 | PSP | PPSSPP | RetroArch |
 | Dreamcast | Flycast | RetroArch |
 
@@ -153,6 +156,7 @@ Each emulator is a folder under `install_scripts/` with a `meta.json`, and optio
 | `launch_args_without_game` | Arguments when opened from the start menu without a game |
 | `launch_env` | Environment variables per OS; `{emulator_dir}` is replaced |
 | `firmware_install` | For an emulator that unpacks firmware into its own folder. `args` is the command line, with `{bios_path}` as the system's firmware file. `installed_marker` is a file inside the install, per OS, that exists once firmware is in place. The command runs before a launch while that file is missing. `file_pattern`, such as `*.pup`, picks the firmware out of a BIOS folder that holds other files too. |
+| `firmware_file_config` | For an emulator whose config names firmware files by full path. `config_file_relative_path` is the config file, and each of `entries` writes one path to `config_section` and `config_key` before every launch: either `value`, with `{emulator_dir}` replaced, or the first file in the emulator's BIOS folder matching `file_pattern` and, when given, one of `size_bytes`. |
 | `system_flags` | Text substituted for `{system}` per system slug, so one emulator can pick a core or machine per system. A missing slug removes `{system}`. |
 
 ### Install recipes
@@ -161,7 +165,9 @@ Each emulator is a folder under `install_scripts/` with a `meta.json`, and optio
 `macos-arm64` or `macos-x86_64` serves only that processor and wins over the plain OS key, and
 `{arch}` in a URL or `asset_regex` becomes `arm64` or `x86_64`. An emulator with no recipe for the
 running OS and processor is not offered. Every type accepts `extract` and an optional
-`extract_folder_regex` naming a folder inside the archive to take.
+`extract_folder_regex` naming a folder inside the archive to take. `extra_downloads` lists more
+files to fetch into the install, each with `url`, `destination`, `extract`, and `keep_existing`
+for a file that must survive updates, such as a disk image holding saves.
 
 On macOS, `executable_name` is the path to the binary inside the bundle, such as
 `Dolphin.app/Contents/MacOS/Dolphin`, and `executable_regex` matches that whole path. Zips, disk
@@ -284,6 +290,74 @@ the installed game then plays from RPCS3's own list.
 the order Windows numbers them. With Steam Input, every controller reaches RPCS3 that way. For a
 PlayStation controller used without Steam, or on Linux and Mac, open RPCS3 from **Start > Launch
 Current Emulator** and set each player in **Pads**.
+
+## Xbox
+
+Xbox games start in [xbased](https://github.com/crazyriddler/xbased) by default. xemu is the
+other choice on the Xbox settings page.
+
+### xbased
+
+xbased needs no BIOS, boot ROM or hard disk image. It plays `.iso` and XISO images, `.chd`
+images, and an extracted game folder that holds `default.xbe`. Saves and save states stay in
+`emulators/xbased` and do not sync with RomM. In a game, Back + Start or the Guide button opens
+xbased's own menu.
+
+xbased is a new emulator with several releases a week. A game that fails in it may run in xemu.
+
+### xemu
+
+**Files you supply.** xemu needs two files from an Xbox: the MCPX boot ROM (`mcpx_1.0.bin`, exactly
+512 bytes) and a flash BIOS such as Complex 4627 (256 KB or 1 MB). With a RomM library, add both
+to the Xbox platform's firmware. With a local library, put them in `bios/xbox/`. RomBox copies
+them into xemu and writes their paths into `xemu.toml` before each launch. It tells the two apart
+by size, so the file names can be anything ending in `.bin`.
+
+**Hard disk.** RomBox downloads xemu's free, empty Xbox hard disk image with the emulator and
+keeps it when xemu is updated. Game saves live inside that image, so they do not sync with RomM.
+
+**Games.** xemu plays XISO images, usually named `.iso`. A full Redump disc image has to be
+converted to XISO first, with a tool such as `xdvdfs`. Game folders holding `default.xbe` do not
+start.
+
+**Controllers.** xemu gives the first controller it sees to player 1, the next to player 2, and
+so on.
+
+## Xbox 360 (Xenia Canary)
+
+**Games.** Xenia starts disc images (`.iso`), `.zar` archives, an extracted game's `default.xex`,
+and Xbox Live Arcade or Games on Demand packages. A package is a file with no extension; keep its
+`.data` folder beside it.
+
+**First start.** Xenia asks you to create a profile the first time it opens. Make one, and saves
+work from then on. Saves stay in `emulators/xenia/content` and do not sync with RomM.
+
+**Xbox Live Arcade games** run as full versions. Turn that off on the Xbox 360 settings page.
+
+**Linux.** RomBox installs Xenia's own Linux build, which is newer and less proven than the
+Windows one.
+
+## PC games
+
+A PC game needs no emulator. Keep each game as one archive of its folder, a `.zip` or `.7z`, under
+the Windows platform in RomM or in a `windows` or `pc` folder of a local library.
+
+- **Install** downloads the archive and unpacks it into `roms/win/<archive name>/`. The downloaded
+  archive is removed afterwards. With a local library your own archive stays where it is.
+- **Play** starts a program from that folder. When one program clearly matches the game, RomBox
+  uses it. Otherwise it lists the programs once and remembers your choice.
+  **Start > Choose the Program That Starts This Game** changes it.
+- **Delete** removes the unpacked folder. Saves a game keeps inside its own folder go with it.
+  Most games keep saves in Documents or AppData, which RomBox leaves alone.
+- A game that installs through a setup program needs installing on a PC first; archive the
+  installed folder.
+- `.rar` archives unpack on Linux only.
+
+**Linux and Steam Deck.** PC games run through a Proton that Steam has installed: Proton
+Experimental when present, otherwise the newest one found, including GE-Proton in
+`compatibilitytools.d`. Install Proton from Steam's library under Tools. Each game gets its own
+Windows environment in `roms/win/<archive name>.proton/`. RomBox starts Proton inside the Steam
+Linux Runtime that Proton asks for when Steam has it installed.
 
 ## Recomps
 

@@ -234,6 +234,12 @@ public partial class MainScene : Control
                 UpdateRecompMenuOptions();
             }
 
+            if (startMenuPanel.choosePcProgramButton != null)
+            {
+                startMenuPanel.choosePcProgramButton.Pressed += OnChoosePcProgramPressed;
+                startMenuPanel.AboutToOpen += UpdatePcProgramMenuOption;
+            }
+
             if (startMenuPanel.moveRecompLauncherButton != null)
             {
                 startMenuPanel.moveRecompLauncherButton.Pressed += OnMoveRecompLauncherPressed;
@@ -544,6 +550,17 @@ public partial class MainScene : Control
                 Input.ParseInputEvent(new InputEventKey { Keycode = Key.K, Unicode = 'k', Pressed = true });
                 Input.ParseInputEvent(new InputEventAction { Action = "ui_up", Pressed = true });
                 break;
+            case "action":
+                // Presses the Play, Download or Install button for the selected game, then waits
+                // --ui-capture-wait=<seconds> so an install or a launch shows in the picture.
+                OnPlayDownloadButtonPressed();
+
+                if (double.TryParse(CaptureArgument("--ui-capture-wait="), out double actionWaitSeconds))
+                {
+                    await ToSignal(GetTree().CreateTimer(actionWaitSeconds), SceneTreeTimer.SignalName.Timeout);
+                }
+
+                break;
             case "jump": OpenSystemJumpPopup(); break;
             case "carousel": CaptureGameListView(0, 3); break;
             case "glyphs": SimulateControllerInput(); break;
@@ -791,6 +808,13 @@ public partial class MainScene : Control
             GameListHandler.gameSystems = new List<GameSystem>();
             foreach(var sys in appInstance.dataBus.systems)
             {
+                // PC games run without an emulator, on Windows directly and on Linux through Proton.
+                if (sys.Slug == PcGames.SystemSlug && (OperatingSystem.IsWindows() || OperatingSystem.IsLinux()))
+                {
+                    GameListHandler.gameSystems.Add(sys);
+                    continue;
+                }
+
                 string mappedEmulator = appInstance.emulatorManager.GetMappedEmulator(sys.Slug);
                 if (!string.IsNullOrEmpty(mappedEmulator) && appInstance.emulatorManager.LoadEmulatorMetadataFromDisk(mappedEmulator) != null)
                 {
@@ -1054,6 +1078,19 @@ public partial class MainScene : Control
                 DownloadHandler.DownloadGame(GameListHandler.currentlySelectedGame);
                 return;
 
+            case GameActionKind.InstallPcGame:
+                if (appInstance.Library.Has(LibraryFeatures.Downloads))
+                {
+                    DownloadHandler.DownloadGame(GameListHandler.currentlySelectedGame);
+                }
+
+                else
+                {
+                    DownloadHandler.InstallLocalPcGame(GameListHandler.currentlySelectedGame);
+                }
+
+                return;
+
             case GameActionKind.LaunchGame:
                 LaunchSelectedGame();
                 return;
@@ -1207,6 +1244,12 @@ public partial class MainScene : Control
             return;
         }
 
+        if (PcGames.IsPcGame(game))
+        {
+            await DeletePcGame(game);
+            return;
+        }
+
         bool sure = await overlays.ConfirmHoldAsync($"Delete {game.Name}?",
             "This removes the downloaded game from this device. Your saves stay, and you can download the game again.",
             "Hold to delete", "Keep It");
@@ -1214,6 +1257,27 @@ public partial class MainScene : Control
         if (!sure) return;
 
         GameListHandler.DeleteLocalGame(game);
+        GameListHandler.ApplyFiltersAndRefresh();
+        GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame);
+    }
+
+    private async System.Threading.Tasks.Task DeletePcGame(Game game)
+    {
+        bool sure = await overlays.ConfirmHoldAsync($"Uninstall {game.Name}?",
+            "This removes the installed game from this device. Saves the game keeps inside its own folder go with it. You can install the game again.",
+            "Hold to uninstall", "Keep It");
+
+        if (!sure) return;
+
+        if (!PcGames.Uninstall(appInstance.configManager, game, out string failure))
+        {
+            progressPanel?.ShowStatus($"{game.Name} was not uninstalled. {failure}");
+            await ToSignal(GetTree().CreateTimer(4.0f), "timeout");
+            progressPanel?.Close();
+            gameList?.GrabFocus();
+            return;
+        }
+
         GameListHandler.ApplyFiltersAndRefresh();
         GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame);
     }
@@ -1269,9 +1333,109 @@ public partial class MainScene : Control
     private Game gameWaitingForExitHint;
     private string emulatorWaitingForExitHint;
 
+    private ReleasePickerPopup pcProgramPickerPopup;
+    private Game gameWaitingForProgramChoice;
+    private List<string> pcProgramChoices = new List<string>();
+    private bool launchAfterProgramChoice;
+
+    // A PC game folder can hold several programs. One that stands out is used without asking;
+    // otherwise the player picks once and the choice is remembered.
+    private bool EnsurePcProgramChosen(Game game)
+    {
+        if (PcGames.ChosenProgram(appInstance.configManager, game) != null)
+        {
+            return true;
+        }
+
+        string clearChoice = PcGames.PickProgramWithoutAsking(appInstance.configManager, game);
+
+        if (clearChoice != null)
+        {
+            PcGames.RememberProgram(appInstance.configManager, game, clearChoice);
+            return true;
+        }
+
+        OpenPcProgramPicker(game, true);
+        return false;
+    }
+
+    private void OpenPcProgramPicker(Game game, bool launchAfterwards)
+    {
+        pcProgramChoices = PcGames.FindPrograms(appInstance.configManager, game);
+
+        if (pcProgramChoices.Count == 0)
+        {
+            return;
+        }
+
+        if (pcProgramPickerPopup == null)
+        {
+            pcProgramPickerPopup = new ReleasePickerPopup();
+            AddChild(pcProgramPickerPopup);
+            pcProgramPickerPopup.ReleaseChosen += OnPcProgramChosen;
+            pcProgramPickerPopup.Closed += OnReleasePickerClosed;
+        }
+
+        gameWaitingForProgramChoice = game;
+        launchAfterProgramChoice = launchAfterwards;
+        pcProgramPickerPopup.Open();
+        pcProgramPickerPopup.PopulateChoices($"Which program starts {game.Name}?", "RomBox remembers your choice. Change it later from the menu.", pcProgramChoices);
+    }
+
+    private void OnPcProgramChosen(int index)
+    {
+        Game game = gameWaitingForProgramChoice;
+
+        if (game == null || index < 0 || index >= pcProgramChoices.Count)
+        {
+            return;
+        }
+
+        PcGames.RememberProgram(appInstance.configManager, game, pcProgramChoices[index]);
+        gameWaitingForProgramChoice = null;
+        pcProgramPickerPopup.Close();
+
+        if (launchAfterProgramChoice)
+        {
+            appInstance.emulatorManager.LaunchEmulatorWithGame(game);
+        }
+    }
+
+    private void OnChoosePcProgramPressed()
+    {
+        Game selectedGame = GameListHandler?.currentlySelectedGame;
+
+        if (selectedGame == null || !PcGames.IsPcGame(selectedGame) || !PcGames.IsInstalled(appInstance.configManager, selectedGame))
+        {
+            return;
+        }
+
+        startMenuPanel?.Close();
+        OpenPcProgramPicker(selectedGame, false);
+    }
+
+    private void UpdatePcProgramMenuOption()
+    {
+        Game selectedGame = GameListHandler?.currentlySelectedGame;
+        startMenuPanel.choosePcProgramButton.Visible = selectedGame != null
+            && PcGames.IsPcGame(selectedGame)
+            && PcGames.IsInstalled(appInstance.configManager, selectedGame)
+            && PcGames.FindPrograms(appInstance.configManager, selectedGame).Count > 1;
+    }
+
     private void LaunchSelectedGame()
     {
         Game selectedGame = GameListHandler.currentlySelectedGame;
+
+        if (PcGames.IsPcGame(selectedGame))
+        {
+            if (EnsurePcProgramChosen(selectedGame))
+            {
+                appInstance.emulatorManager.LaunchEmulatorWithGame(selectedGame);
+            }
+
+            return;
+        }
 
         if (appInstance.emulatorManager.LaunchNeedsFolderAccess(selectedGame) && !AndroidStorage.HasAccessTo(appInstance.configManager.RomsPath))
         {

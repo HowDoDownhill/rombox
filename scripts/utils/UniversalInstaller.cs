@@ -376,6 +376,12 @@ public static class UniversalInstaller
             Directory.CreateDirectory(destinationDirectory);
 
             string downloadedFileName = resolvedDownloadUrl.Split('/').LastOrDefault();
+
+            if (extraDownload.KeepExisting && !extraDownload.Extract && File.Exists(Path.Combine(destinationDirectory, downloadedFileName)))
+            {
+                GD.Print($"Kept the {downloadedFileName} already installed for {emulatorName}.");
+                continue;
+            }
             string temporaryFilePath = Path.Combine(appInstance.configManager.DownloadsPath, $"{emulatorName}extra{extraDownloadIndex}.archive");
 
             ReportStage(appInstance, installTransfer, null);

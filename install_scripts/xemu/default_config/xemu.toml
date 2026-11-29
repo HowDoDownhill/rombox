@@ -1,0 +1,8 @@
+[general]
+show_welcome = false
+
+[general.updates]
+check = false
+
+[display.window]
+fullscreen_on_startup = true

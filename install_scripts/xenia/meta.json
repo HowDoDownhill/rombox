@@ -1,0 +1,114 @@
+{
+  "name": "Xenia Canary",
+  "executable_name": {
+    "windows": "xenia_canary.exe",
+    "linux": "xenia_canary_linux.AppImage"
+  },
+  "emulator_dir_name": {
+    "windows": "xenia",
+    "linux": "xenia"
+  },
+  "preserve_on_reinstall": [
+    "xenia-canary.config.toml",
+    "content",
+    "config",
+    "xconfig.settings",
+    "cache",
+    "cache0",
+    "cache1",
+    "cache_host",
+    "portable.txt"
+  ],
+  "launch_args_with_game": "\"{rom_path}\" --fullscreen=true --storage_root=\"{emulator_dir}\" {settings}",
+  "launch_args_without_game": "--storage_root=\"{emulator_dir}\"",
+  "install_recipe": {
+    "windows": {
+      "type": "github_release",
+      "repo": "xenia-canary/xenia-canary",
+      "asset_regex": "^xenia_canary_windows\\.7z$",
+      "extract": true,
+      "latest_release_only": true
+    },
+    "linux": {
+      "type": "github_release",
+      "repo": "xenia-canary/xenia-canary",
+      "asset_regex": "^xenia_canary_linux\\.AppImage$",
+      "extract": false,
+      "latest_release_only": true
+    }
+  },
+  "settings_fields": [
+    {
+      "id": "discord",
+      "label": "Discord Presence",
+      "type": "hidden",
+      "default_value_string": "false",
+      "apply_on_launch": true,
+      "config_file_relative_path": "xenia-canary.config.toml",
+      "config_section": "General",
+      "config_key": "discord"
+    },
+    {
+      "id": "renderer",
+      "category": "Display",
+      "label": "Graphics Renderer",
+      "type": "dropdown",
+      "default_value_string": "\"any\"",
+      "apply_on_launch": true,
+      "operating_systems": [
+        "windows"
+      ],
+      "config_file_relative_path": "xenia-canary.config.toml",
+      "config_section": "GPU",
+      "config_key": "gpu",
+      "options": {
+        "Automatic": "\"any\"",
+        "Direct3D 12": "\"d3d12\"",
+        "Vulkan": "\"vulkan\""
+      }
+    },
+    {
+      "id": "internal_resolution",
+      "category": "Display",
+      "label": "Internal Resolution",
+      "type": "dropdown",
+      "default_value_string": "1",
+      "launch_arg_format": "--draw_resolution_scale_x={value} --draw_resolution_scale_y={value}",
+      "options": {
+        "Native (720p)": "1",
+        "1440p (2x)": "2",
+        "4K (3x)": "3"
+      }
+    },
+    {
+      "id": "vsync",
+      "category": "Display",
+      "label": "VSync",
+      "type": "dropdown",
+      "default_value_string": "true",
+      "apply_on_launch": true,
+      "config_file_relative_path": "xenia-canary.config.toml",
+      "config_section": "GPU",
+      "config_key": "vsync",
+      "options": {
+        "Off": "false",
+        "On": "true"
+      }
+    },
+    {
+      "id": "full_arcade_games",
+      "category": "System",
+      "label": "Run Xbox Live Arcade Games as Full Versions",
+      "type": "dropdown",
+      "default_value_string": "1",
+      "apply_on_launch": true,
+      "config_file_relative_path": "xenia-canary.config.toml",
+      "config_section": "Content",
+      "config_key": "license_mask",
+      "options": {
+        "Off (Trial)": "0",
+        "On": "1"
+      }
+    }
+  ]
+}

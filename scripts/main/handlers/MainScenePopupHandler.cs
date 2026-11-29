@@ -91,6 +91,20 @@ public class MainScenePopupHandler
         bool isRunning = appInstance.emulatorManager.IsEmulatorRunning;
         bool isBusy = isInstalling || isLaunching || isRunning;
 
+        // PC games run without an emulator, so the menu's Emulator group has nothing to offer there.
+        bool showsEmulatorGroup = FindCurrentSystemWithSettings()?.Slug != PcGames.SystemSlug;
+
+        foreach (Control emulatorEntry in new Control[]
+        {
+            launchBtn?.GetParent()?.GetNodeOrNull<Control>("EmulatorHeading"), launchBtn, updateBtn, uninstallBtn, mainScene.startMenuPanel?.selectBiosButton
+        })
+        {
+            if (emulatorEntry != null)
+            {
+                emulatorEntry.Visible = showsEmulatorGroup;
+            }
+        }
+
         if (launchBtn != null)
         {
             string emulatorDisplayName = string.IsNullOrEmpty(mappedEmulator) ? null : appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator);

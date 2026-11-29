@@ -44,6 +44,8 @@ public sealed class LibretroThumbnails : IArtworkScraper
         { "ps2", "Sony - PlayStation 2" },
         { "ps3", "Sony - PlayStation 3" },
         { "psp", "Sony - PlayStation Portable" },
+        { "xbox", "Microsoft - Xbox" },
+        { "xbox360", "Microsoft - Xbox 360" },
         { "genesis", "Sega - Mega Drive - Genesis" },
         { "sms", "Sega - Master System - Mark III" },
         { "game-gear", "Sega - Game Gear" },

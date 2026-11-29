@@ -184,12 +184,106 @@ public class MainSceneDownloadHandler
         return process.ExitCode;
     }
 
+    private string SevenZipPath => OS.HasFeature("windows")
+        ? System.IO.Path.Combine(appInstance.configManager.ToolsPath, "7zip", "windows", "7za.exe")
+        : System.IO.Path.Combine(appInstance.configManager.ToolsPath, "7zip", "linux", "7zz");
+
+    private readonly System.Collections.Generic.HashSet<int> installingPcGameIds = new System.Collections.Generic.HashSet<int>();
+
+    public bool IsInstallingPcGame(Game game)
+    {
+        return game != null && installingPcGameIds.Contains(game.Id);
+    }
+
+    // A PC game's download is the archive of its folder. It is unpacked into the game's own
+    // folder and the archive is removed, so the game takes its space once.
+    private void InstallDownloadedPcGame(string tempZipPath, Game game)
+    {
+        string archivePath = RomLocation.For(appInstance.configManager, game);
+        string installFolder = PcGames.InstallFolder(appInstance.configManager, game);
+        string sevenZipPath = ProjectSettings.GlobalizePath(SevenZipPath);
+
+        appInstance.downloadManager.ReportDownloadStage(tempZipPath.GetFile(), "Installing...");
+        installingPcGameIds.Add(game.Id);
+
+        System.Threading.Tasks.Task.Run(() =>
+        {
+            bool installed = PcGames.Install(sevenZipPath, archivePath, installFolder, out string failure);
+
+            if (!installed)
+            {
+                GD.PrintErr($"[PC] {game.Name} was not installed: {failure}");
+            }
+
+            try
+            {
+                System.IO.File.Delete(archivePath);
+            }
+
+            catch (System.Exception deleteFailure)
+            {
+                GD.PrintErr($"[PC] could not remove {archivePath}: {deleteFailure.Message}");
+            }
+
+            Callable.From(() =>
+            {
+                installingPcGameIds.Remove(game.Id);
+                appInstance.downloadManager.CloseDeferredDownload(tempZipPath.GetFile(), installed);
+                mainScene.GameListHandler.UpdateDetailsPanelButtons(mainScene.GameListHandler.currentlySelectedGame ?? game);
+                mainScene.GameListHandler.RefreshGameList();
+            }).CallDeferred();
+        });
+    }
+
+    // A local library keeps the archive where the user put it. Installing unpacks a copy into RomBox's folder.
+    public void InstallLocalPcGame(Game game)
+    {
+        string archivePath = RomLocation.For(appInstance.configManager, game);
+        string installFolder = PcGames.InstallFolder(appInstance.configManager, game);
+
+        if (archivePath == null || installFolder == null || installingPcGameIds.Contains(game.Id))
+        {
+            return;
+        }
+
+        string sevenZipPath = ProjectSettings.GlobalizePath(SevenZipPath);
+        var transfer = appInstance.downloadManager.BeginExternalTransfer(game.Name);
+        appInstance.downloadManager.ReportExternalTransferStage(transfer, "Installing...");
+        installingPcGameIds.Add(game.Id);
+        mainScene.GameListHandler.UpdateDetailsPanelButtons(game);
+
+        System.Threading.Tasks.Task.Run(() =>
+        {
+            bool installed = PcGames.Install(sevenZipPath, archivePath, installFolder, out string failure);
+
+            if (!installed)
+            {
+                GD.PrintErr($"[PC] {game.Name} was not installed: {failure}");
+            }
+
+            appInstance.downloadManager.CompleteExternalTransfer(transfer, installed);
+
+            Callable.From(() =>
+            {
+                installingPcGameIds.Remove(game.Id);
+                mainScene.GameListHandler.UpdateDetailsPanelButtons(mainScene.GameListHandler.currentlySelectedGame ?? game);
+                mainScene.GameListHandler.RefreshGameList();
+            }).CallDeferred();
+        });
+    }
+
     private void HandleExtractionFinished(string tempZipPath, Game game, bool extractionSucceeded)
     {
         if (Godot.FileAccess.FileExists(tempZipPath))
         {
             DirAccess.RemoveAbsolute(tempZipPath);
             GD.Print($"Deleted temporary file: {tempZipPath}");
+        }
+
+        if (extractionSucceeded && PcGames.IsPcGame(game))
+        {
+            InstallDownloadedPcGame(tempZipPath, game);
+            return;
         }
 
         appInstance.downloadManager.CloseDeferredDownload(tempZipPath.GetFile(), extractionSucceeded);

@@ -163,11 +163,12 @@
       "category": "Display",
       "label": "Sharper Textures at an Angle (Anisotropic)",
       "type": "dropdown",
-      "default_value_string": "0",
+      "default_value_string": "-1",
       "config_file_relative_path": "User/Config/GFX.ini",
       "config_section": "Enhancements",
       "config_key": "MaxAnisotropy",
       "options": {
+        "Let the Game Decide": "-1",
         "Off": "0",
         "2x": "1",
         "4x": "2",

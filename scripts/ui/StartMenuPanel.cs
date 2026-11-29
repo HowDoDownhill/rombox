@@ -22,6 +22,7 @@ public partial class StartMenuPanel : UiPanel
     [Export] public Button assignControllersButton;
     [Export] public Button settingsButton;
     [Export] public Button systemSettingsButton;
+    [Export] public Button choosePcProgramButton;
     [Export] public Button randomGameButton;
     [Export] public Button refreshAllGamesButton;
     [Export] public Button refreshCurrentSystemButton;

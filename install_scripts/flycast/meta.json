@@ -153,7 +153,7 @@
       "label": "Texture Upscaling (xBRZ)",
       "type": "dropdown",
       "default_value_string": "1",
-      "launch_arg_format": "-config config:rend.TextureUpscale={value}",
+      "launch_arg_format": "-config config:rend.TextureUpscale2={value}",
       "options": {
         "Off": "1",
         "2x": "2",

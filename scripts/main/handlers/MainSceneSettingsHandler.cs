@@ -1036,6 +1036,12 @@ public class MainSceneSettingsHandler
 
         AddSystemDemandNote(vbox, system.Slug);
 
+        // PC games run without an emulator, so there is nothing to choose or set up here.
+        if (system.Slug == PcGames.SystemSlug)
+        {
+            return;
+        }
+
         HBoxContainer prefEmulatorBox = new HBoxContainer();
         Label prefLabel = new Label();
         prefLabel.Text = "Preferred Emulator";

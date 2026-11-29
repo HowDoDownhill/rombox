@@ -61,13 +61,22 @@ public static class SystemDemand
         { "wii", Level.Demanding },
         { "ps2", Level.Demanding },
         { "new-nintendo-3ds", Level.Demanding },
+        { "xbox", Level.Demanding },
 
         { "ps3", Level.VeryDemanding },
+        { "xbox360", Level.VeryDemanding },
         { "ps4", Level.VeryDemanding }
     };
 
     public static string DescribeSystem(string systemSlug)
     {
+        if (systemSlug == PcGames.SystemSlug)
+        {
+            return System.OperatingSystem.IsLinux()
+                ? "PC games run through the Proton that Steam installed, with no emulator. How well a game runs depends on the game."
+                : "PC games run directly on this computer, with no emulator. How well a game runs depends on the game.";
+        }
+
         if (string.IsNullOrEmpty(systemSlug) || !LevelBySystemSlug.TryGetValue(systemSlug, out Level level))
         {
             return null;
