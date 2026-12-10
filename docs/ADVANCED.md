@@ -87,7 +87,7 @@ default. It is created on first run:
 | 3DS | Azahar | |
 | PS2 / PS3 / PS4 | PCSX2 / RPCS3 / shadPS4 | |
 | Xbox | xbased | xemu |
-| Xbox 360 | Xenia Canary | |
+| Xbox 360 | Xenia Canary | Xenia Canary through Proton (Linux) |
 | PC (Windows) | none: games run directly, or through Proton on Linux | |
 | PSP | PPSSPP | RetroArch |
 | Dreamcast | Flycast | RetroArch |
@@ -329,13 +329,23 @@ so on.
 and Xbox Live Arcade or Games on Demand packages. A package is a file with no extension; keep its
 `.data` folder beside it.
 
-**First start.** Xenia asks you to create a profile the first time it opens. Make one, and saves
-work from then on. Saves stay in `emulators/xenia/content` and do not sync with RomM.
+**Profile.** Before a game starts, RomBox signs a profile in so Xenia does not ask for one. When
+Xenia has no profile yet, RomBox makes one, with your RomM user name as its gamertag (or `RomBox`
+when the name is not a valid gamertag). A profile you made in Xenia is used instead. Switching
+profiles inside Xenia sticks: RomBox keeps whichever profile Xenia last signed in.
+
+**Saves.** Xenia's `content` folder lives in the save store at `saves/xenia/content`. Saves sync
+with RomM per game, one `<title id>.folder.zip` for each game, taken from the signed-in profile's
+folder. A save downloaded from another device is given to this device's profile. Downloadable
+content and title updates sit in the same `content` folder and stay on this device.
 
 **Xbox Live Arcade games** run as full versions. Turn that off on the Xbox 360 settings page.
 
-**Linux.** RomBox installs Xenia's own Linux build, which is newer and less proven than the
-Windows one.
+**Linux.** RomBox installs Xenia's own Linux build by default. Xenia's developers call it
+experimental. The settings page has a second choice, **Xenia Canary (Windows Version)**, which runs
+the Windows release through Proton. It appears once Proton is installed from Steam's library under
+Tools, renders with Vulkan, and uses the same saves and profile as the Linux build. Its Windows
+settings live in `emulators/xenia_proton/proton_prefix`.
 
 ## PC games
 

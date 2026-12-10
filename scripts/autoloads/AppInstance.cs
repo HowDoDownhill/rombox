@@ -1,5 +1,6 @@
 using Godot;
 using System;
+using System.Threading.Tasks;
 
 public partial class AppInstance : Node
 {
@@ -70,6 +71,10 @@ public partial class AppInstance : Node
             return;
         }
 
+        // Closing the window, or Windows or Steam asking RomBox to close, waits for a running game
+        // to close and its saves to upload. QuitOnceTheGameHasClosed then quits.
+        GetTree().AutoAcceptQuit = false;
+
         LegacyNameMigration.RemoveLegacyFilesInBackground();
         UiSounds.SelectActions.Add("Select");
         UiSounds.BackActions.Add("Back");
@@ -77,6 +82,62 @@ public partial class AppInstance : Node
         AddChild(new UiSounds());
         StreamCommandLine.StartIfRequested(this);
         Callable.From(ApplyDiscreteGpuPreference).CallDeferred();
+    }
+
+    private const ulong GameCloseWaitMilliseconds = 8000;
+    private const ulong SaveUploadWaitMilliseconds = 15000;
+
+    private bool isQuitting;
+
+    public override void _Notification(int what)
+    {
+        if (what == NotificationWMCloseRequest)
+        {
+            QuitOnceTheGameHasClosed();
+        }
+    }
+
+    // A game killed along with RomBox loses what it had not saved, and its saves would wait until the
+    // next start to upload. Asking the emulator to close first lets it save on its way out.
+    private async void QuitOnceTheGameHasClosed()
+    {
+        if (isQuitting)
+        {
+            return;
+        }
+
+        isQuitting = true;
+
+        try
+        {
+            if (emulatorManager != null && emulatorManager.HasActiveSession)
+            {
+                GD.Print("[Quit] asked to close during a game. Closing the game first so it can save.");
+                emulatorManager.CloseEmulator();
+                await WaitWhile(() => emulatorManager.HasActiveSession, GameCloseWaitMilliseconds);
+            }
+
+            if (saveSyncManager != null && saveSyncManager.IsUploading)
+            {
+                GD.Print("[Quit] waiting for saves to finish uploading.");
+                await WaitWhile(() => saveSyncManager.IsUploading, SaveUploadWaitMilliseconds);
+            }
+        }
+
+        finally
+        {
+            GetTree().Quit();
+        }
+    }
+
+    private async Task WaitWhile(Func<bool> condition, ulong timeoutMilliseconds)
+    {
+        ulong deadline = Time.GetTicksMsec() + timeoutMilliseconds;
+
+        while (condition() && Time.GetTicksMsec() < deadline)
+        {
+            await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
+        }
     }
 
     private void ApplyDiscreteGpuPreference()

@@ -163,6 +163,24 @@ This is the section with the worst platform divergence. Do not skip it on either
       one (`Skipping untagged save ...` in the log); a game with only untagged saves still gets them.
 - [ ] With the RomM server unreachable at launch, exiting a RetroArch game uploads only that game's
       changed save. Other games' saves in the same folder stay out of the upload.
+- [ ] Close RomBox's window during a game: the game closes, `[Quit] asked to close during a game`
+      shows in the log, the changed save uploads, then RomBox closes.
+- [ ] End RomBox from Task Manager during a game after saving in-game. On the next start the log
+      shows `RomBox closed during <game> last time` and the save uploads to RomM.
+- [ ] Started through Steam with a game running, start another game from Steam. Note what Steam
+      does to RomBox and the emulator, and that the save reaches RomM now or at the next start.
+- [ ] Xbox 360, fresh install: the first game starts with no "create a profile" prompt. The log
+      shows `[Xenia] made the profile` and Xenia's own log shows `Loaded <gamertag> ... to slot 0`.
+      `emulators/xenia/content` is a link into `saves/xenia/content`.
+- [ ] Xbox 360: save in-game and exit. One `<title id>.folder.zip` uploads for that game, and the
+      profile folder `FFFE07D1` is never uploaded.
+- [ ] Xbox 360 on a second device with a different Xenia profile: the save downloads into that
+      profile's folder (`[Xenia] ... now belongs to profile` in the log) and the game lists it.
+- [ ] A PS3 or Wii save that is on RomM but missing locally unpacks into its folder before the game
+      starts. No `<name>.folder.zip` file is left in the saves folder.
+- [ ] Linux with Proton from Steam: the Xbox 360 page offers Xenia Canary (Windows Version). It
+      installs into `emulators/xenia_proton`, starts a game, closes with the close hotkey, and uses
+      the same saves as the Linux build. Without Proton the choice is hidden.
 - [ ] Reinstalling the emulator does not destroy saves or save states.
 - [ ] Save states land inside the install directory, not in a per-user location outside it.
 

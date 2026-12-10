@@ -116,6 +116,14 @@ public static class ProtonRunner
 
     public static ProcessStartInfo BuildStartInfo(string programPath, string prefixFolder)
     {
+        return BuildStartInfo(programPath, prefixFolder, null, null);
+    }
+
+    // programArguments is one command line, already quoted, passed to the program after its path.
+    // The runtime shows the program only the folders it is told about beyond the home folder, so
+    // a program that reads files elsewhere, such as an emulator's games, names those folders.
+    public static ProcessStartInfo BuildStartInfo(string programPath, string prefixFolder, string programArguments, IEnumerable<string> extraSharedFolders)
+    {
         string protonFolder = FindProton();
         string steamRoot = SteamShortcuts.FindSteamRoot();
 
@@ -129,6 +137,7 @@ public static class ProtonRunner
         string protonScript = Path.Combine(protonFolder, ProtonScriptName);
         string runtimeEntryPoint = FindRuntimeEntryPoint(steamRoot, protonFolder);
         string gameFolder = Path.GetDirectoryName(programPath);
+        var leadingArguments = new List<string>();
 
         var startInfo = new ProcessStartInfo(runtimeEntryPoint ?? protonScript)
         {
@@ -140,9 +149,9 @@ public static class ProtonRunner
         // starts it through that runtime's entry point, and so does this when the runtime is installed.
         if (runtimeEntryPoint != null)
         {
-            startInfo.ArgumentList.Add($"--verb={LaunchVerb}");
-            startInfo.ArgumentList.Add("--");
-            startInfo.ArgumentList.Add(protonScript);
+            leadingArguments.Add($"--verb={LaunchVerb}");
+            leadingArguments.Add("--");
+            leadingArguments.Add(protonScript);
         }
 
         else
@@ -150,17 +159,44 @@ public static class ProtonRunner
             GD.Print("[Proton] the Steam Linux Runtime this Proton asks for is not installed; starting Proton without it.");
         }
 
-        startInfo.ArgumentList.Add(LaunchVerb);
-        startInfo.ArgumentList.Add(programPath);
+        leadingArguments.Add(LaunchVerb);
+        leadingArguments.Add(programPath);
+
+        if (programArguments == null)
+        {
+            foreach (string argument in leadingArguments)
+            {
+                startInfo.ArgumentList.Add(argument);
+            }
+        }
+
+        else
+        {
+            startInfo.Arguments = string.Join(" ", leadingArguments.Select(argument => "\"" + argument + "\"")) + " " + programArguments;
+        }
+
         startInfo.Environment["STEAM_COMPAT_DATA_PATH"] = prefixFolder;
         startInfo.Environment["STEAM_COMPAT_CLIENT_INSTALL_PATH"] = steamRoot;
         startInfo.Environment["STEAM_COMPAT_INSTALL_PATH"] = gameFolder;
 
-        // The runtime shows the game only the folders it is told about, beyond the home folder.
-        string foldersToShare = string.Join(":", new[] { gameFolder, prefixFolder });
+        var sharedFolders = new List<string> { gameFolder, prefixFolder };
+
+        if (extraSharedFolders != null)
+        {
+            sharedFolders.AddRange(extraSharedFolders.Where(folder => !string.IsNullOrEmpty(folder)).Select(Path.GetFullPath));
+        }
+
+        string foldersToShare = string.Join(":", sharedFolders.Distinct());
         startInfo.Environment["STEAM_COMPAT_MOUNTS"] = foldersToShare;
         startInfo.Environment["PRESSURE_VESSEL_FILESYSTEMS_RW"] = foldersToShare;
         return startInfo;
+    }
+
+    // Wine shows the Linux file system as drive Z:, so a Windows program reads /home/me/game.iso
+    // as Z:\home\me\game.iso.
+    public static string ToWindowsPath(string linuxPath)
+    {
+        return string.IsNullOrEmpty(linuxPath) ? linuxPath : "Z:" + Path.GetFullPath(linuxPath).Replace('/', '\\');
     }
 
     // The entry point of the Steam Linux Runtime the Proton's manifest asks for, found through

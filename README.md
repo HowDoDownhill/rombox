@@ -154,7 +154,7 @@ RomBox installs the emulator a system needs the first time you play one of its g
 | PlayStation 2 | PCSX2 | |
 | PlayStation 3 (test builds) | RPCS3 | |
 | Xbox (test builds) | xbased | xemu |
-| Xbox 360 (test builds) | Xenia Canary | |
+| Xbox 360 (test builds) | Xenia Canary | Xenia Canary through Proton (Linux) |
 | PC games (test builds) | none needed | |
 | PSP | PPSSPP | RetroArch |
 | Dreamcast | Flycast | RetroArch |
@@ -168,7 +168,8 @@ installs both for you once they are in your library.
 which kinds of PS3 game copy work.
 
 Xbox games start in xbased, which needs no BIOS files. xemu is the alternative and needs two files
-from a console. Xbox 360 asks you to make a profile the first time.
+from a console. Xbox 360 games start signed in to a profile RomBox makes for you, and their saves
+sync with RomM.
 [Advanced configuration](docs/ADVANCED.md#xbox) covers all three.
 
 **PC games** need no emulator. Keep each game as one `.zip` or `.7z` of its folder under the

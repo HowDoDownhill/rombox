@@ -12,6 +12,25 @@ public partial class SaveSyncManager : Node
 {
     private AppInstance appInstance;
     private Dictionary<string, DateTime> preLaunchSnapshot;
+    private Task uploadInProgress = Task.CompletedTask;
+
+    // Written when a game starts and deleted once its saves are uploaded. If RomBox is closed
+    // during a game (Steam ends it when another game starts, for one), the file is still there at
+    // the next start and the saves the game wrote get uploaded then.
+    private const string UnfinishedSessionPath = "user://unfinished_game_session.json";
+
+    private class UnfinishedSession
+    {
+        public int GameId { get; set; }
+        public string GameName { get; set; }
+        public string SystemSlug { get; set; }
+        public DateTime SessionStart { get; set; }
+        public Dictionary<string, DateTime> Snapshot { get; set; }
+    }
+
+    public bool IsUploading => !uploadInProgress.IsCompleted;
+
+    private bool CanSyncSaves => appInstance.rommApi != null && appInstance.Library.Has(LibraryFeatures.SaveSync);
 
     public override void _Ready()
     {
@@ -21,10 +40,14 @@ public partial class SaveSyncManager : Node
 
     public async Task SyncBeforeLaunch(Game game)
     {
-        if (appInstance.rommApi == null || !appInstance.Library.Has(LibraryFeatures.SaveSync))
+        if (!CanSyncSaves)
         {
             return;
         }
+
+        // Saves from an earlier session go up first, so the server has them before it compares.
+        await uploadInProgress;
+        await UploadUnfinishedSessionAsync();
 
         string[] savesDirs = GetSavesDirsForGame(game);
 
@@ -49,7 +72,137 @@ public partial class SaveSyncManager : Node
         finally
         {
             preLaunchSnapshot = SnapshotSaveFiles(savesDirs);
+            RecordUnfinishedSession(game, preLaunchSnapshot);
         }
+    }
+
+    // Starts uploading the saves of a game RomBox was closed during, if there was one.
+    public void UploadUnfinishedSessionInBackground()
+    {
+        if (IsUploading)
+        {
+            return;
+        }
+
+        uploadInProgress = UploadUnfinishedSessionAsync();
+    }
+
+    // The session's progress is not this player's to upload, such as a netplay game on someone else's machine.
+    public void DiscardSession()
+    {
+        preLaunchSnapshot = null;
+        DeleteUnfinishedSession();
+    }
+
+    private static void RecordUnfinishedSession(Game game, Dictionary<string, DateTime> snapshot)
+    {
+        var session = new UnfinishedSession
+        {
+            GameId = game.Id,
+            GameName = game.Name,
+            SystemSlug = game.System?.Slug,
+            SessionStart = DateTime.UtcNow,
+            Snapshot = snapshot
+        };
+
+        try
+        {
+            System.IO.File.WriteAllText(ProjectSettings.GlobalizePath(UnfinishedSessionPath), JsonSerializer.Serialize(session));
+        }
+
+        catch (Exception writeFailure)
+        {
+            GD.PrintErr($"[Saves] could not note that {game.Name} is running: {writeFailure.Message}");
+        }
+    }
+
+    private static UnfinishedSession ReadUnfinishedSession()
+    {
+        string sessionPath = ProjectSettings.GlobalizePath(UnfinishedSessionPath);
+
+        if (!System.IO.File.Exists(sessionPath))
+        {
+            return null;
+        }
+
+        try
+        {
+            return JsonSerializer.Deserialize<UnfinishedSession>(System.IO.File.ReadAllText(sessionPath));
+        }
+
+        catch (Exception readFailure)
+        {
+            GD.PrintErr($"[Saves] could not read the unfinished game session, so it is dropped: {readFailure.Message}");
+            DeleteUnfinishedSession();
+            return null;
+        }
+    }
+
+    private static void DeleteUnfinishedSession()
+    {
+        try
+        {
+            System.IO.File.Delete(ProjectSettings.GlobalizePath(UnfinishedSessionPath));
+        }
+
+        catch (Exception deleteFailure)
+        {
+            GD.PrintErr($"[Saves] could not clear the unfinished game session: {deleteFailure.Message}");
+        }
+    }
+
+    private async Task UploadUnfinishedSessionAsync()
+    {
+        UnfinishedSession session = ReadUnfinishedSession();
+
+        if (session == null || string.IsNullOrEmpty(session.SystemSlug) || !CanSyncSaves)
+        {
+            return;
+        }
+
+        var game = new Game { Id = session.GameId, Name = session.GameName, System = new GameSystem { Slug = session.SystemSlug } };
+        GD.Print($"[Saves] RomBox closed during {game.Name} last time. Uploading the saves it changed.");
+
+        try
+        {
+            DateTime sessionEnd = NewestSaveWriteTime(game, session.SessionStart);
+
+            if (await UploadSessionSaves(game, session.SessionStart, sessionEnd, session.Snapshot))
+            {
+                DeleteUnfinishedSession();
+            }
+        }
+
+        catch (Exception uploadFailure)
+        {
+            GD.PrintErr($"[Saves] could not upload the saves {game.Name} left last time. RomBox tries again at its next start: {uploadFailure.Message}");
+        }
+    }
+
+    // When RomBox did not see the game end, the last save it wrote is the closest end time there is.
+    private DateTime NewestSaveWriteTime(Game game, DateTime sessionStart)
+    {
+        DateTime newest = sessionStart;
+
+        foreach (string savesDir in GetSavesDirsForGame(game))
+        {
+            if (!System.IO.Directory.Exists(savesDir))
+            {
+                continue;
+            }
+
+            foreach (string fullPath in System.IO.Directory.GetFiles(savesDir, "*", System.IO.SearchOption.AllDirectories))
+            {
+                DateTime writeTime = System.IO.File.GetLastWriteTimeUtc(fullPath);
+
+                if (writeTime > newest)
+                {
+                    newest = writeTime;
+                }
+            }
+        }
+
+        return newest;
     }
 
     private async Task NegotiateSavesBeforeLaunch(Game game, string[] savesDirs)
@@ -93,60 +246,20 @@ public partial class SaveSyncManager : Node
                     emulatorScopedServerSaveIds.Add(serverSaveId);
 
 
-                    bool fileExistsLocally = false;
-                    long fileSizeBytes = 0;
-                    DateTime updatedAt = DateTime.MinValue;
-                    
-                    foreach (var savesDir in savesDirs)
-                    {
-                        string checkPath = Path.Combine(savesDir, fileName);
-
-                        if (System.IO.File.Exists(checkPath))
-                        {
-                            fileExistsLocally = true;
-                            var fileInfo = new FileInfo(checkPath);
-                            fileSizeBytes = fileInfo.Length;
-                            updatedAt = fileInfo.LastWriteTimeUtc;
-                            break;
-                        }
-                    }
-
-                    if (!fileExistsLocally)
+                    if (!TryDescribeLocalSave(savesDirs, fileName, out DateTime updatedAt, out long fileSizeBytes))
                     {
                         GD.Print($"Downloading missing save for {game.Name}: {fileName}");
-                        string downloadUrl = appInstance.rommApi.GetSaveDownloadUrl(serverSaveId, fileName);
-                        
-                        string tempDownloadPath = Path.Combine(savesDirs[0], "temp_" + fileName);
-                        await appInstance.rommApi.DownloadAssetAsync(downloadUrl, tempDownloadPath, $"Save: {fileName}");
-
-                        foreach (var savesDir in savesDirs)
-                        {
-                            string targetPath = Path.Combine(savesDir, fileName);
-                            System.IO.File.Copy(tempDownloadPath, targetPath, true);
-                        }
-
-                        System.IO.File.Delete(tempDownloadPath);
-
-                        var fileInfo = new FileInfo(Path.Combine(savesDirs[0], fileName));
-                        clientSaves.Add(new ClientSaveState
-                        {
-                            RomId = game.Id,
-                            FileName = fileName,
-                            UpdatedAt = fileInfo.LastWriteTimeUtc,
-                            FileSizeBytes = fileInfo.Length
-                        });
+                        await DownloadSaveIntoDirs(serverSaveId, fileName, savesDirs, "temp_");
+                        TryDescribeLocalSave(savesDirs, fileName, out updatedAt, out fileSizeBytes);
                     }
 
-                    else
+                    clientSaves.Add(new ClientSaveState
                     {
-                        clientSaves.Add(new ClientSaveState
-                        {
-                            RomId = game.Id,
-                            FileName = fileName,
-                            UpdatedAt = updatedAt,
-                            FileSizeBytes = fileSizeBytes
-                        });
-                    }
+                        RomId = game.Id,
+                        FileName = fileName,
+                        UpdatedAt = updatedAt,
+                        FileSizeBytes = fileSizeBytes
+                    });
                 }
             }
         }
@@ -187,38 +300,8 @@ public partial class SaveSyncManager : Node
                         continue;
                     }
 
-                    string downloadUrl = appInstance.rommApi.GetSaveDownloadUrl(op.ServerSaveId.Value, op.FileName);
-                    string tempDownloadPath = Path.Combine(savesDirs[0], "temp_op_" + op.FileName);
-                    
-                    if (op.FileName.EndsWith(".folder.zip"))
-                    {
-                        GD.Print($"Downloading zipped folder save for {game.Name}: {op.FileName}");
-                        await appInstance.rommApi.DownloadAssetAsync(downloadUrl, tempDownloadPath, $"Save: {op.FileName}");
-                        
-                        string folderName = op.FileName.Substring(0, op.FileName.Length - ".folder.zip".Length);
-
-                        foreach (var savesDir in savesDirs)
-                        {
-                            string extractPath = Path.Combine(savesDir, folderName);
-                            ZipFile.ExtractToDirectory(tempDownloadPath, extractPath, true);
-                        }
-
-                        System.IO.File.Delete(tempDownloadPath);
-                    }
-
-                    else
-                    {
-                        GD.Print($"Downloading save for {game.Name}: {op.FileName}");
-                        await appInstance.rommApi.DownloadAssetAsync(downloadUrl, tempDownloadPath, $"Save: {op.FileName}");
-
-                        foreach (var savesDir in savesDirs)
-                        {
-                            string destPath = Path.Combine(savesDir, op.FileName);
-                            System.IO.File.Copy(tempDownloadPath, destPath, true);
-                        }
-
-                        System.IO.File.Delete(tempDownloadPath);
-                    }
+                    GD.Print($"Downloading save for {game.Name}: {op.FileName}");
+                    await DownloadSaveIntoDirs(op.ServerSaveId.Value, op.FileName, savesDirs, "temp_op_");
                 }
             }
 
@@ -229,6 +312,79 @@ public partial class SaveSyncManager : Node
                 PlaySessions = new List<SyncPlaySessionEntry>()
             };
             await appInstance.rommApi.CompleteSyncAsync(preLaunchCompletePayload, response.SessionId);
+        }
+    }
+
+    private const string FolderSaveSuffix = ".folder.zip";
+
+    // A save is a file, or a folder that travels as <name>.folder.zip. Describes the first copy
+    // found: its newest write time and its size.
+    private static bool TryDescribeLocalSave(string[] savesDirs, string savedFileName, out DateTime updatedAt, out long sizeBytes)
+    {
+        updatedAt = DateTime.MinValue;
+        sizeBytes = 0;
+        bool isFolderSave = savedFileName.EndsWith(FolderSaveSuffix);
+        string itemName = ResolveSaveItemName(savedFileName);
+
+        foreach (string savesDir in savesDirs)
+        {
+            string itemPath = Path.Combine(savesDir, itemName);
+
+            if (!isFolderSave && System.IO.File.Exists(itemPath))
+            {
+                var fileInfo = new FileInfo(itemPath);
+                updatedAt = fileInfo.LastWriteTimeUtc;
+                sizeBytes = fileInfo.Length;
+                return true;
+            }
+
+            if (isFolderSave && System.IO.Directory.Exists(itemPath))
+            {
+                foreach (FileInfo fileInfo in new DirectoryInfo(itemPath).EnumerateFiles("*", SearchOption.AllDirectories))
+                {
+                    sizeBytes += fileInfo.Length;
+
+                    if (fileInfo.LastWriteTimeUtc > updatedAt)
+                    {
+                        updatedAt = fileInfo.LastWriteTimeUtc;
+                    }
+                }
+
+                return true;
+            }
+        }
+
+        return false;
+    }
+
+    // A folder save is unpacked into a folder of its name in each saves directory. A file save is copied there.
+    private async Task DownloadSaveIntoDirs(int serverSaveId, string savedFileName, string[] savesDirs, string tempPrefix)
+    {
+        string downloadUrl = appInstance.rommApi.GetSaveDownloadUrl(serverSaveId, savedFileName);
+        string tempDownloadPath = Path.Combine(savesDirs[0], tempPrefix + savedFileName);
+        await appInstance.rommApi.DownloadAssetAsync(downloadUrl, tempDownloadPath, $"Save: {savedFileName}");
+
+        try
+        {
+            foreach (string savesDir in savesDirs)
+            {
+                string itemPath = Path.Combine(savesDir, ResolveSaveItemName(savedFileName));
+
+                if (savedFileName.EndsWith(FolderSaveSuffix))
+                {
+                    ZipFile.ExtractToDirectory(tempDownloadPath, itemPath, true);
+                }
+
+                else
+                {
+                    System.IO.File.Copy(tempDownloadPath, itemPath, true);
+                }
+            }
+        }
+
+        finally
+        {
+            System.IO.File.Delete(tempDownloadPath);
         }
     }
 
@@ -252,21 +408,48 @@ public partial class SaveSyncManager : Node
         return snapshot;
     }
 
-    public async Task SyncAfterExit(Game game, DateTime sessionStart, DateTime sessionEnd)
+    public Task SyncAfterExit(Game game, DateTime sessionStart, DateTime sessionEnd)
     {
-        if (appInstance.rommApi == null || !appInstance.Library.Has(LibraryFeatures.SaveSync))
+        Dictionary<string, DateTime> snapshot = preLaunchSnapshot;
+        preLaunchSnapshot = null;
+        uploadInProgress = UploadAfterExitAsync(game, sessionStart, sessionEnd, snapshot);
+        return uploadInProgress;
+    }
+
+    private async Task UploadAfterExitAsync(Game game, DateTime sessionStart, DateTime sessionEnd, Dictionary<string, DateTime> snapshot)
+    {
+        if (!CanSyncSaves)
         {
             return;
         }
 
+        try
+        {
+            if (await UploadSessionSaves(game, sessionStart, sessionEnd, snapshot))
+            {
+                DeleteUnfinishedSession();
+            }
+        }
+
+        catch (Exception uploadFailure)
+        {
+            GD.PrintErr($"[Saves] could not upload the saves for {game.Name}. RomBox tries again at its next start: {uploadFailure.Message}");
+        }
+    }
+
+    // Uploads the saves the session changed and records the play session. Returns whether every
+    // changed save reached the server.
+    private async Task<bool> UploadSessionSaves(Game game, DateTime sessionStart, DateTime sessionEnd, Dictionary<string, DateTime> snapshot)
+    {
         string[] savesDirs = GetSavesDirsForGame(game);
 
         if (savesDirs.Length == 0)
         {
-            return;
+            return true;
         }
 
         int opsCompleted = 0;
+        int opsFailed = 0;
         string mappedEmulatorName = GetMappedEmulatorForGame(game);
         var emulatorMetadata = GetEmulatorMetadataForGame(game);
 
@@ -289,9 +472,9 @@ public partial class SaveSyncManager : Node
                 {
                     DateTime currentWriteTime = System.IO.File.GetLastWriteTimeUtc(fullPath);
 
-                    bool isModifiedOrNew = preLaunchSnapshot != null || currentWriteTime >= sessionStart;
+                    bool isModifiedOrNew = snapshot != null || currentWriteTime >= sessionStart;
 
-                    if (preLaunchSnapshot != null && preLaunchSnapshot.TryGetValue(fullPath, out DateTime previousWriteTime))
+                    if (snapshot != null && snapshot.TryGetValue(fullPath, out DateTime previousWriteTime))
                     {
                         if (currentWriteTime <= previousWriteTime)
                         {
@@ -346,6 +529,11 @@ public partial class SaveSyncManager : Node
                         opsCompleted++;
                     }
 
+                    else
+                    {
+                        opsFailed++;
+                    }
+
                     System.IO.File.Delete(tempZipPath);
                 }
 
@@ -357,6 +545,11 @@ public partial class SaveSyncManager : Node
                     if (success)
                     {
                         opsCompleted++;
+                    }
+
+                    else
+                    {
+                        opsFailed++;
                     }
                 }
             }
@@ -383,19 +576,19 @@ public partial class SaveSyncManager : Node
             var completePayload = new SyncCompletePayload
             {
                 OperationsCompleted = opsCompleted,
-                OperationsFailed = 0,
+                OperationsFailed = opsFailed,
                 PlaySessions = new List<SyncPlaySessionEntry> { playSession }
             };
 
             await appInstance.rommApi.CompleteSyncAsync(completePayload, response.SessionId);
         }
 
-        preLaunchSnapshot = null;
+        return opsFailed == 0;
     }
 
     private EmulatorMeta GetEmulatorMetadataForGame(Game game)
     {
-        string mappedEmulatorName = GetMappedEmulatorForGame(game);
+        string mappedEmulatorName = game?.System == null ? null : appInstance.emulatorManager.GetMappedEmulator(game.System.Slug);
         return string.IsNullOrEmpty(mappedEmulatorName) ? null : appInstance.emulatorManager.LoadEmulatorMetadataFromDisk(mappedEmulatorName);
     }
 
@@ -411,9 +604,18 @@ public partial class SaveSyncManager : Node
         return emulatorMetadata == null || emulatorMetadata.ShouldSyncSaveItem(ResolveSaveItemName(savedFileName));
     }
 
+    // The emulator name the game's saves are tagged with on RomM. A build that shares another
+    // emulator's saves uses that emulator's name.
     private string GetMappedEmulatorForGame(Game game)
     {
-        return game?.System == null ? null : appInstance.emulatorManager.GetMappedEmulator(game.System.Slug);
+        string mappedEmulatorName = game?.System == null ? null : appInstance.emulatorManager.GetMappedEmulator(game.System.Slug);
+
+        if (string.IsNullOrEmpty(mappedEmulatorName))
+        {
+            return mappedEmulatorName;
+        }
+
+        return appInstance.emulatorManager.LoadEmulatorMetadataFromDisk(mappedEmulatorName)?.SaveOwnerName(mappedEmulatorName) ?? mappedEmulatorName;
     }
 
     private static bool IsUntaggedServerSave(JsonElement serverSave)
@@ -454,7 +656,21 @@ public partial class SaveSyncManager : Node
 
         foreach (string syncSavePattern in syncSavePatterns)
         {
-            matchedSavesDirs.AddRange(ExpandDirectoryPattern(emulatorInstallDirectory, syncSavePattern.Replace("{system_slug}", platformSlug)));
+            string resolvedPattern = syncSavePattern.Replace("{system_slug}", platformSlug);
+
+            if (resolvedPattern.Contains(XeniaProfile.SignedInProfileMacro))
+            {
+                string signedInXuid = XeniaProfile.SignedInXuid(emulatorInstallDirectory);
+
+                if (signedInXuid == null)
+                {
+                    continue;
+                }
+
+                resolvedPattern = resolvedPattern.Replace(XeniaProfile.SignedInProfileMacro, signedInXuid);
+            }
+
+            matchedSavesDirs.AddRange(ExpandDirectoryPattern(emulatorInstallDirectory, resolvedPattern));
         }
 
         return matchedSavesDirs.ToArray();

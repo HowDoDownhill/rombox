@@ -2084,6 +2084,41 @@ the contents, which already live in the store.
 same system, because their save formats differ. This means switching emulator still does not carry
 saves across; that has to be opted into per verified-compatible pair, not enabled blindly.
 
+### Two builds of one emulator can share a store with `shares_saves_with`
+The store stays keyed by emulator. `shares_saves_with` is the opt-in for a verified-compatible
+pair, and so far the only pair is two builds of the same emulator: Linux runs either Xenia's native
+AppImage (`xenia`) or its Windows release through Proton (`xenia_proton`). The second names the
+first. `SaveStore` links its save paths into the first's store folder, `SaveSyncManager` tags and
+filters RomM saves with the first's name, and the emulator-switch warning skips the pair. Each build
+keeps its own install folder and config, because the code that finds an install assumes the folder
+is named after the recipe.
+
+### Xenia's saves sync from the signed-in profile's folder
+Xenia Canary keeps everything under `content/`: saves at `<XUID>/<title id>/00000001/<save>/` with a
+header at `<XUID>/<title id>/Headers/00000001/<save>.header`, the profile itself at
+`<XUID>/FFFE07D1/00010000/<XUID>/Account`, and DLC and title updates under `0000000000000000/`.
+`sync_save_path` is `content/{xenia_profile}`, which resolves to the XUID in
+`[Profiles] logged_profile_slot_0_xuid`, so each top-level item is one game's title folder (saves
+and headers together). `sync_include` allows 8-character names whose first byte is an ASCII digit
+or capital letter (`3???????`, `4???????`, `5???????`). Publisher codes are made of those, and that
+leaves out the dashboard's `FFFE07D1`, which holds the account file and achievement GPDs.
+
+With no profile, Xenia shows a "create a profile" dialog before anything runs, and has no cvar to
+skip it. Before each launch `XeniaProfile.EnsureSignedIn` keeps a slot-0 XUID that names an existing
+profile. Failing that it picks an existing profile, and failing that it writes one. The account
+file is Xenia's own format: an HMAC-SHA1 (retail XeKeys key 0x19) of an 8-byte confounder plus the
+0x17C-byte `X_XAMACCOUNTINFO`, then that body RC4-encrypted with a key derived from the hash. A new
+Xenia profile has every field zero except the UTF-16BE gamertag. The XUID RomBox writes is fixed,
+`E030000052424F58`, inside the range Xenia generates (`0xE03 << 52`, low 31 bits). Every device
+running RomBox then makes the same profile. Checked on 2026-12-09 against Xenia `47c5fe5`: Xenia
+logged `Loaded <gamertag> (GUID: E030000052424F58) to slot 0`.
+
+A save header records the XUID that made it, as a big-endian u64 at offset 0x371. A save made under
+another XUID still loads, but a game listing saves can carry the old XUID and resolve the old
+folder. After the pre-launch download, `ClaimSaveHeaders` rewrites that field to the signed-in XUID
+the way Xenia's own content install does, and restores each header's write time so the change does
+not count as new progress.
+
 ### Untagged server saves are skipped once the emulator has its own
 Uploads carry an `emulator` tag, and downloads are filtered by it, but saves uploaded before tagging
 have none and were accepted by every emulator so they would keep syncing. On the laptop that pulled

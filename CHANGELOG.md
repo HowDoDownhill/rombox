@@ -1,3 +1,26 @@
+RomBox - Version 1.4.96 Changelog (test build)
+
+✨ New Features
+
+    Xbox 360 Starts Straight Away: RomBox makes a Xenia profile the first time an Xbox 360 game starts and signs it in, so Xenia no longer asks you to make one. A profile you already made in Xenia is used instead.
+    Xbox 360 Save Sync: Xbox 360 saves sync with RomM. Each game's saves upload when you finish playing it, and download on another device before it starts.
+    Xbox 360 on Linux Through Proton: On Linux, the Xbox 360 settings page has a second choice, Xenia Canary (Windows Version). It runs Xenia's Windows release through the Proton that Steam installed. Both choices use the same saves and profile.
+
+🐛 Fixes
+
+    RomBox Closed During a Game: When RomBox was closed during a game, for example by Steam when you started another game, the game's saves did not upload to RomM. RomBox now closes the game first, waits for its saves to upload, then closes. If RomBox is ended before it can do that, it uploads those saves the next time it starts.
+    Saves Kept as Folders: A PS3, PSP, Wii, 3DS or Xbox 360 save that was on RomM but missing from this device downloaded as a .zip file the game could not read. It now unpacks into its folder.
+
+⚠️ Good to Know
+
+    The profile RomBox makes takes your RomM user name as its gamertag, or RomBox when the name can't be a gamertag.
+    Xbox 360 saves made before this update upload the next time you save in that game.
+    Xbox 360 save sync has not been tried with a real game yet.
+    The Windows version of Xenia on Linux needs Proton installed from Steam's library under Tools. The choice is hidden until it is.
+    Starting another game from Steam can close RomBox and the game running in it. Save in your game first. Progress the game hasn't saved is lost.
+
+---
+
 RomBox - Version 1.4.95 Changelog (test build)
 
 ✨ New Features

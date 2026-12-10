@@ -297,6 +297,7 @@ public partial class MainScene : Control
         AddChild(overlays);
         AddChords();
 
+        appInstance.saveSyncManager?.UploadUnfinishedSessionInBackground();
         NetplayHandler.ApplyStartupSessionArguments();
         OfferControllerLayerOnceTheInterfaceHasSettled();
         CaptureLayoutIfRequested();

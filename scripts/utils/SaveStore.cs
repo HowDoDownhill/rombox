@@ -24,7 +24,7 @@ public static class SaveStore
         }
 
         string emulatorInstallDirectory = Path.Combine(appInstance.configManager.EmulatorsPath, emulatorMetadata.EmulatorDirName[currentOperatingSystem]);
-        string emulatorStoreDirectory = Path.Combine(appInstance.configManager.SavesPath, emulatorSlug);
+        string emulatorStoreDirectory = Path.Combine(appInstance.configManager.SavesPath, emulatorMetadata.SaveOwnerName(emulatorSlug));
 
         foreach (string relativeSavePath in emulatorMetadata.GetSaveRelativePaths())
         {

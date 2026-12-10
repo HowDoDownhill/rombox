@@ -8,6 +8,18 @@
     "windows": "xenia",
     "linux": "xenia"
   },
+  "relative_save_path": {
+    "xbox360": "content"
+  },
+  "sync_save_path": {
+    "xbox360": "content/{xenia_profile}"
+  },
+  "sync_include": [
+    "3???????",
+    "4???????",
+    "5???????"
+  ],
+  "xenia_profile": true,
   "preserve_on_reinstall": [
     "xenia-canary.config.toml",
     "content",

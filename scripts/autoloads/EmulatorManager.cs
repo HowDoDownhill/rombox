@@ -615,6 +615,30 @@ public class EmulatorMeta
     [JsonPropertyName("launch_env")]
     public Dictionary<string, Dictionary<string, string>> LaunchEnv { get; set; }
 
+    // A Windows build that Linux starts through the Proton Steam installed. Its prefix lives in
+    // the emulator's folder, and paths in its launch arguments are given as Windows paths.
+    [JsonPropertyName("run_through_proton")]
+    public bool RunThroughProton { get; set; }
+
+    public bool RunsThroughProtonHere => RunThroughProton && OperatingSystem.IsLinux();
+
+    public const string ProtonPrefixFolderName = "proton_prefix";
+
+    // Another emulator whose saves this one uses, such as a second build of the same emulator.
+    // Both keep their saves in that emulator's folder of the save store and tag them with its name on RomM.
+    [JsonPropertyName("shares_saves_with")]
+    public string SharesSavesWith { get; set; }
+
+    public string SaveOwnerName(string emulatorName)
+    {
+        return string.IsNullOrEmpty(SharesSavesWith) ? emulatorName : SharesSavesWith;
+    }
+
+    // Xenia: before each launch, make sure a profile exists and is signed in, so the game starts
+    // without asking for one and its saves have a known folder.
+    [JsonPropertyName("xenia_profile")]
+    public bool XeniaProfile { get; set; }
+
     [JsonPropertyName("firmware_install")]
     public FirmwareInstallSpec FirmwareInstall { get; set; }
 
@@ -1165,6 +1189,7 @@ public partial class EmulatorManager : Node
     private Game activeGame = null;
     private bool activeSessionIsRecomp;
     private bool activeSessionIsPcGame;
+    private bool activeSessionRunsThroughProton;
     private DateTime activeSessionStart;
 
     private AppInstance appInstance;
@@ -1227,6 +1252,7 @@ public partial class EmulatorManager : Node
         if (joinedSomeoneElsesSession)
         {
             GD.Print($"[Netplay] not uploading a save for {activeGame?.Name}: this machine joined another player's session, so the progress is the host's.");
+            appInstance.saveSyncManager?.DiscardSession();
         }
 
         else if (appInstance.saveSyncManager != null && activeGame != null)
@@ -1240,6 +1266,7 @@ public partial class EmulatorManager : Node
         activeGame = null;
         activeSessionIsRecomp = false;
         activeSessionIsPcGame = false;
+        activeSessionRunsThroughProton = false;
         SetFrontendBackgrounded(false);
         appInstance.inputLayer?.EndSession();
         appInstance.netplayManager?.EndSession();
@@ -1292,7 +1319,7 @@ public partial class EmulatorManager : Node
             return true;
         }
 
-        if (OperatingSystem.IsWindows() || activeSessionIsRecomp || activeSessionIsPcGame)
+        if (OperatingSystem.IsWindows() || activeSessionIsRecomp || activeSessionIsPcGame || activeSessionRunsThroughProton)
         {
             return false;
         }
@@ -1586,6 +1613,11 @@ public partial class EmulatorManager : Node
             return false;
         }
 
+        if (emulatorMetadata.RunsThroughProtonHere && ProtonRunner.FindProton() == null)
+        {
+            return false;
+        }
+
         return HostPlatform.ResolveInstallRecipe(emulatorMetadata, currentOperatingSystem) != null || IsEmulatorInstalled(emulatorName);
     }
 
@@ -1820,6 +1852,14 @@ public partial class EmulatorManager : Node
             .Where(file => entry.SizeBytes == null || entry.SizeBytes.Count == 0 || entry.SizeBytes.Contains(new FileInfo(file).Length))
             .OrderBy(file => file, StringComparer.OrdinalIgnoreCase)
             .FirstOrDefault();
+    }
+
+    private void SignInXeniaProfile(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory)
+    {
+        if (emulatorMetadata.XeniaProfile)
+        {
+            XeniaProfile.EnsureSignedIn(Path.GetFullPath(emulatorInstallDirectory), appInstance.configManager.RomMUsername);
+        }
     }
 
     private void ApplyLaunchTimeSettings(string emulatorName, EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string operatingSystem)
@@ -2080,7 +2120,14 @@ public partial class EmulatorManager : Node
                 continue;
             }
 
-            string saveDirectory = Path.Combine(appInstance.configManager.SavesPath, candidateEmulatorName, relativeSaveDirectory.Replace('/', Path.DirectorySeparatorChar));
+            string candidateSaveOwner = LoadEmulatorMetadataFromDisk(candidateEmulatorName).SaveOwnerName(candidateEmulatorName);
+
+            if (candidateSaveOwner == (LoadEmulatorMetadataFromDisk(excludedEmulatorName)?.SaveOwnerName(excludedEmulatorName) ?? excludedEmulatorName))
+            {
+                continue;
+            }
+
+            string saveDirectory = Path.Combine(appInstance.configManager.SavesPath, candidateSaveOwner, relativeSaveDirectory.Replace('/', Path.DirectorySeparatorChar));
 
             if (Directory.Exists(saveDirectory) && Directory.EnumerateFiles(saveDirectory, "*", SearchOption.AllDirectories).Any())
             {
@@ -2628,19 +2675,58 @@ public partial class EmulatorManager : Node
     private Process BuildAndStartEmulatorProcess(string executablePath, string launchArguments, string workingDirectory, EmulatorMeta emulatorMetadata = null)
     {
         DiscreteGpuPreference.RegisterWindowsGpuPreference(executablePath, appInstance?.configManager?.PreferDiscreteGpu ?? true);
-        return Process.Start(BuildEmulatorStartInfo(executablePath, launchArguments, workingDirectory, emulatorMetadata));
+        ProcessStartInfo startInfo = BuildEmulatorStartInfo(executablePath, launchArguments, workingDirectory, emulatorMetadata);
+
+        if (startInfo == null)
+        {
+            GD.PrintErr($"[Proton] cannot start {emulatorMetadata?.Name}: Steam has no Proton installed. Install Proton Experimental from the Steam library (Tools).");
+            return null;
+        }
+
+        return Process.Start(startInfo);
+    }
+
+    // The emulator's Windows build, started through Proton. It may read games, saves and other
+    // emulators' files kept outside the home folder, so those folders are shared with it.
+    private ProcessStartInfo BuildProtonStartInfo(string executablePath, string launchArguments, string workingDirectory)
+    {
+        ConfigManager configManager = appInstance?.configManager;
+        var sharedFolders = new List<string> { configManager?.RomsPath, configManager?.SavesPath, configManager?.EmulatorsPath };
+        string prefixFolder = Path.Combine(Path.GetFullPath(workingDirectory), EmulatorMeta.ProtonPrefixFolderName);
+
+        ProcessStartInfo startInfo = ProtonRunner.BuildStartInfo(executablePath, prefixFolder, launchArguments, sharedFolders);
+
+        if (startInfo != null)
+        {
+            startInfo.WorkingDirectory = workingDirectory;
+            startInfo.CreateNoWindow = true;
+        }
+
+        return startInfo;
+    }
+
+    private static string PathForEmulator(EmulatorMeta emulatorMetadata, string path)
+    {
+        return emulatorMetadata?.RunsThroughProtonHere == true ? ProtonRunner.ToWindowsPath(path) : path;
     }
 
     private ProcessStartInfo BuildEmulatorStartInfo(string executablePath, string launchArguments, string workingDirectory, EmulatorMeta emulatorMetadata)
     {
-        ProcessStartInfo processStartInfo = new ProcessStartInfo
+        ProcessStartInfo processStartInfo = emulatorMetadata?.RunsThroughProtonHere == true
+            ? BuildProtonStartInfo(executablePath, launchArguments, workingDirectory)
+            : new ProcessStartInfo
+            {
+                FileName = executablePath,
+                Arguments = launchArguments,
+                WorkingDirectory = workingDirectory,
+                CreateNoWindow = true,
+                UseShellExecute = false
+            };
+
+        if (processStartInfo == null)
         {
-            FileName = executablePath,
-            Arguments = launchArguments,
-            WorkingDirectory = workingDirectory,
-            CreateNoWindow = true,
-            UseShellExecute = false
-        };
+            return null;
+        }
 
         DiscreteGpuPreference.ApplyToProcess(processStartInfo, appInstance?.configManager?.PreferDiscreteGpu ?? true);
         ApplyLaunchEnvironment(processStartInfo, emulatorMetadata, workingDirectory);
@@ -3065,7 +3151,9 @@ public partial class EmulatorManager : Node
                 return;
             }
 
-            launchArguments = launchArguments.Replace("{rom_path}", fullRomPath).Replace("{emulator_dir}", Path.GetFullPath(emulatorInstallDirectory));
+            launchArguments = launchArguments
+                .Replace("{rom_path}", PathForEmulator(emulatorMetadata, fullRomPath))
+                .Replace("{emulator_dir}", PathForEmulator(emulatorMetadata, Path.GetFullPath(emulatorInstallDirectory)));
             launchArguments = ResolveSystemPlaceholder(launchArguments, emulatorMetadata, game.System.Slug);
 
             string firmwarePath = ResolveFirmwarePath(game.System);
@@ -3108,6 +3196,7 @@ public partial class EmulatorManager : Node
 
             GameSystem currentGameSystem = appInstance.dataBus.systems.FirstOrDefault(s => s.Id == game.PlatformId);
             ApplyLaunchTimeSettings(mappedEmulatorName, emulatorMetadata, emulatorInstallDirectory, currentOperatingSystem);
+            SignInXeniaProfile(emulatorMetadata, emulatorInstallDirectory);
             ApplyPortLayout(mappedEmulatorName, emulatorMetadata, emulatorInstallDirectory, currentOperatingSystem);
             ApplyControllerMappings(emulatorMetadata, emulatorInstallDirectory, currentGameSystem);
             appInstance.inputLayer?.BeginSession(game.System?.Slug, emulatorMetadata);
@@ -3124,6 +3213,19 @@ public partial class EmulatorManager : Node
                 await appInstance.saveSyncManager.SyncBeforeLaunch(game);
             }
 
+            if (emulatorMetadata.XeniaProfile)
+            {
+                try
+                {
+                    XeniaProfile.ClaimSaveHeaders(Path.GetFullPath(emulatorInstallDirectory));
+                }
+
+                catch (Exception exception)
+                {
+                    GD.PrintErr($"[Xenia] could not update downloaded save headers: {exception.Message}");
+                }
+            }
+
             Process emulatorProcess = BuildAndStartEmulatorProcess(fullExecutablePath, launchArguments, emulatorInstallDirectory, emulatorMetadata);
 
             if (emulatorProcess != null)
@@ -3131,6 +3233,7 @@ public partial class EmulatorManager : Node
                 activeEmulatorProcess = emulatorProcess;
                 activeGame = game;
                 activeSessionStart = sessionStart;
+                activeSessionRunsThroughProton = emulatorMetadata.RunsThroughProtonHere;
                 BeginEmulatorLivenessGrace();
                 SetFrontendBackgrounded(true);
             }
@@ -3138,6 +3241,7 @@ public partial class EmulatorManager : Node
             else
             {
                 appInstance.inputLayer?.EndSession();
+                appInstance.saveSyncManager?.DiscardSession();
                 GD.PrintErr("Failed to start emulator process. Process.Start returned null.");
             }
         }
@@ -3163,6 +3267,9 @@ public partial class EmulatorManager : Node
 
     // The running emulator, for capturing its window and sound. Null when none is running.
     public Process ActiveEmulatorProcess => IsEmulatorRunning ? activeEmulatorProcess : null;
+
+    // True from launch until RomBox has noticed the game end and started its save upload.
+    public bool HasActiveSession => activeEmulatorProcess != null;
 
     public bool IsEmulatorRunning
     {
@@ -3204,7 +3311,7 @@ public partial class EmulatorManager : Node
             return;
         }
 
-        if (activeSessionIsPcGame && !OperatingSystem.IsWindows())
+        if ((activeSessionIsPcGame || activeSessionRunsThroughProton) && !OperatingSystem.IsWindows())
         {
             // The process is Proton. Ending its tree ends the game it runs.
             try
@@ -3346,7 +3453,7 @@ public partial class EmulatorManager : Node
 
             SaveStore.LinkEmulatorSaveDirectories(appInstance, emulatorName, emulatorMetadata, currentOperatingSystem, currentGameSystem?.Slug);
 
-            string launchArguments = (emulatorMetadata.LaunchArgsWithoutGame ?? "").Replace("{emulator_dir}", Path.GetFullPath(emulatorInstallDirectory));
+            string launchArguments = (emulatorMetadata.LaunchArgsWithoutGame ?? "").Replace("{emulator_dir}", PathForEmulator(emulatorMetadata, Path.GetFullPath(emulatorInstallDirectory)));
             launchArguments = ResolveSystemPlaceholder(launchArguments, emulatorMetadata, currentGameSystem?.Slug);
 
             if (currentGameSystem != null)
@@ -3358,6 +3465,7 @@ public partial class EmulatorManager : Node
 
             launchArguments = AppendDynamicSettingsToArguments(launchArguments, emulatorName, emulatorMetadata);
             ApplyLaunchTimeSettings(emulatorName, emulatorMetadata, emulatorInstallDirectory, currentOperatingSystem);
+            SignInXeniaProfile(emulatorMetadata, emulatorInstallDirectory);
             ApplyPortLayout(emulatorName, emulatorMetadata, emulatorInstallDirectory, currentOperatingSystem);
             appInstance.inputLayer?.BeginSession(currentGameSystem?.Slug, emulatorMetadata);
 
@@ -3369,6 +3477,7 @@ public partial class EmulatorManager : Node
             if (emulatorProcess != null)
             {
                 activeEmulatorProcess = emulatorProcess;
+                activeSessionRunsThroughProton = emulatorMetadata.RunsThroughProtonHere;
                 BeginEmulatorLivenessGrace();
                 SetFrontendBackgrounded(true);
 
@@ -3410,7 +3519,7 @@ public partial class EmulatorManager : Node
             {"ps3", new List<string>{"rpcs3"}},
             {"ps4", new List<string>{"shadPS4"}},
             {"xbox", new List<string>{"xbased", "xemu"}},
-            {"xbox360", new List<string>{"xenia"}},
+            {"xbox360", new List<string>{"xenia", "xenia_proton"}},
             {"psp", new List<string>{"ppsspp", "retroarch"}},
             {"sega32", new List<string>{"retroarch", "ares"}},
             {"segacd", new List<string>{"retroarch", "ares"}},
