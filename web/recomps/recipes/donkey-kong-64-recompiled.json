@@ -1,0 +1,15 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "DK64"
+  },
+  "start": {
+    "args": [
+      "--game",
+      "dk64"
+    ]
+  },
+  "rating": "gold",
+  "rating_note": "Starts straight into the game.",
+  "notes": "Checked at v1.0.3 (runtime Killklli/N64ModernRuntime 8fe786b, RecompFrontend Killklli fork 57939cc). game_id \"DK64\" src/main/main.cpp:439, rom_hash 0x4d876060f09b3fc5 :436, mod_game_id \"dk64\" :440. main passes argc/argv into recomp::Configuration (src/main/main.cpp:876-878), so the runtime's parse_cli (librecomp/src/recomp.cpp:811-895, called at :983 after check_all_stored_roms at :900) starts the game for --game dk64 when the stored ROM is valid; the launcher is drawn only while no game has started. With a wrong dump it prints to stderr and the launcher shows as usual. Config folder: recompui::file::get_app_folder_path() registered at src/main/main.cpp:777; graphics tab created at src/game/config.cpp:369. Settings come from RecompFrontend 57939cc: portable.txt in the working directory makes it the config folder (recompui/src/util/file.cpp:62-64); graphics.json is the \"graphics\" config (recompui/include/recompui/config.h:49) and wm_option (config.h:55) is an enum option whose \"Fullscreen\" key (recompui/src/config/ui_config_tab_graphics.cpp:41, added at :295) runtime 8fe786b saves and reads by key (librecomp/src/config.cpp:65 file name, :381 save, :482 load; a missing key keeps its default), so the family's fullscreen entry applies. Players confirm --game dk64 in the project's issue #55 (closed as done in v1.0.2). Untested in RomBox: read from source only."
+}

@@ -2,8 +2,9 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-// Puts the recomps installed through RecompLauncher into the game list of the console each one
-// came from. They are added after the library loads and are never written to the game cache.
+// Attaches recomps to the games in the library they convert. An installed recomp becomes a Play
+// With choice on its game's card; one in the catalog that is not installed marks the card with
+// Recomp Available. A recomp is only ever shown on a game the player has.
 public static class RecompLibrary
 {
     // RecompLauncher's console ids, and the system slugs a library may use for the same console.
@@ -48,7 +49,10 @@ public static class RecompLibrary
         return SystemSlugsByOrigin.FirstOrDefault(entry => entry.Value.Contains(systemSlug, StringComparer.OrdinalIgnoreCase)).Key;
     }
 
-    // Returns true when the set of recomps in the lists changed.
+    private static HashSet<string> lastAttachments = new HashSet<string>();
+    private static string lastSummary;
+
+    // Returns true when a game gained or lost a recomp, so the list needs drawing again.
     public static bool Merge(AppInstance appInstance)
     {
         DataBus dataBus = appInstance?.dataBus;
@@ -58,48 +62,184 @@ public static class RecompLibrary
             return false;
         }
 
-        var previousRecompIds = dataBus.gameCache.Values
-            .SelectMany(games => games)
-            .Where(game => game.IsRecomp)
-            .Select(game => game.RecompId)
-            .ToHashSet();
-
-        foreach (List<Game> games in dataBus.gameCache.Values)
-        {
-            games.RemoveAll(game => game.IsRecomp);
-        }
-
-        var currentRecompIds = new HashSet<string>();
+        var attachments = new HashSet<string>();
 
         if (AndroidApps.IsAvailable)
         {
-            return previousRecompIds.Count > 0;
+            ClearAll(dataBus);
+            return SwapAttachments(attachments);
         }
 
-        foreach (InstalledRecomp recomp in RecompLauncher.ReadInstalledRecomps(appInstance.configManager))
-        {
-            GameSystem system = FindSystem(dataBus.systems, recomp.Origin);
+        // Each installed recomp is matched through its catalog entry, which knows its game's IGDB id.
+        // One the catalog has never heard of is matched by the name and console RecompLauncher gives.
+        var installedById = new Dictionary<CatalogRecomp, InstalledRecomp>();
+        var installedIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-            if (system == null)
+        // RomBox's own installs come first; a recomp installed both ways is started from RomBox's copy.
+        var installedRecomps = RecompInstaller.ReadInstalled(appInstance.configManager)
+            .Select(record => new InstalledRecomp
             {
-                Godot.GD.Print($"[Recomps] {recomp.ProjectName} is installed, and this library has no system for '{recomp.Origin}' to list it under.");
+                Id = record.Id,
+                ProjectName = record.ProjectName,
+                GameName = record.GameName,
+                Origin = record.Origin,
+                InstalledByRomBox = true,
+                ReleaseTag = record.ReleaseTag
+            })
+            .ToList();
+
+        var romBoxIds = new HashSet<string>(installedRecomps.Select(installed => installed.Id), StringComparer.OrdinalIgnoreCase);
+        installedRecomps.AddRange(RecompLauncher.ReadInstalledRecomps(appInstance.configManager).Where(installed => !romBoxIds.Contains(installed.Id)));
+
+        foreach (InstalledRecomp installed in installedRecomps)
+        {
+            CatalogRecomp entry = FindCatalogEntry(installed.Id) ?? new CatalogRecomp
+            {
+                Id = installed.Id,
+                ProjectName = installed.ProjectName,
+                GameName = installed.GameName,
+                Origin = installed.Origin,
+                GameNames = string.IsNullOrEmpty(installed.GameName) ? new List<string>() : new List<string> { installed.GameName }
+            };
+
+            if (!string.IsNullOrEmpty(entry.ProjectName))
+            {
+                installed.ProjectName = entry.ProjectName;
+            }
+
+            installed.UpdateTo = installed.InstalledByRomBox
+                && !string.IsNullOrEmpty(entry.ReleaseTag)
+                && !string.Equals(entry.ReleaseTag, installed.ReleaseTag, StringComparison.Ordinal)
+                && RecompInstaller.CanInstall(entry)
+                    ? entry
+                    : null;
+
+            installedIds.Add(installed.Id);
+            installedIds.Add(entry.Id);
+
+            if (!string.IsNullOrEmpty(entry.Origin))
+            {
+                installedById[entry] = installed;
+            }
+        }
+
+        var installedByOrigin = installedById.Keys
+            .GroupBy(entry => entry.Origin)
+            .ToDictionary(sameOrigin => sameOrigin.Key, sameOrigin => new OriginIndex(sameOrigin));
+
+        var availableByOrigin = RecompCatalog.Entries
+            .Where(entry => !installedIds.Contains(entry.Id) && RecompInstaller.CanInstall(entry))
+            .GroupBy(entry => entry.Origin)
+            .ToDictionary(sameOrigin => sameOrigin.Key, sameOrigin => new OriginIndex(sameOrigin));
+
+        var attachedInstalledIds = new HashSet<string>();
+        int gamesWithInstalled = 0;
+        int gamesWithAvailable = 0;
+        int turnedDown = 0;
+
+        foreach (GameSystem system in dataBus.systems)
+        {
+            if (!dataBus.gameCache.TryGetValue(system.Id, out List<Game> systemGames))
+            {
                 continue;
             }
 
-            if (!dataBus.gameCache.TryGetValue(system.Id, out List<Game> systemGames))
+            string origin = OriginForSystemSlug(system.Slug);
+            OriginIndex installedIndex = null;
+            OriginIndex availableIndex = null;
+
+            if (origin != null)
             {
-                systemGames = new List<Game>();
-                dataBus.gameCache[system.Id] = systemGames;
+                installedByOrigin.TryGetValue(origin, out installedIndex);
+                availableByOrigin.TryGetValue(origin, out availableIndex);
             }
 
-            Game recompGame = BuildGame(recomp, system);
-            int insertIndex = systemGames.FindIndex(existing => string.Compare(existing.Name, recompGame.Name, StringComparison.OrdinalIgnoreCase) > 0);
-            systemGames.Insert(insertIndex < 0 ? systemGames.Count : insertIndex, recompGame);
-            currentRecompIds.Add(recomp.Id);
+            foreach (Game game in systemGames)
+            {
+                game.InstalledRecomps = null;
+                game.AvailableRecomps = null;
+
+                List<CatalogRecomp> installedMatches = AcceptedFor(game, installedIndex, ref turnedDown);
+                List<CatalogRecomp> availableMatches = AcceptedFor(game, availableIndex, ref turnedDown);
+
+                if (installedMatches.Count > 0)
+                {
+                    game.InstalledRecomps = installedMatches.Select(entry => installedById[entry]).ToList();
+                    gamesWithInstalled++;
+
+                    foreach (InstalledRecomp installed in game.InstalledRecomps)
+                    {
+                        attachments.Add($"{game.Id}:installed:{installed.Id}:{installed.ReleaseTag}:{installed.UpdateTo?.ReleaseTag}");
+                        attachedInstalledIds.Add(installed.Id);
+                    }
+                }
+
+                if (availableMatches.Count > 0)
+                {
+                    game.AvailableRecomps = availableMatches;
+                    gamesWithAvailable++;
+
+                    foreach (CatalogRecomp available in availableMatches)
+                    {
+                        attachments.Add($"{game.Id}:available:{available.Id}");
+                    }
+                }
+            }
         }
 
-        MarkGamesWithAvailableRecomps(appInstance, currentRecompIds);
-        return !previousRecompIds.SetEquals(currentRecompIds);
+        var unattached = installedById.Values.Where(installed => !attachedInstalledIds.Contains(installed.Id)).Select(installed => installed.ProjectName).ToList();
+        string summary = $"[Recomps] {gamesWithInstalled} game(s) have an installed recomp and {gamesWithAvailable} have one to install. {turnedDown} match(es) were left out because they need a different copy of the game."
+            + (unattached.Count > 0 ? $" Installed with no game of theirs in this library: {string.Join(", ", unattached)}." : "");
+
+        if (summary != lastSummary)
+        {
+            lastSummary = summary;
+            Godot.GD.Print(summary);
+        }
+
+        return SwapAttachments(attachments);
+    }
+
+    private static bool SwapAttachments(HashSet<string> attachments)
+    {
+        bool changed = !attachments.SetEquals(lastAttachments);
+        lastAttachments = attachments;
+        return changed;
+    }
+
+    private static void ClearAll(DataBus dataBus)
+    {
+        foreach (Game game in dataBus.gameCache.Values.SelectMany(games => games))
+        {
+            game.InstalledRecomps = null;
+            game.AvailableRecomps = null;
+        }
+    }
+
+    // The recomps in an index that are for this game and accept this copy of it.
+    private static List<CatalogRecomp> AcceptedFor(Game game, OriginIndex index, ref int turnedDown)
+    {
+        if (index == null)
+        {
+            return new List<CatalogRecomp>();
+        }
+
+        List<CatalogRecomp> candidates = index.Find(game);
+        List<CatalogRecomp> accepted = candidates.Where(entry => entry.CheckGame(game) != RecompRomCheck.Rejected).ToList();
+        turnedDown += candidates.Count - accepted.Count;
+        return accepted;
+    }
+
+    // A recomp's catalog entry, following the catalog's renames.
+    public static CatalogRecomp FindCatalogEntry(string recompId)
+    {
+        if (string.IsNullOrEmpty(recompId))
+        {
+            return null;
+        }
+
+        string currentId = RecompCatalog.ReplacedIds.TryGetValue(recompId, out string renamedTo) ? renamedTo : recompId;
+        return RecompCatalog.Entries.FirstOrDefault(entry => string.Equals(entry.Id, currentId, StringComparison.OrdinalIgnoreCase));
     }
 
     private static readonly Dictionary<string, string> matchNamesByGameName = new Dictionary<string, string>();
@@ -147,87 +287,60 @@ public static class RecompLibrary
         return result;
     }
 
-    // Marks each game that has a recomp in RecompLauncher's catalog which is not installed yet.
-    private static void MarkGamesWithAvailableRecomps(AppInstance appInstance, HashSet<string> installedRecompIds)
+    // The catalog's recomps for one console, looked up by IGDB id and by name.
+    private class OriginIndex
     {
-        DataBus dataBus = appInstance.dataBus;
-        var catalogByOrigin = RecompLauncher.ReadCatalog(appInstance.configManager)
-            .Where(recomp => !installedRecompIds.Contains(recomp.Id))
-            .GroupBy(recomp => recomp.Origin)
-            .ToDictionary(sameOrigin => sameOrigin.Key, sameOrigin => sameOrigin.ToLookup(recomp => BuildMatchName(recomp.GameName)));
+        private readonly Dictionary<long, List<CatalogRecomp>> byIgdbId = new Dictionary<long, List<CatalogRecomp>>();
+        private readonly Dictionary<string, List<CatalogRecomp>> byMatchName = new Dictionary<string, List<CatalogRecomp>>();
 
-        int markedGameCount = 0;
-
-        foreach (GameSystem system in dataBus.systems)
+        public OriginIndex(IEnumerable<CatalogRecomp> recomps)
         {
-            if (!dataBus.gameCache.TryGetValue(system.Id, out List<Game> systemGames))
+            foreach (CatalogRecomp recomp in recomps)
             {
-                continue;
-            }
-
-            string origin = SystemSlugsByOrigin.FirstOrDefault(entry => entry.Value.Contains(system.Slug, StringComparer.OrdinalIgnoreCase)).Key;
-            ILookup<string, CatalogRecomp> recompsByMatchName = null;
-
-            if (origin != null)
-            {
-                catalogByOrigin.TryGetValue(origin, out recompsByMatchName);
-            }
-
-            foreach (Game game in systemGames)
-            {
-                game.AvailableRecomps = null;
-
-                if (recompsByMatchName == null || game.IsRecomp)
+                foreach (long igdbId in recomp.IgdbIds)
                 {
-                    continue;
+                    Add(byIgdbId, igdbId, recomp);
                 }
 
-                string matchName = BuildMatchName(game.Name);
-
-                if (matchName.Length > 0 && recompsByMatchName.Contains(matchName))
+                foreach (string gameName in recomp.GameNames)
                 {
-                    game.AvailableRecomps = recompsByMatchName[matchName].ToList();
-                    markedGameCount++;
+                    string matchName = BuildMatchName(gameName);
+
+                    if (matchName.Length > 0)
+                    {
+                        Add(byMatchName, matchName, recomp);
+                    }
                 }
             }
         }
 
-        if (markedGameCount != lastMarkedGameCount)
+        // A game with an IGDB id is matched by it alone, so two games that share a name stay apart.
+        // A game without one, or whose id no recomp names, is matched by name.
+        public List<CatalogRecomp> Find(Game game)
         {
-            lastMarkedGameCount = markedGameCount;
-            Godot.GD.Print($"[Recomps] {markedGameCount} game(s) in this library have a recomp that is not installed yet.");
+            if (game.IgdbId is long igdbId && igdbId > 0 && byIgdbId.TryGetValue(igdbId, out List<CatalogRecomp> byId))
+            {
+                return byId;
+            }
+
+            string matchName = BuildMatchName(game.Name);
+            return matchName.Length > 0 && byMatchName.TryGetValue(matchName, out List<CatalogRecomp> byName)
+                ? byName
+                : new List<CatalogRecomp>();
         }
-    }
 
-    private static int lastMarkedGameCount = -1;
-
-    private static GameSystem FindSystem(List<GameSystem> systems, string origin)
-    {
-        if (string.IsNullOrEmpty(origin) || !SystemSlugsByOrigin.TryGetValue(origin, out string[] systemSlugs))
+        private static void Add<TKey>(Dictionary<TKey, List<CatalogRecomp>> lookup, TKey key, CatalogRecomp recomp)
         {
-            return null;
+            if (!lookup.TryGetValue(key, out List<CatalogRecomp> recomps))
+            {
+                recomps = new List<CatalogRecomp>();
+                lookup[key] = recomps;
+            }
+
+            if (!recomps.Contains(recomp))
+            {
+                recomps.Add(recomp);
+            }
         }
-
-        return systems.FirstOrDefault(system => systemSlugs.Contains(system.Slug, StringComparer.OrdinalIgnoreCase));
-    }
-
-    private static Game BuildGame(InstalledRecomp recomp, GameSystem system)
-    {
-        return new Game
-        {
-            Id = LocalLibraryScanner.StableId("recomp:" + recomp.Id),
-            Name = recomp.GameName ?? recomp.ProjectName,
-            Description = recomp.Summary,
-            PathCoverLarge = recomp.CoverUrl,
-            PlatformId = system.Id,
-            PlatformSlug = system.Slug,
-            PlatformDisplayName = system.Name,
-            LocalCompany = recomp.Author,
-            LocalYear = recomp.ReleaseYear,
-            System = system,
-            RecompId = recomp.Id,
-            RecompProjectName = recomp.ProjectName,
-            RecompLogoUrl = recomp.LogoUrl
-        };
     }
 }

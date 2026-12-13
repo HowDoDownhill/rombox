@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a recomp - RomBox</title>
+<style>
+  body { font-family: system-ui, sans-serif; background: #15161a; color: #e8e8ea; margin: 0; display: grid; place-items: center; min-height: 100vh; }
+  main { max-width: 32rem; padding: 2rem; }
+  h1 { font-size: 1.6rem; margin: 0 0 1rem; }
+  p { line-height: 1.5; color: #b9bac0; }
+  a.button { display: inline-block; margin-top: 1rem; padding: 0.8rem 1.4rem; border-radius: 0.5rem; background: #e8e8ea; color: #15161a; font-weight: 600; text-decoration: none; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Request a recomp</h1>
+  <p id="intro">Tell RomBox about a recomp, decomp or PC port it doesn't list yet. You'll need a GitHub account. A person checks every request before it reaches RomBox.</p>
+  <a class="button" id="go" href="https://github.com/HowDoDownhill/rombox/issues/new?template=recomp-request.yml">Open the request form</a>
+</main>
+<script>
+  // RomBox links here with ?game=<name>; the form opens with the game filled in.
+  const game = new URLSearchParams(location.search).get("game");
+  if (game) {
+    const form = new URL("https://github.com/HowDoDownhill/rombox/issues/new");
+    form.searchParams.set("template", "recomp-request.yml");
+    form.searchParams.set("title", "Recomp request: " + game);
+    form.searchParams.set("game", game);
+    document.getElementById("go").href = form.toString();
+    document.getElementById("intro").textContent = "Ask for a recomp of " + game + ". You'll need a GitHub account. A person checks every request before it reaches RomBox.";
+  }
+</script>
+</body>
+</html>

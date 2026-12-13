@@ -11,7 +11,7 @@ script = ExtResource("4_damper")
 [sub_resource type="Resource" id="Resource_drag"]
 script = ExtResource("4_damper")
 
-[node name="StartMenuPanel" type="Control" node_paths=PackedStringArray("ContentRoot", "menuView", "biosView", "optionsList", "biosList", "launchEmulatorButton", "updateEmulatorButton", "uninstallEmulatorButton", "selectBiosButton", "favoriteGameButton", "hostNetplayButton", "joinNetplayButton", "netplayView", "netplayCodeLabel", "netplayInfoLabel", "assignControllersButton", "settingsButton", "systemSettingsButton", "randomGameButton", "refreshAllGamesButton", "refreshCurrentSystemButton", "openRomsFolderButton", "openRecompLauncherButton", "getRecompButton", "moveRecompLauncherButton", "choosePcProgramButton", "quitButton")]
+[node name="StartMenuPanel" type="Control" node_paths=PackedStringArray("ContentRoot", "menuView", "biosView", "optionsList", "biosList", "launchEmulatorButton", "updateEmulatorButton", "uninstallEmulatorButton", "selectBiosButton", "favoriteGameButton", "hostNetplayButton", "joinNetplayButton", "netplayView", "netplayCodeLabel", "netplayInfoLabel", "assignControllersButton", "settingsButton", "systemSettingsButton", "randomGameButton", "refreshAllGamesButton", "refreshCurrentSystemButton", "openRomsFolderButton", "getRecompButton", "playWithButton", "removeRecompButton", "choosePcProgramButton", "quitButton")]
 visible = false
 layout_mode = 3
 anchors_preset = 11
@@ -45,9 +45,9 @@ randomGameButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RandomGam
 refreshAllGamesButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RefreshAllGamesButton")
 refreshCurrentSystemButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RefreshCurrentSystemsGamesButton")
 openRomsFolderButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/OpenRomsFolderButton")
-openRecompLauncherButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/OpenRecompLauncherButton")
 getRecompButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/GetRecompButton")
-moveRecompLauncherButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/MoveRecompLauncherButton")
+playWithButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/PlayWithButton")
+removeRecompButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RemoveRecompButton")
 quitButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/QuitButton")
 
 [node name="Panel" type="Panel" parent="."]
@@ -144,20 +144,22 @@ text = "Choose the Program That Starts This Game"
 clip_text = true
 text_overrun_behavior = 3
 
+[node name="PlayWithButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
+visible = false
+theme_type_variation = &"ListButton"
+layout_mode = 2
+text = "Play With..."
+
 [node name="GetRecompButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
 theme_type_variation = &"ListButton"
 layout_mode = 2
-text = "Get the Recomp of This Game"
+text = "Get a Recomp"
 
-[node name="OpenRecompLauncherButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
+[node name="RemoveRecompButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
+visible = false
 theme_type_variation = &"ListButton"
 layout_mode = 2
-text = "Find and Install Recomps"
-
-[node name="MoveRecompLauncherButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
-theme_type_variation = &"ListButton"
-layout_mode = 2
-text = "Move RecompLauncher Into RomBox"
+text = "Remove a Recomp"
 
 [node name="PlayTogetherHeading" type="Label" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
 theme_type_variation = &"CaptionLabel"

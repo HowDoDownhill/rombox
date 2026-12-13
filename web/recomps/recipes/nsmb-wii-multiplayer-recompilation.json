@@ -1,0 +1,46 @@
+{
+  "notes": "Moved from drafts 2026-12-13: it takes the game as a folder, which RomBox now downloads with its folders kept (roms/<system>/<game folder>); that download path is untested with real data. DRAFT, not in the repo: NSMB Wii Recompilation v0.5.0 plays only an extracted disc folder without asking. A single .iso/.wbfs is imported only through the first-start picker (Open ISO, then a file dialog), so with the one file RomBox has, the first start needs a mouse (bronze). Facts at tag v0.5.0: the runtime refuses every argument: 'does not accept command-line options; use Config.toml' (runtime/src/main.cpp:1431-1433). GameFolder::EnsureConfigured uses a 'game' folder beside NSMBW.exe first, then Config.toml [paths] dvd_root, and only then shows the picker (runtime/src/game_folder.cpp:569-642). Find() accepts only an extracted disc, the folder itself or its DATA subfolder (game_folder.cpp:381-392), so dvd_root naming an .iso/.wbfs file falls through to the picker. The picker's Open ISO takes .iso or .wbfs and extracts it once (ImportDiscImage, game_folder.cpp:163, 263, 626-629); .rvz/.wia/.gcz have to be converted to .iso in Dolphin first (game_folder.cpp:170). Supported disc: SMNE01 revision 1, or the PAL SMNP01 revision 1 (game_folder.cpp:394-400). Portable: portable.txt in the exe's folder (searched up to 4 levels up) puts Config.toml, NAND saves, caches and logs in <root>/UserData (runtime/include/runtime_config.h:149-162, 286-300, 393-397). NSMBW_NO_UPDATE_CHECK=1 skips the update check (runtime/src/updater.cpp:778-783). Fullscreen: Config.toml [video] display_mode, one of windowed, borderless, exclusive (runtime_config.h:219-223, 655-657, 913-918), read at start (runtime/src/settings_overlay.cpp:112-121) and applied by InitializeRuntimeSettings (settings_overlay.cpp:1823, 1843; called from main.cpp:1676). The program is NSMBW.exe (README.md:406-407). Two ways to make this gold, either one: (1) RomBox gives a folder input (an extracted disc), written to dvd_root as below; or (2) RomBox unpacks a Wii disc image into {install}/game, which the runtime picks up on its own. Upstream fix instead: import a disc image named by dvd_root (survey part E, 15-25 lines). Untested in RomBox.",
+  "rating": "gold",
+  "rating_note": "Needs your disc as a folder extracted with Dolphin (USA or Europe, revision 1).",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "files": [
+    {
+      "path": "{install}/portable.txt",
+      "text": ""
+    }
+  ],
+  "config": [
+    {
+      "format": "toml",
+      "file": "{install}/UserData/Config.toml",
+      "game_path": "paths/dvd_root"
+    }
+  ],
+  "start": {
+    "program": "NSMBW.exe",
+    "cwd": "{install}",
+    "env": {
+      "NSMBW_NO_UPDATE_CHECK": "1"
+    }
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "toml",
+        "file": "{install}/UserData/Config.toml",
+        "always": {
+          "video/display_mode": "\"borderless\""
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/UserData",
+    "{install}/portable.txt"
+  ]
+}

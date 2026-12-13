@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text.Json;
 using System.Text.Json.Nodes;
 
-// One recomp installed through RecompLauncher, joined with what its catalog says about it.
+// One recomp installed through RecompLauncher.
 public class InstalledRecomp
 {
     public string Id { get; set; }
@@ -17,30 +17,16 @@ public class InstalledRecomp
     // The original game's name, when the launcher knows it.
     public string GameName { get; set; }
 
-    // RecompLauncher's id for the console the game came from, such as n64 or x360.
+    // The catalog's id for the console the game came from, such as n64 or x360.
     public string Origin { get; set; }
 
-    public string CoverUrl { get; set; }
+    // RomBox installed it itself, into recomps/<id>/. Otherwise it is one of RecompLauncher's.
+    public bool InstalledByRomBox { get; set; }
 
-    public string LogoUrl { get; set; }
+    // The release installed, and the catalog's newer one when there is an update.
+    public string ReleaseTag { get; set; }
 
-    public string Summary { get; set; }
-
-    public string Author { get; set; }
-
-    public string ReleaseYear { get; set; }
-}
-
-// One recomp in RecompLauncher's catalog, installed or not.
-public class CatalogRecomp
-{
-    public string Id { get; set; }
-
-    public string ProjectName { get; set; }
-
-    public string GameName { get; set; }
-
-    public string Origin { get; set; }
+    public CatalogRecomp UpdateTo { get; set; }
 }
 
 // RecompLauncher (github.com/elripalda/RecompLauncher) installs, sets up, updates and starts
@@ -248,86 +234,7 @@ public static class RecompLauncher
 
             recomp.Origin = ReadString(appElement, "origin");
             recomp.GameName ??= ReadString(appElement, "game");
-            recomp.CoverUrl = ReadString(appElement, "cover");
-            recomp.LogoUrl = ReadString(appElement, "logo");
-            recomp.Author = ReadString(appElement, "author");
-            recomp.Summary = ReadString(appElement, "blurb");
-
-            if (appElement.TryGetProperty("about", out JsonElement aboutElement) && aboutElement.ValueKind == JsonValueKind.Object)
-            {
-                recomp.Summary = ReadString(aboutElement, "summary") ?? recomp.Summary;
-                string releaseDate = ReadString(aboutElement, "released");
-                recomp.ReleaseYear = releaseDate != null && releaseDate.Length >= 4 ? releaseDate.Substring(0, 4) : null;
-            }
         }
-    }
-
-    private static string cachedCatalogStamp;
-    private static List<CatalogRecomp> cachedCatalog = new List<CatalogRecomp>();
-
-    // Every recomp in RecompLauncher's catalog that has a build for this computer. The launcher
-    // keeps the catalog on disk and refreshes it itself.
-    public static List<CatalogRecomp> ReadCatalog(ConfigManager configManager)
-    {
-        string dataDirectory = FindDataDirectory(configManager);
-        string catalogFilePath = dataDirectory == null ? null : Path.Combine(dataDirectory, "cache", "pc-catalog.json");
-
-        if (catalogFilePath == null || !File.Exists(catalogFilePath))
-        {
-            return new List<CatalogRecomp>();
-        }
-
-        string catalogStamp = $"{catalogFilePath}|{File.GetLastWriteTimeUtc(catalogFilePath).Ticks}";
-
-        if (catalogStamp == cachedCatalogStamp)
-        {
-            return cachedCatalog;
-        }
-
-        var catalog = new List<CatalogRecomp>();
-        string operatingSystem = OperatingSystem.IsWindows() ? "windows" : OperatingSystem.IsMacOS() ? "macos" : "linux";
-
-        try
-        {
-            using JsonDocument catalogDocument = JsonDocument.Parse(File.ReadAllBytes(catalogFilePath));
-
-            if (catalogDocument.RootElement.TryGetProperty("apps", out JsonElement appsElement) && appsElement.ValueKind == JsonValueKind.Array)
-            {
-                foreach (JsonElement appElement in appsElement.EnumerateArray())
-                {
-                    string appId = ReadString(appElement, "id");
-                    string gameName = ReadString(appElement, "game");
-                    string origin = ReadString(appElement, "origin");
-
-                    bool runsHere = appElement.TryGetProperty("systems", out JsonElement systemsElement)
-                        && systemsElement.ValueKind == JsonValueKind.Array
-                        && systemsElement.EnumerateArray().Any(systemElement => systemElement.ValueKind == JsonValueKind.String && systemElement.GetString() == operatingSystem);
-
-                    if (appId == null || gameName == null || origin == null || !runsHere)
-                    {
-                        continue;
-                    }
-
-                    catalog.Add(new CatalogRecomp
-                    {
-                        Id = appId,
-                        ProjectName = ReadString(appElement, "name") ?? appId,
-                        GameName = gameName,
-                        Origin = origin
-                    });
-                }
-            }
-        }
-
-        catch (Exception exception)
-        {
-            Godot.GD.PrintErr($"[Recomps] could not read RecompLauncher's catalog: {exception.Message}");
-            return cachedCatalog;
-        }
-
-        cachedCatalogStamp = catalogStamp;
-        cachedCatalog = catalog;
-        return catalog;
     }
 
     private static string ReadString(JsonElement element, string propertyName)

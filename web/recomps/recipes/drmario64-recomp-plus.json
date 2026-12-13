@@ -1,0 +1,9 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "drmario64.us"
+  },
+  "rating": "silver",
+  "rating_note": "Press Start Game once in its menu.",
+  "notes": "Checked at 1.0.0 (runtime cd6dc4a (theboy181 fork), in-repo Zelda64Recomp-template UI, no RecompFrontend). game_id \"drmario64.us\" src/main/main.cpp:360, rom_hash 0x960e3703f29d996d :358, mod_game_id :361. Settings come from the Zelda64Recomp-template config: src/game/config.cpp:153-156 returns the working directory when portable.txt is there, registered at src/main/main.cpp:617; graphics.json is src/game/config.cpp:22, wm_option is written at src/game/config.cpp:96 and read with from_or_default at src/game/config.cpp:111, serialised as \"Fullscreen\" by runtime cd6dc4a ultramodern/include/ultramodern/config.hpp:93. The family's fullscreen entry applies. The placed ROM skips the ROM picker; Start Game is still needed. argc/argv are discarded (src/main/main.cpp:560-562) and runtime cd6dc4a predates #153. Untested in RomBox: read from source only."
+}

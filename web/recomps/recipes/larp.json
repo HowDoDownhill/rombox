@@ -1,0 +1,42 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "start": {
+    "program": "bin/larp.exe",
+    "args": [
+      "run",
+      "{game}/game_scarlett_master.exe",
+      "--execute",
+      "--",
+      "-skipToIIS"
+    ],
+    "env": {
+      "LARP_CACHE_DIR": "{install}/cache",
+      "LARP_DATA_DIR": "{install}/data",
+      "LARP_FRAME_RATE": "60",
+      "LARP_DLSS_PATH": "{install}/bin/dlss",
+      "LARP_FSR_PATH": "{install}/bin/fsr",
+      "LARP_DS_TRIGGERS": "1",
+      "LARP_PROMPTS": "auto",
+      "LARP_TRAINER": "1"
+    },
+    "cwd": "{install}"
+  },
+  "fullscreen": {
+    "env": {
+      "LARP_DISPLAY_MODE": "borderless"
+    }
+  },
+  "saves": [
+    "{install}/data/7952987A/saves",
+    "{install}/data/7952987A/storage",
+    "{install}/data/7952987A/settings.ini"
+  ],
+  "rating": "silver",
+  "rating_note": "On the first start it asks once, in its own overlay, whether to use recommended settings.",
+  "notes": "Moved from drafts 2026-12-13: it takes the game as a folder, which RomBox now downloads with its folders kept (roms/<system>/<game folder>); that download path is untested with real data. Untested in RomBox. Draft, not in the repo: the game is a folder (the unpacked Xbox Series copy with game_scarlett_master.exe and its .rpf files) and RomBox can only hand over a single file today; the start argument needs a path inside that folder. Checked at tag v1.3.1 (catalog larp-v1.3.1-windows-FULL.zip); the launch scripts are not in git and were read from the release's larp-v1.3.1-windows-UPDATE.zip: Larp/bin/launch.ps1:41-49 clears LARP_* and sets LARP_CACHE_DIR <Larp>/cache, LARP_DATA_DIR <Larp>/data, LARP_FRAME_RATE (options.ini frame_rate, default 60), LARP_DLSS_PATH bin/dlss, LARP_FSR_PATH bin/fsr, LARP_DS_TRIGGERS 1, LARP_PROMPTS auto, LARP_TRAINER 1; :101 -skipToIIS unless -Intro; :108 starts bin/larp.exe with those arguments, cwd the Larp folder, and waits. The zip holds one Larp folder, which RomBox unwraps. docs/environment-variables.md §1: larp.exe run <game_exe> --execute [--console series-x|series-s]. Fullscreen: crates/larp-gpu/src/host.rs:17685-17700 LARP_DISPLAY_MODE borderless (also fullscreen/exclusive, all borderless) posts the borderless switch at start; docs/environment-variables.md:63 default windowed. Why silver: the first start shows a Recommend settings question (Apply / Not now / Never ask) in its F10 overlay, driven by the pad's buttons (crates/larp-hle/src/settings/menu.rs:517-530, survey), so a controller should answer it; not verified on hardware. Uncertain: whether an existing <data>/7952987A/settings.ini skips that question (survey: asked only while the file is missing); larp started without the script writes no logs/play.log (issue #5489), and RomBox can't redirect its output; graphics cards of 8-12 GB want --console series-s, which this draft doesn't pass; the NVIDIA nv-profile step needs administrator rights and is left to the player; title folder 7952987A from the README and the catalog's own profile, not traced in code."
+}

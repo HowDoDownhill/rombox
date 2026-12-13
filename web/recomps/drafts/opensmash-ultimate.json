@@ -1,0 +1,61 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    },
+    {
+      "id": "prodkeys",
+      "role": "key"
+    },
+    {
+      "id": "titlekeys",
+      "role": "key",
+      "optional": true
+    }
+  ],
+  "prepare": {
+    "program": "recomplauncher-prepare.cmd",
+    "args": [
+      "-Game",
+      "{input:game}",
+      "-ProdKeys",
+      "{input:prodkeys}",
+      "-TitleKeys",
+      "{input:titlekeys}",
+      "-AcceptLicense"
+    ],
+    "cwd": "{install}",
+    "label": "Building OpenSmash from your copy of the game (about 40 to 45 minutes the first time)",
+    "done": [
+      "{install}/build/ssbu.exe"
+    ],
+    "timeout": 4500
+  },
+  "start": {
+    "program": "OpenSmash.exe",
+    "args": [
+      "--play"
+    ],
+    "cwd": "{install}"
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "ini",
+        "file": "{install}/config/display.ini",
+        "always": {
+          "window": "borderless"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/save",
+    "{install}/miis",
+    "{install}/config"
+  ],
+  "rating": "gold",
+  "rating_note": "The first start builds the game from your copy, which takes 40 to 45 minutes.",
+  "notes": "Untested in RomBox. Draft, not in the repo: five things. (1) The catalog's Windows file is the bare OpenSmash.exe launcher; the package with the project, recomplauncher.json and recomplauncher-prepare.cmd is OpenSmash-v0.5.9-Windows-x64.zip (.github/workflows/release.yml:7-8,190-198), so the catalog asset must change or recipes must be able to pick the release file. (2) The game input is a folder (base .xci/.nsp, 13.0.5 update .nsp, DLC). (3) Two more file inputs: prod.keys and title.keys. (4) -AcceptLicense is the player's own consent to Microsoft's license terms for the C runtime and Windows SDK; RomBox must ask once in its own UI and add it only then (the manifest marks the option license + required). (5) The setup downloads about 570 MB of compiler into deps\\ (tools/install_opensmash.ps1:25-31), or falls back to Visual Studio Build Tools through winget, a few GB, installed system-wide (:420-435), then builds for 40-45 minutes. Checked at tag v0.5.9 (main == tag, 066ca1e). recomplauncher.json: prepare recomplauncher-prepare.cmd -Game {input:game} -ProdKeys {input:prodkeys} -TitleKeys {input:titlekeys} with option -AcceptLicense; start OpenSmash.exe --play; saves {install}/save, {install}/miis. tools/recomplauncher_prepare.ps1:24-31 parameters, :41-51 copies the key files into dump/recomplauncher_keys, :53-56 runs install_opensmash.ps1 -NoWizard -NoUpdate -NoFirmware, prints 'progress <0..1> <text>', exit 0 when built. OpenSmash.Launcher/Program.cs:24-46 --play starts build/ssbu.exe and waits, no window or update check (survey). Fullscreen: runtime/gpu_display.c:300-303 display.ini is SSBU_DISPLAY or config/display.ini (runtime/config_folder.h: config/ in the port folder); :216-221 window = windowed|borderless|fullscreen; :311-315 a missing file gets the default written, and a file that exists is read as it is, missing keys keeping their defaults (OpenSmash.Launcher/SettingDefaults.cs:7-19 window default windowed). borderless is the whole monitor (LauncherForm.cs:361 'Borderless (whole monitor)'). Uncertain: whether ssbu.exe --online with no signed-in account shows anything before the title screen; open PR #792 adds an in-game news popup. The catalog also lists ssbu-recomp (OpenSmash-Ultimate/ssbu-recomp, runtime zip, 'soon', setup from an unpinned branch zip); not drafted."
+}

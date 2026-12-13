@@ -1,0 +1,24 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "marioparty3.n64.us.1.0"
+  },
+  "start": {
+    "args": [
+      "--boot"
+    ]
+  },
+  "saves": [
+    "{install}/saves",
+    "{install}/mods",
+    "{install}/mod_config",
+    "{install}/mods.json",
+    "{install}/general.json",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/sound.json"
+  ],
+  "rating": "gold",
+  "rating_note": "Starts straight into the game.",
+  "notes": "Checked at v0.2.88 (runtime cdf5abb, RecompFrontend b2c5c18, N64Recomp-browser 5e073bf patches; the patch's util/file.cpp hunk only adds browser code and its graphics-tab hunk only adds texture options). game_id \"marioparty3.n64.us.1.0\" src/main/main.cpp:346, rom_hash 0x39f865d6ec68e629 :343, mod_game_id :347. --boot is parsed at src/main/main.cpp:449-450; the launcher-update callback (src/main/main.cpp:411-426) calls recomp::start_game and recompui::hide_all_contexts (:424) on the launcher's first frame when recomp::is_rom_valid, else it prints \"--boot: no valid stored ROM\" and leaves the launcher up. The source labels it a development flag and the README doesn't list it, so a later release could drop it. main doesn't pass argc/argv to the runtime, so the runtime's --game does nothing here. Config folder: recompui::file::get_app_folder_path() registered at src/main/main.cpp:520; main keeps the working directory when assets/ is in it. Settings come from RecompFrontend b2c5c18: portable.txt in the working directory makes it the config folder (recompui/src/util/file.cpp:62-64); graphics.json is the \"graphics\" config (recompui/include/recompui/config.h:49) and wm_option (config.h:55) is an enum option whose \"Fullscreen\" key (recompui/src/config/ui_config_tab_graphics.cpp:41, added at :295) runtime cdf5abb saves and reads by key (librecomp/src/config.cpp:65 file name, :381 save, :482 load; a missing key keeps its default), so the family's fullscreen entry applies. saves restates the family's list: the catalog manifest's own saves list replaces it and holds only saves/ and folders outside the install. Untested in RomBox: read from source only."
+}

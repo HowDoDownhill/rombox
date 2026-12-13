@@ -1,0 +1,16 @@
+{
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{config}/infamous-launcher/settings.json",
+        "always": {
+          "display_mode": "Borderless"
+        }
+      }
+    ]
+  },
+  "rating": "gold",
+  "rating_note": "Needs your game as a folder: the base game with update 1.07 copied over it.",
+  "notes": "Untested in RomBox. Draft, not in the repo: the game is a folder dump (base 1.00 with update 1.07 copied over it, CUSA00223 or CUSA00004) and RomBox can only hand over a single file today; and the only fullscreen setting is in %APPDATA%/infamous-launcher/settings.json, outside the install folder, which RomBox won't write (RecompSetup AddConfigStep leaves files outside the install folder alone). Checked at tag v2026.12.05-6eeab66. The catalog launcher manifest already gives start 'inFAMOUS Second Son.exe' --play --game {game}. port/launcher/infamous_launcher_qt.py:34-35 --play runs infamous_run.main before any window; port/launcher/infamous_run.py:1386-1440 main, :1456-1470 --game; check_game :716-772 prints problems and exits 1 with no dialog. The first start builds its shader job list headless and the game shows its own Compiling shaders screen, no input. Fullscreen: infamous_run.py:442-444 settings at %APPDATA%/infamous-launcher/settings.json; :426 display_mode Windowed|Borderless|Fullscreen; :463-471 only Windowed and Borderless remain, saved Fullscreen becomes Borderless, and a new installation (no saved file) starts Borderless; :1323-1327 each start writes display_mode into the game's tlg.ini from those settings. So with no saved settings it starts borderless fullscreen on its own; a player who chose Windowed in the launcher stays windowed until that file can be written. Value written as the plain string Borderless (ConfigFiles keeps text that isn't JSON as a string). Uncertain: a settings file holding only display_mode makes the launcher treat it as saved settings (:460-462 settings_rev); the other keys take defaults (:453-457)."
+}

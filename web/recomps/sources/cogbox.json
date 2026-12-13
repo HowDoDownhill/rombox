@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "shagg88/cogbox",
+  "host": "gitlab.com",
+  "name": "COGBox",
+  "game": null,
+  "origin": "x360",
+  "games": [
+    { "name": "Gears of War" },
+    { "name": "Gears of War 2" },
+    { "name": "Gears of War 3" },
+    { "name": "Gears of War: Judgment" }
+  ],
+  "found": {
+    "where": ["user suggestion, 2026-12-13"],
+    "description": "Native Windows and Linux versions of the four Xbox 360 Gears of War games, by static recompilation, with a launcher (COGBox) that sets up your own copy of each game and its title update.",
+    "license": "MIT",
+    "stars": 21,
+    "release": "0.7.5.2",
+    "released": "2026-12-11",
+    "files": { "windows": "COGBox-0.7.5.2.7z", "linux": "COGBox-linux-0.7.5.2-x86_64.AppImage" },
+    "has_recomplauncher_json": false,
+    "flags": ["its GitHub account is suspended (README)", "games still sold by Microsoft through Xbox backward compatibility", "IGDB ids not set"]
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "bm64_us"
+  },
+  "rating": "silver",
+  "rating_note": "Press Start Game once in its menu.",
+  "notes": "Checked at v1.0.0 (runtime 0bb76b0, in-repo Zelda64Recomp-template UI, no RecompFrontend). game_id \"bm64_us\" src/main/main.cpp:357, rom_hash 0xc4c0b74bbb696426 :355, mod_game_id :358. Settings come from the Zelda64Recomp-template config: src/game/config.cpp:136-139 returns the working directory when portable.txt is there, registered at src/main/main.cpp:596; graphics.json is src/game/config.cpp:23, wm_option is written at src/game/config.cpp:97 and read with from_or_default at src/game/config.cpp:112, serialised as \"Fullscreen\" by runtime 0bb76b0 ultramodern/include/ultramodern/config.hpp:91. The family's fullscreen entry applies. The placed ROM skips the ROM picker; Start Game is still needed. argc/argv are discarded and runtime 0bb76b0 predates #153. Untested in RomBox: read from source only."
+}

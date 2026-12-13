@@ -1,0 +1,39 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "castlevania2.n64.us"
+  },
+  "place": [
+    {
+      "from": "{input:game}",
+      "to": "{install}/rom.z64",
+      "convert": "z64"
+    }
+  ],
+  "start": {
+    "env": {
+      "LOD_ZELDA_WAIT_FOR_START": "0"
+    }
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{install}/graphics.json",
+        "always": {
+          "window_mode": "Fullscreen"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/saves",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/audio.json",
+    "{install}/cheats.cfg"
+  ],
+  "rating": "gold",
+  "rating_note": "Starts straight into the game.",
+  "notes": "Checked at v0.2.29 (runtime fliperama86/N64ModernRuntime 97506ce, own Zelda-style menu built in by default: CMakeLists.txt:501-503; no RecompFrontend). game_id \"castlevania2.n64.us\" src/main/main.cpp:2431, rom_hash 0x0BF827D4AC27A631 include/lod/target_rom.hpp:17 (via main.cpp:2428), mod_game_id empty (mods off). The ROM goes in as rom.z64 in the working directory: discovery takes it first (src/main/main.cpp:2464-2467, :3533-3543) and the game itself reads it for its NI tables (src/main/lod_init.cpp:124, :542). Validation copies it to the stored castlevania2.n64.us.z64 with select_rom, so the family's placement is replaced (that file must not be a hard link to the player's). LOD_ZELDA_WAIT_FOR_START=0 turns off waiting at the launcher (src/main/main.cpp:3701-3709); the game then validates and starts 500 ms after launch (:4193, :4234, :3695-3698, start_game at :3630). Fullscreen differs from the family: graphics.json is config_path/graphics.json (:563-565) and the key is window_mode (written :1231, read :1268), serialised as \"Fullscreen\" by 97506ce ultramodern/include/ultramodern/config.hpp:94-97; the default is Windowed (:1215). Config folder: portable.txt in the working directory (:4040-4065) makes it config_path (:4098-4104, registered :4145). Saves go to config_path/saves (97506ce librecomp/src/pi.cpp:104, :131-133); audio.json and controls.json :567-573, cheats.cfg :2669. Uncertain: the auto-start path calls start_game without hiding the launcher, and the UI shows the launcher whenever nothing is shown and no game has started (src/ui/ui_state.cpp:748-751). If the first UI frame comes before the 500 ms start, the launcher could stay over the game until Start Game is pressed (then it behaves like silver). Untested in RomBox: read from source only."
+}

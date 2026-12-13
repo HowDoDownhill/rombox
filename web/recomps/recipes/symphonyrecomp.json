@@ -1,0 +1,49 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "start": {
+    "program": [
+      "sotn.exe",
+      "run.sh"
+    ],
+    "args": [
+      "--disable-updated"
+    ],
+    "cwd": "{install}"
+  },
+  "config": [
+    {
+      "format": "json",
+      "file": "{install}/settings.json",
+      "game_path": "system/discPath",
+      "ensure": {
+        "options/notices.SymphonyRecompBetaAck": "true",
+        "options/interface.big_picture_asked": "true",
+        "options/updates.check_on_startup": "false"
+      }
+    }
+  ],
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{install}/settings.json",
+        "always": {
+          "options/display.fullscreen": "true"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/carda.sav",
+    "{install}/cardb.sav",
+    "{install}/settings.json"
+  ],
+  "rating": "gold",
+  "rating_note": "Goes straight into the game. Use the USA disc as a single .chd file. Windows needs Microsoft .NET 10 installed.",
+  "notes": "Checked at SymphonyRecomp tag v1.3.0p (runtime submodule BlackLabelHQ/RecompOne a210ab9). Untested in RomBox. Was hidden as 'built from source that isn't public'; that is wrong: the game project, RecompOne and the mods are public. The release workflow checks out the private BlackLabelHQ/SymphonyDiscSource (the game disc) and recompiles it in CI, so the release holds code generated from the disc, which is also true of every N64Recomp release. The player still supplies the disc. Whether RomBox lists it is a policy call, flagged in the report. Program: the Windows zip holds sotn.exe (RecompOne.SoTN.csproj:7 AssemblyName sotn; zip listing checked 2026-12-13); Linux ships sotn plus run.sh, which finds or installs the .NET 10 runtime and execs sotn with the same arguments (run.sh, release.yml:118-120). Builds are framework-dependent (release.yml:86-92 --self-contained false), so Windows needs the .NET 10 runtime. Settings: settings.json in the working directory (RecompOne Runtime/Config/Settings.cs:10), shape {system:{discPath,...}, options:{flat dotted keys}} (Settings.cs:128-132, 200-206); camelCase, case-insensitive names (Settings.cs:13-18); SystemSettings.DiscPath (Runtime/Config/SystemSettings.cs:7). The file existing clears FirstBoot (Settings.cs:188). Startup gate: the non-closable beta notice blocks until options 'notices.SymphonyRecompBetaAck' is true (Program.cs:17; UI/Popups/StartupNoticePopup.cs:22-24, 39-42; UI/ImGuiInterface.cs:15; Runtime/Host/HostWindow.cs:466-467). Then WaitForValidDisc loops until system.discPath exists and passes DiscCheck (HostWindow.cs:469-476; ImGuiInterface.cs:32-34 opens the picker otherwise). Disc check: SLUS_000.67 must be on the disc, Japanese and European copies are refused (misc/DiscCheck.cs:12-18, 44-70). Formats: .chd, .cue, or any file with CHD magic (Runtime/Cdrom/Disc/DiscImage.cs:22-28); a .cue needs its .bin files beside it (CueBinImage.cs:142), so a single downloaded file must be .chd. args[0] goes to Entry.Run as cuePath but only after WaitForValidDisc (Program.cs:49; Recompiler/CodeGen/EntryWriter.cs:24-26), so no disc argument is passed. Big Picture question: Onboarding.FirstBoot only runs on a first boot (UI.BigPicture/Session/Onboarding.cs:9) and 'interface.big_picture_asked' defaults to true (UI.BigPicture/BigPictureOptions.cs:6); set anyway. Updater: --disable-updated turns it off (Runtime/Updates/AutoUpdater.cs:16, 69-73); 'updates.check_on_startup' (AutoUpdater.cs:32) set false as well. Fullscreen: options 'display.fullscreen' bool, default false (Runtime/Config/RuntimeOptions.cs:31; Option.cs:87), read when the window is created (HostWindow.cs:112), saved by F11 and the menu (HostWindow.cs:320-323). Memory cards carda.sav/cardb.sav relative to the working directory (SystemSettings.cs:8-9). RECOMPLAUNCHER_* variables are not read by this program (only SteamDeck is, Runtime/Host/InputManager.cs:343)."
+}

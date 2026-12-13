@@ -1,0 +1,54 @@
+{
+  "notes": "Untested in RomBox: read from the source at tag 3.0.0 (commit deb091c), libultraship pin 6b861a6. Data folder: libultraship GetAppDirectoryPath returns \".\", the working directory, on Windows, and $SHIP_HOME on Linux when set (6b861a6 src/ship/Context.cpp:500-550); Ghostship 3.0.0 never sets SHIP_HOME itself (only Info.plist:40). So cwd = {install} keeps ghostship.cfg.json (src/port/Engine.cpp:209), sm64.o2r and saves in {install}. First start on Windows: positional arguments become ROM paths (Engine.cpp:683-688); after the Windows checks (:783-870, refusing %TEMP%, a read-only folder or a OneDrive path) they reach ES_EXTRACT_ARGS (:867, :879). A ROM that passes GameExtractor::RunStandalone is extracted to <data>/sm64.o2r with no question, then args.clear() and ES_VERIFY (:903-940). With sm64.o2r already there the same argument asks \"Confirm Re-extract\" (:905-927), so the ROM is passed only while {install}/sm64.o2r is missing. RunStandalone accepts only the raw file whose SHA-1 is Super Mario 64 (US) 9bef1128717f958171a4afac3ed78ee2bb4e86ce or (JP) 8a20a5c83d6ceb0f0506cfc9fa20d8f438cafe51 (src/port/GameExtractor.cpp:37-40, :72-77), i.e. a big-endian .z64, so place converts the player's copy to z64 order. A copy that fails shows \"Ghostship ROM Error\" and then a \"Run Ghostship?\" Yes/No popup (:879-899, :944). Linux: at 3.0.0 ES_PORT_ARCHIVE goes straight to ES_EXTRACT off Windows (:752-760), so the argument is ignored and the first start asks two mouse-only questions (\"No O2R files found\" :964-976, \"ROM found\" :1008-1030); fixed on develop by PR #274, not released. The catalog serves only the Windows zip. Updates: a sm64.o2r whose major or minor version differs, or whose ROM CRC is unknown, is deleted with an \"Outdated ROM Archives\" popup (Engine.cpp:170-172, :673-681, :729-735); that one start then asks the extraction questions, and the next start passes the ROM again. Fullscreen: Window.Fullscreen.Enabled read from the window's config at creation (6b861a6 src/fast/Fast3dWindow.cpp:117), the config being ghostship.cfg.json (Engine.cpp:208-216), dotted keys nested (src/ship/config/Config.cpp:29-41). Saves: saves/ (src/port/data/Saves.cpp:18), mods/ (Engine.cpp:390), randomizer/ (src/port/Rando/Rando.cpp:22), permissions.json (src/port/permissions/Permissions.cpp:17). Program names: Ghostship.exe (.github/workflows/main.yml:127, :159) and ghostship.appimage (:436). Startup also runs a Satella relay fetch that needs no input (Engine.cpp:1094-1108).",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "place": [
+    {
+      "from": "{input:game}",
+      "to": "{data}/sm64.z64",
+      "convert": "z64"
+    }
+  ],
+  "start": {
+    "program": [
+      "Ghostship.exe",
+      "ghostship.appimage"
+    ],
+    "cwd": "{install}",
+    "env": {
+      "SHIP_HOME": "{install}"
+    },
+    "args": [
+      {
+        "args": [
+          "{data}/sm64.z64"
+        ],
+        "if_missing": "{install}/sm64.o2r"
+      }
+    ]
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{install}/ghostship.cfg.json",
+        "always": {
+          "Window/Fullscreen/Enabled": "true"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/saves",
+    "{install}/ghostship.cfg.json",
+    "{install}/mods",
+    "{install}/randomizer",
+    "{install}/permissions.json"
+  ],
+  "rating": "gold",
+  "rating_note": "The first start turns your Super Mario 64 ROM into the game's files by itself, then the game opens. Needs the US or Japanese N64 version. On Linux the first start asks two questions that need a mouse."
+}

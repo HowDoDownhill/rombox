@@ -1,0 +1,364 @@
+# Recomps without RecompLauncher
+
+RomBox finds, installs, sets up and starts recomps itself. RecompLauncher's public catalog says
+which recomps exist and where their releases are. RomBox's own recipes do the setup: they give the
+recomp the player's ROM, set its defaults and controls, and tell save sync where its saves live.
+
+Decided on 2026-12-12. RecompLauncher integration (`RecompLauncher.cs`, `RecompLauncherInstaller.cs`)
+stays until step 8 imports existing installs, then goes.
+
+## Why
+
+RomBox currently reads and writes RecompLauncher's private `library.json`, starts games through its
+`--play` wrapper, and sends players to its WebView2 window to install. Each of those broke at some
+point: the file format is undocumented, the wrapper process hides the game's own lifetime from the
+close hotkey, and the window loses the controller under Steam Input.
+
+## Decisions
+
+- **Catalog.** From 1.5.0 RomBox reads only its own list (see "RomBox's own list" below),
+  `https://howdodownhill.github.io/rombox/recomps/index.json`, because RecompLauncher's catalog
+  states no license. RomBox asks for it at most once an hour with `If-None-Match`, so an unchanged
+  list costs a few bytes. The copy on disk is used when the site is down. Kept in
+  `recomps/_catalog/index.json`. The RecompLauncher menu entries (install, move, open) were
+  removed in 1.5.0; recomps already installed through RecompLauncher are still read from its
+  `library.json` and started through it.
+- **No catalog media.** A recomp shows the art of the game it converts, from the player's library.
+- **Only games the player has.** A recomp is listed only against a game in the library, of the
+  console the recomp came from. Matched by IGDB id (`about.igdb` in the catalog, `igdb_id` from
+  RomM), or by name when either side has no id.
+- **Only copies the recomp accepts.** When the recomp's manifest lists accepted dumps and RomM has a
+  CRC32 for the copy, the checksum decides. Otherwise demos, prototypes, kiosk and LodgeNet copies,
+  hacks, bad dumps and other special releases are turned down by their name tags, and a retail copy
+  stays listed until a recipe says which versions the recomp takes.
+- **One card per game.** The card carries a Recomp badge. Play With... lists the emulator and every
+  installed recomp of that game by project name; Play uses the last one picked. Recomps not yet
+  installed are offered under Get a Recomp.
+- **Recipes are downloaded.** RomBox's own setup for each recomp comes from a file it downloads
+  from gh-pages, kept up to date by the daily pass. Nothing about a recomp's setup ships with the app.
+- **Installs live in `recomps/<id>/`** inside RomBox's folder, with a portable marker where the
+  recomp supports one, so its data stays beside it.
+
+## What the catalog gives us
+
+Per entry: `repo`, `tag`, `version`, `systems`, `assets` (file name pattern per OS), `files` (exact
+file name and sha256 per OS, not always every OS), `about.igdb`, `needs`, and for multi-game recomps
+a `games` list with each game's own IGDB id. `soon` entries have nothing to download and are skipped.
+`replaced` maps old ids to new ones.
+
+About a quarter of entries carry a `launcher` manifest (`recomplauncher.json`, format 1):
+
+| Field | Use in RomBox |
+| --- | --- |
+| `inputs` | What the player provides. `dumps` (name, size, crc32 per region, revision and byte order) feed the ROM check. `extract` names an unpacker (`xdvdfs`, `iso9660`). |
+| `prepare` | A one-time run of the recomp's own program with arguments, finished when every `done` file exists. |
+| `start` | Program per OS, arguments and environment, with `{install}`, `{data}`, `{input:<id>}` and a few other placeholders. |
+| `saves` | Paths for save sync. |
+| `config`, `settings` | Settings files, their defaults and choices. Candidates for RomBox's settings pages. |
+| `exit_codes` | What a failed start means, for the message the player sees. |
+
+The download URL is `https://github.com/{repo}/releases/download/{tag}/{file}`, so installing needs
+no GitHub API call and no rate limit applies. The sha256 is checked before anything is unpacked.
+
+## Recipes
+
+RomBox's own setup, layered over the manifest. Where both say something, the recipe wins.
+
+Recipes are never shipped with the app. RomBox downloads them the same way it downloads the
+catalog: one file, `recomps/recipes.json` on gh-pages, asked for at most once an hour with
+`If-None-Match`. The last copy downloaded is kept beside the catalog only so an installed recomp
+can still start offline. A recipe fix or a recipe for a new recomp reaches players as soon as it is
+merged, with no RomBox release.
+
+```json
+{
+  "format": 1,
+  "families": {
+    "n64recomp": {
+      "vars": { "game_id": "" },
+      "files": [{ "path": "{install}/portable.txt", "text": "" }],
+      "place": [{ "from": "{input:game}", "to": "{install}/{game_id}.z64", "convert": "z64" }],
+      "start": { "cwd": "{install}" }
+    }
+  },
+  "recomps": {
+    "zelda64recomp": { "family": "n64recomp", "vars": { "game_id": "mm.n64.us.1.0" }, "accepted_dumps": [ ... ] },
+    "nx2navi": { "hide": "RomBox leaves it out: ..." }
+  }
+}
+```
+
+A family or recipe holds any manifest field (`start`, `prepare`, `config`, `inputs`, `saves`,
+`folders`, `games`, `exit_codes`, `game`) plus RomBox's own: `files` (text files to write, `when`
+missing or always), `place` (link or copy an input to a path, `convert: z64`),
+`start.cwd`/`prepare.cwd`, `start.follow` (the game's own program name, when `start` runs a
+launcher that starts it and exits; RomBox tracks that process for up to 90 s of looking),
+conditional arguments (`{"args": [...], "if_missing": path}` or `"if_exists"`, a path in the
+recomp's folder, checked at each start), `fullscreen` (see below) and `vars` (extra placeholders).
+A recipe adds `family`, `hide`, `accepted_dumps`, `rating`, `rating_note` and `notes` (for
+reviewers, left out of the built file). Objects merge key by key; other values replace; a `null`
+removes what a lower layer said.
+
+`format` is the recipe format version. A RomBox that does not know the format ignores the file and
+falls back to the catalog's manifest, so a newer format never breaks an older app.
+
+Most recomps share a runtime (N64Recomp/N64ModernRuntime, XenonRecomp/ReXGlue and a few others),
+and the runtime decides where the ROM goes and what the config files look like. The heavy work is
+in the family templates. A recomp's recipe is mostly its family and its accepted dumps.
+
+The source is kept for review as one file per family and per recomp under `web/recomps/` on main.
+Merging a change there builds `recipes.json` and publishes it to gh-pages.
+
+A recipe only ever points at files inside the downloaded, checksum-verified release and the
+recomp's own folder. It cannot name a URL to download or a program outside the install.
+
+## Build order
+
+1. **Catalog sync and matching.** Done: `RecompCatalog.cs`, matching in `RecompLibrary.cs`.
+2. **One card per game.** Done: installed recomps attach to their game (`RecompLibrary.Merge`),
+   Play asks once and remembers (`[PlayWith]` in config.cfg), Start menu has Play With..., Get a
+   Recomp and Remove a Recomp. The netplay lobby ignores recomps.
+3. **Installer.** Done: `RecompInstaller.cs`. Downloads the catalog's file for this computer (the
+   Windows one through Proton on Linux when there is no Linux build), checks its sha256, unpacks
+   zip/7z (bundled 7-Zip), tarballs and RAR (`tar`), AppImages (`--appimage-extract`, run as a
+   folder) and single portable `.exe` files, unwraps one top folder, and swaps old release files
+   for new ones with a rollback. `recompdata/` and anything else the game wrote stay. Only files
+   whose catalog scan is green, or yellow and reviewed, are offered. Records go in
+   `recomps/_installed/<id>.json`. Start: manifest `start` (program, args, env, placeholders),
+   or the program picked at install; the `RECOMPLAUNCHER*` variables are set so recomps skip their
+   own launcher and updater. A manifest `prepare` that hasn't run blocks the start with a message
+   until step 4. `--recomp-install=<id>` / `--recomp-uninstall=<id>` run one and quit.
+4. **Recipe engine.** Done: `RecompRecipes.cs` downloads `recomps/recipes.json` (hourly, ETag,
+   through `CachedDownload.cs`, shared with the catalog) and layers family, manifest, recipe.
+   `RecompSetup.cs` turns the result into a launch plan: `files`, `place` (with `convert: z64`)
+   and `config` (ini/toml/json; `new`, `ensure`, `always`, `game_path`) are written first, then
+   `prepare` runs once (default options on, `timeout`, `done` files, `version`; the finish is
+   stamped in the install record), then `start`. Optional inputs RomBox lacks drop their arguments;
+   required ones, and game inputs with `extract`/`into`, stop the start with a message.
+   Multi-game recomps pick their `games` entry by name. `exit_codes` become the message shown when
+   the recomp closes with that code. Writes and programs outside `recomps/<id>/` are refused.
+   Remove keeps `recompdata` and every save folder the setup lists inside the install. With no
+   start program anywhere, Play asks once which program starts it (`PcGames` scoring; a clear
+   winner is used without asking). Recipe `hide` removes a recomp from Get a Recomp, and
+   `accepted_dumps` overrides the manifest's. `--recomp-plan=<id>` prints a plan and writes its
+   files without running anything. Sources are in `web/recomps/`, built by
+   `tools/recomps/build_recipes.py`; the five left-out recomps are hidden there. Not yet published
+   to gh-pages.
+5. **N64Recomp family.** Recipes written: `families/n64recomp.json` (portable.txt, the ROM placed
+   as `{install}/<game_id>.z64`, working directory the install folder, saves/settings/mods kept on
+   removal), `recipes/zelda64recomp.json` and `recipes/starfox64recomp.json`, both silver (one
+   Start Game press). `place` makes a hard link when the ROM needs no byte-order change (no extra
+   space; removing the link leaves the player's file; the runtime deletes a mismatching stored ROM,
+   which then only removes the link) and copies only across drives or to convert. Verified on
+   Star Fox 64 Recompiled 1.0.3: link made, XXH3-64 of the placed ROM matches `rom_hash`. Started
+   2026-12-13 with RomBox's planned program, folder and environment (run by hand, outside Play):
+   it wrote its settings beside the program (portable mode took) and kept the linked ROM (the
+   runtime deletes one that fails its check). Zelda64Recomp needs a Majora's Mask ROM to test.
+6. Family survey of the whole catalog, then the daily pass below.
+7. Save paths into `SaveSyncManager`.
+8. Import RecompLauncher installs (read its `library.json` once, adopt the folders, follow
+   `replaced` ids), then remove the RecompLauncher code and Start menu entries.
+
+## Survey of the most played recomps (2026-12-12)
+
+The 30 most-played recomps that couldn't be started from the command line by the catalog's
+manifest, read at source level. Clones and full reports were in the session scratchpad; the
+conclusions are here.
+
+**Pull requests are a weak lever.** The projects with the most players are the least open to them:
+
+- N64Recomp (Zelda64Recomp, N64ModernRuntime, RecompFrontend): CONTRIBUTING bans AI-assisted
+  contributions outright, and on 2026-12-12 the maintainer closed requests for a launcher
+  handoff format as not planned ("not interested in supporting any third party launcher
+  standard"). Games also update their runtime pin rarely (Zelda: 16 months).
+- UnleashedRecomp bans AI-generated contributions of any kind. Dusklight won't take primarily
+  AI-generated ones. HarbourMasters (Shipwright, 2Ship and the rest) take AI-assisted code with
+  disclosure and a hand-written description, and on 2026-12-12 said they "do not support or
+  endorse 3rd party launchers". mm3d-dekui bans substantial AI code; Luigi's Mansion's ban is the
+  upstream lm-decomp's (a full ban), while the recomp itself has no rule.
+- Open to AI-assisted PRs: LAS Recomp (target `develop`; "by hand, with AI assistance or anything
+  in between are equally welcome", no disclosure rule found), OpenSmash-Ultimate (with
+  disclosure). The 2026-12-13 survey adds CTR Nitro-Fueled, BLACK XBE, Let's Go and sms-launcher.
+
+Any PR to these projects is the user's own call, written and sent by them.
+
+**Most already have a way in without a PR**, so the work is recipes:
+
+| Recomp | Way in today |
+| --- | --- |
+| N64Recomp games | Write the ROM, big-endian and padded to 4 bytes, as `<config>/<game_id>.z64`; XXH3-64 must match the game's `rom_hash`. Config is `%LOCALAPPDATA%\<program_id>`, `~/.config/<program_id>` or `$APP_FOLDER_PATH`, or the working directory with `portable.txt` there. Start with the exe's folder as the working directory. The player still presses Start Game once, except in DK64 (`--game dk64`), Dinosaur Planet (`--skip-launcher --game dino-planet`), Conker (`start_game_directly`), Snap 64 (no menu), Rush 2, Wave Race 64 (ROM as first argument) and n64hub's games (`--boot`). Runtime PR #153 (merged as cdf5abb) adds `--game <mod_game_id>` for the rest once each game pins it and passes argc/argv. |
+| Shipwright, Ghostship, 2Ship | Working directory is the data folder on Windows (`SHIP_HOME` on Linux). Pass the ROM path as the only argument while the `.o2r` is missing, never after (it asks to re-extract). Shipwright asks "Run SoH?" once, in an in-game popup (`gSettings.ControlNav=1` should let a controller answer it; untested). 2Ship 5.0.1 no longer asks (PR #1882). SpaghettiKart takes no arguments: ROM in the working directory, two message boxes. |
+| Dusklight | `Dusklight <disc image> --user-dir <data>` |
+| Wind Waker HD | `"Wind Waker HD.exe" --console-setup --image <disc> --data-dir <data> --yes --no-launch`, then `--data-dir`/`--user-dir` |
+| Tenkaichi 3 | `-setup --install <iso>`; `BT3_DATA`, `BT3_SAVES`, `BT3_SETTINGS`, `BT3_UPDATE_CHECK=0` |
+| Nebula (Galaxy) | `nebula-import import <disc> --output <dir>`, then `--pak --data --saves --settings` |
+| Luigi's Mansion | `--us-disc <iso> --setup-auto`, `LM_PORTABLE=1`, `LM_UPDATE_CHECK=0` |
+| Super Mario World | `--rom <file>` skips its launcher; saves go beside the exe whenever that folder is writable |
+| NSMB Wii | No arguments allowed; write `paths.dvd_root` in `Config.toml` or a `game` folder beside the exe; `portable.txt`; `NSMBW_NO_UPDATE_CHECK=1` |
+| LAS / Let's Go | `--play` (a bare flag) with the game folder as a separate argument, `LARECOMP_DATA_ROOT`. LAS v0.6.3 builds once with `LARECOMP_LAUNCHER_EXTRACT=<folder>`; its next release has `--prepare`. Let's Go's headless `--prepare` is open as PR #60 |
+| Unleashed | `--use-cwd` with an installed `game/` folder; the install itself is only its wizard |
+| larp | `larp.exe run <exe> --execute`, `LARP_DATA_DIR` |
+| Bloodborne, SotC, Uncharted, iss | Python launchers with `--play`; the game folder comes from their own settings file, so the recipe writes that file |
+| CTR Nitro-Fueled | A C++ Dear ImGui launcher with `--play`; the merged 1.21 folder at `CUSA13795-1.21` beside it |
+| iss-pc, AstroHybrid | Their own `recomplauncher.json` covers it |
+| mm3d-dekui, OpenSmash | The catalog has no manifest for either (`launcher: null`). mm3d-dekui v1.1.0 reads `game/mm3d.cci`; v2.0.0 adds `--prepare --game=`. The catalog serves OpenSmash's bare exe on Windows and its macOS tarball for Linux; the usable file is `OpenSmash-vX-Windows-x64.zip` |
+
+**Left out until they change:** NX2navi (moved to Triforce, off GitHub; its 0.12.0 zip is a
+handover window, and the updater checks SHA-256 but no signature), inFAMOUS Reborn (prebuilt exes
+committed, only a setup .exe released, no license), Symphony Recomp (its code is public, but CI
+builds from a private repo holding the game disc; recheck under the 2026-12-13 recipes), BLACK XBE (SDK fetched from an unpinned
+branch), sms-launcher (downloads a toolchain and builds on the player's PC). AstroHybrid's Windows
+builds are made by hand with binaries committed; it stays listed, flagged for review.
+
+## RomBox's own list (2026-12-13)
+
+RecompLauncher's catalog states no license or terms (its launcher's code is GPL-3.0; the catalog,
+site and manifest schema say nothing), and recomp.fyi's table needs written permission to copy.
+So RomBox builds its own list from the original sources only: GitHub, each project's own repo and
+releases, and IGDB. Neither of those lists is used as a seed.
+
+- **Listings:** `web/recomps/sources/<id>.json`, one per recomp: `status` (`listed`, `new` or
+  `rejected` with a `reason`), `repo`, `name`, `game`, `origin`, `igdb`, optional `games`,
+  `files` (a glob per OS when the automatic pick is wrong), `prerelease`, `cleared` (sha256s a
+  person checked after a yellow scan), and `found` (what discovery saw, for the reviewer).
+- **Discovery** (`tools/recomps/discover.py`): code search for `recomplauncher.json`,
+  `.recomp.json` and `.gitmodules` naming N64ModernRuntime, XenonRecomp or ReXGlue; repository
+  topics; open issues labelled `recomp-request` or `recomp-listing`. A repository becomes a `new`
+  listing only when its newest release has a Windows, Linux or macOS build. Game, console and IGDB
+  id are guesses. Flags: no license, archived, fork, pre-release, only installers, console still on
+  sale. At most 40 new a run.
+- **Build** (`tools/recomps/build_index.py`, nightly): for each `listed` recomp, the newest
+  release, the Windows and Linux file with GitHub's published sha256, the license, stars, and
+  `recomplauncher.json` from the release or the repo at that tag. A new release of a recomp whose
+  current release was checked waits under `next`; the checked one stays on offer. A recomp seen
+  for the first time is offered at once with `pending` files, which RomBox won't install. An
+  unchanged release reuses yesterday's details (about one API request per recomp a night).
+  Output `recomps/index.json` keeps the catalog's field names and holds the recipes too, so
+  switching RomBox is a change of address.
+- **GitLab** (2026-12-13): a listing with `"host": "gitlab.com"` is read through GitLab's API in
+  the same shapes as GitHub's. Release files there are links; their sha256 and size come from the
+  project's package registry, or a sibling `.sha256` file, or a one-time download. Index files from
+  outside GitHub carry `url`, which RomBox downloads from (the checksum check still applies).
+  Discovery searches GitLab projects by topic and by "recomp"/"recompiled" (gitlab.com offers no
+  public code search) and skips GitLab copies of GitHub repositories. Requests may link either.
+- **Virus checks** (`tools/recomps/scan.py`, hourly): up to 20 VirusTotal checksum lookups a
+  run (10 in the nightly run), about 490 a day against the free tier's 500. `pending` files first,
+  most-starred recomps first; a file VirusTotal hasn't seen becomes `unknown` and is retried once a
+  day at the hour its checksum picks. 3+ engines red, any flag yellow, none green. Nothing is
+  uploaded. A waiting release replaces the offered one once every file is green, or yellow with
+  its sha256 in the listing's `cleared` (which also marks it `reviewed` for RomBox).
+- **Review:** discovery commits to one standing branch, `recomps/found`, with one draft pull
+  request. Setting a listing to `listed` and merging lists it.
+- **Requests:** issue forms "Request a recomp" and "List my recomp". A labelled issue runs
+  discovery for just the requests at once. `recomps/request/` on gh-pages forwards to the form
+  with `?game=` filled in, for a link from inside RomBox.
+- **Running:** `.github/workflows/recomp-list.yml`, nightly at 06:17 UTC, on every push to main
+  that touches `web/recomps/` or `tools/recomps/`, and on request issues. The build publishes
+  `index.json`, `recipes.json` and the request page to gh-pages when they changed.
+
+Seeded with three recomps checked by hand: zelda64recomp, blocksphere, hangtimerecomp.
+
+### Fullscreen
+
+Every recomp starts fullscreen, every time (decided 2026-12-13). Each recipe that isn't hidden says
+how in `fullscreen`, itself or through its family: `config` (settings written with `always`, so a
+change in the recomp's own menu is undone at the next start), `args`, `env`, or a text saying why
+nothing is needed. `build_recipes.py` refuses a recipe that says nothing. It is its own key because
+`config` lists replace each other between layers and a recipe's own settings could drop it. The
+N64Recomp family sets `graphics.json` `wm_option` to `Fullscreen`; verified on Star Fox 64
+Recompiled, with its other settings kept.
+
+### Recipes written 2026-12-13
+
+45 recipes in `web/recomps/recipes/`, each read at the catalog's release tag with file:line in its
+`notes`; none started from RomBox yet except Star Fox 64 Recompiled. 27 gold, 12 silver, 1 bronze
+(Uncharted: a one-time OK box on 1.00 copies), 5 hidden. Silver N64 games (Banjo, Bomberman 64 and
+Hero, Dr. Mario, Goemon, Harvest Moon, Mario Kart, Mega Man, Star Fox, Zelda) need one Start Game
+press until each ships runtime `--game`. Dusklight is silver for its one-time crash-report consent
+window.
+
+Folder games (done the same day): a RomM game whose files sit in folders below its own (RomM's
+`has_multiple_files`, with a file's `file_path` deeper than the game's `full_path`) is unpacked
+with its folders kept into `roms/<system>/<fs_name>/`, and `{game}` is that folder (a PS3 copy
+gives RPCS3 its `EBOOT.BIN`, as the local library does). Games of several files side by side
+(.cue/.bin) unpack flat as before. Deleting a download now removes it from where it was unpacked;
+it used RomM's server-side paths. Untested with real data: the user's RomM holds no such game.
+That moved CTR, SotC, Bloodborne (`--run`, no write outside its folder), larp, LAS and NSMB Wii
+from drafts to recipes.
+
+Also done: a start program that the setup step creates is worked out after that step runs.
+
+Four drafts remain in `web/recomps/drafts/` (not built), each waiting on a decision:
+
+1. GoW Native and OpenSmash build the game on the player's PC, downloading build tools (40-75
+   min). sms-launcher is hidden for the same reason, while Wind Waker HD's recipe (a pinned,
+   SHA-256-checked compiler) is listed: one policy for all four.
+2. Nebula on Windows ships only a setup .exe, which RomBox refuses to install.
+3. iss-pc can only be set to fullscreen in a file under `%APPDATA%`, outside its folder.
+4. OpenSmash also needs key files, a Build Tools license answered in RomBox, and a different
+   release file than the catalog's.
+
+Hard links and the game's own writes: N64Recomp games write their stored ROM only after the player
+picks one in their picker and it passes the checksum, so a write through the link holds the same
+bytes. Games that rewrite it on every start (Wave Race 64, Castlevania: Legacy of Darkness) get
+their ROM somewhere else and keep their own copy. A recipe for a game that writes to the placed
+file must not place it at the game's own stored path.
+
+A catalog manifest's `saves` list replaces the family's (lists replace), so recipes for those
+games restate it.
+
+### Ratings
+
+Each recipe can carry a `rating` and a `rating_note`, judged with RomBox's own setup applied and
+counting the first start:
+
+- **gold:** Play goes straight into the game. Any one-time setup is RomBox's and needs no input.
+- **silver:** it goes through the recomp's own launcher or menu, and all of it works with a
+  controller.
+- **bronze:** it needs a mouse or keyboard at some point.
+
+RomBox shows the rating after the recomp's name in Get a Recomp and Play With, and lists gold,
+silver, unrated, then bronze. Recipes are what raise a rating, such as putting the ROM in place so
+the file picker never shows. The request forms ask how a recomp starts, as a first guess.
+
+## Daily pass
+
+Once a day, early morning. Most days nothing has changed and the pass ends after one request.
+
+1. Ask for the catalog with the last ETag. A 304 ends the pass.
+2. Compare it with the snapshot kept in the repo (`tools/recomps/catalog-snapshot.json`: id, tag,
+   file names and sha256, a hash of each manifest). Sort changes into new recomps, new releases,
+   changed manifests, removed recomps and renamed ids.
+3. For each new recomp or new release, list the Windows and Linux release archives without
+   downloading them (two HTTP range requests read a zip's directory) and match the file list against
+   each family's fingerprint.
+4. Check every recipe touched by a new release: its program and the files it relies on still exist.
+5. Draft recipe changes:
+   - new recomp in a known family: a recipe from the family template, with accepted dumps taken from
+     the project's README and the No-Intro names it gives
+   - recipe broken by a new release: read the release notes and fix it
+   - unknown family: written up for a person to look at
+6. Open one draft pull request against `web/recomps/` with the recipes and a summary, and update
+   the snapshot. It never merges. Merging builds `recipes.json` and publishes it to gh-pages, and
+   players have it within the hour.
+
+Steps 1 to 4 are a script (`tools/recomps/daily_pass.py`) that runs anywhere and writes a report.
+Steps 5 and 6 need judgment: reading READMEs, deciding which dumps a recomp takes, fixing a recipe.
+
+### Running it in the cloud with Claude
+
+A Claude Code cloud scheduled task (`/schedule`) can run the whole pass. It starts a cloud agent on
+a cron schedule against this repository on GitHub. The agent runs the script, does steps 5 and 6,
+pushes a branch and opens the draft pull request.
+
+What it needs:
+
+- the repository on GitHub with Claude's GitHub access, so the agent can clone, push and open PRs
+- network access from the cloud environment to `recomplauncher.com`, `github.com`,
+  `api.github.com` and `objects.githubusercontent.com`
+- the script and the family fingerprints from step 6 in place first, so each run has a fixed job
+
+On a day with no change the agent runs one script and stops. A day with new recomps costs one agent
+session of reading and drafting. A GitHub Action that runs steps 1 to 4 and starts the agent only
+when there is work would cost less, and needs more setup. Start with the scheduled task alone and
+move to that if the daily runs cost too much.

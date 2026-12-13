@@ -1,0 +1,29 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "start": {
+    "program": "Bloodborne.exe",
+    "args": [
+      "--run"
+    ],
+    "env": {
+      "BB_GAME_DIR": "{game}"
+    },
+    "cwd": "{install}"
+  },
+  "fullscreen": {
+    "env": {
+      "BB_FULLSCREEN": "1"
+    }
+  },
+  "saves": [
+    "{install}/user/savedata"
+  ],
+  "rating": "gold",
+  "rating_note": "Needs your game as a folder: the PS4 game with update 1.09 over it.",
+  "notes": "Moved from drafts 2026-12-13: it takes the game as a folder, which RomBox now downloads with its folders kept (roms/<system>/<game folder>); that download path is untested with real data. Untested in RomBox. Draft, not in the repo: the game is a folder dump (CUSA03173 etc. with the clean 1.09 update over it, eboot.bin, sce_module, sce_sys) and RomBox can only hand over a single file today; no PKG unpacker ships. This draft avoids the second blocker (the launcher's settings live in %APPDATA%) by skipping the launcher: Bloodborne.exe --run runs run.py directly. Checked at tag windows-v1.9.9. launcher/bbport_launcher_win.py:151-169 run_role: --run runs run.py inside the frozen exe; :7358 main dispatches it before any window. run.py:666-668 BB_GAME_DIR names the game folder, else default_game(); it fails with a message when eboot.bin is missing. run.py:579-583 user folder BB_USER_DIR, else <data>/user, data being BB_DATA_DIR or the port folder (launcher :36); run.py:521 saves in <user>/savedata. Fullscreen: gpu/shim/window.cpp:52-58 BB_FULLSCREEN=1 is fullscreen at the desktop's mode (borderless); BB_WINDOW_MODE=fullscreen would make it exclusive. Trade-off: --run skips the launcher's own settings (graphics presets, mods, DLSS/FSR choices) that bbport_launcher_win.py:1384ff turns into environment variables; the game uses run.py's defaults. The launcher route instead needs --play plus %APPDATA%/bbport-launcher/settings.json (bbport_launcher_win.py:39-40) holding game_dir and fullscreen true (:431), and that file must exist for --play to skip the window (:7398), so it needs RomBox to write outside the install folder. Uncertain: whether run.py alone sets every variable the game needs for a good default look (the launcher normally sets many); the game shows a MessageBox only on a fatal error (src/probe.c:149, survey)."
+}

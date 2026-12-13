@@ -1,0 +1,34 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "start": {
+    "program": "SuperMarioWorldSNESRecomp.exe",
+    "args": [
+      "--rom",
+      "{input:game}"
+    ],
+    "cwd": "{install}"
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "ini",
+        "file": "{install}/config.ini",
+        "always": {
+          "Graphics/Fullscreen": "1"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/saves",
+    "{install}/config.ini"
+  ],
+  "rating": "gold",
+  "rating_note": "Starts straight into the game.",
+  "notes": "Checked at snes-unify-20261205 (commit 777be02, snesrecomp 635c558, recomp-ui 5faf8cd). The Windows zip (listed 2026-12-13) holds SuperMarioWorldSNESRecomp.exe and smw-falcon-cache.exe at its root, so start.program names the game; it also ships config.ini. A ROM given with --rom or as the first bare argument skips the launcher (snesrecomp runner/src/host_args.c:144-153, runner/src/desktop/host_main.c:4643-4658). A SHA-256 mismatch is logged and the game continues (runner/src/launcher.c:100, :136). Without --config the working directory is anchored to the exe folder and config.ini is read there (host_main.c:4458-4469; EnsureConfigIniNextToExe :6630 writes defaults only when it is missing). Fullscreen: [Graphics] Fullscreen, 0 windowed, 1 desktop fullscreen, 2 with a mode change (config.ini at the tag; parsed in runner/src/desktop/config.c:635-636, applied in host_main.c:4866-4871). The [KeyMap] section also has a Fullscreen key (a hotkey), so the section matters. Saves: saves/save.srm, or saves/ips-coop/save.srm for the co-op build (src/main.c:164-166). Untested in RomBox: read from source only."
+}

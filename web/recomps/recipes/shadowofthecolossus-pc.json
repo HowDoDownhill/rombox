@@ -1,0 +1,36 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "start": {
+    "program": "SotC.exe",
+    "args": [
+      "--play"
+    ],
+    "env": {
+      "SOTC_GAME_DIR": "{game}"
+    },
+    "cwd": "{install}"
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{install}/user/launcher_settings.json",
+        "always": {
+          "fullscreen": "true"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/user/savedata",
+    "{install}/user/launcher_settings.json"
+  ],
+  "rating": "gold",
+  "rating_note": "Needs your game as a folder.",
+  "notes": "Moved from drafts 2026-12-13: it takes the game as a folder, which RomBox now downloads with its folders kept (roms/<system>/<game folder>); that download path is untested with real data. Untested in RomBox. Draft, not in the repo: the recomp's own manifest (in the release zip and the repo, recomplauncher.json) takes the game as a folder dump (CUSA08809 EU 1.01 or CUSA08034 US 1.00); RomBox can only hand over a single file today and there is no PKG unpacker in the release. Also the catalog entry has no launcher manifest, so this draft copies the manifest's start block in. Checked at tag v0.80. recomplauncher.json: start SotC.exe --play with SOTC_GAME_DIR={game}, saves {install}/user/savedata. launcher/sotc_launcher_win.py:4059-4061 SOTC_GAME_DIR is used while the saved game_dir is not a valid folder; :4062-4063 --play runs play_without_window (:3976-4022) with no window. Settings: :41-52 <data>/user/launcher_settings.json, data being the port folder unless SOTC_DATA_DIR is set (:43); %APPDATA%/sotc-launcher only for old copies. Fullscreen: :219 key fullscreen, default False; :1007 it becomes BB_FULLSCREEN for the game. :3996-4002 --play writes the whole settings file only when it is missing, so a pre-written file holding fullscreen keeps game_dir empty and SOTC_GAME_DIR keeps working; the defaults fill the other keys (load_settings). Uncertain: whether load_settings merges defaults for every missing key was not read line by line. Sound needs libSceNgs2.sprx and libSceUlt.sprx from the player's PS4 (catalog player_note; sotc.py:153-161 a built-in mixer stands in without them)."
+}

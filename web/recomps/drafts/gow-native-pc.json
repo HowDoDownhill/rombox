@@ -1,0 +1,43 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "prepare": {
+    "program": "build.cmd",
+    "args": [
+      "-Game",
+      "gow1",
+      "-Discs",
+      "{game}",
+      "-Stages",
+      "tools,fetch,discs,configure,recomp,sync,tune",
+      "-Config",
+      "Release",
+      "-Toolchain",
+      "clang",
+      "-BuildRoot",
+      "{install}/b"
+    ],
+    "cwd": "{install}",
+    "label": "Building God of War from your disc (30 to 75 minutes, downloads build tools)",
+    "done": [
+      "{install}/b-clang/ps2xRuntime/ps2EntryRunner.exe"
+    ],
+    "timeout": 6000
+  },
+  "start": {
+    "program": "b-clang/ps2xRuntime/ps2EntryRunner.exe",
+    "cwd": "{install}/b-clang/ps2xRuntime"
+  },
+  "fullscreen": {
+    "env": {
+      "TOBIICHI_PANTALLA": "sin_bordes"
+    }
+  },
+  "rating": "gold",
+  "rating_note": "The first start builds the game from your disc, which takes 30 to 75 minutes and downloads build tools.",
+  "notes": "Untested in RomBox. Draft, not in the repo: (1) the setup step downloads a portable toolchain (Git, Python, CMake, Ninja, clang) and the runtime source, then compiles about 6,400 functions for 30-75 minutes; (2) the program that starts the game is made by that setup step, and RomBox picks the start program before the setup step runs (RecompSetup.Plan needs it to exist), so the first Play would fail with 'couldn't tell which program starts'. Checked at tag v0.6.1. build.cmd (release top) passes its arguments to tools/pipeline/build.ps1 through powershell -NoProfile -ExecutionPolicy Bypass; build.ps1:43-59 parameters -Game -Stages -Discs -Config -BuildRoot -Toolchain; build.ps1:2-18 stages (tools: portable build tools into data/_tools; fetch: the runtime at a pinned commit plus engine/patches; discs; configure; recomp; sync; tune: an instrumented build that plays its pad script once). tools/pipeline/modules/context.ps1:28-32 -BuildRoot, default C:\\gow-build (outside the install folder, so the recipe passes {install}/b; the runtime's dependencies need a short path, :9 of build.ps1's header, so a long install path may break the build); :46 build folder <BuildRoot>-clang; :62 runner <build>/ps2xRuntime/ps2EntryRunner.exe. The launcher's own Install tab runs the same script (launcher/src/installer_backend.cpp:330-360). tools/pipeline/modules/game.ps1:304-310 writes a default gow-native.boot beside the runner; engine/patches/25-standalone-boot-profile.patch: the runner with no arguments reads that file and sets its variables with overwrite (setenv(...,1), patch line 49). Fullscreen: engine/patches/15-hidden-window.patch and 39-game-menu-live-graphics.patch:8,88,129 TOBIICHI_PANTALLA=completa is exclusive fullscreen, sin_bordes a borderless window the size of the monitor (F11 toggles); launcher/src/lanzador.cpp:496-500 anything else is a window. The default boot file has no TOBIICHI_PANTALLA, so RomBox's variable applies; once the player plays through the Qt launcher, the boot file carries the launcher's choice and wins. Uncertain: the stage list comes from the survey (the launcher's own list was not traced); whether -BuildRoot inside the install folder passes the pipeline's foreign-cache checks (context.ps1:34-55); saves default to the runtime's memory card path unless GOW_SAVES_DIR/GOW_MC0 are set (lanzador.cpp:400-640), so no saves are listed. The launcher has no play flag (launcher/src/main.cpp:87-99)."
+}

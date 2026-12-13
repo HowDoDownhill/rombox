@@ -1,0 +1,44 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "place": [
+    {
+      "from": "{input:game}",
+      "to": "{data}/pokemonsnap.z64",
+      "convert": "z64"
+    }
+  ],
+  "start": {
+    "cwd": "{install}",
+    "env": {
+      "SNAP_DATA_DIR": "{data}"
+    }
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{data}/snapsettings.json",
+        "always": {
+          "fullscreen": "true"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{data}/saves",
+    "{data}/photos",
+    "{data}/mods",
+    "{data}/mod_config",
+    "{data}/mods.json",
+    "{data}/snapsettings.json",
+    "{data}/texture_packs"
+  ],
+  "rating": "gold",
+  "rating_note": "Starts straight into the game.",
+  "notes": "Checked at v1.1.9 (runtime JackandBeans/N64ModernRuntime 1079f7b, no launcher at all). Not the n64recomp family: no portable.txt. SNAP_DATA_DIR, when absolute, is the data folder for the ROM, saves, settings, photos and mods (src/paths.cpp:27-39); it is registered as the config path (src/main.cpp:1891-1895). The ROM is looked for there as pokemonsnap.z64 (src/rom_picker.cpp:31, ensure_rom at src/main.cpp:1899), game id \"pokemonsnap\" (:941), rom_hash 0x73CBBC5C7DE9425C (:107). With a valid ROM the game starts 200 ms after the graphics come up, with no menu (src/main.cpp:932-953). Without one it shows a message box and a file picker. Fullscreen: snapsettings.json (src/settings.cpp:47) key \"fullscreen\" (bool, read :125, written :395); the window opens windowed and a saved true is applied right after (settings.cpp:304-314, src/main.cpp:493, :533). A key the file lacks keeps its default (settings.cpp:103-107). The catalog has no checked Windows file for this tag yet (the release has Snap64Recomp-1.1.9-win64.zip). Untested in RomBox: read from source only."
+}

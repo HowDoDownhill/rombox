@@ -1,0 +1,9 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "megaman.n64.us.1.0"
+  },
+  "rating": "silver",
+  "rating_note": "Press Start Game once in its menu.",
+  "notes": "Checked at v0.9.1 (runtime 9ae9dbb, in-repo Zelda64Recomp-template UI, no RecompFrontend). game_id \"megaman.n64.us.1.0\" src/main/main.cpp:350, rom_hash 0x0c74c7489d01643b :348, mod_game_id :351. Settings come from the Zelda64Recomp-template config: src/game/config.cpp:134-137 returns the working directory when portable.txt is there, registered at src/main/main.cpp:644; graphics.json is src/game/config.cpp:22, wm_option is written at src/game/config.cpp:95 and read with from_or_default at src/game/config.cpp:110, serialised as \"Fullscreen\" by runtime 9ae9dbb ultramodern/include/ultramodern/config.hpp:91. The family's fullscreen entry applies. The placed ROM skips the ROM picker; Start Game is still needed. Only --show-console is parsed (src/main/main.cpp:590); runtime 9ae9dbb predates #153. Untested in RomBox: read from source only."
+}

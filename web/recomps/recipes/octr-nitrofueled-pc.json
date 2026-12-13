@@ -1,0 +1,41 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "config": [
+    {
+      "format": "ini",
+      "file": "{install}/launcher.ini",
+      "game_path": "game_dir"
+    }
+  ],
+  "start": {
+    "program": "Crash™ Team Racing Nitro-Fueled.exe",
+    "args": [
+      "--play"
+    ],
+    "cwd": "{install}"
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "ini",
+        "file": "{install}/bbport.ini",
+        "always": {
+          "fullscreen": "1"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/user/savedata",
+    "{install}/bbport.ini",
+    "{install}/launcher.ini"
+  ],
+  "rating": "gold",
+  "rating_note": "Needs your game as one folder: the base game with update 1.21 merged in.",
+  "notes": "Moved from drafts 2026-12-13: it takes the game as a folder, which RomBox now downloads with its folders kept (roms/<system>/<game folder>); that download path is untested with real data. Untested in RomBox. needs a folder dump as the game input (a merged CUSA13795 or CUSA14876 1.21 folder). RomBox can only hand over a single file today. Checked at tag v0.9.8 (catalog CTR-NitroFueled-PC-portable-v0.9.8-windows.zip). Program name: packaging/windows/make_portable.py:38 PACKAGED_LAUNCHER = 'Crash™ Team Racing Nitro-Fueled.exe'. Start: launcher/windows/main.inc:349-363 --play (also --launch, --direct) starts without a window; :422-440 it waits for the EOS bridge route (up to 30 s while online=1, bbport.ini online default on) then StartGame(); the survey notes :411-420 no update check in that mode and that it waits for the game and returns its exit code. launcher/launcher.cpp:681 launcher.ini in the data folder (the install folder on Windows); :8975 key game_dir; :8979-8985 with no game_dir, a complete folder named CUSA14876-1.21, CUSA13795-1.21, CUSA14876 or CUSA13795 beside the launcher is used, so placing the folder there would also work. Fullscreen: launcher/launcher.cpp:682 bbport.ini in the same folder (BB_CONFIG overrides); packaging/windows/portable/bbport.default.ini:19 fullscreen=0 by default; gpu/shim/bbport_settings.cpp:125 reads fullscreen=, :573 writes it back; launcher.cpp:1618 clears BB_FULLSCREEN before starting the game, so only the ini works, and launcher.cpp:3796 is the same switch in its window. Pre-writing bbport.ini stops the launcher copying bbport.default.ini (launcher.cpp:8956-8958, run.py:1094-1097); the keys left out fall back to their built-in defaults (launcher/windows/main.inc:432,436 online_server and online defaults), which match the shipped file for online. Saves: run.py:1464 user folder <data>/user; savedata inside it is assumed from Bloodborne PC's layout (same code base) and not checked. Uncertain: GameReady (launcher.cpp:1980-1983) needs the game check (scripts/game_check.py) to have passed; whether --play runs that check itself on a fresh folder was not determined, and without it the launcher window opens (bronze). The merge tool tools/merge_update.py is not in the package (make_portable.py:312-320), so base and update kept apart can't be merged by a setup step. Linux AppImage (SacredFire) not looked at. Optional: online=0 in bbport.ini skips the 30 s EOS wait on blocked networks."
+}

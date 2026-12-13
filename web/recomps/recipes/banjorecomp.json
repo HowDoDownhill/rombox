@@ -1,0 +1,9 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "bk.n64.us.1.0"
+  },
+  "rating": "silver",
+  "rating_note": "Press Start Game once in its menu.",
+  "notes": "Checked at v1.0.2 (runtime ca568b6, RecompFrontend d0d90ba). game_id \"bk.n64.us.1.0\" src/main/main.cpp:379, rom_hash 0x1B67585D56E07F8C :376, mod_game_id :380. Config folder: recompui::file::get_app_folder_path() registered at src/main/main.cpp:713; graphics tab src/game/config.cpp:263. Settings come from RecompFrontend d0d90ba (read through the GitHub API): portable.txt in the working directory makes it the config folder (recompui/src/util/file.cpp:62-64); graphics.json is the \"graphics\" config (recompui/include/recompui/config.h:49) and wm_option (config.h:55) is an enum option whose \"Fullscreen\" key (recompui/src/config/ui_config_tab_graphics.cpp:41, added at :295) runtime ca568b6 saves and reads by key (librecomp/src/config.cpp:65 file name, :381 save, :482 load; a missing key keeps its default), so the family's fullscreen entry applies. The placed ROM skips the ROM picker; Start Game is still needed. Gold needs --game bk, which maintainer PR #316 (runtime past #153 plus argc/argv) adds; add start.args [\"--game\", \"bk\"] once a release ships it. v1.0.2 discards argc/argv (src/main/main.cpp:618-620). Untested in RomBox: read from source only."
+}

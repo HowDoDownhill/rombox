@@ -1,0 +1,9 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "harvest_moon_64"
+  },
+  "rating": "silver",
+  "rating_note": "Press Start Game once in its menu.",
+  "notes": "Checked at v1.2.2 (runtime ca568b6, RecompFrontend b3b7ebb). game_id \"harvest_moon_64\" src/main/main.cpp:376, rom_hash 0x68b2c3755c527305 :373, mod_game_id :377. Config folder: recompui::file::get_app_folder_path() registered at src/main/main.cpp:694; graphics tab src/game/config.cpp:121. Settings come from RecompFrontend b3b7ebb: portable.txt in the working directory makes it the config folder (recompui/src/util/file.cpp:62-64); graphics.json is the \"graphics\" config (recompui/include/recompui/config.h:49) and wm_option (config.h:55) is an enum option whose \"Fullscreen\" key (recompui/src/config/ui_config_tab_graphics.cpp:41, added at :295) runtime ca568b6 saves and reads by key (librecomp/src/config.cpp:65 file name, :381 save, :482 load; a missing key keeps its default), so the family's fullscreen entry applies. The placed ROM skips the ROM picker; Start Game is still needed. argc/argv are discarded (src/main/main.cpp:602-604) and runtime ca568b6 predates #153, so --game hm64 would do nothing. Untested in RomBox: read from source only."
+}

@@ -1,0 +1,16 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "sf64.n64.us.1.1"
+  },
+  "rating": "silver",
+  "rating_note": "Press Start Game once in its menu.",
+  "notes": "game_id and rom_hash 0x163fd3fc3813f54e from 1.0.3 src/main/main.cpp (Star Fox 64 (USA) (Rev 1)). The accepted copy's XXH3-64 (after padding) was checked against rom_hash on 2026-12-13.",
+  "accepted_dumps": [
+    {
+      "name": "Star Fox 64 (USA) (Rev 1)",
+      "crc32": "b1b5fc46",
+      "size": 12582912
+    }
+  ]
+}

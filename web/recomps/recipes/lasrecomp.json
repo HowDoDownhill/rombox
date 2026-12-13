@@ -1,0 +1,54 @@
+{
+  "notes": "Moved from drafts 2026-12-13: it takes the game as a folder, which RomBox now downloads with its folders kept (roms/<system>/<game folder>); that download path is untested with real data. DRAFT, not in the repo: LAS Recomp v0.6.3 reads only an extracted game folder (exefs/ and romfs/ of Link's Awakening for Switch). It refuses .xci/.nsp/.nca/.nsz/.xcz packages: runtime/romfs_build.c:149 lists them as unusable, runtime/ui/launcher.mm:480 tells the player 'LAS Recomp needs the extracted exefs and romfs folders, not .xci, .nsp or .nca files', runtime/romfs_build.h:34-38 (romfs_find_game) looks for the folder holding main/main.npdm and the one holding region_common. RomBox passes one downloaded file, so this needs folder dumps (a game input that is a folder) or unpacking of a Switch package, which needs the player's keys. Facts at tag v0.6.3 (commit 36af228): exe lasrecomp.exe inside the zip's 'LAS Recomp' folder (Makefile:169, 418, 440). Data root: LARECOMP_DATA_ROOT, else a start folder that has extracted/, else on Windows the exe's folder, on Linux ~/.local/share/lasrecomp (runtime/paths.h:3-14, runtime/paths.c:338-369); it becomes the working directory. Game files go in <root>/extracted (runtime/main.c:325) and the built game code in extracted/lasgame.dll|.so (runtime/gamebuild.h:1-4, runtime/gamelib.h:14-20). Setup without questions: LARECOMP_LAUNCHER_EXTRACT=<folder> copies, builds and exits 0, logging READY or NOT READY (runtime/ui/launcher.mm:2285-2291); it always exits 0, so RomBox can tell success only from the done file. A window shows while it runs. Play: --play skips the start screen (runtime/main.c:336, 359-368). LARECOMP_NO_UPDATE_CHECK skips the start screen's update check (launcher.mm:2159). Fullscreen: larecomp.ini 'fullscreen = 1' (runtime/settings.c:27, 233, 410), applied when the window opens (runtime/nvn/vulkan/device.c:2163). An ini without the menu_tip_seen and aspect_asked keys counts as an old file, so the menu tip and the aspect question are skipped (settings.c:330-331, 382-383). The done file is the Windows name; Linux would need extracted/lasgame.so. After a release update the version stamp reruns the setup step to rebuild the game code, since --play skips the start screen that rebuilds it on its own (launcher.mm:2300-2311). Catalog note: pc-catalog.json has files {} for lasrecomp although the release has LAS.Recomp-v0.6.3-windows.zip, which matches its asset pattern. Untested in RomBox.",
+  "rating": "gold",
+  "rating_note": "Needs your game as an extracted folder (exefs and romfs).",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "prepare": {
+    "program": "lasrecomp.exe",
+    "cwd": "{install}",
+    "env": {
+      "LARECOMP_LAUNCHER_EXTRACT": "{input:game}",
+      "LARECOMP_DATA_ROOT": "{install}",
+      "LARECOMP_NO_UPDATE_CHECK": "1"
+    },
+    "label": "Copying your game files and building the game code",
+    "done": [
+      "{install}/extracted/lasgame.dll"
+    ],
+    "version": "v0.6.3",
+    "timeout": 3600,
+    "keeps_copy": true
+  },
+  "start": {
+    "program": "lasrecomp.exe",
+    "args": [
+      "--play"
+    ],
+    "cwd": "{install}",
+    "env": {
+      "LARECOMP_DATA_ROOT": "{install}",
+      "LARECOMP_NO_UPDATE_CHECK": "1"
+    }
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "ini",
+        "file": "{install}/larecomp.ini",
+        "always": {
+          "fullscreen": "1"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/save",
+    "{install}/rando",
+    "{install}/larecomp.ini"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "rating": "gold",
+  "rating_note": "Needs the USA disc (GLME01). The first start builds the game for your PC, which takes a minute or two.",
+  "notes": "Checked at tag v1.1.7. Untested in RomBox. Program: LuigisMansionRecomp.exe (docs/SETUP.md:3, tools/release_windows.ps1:207); the catalog lists only the Windows zip, so no Linux program is named. Arguments: --us-disc <image> fills the USA slot, --setup-auto starts setup without a click and goes past disc-check warnings (src/recomp/main.cpp:344-348, src/setup/setup.h:19-21, src/setup/setup.cpp:323, 385). With a valid USA disc and no --setup-auto the setup screen is skipped (setup.cpp:293, 323) and an out-of-date game module is rebuilt without questions (setup.cpp:300-320 begin, makePlan). --setup-auto is passed only while the USA module is missing, so later starts don't wait on the setup screen's shader step (setup.cpp:400-404). The module is <data>/game/GLME01/module.dll (src/setup/module_builder.cpp:62, 262-263; src/port/install.cpp:37-39). LM_PORTABLE=1 keeps all data in <exe folder>/portable (src/port/install.cpp:594-604); LM_UPDATE_CHECK=0 turns the startup update check off (src/port/update.cpp:1521). Fullscreen: --fullscreen (src/port/options.cpp:35-37) sets Aurora's startFullscreen, ORed with the saved video.fullscreen (src/recomp/main.cpp:286). Disc formats: anything nod reads: ISO/GCM, RVZ, WIA, GCZ, CISO, WBFS, NFS, TGC (docs/SETUP.md:28-33). The USA slot takes only a USA disc: a European or Japanese disc there is marked invalid and the setup screen shows (setup.cpp:115-131), so PAL/JPN copies would need --pal-disc/--jpn-disc and a recipe that can tell regions apart. After a crash, the next start shows a recovery message box (src/port/recovery.cpp:180-211); LM_RECOVERY=0 would answer it, but it is a test aid and is left unset so the player keeps the choice.",
+  "start": {
+    "program": "LuigisMansionRecomp.exe",
+    "cwd": "{install}",
+    "args": [
+      "--us-disc",
+      "{input:game}",
+      {
+        "args": [
+          "--setup-auto"
+        ],
+        "if_missing": "{install}/portable/game/GLME01/module.dll"
+      }
+    ],
+    "env": {
+      "LM_PORTABLE": "1",
+      "LM_UPDATE_CHECK": "0"
+    }
+  },
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "fullscreen": {
+    "args": [
+      "--fullscreen"
+    ]
+  },
+  "saves": [
+    "{install}/portable"
+  ]
+}

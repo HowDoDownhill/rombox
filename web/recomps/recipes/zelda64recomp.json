@@ -1,0 +1,7 @@
+{
+  "family": "n64recomp",
+  "vars": { "game_id": "mm.n64.us.1.0" },
+  "rating": "silver",
+  "rating_note": "Press Start Game once in its menu.",
+  "notes": "game_id and rom_hash 0xEF18B4A9E2386169 from v1.2.2 src/main/main.cpp. Gold needs a way to skip the menu (N64ModernRuntime PR #153 --game, not in v1.2.2). Not yet launched from RomBox."
+}

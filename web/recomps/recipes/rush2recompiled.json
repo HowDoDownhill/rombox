@@ -1,0 +1,31 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "rush2.n64.us"
+  },
+  "config": [
+    {
+      "format": "json",
+      "file": "{install}/players.json",
+      "ensure": {
+        "setup/profile": "enhanced"
+      }
+    }
+  ],
+  "saves": [
+    "{install}/saves",
+    "{install}/mods",
+    "{install}/mod_config",
+    "{install}/mods.json",
+    "{install}/general.json",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/sound.json",
+    "{install}/players.json",
+    "{install}/games.json",
+    "{install}/cheats.json"
+  ],
+  "rating": "gold",
+  "rating_note": "Starts straight into the game.",
+  "notes": "Checked at v1.0.65 (runtime ca568b6 plus lib/patches/N64ModernRuntime.patch, RecompFrontend d0d90ba plus lib/patches/RecompFrontend.patch). game_id \"rush2.n64.us\" src/main.cpp:498, rom_hash 0xEE71D0C9CA3A66DF :495, mod_game_id \"rush2\" :499. With a valid stored ROM the launcher hides itself and the game starts after the build pass (src/main.cpp:820-825, start_game at :882); there is no Start Game step. A fresh install first shows a setup screen (rules preset) when players.json's \"setup\" section is missing (src/setup.cpp:471-488, checked at src/main.cpp:861). players.json is in the config folder (src/data_files.cpp:42), sections read by name (:429-434, include/data_files.h:21). Writing {\"setup\": {\"profile\": \"enhanced\"}} with no \"pending\" key skips the screen (setup.cpp:476-477) and keeps the Enhanced preset, the game's own default for a fresh install (:487). ensure leaves a player's later choice alone. Config folder: main moves the working directory to the exe folder (src/main.cpp:916) and registers recompui::file::get_app_folder_path() (:987); portable.txt documented at src/data_location.cpp:39-48. Graphics tab src/config.cpp:1335; the RecompFrontend patch only changes the fullscreen toggle's hunk and keeps the wm_option key. Settings come from RecompFrontend d0d90ba (read through the GitHub API): portable.txt in the working directory makes it the config folder (recompui/src/util/file.cpp:62-64); graphics.json is the \"graphics\" config (recompui/include/recompui/config.h:49) and wm_option (config.h:55) is an enum option whose \"Fullscreen\" key (recompui/src/config/ui_config_tab_graphics.cpp:41, added at :295) runtime ca568b6 saves and reads by key (librecomp/src/config.cpp:65 file name, :381 save, :482 load; a missing key keeps its default), so the family's fullscreen entry applies. saves adds the game's own players.json, games.json and cheats.json (config ids at src/setup.cpp:149). Untested in RomBox: read from source only."
+}

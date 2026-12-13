@@ -1,0 +1,58 @@
+{
+  "prepare": {
+    "program": "python/python.exe",
+    "args": [
+      "{install}/tools/install_update.py",
+      "--game",
+      "{game}",
+      "{install}/game"
+    ],
+    "cwd": "{install}",
+    "label": "Unpacking your copy of the game",
+    "done": [
+      "{install}/game/CUSA02344/uroot/eboot.bin"
+    ]
+  },
+  "start": {
+    "program": "Uncharted Launcher.exe",
+    "args": [
+      "--play",
+      "u1"
+    ],
+    "cwd": "{install}"
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "ini",
+        "file": "{install}/analysis/uncharted-user/probe-u1.ini",
+        "always": {
+          "display_mode": "borderless"
+        }
+      },
+      {
+        "format": "ini",
+        "file": "{install}/analysis/uncharted-user/probe-u2.ini",
+        "always": {
+          "display_mode": "borderless"
+        }
+      },
+      {
+        "format": "ini",
+        "file": "{install}/analysis/uncharted-user/probe-u3.ini",
+        "always": {
+          "display_mode": "borderless"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/analysis/uncharted-user/savedata",
+    "{install}/analysis/uncharted-user/probe-u1.ini",
+    "{install}/analysis/uncharted-user/probe-u2.ini",
+    "{install}/analysis/uncharted-user/probe-u3.ini"
+  ],
+  "rating": "bronze",
+  "rating_note": "Starts Uncharted: Drake's Fortune. If your copy doesn't have update 1.02, it asks once whether to play without it: press OK.",
+  "notes": "Untested in RomBox. Checked at tag v0.8.6 (catalog Uncharted-windows.zip; tools/package_windows.sh:23 zips one folder, which RomBox unwraps). The game file must be a decrypted (fake) PKG of the US base game, CUSA02344. Setup: tools/install_update.py:323-330 'python tools/install_update.py --game <game.pkg> <destination folder>' unpacks the base game with the bundled PkgTool (tools/package_windows.sh:38-41 ships install_update.py and tools/pkgtool; :4-5,110 ships python/) into <destination>/<title id>/uroot (:288-320); it refuses encrypted store PKGs and updates (:279-287) and a folder already there (:290-291), and needs 1.45x the PKG size free (:292-296). Start: launcher/uncharted_launcher.pyw:38 DEFAULT_GAME_DIR = game/CUSA02344/uroot; :1881-1884 an empty game_dir uses it; :711-714 a game folder is eboot.bin + sce_sys/param.sfo; :4015-4023 --play u1|u2|u3 withdraws the window; :1603-1606 no update check and no GPU probe in that mode; tools/windows_starter/starter.c:28-36 the starter waits for the launcher, which closes with the game (:3692-3693). Fullscreen: each game has its own settings file analysis/uncharted-user/probe-<u1|u2|u3>.ini (uncharted_launcher.pyw:40-41,1186-1188; tools/probe_uncharted.py:1661-1665 hands it to the game as GOW3_CONFIG); key display_mode = windowed|borderless|fullscreen (gow3_pc/gpu/shim/gow3_graphics.h:12-14, gow3_settings.cpp:149-150), default windowed (uncharted_launcher.pyw:233); borderless is a desktop-sized fullscreen window (gpu/shim/window.cpp:208-215). The launcher reads the file before each start and writes the same keys back (:3380-3381, read_ini/write_ini :1201-1230), so the value holds. Saves: analysis/uncharted-user/savedata/<profile> (tools/probe_uncharted.py:1671-1675); the rest of that folder is caches and logs. Why bronze: play() asks once per game folder with an OK/Cancel box when the game is older than 1.02 and no update folder sits beside it (:3377-3378, confirm_without_update :3617-3635); it also asks once when the port or game is on a USB, SD or FAT drive (:3637-3660). A copy with 1.02 merged in reports 1.02 and is not asked. Uncertain: launcher options (game_dir, the ask-once marks) live in %APPDATA%/Uncharted Launcher/launcher.json (:43), shared with any other copy on the PC, so a game_dir chosen in another copy wins over the default folder. PKGs of other regions unpack to another title id folder that the default doesn't find; then the done file never appears and the setup step fails on its next run with 'The game is there already'. Update 1.02 would need a second input (install_update.py <update.pkg> <game folder>, :331-336), which RomBox can't take yet."
+}

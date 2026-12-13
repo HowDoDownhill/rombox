@@ -1,0 +1,44 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "prepare": {
+    "program": ["Wind Waker HD.exe", "tools/setup-in-terminal.sh"],
+    "args": [
+      {
+        "args": ["--console-setup"],
+        "if_exists": "{install}/Wind Waker HD.exe"
+      },
+      "--image",
+      "{input:game}",
+      "--data-dir",
+      "{install}/data",
+      "--yes",
+      "--no-launch",
+      "--no-shortcuts",
+      "--no-desktop-entry"
+    ],
+    "cwd": "{install}",
+    "label": "Preparing the game",
+    "timeout": 3600,
+    "keeps_copy": true
+  },
+  "start": {
+    "program": ["Wind Waker HD.exe", "AppRun"],
+    "args": ["--data-dir", "{install}/data"],
+    "cwd": "{install}",
+    "follow": "wwhd.exe"
+  },
+  "fullscreen": {
+    "env": {
+      "WWHD_FULLSCREEN": "1"
+    }
+  },
+  "saves": ["{install}/data/save", "{install}/data/user"],
+  "rating": "gold",
+  "rating_note": "Needs the game as a Cemu .wua archive. The first Play prepares it once, which takes a few minutes and downloads a compiler.",
+  "notes": "Checked at tag v0.6.2 (0ba6a4b). Untested in RomBox. Prepare: on Windows 'Wind Waker HD.exe --console-setup ARGS' runs tools/installer/setup.py with the bundled Python and returns its exit code; --console-setup must be the first argument and is Windows-only (tools/installer/gui/setup_gui.cpp:23-25, 2507-2511; console_setup_win.cpp:94-140). On Linux tools/setup-in-terminal.sh (install-linux.sh, copied by tools/release/package.py:753-754) runs setup.py with the same arguments ('$@', install-linux.sh:8,27), so --console-setup is added only when the Windows exe is there. setup.py options: --image takes a .wua as --archive (setup.py:3920-3921, 4192-4193); --data-dir, --yes (non-interactive), --no-launch, --no-shortcuts, --no-desktop-entry (setup.py:3927, 3978-3984, 4014). Single-file dumps: a Cemu .wua needs no keys. A .wud/.wux needs the disc key (IMAGE.key beside it) and the Wii U common key (WIIU_COMMON_KEY or common.key beside the image or in the release folder, setup.py:4412-4419); without them a non-interactive run stops with the key message (setup.py:1538-1548). RomBox can't supply those keys, so .wua is the format that works; extracted folders (--game-dir) are not single files. The setup extracts the game to data/game (setup.py:3563-3567), downloads a pinned compiler (llvm-mingw, about 190 MB on Windows, tools/installer/toolchains.json, SHA-256 checked), compiles the game into data/bin/wwhd(.exe) (package.py:682; setup.py:3185-3189) and writes data/install.json (setup.py:3168-3176, 3644). Its own screen says 'One time, about two minutes' (setup_gui.cpp:1862) plus the download; timeout 3600 s. No done file: the step is stamped with the release tag so a new release prepares again, which the front end needs because it only starts the game when install.json's version equals sdk/manifest.json's (setup_gui.cpp:2476-2479). Start: the front end with --data-dir (data_dir_of, setup_gui.cpp:2244-2251) finds the prepared game and starts data/bin/wwhd.exe --game data/game --save data/save with cwd data (setup_gui.cpp:362-391, 2546-2550). On Windows it starts the game and returns at once (CreateProcessW, setup_gui.cpp:373-382), hence follow wwhd.exe; on Linux it execv's the game in place (setup_gui.cpp:384-389), so the process RomBox started is the game. Starting data/bin/wwhd.exe directly is not possible from a recipe today: RomBox picks the start program before the prepare step runs (RecompSetup.Plan), and that file doesn't exist until the step has run. Linux: the release AppImage has AppRun -> wind-waker-hd (tools/release/appimage.py:101-113) and no portable.txt, so the game keeps its settings in ~/.config/wwhd there and setup-in-terminal.sh may fetch Python into ~/.local/share/wwhd/python when no Python 3.8+ is installed (install-linux.sh:12-27). Windows zip is portable (package.py:755-757): settings go to data/user via data/bin/portable.txt (setup.py:3798-3805; runtime/src/platform/host.h:219-236). Fullscreen: WWHD_FULLSCREEN=1 overrides the saved state for that start and is not saved (runtime/src/gfx/display_modes.cpp:131-148, display_modes.h:108-113; applied at runtime/src/gfx/vulkan/overlay_sdl.cpp:287-300, 373); the front end passes its environment on to the game (CreateProcessW with no environment block, execv). No first-start prompts in the game on desktop per the survey (overlay.cpp:2842-2875 touch devices only). Uncertain: the GamePad screen defaults to a separate window on desktop (display_modes.cpp:50-56, unless a Pro Controller is detected, overlay_sdl.cpp:365); it is not changed here. The catalog entry has no verified files for v0.6.2."
+}

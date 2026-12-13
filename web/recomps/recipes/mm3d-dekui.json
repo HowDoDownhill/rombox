@@ -1,0 +1,40 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "place": [
+    {
+      "from": "{input:game}",
+      "to": "{install}/game/mm3d.cci"
+    }
+  ],
+  "start": {
+    "program": "Dekui.exe",
+    "cwd": "{install}"
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "ini",
+        "file": [
+          {
+            "path": "{install}/user/config/qt-config.ini",
+            "if": "{install}/user/setup/ready.json"
+          }
+        ],
+        "always": {
+          "UI/fullscreen": "true"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/user"
+  ],
+  "rating": "gold",
+  "rating_note": "Goes straight into the game. The first start prepares the game for a minute before the window opens. Needs a decrypted USA Rev 1 game-card dump (.cci or .3ds).",
+  "notes": "Checked at mm3d-dekui tag v1.1.0, the catalog's release (v2.0.0 adds --prepare/--game and a recomplauncher.json; this recipe must be replaced, not merged, when the catalog moves, because v1.1.0 does not know --prepare). Untested in RomBox. The Windows zip (listed 2026-12-13) unwraps to Dekui.exe with tools/mm3d, resources/mm3d and runtime/python beside it. The catalog has only the Windows file; v1.1.0 ships a Linux tar.gz, not the AppImage the catalog pattern names. Game: the root is the program's folder (src/mm3d/game_folder.h:14-28). It uses exactly one .cci/.3ds in the root, refuses several, and otherwise falls back to game/mm3d.cci (game_folder.h:29-41), so RomBox places the dump there and nothing in the root. Validate needs an NCSD container, a main partition of 654643200 bytes and its SHA-256 9c756279... (decrypted USA Rev 1), then user/setup/ready.json (game_folder.h:13, 47-73; resources/mm3d/supported-rom.json). A .cia or an encrypted dump is refused. Start: main() checks the dump, runs Prepare, validates and sets the user folder to <root>/user/ before any window (src/citra_qt/citra_qt.cpp:4933-4946). Prepare runs the bundled Python with tools/mm3d/graphical_setup.py --root --rom --in-place --upgrade-existing, no window (src/mm3d/game_setup.h:12-49). With no user folder it runs the first setup; with one it upgrades, and the upgrade refuses a user folder without ready.json (tools/mm3d/graphical_setup.py:13-42; tools/mm3d/setup_game_folder.py:83-84; tools/mm3d/upgrade_game_resources.py:178-187). So RomBox must not create anything under user/ before the first setup: the fullscreen block only writes once user/setup/ready.json exists. In-place use is allowed for game/mm3d.cci (setup_game_folder.py:78-80). The game boots straight from game_path (citra_qt.cpp:530). Release builds have the update checker off (tools/mm3d/windows/build-ci.sh:14). v1.1.0 does not read RECOMPLAUNCHER (no match at the tag). Fullscreen: Dekui builds default UI fullscreen to true (src/citra_qt/uisettings.h:82-83) and read the raw saved value, so only a profile without the key starts fullscreen by default (src/citra_qt/configuration/config.cpp:858-859, 878-883); the setup's own qt-config.ini does not set it (setup_game_folder.py:98). The menu saves it (citra_qt.cpp:4757; config.cpp:1402-1403, 1421). qt-config.ini is <user>/config/qt-config.ini in QSettings ini format (config.cpp:114-128), key fullscreen in group [UI]; it is applied at boot (citra_qt.cpp:1068, 1984-1985). Saves: the whole user folder is kept, as Dekui's own messages ask (game_folder.h:65, 72); 3DS saves live under user/sdmc."
+}

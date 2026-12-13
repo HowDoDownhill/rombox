@@ -1,0 +1,19 @@
+{
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{install}/Build/astrohybrid-settings.json",
+        "always": {
+          "fullscreen": "true"
+        }
+      }
+    ],
+    "env": {
+      "RECOMPLAUNCHER_MODE": "bigpicture"
+    }
+  },
+  "rating": "gold",
+  "rating_note": "The first start converts your copy once. The first game after that shows a Preparing shaders window that closes by itself.",
+  "notes": "Untested in RomBox. Checked at tag v1.2.41 (catalog AstroBotPC-AstroHybrid-1.2.41-Windows-x64.zip). The recomp's own manifest (catalog launcher) already gives prepare AstroHybrid.exe --setup {game}, start AstroHybrid.exe --play, the settings file with game_path gameDumpPath, saves and exit codes; this recipe adds fullscreen and the rating. Setup: AstroHybrid.App/App.xaml.cs:63-69 --setup takes a dump folder, a .zar, a .pkg or an image, with no window; :155-189 exit 0 on success, 2 on failure, and it saves FirstRunComplete and GameDumpPath. Services/GameSource.cs:12 image extensions .pkg .ffpfsc .ffpfs .ffpkg .exfat; Services/GameSetup.cs:141-151 a single file is unpacked into Build/ZarSource for setup; GameSetup.cs:473-476 and :555-558 the game then streams its files from that package at its own path (app0-image.txt), so RomBox's downloaded copy must stay where it is. Start: App.xaml.cs:72-80 --play has no window and stays until the game exits with its exit code. Fullscreen: App.xaml.cs:199-204 RECOMPLAUNCHER_MODE=bigpicture sets Fullscreen on every --play (RomBox sets this variable on every run anyway); Models/AppSettings.cs:25-26 JSON key fullscreen, default true; Services/SettingsManager.cs:16 the file is <root>/Build/astrohybrid-settings.json, root being the folder with Run-AstroHybrid.bat (App.xaml.cs:282-292), the release's top folder; Services/LauncherService.cs:461 passes it to the game as KYTY_GPU_FULLSCREEN. First play of a build: LauncherService.cs:69-78 opens the Preparing shaders window, Services/ShaderPrep.cs:81-89 skips it when ASTROHYBRID_SHADER_PREP=0, Views/ShaderPrepWindow.cs:49-51,77-78 it closes by itself when done and its Play now button is optional, so no input is needed. Left on so shaders don't compile during play. The desktop shortcut is only made by the setup wizard (Services/InstallationManager.cs:287), not by --setup. Uncertain: the manifest's game input is a folder; RomBox gives only a single file today, so this works for a .pkg/.zar/.exfat copy and not for a folder dump. Not checked how long the shader window stays up."
+}

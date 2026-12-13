@@ -1,0 +1,146 @@
+# RomBox's recomp list, published to gh-pages where RomBox downloads it.
+#
+#   publish  nightly, and on every push to main that touches a listing or recipe: rebuilds
+#            recomps/index.json from GitHub. A new release waits under "next" until it is checked.
+#   scan     hourly: up to 20 VirusTotal lookups (about 480 a day, inside the free tier's 500),
+#            then offers new releases whose files came back clean.
+#   discover nightly, and when a request issue is opened: looks for recomps not listed yet and
+#            keeps one draft pull request with them. Nothing is listed until a person merges it.
+#
+# Secrets: VT_API_KEY (VirusTotal; without it files stay unchecked and RomBox won't install them),
+# TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET (IGDB guesses; optional), GITLAB_TOKEN (raises GitLab's
+# rate limit; optional, public projects read without it).
+# Settings: Actions > General > "Allow GitHub Actions to create and approve pull requests".
+name: Recomp list
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+    - cron: "41 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["web/recomps/**", "tools/recomps/**"]
+  issues:
+    types: [opened, labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: read
+
+jobs:
+  publish:
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.schedule == '17 6 * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    concurrency:
+      group: recomp-list-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build the list
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+        run: |
+          python tools/recomps/build_index.py
+          python tools/recomps/build_recipes.py --out build/recomps/recipes.json
+          cat build/recomps/build-report.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Check new files
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+        run: python tools/recomps/scan.py --max 10 | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Publish to gh-pages
+        run: bash tools/recomps/publish.sh "Update the recomp list"
+
+  scan:
+    if: github.event.schedule == '41 * * * *'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    concurrency:
+      group: recomp-list-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check files on VirusTotal
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+        run: python tools/recomps/scan.py --from https://howdodownhill.github.io/rombox/recomps/index.json | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Publish to gh-pages
+        run: |
+          if [ -f build/recomps/index.json ]; then
+            bash tools/recomps/publish.sh "Virus checks"
+          fi
+
+  # Discovery works on one standing branch, recomps/found, with one draft pull request. Each run
+  # adds to it, so recomps waiting for review aren't proposed twice. Merging the pull request
+  # deletes the branch and the next run starts a new one from main. Closing it without merging
+  # leaves the branch, and with it every recomp it held, out of later runs.
+  discover:
+    concurrency:
+      group: recomp-list-discover
+      cancel-in-progress: false
+    if: github.event.schedule == '17 6 * * *' || github.event_name == 'workflow_dispatch' || (github.event_name == 'issues' && (contains(github.event.issue.labels.*.name, 'recomp-request') || contains(github.event.issue.labels.*.name, 'recomp-listing')))
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Continue the found branch
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          if git ls-remote --exit-code --heads origin recomps/found > /dev/null; then
+            git fetch origin recomps/found
+            git checkout -B recomps/found origin/recomps/found
+            git merge --no-edit origin/main
+          else
+            git checkout -B recomps/found
+          fi
+      - name: Look for new recomps
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+        run: |
+          # A request is answered straight away; the full search runs once a night.
+          if [ "${{ github.event_name }}" = "issues" ]; then
+            python tools/recomps/discover.py --skip-searches
+          else
+            python tools/recomps/discover.py
+          fi
+          cat build/recomps/discovery.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Update the draft pull request
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          found_today=no
+          if [ -n "$(git status --porcelain web/recomps/sources)" ]; then
+            git add web/recomps/sources
+            git commit -m "Recomps found $(date -u +%Y-%m-%d)"
+            found_today=yes
+          fi
+          if [ "$(git rev-list --count origin/main..HEAD)" = "0" ]; then
+            echo "Nothing waiting for review."
+            exit 0
+          fi
+          git push origin recomps/found
+          if [ -n "$(gh pr list --head recomps/found --state open --json number --jq '.[0].number')" ]; then
+            if [ "$found_today" = "yes" ]; then
+              gh pr comment recomps/found --body-file build/recomps/discovery.md
+            fi
+          else
+            gh pr create --draft --base main --head recomps/found --title "Recomps waiting for review" --body-file build/recomps/discovery.md
+          fi

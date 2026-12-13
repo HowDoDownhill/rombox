@@ -1,0 +1,44 @@
+name: Request a recomp
+description: Ask RomBox to list a recomp, decomp or PC port of a console game.
+title: "Recomp request: "
+labels: ["recomp-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        RomBox lists recomps that have a public GitHub or GitLab page with a release for Windows, Linux or macOS. Every listing is checked by a person before it reaches RomBox.
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub or GitLab page
+      description: The project's address, such as https://github.com/Zelda64Recomp/Zelda64Recomp or https://gitlab.com/shagg88/cogbox
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game
+      description: The game it plays.
+    validations:
+      required: true
+  - type: input
+    id: console
+    attributes:
+      label: Console
+      description: The console the game came from, such as N64 or Xbox 360.
+  - type: dropdown
+    id: start
+    attributes:
+      label: How does it start?
+      description: From pressing Play to playing, the first time included.
+      options:
+        - Straight into the game, nothing to press
+        - Through its own launcher or menu, all of it works with a controller
+        - It needs a mouse or keyboard at some point
+        - I don't know
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: Which copies of the game it needs, or anything that helps set it up.

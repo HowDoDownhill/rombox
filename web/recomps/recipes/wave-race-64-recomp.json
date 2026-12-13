@@ -1,0 +1,21 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "wr64.us.rev1"
+  },
+  "place": [
+    {
+      "from": "{input:game}",
+      "to": "{data}/wr64.us.rev1.z64",
+      "convert": "z64"
+    }
+  ],
+  "start": {
+    "args": [
+      "{data}/wr64.us.rev1.z64"
+    ]
+  },
+  "rating": "gold",
+  "rating_note": "Starts straight into the game.",
+  "notes": "Checked at v0.4.0-macos.3 (runtime cdf5abb, RecompFrontend b1a1477). game_id \"wr64.us.rev1\" include/wr64/rom.h:73, rom_hash 0x2B675E2250A604FC :72, mod_game_id \"wr64\" :74. A ROM path as the first argument is checked (z64 byte order only, src/rom.cpp:86-96), stored with recomp::select_rom (src/main.cpp:315-323) and starts the game on the launcher's first update with the launcher hidden (src/main.cpp:355, src/frontend.cpp:218-227). Any other first argument starting with - prints usage and exits (src/main.cpp:490-493), so --game wr64 can't be used alone. place is replaced: the player's copy goes to {data}, and the game writes its own stored copy at {install}/wr64.us.rev1.z64. select_rom rewrites its stored file in place (cdf5abb librecomp/src/recomp.cpp:185-195, :408), so the stored file must not be a hard link to the player's file. Config folder: settings_directory() src/main.cpp:52-55 (portable.txt in the working directory), the working directory is the exe folder (:405-416). The game defaults to Fullscreen only when graphics.json is missing (src/frontend.cpp:362-368); the family's always entry keeps it there. Settings come from RecompFrontend b1a1477: portable.txt in the working directory makes it the config folder (recompui/src/util/file.cpp:62-64); graphics.json is the \"graphics\" config (recompui/include/recompui/config.h:49) and wm_option (config.h:55) is an enum option whose \"Fullscreen\" key (recompui/src/config/ui_config_tab_graphics.cpp:41, added at :295) runtime cdf5abb saves and reads by key (librecomp/src/config.cpp:65 file name, :381 save, :482 load; a missing key keeps its default), so the family's fullscreen entry applies. Untested in RomBox: read from source only."
+}

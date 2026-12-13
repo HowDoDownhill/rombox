@@ -1,0 +1,54 @@
+{
+  "notes": "Untested in RomBox: read from the source at tag 5.0.1 (commit 8a24047), libultraship pin 7cb1022. Data folder: on Windows (and Linux without SHIP_HOME) libultraship's GetAppDirectoryPath returns \".\", the working directory; on Linux and macOS it returns $SHIP_HOME when set (libultraship 7cb1022 src/ship/Context.cpp:539-585). 2Ship 5.0.1 never sets SHIP_HOME itself (only mm/macosx/Info.plist.in:38), so cwd = {install} plus SHIP_HOME={install} keeps the config, mm.o2r and saves in {install} on both systems. First start: positional arguments become ROM paths (mm/2s2h/BenPort.cpp:284-290), go through ES_EXTRACT_ARGS (:447-482) and the extractor writes mm.o2r into the data folder (mm/2s2h/Extractor/Extract.cpp:580, :626). When the arguments run out and mm.o2r exists it goes straight to ES_VERIFY and the game (BenPort.cpp:449-456); PR #1882 removed the old \"Run 2S2H?\" question. With mm.o2r present an argument is re-extracted silently on every start, so the ROM is passed only while {install}/mm.o2r is missing. The ROM must end in .z64/.n64/.v64 (Extract.cpp:421) and be 32, 54 or 64 MB (Extract.cpp:336-341); place gives it a .z64 name in big-endian order (2Ship also byte-swaps itself, Extract.cpp:435). Accepted: Majora's Mask US 1.0 and US GameCube (Extract.cpp:53-59, CRC32C check :306-315); any other copy shows a \"2S2H ROM Error\" popup and then the mouse-only extraction questions. Windows start checks (BenPort.cpp:375-446) refuse a folder under %TEMP%, a read-only folder or a path containing \"OneDrive\". Updates: a mm.o2r whose major version differs from the build is deleted with an \"Outdated ROM Archive\" popup (BenPort.cpp:282, :320-330, :958-960); that first start after a major update asks the extraction questions once, and the next start passes the ROM again. Fullscreen: libultraship reads Window.Fullscreen.Enabled from the config at window creation (7cb1022 src/fast/Fast3dWindow.cpp:86); the config file is 2ship2harkinian.json in the data folder (BenPort.cpp:147) and dotted keys are nested JSON objects (src/ship/config/Config.cpp:23-35). On Windows the DXGI backend makes it borderless fullscreen on the current monitor (src/fast/backends/gfx_dxgi.cpp:185-202). Saves: saves/ (mm/2s2h/SaveManager/SaveManager.cpp:33), mods/ (BenPort.cpp:259), presets/ (PresetManager.cpp:660), randomizer/ (Rando/Spoiler/File.cpp:10). Program names: 2ship.exe (mm/CMakeLists.txt:75, PROJECT_NAME 2ship) and 2ship.appimage in the Linux zip (.github/workflows/main.yml:203).",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "place": [
+    {
+      "from": "{input:game}",
+      "to": "{data}/mm.z64",
+      "convert": "z64"
+    }
+  ],
+  "start": {
+    "program": [
+      "2ship.exe",
+      "2ship.appimage"
+    ],
+    "cwd": "{install}",
+    "env": {
+      "SHIP_HOME": "{install}"
+    },
+    "args": [
+      {
+        "args": [
+          "{data}/mm.z64"
+        ],
+        "if_missing": "{install}/mm.o2r"
+      }
+    ]
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{install}/2ship2harkinian.json",
+        "always": {
+          "Window/Fullscreen/Enabled": "true"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/saves",
+    "{install}/2ship2harkinian.json",
+    "{install}/mods",
+    "{install}/presets",
+    "{install}/randomizer"
+  ],
+  "rating": "gold",
+  "rating_note": "The first start turns your Majora's Mask ROM into the game's files by itself, then the game opens. Needs the US N64 or US GameCube version."
+}

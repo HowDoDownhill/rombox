@@ -1,0 +1,333 @@
+"""Finds recomps RomBox doesn't list yet and writes a source file for each, marked "new".
+
+    python tools/recomps/discover.py [--limit N] [--max-new N] [--skip-searches]
+
+Where it looks:
+  - GitHub repositories with a recomplauncher.json or .recomp.json (each project's own description)
+  - GitHub repositories built on the known recomp toolchains (N64ModernRuntime, XenonRecomp, ReXGlue)
+  - GitHub repositories tagged recomp, n64recomp, static-recompilation, recompilation or pc-port
+  - GitLab projects with those topics, or "recomp" or "recompiled" in their name or description
+    (GitLab.com has no code search open to everyone, so files can't be searched for there)
+  - open issues on RomBox's repository labelled recomp-request or recomp-listing, with a GitHub or
+    GitLab link
+
+A repository becomes a candidate only when its newest release has a build for Windows, Linux or
+macOS. Everything else about it (game, console, IGDB id) is a guess for a person to check. Merging
+the pull request that adds a "new" file, with its status changed to "listed", is what lists it.
+Repositories already in web/recomps/sources/ under any status are never proposed again.
+
+Writes build/recomps/discovery.md, the pull request's description.
+"""
+
+import argparse
+import json
+import os
+import re
+import sys
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from recomps_lib import BUILD, GitHub, choose_files, forge, id_for, read_sources, repo_key, write_source  # noqa: E402
+from build_index import read_manifest  # noqa: E402
+
+ROMBOX_REPO = "HowDoDownhill/rombox"
+
+CODE_SEARCHES = [
+    "filename:recomplauncher.json",
+    "filename:.recomp.json",
+    "N64ModernRuntime filename:.gitmodules",
+    "XenonRecomp filename:.gitmodules",
+    "rexglue filename:.gitmodules",
+]
+
+REPOSITORY_SEARCHES = [
+    "topic:recomp",
+    "topic:n64recomp",
+    "topic:static-recompilation",
+    "topic:recompilation",
+    "topic:pc-port",
+]
+
+GITLAB_TOPICS = ["recomp", "n64recomp", "static-recompilation", "recompilation", "pc-port"]
+
+GITLAB_SEARCHES = ["recomp", "recompiled"]
+
+REQUEST_LABELS = ["recomp-request", "recomp-listing"]
+
+# Words that name a console, in .recomp.json's system field, topics or names, to RomBox's origin ids.
+ORIGIN_WORDS = [
+    (r"\bn64\b|nintendo ?64|n64recomp|n64modernruntime", "n64"),
+    (r"xbox ?360|\bx360\b|xenon|rexglue", "x360"),
+    (r"xbox ?series|\bxsx\b", "xseries"),
+    (r"xbox ?one", "xone"),
+    (r"\boriginal xbox\b|\bxbox\b|\bxbe\b", "xbox"),
+    (r"\bps5\b|playstation ?5", "ps5"),
+    (r"\bps4\b|playstation ?4", "ps4"),
+    (r"\bps3\b|playstation ?3", "ps3"),
+    (r"\bps2\b|playstation ?2", "ps2"),
+    (r"\bps1\b|\bpsx\b|playstation ?(1|one)\b", "ps1"),
+    (r"\bpsp\b", "psp"),
+    (r"\bvita\b", "vita"),
+    (r"gamecube|\bgcn?\b|dolphin", "gc"),
+    (r"\bwii ?u\b", "wiiu"),
+    (r"\bwii\b", "wii"),
+    (r"\bsnes\b|super nintendo|super famicom", "snes"),
+    (r"\bnes\b|famicom", "nes"),
+    (r"\bgba\b|game ?boy advance", "gba"),
+    (r"\bgbc\b|game ?boy colou?r", "gbc"),
+    (r"\bgb\b|game ?boy", "gb"),
+    (r"\b3ds\b", "3ds"),
+    (r"\bnds\b|nintendo ds|\bds\b", "ds"),
+    (r"genesis|mega ?drive", "genesis"),
+    (r"sega ?cd|mega ?cd", "segacd"),
+    (r"saturn", "saturn"),
+    (r"dreamcast|\bdc\b", "dc"),
+    (r"arcade|\bmame\b|\bcps[123]\b|naomi", "arcade"),
+    (r"switch ?2", "switch2"),
+    (r"\bswitch\b", "switch"),
+    (r"\bdos\b", "dos"),
+]
+
+# Consoles their makers still sell. Recomps of their games carry a flag for the reviewer.
+STILL_ON_SALE = {"switch", "switch2", "ps5", "xseries"}
+
+IGDB_PLATFORMS = {
+    "n64": 4, "x360": 12, "xbox": 11, "xone": 49, "ps1": 7, "ps2": 8, "ps3": 9, "ps4": 48, "psp": 38,
+    "vita": 46, "gc": 21, "wii": 5, "wiiu": 41, "snes": 19, "nes": 18, "gb": 33, "gbc": 22, "gba": 24,
+    "ds": 20, "3ds": 37, "genesis": 29, "segacd": 78, "saturn": 32, "dc": 23, "arcade": 52, "switch": 130,
+    "dos": 13, "pc": 6,
+}
+
+
+def guess_origin(*texts):
+    joined = " ".join(text for text in texts if text).lower()
+    for pattern, origin in ORIGIN_WORDS:
+        if re.search(pattern, joined):
+            return origin
+    return None
+
+
+class Igdb:
+    """IGDB game lookups, when TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET are set."""
+
+    def __init__(self):
+        self.client_id = os.environ.get("TWITCH_CLIENT_ID")
+        secret = os.environ.get("TWITCH_CLIENT_SECRET")
+        self.token = None
+        if self.client_id and secret:
+            request = urllib.request.Request(
+                f"https://id.twitch.tv/oauth2/token?client_id={self.client_id}&client_secret={secret}&grant_type=client_credentials",
+                method="POST")
+            with urllib.request.urlopen(request, timeout=30) as response:
+                self.token = json.load(response)["access_token"]
+
+    def find(self, game, origin):
+        if not self.token or not game:
+            return None
+        platform = IGDB_PLATFORMS.get(origin)
+        where = f" where platforms = ({platform});" if platform else ""
+        body = f'search "{game.replace(chr(34), "")}"; fields id,name; limit 1;{where}'.encode()
+        request = urllib.request.Request("https://api.igdb.com/v4/games", data=body, method="POST", headers={
+            "Client-ID": self.client_id, "Authorization": f"Bearer {self.token}", "Accept": "application/json"})
+        with urllib.request.urlopen(request, timeout=30) as response:
+            results = json.load(response)
+        return {"id": results[0]["id"], "name": results[0]["name"]} if results else None
+
+
+def gather_repositories(github, args, report):
+    """Every repository worth a look, with its host and where it was found."""
+    found = {}
+
+    def add(repo, why, host="github.com"):
+        if repo and "/" in repo:
+            found.setdefault(repo_key(repo, host), {"repo": repo, "host": host, "why": []})["why"].append(why)
+
+    if not args.skip_searches:
+        for query in CODE_SEARCHES:
+            count = 0
+            for item in github.search("code", query, args.limit):
+                add(item["repository"]["full_name"], query)
+                count += 1
+            report.append(f"- `{query}`: {count} file(s)")
+        for query in REPOSITORY_SEARCHES:
+            count = 0
+            for item in github.search("repositories", query, args.limit):
+                add(item["full_name"], query)
+                count += 1
+            report.append(f"- `{query}`: {count} repositories")
+        gitlab = forge("gitlab.com")
+        for topic in GITLAB_TOPICS:
+            count = 0
+            for project in gitlab.search_projects(args.limit, topic=topic):
+                add(project["path_with_namespace"], f"gitlab topic:{topic}", "gitlab.com")
+                count += 1
+            report.append(f"- GitLab `topic:{topic}`: {count} projects")
+        for words in GITLAB_SEARCHES:
+            count = 0
+            for project in gitlab.search_projects(args.limit, search=words, order_by="star_count", sort="desc"):
+                add(project["path_with_namespace"], f"gitlab search:{words}", "gitlab.com")
+                count += 1
+            report.append(f"- GitLab `{words}`: {count} projects")
+
+    for label in REQUEST_LABELS:
+        for issue in github.search("issues", f"repo:{ROMBOX_REPO} is:issue is:open label:{label}", 200):
+            body = issue.get("body") or ""
+            for repo in re.findall(r"github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", body):
+                add(repo.removesuffix(".git"), f"request #{issue['number']}")
+            # GitLab paths can hold subgroups; "/-/" starts a page inside the project.
+            for path in re.findall(r"gitlab\.com/([A-Za-z0-9_.\-/]+)", body):
+                path = path.split("/-/")[0].strip("/").removesuffix(".git")
+                if path.count("/") >= 1:
+                    add(path, f"request #{issue['number']}", "gitlab.com")
+    return found
+
+
+def read_recomp_json(client, repo, branch):
+    data = client.file_at(repo, branch, ".recomp.json")
+    try:
+        value = json.loads(data.decode("utf-8-sig")) if data else None
+    except (ValueError, UnicodeDecodeError):
+        return None
+    return value if isinstance(value, dict) else None
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    parser.add_argument("--limit", type=int, default=1000, help="results read per search")
+    parser.add_argument("--max-new", type=int, default=40, help="new candidates written per run, to keep each review short")
+    parser.add_argument("--skip-searches", action="store_true", help="only read requests")
+    args = parser.parse_args()
+
+    github = GitHub()
+    igdb = Igdb()
+    sources = read_sources()
+    known = {repo_key(source.get("repo", ""), source.get("host")) for source in sources.values()}
+    taken = set(sources)
+    searches = []
+    found = gather_repositories(github, args, searches)
+
+    # Requests first, then the repositories found by the most searches. A search counts once per
+    # repository: a code search returns a file per fork and per copy, which would push repositories
+    # full of copied manifests ahead of the recomps people use.
+    order = sorted(found.values(), key=lambda item: (not any(why.startswith("request") for why in item["why"]), -len(set(item["why"])), item["repo"].lower()))
+    written = []
+    skipped = {"already known": 0, "no build in its newest release": 0, "gone": 0, "copies of a GitHub repository": 0, "refused": 0}
+
+    for item in order:
+        if len(written) >= args.max_new:
+            break
+        repo, host = item["repo"], item["host"]
+        client = forge(host)
+        if repo_key(repo, host) in known:
+            skipped["already known"] += 1
+            continue
+        try:
+            repository = client.repository(repo)
+        except urllib.error.HTTPError as error:
+            print(f"  {repo}: refused ({error.code}); skipped", file=sys.stderr)
+            skipped["refused"] += 1
+            continue
+        if not repository:
+            skipped["gone"] += 1
+            continue
+        repo = repository["full_name"]
+        if repo_key(repo, host) in known:
+            skipped["already known"] += 1
+            continue
+        known.add(repo_key(repo, host))
+        # Many GitLab projects copy a GitHub repository of the same path; the GitHub one is listed.
+        if host != "github.com" and (repo_key(repo) in known or github.repository(repo)):
+            skipped["copies of a GitHub repository"] += 1
+            continue
+        try:
+            release = client.latest_release(repo, allow_prerelease=True)
+        except urllib.error.HTTPError as error:
+            print(f"  {repo}: its releases were refused ({error.code}); skipped", file=sys.stderr)
+            skipped["refused"] += 1
+            continue
+        chosen = choose_files(release.get("assets", [])) if release else {}
+        if not chosen:
+            skipped["no build in its newest release"] += 1
+            continue
+
+        description = repository.get("description") or ""
+        try:
+            recomp_json = read_recomp_json(client, repo, repository.get("default_branch", "main")) or {}
+            manifest = read_manifest(client, repo, release)
+        except urllib.error.HTTPError as error:
+            print(f"  {repo}: its files were refused ({error.code}); skipped", file=sys.stderr)
+            skipped["refused"] += 1
+            continue
+        origin = guess_origin(str(recomp_json.get("system", "")), " ".join(repository.get("topics", [])), repo, description)
+        game = recomp_json.get("game")
+        igdb_match = igdb.find(game, origin) if game else None
+
+        flags = []
+        if not (repository.get("license") or {}).get("spdx_id") or repository["license"]["spdx_id"] == "NOASSERTION":
+            flags.append("no license")
+        if repository.get("archived"):
+            flags.append("archived")
+        if repository.get("fork"):
+            flags.append(f"fork of {repository.get('parent', {}).get('full_name', 'another repository')}")
+        if release.get("prerelease"):
+            flags.append("newest release is a pre-release")
+        if origin in STILL_ON_SALE:
+            flags.append("console still on sale")
+        if all(re.search(r"setup|installer", asset["name"], re.IGNORECASE) for asset in chosen.values()):
+            flags.append("only installers")
+
+        recomp_id = id_for(repo, taken)
+        taken.add(recomp_id)
+        source = {
+            "status": "new",
+            "repo": repo,
+            **({"host": host} if host != "github.com" else {}),
+            "name": recomp_json.get("project") or repository.get("name"),
+            "game": game,
+            "origin": origin,
+            "igdb": igdb_match["id"] if igdb_match else None,
+            "found": {
+                "where": item["why"],
+                "description": description,
+                "license": (repository.get("license") or {}).get("spdx_id"),
+                "stars": repository.get("stargazers_count"),
+                "release": release["tag_name"],
+                "released": (release.get("published_at") or "")[:10],
+                "files": {system: asset["name"] for system, asset in chosen.items()},
+                "has_recomplauncher_json": manifest is not None,
+                "igdb_name": igdb_match["name"] if igdb_match else None,
+                "flags": flags,
+            },
+        }
+        if release.get("prerelease"):
+            source["prerelease"] = True
+        write_source(recomp_id, source)
+        written.append((recomp_id, source))
+        print(f"new: {recomp_id} ({repo}) {', '.join(flags)}")
+
+    report = ["# New recomps found", "",
+              "Each file below is a guess. For each one, check the game, console and IGDB id, then set "
+              "`status` to `listed`, or to `rejected` with a `reason`. Merging lists the `listed` ones.", ""]
+    if written:
+        report += ["| Id | Repository | Game | Console | Builds | Stars | Flags |", "| --- | --- | --- | --- | --- | --- | --- |"]
+        for recomp_id, source in written:
+            found_facts = source["found"]
+            report.append(f"| `{recomp_id}` | [{source['repo']}]({forge(source.get('host')).web_url(source['repo'])}) | {source['game'] or '?'} | "
+                          f"{source['origin'] or '?'} | {', '.join(found_facts['files'])} | {found_facts['stars']} | {', '.join(found_facts['flags'])} |")
+    else:
+        report.append("Nothing new today.")
+    requests = sorted({why for _, source in written for why in source["found"]["where"] if why.startswith("request")})
+    if requests:
+        report += ["", "Requests answered: " + ", ".join(requests)]
+    report += ["", "## Searches", ""] + searches + ["", "Skipped: " + ", ".join(f"{count} {why}" for why, count in skipped.items())]
+    BUILD.mkdir(parents=True, exist_ok=True)
+    (BUILD / "discovery.md").write_text("\n".join(report) + "\n", encoding="utf-8", newline="\n")
+    print(f"{len(written)} new candidate(s); report in {BUILD / 'discovery.md'}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

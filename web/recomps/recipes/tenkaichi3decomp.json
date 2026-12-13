@@ -1,0 +1,46 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "prepare": {
+    "program": [
+      "Tenkaichi3Decomp-setup.exe",
+      "Tenkaichi3Decomp-setup"
+    ],
+    "args": [
+      "--install",
+      "{input:game}"
+    ],
+    "cwd": "{install}",
+    "label": "Unpacking the game data from your disc",
+    "done": [
+      "{install}/gamedata/.installed"
+    ],
+    "timeout": 1800
+  },
+  "start": {
+    "program": [
+      "Tenkaichi3Decomp.exe",
+      "Tenkaichi3Decomp"
+    ],
+    "cwd": "{install}",
+    "env": {
+      "BT3_UPDATE_CHECK": "0"
+    }
+  },
+  "fullscreen": {
+    "env": {
+      "BT3_FULLSCREEN": "1"
+    }
+  },
+  "saves": [
+    "{install}/saves",
+    "{install}/bt3_settings.txt"
+  ],
+  "rating": "gold",
+  "rating_note": "Goes straight into the game after a one-time unpack. Use the USA disc (SLUS-21678) as an .iso file.",
+  "notes": "Checked at Tenkaichi3Decomp tag v0.1.39.6 (48d66c1, same as main). Untested in RomBox. Release zips (listed 2026-12-13) unwrap to Tenkaichi3Decomp.exe, Tenkaichi3Decomp-setup.exe and Tenkaichi3Decomp.dat on Windows, and the same names without .exe on Linux. Prepare: 'Tenkaichi3Decomp-setup --install <USA iso> [<EU iso>]' runs with no window, prints @step/@ok/@done and exits 0 only after @done (port/setup/setup.cpp:833-856); it needs a release folder, found from the program's own folder (setup.cpp:124-129, SDL_GetBasePath). Game data goes to <release>/gamedata and the marker gamedata/.installed is written at the end of unpacking (port/setup/native.cpp:270-275, 337); installed means that marker exists (native.cpp:571-574). Accepted disc: a plain ISO 9660 image only, '.chd, .cso, .gz have to be converted to .iso first' (native.cpp:155-165); the USA release with SLUS_216.78 and BIN/DBZP.BIN matching SHA-1s (native.cpp:7-8, 237-265). The European disc is an optional second argument for translated menus, left out. Start: the game reads gamedata, saves and bt3_settings.txt relative to the working directory unless BT3_DATA, BT3_SAVES, BT3_SETTINGS are set (port/src/plat_file.c:40-43, plat_mc.c:66, plat_settings.c:29-32); without data it exits 2 with a note to run the setup (plat_mem.c:381-385). BT3_UPDATE_CHECK=0 stops the update offer shown 4 s after start (port/src/gs/ui.cpp:1596-1604). Fullscreen: BT3_FULLSCREEN=1 starts in borderless full screen and wins over the saved 'fullscreen' setting (port/src/gs/gs_draw.c:2497-2507, 2522); F11 toggles and saves the setting (gs_draw.c:2553-2555). No first-start question was found in port/src. Open upstream PR #289 adds a recomplauncher.json with the same prepare and start."
+}

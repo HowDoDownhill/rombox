@@ -1,0 +1,18 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "conker.n64.us.1.0"
+  },
+  "config": [
+    {
+      "format": "json",
+      "file": "{install}/general.json",
+      "always": {
+        "start_game_directly": "On"
+      }
+    }
+  ],
+  "rating": "gold",
+  "rating_note": "Starts straight into the game.",
+  "notes": "Checked at V0.1.7 (runtime cdf5abb plus recomp/n64modernruntime.patch, RecompFrontend b1a1477 plus recomp/recompfrontend.patch; neither patch touches util/file.cpp or the graphics tab). game_id \"conker.n64.us.1.0\" host/src/main.cpp:270 and :665, mod_game_id \"conker\" :666, rom_hash 0x23FBBA2DBCF2FD8E host/src/conker.hpp:56. Start Game Directly: general.json key start_game_directly (host/src/conker_config.cpp:113), enum keys \"Off\"/\"On\" (:245-255), read case-insensitively at :332-347. With it on and no --rom, main checks the stored ROM and passes --game conker to the runtime (host/src/main.cpp:693-714), so the launcher never shows. Do not pass --rom: it disables this (:695). Written with always so the game always starts directly; the player still reaches the launcher through Return to Launcher in the Quit prompt (help text conker_config.cpp:250-253, --launcher handled at main.cpp:598). main sets the working directory to the exe folder (host/src/main.cpp:621) and registers recompui::file::get_app_folder_path() (:630); graphics tab host/src/conker_config.cpp:265. Settings come from RecompFrontend b1a1477: portable.txt in the working directory makes it the config folder (recompui/src/util/file.cpp:62-64); graphics.json is the \"graphics\" config (recompui/include/recompui/config.h:49) and wm_option (config.h:55) is an enum option whose \"Fullscreen\" key (recompui/src/config/ui_config_tab_graphics.cpp:41, added at :295) runtime cdf5abb saves and reads by key (librecomp/src/config.cpp:65 file name, :381 save, :482 load; a missing key keeps its default), so the family's fullscreen entry applies. Untested in RomBox: read from source only."
+}

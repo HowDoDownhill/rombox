@@ -1,0 +1,40 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "start": {
+    "program": ["dusklight.exe", "AppRun"],
+    "args": ["{input:game}", "--user-dir", "{data}"],
+    "cwd": "{install}"
+  },
+  "config": [
+    {
+      "format": "json",
+      "file": "{data}/config.json",
+      "ensure": {
+        "backend.wasPresetChosen": "true"
+      },
+      "always": {
+        "backend.skipPreLaunchUI": "false"
+      }
+    }
+  ],
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{data}/config.json",
+        "always": {
+          "video.enableFullscreen": "true"
+        }
+      }
+    ]
+  },
+  "saves": ["{data}"],
+  "rating": "silver",
+  "rating_note": "The first time, answer the crash-report question once with the controller. After that Play goes straight into the game.",
+  "notes": "Checked at tag v2.0.3 (40457c6), borealis pin 4ac5e70. Untested in RomBox. Start: the disc is the positional option (src/m_Do/m_Do_main.cpp:563,571); a disc that passes dusk::iso::inspect is opened, saved as backend.isoPath and the prelaunch screen is skipped (m_Do_main.cpp:793-816). --user-dir comes from borealis (src/cli.cpp:47-48,69 at 4ac5e70) and makes {data} the user folder with no migration (borealis src/data.cpp:723-735); config.json lives there (src/dusk/config.cpp:27,146; m_Do_main.cpp:630-631). config.json is one flat JSON object with dotted keys (config.cpp:477-503, 552-562), so the keys here are top-level names. backend.wasPresetChosen true skips the graphics-preset window (m_Do_main.cpp:955-956; settings.cpp:182). backend.skipPreLaunchUI is kept false because with it true and more than one game mode registered the prelaunch screen is forced (m_Do_main.cpp:938-946; speedrun.cpp:46 registers a second mode). Fullscreen: video.enableFullscreen (settings.cpp:15) becomes AuroraConfig.startFullscreen (m_Do_main.cpp:687); default false. Accepted discs: GZ2E01, GZ2J01, GZ2P01, RZDE01 rev 0 and 2, RZDJ01, RZDP01 (src/dusk/iso_validate.cpp:30-61); the disc picker's formats are iso, gcm, ciso, gcz, nfs, rvz, wbfs, wia, tgc (src/dusk/ui/prelaunch.cpp:87-88), so any of these single files should work on the command line too (same borealis::disc reader, not run). Rating silver: v2.0.3 release builds have Sentry on (CMakePresets.json:31-36, .github/workflows/build.yml:22) and show a crash-report consent window on the first start (m_Do_main.cpp:950-952). It is controller-navigable (src/dusk/ui/reporting.cpp:81-88). The consent is kept by sentry-native 0.13.6 (borealis CMakeLists.txt:181-182) in its database folder, dusk::CachePath/sentry (m_Do_main.cpp:648), and CachePath is always the SDL preference path even with --user-dir (borealis data.cpp:723), which is outside the recomp's folder, so RomBox can't pre-answer it. The update check only runs on the prelaunch screen (prelaunch.cpp:199), which this start skips. Uncertain: an existing Dusklight user folder elsewhere is not used with --user-dir; the windows zip's exe name dusklight.exe comes from the CMake target name (CMakeLists.txt:374; OUTPUT_NAME Dusklight is set for Apple only, :584)."
+}

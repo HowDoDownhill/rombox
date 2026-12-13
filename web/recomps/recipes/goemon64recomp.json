@@ -1,0 +1,9 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "mnsg.us"
+  },
+  "rating": "silver",
+  "rating_note": "Press Start Game once in its menu.",
+  "notes": "Checked at v0.2.0-dev (runtime fc4592a (klorfmorf goemon-patches), in-repo Zelda64Recomp-template UI, no RecompFrontend). game_id \"mnsg.us\" src/main/main.cpp:357, rom_hash 0xDB1BC7EE0E6BEBA1 :355, mod_game_id :358. Settings come from the Zelda64Recomp-template config: src/game/config.cpp:134-137 returns the working directory when portable.txt is there, registered at src/main/main.cpp:637; graphics.json is src/game/config.cpp:22, wm_option is written at src/game/config.cpp:95 and read with from_or_default at src/game/config.cpp:110, serialised as \"Fullscreen\" by runtime fc4592a ultramodern/include/ultramodern/config.hpp:91. The family's fullscreen entry applies. The placed ROM skips the ROM picker; Start Game is still needed. Only --show-console is parsed (src/main/main.cpp:582); runtime fc4592a predates #153. Untested in RomBox: read from source only."
+}

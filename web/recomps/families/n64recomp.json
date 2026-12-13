@@ -1,0 +1,49 @@
+{
+  "notes": "N64Recomp games (N64ModernRuntime, Zelda64Recomp template). With portable.txt in the working directory the config folder is the working directory, which must be the program's folder for its assets. The runtime looks for the ROM there as <game_id>.z64 (big-endian, padded to 4 bytes) and checks its XXH3-64 against the game's rom_hash; a match skips the ROM picker, a mismatch deletes that file and shows the picker. Saves go in saves/, settings in four json files, mods in mods/ and mod_config/. Sources: Zelda64Recomp v1.2.2 src/game/config.cpp get_app_folder_path, N64ModernRuntime df7e820 librecomp/src/recomp.cpp check_stored_rom and select_rom, pi.cpp save_folder. Fullscreen: graphics.json wm_option \"Fullscreen\" (ultramodern config.hpp WindowMode); missing keys take their defaults (from_or_default), so a file holding only this key is fine before the first start.",
+  "vars": {
+    "game_id": ""
+  },
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "files": [
+    {
+      "path": "{install}/portable.txt",
+      "text": ""
+    }
+  ],
+  "place": [
+    {
+      "from": "{input:game}",
+      "to": "{install}/{game_id}.z64",
+      "convert": "z64"
+    }
+  ],
+  "start": {
+    "cwd": "{install}"
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{install}/graphics.json",
+        "always": {
+          "wm_option": "Fullscreen"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/saves",
+    "{install}/mods",
+    "{install}/mod_config",
+    "{install}/mods.json",
+    "{install}/general.json",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/sound.json"
+  ]
+}

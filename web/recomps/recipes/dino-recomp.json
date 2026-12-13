@@ -1,0 +1,16 @@
+{
+  "family": "n64recomp",
+  "vars": {
+    "game_id": "dino"
+  },
+  "start": {
+    "args": [
+      "--skip-launcher",
+      "--game",
+      "dino-planet"
+    ]
+  },
+  "rating": "gold",
+  "rating_note": "Starts straight into the game.",
+  "notes": "Checked at v0.3.0 (runtime DinosaurPlanetRecomp/N64ModernRuntime bf7c4e1, own Zelda-style UI, no RecompFrontend). game_id \"dino\" src/main.cpp:52, rom_hash 0xB231A00966BE1430 :50, mod_game_id \"dino-planet\" :53. --skip-launcher is parsed at src/main.cpp:81-82 and at :235-240 calls recomp::start_game and recompui::hide_all_contexts before recomp::start, so no launcher and no Dinomod prompt (that prompt is in the launcher's Start Game handler). Unknown arguments are skipped by the same loop (:79-104) and v0.3.0's runtime has no --game parsing, so --game dino-planet does nothing here. It is there for v0.3.1 (pre-release beta3 checked): --skip-launcher is gone, argc/argv go into the Configuration (src/main.cpp:248) and runtime 8719c30 contains #153, so --game dino-planet starts the game instead. One recipe covers both. Config folder: dino::config::get_app_folder_path() src/config/config.cpp:144-148 (portable.txt -> working directory), registered at src/main.cpp:176; graphics.json :23; wm_option written :96, read with from_or_default :111, serialised as \"Fullscreen\" by bf7c4e1 ultramodern/include/ultramodern/config.hpp:91. The family's fullscreen entry applies. Uncertain: with a dump whose hash doesn't match, the runtime deletes the stored copy and the skipped launcher means the game thread shows \"Error opening stored ROM! Please restart this program.\" (bf7c4e1 librecomp/src/recomp.cpp:645-646) instead of the ROM picker. The prototype plays better with the Dinomod Enhanced mod in {install}/mods, which RomBox doesn't install. Untested in RomBox: read from source only."
+}

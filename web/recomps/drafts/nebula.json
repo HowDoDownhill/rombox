@@ -1,0 +1,89 @@
+{
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    }
+  ],
+  "prepare": {
+    "program": [
+      "Nebula-Beta-Setup.exe",
+      "install.sh"
+    ],
+    "options": [
+      {
+        "id": "windows",
+        "default": true,
+        "os": [
+          "windows"
+        ],
+        "args": [
+          "--unattended",
+          "--portable",
+          "--root",
+          "{install}/game",
+          "--input",
+          "{game}"
+        ]
+      },
+      {
+        "id": "linux",
+        "default": true,
+        "os": [
+          "linux"
+        ],
+        "args": [
+          "--disc",
+          "{game}",
+          "--portable",
+          "{install}/game",
+          "--yes"
+        ]
+      }
+    ],
+    "env": {
+      "NEBULA_TERMINAL": "1"
+    },
+    "cwd": "{install}",
+    "label": "Preparing Super Mario Galaxy from your disc",
+    "timeout": 1800
+  },
+  "files": [
+    {
+      "path": "{install}/game/data/update-check.json",
+      "text": "{\n  \"update_check\": false\n}\n"
+    }
+  ],
+  "start": {
+    "program": [
+      "game/Nebula.exe",
+      "game/nebula-launch"
+    ],
+    "cwd": "{install}/game",
+    "follow": "Nebula.exe"
+  },
+  "fullscreen": {
+    "config": [
+      {
+        "format": "ini",
+        "file": [
+          {
+            "path": "{install}/game/data/config.ini",
+            "if": "{install}/game/data/config.ini"
+          }
+        ],
+        "always": {
+          "display_mode": "1"
+        }
+      }
+    ]
+  },
+  "saves": [
+    "{install}/game/data/saves",
+    "{install}/game/data/config.ini",
+    "{install}/game/data/runtime_settings.ini"
+  ],
+  "rating": "gold",
+  "rating_note": "The first start prepares the game from your disc, which takes a few minutes.",
+  "notes": "Untested in RomBox. Draft, not in the repo: (1) the program that starts the game (game/Nebula.exe on Windows, game/nebula-launch on Linux) is made by the setup step, and RomBox picks the start program before the setup step runs (RecompSetup.Plan: PickProgram needs the file to exist), so the first Play would fail; (2) on Windows the release is a single Nebula-Beta-Setup.exe, which RecompInstaller refuses as an installer (InstallerProgramName matches 'setup'), so it never installs there. On Linux the tar.gz unpacks to one folder (release notes 2.0.0-beta.1.md:26) holding install.sh. Checked at tag v2.0.0-beta.1. Windows setup: installer/native/setup.cpp:1-2 [--input PATH] [--root PATH] [--portable] [--unattended]; Unattended() installs with no window and imports the disc (survey :603-641). Starter installer/native/start.cpp:88-95 starts versions/<version>/Nebula.exe --pak --saves [--data] and returns at once, hence start.follow Nebula.exe (the game can hand off to NebulaVk.exe/NebulaD11.exe, which follow would lose). Linux: installer/linux/install.sh:5-11 --disc --portable --yes; :25 NEBULA_TERMINAL=1 counts as a terminal so messages print instead of opening zenity boxes; :124-163 portable root with portable.txt; :166-171 imports the disc with nebula-import; :179-180 puts nebula-launch in the root; it writes nothing outside the root when --portable is given (:182-192 only without it). installer/linux/nebula-launch:61-80 starts versions/<v>/nebula with --pak and --saves <root>/data/saves and waits. Data folder: runtime/include/galaxy/platform_paths.h:33-55 portable.txt beside the program or two folders up gives <root>/data. Update check: runtime/src/update/update.cpp:511-513 <data>/update-check.json, :577 update_check read before anything else, :717 no check when false, :602 kept when the file is rewritten. No 'done' list and no version: the setup runs again for each new release, which install.sh supports as an update (:133, :174-178). Fullscreen: runtime/include/galaxy/render/render_config.h:145-147 display_mode 0 windowed, 1 borderless fullscreen, default 1; runtime/src/render/render_config.cpp:339-342 <data>/config.ini, flat key=value (:235-258), :214-216 display_mode by number or name. Written only once config.ini exists (file 'if'), because a missing config.ini marks the first start (:493, render_core.cpp:227 picks the upscaler then) and the default is already borderless. Game starts in the game: --home 0 is the default (docs/using-nebula/command-line-arguments.md, survey). Uncertain: nothing run; whether RomBox keeps the exec bit on install.sh after tar; main has a 2.0.0 that renames the Windows file to Nebula-Setup.exe and adds an AppImage."
+}

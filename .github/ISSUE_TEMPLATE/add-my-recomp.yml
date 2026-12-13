@@ -1,0 +1,50 @@
+name: List my recomp
+description: For a project's own developers. List your recomp in RomBox, or correct its listing.
+title: "List my recomp: "
+labels: ["recomp-listing"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        RomBox downloads your release from GitHub or GitLab, checks it, and starts your program directly. A `recomplauncher.json` in your release or repository tells RomBox how to set it up and start it; without one, RomBox works it out and a person checks it.
+  - type: input
+    id: repo
+    attributes:
+      label: GitHub or GitLab page
+      placeholder: https://github.com/owner/project
+    validations:
+      required: true
+  - type: input
+    id: game
+    attributes:
+      label: Game
+    validations:
+      required: true
+  - type: input
+    id: console
+    attributes:
+      label: Console
+    validations:
+      required: true
+  - type: dropdown
+    id: start
+    attributes:
+      label: How does it start?
+      description: From pressing Play to playing, the first time included.
+      options:
+        - Straight into the game, nothing to press
+        - Through its own launcher or menu, all of it works with a controller
+        - It needs a mouse or keyboard at some point
+        - I don't know
+  - type: textarea
+    id: setup
+    attributes:
+      label: Setup
+      description: Which copies of the game it accepts (No-Intro or Redump names, or checksums), its command-line options, and where it keeps saves.
+  - type: checkboxes
+    id: maintainer
+    attributes:
+      label: Maintainer
+      options:
+        - label: I work on this project.
+          required: true

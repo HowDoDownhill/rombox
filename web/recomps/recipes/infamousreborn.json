@@ -1,0 +1,4 @@
+{
+  "hide": "RomBox leaves it out: its programs aren't built from its source, and it has no license.",
+  "notes": "Survey 2026-12-12: prebuilt exes committed to the repo, only a setup .exe released."
+}

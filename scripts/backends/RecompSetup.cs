@@ -1,0 +1,1551 @@
+using System;
+using System.Collections.Generic;
+using System.Diagnostics;
+using System.IO;
+using System.Linq;
+using System.Text;
+using System.Text.Json;
+using System.Text.Json.Nodes;
+using System.Text.RegularExpressions;
+using System.Threading;
+using System.Threading.Tasks;
+
+// One program run: the recomp's setup step or the game itself.
+public class RecompRun
+{
+    public string Program { get; set; }
+    public List<string> Arguments { get; } = new List<string>();
+    public Dictionary<string, string> Environment { get; } = new Dictionary<string, string>();
+    public string WorkingDirectory { get; set; }
+
+    // The file name of the game's own program, when the program started is a launcher that starts
+    // it and exits. RomBox then tracks that one, to know when play ends and to close it.
+    public string Follow { get; set; }
+}
+
+// Everything RomBox does to start one installed recomp for one game, worked out from its setup
+// (family, manifest and recipe) before anything runs.
+public class RecompLaunchPlan
+{
+    public RecompInstallRecord Record { get; set; }
+    public string InstallFolder { get; set; }
+    public string DataFolder { get; set; }
+
+    // The one-time setup step, or null when it has run or the recomp has none.
+    public RecompRun Prepare { get; set; }
+
+    // What the setup step does, in the recomp's own words, for the player to read while it runs.
+    public string PrepareLabel { get; set; }
+    public TimeSpan PrepareTimeout { get; set; }
+    public List<string> PrepareDoneFiles { get; } = new List<string>();
+
+    // Written to the install record once the setup step has finished, so it doesn't run again.
+    public string PrepareStamp { get; set; }
+
+    public RecompRun Start { get; set; }
+
+    // What a non-zero exit code means, in the recomp's words.
+    public Dictionary<int, string> ExitMessages { get; } = new Dictionary<int, string>();
+
+    // Files written before the setup step and before each start: marker files, the game's copy put
+    // where the recomp looks for it, and settings files.
+    internal List<Func<string>> FileSteps { get; } = new List<Func<string>>();
+}
+
+// RomBox's recipe engine. It reads a recomp's setup and turns it into a launch plan: which program
+// runs, with which arguments and environment, after which one-time setup step, and which files are
+// written first. It reads RecompLauncher's recomplauncher.json format plus RomBox's own additions:
+//
+//   files  [{ "path": "{install}/portable.txt", "text": "", "when": "missing" | "always" }]
+//   place  [{ "from": "{input:game}", "to": "{install}/{rom_name}.z64", "convert": "z64" }]
+//   start.cwd  the working directory, inside the install folder
+//   start.follow  the game's own program name, when start runs a launcher that exits at once
+//   args [..., { "args": [...], "if_missing": "{install}/x" | "if_exists": "{install}/x" }]
+//   fullscreen  { "config": [...], "args": [...], "env": {...} }, or a text saying none is needed
+//
+// Every path it writes and every program it runs must be inside the recomp's own folder.
+public static class RecompSetup
+{
+    private const int DefaultPrepareTimeoutSeconds = 3600;
+
+    // Ids a manifest gives the input that is the game itself.
+    private static readonly HashSet<string> GameInputIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { "game", "rom", "disc", "disc1", "base", "iso" };
+
+    public const string NeedsGameFilesMessage = "It needs more of the game's files than RomBox can give it yet.";
+    public const string NeedsDownloadMessage = "Download the game first. The recomp reads your copy each time it starts.";
+
+    // ---- The program, when nothing says which one starts the game ----
+
+    // True when neither the recomp's setup nor the player has said which program starts it, and the
+    // release has several that could.
+    public static bool NeedsProgramChoice(ConfigManager configManager, RecompInstallRecord record, CatalogRecomp entry)
+    {
+        if (record == null || record.ProgramChosen || SetupProgram(configManager, record, entry) != null)
+        {
+            return false;
+        }
+
+        string installFolder = RecompInstaller.InstallFolder(configManager, record.Id);
+
+        if (!string.IsNullOrEmpty(record.Program) && File.Exists(Path.Combine(installFolder, record.Program)))
+        {
+            return false;
+        }
+
+        return ProgramChoices(configManager, record, out _).Count > 1;
+    }
+
+    // The programs in the release that could start the game, most likely first, and the one worth
+    // using without asking, if any.
+    public static List<string> ProgramChoices(ConfigManager configManager, RecompInstallRecord record, out string clearChoice)
+    {
+        string installFolder = RecompInstaller.InstallFolder(configManager, record.Id);
+        clearChoice = null;
+
+        if (!OperatingSystem.IsWindows() && !record.ThroughProton)
+        {
+            var linuxPrograms = (record.Files ?? new List<string>())
+                .Where(relativePath => RecompInstaller.IsLinuxProgram(Path.Combine(installFolder, relativePath)))
+                .OrderBy(relativePath => relativePath == "AppRun" ? 0 : 1)
+                .ThenBy(relativePath => relativePath.Count(character => character == '/'))
+                .Take(PcGames.MaximumProgramChoices)
+                .ToList();
+            clearChoice = linuxPrograms.Count == 1 || linuxPrograms.FirstOrDefault() == "AppRun" ? linuxPrograms.FirstOrDefault() : null;
+            return linuxPrograms;
+        }
+
+        List<string> programs = PcGames.FindProgramsIn(installFolder, record.ProjectName, out clearChoice)
+            .Select(relativePath => relativePath.Replace('\\', '/'))
+            .Where(relativePath => !relativePath.StartsWith(RecompInstaller.DataFolderName + "/", StringComparison.OrdinalIgnoreCase))
+            .ToList();
+
+        if (clearChoice != null && !programs.Contains(clearChoice.Replace('\\', '/')))
+        {
+            clearChoice = null;
+        }
+
+        return programs;
+    }
+
+    public static void RememberProgram(ConfigManager configManager, RecompInstallRecord record, string relativePath)
+    {
+        record.Program = relativePath.Replace('\\', '/');
+        record.ProgramChosen = true;
+        RecompInstaller.WriteRecord(configManager, record);
+    }
+
+    // The program the setup's start block names, when it names one that is there.
+    private static string SetupProgram(ConfigManager configManager, RecompInstallRecord record, CatalogRecomp entry)
+    {
+        JsonObject setup = RecompRecipes.Resolve(entry, out _);
+        string installFolder = RecompInstaller.InstallFolder(configManager, record.Id);
+        return setup["start"] is JsonObject start ? PickProgram(start["program"], installFolder, record.ThroughProton) : null;
+    }
+
+    // ---- The plan ----
+
+    // romPath stands in for the game's own copy, for testing.
+    public static RecompLaunchPlan Plan(ConfigManager configManager, RecompInstallRecord record, CatalogRecomp entry, Game game, out string failure, string romPath = null)
+    {
+        failure = null;
+        string installFolder = Path.GetFullPath(RecompInstaller.InstallFolder(configManager, record.Id));
+        string dataFolder = Path.GetFullPath(RecompInstaller.DataFolder(configManager, record.Id));
+        Directory.CreateDirectory(dataFolder);
+
+        JsonObject setup = RecompRecipes.Resolve(entry, out Dictionary<string, string> vars);
+        var context = new PlaceholderContext
+        {
+            InstallFolder = installFolder,
+            DataFolder = dataFolder,
+            RomPath = romPath ?? RomLocation.For(configManager, game),
+            WindowsPaths = record.ThroughProton,
+            Vars = vars
+        };
+
+        ReadInputs(setup, context);
+        JsonObject chosenGame = ChooseGame(setup, game, context, out failure);
+
+        if (failure != null)
+        {
+            return null;
+        }
+
+        var plan = new RecompLaunchPlan { Record = record, InstallFolder = installFolder, DataFolder = dataFolder };
+        ReadExitMessages(setup["exit_codes"], plan.ExitMessages);
+
+        if (setup["prepare"] is JsonObject prepare && (failure = PlanPrepare(prepare, context, record, plan)) != null)
+        {
+            return null;
+        }
+
+        // A recomp that keeps its own copy of the game after its setup step reads it from there.
+        bool keepsCopy = setup["prepare"] is JsonObject preparedSetup && preparedSetup["keeps_copy"] is JsonValue keeps && keeps.TryGetValue(out bool keepsValue) && keepsValue;
+        context.GameNotNeeded = keepsCopy && plan.Prepare == null;
+
+        if ((failure = AddFileSteps(setup, context, plan)) != null)
+        {
+            return null;
+        }
+
+        // Every recomp starts fullscreen. The recipe says how: settings written on each start,
+        // arguments or environment variables; a text value says it needs none.
+        JsonObject fullscreen = setup["fullscreen"] as JsonObject;
+
+        if (fullscreen?["config"] is JsonArray fullscreenConfigs)
+        {
+            foreach (JsonObject config in fullscreenConfigs.OfType<JsonObject>())
+            {
+                if ((failure = AddConfigStep(config, context, plan)) != null)
+                {
+                    return null;
+                }
+            }
+        }
+
+        JsonObject start = setup["start"] as JsonObject ?? new JsonObject();
+        string programPath = PickProgram(start["program"], installFolder, record.ThroughProton);
+
+        if (programPath == null && !string.IsNullOrEmpty(record.Program))
+        {
+            string recordedProgram = InsideFolder(installFolder, Path.Combine(installFolder, record.Program));
+            programPath = recordedProgram != null && File.Exists(recordedProgram) ? recordedProgram : null;
+        }
+
+        if (programPath == null && plan.Prepare != null)
+        {
+            // The program may be one the setup step makes. The launch plans again once it has run.
+            return plan;
+        }
+
+        if (programPath == null)
+        {
+            failure = $"RomBox couldn't tell which program starts {record.ProjectName}.";
+            return null;
+        }
+
+        var startArguments = new List<JsonNode>();
+
+        if (start["args"] is JsonArray startArgs)
+        {
+            startArguments.AddRange(startArgs);
+        }
+
+        if (chosenGame?["args"] is JsonArray gameArgs)
+        {
+            startArguments.AddRange(gameArgs);
+        }
+
+        if (fullscreen?["args"] is JsonArray fullscreenArgs)
+        {
+            startArguments.AddRange(fullscreenArgs);
+        }
+
+        JsonObject startEnvironment = start["env"] as JsonObject;
+
+        if (fullscreen?["env"] is JsonObject fullscreenEnvironment)
+        {
+            startEnvironment = (JsonObject)(startEnvironment?.DeepClone() ?? new JsonObject());
+
+            foreach (var variable in fullscreenEnvironment)
+            {
+                startEnvironment[variable.Key] = variable.Value?.DeepClone();
+            }
+        }
+
+        plan.Start = BuildRun(programPath, startArguments, startEnvironment, start["cwd"], context, out failure);
+
+        if (plan.Start != null)
+        {
+            string follow = TextOf(start["follow"]);
+            plan.Start.Follow = follow != null && follow.IndexOfAny(new[] { '/', '\\' }) < 0 ? follow : null;
+        }
+
+        return plan.Start == null ? null : plan;
+    }
+
+    private static string PlanPrepare(JsonObject prepare, PlaceholderContext context, RecompInstallRecord record, RecompLaunchPlan plan)
+    {
+        if (prepare["done"] is JsonArray done)
+        {
+            foreach (JsonNode doneNode in done)
+            {
+                string donePath = Fill(TextOf(doneNode), context, out FillOutcome outcome, out _);
+
+                if (outcome == FillOutcome.Filled && donePath != null)
+                {
+                    plan.PrepareDoneFiles.Add(donePath);
+                }
+            }
+        }
+
+        // Without done files, the step counts as finished once it has run for this release. With a
+        // version, it runs again when the version changes.
+        string version = TextOf(prepare["version"]);
+        string wantedStamp = version ?? (plan.PrepareDoneFiles.Count == 0 ? record.ReleaseTag : null);
+        bool doneFilesThere = plan.PrepareDoneFiles.All(path => File.Exists(path) || Directory.Exists(path));
+
+        if (doneFilesThere && (wantedStamp == null || record.PreparedStamp == wantedStamp))
+        {
+            return null;
+        }
+
+        string programPath = PickProgram(prepare["program"], context.InstallFolder, record.ThroughProton);
+
+        if (programPath == null)
+        {
+            return $"RomBox couldn't find the program that sets up {record.ProjectName}.";
+        }
+
+        var arguments = new List<JsonNode>();
+
+        if (prepare["args"] is JsonArray prepareArgs)
+        {
+            arguments.AddRange(prepareArgs);
+        }
+
+        // The setup step's own options, as their defaults set them.
+        if (prepare["options"] is JsonArray options)
+        {
+            string system = context.WindowsPaths ? "windows" : RecompCatalog.CurrentOperatingSystem;
+
+            foreach (JsonNode option in options)
+            {
+                bool onByDefault = option?["default"] is JsonValue defaultValue && defaultValue.TryGetValue(out bool isDefault) && isDefault;
+                bool forThisSystem = option?["os"] is not JsonArray systems || systems.Any(item => TextOf(item) == system);
+
+                if (onByDefault && forThisSystem && option["args"] is JsonArray optionArgs)
+                {
+                    arguments.AddRange(optionArgs);
+                }
+            }
+        }
+
+        plan.Prepare = BuildRun(programPath, arguments, prepare["env"] as JsonObject, prepare["cwd"], context, out string failure);
+
+        if (plan.Prepare == null)
+        {
+            return failure;
+        }
+
+        plan.PrepareLabel = TextOf(prepare["label"]);
+        plan.PrepareStamp = wantedStamp ?? "done";
+        plan.PrepareTimeout = TimeSpan.FromSeconds(prepare["timeout"] is JsonValue timeout && timeout.TryGetValue(out int seconds) && seconds > 0 ? seconds : DefaultPrepareTimeoutSeconds);
+        return null;
+    }
+
+    // An argument may be {"args": [...], "if_missing": path} or {"args": [...], "if_exists": path}:
+    // those arguments count only while the path is missing, or only once it is there, such as a
+    // ROM passed until the port has extracted its own game archive from it.
+    private static List<JsonNode> ExpandConditionalArguments(List<JsonNode> arguments, PlaceholderContext context)
+    {
+        var expanded = new List<JsonNode>();
+
+        foreach (JsonNode argument in arguments)
+        {
+            if (argument is not JsonObject conditional)
+            {
+                expanded.Add(argument);
+                continue;
+            }
+
+            string missingPath = TextOf(conditional["if_missing"]);
+            string path = missingPath ?? TextOf(conditional["if_exists"]);
+            string filledPath = path == null ? null : InsideFolder(context.InstallFolder, FillPath(path, context));
+
+            if (filledPath == null)
+            {
+                Godot.GD.Print($"[Recomps] leaving out arguments whose condition names {path ?? "no path"}: only the recomp's own folder is checked.");
+                continue;
+            }
+
+            bool exists = File.Exists(filledPath) || Directory.Exists(filledPath);
+
+            if ((missingPath != null) != exists && conditional["args"] is JsonArray conditionalArguments)
+            {
+                expanded.AddRange(conditionalArguments);
+            }
+        }
+
+        return expanded;
+    }
+
+    private static RecompRun BuildRun(string programPath, List<JsonNode> arguments, JsonObject environment, JsonNode workingDirectory, PlaceholderContext context, out string failure)
+    {
+        failure = null;
+        arguments = ExpandConditionalArguments(arguments, context);
+        var run = new RecompRun { Program = programPath, WorkingDirectory = Path.GetDirectoryName(programPath) };
+
+        for (int index = 0; index < arguments.Count; index++)
+        {
+            string text = TextOf(arguments[index]);
+            string filled = Fill(text, context, out FillOutcome outcome, out string reason);
+
+            switch (outcome)
+            {
+                case FillOutcome.Filled:
+                    run.Arguments.Add(filled);
+                    break;
+
+                // An argument for something optional RomBox doesn't have is left out. When it is a
+                // value on its own, the flag before it goes too.
+                case FillOutcome.LeaveOut:
+                    if (text.Trim().StartsWith("{") && run.Arguments.Count > 0)
+                    {
+                        string previous = run.Arguments[^1];
+
+                        if (previous.StartsWith("-") && !previous.Contains('='))
+                        {
+                            run.Arguments.RemoveAt(run.Arguments.Count - 1);
+                        }
+                    }
+
+                    break;
+
+                default:
+                    failure = reason;
+                    return null;
+            }
+        }
+
+        if (environment != null)
+        {
+            foreach (var (name, value) in environment)
+            {
+                string filled = Fill(TextOf(value), context, out FillOutcome outcome, out string reason);
+
+                if (outcome == FillOutcome.Fails)
+                {
+                    failure = reason;
+                    return null;
+                }
+
+                if (outcome == FillOutcome.Filled)
+                {
+                    run.Environment[name] = filled;
+                }
+            }
+        }
+
+        string cwd = TextOf(workingDirectory);
+
+        if (cwd != null)
+        {
+            string filledCwd = InsideFolder(context.InstallFolder, FillPath(cwd, context));
+
+            if (filledCwd == null)
+            {
+                failure = "Its setup names a folder outside the recomp's own.";
+                return null;
+            }
+
+            Directory.CreateDirectory(filledCwd);
+            run.WorkingDirectory = filledCwd;
+        }
+
+        // The variables RecompLauncher's format gives every program it starts. Recomps read them to
+        // skip their own launcher window and update check, and to open in full screen.
+        run.Environment["RECOMPLAUNCHER"] = "1";
+        run.Environment["RECOMPLAUNCHER_MODE"] = "bigpicture";
+        run.Environment["RECOMPLAUNCHER_PAD"] = "xbox";
+        run.Environment["RECOMPLAUNCHER_DATA"] = context.Shown(context.DataFolder);
+        return run;
+    }
+
+    // The game's own program, once the launcher RomBox started has started it: a process of the
+    // followed name running from inside the install folder. Null when none appears in time, and
+    // RomBox keeps tracking the launcher.
+    public static System.Diagnostics.Process FindFollowedProcess(System.Diagnostics.Process launcher, string follow, string installFolder, TimeSpan timeout)
+    {
+        string name = Path.GetFileNameWithoutExtension(follow);
+        string folder = Path.GetFullPath(installFolder).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
+        var stopwatch = System.Diagnostics.Stopwatch.StartNew();
+
+        while (stopwatch.Elapsed < timeout)
+        {
+            foreach (System.Diagnostics.Process candidate in System.Diagnostics.Process.GetProcessesByName(name))
+            {
+                if (candidate.Id == launcher.Id && !launcher.HasExited)
+                {
+                    return launcher;
+                }
+
+                try
+                {
+                    string candidatePath = candidate.MainModule?.FileName;
+
+                    if (candidatePath == null || candidatePath.StartsWith(folder, StringComparison.OrdinalIgnoreCase))
+                    {
+                        return candidate;
+                    }
+                }
+
+                catch (Exception exception) when (exception is System.ComponentModel.Win32Exception || exception is InvalidOperationException)
+                {
+                    // A process RomBox can't read the path of, such as one running under Wine, is taken by its name.
+                    return candidate;
+                }
+            }
+
+            System.Threading.Thread.Sleep(500);
+        }
+
+        return null;
+    }
+
+    // ---- Inputs: what the player provides ----
+
+    private static void ReadInputs(JsonObject setup, PlaceholderContext context)
+    {
+        if (setup["game"] is JsonObject gameInput)
+        {
+            context.GameInputs.Add("game");
+
+            if (gameInput["update"] is JsonObject)
+            {
+                context.OptionalInputs.Add("update");
+            }
+        }
+
+        if (setup["inputs"] is not JsonArray inputs)
+        {
+            return;
+        }
+
+        foreach (JsonNode input in inputs)
+        {
+            string id = TextOf(input?["id"]);
+
+            if (id == null)
+            {
+                continue;
+            }
+
+            bool optional = input["optional"] is JsonValue optionalValue && optionalValue.TryGetValue(out bool isOptional) && isOptional;
+            bool isGame = TextOf(input["role"]) == "game" || (TextOf(input["role"]) == null && GameInputIds.Contains(id));
+
+            if (optional)
+            {
+                context.OptionalInputs.Add(id);
+            }
+
+            if (isGame)
+            {
+                context.GameInputs.Add(id);
+
+                // The recomp wants the disc unpacked into its folder first. RomBox can't do that yet.
+                if (input["extract"] != null || input["into"] != null)
+                {
+                    context.UnpackedInputs.Add(id);
+                }
+            }
+        }
+
+        // A manifest with inputs but none marked as the game: the first required one is the game.
+        if (context.GameInputs.Count == 0)
+        {
+            string firstRequired = inputs.Select(input => TextOf(input?["id"])).FirstOrDefault(id => id != null && !context.OptionalInputs.Contains(id));
+
+            if (firstRequired != null)
+            {
+                context.GameInputs.Add(firstRequired);
+            }
+        }
+    }
+
+    // A recomp that plays several games has a list of them, each with its own arguments and its own
+    // input. The player's game picks the entry.
+    private static JsonObject ChooseGame(JsonObject setup, Game game, PlaceholderContext context, out string failure)
+    {
+        failure = null;
+
+        if (setup["games"] is not JsonArray games || games.Count == 0)
+        {
+            return null;
+        }
+
+        var entries = games.OfType<JsonObject>().ToList();
+        string wanted = RecompLibrary.BuildMatchName(game?.Name ?? "");
+        JsonObject chosen = entries.FirstOrDefault(entry => RecompLibrary.BuildMatchName(TextOf(entry["name"]) ?? "") == wanted)
+            ?? entries.FirstOrDefault(entry =>
+            {
+                string name = RecompLibrary.BuildMatchName(TextOf(entry["name"]) ?? "");
+                return name.Length > 3 && wanted.Length > 3 && (name.Contains(wanted) || wanted.Contains(name));
+            })
+            ?? (entries.Count == 1 ? entries[0] : null);
+
+        if (chosen == null)
+        {
+            failure = $"RomBox couldn't tell which of its games {game?.Name} is.";
+            return null;
+        }
+
+        if (chosen["inputs"] is JsonArray chosenInputs)
+        {
+            context.GameInputs.Clear();
+
+            foreach (JsonNode input in chosenInputs)
+            {
+                if (TextOf(input) != null)
+                {
+                    context.GameInputs.Add(TextOf(input));
+                }
+            }
+
+            // The other games' inputs aren't needed for this one.
+            foreach (JsonObject other in entries.Where(entry => entry != chosen))
+            {
+                if (other["inputs"] is JsonArray otherInputs)
+                {
+                    foreach (JsonNode input in otherInputs)
+                    {
+                        if (TextOf(input) != null && !context.GameInputs.Contains(TextOf(input)))
+                        {
+                            context.OptionalInputs.Add(TextOf(input));
+                        }
+                    }
+                }
+            }
+        }
+
+        return chosen;
+    }
+
+    private static void ReadExitMessages(JsonNode node, Dictionary<int, string> messages)
+    {
+        if (node is not JsonObject codes)
+        {
+            return;
+        }
+
+        foreach (var (code, value) in codes)
+        {
+            string message = TextOf(value);
+
+            if (message == null || message == "ok" || !long.TryParse(code, out long number))
+            {
+                continue;
+            }
+
+            messages[unchecked((int)number)] = message;
+        }
+    }
+
+    // ---- Files written before running ----
+
+    private static string AddFileSteps(JsonObject setup, PlaceholderContext context, RecompLaunchPlan plan)
+    {
+        if (setup["files"] is JsonArray files)
+        {
+            foreach (JsonNode file in files)
+            {
+                string path = InsideFolder(context.InstallFolder, FillPath(TextOf(file?["path"]), context));
+
+                if (path == null)
+                {
+                    return "Its setup names a file outside the recomp's own folder.";
+                }
+
+                string text = TextOf(file["text"]) ?? "";
+                bool always = TextOf(file["when"]) == "always";
+
+                plan.FileSteps.Add(() =>
+                {
+                    if (always || !File.Exists(path))
+                    {
+                        Directory.CreateDirectory(Path.GetDirectoryName(path));
+                        File.WriteAllText(path, text);
+                    }
+
+                    return null;
+                });
+            }
+        }
+
+        if (setup["place"] is JsonArray placements)
+        {
+            foreach (JsonNode placement in placements)
+            {
+                string from = FillLocal(TextOf(placement?["from"]), context, out FillOutcome fromOutcome, out string reason);
+
+                if (fromOutcome == FillOutcome.LeaveOut)
+                {
+                    continue;
+                }
+
+                if (fromOutcome == FillOutcome.Fails)
+                {
+                    return reason;
+                }
+
+                string to = InsideFolder(context.InstallFolder, FillPath(TextOf(placement["to"]), context));
+
+                if (to == null)
+                {
+                    return "Its setup names a file outside the recomp's own folder.";
+                }
+
+                string convert = TextOf(placement["convert"]);
+                plan.FileSteps.Add(() => PlaceCopy(from, to, convert));
+            }
+        }
+
+        if (setup["config"] is JsonArray configs)
+        {
+            foreach (JsonNode config in configs.OfType<JsonObject>())
+            {
+                string failure = AddConfigStep((JsonObject)config, context, plan);
+
+                if (failure != null)
+                {
+                    return failure;
+                }
+            }
+        }
+
+        return null;
+    }
+
+    // Puts the player's game where the recomp looks for it, when it isn't there yet or the player's
+    // copy has changed since. When the file can be used as it is, it is a hard link: the same file
+    // listed in a second folder, taking no more space, and removing the link leaves the player's
+    // file alone. It is copied only when it sits on another drive, or when convert "z64" has to
+    // turn an N64 ROM of another byte order into the big-endian one, padded to whole 4-byte words.
+    private static string PlaceCopy(string from, string to, string convert)
+    {
+        if (!File.Exists(from))
+        {
+            return NeedsDownloadMessage;
+        }
+
+        // A hard link shares its file's date, so a link to the same copy counts as up to date.
+        if (File.Exists(to) && File.GetLastWriteTimeUtc(to) >= File.GetLastWriteTimeUtc(from))
+        {
+            return null;
+        }
+
+        Directory.CreateDirectory(Path.GetDirectoryName(to));
+
+        if (convert != "z64" || N64Rom.IsBigEndianAndWhole(from))
+        {
+            File.Delete(to);
+
+            if (HardLinks.TryCreate(to, from))
+            {
+                return null;
+            }
+
+            Godot.GD.Print($"[Recomps] {to} is a copy: it can't link to {from}, which is likely on another drive.");
+        }
+
+        string temporaryPath = to + ".part";
+
+        if (convert == "z64")
+        {
+            byte[] rom = File.ReadAllBytes(from);
+
+            if (!N64Rom.ToBigEndian(ref rom))
+            {
+                return "This copy of the game isn't an N64 ROM the recomp can read.";
+            }
+
+            File.WriteAllBytes(temporaryPath, rom);
+        }
+
+        else
+        {
+            File.Copy(from, temporaryPath, true);
+        }
+
+        File.Move(temporaryPath, to, true);
+        return null;
+    }
+
+    private static string AddConfigStep(JsonObject config, PlaceholderContext context, RecompLaunchPlan plan)
+    {
+        string format = TextOf(config["format"]);
+
+        if (format != "ini" && format != "toml" && format != "json")
+        {
+            return null;
+        }
+
+        string path = ConfigFilePath(config["file"], context);
+
+        if (path == null)
+        {
+            return null;
+        }
+
+        if (InsideFolder(context.InstallFolder, path) == null)
+        {
+            Godot.GD.Print($"[Recomps] leaving {path} alone: RomBox only writes inside the recomp's own folder.");
+            return null;
+        }
+
+        var newValues = ReadValues(config["new"]);
+        var ensureValues = ReadValues(config["ensure"]);
+        var alwaysValues = ReadValues(config["always"]);
+        string gamePathKey = TextOf(config["game_path"]);
+
+        if (gamePathKey != null)
+        {
+            if (context.GameNotNeeded)
+            {
+                gamePathKey = null;
+            }
+
+            else if (!context.HasGame)
+            {
+                return NeedsDownloadMessage;
+            }
+
+            else
+            {
+                alwaysValues.Add((gamePathKey, ConfigFiles.Quote(format, context.Shown(context.RomPath))));
+            }
+        }
+
+        if (newValues.Count == 0 && ensureValues.Count == 0 && alwaysValues.Count == 0)
+        {
+            return null;
+        }
+
+        plan.FileSteps.Add(() =>
+        {
+            bool isNew = !File.Exists(path);
+            var document = ConfigFiles.Open(format, path);
+
+            foreach (var (key, value) in isNew ? newValues : new List<(string, string)>())
+            {
+                document.Set(key, value, false);
+            }
+
+            foreach (var (key, value) in ensureValues)
+            {
+                document.Set(key, value, false);
+            }
+
+            foreach (var (key, value) in alwaysValues)
+            {
+                document.Set(key, value, true);
+            }
+
+            document.Save();
+            return null;
+        });
+
+        return null;
+    }
+
+    // The settings file a config block means: the first of its paths whose condition holds.
+    private static string ConfigFilePath(JsonNode fileNode, PlaceholderContext context)
+    {
+        if (fileNode is JsonValue)
+        {
+            return FillPath(TextOf(fileNode), context);
+        }
+
+        if (fileNode is not JsonArray candidates)
+        {
+            return null;
+        }
+
+        foreach (JsonNode candidate in candidates)
+        {
+            string condition = TextOf(candidate?["if"]);
+
+            if (condition != null)
+            {
+                string conditionPath = FillPath(condition, context);
+
+                if (conditionPath == null || (!File.Exists(conditionPath) && !Directory.Exists(conditionPath)))
+                {
+                    continue;
+                }
+            }
+
+            return FillPath(TextOf(candidate?["path"]), context);
+        }
+
+        return null;
+    }
+
+    private static List<(string Key, string Value)> ReadValues(JsonNode node)
+    {
+        var values = new List<(string, string)>();
+
+        if (node is JsonObject container)
+        {
+            foreach (var (key, value) in container)
+            {
+                // A text is written as the recomp's file would hold it; true, 1 or 1.5 written
+                // without quotes in the recipe are kept as they are.
+                string text = TextOf(value) ?? (value is JsonValue ? value.ToJsonString() : null);
+
+                if (text != null)
+                {
+                    values.Add((key, text));
+                }
+            }
+        }
+
+        return values;
+    }
+
+    // The folders inside the recomp's own folder that hold its saves, as its setup lists them under
+    // saves and folders.saves. Removing the recomp keeps them.
+    public static List<string> SaveFoldersInside(ConfigManager configManager, string recompId, CatalogRecomp entry)
+    {
+        JsonObject setup = RecompRecipes.Resolve(entry, out Dictionary<string, string> vars);
+        string installFolder = Path.GetFullPath(RecompInstaller.InstallFolder(configManager, recompId));
+        var context = new PlaceholderContext { InstallFolder = installFolder, DataFolder = Path.GetFullPath(RecompInstaller.DataFolder(configManager, recompId)), Vars = vars };
+        var paths = new List<string>();
+
+        IEnumerable<JsonNode> listed = (setup["saves"] as JsonArray ?? new JsonArray())
+            .Concat(setup["folders"]?["saves"] as JsonArray ?? new JsonArray())
+            .Concat((setup["games"] as JsonArray ?? new JsonArray()).SelectMany(game => game?["saves"] as JsonArray ?? new JsonArray()));
+
+        foreach (JsonNode item in listed)
+        {
+            string text = item is JsonObject withPath ? TextOf(withPath["path"]) : TextOf(item);
+            string path = InsideFolder(installFolder, FillPath(text, context));
+
+            if (path != null)
+            {
+                paths.Add(path);
+            }
+        }
+
+        return paths;
+    }
+
+    // ---- Running ----
+
+    // Writes the plan's files. Returns why it couldn't, in words for the player, or null.
+    public static string WriteFiles(RecompLaunchPlan plan)
+    {
+        try
+        {
+            foreach (Func<string> step in plan.FileSteps)
+            {
+                string failure = step();
+
+                if (failure != null)
+                {
+                    return failure;
+                }
+            }
+
+            return null;
+        }
+
+        catch (Exception exception)
+        {
+            Godot.GD.PrintErr($"[Recomps] setting up {plan.Record.Id} failed: {exception.Message}");
+            return $"RomBox couldn't set up {plan.Record.ProjectName}'s files.";
+        }
+    }
+
+    // Runs the one-time setup step and waits for it. Returns why it failed, in words for the
+    // player, or null once it has finished.
+    public static async Task<string> RunPrepareAsync(ConfigManager configManager, RecompLaunchPlan plan)
+    {
+        RecompRun prepare = plan.Prepare;
+        ProcessStartInfo startInfo = ToStartInfo(configManager, plan.Record, prepare, true);
+
+        if (startInfo == null)
+        {
+            return "Proton was not found.";
+        }
+
+        Godot.GD.Print($"[Recomps] setting up {plan.Record.Id}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
+        string lastLine = null;
+
+        try
+        {
+            using Process process = Process.Start(startInfo);
+
+            if (process == null)
+            {
+                return $"{plan.Record.ProjectName}'s setup didn't start.";
+            }
+
+            void Log(string line)
+            {
+                if (!string.IsNullOrWhiteSpace(line))
+                {
+                    lastLine = line.Trim();
+                    Godot.GD.Print($"[Recomps] {plan.Record.Id} setup: {lastLine}");
+                }
+            }
+
+            process.OutputDataReceived += (_, line) => Log(line.Data);
+            process.ErrorDataReceived += (_, line) => Log(line.Data);
+            process.BeginOutputReadLine();
+            process.BeginErrorReadLine();
+
+            using var timeout = new CancellationTokenSource(plan.PrepareTimeout);
+
+            try
+            {
+                await process.WaitForExitAsync(timeout.Token);
+            }
+
+            catch (OperationCanceledException)
+            {
+                try { process.Kill(true); } catch { }
+                Godot.GD.PrintErr($"[Recomps] {plan.Record.Id}'s setup ran past {plan.PrepareTimeout.TotalMinutes:0} minutes and was stopped.");
+                return $"{plan.Record.ProjectName}'s setup took too long and was stopped.";
+            }
+
+            int exitCode = process.ExitCode;
+            bool doneFilesThere = plan.PrepareDoneFiles.All(path => File.Exists(path) || Directory.Exists(path));
+
+            if (exitCode != 0 || !doneFilesThere)
+            {
+                Godot.GD.PrintErr($"[Recomps] {plan.Record.Id}'s setup ended with code {exitCode}{(doneFilesThere ? "" : " without making the files it should")}. Last line: {lastLine}");
+                return plan.ExitMessages.TryGetValue(exitCode, out string message) && exitCode != 0
+                    ? message
+                    : $"{plan.Record.ProjectName}'s setup didn't finish.";
+            }
+        }
+
+        catch (Exception exception)
+        {
+            Godot.GD.PrintErr($"[Recomps] {plan.Record.Id}'s setup failed: {exception.Message}");
+            return $"{plan.Record.ProjectName}'s setup didn't start.";
+        }
+
+        plan.Record.PreparedStamp = plan.PrepareStamp;
+        RecompInstaller.WriteRecord(configManager, plan.Record);
+        Godot.GD.Print($"[Recomps] {plan.Record.Id} is set up.");
+        return null;
+    }
+
+    // The process for one run: the program directly, or through Proton for a Windows build on Linux.
+    public static ProcessStartInfo ToStartInfo(ConfigManager configManager, RecompInstallRecord record, RecompRun run, bool captureOutput)
+    {
+        ProcessStartInfo startInfo;
+
+        if (record.ThroughProton)
+        {
+            string quotedArguments = string.Join(" ", run.Arguments.Select(argument => "\"" + argument.Replace("\"", "\\\"") + "\""));
+            var romFolders = new List<string> { RecompInstaller.InstallFolder(configManager, record.Id) };
+            startInfo = ProtonRunner.BuildStartInfo(run.Program, RecompInstaller.ProtonPrefixFolder(configManager, record.Id), quotedArguments, romFolders.Concat(new[] { configManager.RomsPath, configManager.LocalLibraryPath }).Where(folder => !string.IsNullOrEmpty(folder)).ToArray());
+
+            if (startInfo == null)
+            {
+                return null;
+            }
+
+            startInfo.WorkingDirectory = run.WorkingDirectory;
+        }
+
+        else
+        {
+            startInfo = new ProcessStartInfo(run.Program) { WorkingDirectory = run.WorkingDirectory, UseShellExecute = false };
+
+            foreach (string argument in run.Arguments)
+            {
+                startInfo.ArgumentList.Add(argument);
+            }
+        }
+
+        if (captureOutput)
+        {
+            startInfo.RedirectStandardOutput = true;
+            startInfo.RedirectStandardError = true;
+            startInfo.CreateNoWindow = true;
+        }
+
+        foreach (var variable in run.Environment)
+        {
+            startInfo.Environment[variable.Key] = variable.Value;
+        }
+
+        return startInfo;
+    }
+
+    // ---- Placeholders ----
+
+    private enum FillOutcome
+    {
+        Filled,
+
+        // The text is for something optional RomBox doesn't have, and is left out.
+        LeaveOut,
+
+        // The text needs something the recomp can't do without.
+        Fails
+    }
+
+    private class PlaceholderContext
+    {
+        public string InstallFolder;
+        public string DataFolder;
+        public string RomPath;
+        public bool WindowsPaths;
+        public Dictionary<string, string> Vars;
+        public HashSet<string> GameInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        public HashSet<string> OptionalInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+        public HashSet<string> UnpackedInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+        // The recomp keeps its own copy of the game after its setup step, so it starts without it.
+        public bool GameNotNeeded;
+
+        public bool HasGame => !string.IsNullOrEmpty(RomPath) && (File.Exists(RomPath) || Directory.Exists(RomPath));
+
+        public string Shown(string path) => WindowsPaths && path != null ? ProtonRunner.ToWindowsPath(path) : path;
+    }
+
+    private static readonly Regex Placeholder = new Regex(@"\{([a-z_][a-z0-9_]*)(?::([A-Za-z0-9_.-]+))?\}", RegexOptions.Compiled);
+
+    // A path from the setup with its placeholders filled, as this computer sees it.
+    private static string FillPath(string text, PlaceholderContext context)
+    {
+        if (text == null)
+        {
+            return null;
+        }
+
+        try
+        {
+            string filled = FillLocal(text, context, out FillOutcome outcome, out _);
+            return outcome == FillOutcome.Filled ? Path.GetFullPath(filled) : null;
+        }
+
+        catch (Exception)
+        {
+            return null;
+        }
+    }
+
+    // Fills placeholders with paths as RomBox reads them, which under Proton differ from the ones the
+    // recomp is given.
+    private static string FillLocal(string text, PlaceholderContext context, out FillOutcome outcome, out string reason)
+    {
+        bool windowsPaths = context.WindowsPaths;
+        context.WindowsPaths = false;
+
+        try
+        {
+            return Fill(text, context, out outcome, out reason);
+        }
+
+        finally
+        {
+            context.WindowsPaths = windowsPaths;
+        }
+    }
+
+    private static string Fill(string text, PlaceholderContext context, out FillOutcome outcome, out string reason)
+    {
+        outcome = FillOutcome.Filled;
+        reason = null;
+
+        if (text == null)
+        {
+            return "";
+        }
+
+        FillOutcome worst = FillOutcome.Filled;
+        string firstReason = null;
+
+        void Mark(FillOutcome found, string why)
+        {
+            if (found > worst)
+            {
+                worst = found;
+                firstReason = why;
+            }
+        }
+
+        string filled = Placeholder.Replace(text, match =>
+        {
+            string name = match.Groups[1].Value;
+            string inputId = match.Groups[2].Value;
+
+            switch (name)
+            {
+                case "install": return context.Shown(context.InstallFolder);
+                case "data": return context.Shown(context.DataFolder);
+                case "pad": return "xbox";
+                case "home": return context.Shown(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile));
+                case "documents": return context.Shown(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments));
+                case "local": return context.Shown(OperatingSystem.IsWindows() ? Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData) : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "share"));
+                case "config": return context.Shown(OperatingSystem.IsWindows() ? Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData) : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".config"));
+                case "appdata": return context.Shown(OperatingSystem.IsWindows() ? Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData) : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "share"));
+
+                case "game":
+                case "input":
+                    string id = name == "game" ? "game" : inputId;
+
+                    if (context.GameInputs.Contains(id))
+                    {
+                        if (context.UnpackedInputs.Contains(id))
+                        {
+                            Mark(FillOutcome.Fails, "It needs the game unpacked into its folder, which RomBox can't do yet.");
+                            return match.Value;
+                        }
+
+                        if (!context.HasGame)
+                        {
+                            Mark(context.GameNotNeeded ? FillOutcome.LeaveOut : FillOutcome.Fails, NeedsDownloadMessage);
+                            return match.Value;
+                        }
+
+                        return context.Shown(context.RomPath);
+                    }
+
+                    Mark(context.OptionalInputs.Contains(id) ? FillOutcome.LeaveOut : FillOutcome.Fails, NeedsGameFilesMessage);
+                    return match.Value;
+
+                default:
+                    if (context.Vars != null && context.Vars.TryGetValue(name, out string value))
+                    {
+                        return value;
+                    }
+
+                    Mark(FillOutcome.Fails, NeedsGameFilesMessage);
+                    return match.Value;
+            }
+        });
+
+        outcome = worst;
+        reason = firstReason;
+        return worst == FillOutcome.Filled ? filled : null;
+    }
+
+    // ---- Paths ----
+
+    // The first program in the list made for this computer, inside the install folder: a .exe,
+    // .cmd or .bat on Windows and through Proton, anything else on Linux. With none of those, the
+    // first one there.
+    private static string PickProgram(JsonNode programNode, string installFolder, bool throughProton)
+    {
+        IEnumerable<string> names = programNode switch
+        {
+            JsonArray list => list.Select(TextOf),
+            JsonValue => new[] { TextOf(programNode) },
+            _ => Array.Empty<string>()
+        };
+
+        var candidates = names
+            .Where(name => !string.IsNullOrEmpty(name))
+            .Select(name => InsideFolder(installFolder, Path.Combine(installFolder, name.Replace("{install}/", "").Replace("{install}\\", ""))))
+            .Where(path => path != null && File.Exists(path))
+            .ToList();
+
+        bool wantsWindowsProgram = OperatingSystem.IsWindows() || throughProton;
+        return candidates.FirstOrDefault(candidate => IsWindowsProgram(candidate) == wantsWindowsProgram) ?? candidates.FirstOrDefault();
+    }
+
+    private static bool IsWindowsProgram(string path)
+    {
+        string extension = Path.GetExtension(path).ToLowerInvariant();
+        return extension == ".exe" || extension == ".cmd" || extension == ".bat";
+    }
+
+    // The full path when it is the folder or inside it, or null.
+    private static string InsideFolder(string folder, string path)
+    {
+        if (string.IsNullOrEmpty(path))
+        {
+            return null;
+        }
+
+        string fullFolder = Path.GetFullPath(folder).TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
+        string fullPath = Path.GetFullPath(path).TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
+        StringComparison comparison = OperatingSystem.IsWindows() ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
+        return string.Equals(fullPath, fullFolder, comparison) || fullPath.StartsWith(fullFolder + Path.DirectorySeparatorChar, comparison) ? fullPath : null;
+    }
+
+    private static string TextOf(JsonNode node)
+    {
+        return node is JsonValue value && value.TryGetValue(out string text) ? text : null;
+    }
+}
+
+// Hard links: one file listed in two folders. Both names must be on the same drive.
+public static class HardLinks
+{
+    [System.Runtime.InteropServices.DllImport("kernel32.dll", EntryPoint = "CreateHardLinkW", CharSet = System.Runtime.InteropServices.CharSet.Unicode, SetLastError = true)]
+    private static extern bool CreateHardLinkWindows(string newFileName, string existingFileName, IntPtr securityAttributes);
+
+    [System.Runtime.InteropServices.DllImport("libc", EntryPoint = "link", SetLastError = true)]
+    private static extern int LinkUnix(string existingPath, string newPath);
+
+    public static bool TryCreate(string linkPath, string existingPath)
+    {
+        try
+        {
+            return OperatingSystem.IsWindows()
+                ? CreateHardLinkWindows(linkPath, existingPath, IntPtr.Zero)
+                : LinkUnix(existingPath, linkPath) == 0;
+        }
+
+        catch (Exception exception) when (exception is DllNotFoundException || exception is EntryPointNotFoundException)
+        {
+            return false;
+        }
+    }
+}
+
+// N64 ROMs come in three byte orders. Recomps read the big-endian one (.z64).
+public static class N64Rom
+{
+    // True when the file is already a big-endian ROM of whole 4-byte words, usable as it is.
+    public static bool IsBigEndianAndWhole(string path)
+    {
+        using FileStream file = File.OpenRead(path);
+        var header = new byte[4];
+        return file.Length % 4 == 0 && file.Read(header, 0, 4) == 4
+            && header[0] == 0x80 && header[1] == 0x37 && header[2] == 0x12 && header[3] == 0x40;
+    }
+
+    // Puts the ROM in big-endian order and pads it to a whole number of 4-byte words. False when
+    // the first word isn't an N64 ROM header in any order.
+    public static bool ToBigEndian(ref byte[] rom)
+    {
+        if (rom.Length < 4)
+        {
+            return false;
+        }
+
+        int paddedLength = (rom.Length + 3) / 4 * 4;
+
+        if (paddedLength != rom.Length)
+        {
+            Array.Resize(ref rom, paddedLength);
+        }
+
+        uint firstWord = (uint)(rom[0] << 24 | rom[1] << 16 | rom[2] << 8 | rom[3]);
+
+        switch (firstWord)
+        {
+            case 0x80371240:
+                return true;
+
+            // .v64: every 2 bytes swapped.
+            case 0x37804012:
+                for (int index = 0; index < rom.Length; index += 2)
+                {
+                    (rom[index], rom[index + 1]) = (rom[index + 1], rom[index]);
+                }
+
+                return true;
+
+            // .n64: every 4 bytes reversed.
+            case 0x40123780:
+                for (int index = 0; index < rom.Length; index += 4)
+                {
+                    (rom[index], rom[index + 3]) = (rom[index + 3], rom[index]);
+                    (rom[index + 1], rom[index + 2]) = (rom[index + 2], rom[index + 1]);
+                }
+
+                return true;
+
+            default:
+                return false;
+        }
+    }
+}
+
+// Reads and writes the settings files recomps use, one value at a time, keeping everything else
+// in the file as it was. Keys are "key" or "section/key"; values are written as given, so a TOML or
+// JSON string arrives already quoted.
+public static class ConfigFiles
+{
+    public interface IDocument
+    {
+        // Sets the key. With overwrite false, a key that is already there keeps its value.
+        void Set(string key, string value, bool overwrite);
+
+        void Save();
+    }
+
+    public static IDocument Open(string format, string path)
+    {
+        return format == "json" ? new JsonDocumentFile(path) : new LineDocumentFile(path, format == "toml");
+    }
+
+    // A path written as a value: TOML and JSON need it quoted.
+    public static string Quote(string format, string text)
+    {
+        return format == "ini" ? text : JsonSerializer.Serialize(text);
+    }
+
+    // INI and TOML: [section] headers and key = value lines.
+    private class LineDocumentFile : IDocument
+    {
+        private readonly string path;
+        private readonly bool isToml;
+        private readonly List<string> lines;
+        private readonly string newline;
+
+        public LineDocumentFile(string path, bool isToml)
+        {
+            this.path = path;
+            this.isToml = isToml;
+            string text = File.Exists(path) ? File.ReadAllText(path) : "";
+            newline = text.Contains("\r\n") ? "\r\n" : OperatingSystem.IsWindows() && text.Length == 0 ? "\r\n" : "\n";
+            lines = text.Length == 0 ? new List<string>() : text.Replace("\r\n", "\n").Split('\n').ToList();
+
+            if (lines.Count > 0 && lines[^1].Length == 0)
+            {
+                lines.RemoveAt(lines.Count - 1);
+            }
+        }
+
+        public void Set(string key, string value, bool overwrite)
+        {
+            int slash = key.LastIndexOf('/');
+            string section = slash < 0 ? null : (isToml ? key.Substring(0, slash).Replace('/', '.') : key.Substring(0, slash));
+            string name = slash < 0 ? key : key.Substring(slash + 1);
+            string separator = isToml ? " = " : "=";
+
+            // The section's lines run from its header to the next header; keys with no section sit
+            // above the first header.
+            int sectionStart = -1;
+            int sectionEnd = lines.FindIndex(IsHeader);
+
+            if (sectionEnd < 0)
+            {
+                sectionEnd = lines.Count;
+            }
+
+            if (section != null)
+            {
+                sectionStart = lines.FindIndex(line => IsHeader(line) && string.Equals(HeaderName(line), section, StringComparison.OrdinalIgnoreCase));
+
+                if (sectionStart < 0)
+                {
+                    if (lines.Count > 0 && lines[^1].Trim().Length > 0)
+                    {
+                        lines.Add("");
+                    }
+
+                    lines.Add($"[{section}]");
+                    lines.Add(name + separator + value);
+                    return;
+                }
+
+                sectionEnd = lines.FindIndex(sectionStart + 1, IsHeader);
+
+                if (sectionEnd < 0)
+                {
+                    sectionEnd = lines.Count;
+                }
+            }
+
+            for (int index = sectionStart + 1; index < sectionEnd; index++)
+            {
+                int equals = lines[index].IndexOf('=');
+
+                if (equals > 0 && !lines[index].TrimStart().StartsWith("#") && !lines[index].TrimStart().StartsWith(";")
+                    && string.Equals(lines[index].Substring(0, equals).Trim().Trim('"'), name, StringComparison.OrdinalIgnoreCase))
+                {
+                    if (overwrite)
+                    {
+                        lines[index] = lines[index].Substring(0, equals).TrimEnd() + separator + value;
+                    }
+
+                    return;
+                }
+            }
+
+            int insertAt = sectionEnd;
+
+            while (insertAt > sectionStart + 1 && lines[insertAt - 1].Trim().Length == 0)
+            {
+                insertAt--;
+            }
+
+            lines.Insert(insertAt, name + separator + value);
+        }
+
+        public void Save()
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(path));
+            File.WriteAllText(path, string.Join(newline, lines) + newline);
+        }
+
+        private static bool IsHeader(string line)
+        {
+            string trimmed = line.Trim();
+            return trimmed.StartsWith("[") && trimmed.EndsWith("]");
+        }
+
+        private static string HeaderName(string line)
+        {
+            return line.Trim().TrimStart('[').TrimEnd(']').Trim();
+        }
+    }
+
+    private class JsonDocumentFile : IDocument
+    {
+        private readonly string path;
+        private readonly JsonObject root;
+
+        public JsonDocumentFile(string path)
+        {
+            this.path = path;
+
+            try
+            {
+                root = File.Exists(path) ? JsonNode.Parse(File.ReadAllText(path)) as JsonObject : null;
+            }
+
+            catch (JsonException)
+            {
+                root = null;
+            }
+
+            root ??= new JsonObject();
+        }
+
+        public void Set(string key, string value, bool overwrite)
+        {
+            string[] parts = key.Split('/');
+            JsonObject parent = root;
+
+            foreach (string part in parts.Take(parts.Length - 1))
+            {
+                if (parent[part] is not JsonObject child)
+                {
+                    child = new JsonObject();
+                    parent[part] = child;
+                }
+
+                parent = child;
+            }
+
+            string name = parts[^1];
+
+            if (!overwrite && parent.ContainsKey(name))
+            {
+                return;
+            }
+
+            JsonNode parsed;
+
+            try
+            {
+                parsed = JsonNode.Parse(value);
+            }
+
+            catch (JsonException)
+            {
+                parsed = JsonValue.Create(value);
+            }
+
+            parent[name] = parsed;
+        }
+
+        public void Save()
+        {
+            Directory.CreateDirectory(Path.GetDirectoryName(path));
+            File.WriteAllText(path, root.ToJsonString(new JsonSerializerOptions { WriteIndented = true }));
+        }
+    }
+}

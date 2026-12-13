@@ -1,0 +1,16 @@
+{
+  "fullscreen": {
+    "config": [
+      {
+        "format": "json",
+        "file": "{data}/graphics.json",
+        "always": {
+          "wm_option": "Fullscreen"
+        }
+      }
+    ]
+  },
+  "rating": "gold",
+  "rating_note": "Starts straight into the game.",
+  "notes": "Checked at v0.8.0 (runtime cdf5abb). Not the n64recomp family: start, inputs, saves and config come from its own recomplauncher.json in the catalog (--rom {input:game} --data {data} --no-update-check). --rom/--data/--no-update-check are parsed in src/aero_cli.h:27-100; --data (or RECOMPLAUNCHER_DATA) sets the data root (src/main.cpp:815-844, src/aero_paths.h:44-47). On desktop it starts the game itself unless AERO_LAUNCHER=1 (src/aero_startup.cpp:8-14, src/main.cpp:940-955). Any byte order is accepted and checked by hash. Fullscreen: graphics.json in the data root (src/aero_config.cpp:24, :206-210, app_config_dir :492-494), key wm_option written at :105 and read with from_or_default at :155, serialised as \"Fullscreen\" by cdf5abb ultramodern/include/ultramodern/config.hpp:96; the default is Windowed (:499). The window is created fullscreen when it is set (src/main.cpp:358-361). The manifest's own graphics entry writes Windowed into a new file; this always entry runs after it. The catalog has no checked Windows file for this tag yet (the release has aerogauge-recomp-0.8.0-windows-x64.zip). Untested in RomBox: read from source only."
+}
