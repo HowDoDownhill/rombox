@@ -371,38 +371,54 @@ Linux Runtime that Proton asks for when Steam has it installed.
 
 ## Recomps
 
-A recomp is a console game rebuilt as its own PC program. RomBox works with
-[RecompLauncher](https://github.com/elripalda/RecompLauncher), which finds, installs, sets up and
-updates them.
+A recomp is a console game rebuilt as its own PC program. RomBox finds, installs, sets up,
+updates and starts them. It keeps its own list of recomps, built from each project's own releases
+and checked every hour, and its own setup recipe for each one. Both are published at
+`howdodownhill.github.io/rombox/recomps/`.
 
-- **Start > Install RecompLauncher** downloads the newest RecompLauncher into RomBox's
-  `recomplauncher` folder, on Windows and Linux. On Windows that copy keeps its data, its browser
-  data and the recomps it installs inside that folder. On Linux the program is in that folder and
-  its data stays in your user data folder.
-- **Start > Move RecompLauncher Into RomBox** appears on Windows when RecompLauncher is installed
-  the usual way. RomBox copies the program and what it remembers into its `recomplauncher` folder
-  and uses that copy from then on. Recomps you already installed stay where they are and keep
-  working. The copy you had is left in place for you to uninstall.
+- A recomp is shown on the card of the game it converts, using that game's own art. A recomp of a
+  game that isn't in your library is not shown.
+- A card with an installed recomp carries a **Recomp** badge. **Play** asks the first time whether
+  to start the game in its emulator or in one of its installed recomps, and remembers the answer.
+  **Start > Play With...** changes it.
+- A game that has a recomp you have not installed carries a **Recomp Available** badge. Select it
+  and choose **Start > Get a Recomp** for the list of its recomps. Picking one downloads it from
+  the project's own releases and installs it into RomBox's `recomps` folder. It shows in
+  Downloads while it installs. The download is checked against the checksum in RomBox's list
+  first, and only releases whose files passed a VirusTotal check are offered. On Linux, a recomp with only a
+  Windows version runs through Proton.
+- Some recomps take the game as a folder (PS4 folder copies, extracted discs). RomBox downloads
+  such a game from RomM with its folders kept, into `roms/<system>/<game folder>`.
+- Recomps always start fullscreen. If you switch one to a window in its own menu, it goes back to
+  fullscreen the next time you play.
+- Recomps carry a rating once RomBox has checked how they start. **Gold** goes straight into
+  the game when you press Play. **Silver** goes through the recomp's own menu, and all of it works
+  with a controller. **Bronze** needs a mouse or keyboard at some point. The rating shows after
+  the name in **Get a Recomp** and **Play With**, best first.
+- When an installed recomp has a newer release, **Get a Recomp** lists **Update** for it. An update
+  keeps the recomp's saves and settings.
+- Some recomps need a setup step before their first start, such as checking your copy of the game
+  or building the game from it. RomBox runs it the first time you press Play and shows what it's
+  doing; after that, Play starts the game straight away. RomBox gives the recomp your copy of the
+  game and writes its settings files, the way the recomp asks for them.
+- N64 recomps such as Zelda 64: Recompiled find your ROM without their file picker. When your ROM
+  is on the same drive as RomBox and already in the usual byte order, the recomp's folder gets a
+  link to it, which takes no extra space; otherwise it gets a converted copy.
+- A recomp whose release holds several programs, with nothing saying which one starts the game,
+  asks once which one to use.
+- A recomp that needs files RomBox can't give it yet, such as a console key or a second disc, says
+  so when you press Play.
+- Recomps are only offered for a copy of the game they can use. Demos, prototypes, kiosk copies,
+  hacks and bad dumps are left out, and so is any copy whose checksum the recomp doesn't list.
+- **Start > Remove a Recomp** removes an installed recomp. Its saves and settings, in the
+  `recompdata` folder and any save folder the recomp names inside its own, stay, so installing it
+  again carries on where you left off. **Delete** only ever deletes the game itself.
+- Recomp saves stay on this computer for now.
+- Recomps you installed earlier with RecompLauncher still show on their game's card and start
+  from RomBox. RomBox no longer installs RecompLauncher.
 
-- Recomps installed in RecompLauncher appear in the game list of the console they came from, with
-  a **Recomp** badge. A recomp for a console your library has no system for is not listed.
-- A game in your library that has a recomp you have not installed carries a **Recomp Available**
-  badge. Select it and choose **Start > Get the Recomp of This Game** for the list of its recomps.
-  Picking one opens its page in RecompLauncher, where you install it.
-- **Play** starts the recomp through RecompLauncher. No emulator is started.
-- **Delete** removes an installed recomp and its folder. Close RecompLauncher first.
-- **Start > Find and Install Recomps** opens RecompLauncher's full-screen view.
-- New recomps show in RomBox when you come back to it.
-
-When it starts, RomBox tells RecompLauncher which games are in its ROMs folder and your local
-library folder, so RecompLauncher can offer your own copy during setup. It writes this into
-RecompLauncher's `library.json` while RecompLauncher is closed, and keeps the previous file
-beside it as `library.json.rombox-backup`. A copy of RecompLauncher inside RomBox's
-`recomplauncher` folder with a `portable.txt` beside it keeps its data and installed recomps in
-that folder.
-
-Holding the close hotkey ends RomBox's session. It may leave the recomp running when
-RecompLauncher was already open before you pressed Play.
+Holding the close hotkey closes the recomp. Some recomps use the View button for their own menu,
+such as Star Fox 64 Recompiled; quit those from their own menu if holding View doesn't close them.
 
 ## Custom themes
 

@@ -391,7 +391,7 @@ public static class LocalLibraryScanner
     // A PS3 game is often a folder: a disc copy keeps its program in PS3_GAME/USRDIR, and a game
     // from the PlayStation Store keeps it in USRDIR. The folder lists as one game, and RPCS3 is
     // handed the program inside it.
-    private static string FindPlayStation3BootFile(string folder)
+    public static string FindPlayStation3BootFile(string folder)
     {
         string[] candidates =
         {

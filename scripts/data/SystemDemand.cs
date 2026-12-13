@@ -56,6 +56,12 @@ public static class SystemDemand
         { "jaguar", Level.Moderate },
         { "pcfx", Level.Moderate },
         { "arcade", Level.Moderate },
+        { "mame", Level.Moderate },
+        { "mame-advmame", Level.Moderate },
+        { "fbneo", Level.Moderate },
+        { "fba", Level.Moderate },
+        { "naomi", Level.Moderate },
+        { "atomiswave", Level.Moderate },
 
         { "ngc", Level.Demanding },
         { "wii", Level.Demanding },

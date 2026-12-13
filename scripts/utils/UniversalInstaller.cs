@@ -705,7 +705,7 @@ public static class UniversalInstaller
         return downloadSucceeded;
     }
 
-    private static async Task<bool> DownloadIntoTransferAsync(AppInstance appInstance, string downloadUrl, string destinationFilePath, DownloadManager.ExternalTransfer externalTransfer)
+    internal static async Task<bool> DownloadIntoTransferAsync(AppInstance appInstance, string downloadUrl, string destinationFilePath, DownloadManager.ExternalTransfer externalTransfer)
     {
         appInstance?.downloadManager?.ReportExternalTransferProgress(externalTransfer, 0, 0);
 
@@ -747,7 +747,7 @@ public static class UniversalInstaller
         }
     }
 
-    private static Task<bool> ExtractArchiveAsync(AppInstance appInstance, string archiveFilePath, string extractionDestinationDirectory)
+    internal static Task<bool> ExtractArchiveAsync(AppInstance appInstance, string archiveFilePath, string extractionDestinationDirectory)
     {
         if (HostPlatform.IsMacOS)
         {

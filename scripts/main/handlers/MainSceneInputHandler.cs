@@ -50,10 +50,47 @@ public class MainSceneInputHandler
         }
     }
 
+    // The buttons seen down while a game runs, last frame, for the log: when the hold to close
+    // never fires, this shows whether RomBox saw the buttons at all.
+    private string buttonsSeenWhileGameRuns = "";
+
+    private void LogButtonsSeenWhileGameRuns()
+    {
+        if (appInstance.emulatorManager == null || !appInstance.emulatorManager.IsEmulatorRunning)
+        {
+            buttonsSeenWhileGameRuns = "";
+            return;
+        }
+
+        var seen = new System.Text.StringBuilder();
+
+        foreach (int deviceId in Input.GetConnectedJoypads())
+        {
+            for (int button = 0; button < (int)JoyButton.SdlMax; button++)
+            {
+                if (Input.IsJoyButtonPressed(deviceId, (JoyButton)button))
+                {
+                    seen.Append($" {(JoyButton)button}@{deviceId}");
+                }
+            }
+        }
+
+        string now = seen.ToString();
+
+        if (now != buttonsSeenWhileGameRuns)
+        {
+            buttonsSeenWhileGameRuns = now;
+            GD.Print($"[Input] while the game runs, buttons down:{(now.Length > 0 ? now : " none")} (close hold reads device {ResolveCloseHotkeyDeviceId()}, window focused {DisplayServer.WindowIsFocused()})");
+        }
+    }
+
     public void UpdateEmulatorCloseHold()
     {
+        LogButtonsSeenWhileGameRuns();
+        // While the in-game menu is open the game is frozen, and the menu's Quit Game closes it.
         bool hotkeysAreHeld = appInstance.emulatorManager != null
             && appInstance.emulatorManager.IsEmulatorRunning
+            && !GameOverlay.MenuIsOpen
             && AreEmulatorCloseHotkeysHeld();
 
         ReportCloseHotkeyHoldChange(hotkeysAreHeld);
@@ -81,6 +118,7 @@ public class MainSceneInputHandler
 
         emulatorCloseRequestedThisHold = true;
         GD.Print($"[Input] emulator close hotkeys held for {appInstance.configManager.EmulatorCloseHoldSeconds}s ({DescribeHoldTiming()}); closing the emulator.");
+        mainScene.GetNodeOrNull<GameOverlay>("GameOverlay")?.ShowQuitting();
         appInstance.emulatorManager.CloseEmulator();
     }
 

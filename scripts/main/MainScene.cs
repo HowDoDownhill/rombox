@@ -184,6 +184,7 @@ public partial class MainScene : Control
         appInstance.downloadManager.DownloadCompleted += DownloadHandler.OnDownloadCompleted;
         appInstance.emulatorManager.EmulatorInstallationCompleted += OnEmulatorInstallationCompleted;
         appInstance.emulatorManager.EmulatorLaunchStateChanged += OnEmulatorLaunchStateChanged;
+        AddChild(new GameOverlay { Name = "GameOverlay" });
 
         if (startMenuPanel != null)
         {
@@ -219,12 +220,17 @@ public partial class MainScene : Control
 
             if (!OS.HasFeature("android"))
             {
-                RecompLauncher.AddRomFolders(appInstance.configManager, new[] { appInstance.configManager.RomsPath, appInstance.configManager.LocalLibraryPath });
+                RefreshRecompCatalog();
             }
 
-            if (startMenuPanel.openRecompLauncherButton != null)
+            if (startMenuPanel.playWithButton != null)
             {
-                startMenuPanel.openRecompLauncherButton.Pressed += OnOpenRecompLauncherPressed;
+                startMenuPanel.playWithButton.Pressed += OnPlayWithPressed;
+            }
+
+            if (startMenuPanel.removeRecompButton != null)
+            {
+                startMenuPanel.removeRecompButton.Pressed += OnRemoveRecompPressed;
             }
 
             if (startMenuPanel.getRecompButton != null)
@@ -238,11 +244,6 @@ public partial class MainScene : Control
             {
                 startMenuPanel.choosePcProgramButton.Pressed += OnChoosePcProgramPressed;
                 startMenuPanel.AboutToOpen += UpdatePcProgramMenuOption;
-            }
-
-            if (startMenuPanel.moveRecompLauncherButton != null)
-            {
-                startMenuPanel.moveRecompLauncherButton.Pressed += OnMoveRecompLauncherPressed;
             }
 
             if (startMenuPanel.quitButton != null) startMenuPanel.quitButton.Pressed += PopupHandler.OnQuitPressed;
@@ -301,6 +302,8 @@ public partial class MainScene : Control
         NetplayHandler.ApplyStartupSessionArguments();
         OfferControllerLayerOnceTheInterfaceHasSettled();
         CaptureLayoutIfRequested();
+        RunRecompCommandIfRequested();
+        RunSaveSyncIfRequested();
         RunBenchmarkIfRequested();
         RunRedrawProbeIfRequested();
         WriteControllerReportIfRequested();
@@ -428,6 +431,169 @@ public partial class MainScene : Control
         ApplyTheme();
     }
 
+    // For testing and for the daily check of the recipes: --recomp-install=<id> installs or updates
+    // a recomp from the catalog, --recomp-uninstall=<id> removes one, and --recomp-plan=<id> works
+    // out how an installed one would start, writes its files and prints its commands without
+    // running them (--recomp-game=<part of a name> picks the game, --recomp-rom=<path> the copy).
+    // RomBox then quits.
+    private bool PrintRecompPlan(string recompId, string gameNamePart, string romPath)
+    {
+        RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
+        CatalogRecomp entry = RecompCatalog.Entries.FirstOrDefault(candidate => string.Equals(candidate.Id, recompId, StringComparison.OrdinalIgnoreCase));
+
+        if (record == null)
+        {
+            GD.PrintErr($"[Recomps] plan {recompId}: not installed by RomBox.");
+            return false;
+        }
+
+        Game game = gameNamePart == null
+            ? null
+            : appInstance.dataBus?.gameCache?.Values.SelectMany(games => games)
+                .Where(candidate => candidate.Name?.Contains(gameNamePart, StringComparison.OrdinalIgnoreCase) == true)
+                .OrderBy(candidate => candidate.Name.Length)
+                .FirstOrDefault();
+        game ??= new Game { Name = entry?.GameName ?? record.GameName };
+
+        GD.Print($"[Recomps] plan {recompId} for {game.Name}: needs a program choice: {RecompSetup.NeedsProgramChoice(appInstance.configManager, record, entry)}");
+        RecompLaunchPlan plan = RecompSetup.Plan(appInstance.configManager, record, entry, game, out string failure, romPath);
+
+        if (plan == null)
+        {
+            GD.Print($"[Recomps] plan {recompId}: can't start: {failure}");
+            return false;
+        }
+
+        failure = RecompSetup.WriteFiles(plan);
+        GD.Print($"[Recomps] plan {recompId}: files written: {failure ?? "ok"}");
+
+        void Show(string label, RecompRun run)
+        {
+            if (run == null)
+            {
+                GD.Print($"[Recomps] plan {recompId}: {label}: worked out after the setup step, which makes the program");
+                return;
+            }
+
+            GD.Print($"[Recomps] plan {recompId}: {label}: {run.Program}");
+            GD.Print($"[Recomps]   args: {string.Join(" | ", run.Arguments)}");
+            GD.Print($"[Recomps]   cwd: {run.WorkingDirectory}");
+
+            if (run.Follow != null)
+            {
+                GD.Print($"[Recomps]   follows: {run.Follow}");
+            }
+            GD.Print($"[Recomps]   env: {string.Join(", ", run.Environment.Select(variable => variable.Key + "=" + variable.Value))}");
+        }
+
+        if (plan.Prepare != null)
+        {
+            Show($"setup step \"{plan.PrepareLabel}\" (timeout {plan.PrepareTimeout.TotalMinutes:0} min, done when {string.Join(", ", plan.PrepareDoneFiles)})", plan.Prepare);
+        }
+
+        Show("start", plan.Start);
+        GD.Print($"[Recomps] plan {recompId}: exit messages for codes {string.Join(", ", plan.ExitMessages.Keys)}");
+        return failure == null;
+    }
+
+    private async void RunRecompCommandIfRequested()
+    {
+        string installId = CaptureArgument("--recomp-install=");
+        string uninstallId = CaptureArgument("--recomp-uninstall=");
+        string planId = CaptureArgument("--recomp-plan=");
+
+        if (installId == null && uninstallId == null && planId == null)
+        {
+            return;
+        }
+
+        int exitCode = 1;
+        RecompCatalog.LoadFromDisk(appInstance.configManager);
+
+        if (planId != null)
+        {
+            exitCode = PrintRecompPlan(planId, CaptureArgument("--recomp-game="), CaptureArgument("--recomp-rom=")) ? 0 : 1;
+        }
+
+        else if (uninstallId != null)
+        {
+            exitCode = RecompInstaller.Uninstall(appInstance.configManager, uninstallId, out string failure) ? 0 : 1;
+            GD.Print($"[Recomps] uninstall {uninstallId}: {(exitCode == 0 ? "done" : failure)}");
+        }
+
+        else
+        {
+            CatalogRecomp entry = RecompCatalog.Entries.FirstOrDefault(candidate => string.Equals(candidate.Id, installId, StringComparison.OrdinalIgnoreCase));
+
+            if (entry == null)
+            {
+                GD.PrintErr($"[Recomps] {installId} is not in the catalog.");
+            }
+
+            else
+            {
+                exitCode = await System.Threading.Tasks.Task.Run(() => RecompInstaller.InstallAsync(appInstance, entry)) ? 0 : 1;
+                GD.Print($"[Recomps] install {installId}: {(exitCode == 0 ? "done" : "failed")}");
+            }
+        }
+
+        GetTree().Quit(exitCode);
+    }
+
+    // For testing save sync: --save-sync=<part of a game name, or RomM id@system> runs the sync RomBox does before the
+    // game starts, and --save-sync-after then runs the upload it does after the game ends. RomBox
+    // then quits.
+    private async void RunSaveSyncIfRequested()
+    {
+        string gameNamePart = CaptureArgument("--save-sync=");
+
+        if (gameNamePart == null)
+        {
+            return;
+        }
+
+        int exitCode = 1;
+        Game game = appInstance.dataBus?.gameCache?.Values.SelectMany(games => games)
+            .Where(candidate => candidate.System != null && candidate.Name?.Contains(gameNamePart, StringComparison.OrdinalIgnoreCase) == true)
+            .OrderBy(candidate => candidate.Name.Length)
+            .FirstOrDefault();
+
+        // <RomM id>@<system slug> names a game the cache has not loaded.
+        string[] idAndSystem = gameNamePart.Split('@');
+
+        if (idAndSystem.Length == 2 && int.TryParse(idAndSystem[0], out int rommId))
+        {
+            game = new Game { Id = rommId, Name = $"RomM game {rommId}", System = new GameSystem { Slug = idAndSystem[1] } };
+        }
+
+        if (game == null || appInstance.saveSyncManager == null)
+        {
+            GD.PrintErr($"[Saves] test sync: no game matches {gameNamePart}.");
+        }
+
+        else
+        {
+            GD.Print($"[Saves] test sync for {game.Name} ({game.System.Slug}, RomM id {game.Id})");
+            DateTime sessionStart = DateTime.UtcNow;
+            await appInstance.saveSyncManager.SyncBeforeLaunch(game);
+
+            if (OS.GetCmdlineUserArgs().Contains("--save-sync-after"))
+            {
+                await appInstance.saveSyncManager.SyncAfterExit(game, sessionStart, DateTime.UtcNow);
+            }
+
+            else
+            {
+                appInstance.saveSyncManager.DiscardSession();
+            }
+
+            GD.Print("[Saves] test sync: done");
+            exitCode = 0;
+        }
+
+        GetTree().Quit(exitCode);
+    }
+
     private static string CaptureArgument(string prefix)
     {
         string argument = OS.GetCmdlineUserArgs().FirstOrDefault(candidate => candidate.StartsWith(prefix));
@@ -464,6 +630,21 @@ public partial class MainScene : Control
                 GameListHandler.SelectSystemByIndex(systemIndex);
                 await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
             }
+        }
+
+        // --ui-capture-game=<part of a name> selects the first shown game whose name contains it.
+        string gameNamePart = CaptureArgument("--ui-capture-game=");
+        Game gameToSelect = gameNamePart == null ? null : GameListHandler.currentlyShownGames?.FirstOrDefault(game => game.Name?.Contains(gameNamePart, StringComparison.OrdinalIgnoreCase) == true);
+
+        if (gameNamePart != null)
+        {
+            GD.Print($"[Capture] game matching '{gameNamePart}': {gameToSelect?.Name ?? "none"} among {GameListHandler.currentlyShownGames?.Count ?? 0} shown.");
+        }
+
+        if (gameToSelect != null)
+        {
+            GameListHandler.SelectGameById(gameToSelect.Id);
+            await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
         }
 
         string detailsLayoutName = CaptureArgument(LayoutCaptureDetailsArgumentPrefix);
@@ -623,6 +804,7 @@ public partial class MainScene : Control
         if (what == NotificationApplicationFocusIn)
         {
             RefreshRecomps();
+            RefreshRecompCatalog();
         }
 
         if (what == NotificationApplicationResumed && GameListHandler?.currentlySelectedGame != null)
@@ -1093,118 +1275,232 @@ public partial class MainScene : Control
                 return;
 
             case GameActionKind.LaunchGame:
-                LaunchSelectedGame();
+                LaunchSelectedGame(gameAction.RecompId);
+                return;
+
+            case GameActionKind.ChoosePlayWith:
+                OpenRecompPicker(RecompPickerPurpose.PlayWith);
                 return;
         }
     }
 
     private void UpdateRecompMenuOptions()
     {
-        bool isInstalled = RecompLauncher.IsInstalled(appInstance.configManager);
         Game selectedGame = GameListHandler?.currentlySelectedGame;
 
-        startMenuPanel.getRecompButton.Visible = isInstalled && selectedGame != null && selectedGame.HasAvailableRecomp;
+        startMenuPanel.getRecompButton.Visible = selectedGame != null && RecompChoicesToGet(selectedGame).Count > 0;
 
-        if (startMenuPanel.openRecompLauncherButton != null)
+        if (startMenuPanel.playWithButton != null)
         {
-            startMenuPanel.openRecompLauncherButton.Visible = RecompLauncherInstaller.IsSupportedHere;
-            startMenuPanel.openRecompLauncherButton.Text = isInstalled ? "Find and Install Recomps" : "Install RecompLauncher";
-            startMenuPanel.openRecompLauncherButton.Disabled = isInstallingRecompLauncher;
+            startMenuPanel.playWithButton.Visible = selectedGame != null && selectedGame.HasInstalledRecomp;
         }
 
-        if (startMenuPanel.moveRecompLauncherButton != null)
+        if (startMenuPanel.removeRecompButton != null)
         {
-            startMenuPanel.moveRecompLauncherButton.Visible = RecompLauncherInstaller.CanMoveIntoRomBox(appInstance.configManager);
+            startMenuPanel.removeRecompButton.Visible = selectedGame != null && selectedGame.HasInstalledRecomp;
         }
     }
 
-    private bool isInstallingRecompLauncher;
 
-    private async void InstallRecompLauncher()
+    // The recomp list popup serves three menus. Each fills it with its own choices.
+    private enum RecompPickerPurpose
     {
-        if (isInstallingRecompLauncher)
+        GetRecomp,
+        PlayWith,
+        RemoveRecomp
+    }
+
+    private RecompPickerPurpose recompPickerPurpose;
+    private Game recompPickerGame;
+    private List<CatalogRecomp> availableRecompChoices = new List<CatalogRecomp>();
+    private List<InstalledRecomp> installedRecompChoices = new List<InstalledRecomp>();
+    private bool playWithListsEmulator;
+
+    private void OnGetRecompPressed() => OpenRecompPicker(RecompPickerPurpose.GetRecomp);
+
+    private void OnPlayWithPressed() => OpenRecompPicker(RecompPickerPurpose.PlayWith);
+
+    private void OnRemoveRecompPressed() => OpenRecompPicker(RecompPickerPurpose.RemoveRecomp);
+
+    private void OpenRecompPicker(RecompPickerPurpose purpose)
+    {
+        Game selectedGame = GameListHandler?.currentlySelectedGame;
+
+        if (selectedGame == null)
         {
             return;
         }
 
-        isInstallingRecompLauncher = true;
-        progressPanel?.ShowStatus("Getting RecompLauncher...");
+        var labels = new List<string>();
+        string title;
+        string subtitle;
 
-        var installation = await RecompLauncherInstaller.InstallAsync(appInstance, status => progressPanel?.SetStatus(status));
-
-        progressPanel?.SetProgress(100);
-        progressPanel?.SetStatus(installation.Succeeded
-            ? "RecompLauncher is installed. Open Find and Install Recomps to set it up."
-            : $"RecompLauncher was not installed. {installation.Error}");
-
-        await ToSignal(GetTree().CreateTimer(4.0f), "timeout");
-        progressPanel?.Close();
-        isInstallingRecompLauncher = false;
-        gameList?.GrabFocus();
-    }
-
-    private async void OnMoveRecompLauncherPressed()
-    {
-        startMenuPanel?.Close();
-
-        bool sure = await overlays.ConfirmHoldAsync("Move RecompLauncher into RomBox?",
-            "RomBox copies RecompLauncher and what it remembers into its own folder and uses that copy from now on. Your installed recomps stay where they are. The copy you have now is left alone, and you can uninstall it afterwards.",
-            "Hold to move", "Not Now");
-
-        if (!sure) return;
-
-        var move = RecompLauncherInstaller.MoveIntoRomBox(appInstance.configManager);
-
-        progressPanel?.ShowStatus(move.Succeeded
-            ? "RecompLauncher now runs from RomBox's folder."
-            : $"RecompLauncher was not moved. {move.Error}", 100);
-
-        await ToSignal(GetTree().CreateTimer(4.0f), "timeout");
-        progressPanel?.Close();
-        RefreshRecomps();
-        gameList?.GrabFocus();
-    }
-
-    private void OnGetRecompPressed()
-    {
-        Game selectedGame = GameListHandler?.currentlySelectedGame;
-
-        if (selectedGame == null || !selectedGame.HasAvailableRecomp)
+        switch (purpose)
         {
-            return;
+            case RecompPickerPurpose.GetRecomp:
+                availableRecompChoices = RecompChoicesToGet(selectedGame);
+                if (availableRecompChoices.Count == 0) return;
+                labels.AddRange(availableRecompChoices.Select(recomp => IsRecompUpdate(selectedGame, recomp)
+                    ? $"Update {recomp.ProjectName} to {recomp.Version ?? recomp.ReleaseTag}"
+                    : RecompRecipes.NameWithRating(recomp.Id, recomp.ProjectName)));
+                title = $"Recomps of {selectedGame.Name}";
+                subtitle = "Gold: straight into the game · Silver: its own menu, by controller · Bronze: mouse or keyboard";
+                break;
+
+            case RecompPickerPurpose.PlayWith:
+                if (!selectedGame.HasInstalledRecomp) return;
+                installedRecompChoices = selectedGame.InstalledRecomps.ToList();
+                string mappedEmulator = appInstance.emulatorManager.GetMappedEmulator(selectedGame.PlatformSlug);
+                playWithListsEmulator = !string.IsNullOrEmpty(mappedEmulator);
+
+                if (playWithListsEmulator)
+                {
+                    labels.Add(appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator));
+                }
+
+                installedRecompChoices = installedRecompChoices.OrderBy(recomp => RecompRecipes.RatingOrder(recomp.Id)).ToList();
+                labels.AddRange(installedRecompChoices.Select(recomp => RecompRecipes.NameWithRating(recomp.Id, recomp.ProjectName)));
+                title = $"Play {selectedGame.Name} With";
+                subtitle = "Play starts your pick from now on. Change it here any time";
+                break;
+
+            default:
+                if (!selectedGame.HasInstalledRecomp) return;
+                installedRecompChoices = selectedGame.InstalledRecomps.ToList();
+                labels.AddRange(installedRecompChoices.Select(recomp => recomp.ProjectName));
+                title = $"Remove a Recomp of {selectedGame.Name}";
+                subtitle = "Your own copy of the game stays";
+                break;
         }
 
+        recompPickerPurpose = purpose;
+        recompPickerGame = selectedGame;
         startMenuPanel?.Close();
-        recompChoices = selectedGame.AvailableRecomps.ToList();
         recompPickerPopup.Open();
-        recompPickerPopup.PopulateChoices($"Recomps of {selectedGame.Name}", "Pick one to open it in RecompLauncher and install it", recompChoices.Select(recomp => recomp.ProjectName).ToList());
+        recompPickerPopup.PopulateChoices(title, subtitle, labels);
     }
 
-    private List<CatalogRecomp> recompChoices = new List<CatalogRecomp>();
-
-    private void OnRecompChosen(int index)
+    private async void OnRecompChosen(int index)
     {
-        if (index < 0 || index >= recompChoices.Count)
+        Game game = recompPickerGame;
+
+        if (game == null || index < 0)
         {
             return;
         }
 
-        CatalogRecomp chosenRecomp = recompChoices[index];
-        recompPickerPopup.Close();
-        appInstance.emulatorManager.OpenRecompLauncher(chosenRecomp.Id);
+        switch (recompPickerPurpose)
+        {
+            case RecompPickerPurpose.GetRecomp:
+                if (index >= availableRecompChoices.Count) return;
+                recompPickerPopup.Close();
+                await InstallRecomp(game, availableRecompChoices[index]);
+                return;
+
+            case RecompPickerPurpose.PlayWith:
+                int recompIndex = playWithListsEmulator ? index - 1 : index;
+
+                if (recompIndex >= installedRecompChoices.Count) return;
+
+                appInstance.configManager.SavePlayWithChoice(game.Id, recompIndex < 0
+                    ? ConfigManager.PlayWithEmulator
+                    : ConfigManager.PlayWithRecompPrefix + installedRecompChoices[recompIndex].Id);
+
+                recompPickerPopup.Close();
+
+                if (GameListHandler.currentlySelectedGame == game)
+                {
+                    OnPlayDownloadButtonPressed();
+                }
+
+                return;
+
+            case RecompPickerPurpose.RemoveRecomp:
+                if (index >= installedRecompChoices.Count) return;
+                recompPickerPopup.Close();
+                await RemoveRecomp(game, installedRecompChoices[index]);
+                return;
+        }
     }
 
-    private void OnOpenRecompLauncherPressed()
-    {
-        startMenuPanel?.Close();
+    private readonly HashSet<string> recompsBeingInstalled = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-        if (!RecompLauncher.IsInstalled(appInstance.configManager))
+    // The recomps the Get a Recomp list offers for a game: ones to install, then updates to ones
+    // RomBox installed. A recomp already installing is left out.
+    private List<CatalogRecomp> RecompChoicesToGet(Game game)
+    {
+        var choices = new List<CatalogRecomp>();
+
+        if (game.HasAvailableRecomp)
         {
-            InstallRecompLauncher();
+            choices.AddRange(game.AvailableRecomps);
+        }
+
+        if (game.HasInstalledRecomp)
+        {
+            choices.AddRange(game.InstalledRecomps.Where(installed => installed.UpdateTo != null).Select(installed => installed.UpdateTo));
+        }
+
+        return choices
+            .Where(recomp => !recompsBeingInstalled.Contains(recomp.Id))
+            .OrderBy(recomp => IsRecompUpdate(game, recomp) ? 1 : 0)
+            .ThenBy(recomp => RecompRecipes.RatingOrder(recomp.Id))
+            .ToList();
+    }
+
+    private static bool IsRecompUpdate(Game game, CatalogRecomp recomp)
+    {
+        return game.InstalledRecomps?.Any(installed => string.Equals(installed.Id, recomp.Id, StringComparison.OrdinalIgnoreCase)) == true;
+    }
+
+    private async System.Threading.Tasks.Task InstallRecomp(Game game, CatalogRecomp recomp)
+    {
+        if (!recompsBeingInstalled.Add(recomp.Id))
+        {
             return;
         }
 
-        appInstance.emulatorManager.OpenRecompLauncher();
+        bool installed;
+
+        try
+        {
+            installed = await System.Threading.Tasks.Task.Run(() => RecompInstaller.InstallAsync(appInstance, recomp));
+        }
+
+        finally
+        {
+            recompsBeingInstalled.Remove(recomp.Id);
+        }
+
+        if (!installed)
+        {
+            ShowBriefMessage($"{recomp.ProjectName} didn't install. Check your connection and try again.");
+            return;
+        }
+
+        RefreshRecomps();
+        GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
+    }
+
+    private bool isRefreshingRecompCatalog;
+
+    // Reads the recomp catalog on disk and downloads a newer one when it is over an hour old, away
+    // from the main thread. The game list is rebuilt when the catalog changed.
+    private async void RefreshRecompCatalog()
+    {
+        if (OS.HasFeature("android") || isRefreshingRecompCatalog || appInstance?.configManager == null)
+        {
+            return;
+        }
+
+        isRefreshingRecompCatalog = true;
+        bool catalogChanged = await System.Threading.Tasks.Task.Run(() => RecompCatalog.RefreshAsync(appInstance.configManager));
+        isRefreshingRecompCatalog = false;
+
+        if (catalogChanged)
+        {
+            RefreshRecomps();
+        }
     }
 
     // Recomps installed or removed in RecompLauncher show up when RomBox is back in front.
@@ -1219,11 +1515,33 @@ public partial class MainScene : Control
         GameListHandler.ApplyFiltersAndRefresh();
     }
 
+    private bool showingRecompSetupStatus;
+
     private void OnEmulatorLaunchStateChanged()
     {
+        string setupStatus = appInstance.emulatorManager.RecompSetupStatus;
+
+        if (setupStatus != null)
+        {
+            showingRecompSetupStatus = true;
+            progressPanel?.ShowStatus(setupStatus);
+        }
+
+        else if (showingRecompSetupStatus)
+        {
+            showingRecompSetupStatus = false;
+            progressPanel?.Close();
+        }
+
         if (!appInstance.emulatorManager.IsEmulatorLaunching && !appInstance.emulatorManager.IsEmulatorRunning)
         {
             RefreshRecomps();
+            string recompFailure = appInstance.emulatorManager.TakeRecompStartFailure();
+
+            if (recompFailure != null)
+            {
+                ShowBriefMessage(recompFailure);
+            }
         }
 
         if (GameListHandler.currentlySelectedGame != null)
@@ -1238,12 +1556,6 @@ public partial class MainScene : Control
     {
         Game game = GameListHandler.currentlySelectedGame;
         if (game == null) return;
-
-        if (game.IsRecomp)
-        {
-            await DeleteRecomp(game);
-            return;
-        }
 
         if (PcGames.IsPcGame(game))
         {
@@ -1283,26 +1595,46 @@ public partial class MainScene : Control
         GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame);
     }
 
-    private async System.Threading.Tasks.Task DeleteRecomp(Game game)
+    private async System.Threading.Tasks.Task RemoveRecomp(Game game, InstalledRecomp recomp)
     {
-        bool sure = await overlays.ConfirmHoldAsync($"Delete {game.RecompProjectName}?",
-            $"This removes the recomp of {game.Name} from this device. Your own copy of the game stays, and you can install the recomp again.",
-            "Hold to delete", "Keep It");
+        bool sure = await overlays.ConfirmHoldAsync($"Remove {recomp.ProjectName}?",
+            recomp.InstalledByRomBox
+                ? $"This removes the recomp of {game.Name} from this device. Your copy of the game, and the recomp's saves and settings, stay. Install it again to carry on."
+                : $"This removes the recomp of {game.Name} from this device. Your own copy of the game stays, and you can install the recomp again.",
+            "Hold to remove", "Keep It");
 
         if (!sure) return;
 
-        var removal = RecompLauncher.UninstallRecomp(appInstance.configManager, game.RecompId);
+        string removalFailure = null;
 
-        if (!removal.Succeeded)
+        if (recomp.InstalledByRomBox)
         {
-            progressPanel?.ShowStatus($"{game.RecompProjectName} was not deleted. {removal.Error}");
-            await ToSignal(GetTree().CreateTimer(4.0f), "timeout");
-            progressPanel?.Close();
-            gameList?.GrabFocus();
+            RecompInstaller.Uninstall(appInstance.configManager, recomp.Id, out removalFailure);
+        }
+
+        else
+        {
+            var removal = RecompLauncher.UninstallRecomp(appInstance.configManager, recomp.Id);
+            removalFailure = removal.Succeeded ? null : removal.Error ?? "";
+        }
+
+        if (removalFailure != null)
+        {
+            ShowBriefMessage($"{recomp.ProjectName} was not removed. {removalFailure}");
             return;
         }
 
         RefreshRecomps();
+        GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
+    }
+
+    // Shows a message in the progress box for a few seconds, then gives focus back to the list.
+    private async void ShowBriefMessage(string message)
+    {
+        progressPanel?.ShowStatus(message);
+        await ToSignal(GetTree().CreateTimer(4.0f), "timeout");
+        progressPanel?.Close();
+        gameList?.GrabFocus();
     }
 
     public void UpdateHeaderLabel()
@@ -1424,9 +1756,76 @@ public partial class MainScene : Control
             && PcGames.FindPrograms(appInstance.configManager, selectedGame).Count > 1;
     }
 
-    private void LaunchSelectedGame()
+    private ReleasePickerPopup recompProgramPickerPopup;
+    private RecompInstallRecord recompWaitingForProgramChoice;
+    private Game gameWaitingForRecompProgram;
+    private List<string> recompProgramChoices = new List<string>();
+
+    // A recomp whose setup doesn't say which program starts it, and whose release has several, asks
+    // the player once. One that stands out is used without asking.
+    private bool EnsureRecompProgramChosen(Game game, string recompId)
+    {
+        RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
+        CatalogRecomp entry = RecompCatalog.Entries.FirstOrDefault(candidate => string.Equals(candidate.Id, recompId, StringComparison.OrdinalIgnoreCase));
+
+        if (record == null || !RecompSetup.NeedsProgramChoice(appInstance.configManager, record, entry))
+        {
+            return true;
+        }
+
+        recompProgramChoices = RecompSetup.ProgramChoices(appInstance.configManager, record, out string clearChoice);
+
+        if (clearChoice != null)
+        {
+            RecompSetup.RememberProgram(appInstance.configManager, record, clearChoice);
+            return true;
+        }
+
+        if (recompProgramPickerPopup == null)
+        {
+            recompProgramPickerPopup = new ReleasePickerPopup();
+            AddChild(recompProgramPickerPopup);
+            recompProgramPickerPopup.ReleaseChosen += OnRecompProgramChosen;
+            recompProgramPickerPopup.Closed += OnReleasePickerClosed;
+        }
+
+        recompWaitingForProgramChoice = record;
+        gameWaitingForRecompProgram = game;
+        recompProgramPickerPopup.Open();
+        recompProgramPickerPopup.PopulateChoices($"Which program starts {record.ProjectName}?", "RomBox remembers your choice.", recompProgramChoices);
+        return false;
+    }
+
+    private void OnRecompProgramChosen(int index)
+    {
+        RecompInstallRecord record = recompWaitingForProgramChoice;
+        Game game = gameWaitingForRecompProgram;
+
+        if (record == null || game == null || index < 0 || index >= recompProgramChoices.Count)
+        {
+            return;
+        }
+
+        RecompSetup.RememberProgram(appInstance.configManager, record, recompProgramChoices[index]);
+        recompWaitingForProgramChoice = null;
+        gameWaitingForRecompProgram = null;
+        recompProgramPickerPopup.Close();
+        appInstance.emulatorManager.LaunchEmulatorWithGame(game, record.Id);
+    }
+
+    private void LaunchSelectedGame(string recompId = null)
     {
         Game selectedGame = GameListHandler.currentlySelectedGame;
+
+        if (!string.IsNullOrEmpty(recompId))
+        {
+            if (EnsureRecompProgramChosen(selectedGame, recompId))
+            {
+                appInstance.emulatorManager.LaunchEmulatorWithGame(selectedGame, recompId);
+            }
+
+            return;
+        }
 
         if (PcGames.IsPcGame(selectedGame))
         {

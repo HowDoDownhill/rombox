@@ -60,8 +60,26 @@
       "label": "Start in Fullscreen",
       "type": "boolean",
       "default_value_bool": true,
-      "launch_arg_true": "-C Dolphin.Display.Fullscreen=True",
+      "launch_arg_true": "-C Dolphin.Display.Fullscreen=True -C GFX.Settings.BorderlessFullscreen=True",
       "launch_arg_false": "-C Dolphin.Display.Fullscreen=False"
+    },
+    {
+      "id": "pause_on_focus_lost",
+      "category": "System",
+      "label": "Pause When You Switch Away",
+      "type": "boolean",
+      "default_value_bool": false,
+      "launch_arg_true": "-C Dolphin.Interface.PauseOnFocusLost=True",
+      "launch_arg_false": "-C Dolphin.Interface.PauseOnFocusLost=False"
+    },
+    {
+      "id": "background_input",
+      "category": "Controllers",
+      "label": "Controller Works in the Background",
+      "type": "boolean",
+      "default_value_bool": false,
+      "launch_arg_true": "-C Dolphin.Input.BackgroundInput=True",
+      "launch_arg_false": "-C Dolphin.Input.BackgroundInput=False"
     },
     {
       "id": "video_backend",
@@ -207,6 +225,10 @@
   ],
   "preserve_on_reinstall": [
     "User/Config/GCPadNew.ini"
+  ],
+  "sync_include": [
+    "*.gci",
+    "????????"
   ],
   "relative_save_path": {
     "ngc": [

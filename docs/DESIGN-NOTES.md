@@ -190,6 +190,44 @@ The 422 from `CompleteSyncAsync` noted in the save-sync commit no longer reprodu
 the same payload, seven-digit fractional seconds included, passes validation, and play sessions are
 being recorded with their sync session id.
 
+### Saves sync through RomM 5.5 slots
+RomM 5.5 pairs a device's saves with its own on `(rom_id, slot)`. A save uploaded without a `slot` is
+archival: `/api/sync/negotiate` never pairs it, and RomM overwrites it in place with no history.
+Before this change RomBox uploaded every save that way, so 52 of 53 saves on the test server had no
+slot and no sync channel.
+
+- **Slot name.** RomBox names a slot after the save as uploaded: the file name, or
+  `<folder>.folder.zip`. One game can have several saves (an `.eep` and an `.mpk`), and each needs its
+  own slot. When RomM already has a slot that writes the same file, under a name another app chose,
+  RomBox uses that slot.
+- **Version names.** Each upload to a slot is stored as `name [YYYY-MM-DD_HH-MM-SS-mmm].ext`
+  (`utils/uploads.py`, `apply_datetime_tag`). RomBox strips the tag to get the local file name.
+- **Content hash.** RomM's `content_hash` is the md5 of the file. For a zip it is the md5 of
+  `name:md5` lines, one per file entry, sorted by name and joined by `\n`
+  (`assets_handler.hash_zip_contents`). `SaveContentHash.OfFolder` computes the same value from the
+  folder on disk. This was checked against all ten folder saves on the test server.
+- **Before launch.** RomBox lists each save RomM knows of that this device has, with its hash, and
+  sends `rom_ids`, `emulators` and `restore_unlisted: true`. RomBox never deletes saves itself, so a
+  missing one was lost and comes back. It then acts on each operation: `download`, `upload`,
+  `conflict` or `no_op`. Downloads pass `device_id` and `session_id` so RomM records which version
+  this device holds; without that, the next upload from this device is refused as outdated.
+- **Conflicts.** A save that changed on both sides keeps the newer copy. RomM keeps the other in the
+  slot's history. A local copy that loses is first copied to `<saves>/backups/<RomM id>/`. When the
+  reason says the client's version was kept as a branch, the server copy always wins, because RomM
+  already holds this device's copy.
+- **After exit.** The changed saves are negotiated, then uploaded. A `conflict`, or a 409 from the
+  upload, is uploaded again with `overwrite=true`: the session that just ended is the progress to
+  keep, and the other device's version stays in history.
+- **Old saves.** A save with no slot is fetched directly when this device lacks it, then uploaded into
+  its slot. Once the slot's hash equals the old save's hash, the old save is deleted through
+  `/api/saves/delete`. Saves that differ, and saves with no emulator, are left alone.
+- **Field names.** `SyncOperationSchema` read `server_save_id`, a field RomM never sends (it is
+  `save_id`). Every `download` operation therefore had no id and was skipped, and a save changed on
+  another device only came down when this device had no copy.
+
+`--save-sync=<part of a name, or RomM id@system>` runs the before-launch sync headless, and
+`--save-sync-after` adds the after-exit upload. Neither starts the game.
+
 ### A netplay session must not outlive the emulator
 `NetplayManager` holds the session as autoload state, and `{netplay}` resolves from it on every
 launch. If a session were left active after the emulator closed, the *next* ordinary launch would
@@ -2118,6 +2156,35 @@ another XUID still loads, but a game listing saves can carry the old XUID and re
 folder. After the pre-launch download, `ClaimSaveHeaders` rewrites that field to the signed-in XUID
 the way Xenia's own content install does, and restores each header's write time so the change does
 not count as new progress.
+
+### Converted saves come from RomM 5.5, only when this emulator has none there
+RomM 5.5 (sigil) converts a stored save into the files one core reads:
+`GET /api/saves/{id}/content?core=<layout>` returns one file named by `X-Save-Path`, or a zip of
+several. `GET /api/saves/layouts?platform=<slug>` lists the layouts. Most need nothing more. The
+ones with `options`, `profiles` or `needs_existing` need extra parameters, so RomBox leaves them
+out. RetroArch takes its selected core's layout when RomM has one, else `libretro`. A standalone
+emulator takes `<name>_standalone`, such as `mgba_standalone`. Anything else gets no conversion.
+
+The conversion runs before launch only when no server save belongs to this emulator, untagged ones
+included: those are pre-tagging data that downloads as it is. It takes the newest save tagged with
+another emulator and never replaces a file already on the device, because the local file may be
+the player's own progress. The converted file is written before the pre-launch snapshot, so it
+uploads under this emulator's name only once the player saves over it. Checked on 2026-12-09 against
+RomM 5.5.2: RetroArch's Pokémon Emerald `.srm` came back as a 131072-byte `.sav` named after the ROM
+for `mgba_standalone`, with no hash recalculation needed.
+
+### RomM 5.5 changes that RomBox depends on
+- Uploads without a `slot` still overwrite the save with the same name. Only slotted saves were
+  moved into channels by migration `0161_save_channels`, and a save a channel holds returns 409.
+  RomBox never sends a slot.
+- `POST /api/sync/sessions/{id}/complete` returns 403 for `play_sessions` without
+  `roms.user.write`. `CompleteSyncAsync` then completes the session without them.
+- Arcade folders named `mame`, `mame-advmame`, `fbneo` or `fba`, or after a board such as `naomi`
+  or `atomiswave`, become platforms of those slugs. The retired `cps1`/`cps2`/`cps3`/`model1`/
+  `system16`/`system32` slugs fold into `arcade`.
+- `with_provider_metadata=false` drops each provider's raw metadata from `GET /api/roms`, about a
+  third of a page's bytes on 2026-12-09 (1.62 MB down to 1.08 MB for 100 GBA games). Older servers
+  ignore the parameter.
 
 ### Untagged server saves are skipped once the emulator has its own
 Uploads carry an `emulator` tag, and downloads are filtered by it, but saves uploaded before tagging
@@ -4465,9 +4532,10 @@ are read when a game starts (`ConfigManager.BuildStreamEncoderSettings`). The pa
 with `--ui-capture-view=settings --ui-capture-settings="Session Settings"`; it has not been used
 with a controller, and 1440p has not been streamed.
 
-A copy of a published test build with Get Test Builds Early off is offered the latest full release
-at every start. That is the intended go-back offer, and it also meets anyone who installs a test
-build by hand from GitHub without turning the switch on.
+From 1.5.0 RomBox is a rolling release. The updater reads only GitHub's latest full release, and
+Get Test Builds Early, the go-back offer and the `[Updates]` section of `config.cfg` are gone; an
+existing `[Updates]` section is erased on the next save. 1.5.0 is numbered above the last test
+build (1.4.96), so every copy, test or full, is offered it.
 
 ### A window wider than 16:9 loses its sides
 

@@ -93,9 +93,15 @@ public class MainSceneDownloadHandler
         string globalFinalDir = ProjectSettings.GlobalizePath(finalDir);
         bool isLinux = OS.HasFeature("linux") || OS.GetName() == "Linux" || OS.GetName() == "X11" || OS.GetName() == "Wayland";
 
+        bool isFolderGame = RomLocation.IsFolderGame(game);
+        string gameFolderInZip = isFolderGame ? RomLocation.Normalized(game.RomFullPath) : null;
+        string gameFolderName = game.LocalFilename;
+
         System.Threading.Tasks.Task.Run(() =>
         {
-            bool extractionSucceeded = ExtractDownloadedRom(sevenZipPath, globalTempZip, globalFinalDir, isLinux);
+            bool extractionSucceeded = isFolderGame
+                ? ExtractFolderGame(sevenZipPath, globalTempZip, globalFinalDir, gameFolderInZip, gameFolderName, isLinux)
+                : ExtractDownloadedRom(sevenZipPath, globalTempZip, globalFinalDir, isLinux);
 
             Callable.From(() => HandleExtractionFinished(tempZipPath, game, extractionSucceeded)).CallDeferred();
         });
@@ -160,6 +166,97 @@ public class MainSceneDownloadHandler
         {
             GD.PrintErr($"Error extracting zip file: {extractionException.Message}");
             return false;
+        }
+    }
+
+    // A game that is a folder of its own (a PS3 or PS4 folder copy, an extracted disc) keeps its
+    // folders: it is unpacked whole beside the system's games, then its folder is moved into place
+    // as <system folder>/<game folder>. The zip names each file by its path in the library.
+    private bool ExtractFolderGame(string sevenZipPath, string globalTempZip, string globalFinalDir, string gameFolderInZip, string gameFolderName, bool isLinux)
+    {
+        string stagingFolder = System.IO.Path.Combine(globalFinalDir, ".unpacking-" + gameFolderName);
+        string targetFolder = System.IO.Path.Combine(globalFinalDir, gameFolderName);
+
+        try
+        {
+            if (System.IO.Directory.Exists(stagingFolder))
+            {
+                System.IO.Directory.Delete(stagingFolder, true);
+            }
+
+            System.IO.Directory.CreateDirectory(stagingFolder);
+
+            if (OS.HasFeature("android") || OS.HasFeature("macos"))
+            {
+                System.IO.Compression.ZipFile.ExtractToDirectory(globalTempZip, stagingFolder, true);
+            }
+
+            else
+            {
+                if (isLinux)
+                {
+                    RunProcessToCompletion("chmod", new string[] { "+x", sevenZipPath });
+                }
+
+                int exitCode = RunProcessToCompletion(sevenZipPath, new[] { "x", globalTempZip, $"-o{stagingFolder}", "-y" });
+
+                if (exitCode != 0)
+                {
+                    GD.PrintErr($"Failed to extract {globalTempZip}. 7zip exit code: {exitCode}");
+                    return false;
+                }
+            }
+
+            string unpackedGameFolder = System.IO.Path.Combine(stagingFolder, gameFolderInZip.Replace('/', System.IO.Path.DirectorySeparatorChar));
+
+            if (!System.IO.Directory.Exists(unpackedGameFolder))
+            {
+                // A library laid out differently: the game's folder by its name, wherever it is.
+                unpackedGameFolder = System.IO.Directory.GetDirectories(stagingFolder, gameFolderName, System.IO.SearchOption.AllDirectories).FirstOrDefault();
+            }
+
+            if (unpackedGameFolder == null)
+            {
+                GD.PrintErr($"{globalTempZip} holds no folder named {gameFolderName}.");
+                return false;
+            }
+
+            if (System.IO.Directory.Exists(targetFolder))
+            {
+                System.IO.Directory.Delete(targetFolder, true);
+            }
+
+            System.IO.Directory.Move(unpackedGameFolder, targetFolder);
+            GD.Print($"Unpacked the game folder {gameFolderName} to {targetFolder}");
+
+            if (isLinux)
+            {
+                RunProcessToCompletion("chmod", new string[] { "-R", "a+rwx", targetFolder });
+            }
+
+            return true;
+        }
+
+        catch (System.Exception extractionException)
+        {
+            GD.PrintErr($"Error unpacking the game folder {gameFolderName}: {extractionException.Message}");
+            return false;
+        }
+
+        finally
+        {
+            try
+            {
+                if (System.IO.Directory.Exists(stagingFolder))
+                {
+                    System.IO.Directory.Delete(stagingFolder, true);
+                }
+            }
+
+            catch (System.Exception cleanupException)
+            {
+                GD.PrintErr($"Could not remove {stagingFolder}: {cleanupException.Message}");
+            }
         }
     }
 

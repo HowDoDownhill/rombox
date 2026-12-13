@@ -616,7 +616,7 @@ public class MainSceneNetplayHandler
     private GameActionState ResolveLobbyGameAction()
     {
         var selectedGame = ResolveSelectedLobbyGame();
-        return selectedGame == null ? null : mainScene.GameListHandler.ResolveGameAction(selectedGame);
+        return selectedGame == null ? null : mainScene.GameListHandler.ResolveGameAction(selectedGame, ignoreRecomps: true);
     }
 
     private bool IsLocallyReadyOrHosting => isLocallyReady || (appInstance.netplayLobby?.IsHosting ?? false);
@@ -1523,6 +1523,40 @@ public class MainSceneNetplayHandler
     }
 
     private bool hasHostedGameRunning;
+
+    // ---- For the in-game menu ----
+
+    // True while this player hosts the game that is running.
+    public bool IsHostingRunningGame => hasHostedGameRunning && appInstance.netplayLobby != null && appInstance.netplayLobby.IsHosting;
+
+    public string ActiveJoinCode => activeJoinCode;
+
+    public bool HasBrowserLink => BuildBrowserLink() != null;
+
+    // Everyone playing besides the host: lobby members by name, then browser guests.
+    public System.Collections.Generic.List<string> GuestNames()
+    {
+        var names = new System.Collections.Generic.List<string>();
+        var lobby = appInstance.netplayLobby;
+
+        if (lobby != null)
+        {
+            names.AddRange(lobby.Members.Where(member => member.PeerId != lobby.LocalPeerId).Select(member => string.IsNullOrEmpty(member.Username) ? "Player" : member.Username));
+        }
+
+        int browserGuestCount = browserGuests?.Snapshot().Length ?? 0;
+
+        for (int guest = 1; guest <= browserGuestCount; guest++)
+        {
+            names.Add(browserGuestCount == 1 ? "Browser guest" : $"Browser guest {guest}");
+        }
+
+        return names;
+    }
+
+    public void CopyJoinCode() => CopyJoinCodeToClipboard();
+
+    public void CopyBrowserLink() => CopyBrowserLinkToClipboard();
 
     private void OnEmulatorLaunchStateChanged()
     {

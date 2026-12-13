@@ -1,3 +1,74 @@
+RomBox - Version 1.5.0 Changelog
+
+Everything since 1.4.0, including what the 1.4.90 to 1.4.96 test builds brought.
+
+✨ New Features
+
+    RomBox Menu During a Game (Windows): Hold in both sticks for a second while a game runs, and RomBox's menu opens over it. It can go back to the game, upload your saves to RomM without quitting, take a screenshot, quit the game, and while you host, copy the join code or browser link and show who's playing. A note in the corner shows how to open it each time a game starts, and "Quitting..." shows while a game closes.
+    Recomps: A recomp is a console game rebuilt as its own PC program. A game in your library that has one carries a Recomp Available badge, and Get a Recomp in the menu downloads, checks and installs it. Only recomps that passed a virus check are offered. When a newer version comes out, Get a Recomp offers the update, and your saves and settings stay.
+    One Card per Game: An installed recomp shows on its game's card with a Recomp badge and the game's own art. The first time you press Play, RomBox asks whether to use the emulator or the recomp, and remembers. Play With in the menu changes it, and Remove a Recomp removes it.
+    Recomps Set Themselves Up: RomBox gives the recomp your copy of the game, fills in its settings and runs any one-time setup step itself. 27 recomps go straight into the game when you press Play, including Donkey Kong 64, Conker, Dinosaur Planet, the Mario Party games, 2 Ship 2 Harkinian, Luigi's Mansion and Tenkaichi 3. Another 12 need one press of Start Game in their own menu. Every recomp opens fullscreen.
+    Recomp Ratings: Get a Recomp and Play With show how each recomp starts. Gold goes straight into the game, Silver goes through its own menu with a controller, and Bronze needs a mouse or keyboard. The best ones are listed first.
+    N64 Recomps Skip Their File Picker: Recomps such as Zelda 64: Recompiled and Star Fox 64 Recompiled find your ROM on their own. RomBox links your file into the recomp's folder without copying it, so it takes no extra space.
+    PlayStation 3 (RPCS3): RomBox installs RPCS3 and starts PS3 disc images and game folders. Put PS3UPDAT.PUP and your disc keys (.dkey or .key) in the PS3 firmware folder of your library, and RomBox installs the system software and copies the keys where RPCS3 looks for them.
+    Xbox (xbased and xemu): RomBox installs xbased and starts Xbox games in it with no BIOS files. It plays .iso, XISO and .chd images. xemu is the other choice and needs the MCPX boot ROM and a flash BIOS in the Xbox firmware folder of your library.
+    Xbox 360 (Xenia Canary): RomBox installs Xenia Canary and starts Xbox 360 disc images, .zar archives and Xbox Live Arcade packages. It makes a Xenia profile and signs it in the first time, so Xenia never asks for one. On Linux, Xenia's Windows version runs through Proton as a second choice.
+    PC Games: RomBox installs and starts Windows games with no emulator. Keep each game as one .zip or .7z of its folder under the Windows platform in RomM, or in a windows or pc folder of a local library. When one program in the folder clearly matches the game, RomBox starts it. Otherwise it asks once and remembers. On Linux and Steam Deck they run through the Proton that Steam installed.
+    Save History on RomM 5.5: Each time a save uploads, RomM keeps it as a new version, up to the last 10, and its Save data tab can go back to an earlier one. When the same save changed on two devices, the newer one is kept and RomM keeps the other in its history. An older copy on this device goes to the backups folder in RomBox's saves folder first.
+    Saves Follow You to Another Emulator: With RomM 5.5 or later, when a game's only save on RomM came from a different emulator, RomBox downloads it converted for the emulator you're using, on the systems RomM can convert (Game Boy, GBA, DS, Mega Drive, Master System, 32X and others). A save already on this device is never replaced.
+    Xbox and Xbox 360 Saves Sync: Saves made in xbased and Xenia sync with RomM, one game at a time.
+    New Arcade Systems: RomM 5.5 can split arcade games into MAME, FinalBurn Neo, Naomi and Atomiswave. RomBox plays MAME and FinalBurn Neo games in RetroArch, and Naomi and Atomiswave games in Flycast.
+    More Emulator Settings: Each system's settings page has more options you can change with a controller, such as the graphics renderer, texture filtering, widescreen patches, internal resolution, screen layouts, rewind, run-ahead and an FPS counter, depending on the emulator. Each page also starts with a note on how much computer the system needs.
+    Jump to the Current System's Settings: The menu has an entry named after the system you're on, such as PlayStation 2 Settings, that opens its settings page.
+    Quick Actions Ring: Pull LT and RT together to open a ring with Random Game, Downloads, Settings and Installed Only. Point the stick or D-pad at one and press A.
+    Open the Menu With LB and RB: Press both shoulder buttons together to open the menu. The Options button still opens it too.
+    Change Buttons (Steam Input): With Controller Setup on Steam Input, the GameCube, Wii, PlayStation and PlayStation 2 settings pages have Show Controller Mappings. Pick a console button for a player and press the controller button that should do that job.
+    Multitap (DuckStation and PCSX2): The PlayStation and PlayStation 2 settings pages have a Multitap setting for up to four controllers.
+    Wii Bluetooth Adapter (Dolphin): Use a Wii Bluetooth Adapter for Wii Remotes hands a USB Bluetooth adapter to Dolphin, so Wii Remotes connect as they do to a console. It needs a one-time driver setup, described in the Advanced guide.
+    Fix Steam Entry and Restart Steam: Settings > Input Settings has a button that writes RomBox's Steam library entry again with its artwork and restarts Steam. RomBox also recognises a Steam entry you added by hand and offers to fix it.
+
+🔧 Changes
+
+    Every Update Is a Full Release: There are no more test builds. Get Test Builds Early is gone from Settings, and every update RomBox offers is a finished release.
+    New Look: The top and bottom bars run to the edges of the window, panels are flat, and the selected game has a coloured ring. Frosted panels are smoother, and scroll bars are a thin rounded thumb.
+    The Menu Is a Side Panel: The menu slides in from the right edge, with its options under four headings: Emulator, Library, Play Together and RomBox.
+    Emulator Settings Have Headings: A system's settings are grouped under headings such as Display, System and Controllers. Settings RomBox manages for you no longer appear as empty rows.
+    Asks Before Deleting: Deleting a game or uninstalling an emulator asks first, and you hold the button down to confirm. Your saves stay.
+    Only RB Opens the System List: Hold RB to pick a system from a list. LT and RT on their own no longer change system.
+    Games in Folders: A game made of a whole folder, such as a PS4 or PS3 folder copy, downloads with its folders intact.
+    Emulators Close Without Asking: RetroArch, Azahar and RPCS3 no longer ask you to confirm when you close a game.
+    Faster Game Lists From RomM 5.5: RomBox asks RomM 5.5 to leave out data it never uses, so each page of games downloads about a third smaller.
+    Pause When You Switch Away: Dolphin and RetroArch have a setting to pause the game whenever another window, such as RomBox's menu, is in front. It starts off. Dolphin also has Controller Works in the Background, which also starts off.
+    Dolphin Starts Borderless: Dolphin's fullscreen is now a borderless window, so RomBox's menu can show over it.
+    Dolphin Anisotropic Filtering: The setting has a new choice, Let the Game Decide, and starts on it.
+
+🐛 Fixes
+
+    Saves Changed on Another Device: RomBox misread RomM's answer about which saves were newer on the server, so a save changed on another device only came down when this device had no copy at all. The newer save now downloads before the game starts.
+    RomBox Closed During a Game: When RomBox was closed during a game, for example by Steam starting another game, the game's saves did not upload. RomBox now closes the game, waits for its saves to upload, then closes. If it's ended before it can, it uploads them at its next start.
+    Saves Kept as Folders: A PS3, PSP, Wii, 3DS or Xbox 360 save that was missing from this device downloaded as a .zip file the game could not read. It now unpacks into its folder.
+    Controllers in Dolphin on Windows: GameCube games ignored the controller when Windows reported it under a different name than Dolphin was set up for. Player 1 now uses the first Xbox-style controller, whatever its name.
+    Dolphin Leftovers Stay Home: When a GameCube game rewrites its save, Dolphin keeps the old one as a .deleted file, and RomBox uploaded those to RomM. Only real saves upload now.
+    Play Time on RomM 5.5: RomM 5.5 records play time only from an API key with the "Modify user-rom properties" permission. Without it, RomBox still finishes syncing your saves and notes the missing permission in its log.
+    Long Messages Fit Their Box: Messages such as "Download complete. Restarting to apply update..." ran past the edges of their box. They now wrap, and the box grows to fit.
+
+⚠️ Good to Know
+
+    The first time you play a game after updating, its saves on RomM move into the new save history. The newer copy is kept, and an older copy on this device goes to the backups folder first.
+    A save changed on two devices has not been tried yet, and neither have saves converted from another emulator.
+    Saves for PC games, Naomi and Atomiswave stay on this device. xemu keeps all its saves in one disk image, so they stay on this device too; xbased's saves sync. On Linux, xbased's saves haven't been checked yet.
+    PS3, Xbox 360 and recomps can be very demanding. Many PS3 games need a fast, recent processor.
+    Star Fox 64 Recompiled has been played from RomBox. The other recomps were set up and checked up to the point of starting.
+    Recomps that need files RomBox can't give them yet, such as console keys, a second disc or a disc unpacked into their folder, say so when you press Play.
+    Recomp saves stay on this device for now.
+    A recomp of a game that isn't in your library is not shown. Recomps installed with RecompLauncher keep working, and RomBox no longer installs RecompLauncher.
+    A PC game that comes as a setup program needs installing on a PC first. Archive the installed folder. Installing one from RomM needs about twice the game's size in free space.
+    On Linux, install Proton from Steam's library under Tools before starting a PC game or Xenia's Windows version.
+    Starting another game from Steam can close RomBox and the game running in it. Save in your game first.
+    The menu during a game is Windows only so far. A game that Windows draws straight to the screen may come out black in a screenshot, and switching between the game and the menu can make the screen flash for a moment.
+
+---
+
 RomBox - Version 1.4.96 Changelog (test build)
 
 ✨ New Features

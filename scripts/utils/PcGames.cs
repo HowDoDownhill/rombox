@@ -35,7 +35,7 @@ public static class PcGames
 
     public static bool IsPcGame(Game game)
     {
-        return game != null && !game.IsRecomp && string.Equals(game.System?.Slug ?? game.PlatformSlug, SystemSlug, StringComparison.OrdinalIgnoreCase);
+        return game != null && string.Equals(game.System?.Slug ?? game.PlatformSlug, SystemSlug, StringComparison.OrdinalIgnoreCase);
     }
 
     // Windows runs the game directly. Linux runs it through the Proton that Steam installed.
@@ -211,6 +211,15 @@ public static class PcGames
         }
 
         return scored.Count == 1 || scored[0].Score - scored[1].Score >= ClearWinnerScoreMargin ? scored[0].RelativePath : null;
+    }
+
+    // The programs in any folder that could start the named game, most likely first, relative to the
+    // folder, and the one worth starting without asking, if any. Recomps use this too.
+    public static List<string> FindProgramsIn(string folder, string name, out string clearChoice)
+    {
+        List<(string RelativePath, int Score)> scored = Directory.Exists(folder) ? ScorePrograms(folder, name) : new List<(string RelativePath, int Score)>();
+        clearChoice = scored.Count == 1 || (scored.Count > 1 && scored[0].Score - scored[1].Score >= ClearWinnerScoreMargin) ? scored[0].RelativePath : null;
+        return scored.Select(program => program.RelativePath).Take(MaximumProgramChoices).ToList();
     }
 
     private static List<string> FindPrograms(string installFolder, string gameName)

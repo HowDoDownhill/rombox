@@ -15,6 +15,11 @@ public class RomFile
     [JsonPropertyName("full_path")]
     public string FullPath { get; set; }
 
+    // The folder the file sits in, in the library's own layout. A file in a folder below the
+    // game's own marks a game that is a folder.
+    [JsonPropertyName("file_path")]
+    public string FilePath { get; set; }
+
     [JsonPropertyName("crc_hash")]
     public string CrcHash { get; set; }
 
@@ -151,11 +156,26 @@ public class Game
     [JsonPropertyName("fs_name")]
     public string LocalFilename { get; set; }
 
+    // The game's file, or its folder for a game of several files, in the library's own layout.
+    [JsonPropertyName("full_path")]
+    public string RomFullPath { get; set; }
+
+    [JsonPropertyName("has_multiple_files")]
+    public bool HasMultipleFiles { get; set; }
+
     [JsonPropertyName("fs_size_bytes")]
     public long FileSizeBytes { get; set; }
 
     [JsonPropertyName("metadatum")]
     public RomMetadatum Metadatum { get; set; }
+
+    // The game's IGDB id, when the library matched it there. Recomps are matched to games by it.
+    [JsonPropertyName("igdb_id")]
+    public long? IgdbId { get; set; }
+
+    // The game file's CRC32, when the library worked it out. Each file in Files carries its own too.
+    [JsonPropertyName("crc_hash")]
+    public string CrcHash { get; set; }
 
     // Filled in for local games once they have been identified.
     [JsonIgnore]
@@ -197,21 +217,15 @@ public class Game
     [JsonIgnore]
     public GameSystem System { get; set; }
 
-    // RecompLauncher's id for a recomp installed through it. These games start their own program
-    // and never an emulator.
+    // Installed recomps of this game, offered next to the emulator under Play With.
     [JsonIgnore]
-    public string RecompId { get; set; }
+    public List<InstalledRecomp> InstalledRecomps { get; set; }
 
     [JsonIgnore]
-    public string RecompProjectName { get; set; }
+    public bool HasInstalledRecomp => InstalledRecomps != null && InstalledRecomps.Count > 0;
 
-    [JsonIgnore]
-    public string RecompLogoUrl { get; set; }
-
-    [JsonIgnore]
-    public bool IsRecomp => !string.IsNullOrEmpty(RecompId);
-
-    // Recomps of this game that RecompLauncher's catalog offers and that are not installed yet.
+    // Recomps of this game in the recomp catalog that are not installed yet and accept this copy,
+    // or do not say which copies they accept.
     [JsonIgnore]
     public List<CatalogRecomp> AvailableRecomps { get; set; }
 

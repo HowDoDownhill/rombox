@@ -56,12 +56,6 @@ public partial class ConfigManager : Node
     // FishUI plays the sounds, so the setting lives there.
     public bool UiSoundsEnabled { get => UiSounds.Enabled; private set => UiSounds.Enabled = value; }
 
-    // Off by default. When on, the updater also offers test builds, which GitHub marks as
-    // pre-releases.
-    public bool PreReleaseBuilds { get; private set; }
-    // The test build on which the player was offered the latest full release and said no. They
-    // are not asked again on that build.
-    public string DeclinedGoBackFrom { get; private set; } = "";
     public string InterfaceSize { get; private set; }
     public string GameListView { get; private set; }
     public string DetailsLayout { get; private set; } = GameDetailsLayout.Hero;
@@ -560,8 +554,6 @@ public partial class ConfigManager : Node
         AppBackground = (string)configurationFile.GetValue("UI", "AppBackground", "Flow");
         AppStyle = (string)configurationFile.GetValue("UI", "AppStyle", Appearance.GlassStyle);
         UiSoundsEnabled = (bool)configurationFile.GetValue("UI", "UiSounds", true);
-        PreReleaseBuilds = (bool)configurationFile.GetValue("Updates", "PreReleaseBuilds", false);
-        DeclinedGoBackFrom = (string)configurationFile.GetValue("Updates", "DeclinedGoBackFrom", "");
         InterfaceSize = (string)configurationFile.GetValue("UI", "InterfaceSize", "Auto");
         GameListView = (string)configurationFile.GetValue("UI", "GameListView", DefaultGameListView);
         DetailsLayout = (string)configurationFile.GetValue("UI", "DetailsLayout", GameDetailsLayout.Hero);
@@ -597,6 +589,15 @@ public partial class ConfigManager : Node
         }
         androidCoresSetUp = new System.Collections.Generic.HashSet<string>(((string)configurationFile.GetValue("Android", "CoresSetUp", "")).Split(',', System.StringSplitOptions.RemoveEmptyEntries));
         androidExitHintsShown = new System.Collections.Generic.HashSet<string>(((string)configurationFile.GetValue("Android", "ExitHintsShown", "")).Split(',', System.StringSplitOptions.RemoveEmptyEntries));
+        playWithChoices.Clear();
+
+        if (configurationFile.HasSection("PlayWith"))
+        {
+            foreach (string gameKey in configurationFile.GetSectionKeys("PlayWith"))
+            {
+                playWithChoices[gameKey] = (string)configurationFile.GetValue("PlayWith", gameKey, "");
+            }
+        }
 
         if (configurationFile.HasSection("PreferredEmulators"))
         {
@@ -654,7 +655,6 @@ public partial class ConfigManager : Node
         AppBackground = "Flow";
         AppStyle = Appearance.GlassStyle;
         UiSoundsEnabled = true;
-        PreReleaseBuilds = false;
         InterfaceSize = "Auto";
         GameListView = DefaultGameListView;
         DetailsLayout = GameDetailsLayout.Hero;
@@ -706,13 +706,27 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("UI", "AppBackground", AppBackground);
         configurationFile.SetValue("UI", "AppStyle", AppStyle);
         configurationFile.SetValue("UI", "UiSounds", UiSoundsEnabled);
-        configurationFile.SetValue("Updates", "PreReleaseBuilds", PreReleaseBuilds);
-        configurationFile.SetValue("Updates", "DeclinedGoBackFrom", DeclinedGoBackFrom);
+        // RomBox had a test builds switch until 1.5.0. Every update is a full release now.
+        if (configurationFile.HasSection("Updates"))
+        {
+            configurationFile.EraseSection("Updates");
+        }
         configurationFile.SetValue("UI", "InterfaceSize", InterfaceSize);
         configurationFile.SetValue("UI", "GameListView", GameListView);
         configurationFile.SetValue("UI", "DetailsLayout", DetailsLayout);
         configurationFile.SetValue("Android", "CoresSetUp", string.Join(",", androidCoresSetUp));
         configurationFile.SetValue("Android", "ExitHintsShown", string.Join(",", androidExitHintsShown));
+
+        if (configurationFile.HasSection("PlayWith"))
+        {
+            configurationFile.EraseSection("PlayWith");
+        }
+
+        foreach (var playWithChoice in playWithChoices)
+        {
+            configurationFile.SetValue("PlayWith", playWithChoice.Key, playWithChoice.Value);
+        }
+
         configurationFile.SetValue("Input", "EmulatorCloseHotkeyCount", EmulatorCloseHotkeyCount);
         configurationFile.SetValue("Input", "EmulatorCloseHotkeys", EmulatorCloseHotkeys);
         configurationFile.SetValue("Input", "EmulatorCloseHoldSeconds", EmulatorCloseHoldSeconds);
@@ -824,20 +838,6 @@ public partial class ConfigManager : Node
         SaveConfig();
     }
 
-    public void SavePreReleaseBuilds(bool enabled)
-    {
-        PreReleaseBuilds = enabled;
-        // Changing the switch is a fresh choice, so the offer to go back may be made again.
-        DeclinedGoBackFrom = "";
-        SaveConfig();
-    }
-
-    public void SaveDeclinedGoBackFrom(string version)
-    {
-        DeclinedGoBackFrom = version ?? "";
-        SaveConfig();
-    }
-
     public void SaveStreamBitrateKbps(int kbps)
     {
         StreamBitrateKbps = System.Math.Clamp(kbps, LowestStreamBitrateKbps, HighestStreamBitrateKbps);
@@ -908,6 +908,39 @@ public partial class ConfigManager : Node
     {
         if (androidCoresSetUp.Remove(coreName))
         {
+            SaveConfig();
+        }
+    }
+
+    // What Play starts for a game that has a recomp installed: "emulator", or "recomp:" and the
+    // recomp's id. Kept per game id.
+    private readonly System.Collections.Generic.Dictionary<string, string> playWithChoices = new System.Collections.Generic.Dictionary<string, string>();
+
+    public const string PlayWithEmulator = "emulator";
+    public const string PlayWithRecompPrefix = "recomp:";
+
+    public string GetPlayWithChoice(int gameId)
+    {
+        return playWithChoices.TryGetValue(gameId.ToString(), out string choice) && !string.IsNullOrEmpty(choice) ? choice : null;
+    }
+
+    public void SavePlayWithChoice(int gameId, string choice)
+    {
+        string gameKey = gameId.ToString();
+
+        if (string.IsNullOrEmpty(choice))
+        {
+            if (playWithChoices.Remove(gameKey))
+            {
+                SaveConfig();
+            }
+
+            return;
+        }
+
+        if (!playWithChoices.TryGetValue(gameKey, out string current) || current != choice)
+        {
+            playWithChoices[gameKey] = choice;
             SaveConfig();
         }
     }

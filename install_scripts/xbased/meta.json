@@ -15,6 +15,14 @@
       "XDG_DATA_HOME": "{emulator_dir}/data"
     }
   },
+  "relative_save_path": {
+    "xbox": "hdd/Partition1/UDATA"
+  },
+  "sync_include": [
+    "3???????",
+    "4???????",
+    "5???????"
+  ],
   "preserve_on_reinstall": [
     "xbased.ini",
     "window.txt",

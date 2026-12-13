@@ -56,9 +56,7 @@ public partial class ChangelogPanel : UiPanel
 
     public PromptSubject ActiveSubject { get; private set; } = PromptSubject.ApplicationUpdate;
 
-    // goesBackToFullRelease: the player turned test builds off while on one, and version is the
-    // latest full release, older than what is installed.
-    public void ShowUpdate(string version, string releaseNotes, bool goesBackToFullRelease = false)
+    public void ShowUpdate(string version, string releaseNotes)
     {
         ActiveSubject = PromptSubject.ApplicationUpdate;
         // An earlier prompt in this session may have left its list of choices in the panel.
@@ -67,9 +65,7 @@ public partial class ChangelogPanel : UiPanel
         if (notesLabel != null)
         {
             string sanitizedNotes = EscapeMarkup(releaseNotes.Replace("\r", "").Replace("\b", ""));
-            notesLabel.Text = goesBackToFullRelease
-                ? $"[b]Go back to version {version}?[/b]\n\nYou turned off test builds, and this copy of RomBox is one. Installing puts back the latest finished release. Your games, saves and settings stay as they are.\n\nRomBox asks this once. To be asked again, turn Get Test Builds Early on and back off."
-                : $"[b]A new version ({version}) of RomBox is available.[/b]\n\nRelease Notes:\n{sanitizedNotes}";
+            notesLabel.Text = $"[b]A new version ({version}) of RomBox is available.[/b]\n\nRelease Notes:\n{sanitizedNotes}";
         }
 
         if (acceptButton != null) acceptButton.Text = "Install";

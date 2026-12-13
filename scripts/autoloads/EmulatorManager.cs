@@ -1260,6 +1260,24 @@ public partial class EmulatorManager : Node
             _ = appInstance.saveSyncManager.SyncAfterExit(activeGame, activeSessionStart, sessionEnd);
         }
 
+        // A recomp that closed with an error it explains says so on the screen.
+        if (activeSessionIsRecomp && activeRecompExitMessages != null && activeEmulatorProcess.HasExited)
+        {
+            try
+            {
+                int exitCode = activeEmulatorProcess.ExitCode;
+
+                if (exitCode != 0 && activeRecompExitMessages.TryGetValue(exitCode, out string exitMessage))
+                {
+                    GD.PrintErr($"[Recomps] the recomp closed with code {exitCode}: {exitMessage}");
+                    LastRecompStartFailure = exitMessage;
+                }
+            }
+
+            catch (InvalidOperationException) { }
+        }
+
+        activeRecompExitMessages = null;
         CloseLingeringLauncherProcess(activeEmulatorProcess);
 
         activeEmulatorProcess = null;
@@ -1298,12 +1316,26 @@ public partial class EmulatorManager : Node
         {
             maxFpsBeforeBackgrounding = Engine.MaxFps;
             Engine.MaxFps = BackgroundedFramesPerSecond;
-            RenderingServer.RenderLoopEnabled = false;
+            ApplyRenderLoop();
             return;
         }
 
-        RenderingServer.RenderLoopEnabled = true;
+        ApplyRenderLoop();
         Engine.MaxFps = maxFpsBeforeBackgrounding;
+    }
+
+    private bool isOverlayShowing;
+
+    // The in-game overlay is a RomBox window, so RomBox draws again while it shows, even with a game running.
+    public void SetOverlayShowing(bool showing)
+    {
+        isOverlayShowing = showing;
+        ApplyRenderLoop();
+    }
+
+    private void ApplyRenderLoop()
+    {
+        RenderingServer.RenderLoopEnabled = !isFrontendBackgrounded || isOverlayShowing;
     }
 
     private void BeginEmulatorLivenessGrace()
@@ -2781,7 +2813,8 @@ public partial class EmulatorManager : Node
         }
     }
 
-    public async void LaunchEmulatorWithGame(Game game)
+    // With a recomp id, the game's installed recomp starts instead of its emulator.
+    public async void LaunchEmulatorWithGame(Game game, string recompId = null)
     {
         if (game == null)
         {
@@ -2805,9 +2838,9 @@ public partial class EmulatorManager : Node
 
         try
         {
-            if (game.IsRecomp)
+            if (!string.IsNullOrEmpty(recompId))
             {
-                LaunchRecomp(game);
+                await LaunchRecomp(game, recompId);
             }
 
             else if (PcGames.IsPcGame(game))
@@ -2826,6 +2859,108 @@ public partial class EmulatorManager : Node
             SetEmulatorLaunching(false);
         }
     }
+
+    private async Task LaunchRomBoxRecomp(Game game, RecompInstallRecord record)
+    {
+        try
+        {
+            CatalogRecomp catalogEntry = RecompCatalog.Entries.FirstOrDefault(entry => string.Equals(entry.Id, record.Id, StringComparison.OrdinalIgnoreCase));
+            RecompLaunchPlan plan = RecompSetup.Plan(appInstance.configManager, record, catalogEntry, game, out string failure);
+            failure ??= plan == null ? null : await Task.Run(() => RecompSetup.WriteFiles(plan));
+
+            if (failure == null && plan.Prepare != null)
+            {
+                SetRecompSetupStatus(string.IsNullOrEmpty(plan.PrepareLabel)
+                    ? $"Setting up {record.ProjectName}. This only happens once."
+                    : $"Setting up {record.ProjectName}: {plan.PrepareLabel.TrimEnd('.')}. This only happens once.");
+
+                try
+                {
+                    failure = await RecompSetup.RunPrepareAsync(appInstance.configManager, plan);
+                }
+
+                finally
+                {
+                    SetRecompSetupStatus(null);
+                }
+
+                // The setup step can make the program that starts the game, so the start is
+                // worked out again now that it has run.
+                if (failure == null && plan.Start == null)
+                {
+                    plan = RecompSetup.Plan(appInstance.configManager, record, catalogEntry, game, out failure);
+                    failure ??= plan?.Start == null ? $"RomBox couldn't tell which program starts {record.ProjectName}." : null;
+                }
+            }
+
+            if (failure != null)
+            {
+                LastRecompStartFailure = failure;
+                GD.PrintErr($"[Recomps] cannot start {record.Id} for {game.Name}: {failure}");
+                return;
+            }
+
+            ProcessStartInfo startInfo = RecompSetup.ToStartInfo(appInstance.configManager, record, plan.Start, false);
+
+            if (startInfo == null)
+            {
+                LastRecompStartFailure = "Proton was not found.";
+                return;
+            }
+
+            GD.Print($"[Recomps] starting {record.Id} {record.ReleaseTag} for {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
+            Process recompProcess = Process.Start(startInfo);
+
+            if (recompProcess == null)
+            {
+                LastRecompStartFailure = $"{record.ProjectName} didn't start.";
+                GD.PrintErr($"[Recomps] {record.Id} did not start. Process.Start returned null.");
+                return;
+            }
+
+            if (plan.Start.Follow != null)
+            {
+                Process followed = await Task.Run(() => RecompSetup.FindFollowedProcess(recompProcess, plan.Start.Follow, plan.InstallFolder, TimeSpan.FromSeconds(90)));
+
+                if (followed != null)
+                {
+                    GD.Print($"[Recomps] following {plan.Start.Follow} (process {followed.Id}), which the launcher started.");
+                    recompProcess = followed;
+                }
+
+                else
+                {
+                    GD.PrintErr($"[Recomps] {plan.Start.Follow} didn't appear within 90 seconds; RomBox tracks the launcher instead.");
+                }
+            }
+
+            activeEmulatorProcess = recompProcess;
+            activeGame = null;
+            activeSessionIsRecomp = true;
+            activeRecompExitMessages = plan.ExitMessages;
+            activeSessionStart = DateTime.UtcNow;
+            BeginEmulatorLivenessGrace();
+            SetFrontendBackgrounded(true);
+        }
+
+        catch (Exception exception)
+        {
+            LastRecompStartFailure = $"{record.ProjectName} didn't start.";
+            GD.PrintErr($"[Recomps] an exception occurred while starting {record.Id}: {exception.Message}");
+        }
+    }
+
+    // What the recomp being set up is doing, for the screen, while its one-time setup step runs.
+    public string RecompSetupStatus { get; private set; }
+
+    private void SetRecompSetupStatus(string status)
+    {
+        RecompSetupStatus = status;
+        EmitSignal(SignalName.EmulatorLaunchStateChanged);
+    }
+
+    // What the running recomp's exit codes mean, from its setup.
+    private Dictionary<int, string> activeRecompExitMessages;
 
     // A PC game is its own program. On Linux it runs through Proton, and that process stays open
     // until the game closes.
@@ -2864,14 +2999,34 @@ public partial class EmulatorManager : Node
         }
     }
 
-    // A recomp is its own program. RecompLauncher starts it, and its --play process stays open
-    // until the game closes, which is what ends the session here.
-    private void LaunchRecomp(Game game)
+    // Why the last recomp RomBox tried to start didn't start, in words for the player.
+    public string LastRecompStartFailure { get; private set; }
+
+    public string TakeRecompStartFailure()
     {
+        string failure = LastRecompStartFailure;
+        LastRecompStartFailure = null;
+        return failure;
+    }
+
+    // A recomp is its own program. One RomBox installed starts directly, so the session lasts as
+    // long as the game's own process. One installed in RecompLauncher starts through its --play
+    // process, which stays open until the game closes.
+    private async Task LaunchRecomp(Game game, string recompId)
+    {
+        LastRecompStartFailure = null;
+        RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
+
+        if (record != null)
+        {
+            await LaunchRomBoxRecomp(game, record);
+            return;
+        }
+
         try
         {
             RecompLauncher.AddRomFolders(appInstance.configManager, new[] { appInstance.configManager.RomsPath, appInstance.configManager.LocalLibraryPath });
-            ProcessStartInfo startInfo = RecompLauncher.BuildPlayStartInfo(appInstance.configManager, game.RecompId);
+            ProcessStartInfo startInfo = RecompLauncher.BuildPlayStartInfo(appInstance.configManager, recompId);
 
             if (startInfo == null)
             {
@@ -2879,7 +3034,7 @@ public partial class EmulatorManager : Node
                 return;
             }
 
-            GD.Print($"Starting recomp {game.RecompId} through RecompLauncher: {startInfo.FileName}");
+            GD.Print($"Starting recomp {recompId} of {game.Name} through RecompLauncher: {startInfo.FileName}");
             Process recompProcess = Process.Start(startInfo);
 
             if (recompProcess == null)
@@ -3268,6 +3423,11 @@ public partial class EmulatorManager : Node
     // The running emulator, for capturing its window and sound. Null when none is running.
     public Process ActiveEmulatorProcess => IsEmulatorRunning ? activeEmulatorProcess : null;
 
+    // The game being played, for the in-game menu. Null when none is running.
+    public Game ActiveGame => IsEmulatorRunning ? activeGame : null;
+
+    public DateTime ActiveSessionStart => activeSessionStart;
+
     // True from launch until RomBox has noticed the game end and started its save upload.
     public bool HasActiveSession => activeEmulatorProcess != null;
 
@@ -3534,6 +3694,12 @@ public partial class EmulatorManager : Node
             {"neogeoaes", new List<string>{"retroarch"}},
             {"neogeomvs", new List<string>{"retroarch"}},
             {"arcade", new List<string>{"retroarch"}},
+            {"mame", new List<string>{"retroarch"}},
+            {"mame-advmame", new List<string>{"retroarch"}},
+            {"fbneo", new List<string>{"retroarch"}},
+            {"fba", new List<string>{"retroarch"}},
+            {"naomi", new List<string>{"flycast", "retroarch"}},
+            {"atomiswave", new List<string>{"flycast", "retroarch"}},
             {"neo-geo-pocket", new List<string>{"retroarch"}},
             {"neo-geo-pocket-color", new List<string>{"retroarch"}},
             {"atari2600", new List<string>{"retroarch"}},

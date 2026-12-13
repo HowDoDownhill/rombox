@@ -37,7 +37,7 @@ public static class DownloadProgressDisplay
         return $"Downloading... {FormatBytes(currentBytes)} / {FormatBytes(totalBytes)}";
     }
 
-    private static readonly string[] TemporaryDownloadSuffixes = { ".zip", ".archive" };
+    private static readonly string[] TemporaryDownloadSuffixes = { ".zip", ".archive", ".part" };
 
     public static string DescribeEntryName(string downloadName)
     {

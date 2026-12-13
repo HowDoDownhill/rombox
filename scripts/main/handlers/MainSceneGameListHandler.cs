@@ -89,29 +89,30 @@ public partial class MainSceneGameListHandler
     {
         string status = null;
 
-        if (appInstance.Library.Has(LibraryFeatures.Downloads) || game.IsRecomp || PcGames.IsPcGame(game))
+        if (appInstance.Library.Has(LibraryFeatures.Downloads) || PcGames.IsPcGame(game))
         {
             status = CheckIfGameIsDownloaded(game) ? "Installed" : "Not Installed";
         }
 
-        if (game.IsRecomp)
+        // The game itself may not be on this device, and the recomp still plays.
+        if (game.HasInstalledRecomp && status != "Installed")
         {
-            status = "Recomp  \u00b7  Installed";
+            status = "Recomp Installed";
         }
 
         // A disc index is only a few bytes, which says nothing about the game's size.
         string extension = System.IO.Path.GetExtension(game.LocalFilename ?? "").ToLowerInvariant();
         bool sizeIsMeaningful = game.FileSizeBytes > 0 && extension != ".cue" && extension != ".m3u" && extension != ".gdi";
-        string mappedEmulator = game.IsRecomp || PcGames.IsPcGame(game) ? null : appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
+        string mappedEmulator = PcGames.IsPcGame(game) ? null : appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
 
-        DetailsLayout.SetFacts(status, status == "Installed", new[]
+        DetailsLayout.SetFacts(status, status == "Installed" || status == "Recomp Installed", new[]
         {
             ("System", game.PlatformDisplayName ?? game.System?.Name),
             ("Released", game.ReleaseYear),
             ("Company", game.Company),
             ("Size", sizeIsMeaningful ? DownloadProgressDisplay.FormatBytes(game.FileSizeBytes) : null),
             ("Emulator", string.IsNullOrEmpty(mappedEmulator) ? null : appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator)),
-            ("Recomp", game.IsRecomp ? game.RecompProjectName : null),
+            ("Recomp", game.HasInstalledRecomp ? string.Join(", ", game.InstalledRecomps.Select(recomp => recomp.ProjectName)) : null),
             ("Recomp Available", game.HasAvailableRecomp ? string.Join(", ", game.AvailableRecomps.Take(3).Select(recomp => recomp.ProjectName)) : null)
         });
     }
@@ -476,7 +477,7 @@ public partial class MainSceneGameListHandler
 
             if (showOnlyInstalledGames && !IsFollowingALobby)
             {
-                currentlyShownGames = currentlyShownGames.Where(g => CheckIfGameIsDownloaded(g)).ToList();
+                currentlyShownGames = currentlyShownGames.Where(g => CheckIfGameIsDownloaded(g) || g.HasInstalledRecomp).ToList();
             }
 
             GD.Print($"[Filter] index={currentGameSystemIndex} id={system.Id} name=\"{system.Name}\" cached={cachedGames.Count} shown={currentlyShownGames.Count} hideNoArt={appInstance.configManager.HideGamesWithoutBoxArt} installedOnly={showOnlyInstalledGames}");
@@ -736,7 +737,7 @@ public partial class MainSceneGameListHandler
         cardsWithLoadedCover.Remove(card);
 
         item.Title = game.Name;
-        item.Badge = game.IsRecomp ? "Recomp" : game.HasAvailableRecomp ? "Recomp Available" : null;
+        item.Badge = game.HasInstalledRecomp ? "Recomp" : game.HasAvailableRecomp ? "Recomp Available" : null;
         item.Selected = currentlySelectedGame != null && currentlySelectedGame.Id == game.Id;
         item.SetCover(mainScene.placeholderTexture, true);
         item.SetInstalledIcon(null);
@@ -801,11 +802,6 @@ public partial class MainSceneGameListHandler
 
     public bool CheckIfGameIsDownloaded(Game game)
     {
-        if (game.IsRecomp)
-        {
-            return true;
-        }
-
         if (PcGames.IsPcGame(game))
         {
             return PcGames.IsInstalled(appInstance.configManager, game);
@@ -816,8 +812,7 @@ public partial class MainSceneGameListHandler
             return false;
         }
 
-        string fullPath = RomLocation.For(appInstance.configManager, game);
-        return fullPath != null && Godot.FileAccess.FileExists(fullPath);
+        return RomLocation.IsPresent(appInstance.configManager, game);
     }
 
     public async void OnGameSelected(long index)
@@ -1480,7 +1475,7 @@ public partial class MainSceneGameListHandler
         }
     }
 
-    private GameActionState ResolveRecompAction()
+    private GameActionState ResolveRecompAction(InstalledRecomp recomp)
     {
         if (appInstance.emulatorManager.IsEmulatorLaunching)
         {
@@ -1492,7 +1487,27 @@ public partial class MainSceneGameListHandler
             return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Running", Disabled = true };
         }
 
-        return new GameActionState { Kind = GameActionKind.LaunchGame, Label = "Play", Disabled = false };
+        return new GameActionState { Kind = GameActionKind.LaunchGame, Label = "Play", Disabled = false, RecompId = recomp.Id };
+    }
+
+    // The installed recomp Play starts for this game: the one picked last under Play With. Null when
+    // the emulator was picked, and when nothing was picked yet (then Play asks).
+    public InstalledRecomp ChosenRecomp(Game game, out bool hasChoice)
+    {
+        string choice = appInstance.configManager.GetPlayWithChoice(game.Id);
+
+        if (choice == ConfigManager.PlayWithEmulator)
+        {
+            hasChoice = true;
+            return null;
+        }
+
+        InstalledRecomp chosen = choice != null && choice.StartsWith(ConfigManager.PlayWithRecompPrefix)
+            ? game.InstalledRecomps?.FirstOrDefault(recomp => recomp.Id == choice.Substring(ConfigManager.PlayWithRecompPrefix.Length))
+            : null;
+
+        hasChoice = chosen != null;
+        return chosen;
     }
 
     // A PC game needs no emulator: it is installed from its archive, then started directly.
@@ -1531,16 +1546,29 @@ public partial class MainSceneGameListHandler
         return new GameActionState { Kind = GameActionKind.LaunchGame, Label = "Play", Disabled = false };
     }
 
-    public GameActionState ResolveGameAction(Game game)
+    // Playing together runs the game in its emulator, so the lobby asks with ignoreRecomps.
+    public GameActionState ResolveGameAction(Game game, bool ignoreRecomps = false)
     {
         if (game == null)
         {
             return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Play", Disabled = true };
         }
 
-        if (game.IsRecomp)
+        if (game.HasInstalledRecomp && !ignoreRecomps)
         {
-            return ResolveRecompAction();
+            InstalledRecomp chosenRecomp = ChosenRecomp(game, out bool hasChoice);
+
+            if (chosenRecomp != null)
+            {
+                return ResolveRecompAction(chosenRecomp);
+            }
+
+            if (!hasChoice)
+            {
+                return appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.IsEmulatorRunning
+                    ? ResolveRecompAction(game.InstalledRecomps[0])
+                    : new GameActionState { Kind = GameActionKind.ChoosePlayWith, Label = "Play", Disabled = false };
+            }
         }
 
         if (PcGames.IsPcGame(game))
@@ -1653,7 +1681,7 @@ public partial class MainSceneGameListHandler
 
         if (mainScene.deleteBtn != null)
         {
-            SetFooterButtonVisible(mainScene.deleteBtn, appInstance.Library.Has(LibraryFeatures.Downloads) || game.IsRecomp || PcGames.IsPcGame(game));
+            SetFooterButtonVisible(mainScene.deleteBtn, appInstance.Library.Has(LibraryFeatures.Downloads) || PcGames.IsPcGame(game));
             mainScene.deleteBtn.Disabled = isInLobby
                 || !isGameDownloadedLocally
                 || appInstance.emulatorManager.IsEmulatorLaunching
@@ -1768,10 +1796,29 @@ public partial class MainSceneGameListHandler
             return;
         }
 
-        List<RomFile> romFiles = game.Files;
-        foreach (RomFile file in romFiles)
+        if (RomLocation.IsFolderGame(game))
         {
-            System.IO.File.Delete(file.FullPath);
+            string folder = RomLocation.FolderFor(appInstance.configManager, game);
+
+            if (System.IO.Directory.Exists(folder))
+            {
+                System.IO.Directory.Delete(folder, true);
+            }
+
+            return;
+        }
+
+        // The downloaded files, where the download put them. RomM's own paths describe its server.
+        string systemFolder = System.IO.Path.Combine(appInstance.configManager.RomsPath, game.System?.Slug ?? game.PlatformSlug ?? "");
+
+        foreach (RomFile file in game.Files ?? new List<RomFile>())
+        {
+            string downloaded = System.IO.Path.Combine(systemFolder, file.FileName ?? "");
+
+            if (!string.IsNullOrEmpty(file.FileName) && System.IO.File.Exists(downloaded))
+            {
+                System.IO.File.Delete(downloaded);
+            }
         }
     }
 
@@ -1801,7 +1848,10 @@ public enum GameActionKind
     InstallEmulator,
     DownloadGame,
     InstallPcGame,
-    LaunchGame
+    LaunchGame,
+
+    // The game has an installed recomp and Play has not been told yet what to start.
+    ChoosePlayWith
 }
 
 public class GameActionState
@@ -1813,4 +1863,7 @@ public class GameActionState
     public bool Disabled { get; set; }
 
     public string EmulatorName { get; set; }
+
+    // Set when Play starts an installed recomp of the game.
+    public string RecompId { get; set; }
 }

@@ -461,30 +461,6 @@ public class MainSceneSettingsHandler
         uiSoundsEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(uiSoundsFieldBox);
         vbox.AddChild(uiSoundsEntry);
 
-        HBoxContainer preReleaseFieldBox = new HBoxContainer();
-        Label preReleaseLabel = new Label();
-        preReleaseLabel.Text = "Get Test Builds Early";
-        preReleaseLabel.TooltipText = "Updates include test builds with new features before they are finished. They may have problems.";
-        preReleaseLabel.MouseFilter = Control.MouseFilterEnum.Stop;
-        preReleaseLabel.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
-        preReleaseFieldBox.AddChild(preReleaseLabel);
-
-        CheckButton preReleaseCheckbox = new CheckButton();
-        preReleaseCheckbox.ButtonPressed = appInstance.configManager.PreReleaseBuilds;
-        preReleaseCheckbox.Toggled += (bool toggledOn) =>
-        {
-            appInstance.configManager.SavePreReleaseBuilds(toggledOn);
-
-            // Either way RomBox looks again straight away: on, for a test build to install;
-            // off, to offer the latest finished release in place of a test build.
-            _ = mainScene.GetNodeOrNull<AppUpdater>("/root/AppUpdater")?.CheckForUpdatesAsync();
-        };
-
-        preReleaseFieldBox.AddChild(preReleaseCheckbox);
-        var preReleaseEntry = settingsListEntryScene.Instantiate<SettingsListEntry>();
-        preReleaseEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(preReleaseFieldBox);
-        vbox.AddChild(preReleaseEntry);
-
         HBoxContainer discreteGpuFieldBox = new HBoxContainer();
         Label discreteGpuLabel = new Label();
         discreteGpuLabel.Text = "Prefer Discrete GPU";
@@ -1282,7 +1258,10 @@ public class MainSceneSettingsHandler
     {
         Label warningLabel = new Label();
         warningLabel.Text = $"{string.Join(" and ", emulatorsHoldingSaves)} already has saves for this system. "
-            + $"{selectedEmulatorDisplayName} keeps its own saves, so those will not carry over.";
+            + $"{selectedEmulatorDisplayName} keeps its own saves, so those will not carry over."
+            + (appInstance.rommApi != null && appInstance.Library.Has(LibraryFeatures.SaveSync)
+                ? $" Where RomM can convert this system's saves, a game's save on RomM is converted for {selectedEmulatorDisplayName} the first time you play it."
+                : "");
         warningLabel.AutowrapMode = TextServer.AutowrapMode.WordSmart;
         warningLabel.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
         warningLabel.ThemeTypeVariation = "WarningLabel";

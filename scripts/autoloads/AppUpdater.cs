@@ -11,7 +11,7 @@ using System.Linq;
 
 public partial class AppUpdater : Node
 {
-    public const string CurrentVersion = "v1.4.96";
+    public const string CurrentVersion = "v1.5.0";
     private const string RepoOwner = "HowDoDownhill";
     private const string RepoName = "rombox";
     private const int TransferBufferSizeBytes = 1024 * 1024;
@@ -26,7 +26,7 @@ public partial class AppUpdater : Node
     private float lastEmittedDownloadProgress = -1.0f;
 
     [Signal]
-    public delegate void UpdateAvailableEventHandler(string version, string releaseNotes, bool goesBackToFullRelease);
+    public delegate void UpdateAvailableEventHandler(string version, string releaseNotes);
 
     [Signal]
     public delegate void UpdateDownloadProgressEventHandler(float progress);
@@ -49,30 +49,22 @@ public partial class AppUpdater : Node
 
     public async Task CheckForUpdatesAsync()
     {
+        // A copy run from the Godot editor is the project folder itself. Applying an update there
+        // would unpack a release over the source, so it never looks for one.
+        if (OS.HasFeature("editor"))
+        {
+            GD.Print("[Update] running from the Godot editor; not checking for updates.");
+            return;
+        }
+
         try
         {
-            GithubReleaseInfo releaseInfo = appInstance.configManager.PreReleaseBuilds
-                ? await FindNewestReleaseIncludingPreReleasesAsync()
-                : await FindLatestFullReleaseAsync();
+            GithubReleaseInfo releaseInfo = await FindLatestFullReleaseAsync();
+            GD.Print($"[Update] installed {CurrentVersion}; newest release is {releaseInfo?.TagName ?? "unknown"}.");
 
-            GD.Print($"[Update] installed {CurrentVersion}; newest {(appInstance.configManager.PreReleaseBuilds ? "release or test build" : "full release")} is {releaseInfo?.TagName ?? "unknown"}.");
-            
-            if (releaseInfo != null && !string.IsNullOrEmpty(releaseInfo.TagName))
+            if (releaseInfo != null && !string.IsNullOrEmpty(releaseInfo.TagName) && IsNewerVersion(releaseInfo.TagName, CurrentVersion))
             {
-                if (IsNewerVersion(releaseInfo.TagName, CurrentVersion))
-                {
-                    CallDeferred(MethodName.EmitSignal, SignalName.UpdateAvailable, releaseInfo.TagName, releaseInfo.Body ?? "", false);
-                }
-                // A player who turned test builds off while on one is offered the latest full
-                // release, which is an older version than the one installed.
-                else if (!appInstance.configManager.PreReleaseBuilds
-                    && appInstance.configManager.DeclinedGoBackFrom != CurrentVersion
-                    && IsNewerVersion(CurrentVersion, releaseInfo.TagName)
-                    && await IsInstalledBuildATestBuildAsync())
-                {
-                    GD.Print($"[Update] test builds are off and {CurrentVersion} is a test build; offering {releaseInfo.TagName}.");
-                    CallDeferred(MethodName.EmitSignal, SignalName.UpdateAvailable, releaseInfo.TagName, releaseInfo.Body ?? "", true);
-                }
+                CallDeferred(MethodName.EmitSignal, SignalName.UpdateAvailable, releaseInfo.TagName, releaseInfo.Body ?? "");
             }
         }
 
@@ -80,22 +72,6 @@ public partial class AppUpdater : Node
         {
             GD.PrintErr($"Exception checking for updates: {ex.Message}");
         }
-    }
-
-    // True when the installed version was published on GitHub as a pre-release. A build made
-    // from source with a version nobody has published is left alone.
-    private async Task<bool> IsInstalledBuildATestBuildAsync()
-    {
-        string url = $"https://api.github.com/repos/{RepoOwner}/{RepoName}/releases/tags/{CurrentVersion.TrimStart('v', 'V')}";
-        var response = await httpClient.GetAsync(url);
-
-        if (!response.IsSuccessStatusCode)
-        {
-            return false;
-        }
-
-        string json = await response.Content.ReadAsStringAsync();
-        return JsonSerializer.Deserialize(json, RommJsonContext.Default.GithubReleaseInfo)?.IsPrerelease == true;
     }
 
     // GitHub's "latest" is the newest full release; pre-releases are never it.
@@ -112,40 +88,6 @@ public partial class AppUpdater : Node
 
         string json = await response.Content.ReadAsStringAsync();
         return JsonSerializer.Deserialize(json, RommJsonContext.Default.GithubReleaseInfo);
-    }
-
-    // For players who chose pre-release builds: the highest version among the recent releases,
-    // full or pre-release. A full release with a higher number still wins, so a tester moves on
-    // to it when it ships.
-    private async Task<GithubReleaseInfo> FindNewestReleaseIncludingPreReleasesAsync()
-    {
-        string url = $"https://api.github.com/repos/{RepoOwner}/{RepoName}/releases?per_page=20";
-        var response = await httpClient.GetAsync(url);
-
-        if (!response.IsSuccessStatusCode)
-        {
-            GD.PrintErr($"Failed to check for updates: {response.StatusCode}");
-            return null;
-        }
-
-        string json = await response.Content.ReadAsStringAsync();
-        var releases = JsonSerializer.Deserialize(json, RommJsonContext.Default.ListGithubReleaseInfo);
-        GithubReleaseInfo newest = null;
-
-        foreach (GithubReleaseInfo release in releases ?? new System.Collections.Generic.List<GithubReleaseInfo>())
-        {
-            if (release.IsDraft || string.IsNullOrEmpty(release.TagName) || !Version.TryParse(release.TagName.TrimStart('v', 'V'), out Version version))
-            {
-                continue;
-            }
-
-            if (newest == null || version > Version.Parse(newest.TagName.TrimStart('v', 'V')))
-            {
-                newest = release;
-            }
-        }
-
-        return newest;
     }
 
     private bool IsNewerVersion(string remoteVersion, string localVersion)

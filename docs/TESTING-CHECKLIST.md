@@ -181,6 +181,12 @@ This is the section with the worst platform divergence. Do not skip it on either
 - [ ] Linux with Proton from Steam: the Xbox 360 page offers Xenia Canary (Windows Version). It
       installs into `emulators/xenia_proton`, starts a game, closes with the close hotkey, and uses
       the same saves as the Linux build. Without Proton the choice is hidden.
+- [ ] RomM 5.5: a GBA game whose only RomM save is RetroArch's, played in standalone mGBA on a
+      device with no local save, starts with that save (`converted for mgba_standalone` in the
+      log). With a local save already there, nothing is replaced.
+- [ ] RomM 5.5 with an API key lacking "Modify user-rom properties": the sync completes and the
+      log says RomM refused the play time.
+- [ ] RomM 5.5 with a `mame` or `fbneo` folder: the platform gets RetroArch, and `naomi` gets Flycast.
 - [ ] Reinstalling the emulator does not destroy saves or save states.
 - [ ] Save states land inside the install directory, not in a per-user location outside it.
 

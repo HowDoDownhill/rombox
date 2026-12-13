@@ -66,6 +66,19 @@ public class SyncNegotiatePayload
 
     [JsonPropertyName("saves")]
     public List<ClientSaveState> Saves { get; set; }
+
+    // The games this negotiation covers. RomM offers downloads only for these.
+    [JsonPropertyName("rom_ids")]
+    public List<int> RomIds { get; set; }
+
+    // The emulators whose saves this device can load. Saves from others are left alone.
+    [JsonPropertyName("emulators")]
+    public List<string> Emulators { get; set; }
+
+    // Offer every server save the device did not list, even one it synced before. RomBox never
+    // deletes saves itself, so a missing save was lost.
+    [JsonPropertyName("restore_unlisted")]
+    public bool RestoreUnlisted { get; set; }
 }
 
 public class SyncOperationSchema
@@ -73,17 +86,30 @@ public class SyncOperationSchema
     [JsonPropertyName("rom_id")]
     public int RomId { get; set; }
 
+    // upload, download, conflict, no_op or delete
     [JsonPropertyName("action")]
     public string Action { get; set; }
 
     [JsonPropertyName("file_name")]
     public string FileName { get; set; }
 
-    [JsonPropertyName("server_save_id")]
-    public int? ServerSaveId { get; set; }
+    [JsonPropertyName("save_id")]
+    public int? SaveId { get; set; }
+
+    [JsonPropertyName("slot")]
+    public string Slot { get; set; }
+
+    [JsonPropertyName("emulator")]
+    public string Emulator { get; set; }
 
     [JsonPropertyName("reason")]
     public string Reason { get; set; }
+
+    [JsonPropertyName("server_updated_at")]
+    public DateTime? ServerUpdatedAt { get; set; }
+
+    [JsonPropertyName("server_content_hash")]
+    public string ServerContentHash { get; set; }
 }
 
 public class SyncNegotiateResponse

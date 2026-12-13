@@ -87,3 +87,6 @@ scratch_*.json
 assets/local/
 
 recomplauncher/
+/recomps/
+__pycache__/
+/screenshots/

@@ -15,6 +15,8 @@ Frontend.
 | Grid view | List view |
 |---|---|
 | ![Grid view](docs/images/grid-view.jpg) | ![List view](docs/images/list-view.jpg) |
+| **The menu** | **System settings** |
+| ![The menu, sliding in from the right](docs/images/menu.jpg) | ![PlayStation 2 settings](docs/images/system-settings.jpg) |
 
 ## Contents
 
@@ -45,7 +47,7 @@ Frontend.
 - **Controllers that work in every emulator** when RomBox runs from Steam with Steam Input.
 - **Emulator settings in one place.** Resolution, renderer, widescreen and more for each system,
   set with a controller.
-- **Recomps** through RecompLauncher (test builds).
+- **Recomps**: console games rebuilt as PC programs, installed and set up for you.
 - **Portable.** Everything RomBox downloads stays in its own folder.
 
 ## Install
@@ -57,12 +59,8 @@ You need a 64-bit PC running Windows 10/11 or Linux.
 2. Extract it to any folder you can write to.
 3. Run `rombox.exe` on Windows or `rombox.sh` on Linux.
 
-Nothing else needs installing. Updates are offered in the app when a new release is out.
-
-**Test builds** carry new features before they are finished and may have problems. Turn on
-**Settings > General Settings > Get Test Builds Early** to be offered them. This page marks
-features that are only in test builds so far. Turn the switch off and RomBox offers to go back to
-the latest full release.
+Nothing else needs installing. When a new release is out, RomBox offers to install it, and your
+games, saves and settings stay.
 
 ## First launch
 
@@ -113,12 +111,29 @@ each button does right now.
 | Quick Actions ring | LT and RT together | F5 |
 | Switch between systems and collections | View | Tab |
 | Search | | Type while the game list is selected |
+| RomBox menu during a game (Windows) | Hold in both sticks (L3 and R3) for a second | |
 | Close a running emulator | Hold View for 2 seconds | |
 
 The mouse works too: click a game to select it and double-click to play it.
 
 The **Quick Actions ring** holds Random Game, Downloads, Settings and Installed Only. Point the
 stick or D-pad at one and press **A**.
+
+## The menu during a game
+
+*Windows.* Hold in both sticks for a second while a game runs, and RomBox's menu opens over the
+game. A note in the corner says so for a few seconds each time a game starts. The menu has:
+
+- **Back to the Game**. **B** or **Start** also go back.
+- **Upload Saves Now** sends the save the game last wrote to RomM, so another device can pick it
+  up without you quitting.
+- **Take a Screenshot** saves a picture of the game in RomBox's `screenshots` folder.
+- **Copy Join Code** and **Copy Browser Link** while you host a session, with who's playing.
+- **Quit Game** closes the game and uploads its saves. "Quitting..." shows until it has closed.
+
+The menu takes the focus while it's open, and the game gets it back when you return. Dolphin and
+RetroArch have **Pause When You Switch Away** in their settings pages, to pause the game while the
+menu is open. Dolphin starts in borderless fullscreen so the menu can show over it.
 
 ## Playing games
 
@@ -134,8 +149,7 @@ The **Start** menu slides in from the right with everything else, under four hea
 - **Library**: favorites, a random game, refreshing your library, **Open ROMs Folder**, and
   recomps.
 - **Play Together**: host or join a session, and assign controllers to players.
-- **RomBox**: **Settings**, a shortcut to the current system's settings page (test builds), and
-  **Quit**.
+- **RomBox**: **Settings**, a shortcut to the current system's settings page, and **Quit**.
 
 Deleting a game or uninstalling an emulator asks first, and you hold the button to confirm. Your
 saves stay.
@@ -152,24 +166,25 @@ RomBox installs the emulator a system needs the first time you play one of its g
 | GameCube, Wii | Dolphin | |
 | 3DS | Azahar | |
 | PlayStation 2 | PCSX2 | |
-| PlayStation 3 (test builds) | RPCS3 | |
-| Xbox (test builds) | xbased | xemu |
-| Xbox 360 (test builds) | Xenia Canary | Xenia Canary through Proton (Linux) |
-| PC games (test builds) | none needed | |
+| PlayStation 3 | RPCS3 | |
+| Xbox | xbased | xemu |
+| Xbox 360 | Xenia Canary | Xenia Canary through Proton (Linux) |
+| PC games | none needed | |
 | PSP | PPSSPP | RetroArch |
 | Dreamcast | Flycast | RetroArch |
 
-Each system's settings page lets you switch emulators and, for RetroArch, cores. In test builds
-the page also starts with a note on how much computer the system needs.
+Each system's settings page lets you switch emulators and, for RetroArch, cores. The page also
+starts with a note on how much computer the system needs.
 
 PlayStation 3 needs Sony's system software file and, for encrypted disc images, disc keys. RomBox
 installs both for you once they are in your library.
 [Advanced configuration](docs/ADVANCED.md#playstation-3-rpcs3) explains where to put them and
 which kinds of PS3 game copy work.
 
-Xbox games start in xbased, which needs no BIOS files. xemu is the alternative and needs two files
-from a console. Xbox 360 games start signed in to a profile RomBox makes for you, and their saves
-sync with RomM.
+Xbox games start in xbased, which needs no BIOS files, and their saves sync with RomM. xemu is the
+alternative and needs two files from a console; it keeps every save in one disk image, so those
+saves stay on this computer. Xbox 360 games start signed in to a profile RomBox makes for you, and
+their saves sync with RomM.
 [Advanced configuration](docs/ADVANCED.md#xbox) covers all three.
 
 **PC games** need no emulator. Keep each game as one `.zip` or `.7z` of its folder under the
@@ -182,6 +197,12 @@ Deck it runs through the Proton that Steam installed. See
 **Saves** sync with RomM automatically. Before a game starts, any newer save on the server is
 downloaded. When the emulator closes, changed saves are uploaded. All saves live in the `saves`
 folder, so reinstalling an emulator leaves them alone and one folder is your whole backup.
+With RomM 5.5 or later, RomM keeps the last 10 versions of each save, and its Save data tab can go
+back to an earlier one. If a save changed on two devices, the newer one is kept and the other
+stays in RomM's history.
+With RomM 5.5 or later, a game whose only save on RomM came from a different emulator gets that
+save converted for yours the first time you play it, on the systems RomM can convert (Game Boy,
+GBA, DS, Mega Drive, Master System, 32X and others).
 
 **BIOS files** are downloaded from RomM's firmware section. With a local library, put them in the
 `bios` folder under the system's name. If a system has more than one, choose it from
@@ -218,15 +239,25 @@ Good to know:
 
 ## Recomps
 
-*Test builds.* A recomp is a console game rebuilt as its own PC program. RomBox works with
-[RecompLauncher](https://github.com/elripalda/RecompLauncher), which finds, installs and updates
-them.
+A recomp is a console game rebuilt as its own PC program, such as Zelda 64: Recompiled or
+Star Fox 64 Recompiled. RomBox finds, installs, sets up and updates them.
 
-- **Start > Install RecompLauncher** downloads it into RomBox's folder.
-- An installed recomp appears under its console with a **Recomp** badge, and **A** starts it with
-  no emulator.
+![Star Fox 64 with its recomp installed](docs/images/recomp.jpg)
+
 - A game in your library that has a recomp carries a **Recomp Available** badge. Choose
-  **Start > Get the Recomp of This Game** to see the list and open one in RecompLauncher.
+  **Start > Get a Recomp** to see the choices and install one. Only recomps that passed a virus
+  check are offered, and each download is checked before it's installed.
+- Each choice has a rating. **Gold** goes straight into the game when you press Play, **Silver**
+  goes through the recomp's own menu with a controller, and **Bronze** needs a mouse or keyboard.
+- An installed recomp shows on its game's card with a **Recomp** badge. The first time you press
+  **A**, RomBox asks whether to use the emulator or the recomp, and remembers.
+  **Start > Play With** changes it.
+- RomBox gives the recomp your copy of the game, fills in its settings and starts it fullscreen.
+  N64 recomps get a link to your ROM file, which takes no extra space.
+- **Start > Get a Recomp** offers updates, and **Start > Remove a Recomp** removes one. Both keep
+  the recomp's saves and settings.
+
+Recomp saves stay on this computer for now. A recomp needs a copy of its game in your library.
 
 [Advanced configuration](docs/ADVANCED.md#recomps) has the details.
 
@@ -245,7 +276,7 @@ Any controller your PC recognises works in the app. For games:
   each player's controller when a game starts.
 - **Wii** games use real Wii Remotes over Bluetooth. Press 1+2 on the remote while the game runs.
 
-In test builds, system settings pages add more controller options:
+System settings pages have more controller options:
 
 - **Show Controller Mappings** on GameCube, Wii, PlayStation and PlayStation 2 changes which
   controller button does each console button. It needs Steam Input.
@@ -275,7 +306,7 @@ Steam only reads new library entries when it starts, so RomBox closes Steam if i
 its shortcut with library artwork and Steam Input turned on, and starts itself again through
 Steam. If you move the RomBox folder, the offer comes back to fix the shortcut.
 
-In test builds, **Fix Steam Entry and Restart Steam** on the same settings row writes the Steam
+**Fix Steam Entry and Restart Steam** on the same settings row writes the Steam
 library entry again with its artwork and reopens Steam. Use it when the entry lost its artwork or
 its Steam Input setting.
 
@@ -288,8 +319,7 @@ Open **Start > Settings**.
   this is also where you turn off **Download Box Art** and **Download Game Info**.
 - **General Settings**: your library and **Run Setup Again**, which switches between RomM and local
   folders; style, app theme, background style, interface size (useful on a TV or a
-  handheld), interface sounds, **Get Test Builds Early**, and on Windows a preference for the
-  dedicated GPU. **Glass** has animated backgrounds and frosted panels. **Simple** uses flat
+  handheld), interface sounds, and on Windows a preference for the dedicated GPU. **Glass** has animated backgrounds and frosted panels. **Simple** uses flat
   colours and redraws the screen only when something changes, which is easier on laptops and
   handhelds.
 - **Input Settings**: the combination that closes an emulator and how long to hold it, the Steam
@@ -298,8 +328,8 @@ Open **Start > Settings**.
   details when you join.
 - **Each system**: which emulator it uses and that emulator's options under headings such as
   Display, System and Controllers. Depending on the emulator these cover resolution, aspect ratio,
-  VSync, and for RetroArch the core. Test builds add renderer, texture filtering, widescreen
-  patches, an FPS counter and more.
+  VSync, renderer, texture filtering, widescreen patches, an FPS counter, and for RetroArch the
+  core.
 
 ## Files
 
@@ -311,7 +341,8 @@ Everything lives in the app folder.
 | `saves` | All saves, one folder per emulator |
 | `bios` | BIOS and firmware |
 | `emulators` | Installed emulators |
-| `recomplauncher` | RecompLauncher, when RomBox installed it |
+| `recomps` | Recomps RomBox installed, with their settings and saves |
+| `screenshots` | Screenshots taken from the menu during a game, by system |
 | `config.cfg` | Your settings and login. It holds your password in plain text, so keep it private. |
 
 To move games, saves, BIOS or emulators to another drive, see

@@ -264,7 +264,7 @@ public partial class RomMAPI : Node
         try
         {
             int queryOffset = (pageNumber - 1) * pageSize;
-            string gamesRequestUrl = $"{apiHostUrl}/api/roms?platform_ids={gameSystem.Id}&limit={pageSize}&offset={queryOffset}&include=path_cover_3d,path_cover_large&with_files=true";
+            string gamesRequestUrl = $"{apiHostUrl}/api/roms?platform_ids={gameSystem.Id}&limit={pageSize}&offset={queryOffset}&include=path_cover_3d,path_cover_large&with_files=true&with_provider_metadata=false";
             HttpResponseMessage gamesResponse = await httpClient.GetAsync(gamesRequestUrl);
             string gamesResponseBody = await gamesResponse.Content.ReadAsStringAsync();
 
@@ -309,6 +309,11 @@ public partial class RomMAPI : Node
                                     if (fileElement.TryGetProperty("full_path", out var fpElem) && fpElem.ValueKind == JsonValueKind.String)
                                     {
                                         romFile.FullPath = fpElem.GetString();
+                                    }
+
+                                    if (fileElement.TryGetProperty("file_path", out var filePathElem) && filePathElem.ValueKind == JsonValueKind.String)
+                                    {
+                                        romFile.FilePath = filePathElem.GetString();
                                     }
 
                                     filesList.Add(romFile);
@@ -362,6 +367,17 @@ public partial class RomMAPI : Node
         }
 
         return $"{apiHostUrl}/api/roms/download?rom_ids={game.Id}";
+    }
+
+    // A game made of one file is sent as that file, with no zip around it.
+    public string GetRomFileContentUrl(Game game, string fileName)
+    {
+        if (game == null || string.IsNullOrEmpty(fileName))
+        {
+            return null;
+        }
+
+        return $"{apiHostUrl}/api/roms/{game.Id}/content/{System.Uri.EscapeDataString(fileName)}";
     }
 
     public string[] GetAuthHeaders()
@@ -566,6 +582,21 @@ public partial class RomMAPI : Node
                 return true;
             }
 
+            // RomM 5.5 takes play sessions only from a key with "Modify user-rom properties"
+            // (roms.user.write). The sync still completes without them.
+            if (response.StatusCode == System.Net.HttpStatusCode.Forbidden && payload.PlaySessions != null && payload.PlaySessions.Count > 0)
+            {
+                GD.PrintErr("[Sync] RomM refused the play time. Give the API key the \"Modify user-rom properties\" permission to record it. Completing the sync without it.");
+                var withoutPlayTime = new SyncCompletePayload
+                {
+                    OperationsCompleted = payload.OperationsCompleted,
+                    OperationsFailed = payload.OperationsFailed,
+                    PlaySessions = new List<SyncPlaySessionEntry>()
+                };
+
+                return await CompleteSyncAsync(withoutPlayTime, sessionId);
+            }
+
             string errorBody = await response.Content.ReadAsStringAsync();
             GD.PrintErr($"CompleteSyncAsync failed: {response.StatusCode} for session {sessionId} - sent {json} - got {errorBody}");
         }
@@ -578,40 +609,204 @@ public partial class RomMAPI : Node
         return false;
     }
 
-    public async Task<bool> UploadSaveAsync(int romId, string filePath, string emulatorSlug = null)
+    public enum SaveUploadStatus
+    {
+        Uploaded,
+        // Another device uploaded to this slot since this device last synced it.
+        NewerOnServer,
+        Failed
+    }
+
+    public class SaveUploadResult
+    {
+        public SaveUploadStatus Status;
+        public int SaveId;
+        public string ContentHash;
+    }
+
+    // Files a save as the next version in a slot (RomM 5.5). RomM keeps the slot's earlier
+    // versions. Without overwrite, RomM refuses the upload when another device uploaded to the
+    // slot since this device last synced it.
+    public async Task<SaveUploadResult> UploadSaveToSlotAsync(int romId, string filePath, string uploadName, string slot, string emulatorSlug, string deviceId, string contentHash, int? sessionId, bool overwrite)
     {
         try
         {
             using var formData = new MultipartFormDataContent();
-            
+
             using var fileStream = new System.IO.FileStream(filePath, System.IO.FileMode.Open, System.IO.FileAccess.Read, System.IO.FileShare.ReadWrite);
             var fileContent = new StreamContent(fileStream);
             fileContent.Headers.ContentType = MediaTypeHeaderValue.Parse("application/octet-stream");
-            formData.Add(fileContent, "saveFile", System.IO.Path.GetFileName(filePath));
+            formData.Add(fileContent, "saveFile", uploadName);
 
-            string emulatorQuery = string.IsNullOrEmpty(emulatorSlug) ? "" : $"&emulator={Uri.EscapeDataString(emulatorSlug)}";
-            var response = await httpClient.PostAsync($"{apiHostUrl}/api/saves?rom_id={romId}{emulatorQuery}", formData);
+            var query = new List<string>
+            {
+                $"rom_id={romId}",
+                $"slot={Uri.EscapeDataString(slot)}",
+                "autocleanup=true",
+                $"autocleanup_limit={SaveVersionsKept}"
+            };
+
+            if (!string.IsNullOrEmpty(emulatorSlug)) query.Add($"emulator={Uri.EscapeDataString(emulatorSlug)}");
+            if (!string.IsNullOrEmpty(deviceId)) query.Add($"device_id={Uri.EscapeDataString(deviceId)}");
+            if (!string.IsNullOrEmpty(contentHash)) query.Add($"content_hash={Uri.EscapeDataString(contentHash)}");
+            if (sessionId.HasValue) query.Add($"session_id={sessionId.Value}");
+            if (overwrite) query.Add("overwrite=true");
+
+            var response = await httpClient.PostAsync($"{apiHostUrl}/api/saves?{string.Join("&", query)}", formData);
+            string body = await response.Content.ReadAsStringAsync();
+
+            if (response.IsSuccessStatusCode)
+            {
+                var result = new SaveUploadResult { Status = SaveUploadStatus.Uploaded };
+
+                try
+                {
+                    using JsonDocument saved = JsonDocument.Parse(body);
+
+                    if (saved.RootElement.TryGetProperty("id", out JsonElement id) && id.ValueKind == JsonValueKind.Number) result.SaveId = id.GetInt32();
+                    if (saved.RootElement.TryGetProperty("content_hash", out JsonElement hash) && hash.ValueKind == JsonValueKind.String) result.ContentHash = hash.GetString();
+                }
+
+                catch (JsonException)
+                {
+                }
+
+                return result;
+            }
+
+            if (response.StatusCode == System.Net.HttpStatusCode.Conflict && !overwrite)
+            {
+                GD.Print($"[Saves] RomM has a newer {slot} from another device: {body}");
+                return new SaveUploadResult { Status = SaveUploadStatus.NewerOnServer };
+            }
+
+            GD.PrintErr($"[Saves] upload of {uploadName} failed: {(int)response.StatusCode} - {body}");
+        }
+
+        catch (Exception ex)
+        {
+            GD.PrintErr($"[Saves] upload of {uploadName} failed: {ex.Message}");
+        }
+
+        return new SaveUploadResult { Status = SaveUploadStatus.Failed };
+    }
+
+    // Versions RomM keeps in each slot. RomM's sync channels keep the same number of snapshots.
+    private const int SaveVersionsKept = 10;
+
+    // With the device, RomM records that this device now holds the save, so a later upload from
+    // this device is not mistaken for an outdated copy.
+    public string GetSaveDownloadUrl(int saveId, string deviceId = null, int? sessionId = null)
+    {
+        var query = new List<string>();
+
+        if (!string.IsNullOrEmpty(deviceId)) query.Add($"device_id={Uri.EscapeDataString(deviceId)}");
+        if (sessionId.HasValue) query.Add($"session_id={sessionId.Value}");
+
+        return $"{apiHostUrl}/api/saves/{saveId}/content" + (query.Count > 0 ? "?" + string.Join("&", query) : "");
+    }
+
+    // Removes saves from RomM. RomM refuses saves a sync channel holds.
+    public async Task<bool> DeleteSavesAsync(IEnumerable<int> saveIds)
+    {
+        try
+        {
+            string json = "{\"saves\":[" + string.Join(",", saveIds) + "]}";
+            using var content = new StringContent(json, Encoding.UTF8, "application/json");
+            HttpResponseMessage response = await httpClient.PostAsync($"{apiHostUrl}/api/saves/delete", content);
 
             if (response.IsSuccessStatusCode)
             {
                 return true;
             }
 
-            string errorBody = await response.Content.ReadAsStringAsync();
-            GD.PrintErr($"UploadSaveAsync failed: {response.StatusCode} - {errorBody}");
+            GD.PrintErr($"[Saves] RomM did not remove saves {string.Join(", ", saveIds)}: {(int)response.StatusCode} - {await response.Content.ReadAsStringAsync()}");
         }
 
         catch (Exception ex)
         {
-            GD.PrintErr($"UploadSaveAsync error: {ex.Message}");
+            GD.PrintErr($"[Saves] could not remove saves {string.Join(", ", saveIds)}: {ex.Message}");
         }
 
         return false;
     }
 
-    public string GetSaveDownloadUrl(int saveId, string fileName)
+    // The save layouts RomM 5.5 can convert a platform's saves to, by the id its content route
+    // takes as `core`. Layouts that need core options, a profile or an existing file are left
+    // out. Null when the server can't convert this platform's saves, or predates conversion.
+    public async Task<HashSet<string>> GetSimpleSaveLayoutsAsync(string platformSlug)
     {
-        return $"{apiHostUrl}/api/saves/{saveId}/content";
+        try
+        {
+            using HttpResponseMessage response = await httpClient.GetAsync($"{apiHostUrl}/api/saves/layouts?platform={Uri.EscapeDataString(platformSlug)}");
+
+            if (!response.IsSuccessStatusCode)
+            {
+                return null;
+            }
+
+            using JsonDocument layouts = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
+            var simpleLayouts = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+            foreach (JsonElement layout in layouts.RootElement.EnumerateArray())
+            {
+                bool needsMore = (layout.TryGetProperty("options", out JsonElement options) && options.ValueKind == JsonValueKind.Array && options.GetArrayLength() > 0)
+                    || (layout.TryGetProperty("profiles", out JsonElement profiles) && profiles.ValueKind == JsonValueKind.True)
+                    || (layout.TryGetProperty("needs_existing", out JsonElement needsExisting) && needsExisting.ValueKind == JsonValueKind.True);
+
+                if (!needsMore && layout.TryGetProperty("id", out JsonElement id) && id.ValueKind == JsonValueKind.String)
+                {
+                    simpleLayouts.Add(id.GetString());
+                }
+            }
+
+            return simpleLayouts;
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Saves] could not read the save layouts for {platformSlug}: {exception.Message}");
+            return null;
+        }
+    }
+
+    public class ConvertedSave
+    {
+        public byte[] Content;
+        public string RelativePath;
+        public bool IsZip;
+    }
+
+    // A save converted by the server for one layout: one file named by X-Save-Path, or a zip of
+    // several. Null when the server can't convert it.
+    public async Task<ConvertedSave> DownloadConvertedSaveAsync(int saveId, string layoutId)
+    {
+        try
+        {
+            using HttpResponseMessage response = await httpClient.GetAsync($"{apiHostUrl}/api/saves/{saveId}/content?core={Uri.EscapeDataString(layoutId)}");
+
+            if (!response.IsSuccessStatusCode)
+            {
+                GD.Print($"[Saves] RomM could not convert save {saveId} for {layoutId}: {(int)response.StatusCode} {await response.Content.ReadAsStringAsync()}");
+                return null;
+            }
+
+            string savePath = response.Headers.TryGetValues("X-Save-Path", out var savePathValues) ? Uri.UnescapeDataString(savePathValues.FirstOrDefault() ?? "") : null;
+            string contentType = response.Content.Headers.ContentType?.MediaType ?? "";
+
+            return new ConvertedSave
+            {
+                Content = await response.Content.ReadAsByteArrayAsync(),
+                RelativePath = savePath,
+                IsZip = string.IsNullOrEmpty(savePath) && contentType.Contains("zip")
+            };
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Saves] could not download save {saveId} converted for {layoutId}: {exception.Message}");
+            return null;
+        }
     }
 
     public async Task<JsonElement> GetSavesAsync(int romId)
