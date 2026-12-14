@@ -1342,9 +1342,9 @@ public partial class MainScene : Control
                 if (availableRecompChoices.Count == 0) return;
                 labels.AddRange(availableRecompChoices.Select(recomp => IsRecompUpdate(selectedGame, recomp)
                     ? $"Update {recomp.ProjectName} to {recomp.Version ?? recomp.ReleaseTag}"
-                    : RecompRecipes.NameWithRating(recomp.Id, recomp.ProjectName)));
+                    : RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName, RecompInstaller.DownloadIsInstaller(recomp))));
                 title = $"Recomps of {selectedGame.Name}";
-                subtitle = "Gold: straight into the game · Silver: its own menu, by controller · Bronze: mouse or keyboard";
+                subtitle = "Some recomps need a mouse and keyboard the first time you set them up";
                 break;
 
             case RecompPickerPurpose.PlayWith:
@@ -1359,7 +1359,7 @@ public partial class MainScene : Control
                 }
 
                 installedRecompChoices = installedRecompChoices.OrderBy(recomp => RecompRecipes.RatingOrder(recomp.Id)).ToList();
-                labels.AddRange(installedRecompChoices.Select(recomp => RecompRecipes.NameWithRating(recomp.Id, recomp.ProjectName)));
+                labels.AddRange(installedRecompChoices.Select(recomp => RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName)));
                 title = $"Play {selectedGame.Name} With";
                 subtitle = "Play starts your pick from now on. Change it here any time";
                 break;
@@ -1444,7 +1444,7 @@ public partial class MainScene : Control
         return choices
             .Where(recomp => !recompsBeingInstalled.Contains(recomp.Id))
             .OrderBy(recomp => IsRecompUpdate(game, recomp) ? 1 : 0)
-            .ThenBy(recomp => RecompRecipes.RatingOrder(recomp.Id))
+            .ThenBy(recomp => RecompRecipes.RatingOrder(recomp.Id, RecompInstaller.DownloadIsInstaller(recomp)))
             .ToList();
     }
 

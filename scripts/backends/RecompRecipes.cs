@@ -145,21 +145,32 @@ public static class RecompRecipes
         return rating == "gold" || rating == "silver" || rating == "bronze" ? rating : null;
     }
 
-    // The recomp's name with its rating after it, for lists.
-    public static string NameWithRating(string recompId, string name)
+    // Whether setting the recomp up takes a mouse and keyboard: yes for a bronze recipe or a download
+    // that is an installer, no for gold and silver, null while nobody has tried it.
+    public static bool? NeedsMouseAndKeyboard(string recompId, bool downloadIsInstaller = false)
     {
-        return Rating(recompId) switch
+        if (downloadIsInstaller) return true;
+
+        return Rating(recompId) switch { "gold" => false, "silver" => false, "bronze" => true, _ => null };
+    }
+
+    // The recomp's name with what setting it up takes after it, for lists.
+    public static string NameWithSetup(string recompId, string name, bool downloadIsInstaller = false)
+    {
+        return NeedsMouseAndKeyboard(recompId, downloadIsInstaller) switch
         {
-            "gold" => $"{name} · Gold",
-            "silver" => $"{name} · Silver",
-            "bronze" => $"{name} · Bronze",
-            _ => name
+            false => $"{name} · Works with a controller",
+            true => $"{name} · Needs a mouse and keyboard to set up",
+            null => name
         };
     }
 
-    // Gold first, then silver, then recomps nobody has rated yet, then bronze.
-    public static int RatingOrder(string recompId)
+    // Controller recomps first (straight into the game before its own menu), then recomps nobody
+    // has tried yet, then those that need a mouse and keyboard.
+    public static int RatingOrder(string recompId, bool downloadIsInstaller = false)
     {
+        if (downloadIsInstaller) return 3;
+
         return Rating(recompId) switch { "gold" => 0, "silver" => 1, "bronze" => 3, _ => 2 };
     }
 

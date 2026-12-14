@@ -391,10 +391,14 @@ and checked every hour, and its own setup recipe for each one. Both are publishe
   such a game from RomM with its folders kept, into `roms/<system>/<game folder>`.
 - Recomps always start fullscreen. If you switch one to a window in its own menu, it goes back to
   fullscreen the next time you play.
-- Recomps carry a rating once RomBox has checked how they start. **Gold** goes straight into
-  the game when you press Play. **Silver** goes through the recomp's own menu, and all of it works
-  with a controller. **Bronze** needs a mouse or keyboard at some point. The rating shows after
-  the name in **Get a Recomp** and **Play With**, best first.
+- Once RomBox has checked how a recomp starts, **Get a Recomp** and **Play With** say either
+  **Works with a controller** or **Needs a mouse and keyboard to set up** after its name. Recomps
+  that work with a controller are listed first. A recomp nobody has checked yet shows no note.
+- A recomp that only comes as an installer (Windows): RomBox runs the installer with RomBox's
+  recomp folder filled in as the place to install, and brings its window to the front. Keep that
+  folder. Inno Setup and NSIS installers take it, and so do Windows Installer packages. If the
+  installed files end up somewhere else, the install fails and the log says so. These recomps
+  always say **Needs a mouse and keyboard to set up**.
 - When an installed recomp has a newer release, **Get a Recomp** lists **Update** for it. An update
   keeps the recomp's saves and settings.
 - Some recomps need a setup step before their first start, such as checking your copy of the game

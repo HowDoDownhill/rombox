@@ -247,8 +247,12 @@ Star Fox 64 Recompiled. RomBox finds, installs, sets up and updates them.
 - A game in your library that has a recomp carries a **Recomp Available** badge. Choose
   **Start > Get a Recomp** to see the choices and install one. Only recomps that passed a virus
   check are offered, and each download is checked before it's installed.
-- Each choice has a rating. **Gold** goes straight into the game when you press Play, **Silver**
-  goes through the recomp's own menu with a controller, and **Bronze** needs a mouse or keyboard.
+- Each choice says what setting it up takes. **Works with a controller** means you never need
+  anything else. **Needs a mouse and keyboard to set up** means the first start, or the
+  recomp's installer, has steps a controller can't do. Recomps that work with a controller are
+  listed first.
+- A few recomps only come as an installer. RomBox opens it with RomBox's folder already filled
+  in. Click through it without changing the folder, and RomBox finishes the rest.
 - An installed recomp shows on its game's card with a **Recomp** badge. The first time you press
   **A**, RomBox asks whether to use the emulator or the recomp, and remembers.
   **Start > Play With** changes it.

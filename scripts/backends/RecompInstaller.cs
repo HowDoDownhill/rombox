@@ -52,7 +52,7 @@ public static class RecompInstaller
     // Release files that are never the game: symbols, sources and checksums.
     private static readonly Regex ExtraFileName = new Regex(@"debug|symbols|\.pdb|source|\.sha256$|\.sig$|\.asc$", RegexOptions.IgnoreCase);
 
-    // A single .exe named like this installs something else. RomBox only installs portable releases.
+    // A single .exe named like this is an installer: RomBox runs it and the player clicks through it.
     private static readonly Regex InstallerProgramName = new Regex(@"setup|install", RegexOptions.IgnoreCase);
 
     // Programs in a release that are tools beside the game.
@@ -176,7 +176,7 @@ public static class RecompInstaller
 
         if (KindOf(releaseFile.FileName) == ReleaseKind.Unsupported)
         {
-            return "Its download is an installer, which RomBox doesn't run.";
+            return "RomBox can't open its download.";
         }
 
         return null;
@@ -191,7 +191,16 @@ public static class RecompInstaller
         Rar,
         AppImage,
         Program,
+        Installer,
         Unsupported
+    }
+
+    // True when the recomp's download for this computer is an installer, which the player clicks
+    // through with a mouse and keyboard.
+    public static bool DownloadIsInstaller(CatalogRecomp recomp)
+    {
+        RecompReleaseFile releaseFile = recomp == null ? null : ChooseReleaseFile(recomp, out _);
+        return releaseFile != null && KindOf(releaseFile.FileName) == ReleaseKind.Installer;
     }
 
     private static ReleaseKind KindOf(string fileName)
@@ -203,6 +212,7 @@ public static class RecompInstaller
         if (lowerName.EndsWith(".rar")) return ReleaseKind.Rar;
         if (lowerName.EndsWith(".appimage")) return OperatingSystem.IsLinux() ? ReleaseKind.AppImage : ReleaseKind.Unsupported;
         if (lowerName.EndsWith(".exe") && !InstallerProgramName.IsMatch(Path.GetFileNameWithoutExtension(lowerName))) return ReleaseKind.Program;
+        if (lowerName.EndsWith(".exe") || lowerName.EndsWith(".msi")) return OperatingSystem.IsWindows() ? ReleaseKind.Installer : ReleaseKind.Unsupported;
 
         return ReleaseKind.Unsupported;
     }
@@ -254,7 +264,7 @@ public static class RecompInstaller
                 return false;
             }
 
-            appInstance.downloadManager?.ReportExternalTransferStage(transfer, "Unpacking");
+            appInstance.downloadManager?.ReportExternalTransferStage(transfer, KindOf(releaseFile.FileName) == ReleaseKind.Installer ? "Finish the installer" : "Unpacking");
             string unpackedRoot = await UnpackAsync(appInstance, downloadPath, releaseFile.FileName, stagingPath);
 
             if (unpackedRoot == null)
@@ -370,6 +380,17 @@ public static class RecompInstaller
                 File.Copy(downloadPath, Path.Combine(stagingPath, releaseFileName), true);
                 return stagingPath;
 
+            case ReleaseKind.Installer:
+                // The installer puts the recomp in the staging folder, and from there it is placed
+                // like any other release.
+                if (!await RunInstallerAsync(downloadPath, releaseFileName, stagingPath))
+                {
+                    return null;
+                }
+
+                unpacked = true;
+                break;
+
             default:
                 unpacked = false;
                 break;
@@ -394,6 +415,86 @@ public static class RecompInstaller
 
             root = folders[0];
         }
+    }
+
+    // Runs a recomp's installer with the staging folder filled in as the place to install, brings its
+    // window in front of RomBox and waits for the player to finish. Inno Setup takes /DIR, NSIS /D and
+    // Windows Installer packages INSTALLDIR and TARGETDIR. Another installer offers its own folder,
+    // nothing arrives in RomBox's, and the install fails with that in the log.
+    private static async Task<bool> RunInstallerAsync(string downloadPath, string releaseFileName, string stagingPath)
+    {
+        bool isMsi = releaseFileName.EndsWith(".msi", StringComparison.OrdinalIgnoreCase);
+        string installerPath = Path.Combine(Path.GetDirectoryName(stagingPath), Path.GetFileName(stagingPath) + "-installer" + (isMsi ? ".msi" : ".exe"));
+        File.Copy(downloadPath, installerPath, true);
+
+        try
+        {
+            var startInfo = new ProcessStartInfo { UseShellExecute = false, WorkingDirectory = Path.GetDirectoryName(installerPath) };
+
+            if (isMsi)
+            {
+                startInfo.FileName = "msiexec";
+                startInfo.Arguments = $"/i \"{installerPath}\" INSTALLDIR=\"{stagingPath}\" TARGETDIR=\"{stagingPath}\"";
+            }
+            else
+            {
+                string kind = InstallerKind(installerPath);
+                startInfo.FileName = installerPath;
+                // NSIS wants /D last and unquoted.
+                startInfo.Arguments = kind == "inno" ? $"/DIR=\"{stagingPath}\" /NOICONS" : kind == "nsis" ? $"/D={stagingPath}" : "";
+                GD.Print($"[Recomps] running the installer ({kind ?? "unknown kind"}); install into {stagingPath}");
+            }
+
+            using Process installer = Process.Start(startInfo);
+
+            if (installer == null)
+            {
+                return false;
+            }
+
+            // The installer opens behind RomBox's fullscreen window unless it is brought forward.
+            for (int tries = 0; tries < 40 && !installer.HasExited; tries++)
+            {
+                await Task.Delay(250);
+
+                if (OperatingSystem.IsWindows() && GameWindowBounds.Find(installer) is GameWindow window)
+                {
+                    GameWindowBounds.GiveFocusTo(window.Handle);
+                    break;
+                }
+            }
+
+            await installer.WaitForExitAsync();
+            bool installedSomething = Directory.EnumerateFiles(stagingPath, "*", SearchOption.AllDirectories).Any();
+            GD.Print($"[Recomps] the installer closed (exit code {installer.ExitCode}); {(installedSomething ? "it installed into RomBox's folder" : "nothing arrived in RomBox's folder")}.");
+            return installedSomething;
+        }
+
+        finally
+        {
+            TryDelete(installerPath);
+        }
+    }
+
+    // inno, nsis or null, from the marks each installer builder leaves in its program.
+    private static string InstallerKind(string installerPath)
+    {
+        try
+        {
+            using FileStream stream = File.OpenRead(installerPath);
+            byte[] buffer = new byte[Math.Min(stream.Length, 4 * 1024 * 1024)];
+            int read = stream.Read(buffer, 0, buffer.Length);
+            string text = System.Text.Encoding.Latin1.GetString(buffer, 0, read);
+
+            if (text.Contains("Inno Setup")) return "inno";
+            if (text.Contains("Nullsoft") || text.Contains("NSIS")) return "nsis";
+        }
+
+        catch (IOException)
+        {
+        }
+
+        return null;
     }
 
     // Swaps the old release's files for the new one's. The old files are moved aside first and moved
