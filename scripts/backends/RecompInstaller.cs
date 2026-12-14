@@ -200,7 +200,15 @@ public static class RecompInstaller
     public static bool DownloadIsInstaller(CatalogRecomp recomp)
     {
         RecompReleaseFile releaseFile = recomp == null ? null : ChooseReleaseFile(recomp, out _);
-        return releaseFile != null && KindOf(releaseFile.FileName) == ReleaseKind.Installer;
+        return releaseFile != null && LooksLikeInstaller(releaseFile.FileName);
+    }
+
+    // An installer, or an archive named like one, which usually holds only the installer.
+    private static bool LooksLikeInstaller(string fileName)
+    {
+        ReleaseKind kind = KindOf(fileName);
+        return kind == ReleaseKind.Installer
+            || (OperatingSystem.IsWindows() && kind is ReleaseKind.SevenZip or ReleaseKind.Rar && InstallerProgramName.IsMatch(Path.GetFileNameWithoutExtension(fileName)));
     }
 
     private static ReleaseKind KindOf(string fileName)
@@ -264,7 +272,7 @@ public static class RecompInstaller
                 return false;
             }
 
-            appInstance.downloadManager?.ReportExternalTransferStage(transfer, KindOf(releaseFile.FileName) == ReleaseKind.Installer ? "Finish the installer" : "Unpacking");
+            appInstance.downloadManager?.ReportExternalTransferStage(transfer, LooksLikeInstaller(releaseFile.FileName) ? "Finish the installer" : "Unpacking");
             string unpackedRoot = await UnpackAsync(appInstance, downloadPath, releaseFile.FileName, stagingPath);
 
             if (unpackedRoot == null)
@@ -402,8 +410,40 @@ public static class RecompInstaller
             return null;
         }
 
-        string root = stagingPath;
+        string root = UnwrapTopFolder(stagingPath);
 
+        // Some releases are an archive that holds only an installer. It is run like an installer
+        // that was downloaded on its own.
+        if (kind != ReleaseKind.Installer && OperatingSystem.IsWindows() && InstallerInside(root) is string innerInstaller)
+        {
+            string innerName = Path.GetFileName(innerInstaller);
+            string innerCopy = Path.Combine(Path.GetDirectoryName(stagingPath), Path.GetFileName(stagingPath) + "-inner" + Path.GetExtension(innerName));
+            File.Copy(innerInstaller, innerCopy, true);
+            Directory.Delete(stagingPath, true);
+            Directory.CreateDirectory(stagingPath);
+
+            try
+            {
+                if (!await RunInstallerAsync(innerCopy, innerName, stagingPath))
+                {
+                    return null;
+                }
+            }
+
+            finally
+            {
+                TryDelete(innerCopy);
+            }
+
+            root = UnwrapTopFolder(stagingPath);
+        }
+
+        return root;
+    }
+
+    // One folder on top of everything is unwrapped, so the program lands in the recomp's own folder.
+    private static string UnwrapTopFolder(string root)
+    {
         while (true)
         {
             var folders = Directory.GetDirectories(root).Where(folder => Path.GetFileName(folder) != "__MACOSX").ToList();
@@ -415,6 +455,22 @@ public static class RecompInstaller
 
             root = folders[0];
         }
+    }
+
+    // The installer in an unpacked release that holds no other program, or null.
+    private static string InstallerInside(string root)
+    {
+        var programs = Directory.EnumerateFiles(root, "*", SearchOption.AllDirectories)
+            .Where(filePath => filePath.EndsWith(".exe", StringComparison.OrdinalIgnoreCase) || filePath.EndsWith(".msi", StringComparison.OrdinalIgnoreCase))
+            .ToList();
+
+        if (programs.Count != 1 || !string.Equals(Path.GetFullPath(Path.GetDirectoryName(programs[0])).TrimEnd(Path.DirectorySeparatorChar), Path.GetFullPath(root).TrimEnd(Path.DirectorySeparatorChar), StringComparison.OrdinalIgnoreCase))
+        {
+            return null;
+        }
+
+        string name = Path.GetFileName(programs[0]);
+        return name.EndsWith(".msi", StringComparison.OrdinalIgnoreCase) || InstallerProgramName.IsMatch(Path.GetFileNameWithoutExtension(name)) ? programs[0] : null;
     }
 
     // Runs a recomp's installer with the staging folder filled in as the place to install, brings its
