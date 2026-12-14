@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "mstan/MegaManX4Recomp",
+  "name": "MegaManX4Recomp",
+  "game": "Mega Man X4",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Mega Man X4 (USA, SLUS-00561) statically recompiled to a native PC executable with PSXRecomp",
+    "license": "MIT",
+    "stars": 151,
+    "release": "v1.0.38-alpha.1",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "MegaManX4Recomp-v1.0.38-alpha.1-windows-x64.zip",
+      "linux": "MegaManX4Recomp-v1.0.38-alpha.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

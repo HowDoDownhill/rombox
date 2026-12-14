@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Mobile-Suit-Gundam-Side-Story-I---Senritsu-no-Blue-Recomp",
+  "name": "Mobile-Suit-Gundam-Side-Story-I---Senritsu-no-Blue-Recomp",
+  "game": "Mobile Suit Gundam Side Story I: Senritsu no Blue",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native Windows/Linux recompilation of Mobile Suit Gundam Side Story I: Senritsu no Blue (Sega Saturn). Runs the original SH-2 code natively, with no emulator; requires your own disc image. No ROMs, BIOS, or game data are included. GPL-3.0-only. Keyboard/gamepad support.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "Mobile-Suit-Gundam-Side-Story-I-Windows-x64.zip",
+      "linux": "Mobile-Suit-Gundam-Side-Story-I-v0.1.0-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

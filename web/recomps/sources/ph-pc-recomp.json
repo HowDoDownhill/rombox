@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "LinkFarore/PH-PC-Recomp",
   "name": "PH-PC-Recomp",
-  "game": null,
+  "game": "Legend of Zelda",
   "origin": "ds",
   "igdb": null,
   "found": {

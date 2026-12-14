@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Haehnchen/c64-ghostbusters",
+  "name": "c64-ghostbusters",
+  "game": "Ghostbusters the 1984 C64 game",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "A desktop port of Ghostbusters the 1984 C64 game",
+    "license": null,
+    "stars": 0,
+    "release": "nightly",
+    "released": "2026-09-22",
+    "files": {
+      "windows": "ghostbusters-Windows-x86_64-bundled.zip",
+      "linux": "ghostbusters-Linux-x86_64-bundled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

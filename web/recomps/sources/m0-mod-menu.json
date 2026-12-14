@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "AntiDajjal/m0-mod-menu",
+  "name": "m0-mod-menu",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "M0 Mod Menu — Universal GTA VI PC Port Trainer & Mod Menu (Victory, Foxhunter, Darner, Vodka, Larp, Clancy & all PC ports) + DX12 Performance Booster, DLSS 5 & AMDNR 0.3.5.8",
+    "license": "NOASSERTION",
+    "stars": 42,
+    "release": "v2.0.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "M0-Mod-Menu-v2.0.3-Manual-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

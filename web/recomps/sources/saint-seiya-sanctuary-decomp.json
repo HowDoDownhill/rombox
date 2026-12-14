@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Nicolasalucin/saint-seiya-sanctuary-decomp",
+  "name": "saint-seiya-sanctuary-decomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "decomp in:name"
+    ],
+    "description": "Port nativo para PC de Saint Seiya: The Sanctuary (PS2, SLES-53201) por recompilación estática. v0.8 Beta Pública, Windows x64: bajás, elegís tu ISO y jugás. Necesita tu propia copia del juego.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.8.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SaintSeiya_Recomp_v0.8.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

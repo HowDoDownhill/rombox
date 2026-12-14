@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "awest813/Madden-10-PSP-recomp",
+  "name": "Madden-10-PSP-recomp",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "release": "player-20261019-e0e3340",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "static-madden10-20261019.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

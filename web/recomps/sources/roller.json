@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "FatalDecomp/ROLLER",
+  "name": "ROLLER",
+  "game": "Whiplash / Fatal Racing",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Reverse engineering and partially re-writing the 1995 game Whiplash/Fatal Racing",
+    "license": "GPL-3.0",
+    "stars": 119,
+    "release": "v0.1.1-dev.20261212",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "roller-windows-x86_64-0.1.1-dev.20261212.zip",
+      "linux": "roller-linux-x86_64-0.1.1-dev.20261212.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

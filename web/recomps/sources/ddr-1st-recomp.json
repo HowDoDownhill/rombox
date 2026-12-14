@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "bmbelo87/ddr-1st-recomp",
+  "name": "ddr-1st-recomp",
+  "game": "Dance Dance Revolution",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Dance Dance Revolution 1st Mix (SLPM-86222), built on PSXRecomp. Configuration and tooling only — you supply your own legal disc dump.",
+    "license": null,
+    "stars": 22,
+    "release": "ddr-1st-recomp-0.4.0",
+    "released": "2026-09-15",
+    "files": {
+      "windows": "ddr1st-0.4.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

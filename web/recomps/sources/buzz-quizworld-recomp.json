@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mario910/buzz-quizworld-recomp",
+  "name": "buzz-quizworld-recomp",
+  "game": "Buzz! Quiz World",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation project for Buzz Quiz World game",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v0.3.27",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "BuzzPrepare-windows-x64.zip",
+      "linux": "BuzzPrepare-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

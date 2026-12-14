@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "b3ll/Decomposed",
+  "name": "Decomposed",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "CATransform3D manipulation made easy.",
+    "license": "BSD-2-Clause",
+    "stars": 266,
+    "release": "v0.3.0",
+    "released": "2022-12-12",
+    "files": {
+      "windows": "Decomposed.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

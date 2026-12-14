@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ahkurdev/DivinePort",
+  "name": "DivinePort",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PS2-to-PC porting tool and launcher for PlayStation 2 static recompilation (AOT), built in Rust with a unified PCSX2 × SpartanPort interface.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.2.8",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "DivinePort-v1.2.8-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

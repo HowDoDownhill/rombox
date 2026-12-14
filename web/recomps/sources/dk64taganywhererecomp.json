@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Killklli/DK64TagAnywhereRecomp",
+  "name": "DK64TagAnywhereRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "CC0-1.0",
+    "stars": 1,
+    "release": "v1.0.3",
+    "released": "2026-09-24",
+    "files": {
+      "windows": "dk64_tag_anywhere.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

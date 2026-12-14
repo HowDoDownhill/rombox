@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "2023PerfectDark/Perfect-Dark-Zero-Reinstated",
+  "name": "Perfect-Dark-Zero-Reinstated",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "This project aims to make the game more modern for its time and make it more playable to fans who disliked that the game played more like a Hardcore semi Tactical shooter like Counter Strike and Tom Clancy games, and not play like its past counterparts like GE & PD. This Enhancement fixes that while preserving the original games concept.",
+    "license": "MIT",
+    "stars": 17,
+    "release": "PDZInstaller",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "PDZ-Reinstated-TU3-Update.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of nikolaygorb/PerfectDarkZeroRecomp"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

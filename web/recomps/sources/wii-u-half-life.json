@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "NanoBunTV/Wii-U-Half-Life",
+  "name": "Wii-U-Half-Life",
+  "game": null,
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of Half-Life to the Wii U, for the Aroma homebrew environment.",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "v1.0.1",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "Wii-U-Half-Life-v1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

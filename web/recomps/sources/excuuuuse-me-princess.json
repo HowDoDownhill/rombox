@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Azzulin/EXCUUUUSE-ME-PRINCESS-",
+  "name": "EXCUUUUSE-ME-PRINCESS-",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 56,
+    "release": "v0.3.11",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "AoC-Recomp-0.3.11-Windows.zip",
+      "linux": "AoC-Recomp-0.3.11-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

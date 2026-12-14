@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ErasedSin/Spawn-Armageddon-PC",
+  "name": "Spawn-Armageddon-PC",
+  "game": "Spawn: Armageddon",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of Spawn: Armageddon (GameCube) by static recompilation. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "Spawn-Armageddon-PC-v1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

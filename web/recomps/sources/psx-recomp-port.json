@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Lordsouth/psx-recomp-port",
+  "name": "psx-recomp-port",
+  "game": "Digimon World",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Digimon World recompiled for PC, with Digimon World 1.5 as a mod",
+    "license": null,
+    "stars": 8,
+    "release": "v0.8.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "digimon-world-0.8.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

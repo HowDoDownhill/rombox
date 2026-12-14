@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "GoldCobra/GoldBot-Kit",
+  "name": "GoldBot-Kit",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Kits to play against and record for GoldBot, a self-learning bot for Mario Strikers Charged (Recharged PC port)",
+    "license": null,
+    "stars": 0,
+    "release": "v13.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "goldbot-demo-kit.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

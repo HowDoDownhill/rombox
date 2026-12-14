@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "mstan/MarioTennisVirtualBoyRecomp",
+  "name": "MarioTennisVirtualBoyRecomp",
+  "game": "Mario's Tennis",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Mario's Tennis recompiled for the Virtual Boy using vbrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 25,
+    "release": "v0.3.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "MarioTennisVirtualBoyRecomp-0.3.0-windows.zip",
+      "linux": "MarioTennisVirtualBoyRecomp-0.3.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

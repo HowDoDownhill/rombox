@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "griches/PS5_MarioGalaxy",
   "name": "PS5_MarioGalaxy",
-  "game": null,
+  "game": "Super Mario Galaxy on the PlayStation 5: Nebula's",
   "origin": "ps5",
   "igdb": null,
   "found": {
@@ -23,5 +23,6 @@
     "flags": [
       "console still on sale"
     ]
-  }
+  },
+  "reason": "It's built to run on a console, not on a PC."
 }

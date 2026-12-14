@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "gymzatan/smt-nine-recomp",
+  "name": "smt-nine-recomp",
+  "game": "Shin Megami Tensei NINE",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows recompilation of Shin Megami Tensei NINE. Builds Japanese from your retail ISO, optionally Chinese; imports English-patched ISOs via Config.",
+    "license": "MIT",
+    "stars": 52,
+    "release": "v0.2.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Updater.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

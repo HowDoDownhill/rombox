@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ElzYH/LMA-2007-Static-Recomp",
+  "name": "LMA-2007-Static-Recomp",
+  "game": "LMA Manager 2007",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "LMA Manager 2007 (Xbox 360) statically recompiled to native Rust: Windows, macOS, Linux. Bring your own disc.",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "release": "v0.4.1",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "lma-v0.4.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

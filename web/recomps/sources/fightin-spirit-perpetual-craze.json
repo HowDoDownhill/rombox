@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "kingpinzero/Fightin-Spirit-Perpetual-Craze",
+  "name": "Fightin' Spirit - Perpetual Craze Edition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation, byte matching and translated, of the cult-fighting game Fightin' Spirit for Amica CD32. The remastered edition comes with it's own menu, the ability to add covers and scans, dynamic moves list on screen plus cheats and more! Bring your own copy of the game and play finally the (never came out) Windows version!",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "FightinSpirit-v1.1-Windows.zip",
+      "linux": "FightinSpirit-v1.1-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

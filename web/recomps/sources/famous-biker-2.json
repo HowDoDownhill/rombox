@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "AsukaNeo/famous-biker-2",
+  "name": "Famous Biker 2",
+  "game": "Dave Mirra Freestyle BMX 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Dave Mirra Freestyle BMX 2 (Xbox) recompiled for Windows. Bring your own copy.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "FamousBiker2-1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "SuperSenad/Ultra-Instinct-Tears",
+  "name": "Ultra-Instinct-Tears",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "A fork of UltraTears project that exponentially expands on the project and becomes its own.",
+    "license": "GPL-3.0",
+    "stars": 32,
+    "release": "v1.2.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "UltraInstinctTears-v1.2.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

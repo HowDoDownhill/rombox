@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "The128ReBits/HD-Pack-and-Improvements-for-JediJosh-PC-Port",
+  "name": "HD-Pack-and-Improvements-for-JediJosh-PC-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Revenge of the Sith — HD Texture Pack & Improvements by The128ReBits for JediJosh’s PC port. HD textures, five text languages, P1/P2 selectors, revised combat and easy optional DLSS 5 setup. English / Español.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "hd-pack-swrots-v0.5.0-rev20261026d",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "Pack_Texturas_HD_y_mejoras_The128ReBits_SWROTS-PC_v0.5.0_NTSC-U_parche_rev20261026d.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

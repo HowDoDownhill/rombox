@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ElGuslml/GHAeroRecomp",
+  "name": "GHAeroRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.1.0",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "GHAeroRecomp-v0.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

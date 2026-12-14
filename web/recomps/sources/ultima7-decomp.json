@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Kitrinx/Ultima7_Decomp",
+  "name": "Ultima7_Decomp",
+  "game": "Ultima 7",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "This is a decompiled and byte-verified rebuild of Ultima 7.",
+    "license": "NOASSERTION",
+    "stars": 111,
+    "release": "v0.5.1",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "ultima7-modern-v0.5.1-windows-x64.zip",
+      "linux": "ultima7-modern-v0.5.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

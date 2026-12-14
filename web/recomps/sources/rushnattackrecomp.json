@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "geekcom/RushnAttackRecomp",
+  "name": "RushnAttackRecomp",
+  "game": "Rush'n Attack",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Rush'n Attack (NES) via static recompilation (NESRecomp), with enhancements. Bring your own ROM.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "RushnAttackRecomp-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

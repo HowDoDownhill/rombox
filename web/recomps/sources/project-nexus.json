@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "760hdz-creator/Project-Nexus",
+  "name": "Project-Nexus",
+  "game": "Super Smash Bros. Brawl",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Project Nexus: native PC port by static recompilation. Bring your own game disc.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v0.1.22",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "ProjectNexus-0.1.22-Windows-x64.zip",
+      "linux": "ProjectNexus-Linux-x64-0.1.22.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

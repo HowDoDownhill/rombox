@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Duck912/kar-ns2-recomp",
+  "name": "kar-ns2-recomp",
+  "game": "Kirby Air Riders",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Kirby Air Riders static recompilation for PC, drawn by NVN-HLE",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v0.1.5",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "kar-ns2-recomp-0.1.5-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

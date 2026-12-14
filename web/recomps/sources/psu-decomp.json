@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "DanielCoffey1/psu-decomp",
+  "name": "psu-decomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Phantasy Star Universe Xbox 360 reverse-engineering research toward a playable native build",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.0-preview.4",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "PSU-Recompiled-0.1.0-preview.4-win-x64-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

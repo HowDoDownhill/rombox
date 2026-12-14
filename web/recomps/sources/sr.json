@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "M-HT/SR",
+  "name": "SR",
+  "game": "Septerra Core: Legacy of the Creator",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A project to statically recompile following games to create Windows or Linux (x86 or arm) versions of the games - Albion, X-Com: UFO Defense (UFO: Enemy Unknown), X-Com: Terror from the Deep, Warcraft: Orcs & Humans, Septerra Core: Legacy of the Creator, Battle Isle 3: Shadow of the Emperor",
+    "license": null,
+    "stars": 450,
+    "release": "septerra_v1.04.0.13",
+    "released": "2026-05-30",
+    "files": {
+      "windows": "SepterraCore-Windows-x64-v1.04.0.13.zip",
+      "linux": "SepterraCore-Linux-riscv64-v1.04.0.13.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

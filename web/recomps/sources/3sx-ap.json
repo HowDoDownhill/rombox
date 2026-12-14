@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jacki3chun/3SX-AP",
+  "name": "3SX-AP",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Street Fighter III: 3rd Strike for Archipelago, built on the 3SX native PC port",
+    "license": "AGPL-3.0",
+    "stars": 0,
+    "release": "v0.2.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "3sx-ap-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

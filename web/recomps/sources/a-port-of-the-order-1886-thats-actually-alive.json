@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "DivinusX/a-port-of-the-order-1886-thats-actually-alive",
+  "name": "a-port-of-the-order-1886-thats-actually-alive",
+  "game": "The Order: 1886",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "The Order: 1886 PC port — Windows & Linux, Vulkan, actually alive",
+    "license": "GPL-2.0",
+    "stars": 131,
+    "release": "v0.2.76",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "order1886-win-x86_64-v0.2.76.zip",
+      "linux": "order1886-linux-x86_64-v0.2.76.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

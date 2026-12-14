@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "rzrbld/TheFamilia",
+  "name": "TheFamilia",
+  "game": "Mafia: The City of Lost Heaven",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "The Familia — ARM64 Linux port of Mafia: The City of Lost Heaven (2002), using static recompilation, SDL2 and OpenGL ES. Players supply their own game files.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.2.8-beta",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "the_familia-nopgo.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

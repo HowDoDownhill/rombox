@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "OpenPhantom/OpenPhantom",
+  "name": "OpenPhantom",
+  "game": "Star Wars: Episode I - The Phantom Menace",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Star Wars Episode I: The Phantom Menace (1999) PC modernized with online co-op multiplayer for up to 4 players. Play on Windows 10/11, Steam Deck and Proton with a modern installer, widescreen and ultrawide support, uncapped FPS, FOV fixes, improved controls, restored music and video, engine reimplementation and modding tools.",
+    "license": "MIT",
+    "stars": 93,
+    "release": "v1.0.1",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "OpenPhantom-patch-1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

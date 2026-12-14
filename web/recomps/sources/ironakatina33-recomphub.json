@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Ironakatina33/RecompHub",
+  "name": "RecompHub",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v4.0.7",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "RecompHub-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

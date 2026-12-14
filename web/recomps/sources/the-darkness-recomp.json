@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "portingpete/The-Darkness-Recomp",
+  "name": "The Darkness Recomp",
+  "game": "The Darkness",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of The Darkness (Xbox 360) for Windows, featuring DirectX 11 graphics, mouse and keyboard controls, and customizable settings.",
+    "license": "GPL-3.0",
+    "stars": 459,
+    "release": "v0.1.10",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "The-Darkness-Recomp-v0.1.10-windows-x64.zip",
+      "linux": "The-Darkness-Recomp-v0.1.10-steam-deck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

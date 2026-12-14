@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "0xra0/cyberpunk2077-redscript-decompiled",
+  "name": "cyberpunk2077-redscript-decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompiled Cyberpunk 2077 REDscript (.reds) source code repository containing vanilla base-game scripts (560k+ lines) and an extensive modded script compilation (1.82M+ lines) with 4,000+ modded classes (Codeware, EquipmentEx, etc.) for modding reference, reverse engineering, and script development.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "cyberpunk2077-modded-reds.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BTE-92/Big-Bang-Decompiled-Offline",
+  "name": "Big-Bang-Decompiled-Offline",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Offline Patches for Decompiled BBR versions",
+    "license": null,
+    "stars": 4,
+    "release": "BigBang249-Offline-Release",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "BBR_249_Offline_Win_x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

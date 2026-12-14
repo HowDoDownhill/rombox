@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "moesuito/gt4recomp-gs",
+  "name": "gt4recomp-gs",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "GPL-3.0 renderer process for GT4Recomp, based on PCSX2's GS (not affiliated with PCSX2).",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "gt4gs-v1.3.0",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "gt4-gs-1.3.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

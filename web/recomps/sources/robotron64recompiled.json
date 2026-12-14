@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MGZeroes/Robotron64Recompiled",
   "name": "Robotron64Recompiled",
-  "game": null,
+  "game": "Robotron 64",
   "origin": "n64",
   "igdb": null,
   "found": {

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "goliathret/EdgeOfTimeRecomp",
   "name": "EdgeOfTimeRecomp",
-  "game": null,
+  "game": "Spider-Man: Edge of Time",
   "origin": "x360",
   "igdb": null,
   "found": {

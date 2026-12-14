@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "luannzin/port-gellhorn",
+  "name": "port-gellhorn",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "GTA VI's Xbox Series build on a small PC (RX 7600 8 GB, Xeon E5-2680 v4, 16 GB). 0.13.1 on larp with our own PC layer: 36 to 38 fps city, 2560x1440 on a 1440p monitor, 60 shown with frame generation, achievements kept on the PC, real 16-bit shader math, ray tracing. One-file launcher. No game files",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "v0.13.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "port-gellhorn.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

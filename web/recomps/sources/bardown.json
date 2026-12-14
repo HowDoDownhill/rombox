@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "griby-man/bardown",
   "name": "bardown",
-  "game": null,
+  "game": "NHL 14",
   "origin": "x360",
   "igdb": null,
   "found": {

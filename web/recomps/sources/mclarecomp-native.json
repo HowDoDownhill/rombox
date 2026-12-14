@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "3bdull4h2008/MCLArecomp_native",
+  "name": "MCLArecomp_native",
+  "game": "Midnight Club: Los Angeles",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native D3D12 static recompilation of Midnight Club: Los Angeles for PC.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "engine-v1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "mcla.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "harryw4444/bag_stock_preview_gen1recomp",
+  "name": "bag_stock_preview_gen1recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Bag Stock Preview Mod for bryanthaboi's Gen1Recomp Project",
+    "license": null,
+    "stars": 1,
+    "release": "FirstRelease",
+    "released": "2026-08-02",
+    "files": {
+      "windows": "bag_stock.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

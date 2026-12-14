@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Heromachine/Breakdown-Recompilation",
+  "name": "Breakdown-Recompilation",
+  "game": "Breakdown",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Breakdown (Xbox, Namco 2004) to a native Windows build. Ships the tool, not the game -- bring your own disc.",
+    "license": null,
+    "stars": 37,
+    "release": "v0.3.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Breakdown-Recompilation-v0.3.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

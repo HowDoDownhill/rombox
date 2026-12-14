@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "jerbanpls/Triggered-Chrono-RecompHD2D",
+  "name": "Triggered-Chrono-RecompHD2D",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description"
+    ],
+    "description": "HD-2D-style native port built on ct-recomp (GPL-3.0-or-later). Bring your own ROM: no game data included.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0-beta.1",
+    "released": "2026-11-24",
+    "files": {
+      "linux": "CT_Recomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

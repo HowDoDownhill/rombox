@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "manueee123456-ctrl/RecompHub-GTA6",
+  "name": "RecompHub-GTA6",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A Windows desktop app that tracks GTA 6 recompilation news and estimates PC compatibility using local hardware detection.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.2",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "Recomp-Hub-v0.1.2.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

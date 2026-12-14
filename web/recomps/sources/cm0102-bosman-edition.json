@@ -25,5 +25,6 @@
       "newest release is a pre-release"
     ]
   },
-  "prerelease": true
+  "prerelease": true,
+  "waiting": "game unknown"
 }

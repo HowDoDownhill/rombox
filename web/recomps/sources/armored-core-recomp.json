@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/armored-core-recomp",
+  "name": "armored-core-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Source-only Windows setup host for Armored Core; Wave 2 release draft.",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "v0.3.8",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Armored-Core-Recomp-0.3.8-windows-x64.zip",
+      "linux": "Armored-Core-Recomp-0.3.8-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

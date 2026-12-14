@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Jstackzz/MK-3D-rollback",
+  "name": "MK-3D-rollback",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "3d mk games with roll back ",
+    "license": "NOASSERTION",
+    "stars": 74,
+    "release": "v2.0.18",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "3DO-2.0.18-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

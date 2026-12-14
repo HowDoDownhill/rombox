@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "comoria08/defjam_recomp",
+  "name": "defjam_recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Def Jam: Fight for NY (Xbox) - recompilation statique pour Windows",
+    "license": "NOASSERTION",
+    "stars": 32,
+    "release": "v1.2.0",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "DJFFNY-Recomp-MSVC-DLSS.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

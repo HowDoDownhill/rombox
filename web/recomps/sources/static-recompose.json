@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "hcrocker-sys/static-recompose",
+  "name": "static-recompose",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Download page for the Static Recompose Figma plugin",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.3",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "Static-Recompose-plugin.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "marmota94/manhunt1_nx",
+  "name": "manhunt1_nx",
+  "game": "original Xbox Manhunt",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Research: static recompilation of the original Xbox Manhunt to Nintendo Switch (no game data included)",
+    "license": null,
+    "stars": 7,
+    "release": "v1.2.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "manhunt1-nx-v1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

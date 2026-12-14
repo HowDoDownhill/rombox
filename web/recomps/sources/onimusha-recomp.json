@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "TheBozos/Onimusha_Recomp",
   "name": "Onimusha_Recomp",
-  "game": null,
+  "game": "Onimusha: Warlords",
   "origin": "ps2",
   "igdb": null,
   "found": {

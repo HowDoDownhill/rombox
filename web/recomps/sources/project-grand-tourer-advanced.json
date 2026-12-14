@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "PrimeTimerer/Project-Grand-Tourer-Advanced",
+  "name": "Project-Grand-Tourer-Advanced",
+  "game": "Gran Turismo 6",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows PC port of Gran Turismo 6 (EU BCES01893, update 1.22): static recompilation and a one-click setup launcher. The game is not included.",
+    "license": "MIT",
+    "stars": 121,
+    "release": "v20261214-1244",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "GT6_PC_20261214-1244.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

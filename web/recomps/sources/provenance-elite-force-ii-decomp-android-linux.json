@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "imjustadudegamer/Provenance-Elite-Force-II-decomp-Android-linux",
+  "name": "Provenance-Elite-Force-II-decomp-Android-linux",
+  "game": "Star Trek: Elite Force II",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial, non-commercial Android and Linux port of Star Trek: Voyager - Elite Force II. de-MOHAAd id Tech 3 engine, GLES 3.2 and Vulkan renderer, touch controls and gamepad. No game data included.",
+    "license": null,
+    "stars": 28,
+    "release": "v1.2.0",
+    "released": "2026-11-19",
+    "files": {
+      "linux": "ProvenanceEF2-1.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ddagent/gen1recomp-npc-bubbles",
+  "name": "gen1recomp-npc-bubbles",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A ! over NPCs who give you something, a ? over ones who change the world, for gen1recomp.",
+    "license": null,
+    "stars": 7,
+    "release": "v2.3.12",
+    "released": "2026-08-23",
+    "files": {
+      "windows": "npc_bubbles-2.3.12.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

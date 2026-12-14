@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "thypirate/syphon-filter-2-recomp",
+  "name": "SyphonFilter2Recomp",
+  "game": "Syphon Filter 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Syphon Filter 2 for Windows",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SyphonFilter2-v0.1.0-windows-x64-build-kit.zip",
+      "linux": "SyphonFilter2-v0.1.0-linux-x64-build-kit.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

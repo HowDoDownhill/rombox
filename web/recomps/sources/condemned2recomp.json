@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "psxrestore/Condemned2Recomp",
   "name": "Condemned2Recomp",
-  "game": null,
+  "game": "Condemned 2: Bloodshot",
   "origin": "x360",
   "igdb": null,
   "found": {

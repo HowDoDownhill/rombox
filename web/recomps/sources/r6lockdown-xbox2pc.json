@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "DRPC87/R6Lockdown-Xbox2PC",
+  "name": "R6Lockdown-Xbox2PC",
+  "game": "Tom Clancy's Rainbow Six: Lockdown",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of the original Xbox Rainbow Six: Lockdown (static recompilation). No game files included.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "0.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "R6Lockdown.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

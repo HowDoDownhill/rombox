@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "nour9264/Cosmic-Recomp-work",
+  "name": "Cosmic-Recomp-work",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "BSD-3-Clause",
+    "stars": 72,
+    "release": "v0.4.0-alpha.9",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "CosmicRecomp-Alpha9-win64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

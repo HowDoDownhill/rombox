@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "beckerd/psp_mk64_portable",
+  "name": "psp_mk64_portable",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Mario Kart 64 for the PlayStation Portable - a native port; contains no game data, builds it from your own ROM on first start",
+    "license": "NOASSERTION",
+    "stars": 42,
+    "release": "v1.7",
+    "released": "2026-09-29",
+    "files": {
+      "windows": "MK64Portable-1.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

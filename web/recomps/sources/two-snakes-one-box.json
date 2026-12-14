@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "JaBoyAlex/two-snakes-one-box",
+  "name": "two-snakes-one-box",
+  "game": "Metal Gear Solid: The Twin Snakes",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental Twin Snakes native recomp with local-disc setup and RecompLauncher integration. Gameplay compatibility under development.",
+    "license": "GPL-3.0",
+    "stars": 29,
+    "release": "v0.1.0-rc.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Two-Snakes-One-Box-v0.1.0-rc.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "droogie/bbhost",
+  "name": "bbhost",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Definitive Bloodborne PC Experience",
+    "license": "GPL-3.0",
+    "stars": 956,
+    "release": "v0.2.37",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "bbhost-win-v0.2.37.zip",
+      "linux": "bbhost-linux-v0.2.37.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

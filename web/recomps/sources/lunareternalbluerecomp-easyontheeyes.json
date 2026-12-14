@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/LunarEternalBlueRecomp-EasyOnTheEyes",
+  "name": "LunarEternalBlueRecomp-EasyOnTheEyes",
+  "game": "Lunar: Eternal Blue",
+  "origin": "segacd",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Lunar: Eternal Blue (Sega CD) recompiled for Linux: 240 Hz smooth motion, 60 Hz plasma TV mode, easy on the eyes. Bring your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-07",
+    "files": {
+      "linux": "LunarEternalBlue-EasyOnTheEyes-0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

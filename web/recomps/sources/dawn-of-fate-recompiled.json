@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "VenomSnakeTwitch/dawn-of-fate-recompiled",
+  "name": "dawn-of-fate-recompiled",
+  "game": "The Terminator: Dawn of Fate",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Development tracker for an unofficial native Windows x64 recompilation of Terminator: Dawn of Fate (PS2 PAL, SLES-50922).",
+    "license": null,
+    "stars": 1,
+    "release": "v0.0.1-test.7",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "dawn-of-fate-win-x64-test-build-7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

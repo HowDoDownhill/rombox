@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Dtpk/Neutron-Decomp",
+  "name": "Neutron-Decomp",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A psp homebrew decomp for the game neutron. Any thing feels off let me know testers. TLDR this is a 3D tron game originally on ios then psp.. Original linux port I think is lost to time so i'm bringing it back.",
+    "license": null,
+    "stars": 1,
+    "release": "Neutron-Multiplayer-V1",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Neutron-Port-Multiplayer-Windows.zip",
+      "linux": "Neutron-Port-Multiplayer-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

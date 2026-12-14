@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "logurick/ReCompressProgram",
+  "name": "ReCompressProgram",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2",
+    "released": "2026-05-26",
+    "files": {
+      "windows": "ReCompressProgram.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

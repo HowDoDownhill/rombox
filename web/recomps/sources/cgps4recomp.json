@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/CGPS4Recomp",
+  "name": "CGPS4Recomp",
+  "game": "Concrete Genie",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Concrete Genie PS4 Recomp",
+    "license": "GPL-2.0",
+    "stars": 4,
+    "release": "v0.0.5rc",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "CGPS4Recomp-v0.0.5rc-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "mstan/ZeroRacersVirtualBoyRecomp",
+  "name": "ZeroRacersVirtualBoyRecomp",
+  "game": "Zero Racers",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Zero Racers Virtual Boy native recompilation with recomp-ui and independent cosimulation",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.2.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "ZeroRacersVirtualBoyRecomp-0.2.0-windows.zip",
+      "linux": "ZeroRacersVirtualBoyRecomp-0.2.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

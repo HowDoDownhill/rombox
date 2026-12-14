@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/CrashBandicootRecomp",
+  "name": "CrashBandicootRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Fan-made Crash Bandicoot PlayStation recompilation project. Requires your own legally obtained game disc. No copyrighted game disc images or assets are distributed. Work in progress.",
+    "license": null,
+    "stars": 2,
+    "release": "recomp",
+    "released": "2026-09-02",
+    "files": {
+      "windows": "Crash.Bandicoot.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "whompay/FNCReborn",
+  "name": "FNC Reborn",
+  "game": "Fight Night Champion",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "Apache-2.0",
+    "stars": 138,
+    "release": "v1.0",
+    "released": "2026-10-07",
+    "files": {
+      "windows": "FNCReborn-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

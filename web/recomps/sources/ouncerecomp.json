@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "HookedBehemoth/OunceRecomp",
+  "name": "OunceRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Ahead of Time recompiler for the Ocarina of Time Remake",
+    "license": "AGPL-3.0",
+    "stars": 2,
+    "release": "v0.9",
+    "released": "2026-11-19",
+    "files": {
+      "linux": "OunceRecomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

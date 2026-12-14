@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "danilenko22/NBA-LIVE-19-PS4-PORT-WINDOWS",
+  "name": "NBA-LIVE-19-PS4-PORT-WINDOWS",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "NBA LIVE 19 (PS4) native port for Windows with Live Run online. No game files included.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "nba19-v0.1.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "NBALive19Native-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

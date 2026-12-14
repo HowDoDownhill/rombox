@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "JesusTaylo/rumble-roses-xx-recomp",
+  "name": "rumble-roses-xx-recomp",
+  "game": "Rumble Roses XX",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recomp de Rumble Roses duh",
+    "license": "NOASSERTION",
+    "stars": 41,
+    "release": "v0.2",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "rrxx-launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

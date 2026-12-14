@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jM5557/ailu-puzzle",
+  "name": "ailu-puzzle",
+  "game": "Monster Hunter Puzzles: Felyne Isles",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Experimental/WIP static recompilation of Felyne Puzzle for PSP",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.2",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "felyne-puzzle-english-menu-pack.zip",
+      "linux": "AiluPuzzle-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

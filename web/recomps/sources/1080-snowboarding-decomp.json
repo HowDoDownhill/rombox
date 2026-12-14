@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "thebradshaw/1080-Snowboarding-decomp",
+  "name": "1080-Snowboarding-decomp",
+  "game": "1080° Snowboarding",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Creating the highest fidelity remaster of 1080 Snowboarding",
+    "license": "GPL-3.0",
+    "stars": 33,
+    "release": "1.2.4",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "1080SnowboardingRecompiled-windows-x64.zip",
+      "linux": "1080SnowboardingRecompiled-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Mr-Shizzy/PacManRecomp",
+  "name": "PacManRecomp",
+  "game": "Pac-Man",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Windows-only native recompilation of Pac-Man for the NES (the 1993 Namco release) with a launcher, extras, cheats and beginner-friendly modding. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "v1.1.1",
+    "released": "2026-10-06",
+    "files": {
+      "windows": "PacManRecomp-1.1.1-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

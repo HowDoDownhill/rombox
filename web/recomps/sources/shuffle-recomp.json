@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ch1ppyone/shuffle-recomp",
+  "name": "shuffle-recomp",
+  "game": "Sonic Shuffle",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Sonic Shuffle recompiled for macOS Apple Silicon, Windows x64 and Android arm64. Linux support planned.",
+    "license": "GPL-2.0",
+    "stars": 6,
+    "release": "v0.1.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "Sonic.Shuffle.Recompiled.Windows.x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

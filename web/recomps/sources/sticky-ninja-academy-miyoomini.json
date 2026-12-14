@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "byaydenrx/sticky-ninja-academy-miyoomini",
+  "name": "sticky-ninja-academy-miyoomini",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Sticky Ninja Academy (2011 Flash game) native port for the Miyoo Mini Plus / OnionOS. Bring your own .swf.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "StickyNinjaInstaller-Windows-v1.0.0.zip",
+      "linux": "StickyNinjaInstaller-Linux-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

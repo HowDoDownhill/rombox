@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Harold0777/eagle_five_recomp",
+  "name": "eagle_five_recomp",
+  "game": "Ace Combat 5: The Unsung War",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "recompilation of Ace Combat 5: The Unsung War (USA) for Linux",
+    "license": "Apache-2.0",
+    "stars": 14,
+    "release": "v0.4.0",
+    "released": "2026-11-28",
+    "files": {
+      "linux": "EagleFive-linux-x86_64-v0.4.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

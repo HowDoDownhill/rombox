@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ohackercego/fate-UC-recomp",
+  "name": "fate-UC-recomp",
+  "game": "Fate/unlimited codes",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Fate/unlimited codes (PS2) to a native PC program: native IOP dispatch, tuned run defaults, and the build that makes it work",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "fate-UC-recomp-v1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

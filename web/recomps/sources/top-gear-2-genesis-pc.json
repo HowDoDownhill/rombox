@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "vittau/top-gear-2-genesis-pc",
+  "name": "top-gear-2-genesis-pc",
+  "game": "Top Gear 2",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Top Gear 2 (Sega Genesis) via static recompilation: widescreen, true 60 fps, music+SFX together. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v0.7.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "TG2Recomp-windows-x64.zip",
+      "linux": "TG2Recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

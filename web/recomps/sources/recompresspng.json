@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "koturn/RecompressPng",
+  "name": "RecompressPng",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recompressing PNG files in directory,  zip archive or GLB (VRM) file.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.6.1",
+    "released": "2022-12-14",
+    "files": {
+      "windows": "RecompressPng-winx64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

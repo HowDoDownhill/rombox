@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "tsapZ/SkylandersCoreOfLight",
+  "name": "SkylandersCoreOfLight",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Skylanders: Core of Light - the launcher for the six recompiled Skylanders games and the five 3DS ones: sets them up from your own discs, works with your real Portal of Power or none, keeps your figures and saves.",
+    "license": "MIT",
+    "stars": 97,
+    "release": "v0.7.0-beta.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "CoreOfLightSetup-0.7.0-beta.2.exe",
+      "linux": "CoreOfLight-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

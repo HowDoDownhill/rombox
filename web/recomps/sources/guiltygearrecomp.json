@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/GuiltyGearRecomp",
+  "name": "GuiltyGearRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Fan-made Guilty Gear PlayStation recompilation project. Requires your own legally obtained game disc. No copyrighted game disc images or assets are distributed. Work in progress.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "Guilty_Gear_Recomp_Windows.zip",
+      "linux": "Guilty_Gear_Recompiled-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

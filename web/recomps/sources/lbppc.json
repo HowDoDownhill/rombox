@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "emurphy04/LBPPC",
+  "name": "LBPPC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Little Big Planet 3 running natively on PC",
+    "license": "GPL-3.0",
+    "stars": 132,
+    "release": "v0.2.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "LBPPC-0.2.0-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

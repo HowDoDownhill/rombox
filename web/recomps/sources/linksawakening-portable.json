@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/linksawakening-portable",
+  "name": "linksawakening-portable",
+  "game": "The Legend of Zelda: Link's Awakening DX",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Link's Awakening DX statically recompiled to C and ported to PS4, PS3, PS2, PSP, Vita, 3DS, Wii, GameCube, Dreamcast, Xbox, Xbox 360, Android and WebAssembly. Bring your own ROM.",
+    "license": "MIT",
+    "stars": 20,
+    "release": "v0.2.1",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "LinksAwakening-Consoles-Installer-windows-x64.exe",
+      "linux": "LinksAwakening-Consoles-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

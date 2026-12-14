@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "samioan/blood-plus-remastered",
+  "name": "blood-plus-remastered",
+  "game": "Glu Mobile's J2ME phone game based on the anime",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Blood+, remastered for Windows. A native PC port of Glu Mobile's J2ME phone game based on the anime, with widescreen, high frame rates and gamepad support. Bring your own .jar.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "BloodPlusRemastered-v1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

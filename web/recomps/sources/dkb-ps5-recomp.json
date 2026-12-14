@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Cloudiny/dkb-ps5-recomp",
+  "name": "dkb-ps5-recomp",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PlayStation 5 (Fat/Slim) static recompilation port of Donkey Kong Bananza",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.4.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "PS5DkbBuilder-v0.4.2-windows-x64.zip",
+      "linux": "PS5DkbBuilder-v0.4.2-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

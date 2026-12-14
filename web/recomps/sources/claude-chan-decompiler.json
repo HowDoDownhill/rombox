@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "xinrongwang60-dotcom/claude-chan-decompiler",
+  "name": "claude-chan-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Claude 大小姐反编译工坊：中文 Java/Android 反编译桌面工具（jar/apk/dex，Fernflower/CFR/jadx 三引擎，AI/MCP 15 工具接入，热修补，Gradle 导出，i18n zh/en/ja/ko）| Chinese-friendly Java decompiler GUI - Fernflower/CFR/jadx, jar/apk/dex, AI/MCP-ready (15 tools), hot-patch recompile, Gradle export",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v3.20.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "ClaudeChan-latest.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

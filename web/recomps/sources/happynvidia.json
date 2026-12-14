@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "anonymousm3/HappyNvidia",
+  "name": "HappyNvidia",
+  "game": "GTA6",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GTA6 PC port Nvidia",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.1.8-happynvidia.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "HappyNvidia-Windows-NVIDIA.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

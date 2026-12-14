@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "shameless-vibecoder/OveredV",
+  "name": "OveredV",
+  "game": "Armored Core V",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Armored Core V (PS3 BLUS30516 v01.03) to native Linux & Windows",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.3.6-beta",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "OveredV-win64.zip",
+      "linux": "OveredV-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "heyjonanderson/PacNJumpNative",
+  "name": "PacNJumpNative",
+  "game": "Pac'N-Jump",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native port of Pac'N-Jump (Namco, 2011) for Windows, macOS, Linux and Android. Bring your own APK, no game data in the repo.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.9.1",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "PacNJump-v0.9.1-Windows-x64.zip",
+      "linux": "PacNJump-v0.9.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

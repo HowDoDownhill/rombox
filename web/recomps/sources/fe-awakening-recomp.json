@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Zelkin1/fe-awakening-recomp",
+  "name": "Fire Emblem: Awakening for Windows",
+  "game": "Fire Emblem: Awakening",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 69,
+    "release": "v1.0.17",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "fe-awakening-launcher-v1.0.17-windows-x64.zip",
+      "linux": "fe-awakening-launcher-v1.0.17-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

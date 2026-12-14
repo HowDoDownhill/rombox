@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/monster-rancher-recomp",
+  "name": "monster-rancher-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "monster-rancher: source for the standalone setup release candidate",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "monster-rancher-0.1.4-windows-x64.zip",
+      "linux": "monster-rancher-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

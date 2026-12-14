@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "NaomiTheAshenOne/Unleashed-Recompiled-Cool-Edge-Vocal-Song",
+  "name": "Unleashed-Recompiled-Cool-Edge-Vocal-Song",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "A simple mod that replaces the Cool Edge day song with the vocal Cool Edge cover made by SnapCube.",
+    "license": null,
+    "stars": 0,
+    "release": "1.0",
+    "released": "2025-03-03",
+    "files": {
+      "windows": "SnapCube.Cool.Edge.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "Dvrkie13/Wonderpark",
+  "name": "Wonderpark",
+  "game": "PokéPark 2: Wonders Beyond",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Wonderpark: an unofficial PokéPark 2 recomp",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.2.0-beta",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "Wonderpark-0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Kiridor123/Fatal-Project",
+  "name": "Fatal-Project",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation port for Windows x64 and Android 10+ ARM64 (Original Xbox PAL/EU, TitleID 0x4D530059, XDK 4928)",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "FatalProject-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "MatyMeatBoy/DynaBroCollection",
+  "name": "DynaBroCollection",
+  "game": "Dyna Brothers and Dyna Brothers 2 Special",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "DynaBroCollection - Dyna Brothers 1 + 2: native Windows x64 recompilation and English fan translation (alpha)",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.5.5-beta",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "DynaBrothers-v0.5.5-beta-windows-x64.zip",
+      "linux": "DynaBrothers-v0.5.5-beta-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

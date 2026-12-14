@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "joseflores-dev/dot-hack-versus-port",
+  "name": "dot-hack-versus-port",
+  "game": ".hack//Versus",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native port of .hack//Versus (PS3) to Android and Windows via static recompilation (ps3recomp)",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "v0.4.8-windows",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "hackversus-windows-v0.4.8.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

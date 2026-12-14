@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "rexelflip2-sudo/Call-of-Juarez-Xbox-360-Recomp",
+  "name": "Call-of-Juarez-Xbox-360-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name"
+    ],
+    "description": "A Recomp for Call of Juarez Xbox 360 (2007)",
+    "license": null,
+    "stars": 0,
+    "release": "Recomp",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "CallOfJuarez360.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

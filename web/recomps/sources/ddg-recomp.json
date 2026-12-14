@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "resterle/ddg-recomp",
+  "name": "ddg-recomp",
+  "game": "densha de go final",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of densha de go final",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.0.4-beta",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "ddg-recomp-windows-x64.zip",
+      "linux": "ddg-recomp-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

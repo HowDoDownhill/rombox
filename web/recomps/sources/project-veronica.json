@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "camybiohazard/Project-Veronica",
+  "name": "Project-Veronica",
+  "game": "Resident Evil Code: Veronica X",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Enhanced RE CVX port/recompilation including enhanced rendering options",
+    "license": "MIT",
+    "stars": 72,
+    "release": "1.1.6",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "cvx-port-1.1.6-windows-x86.zip",
+      "linux": "cvx-port-1.1.6-linux-i686.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of aikatore/recvx-enhanced-port"
+    ]
+  }
+}

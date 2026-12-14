@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/NinjaGaiden1Recomp",
+  "name": "NinjaGaiden1Recomp",
+  "game": "Ninja Gaiden",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Ninja Gaiden (NES) recompiled to native PC: 240 Hz smooth motion, no flicker, eased camera. Needs your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "linux": "NinjaGaiden1Recomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

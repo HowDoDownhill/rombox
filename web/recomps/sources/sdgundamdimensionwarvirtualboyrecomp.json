@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "mstan/SDGundamDimensionWarVirtualBoyRecomp",
+  "name": "SDGundamDimensionWarVirtualBoyRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Early prototype Virtual Boy recompilation with recomp-ui and opt-in English, color, and adaptive widescreen mods. Bugs expected. Requires the original Japanese ROM.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.2.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "SDGundamDimensionWarVirtualBoyRecomp-0.2.0-windows.zip",
+      "linux": "SDGundamDimensionWarVirtualBoyRecomp-0.2.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

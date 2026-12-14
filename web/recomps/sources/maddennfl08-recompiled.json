@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "anishchandra24/MaddenNFL08-Recompiled",
   "name": "MaddenNFL08-Recompiled",
-  "game": null,
+  "game": "Madden NFL 08",
   "origin": "x360",
   "igdb": null,
   "found": {

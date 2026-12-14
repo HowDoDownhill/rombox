@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "fselich/redcomp-dream",
+  "name": "redcomp-dream",
+  "game": "Uniracers",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation of Uniracers (USA) with widescreen and quality-of-life features",
+    "license": "NOASSERTION",
+    "stars": 20,
+    "release": "v0.1.2",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "redcomp-dream-0.1.2-windows-x64.zip",
+      "linux": "redcomp-dream-0.1.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

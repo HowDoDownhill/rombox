@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mr-finster/stunts-hd",
+  "name": "stunts-hd",
+  "game": "Stunts",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Stunts / 4D Sports Driving (DOS, 1990) recompiled for your browser and desktop: HD 3D, widescreen, smooth at any refresh rate, the original's own physics. Bring your own copy.",
+    "license": "NOASSERTION",
+    "stars": 52,
+    "release": "v1.5.24",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Stunts-HD-win-x64.zip",
+      "linux": "Stunts-HD-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

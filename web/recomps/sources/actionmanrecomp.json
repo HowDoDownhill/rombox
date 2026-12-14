@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "GnomeChimpsky/ActionManRecomp",
+  "name": "ActionManRecomp",
+  "game": "Action Man: Operation Extreme",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Action Man: Mission Xtreme (Operation Extreme) for Playstation 1",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.6.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "Action-Man-Recomp-0.6.0-windows-x64.zip",
+      "linux": "Action-Man-Recomp-0.6.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

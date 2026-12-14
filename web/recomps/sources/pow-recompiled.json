@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "fist-in/POW-Recompiled",
   "host": "gitlab.com",
   "name": "POW Recompiled",
-  "game": null,
+  "game": "Punch-Out!!",
   "origin": "wii",
   "igdb": null,
   "found": {

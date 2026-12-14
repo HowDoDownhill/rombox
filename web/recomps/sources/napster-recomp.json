@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/napster-recomp",
+  "name": "napster-recomp",
+  "game": "classic Napster 2.0 beta 10.3 Win32 client",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the classic Napster 2.0 beta 10.3 Win32 client (2001) with pcrecomp; a headless two-client OpenNap harness compares it with the original, message by message. Bring your own copy.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Napster-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

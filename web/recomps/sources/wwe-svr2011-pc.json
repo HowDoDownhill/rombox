@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "KaikoClanworth1/wwe-svr2011-pc",
   "name": "wwe-svr2011-pc",
-  "game": null,
+  "game": "WWE SmackDown vs. Raw 2011",
   "origin": "x360",
   "igdb": null,
   "found": {

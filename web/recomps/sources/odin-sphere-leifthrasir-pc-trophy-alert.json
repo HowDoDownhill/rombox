@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Miaoladiqi/odin-sphere-leifthrasir-pc-trophy-alert",
+  "name": "odin-sphere-leifthrasir-pc-trophy-alert",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "《奥丁领域：里普特拉西尔》PC 移植版奖杯弹窗插件，解锁时在右下角弹出提示条。Trophy /achievement popup for the odin-sphere-leifthrasir-pc port.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "odin-sphere-leifthrasir-pc-trophy-alert.v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

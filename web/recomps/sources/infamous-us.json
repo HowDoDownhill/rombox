@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "WoofahRayetCode/inFAMOUS-US",
+  "name": "inFamous PC (US)",
+  "game": "inFamous",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of inFamous (PS3, US Release BCUS98119) via static recompilation",
+    "license": null,
+    "stars": 8,
+    "release": "bleeding-edge-38-1",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "inFamous-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

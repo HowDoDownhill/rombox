@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MPESMPEK/fh2-recompiled-android",
+  "name": "fh2-recompiled-android",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.4.3-windows",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "fh2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

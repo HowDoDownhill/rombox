@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "liolu/All-nds-decomp-games",
+  "name": "All-nds-decomp-games",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Matching decompilations of Nintendo DS games, every game in one repository: clone only the game you work on (python nds.py get <game>). No game assets.",
+    "license": "CC0-1.0",
+    "stars": 2,
+    "release": "sims-2-the-usa/runtime-v1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "native-runtime-1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

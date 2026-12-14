@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "kingpinzero/DEADAGAIN",
+  "name": "Pray for Death: Dead Again",
+  "game": "A",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A native Windows/Linux static recompilation and remaster (with tons of options, cheats and accessibility settings) of the cult-fighting game Pray for Death, a 1996 game by Lightshock Software for the DOS platform.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "DeadAgain-win64.zip",
+      "linux": "DeadAgain-linux64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

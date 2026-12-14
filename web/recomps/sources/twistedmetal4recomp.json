@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TechnicallyComputers/TwistedMetal4Recomp",
+  "name": "TwistedMetal4Recomp",
+  "game": "Twisted Metal 4",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": null,
+    "stars": 38,
+    "release": "v0.3.37",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "twistedmetal4-0.3.37-windows-x64.zip",
+      "linux": "twistedmetal4-0.3.37-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

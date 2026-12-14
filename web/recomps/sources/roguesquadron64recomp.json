@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MikeSemicolonD/RogueSquadron64Recomp",
   "name": "RogueSquadron64Recomp",
-  "game": null,
+  "game": "Star Wars: Rogue Squadron",
   "origin": "n64",
   "igdb": null,
   "found": {

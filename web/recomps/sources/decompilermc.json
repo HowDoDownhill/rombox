@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "hube12/DecompilerMC",
+  "name": "DecompilerMC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "This repository allows you to decompile any minecraft version that was published after 19w36a without any 3rd party mappings, you just need to execute the script or the executable (see releases)! Thanks mojang to have published proguard mappings.  Archived since unobfuscated jar are now released!",
+    "license": "NOASSERTION",
+    "stars": 722,
+    "release": "0.9",
+    "released": "2024-04-13",
+    "files": {
+      "windows": "DecompilerMC_win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

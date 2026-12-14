@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "wafflewizard1/Spyro-3-Recompiled",
+  "name": "Spyro-3-Recompiled",
+  "game": "Spyro 3: Year of the Dragon",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Spyro 3: Year of the Dragon recompiled for PC with enhancements",
+    "license": null,
+    "stars": 3,
+    "release": "1.3",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "Spyro.3.Recompiled.-.Network.Multiplayer.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

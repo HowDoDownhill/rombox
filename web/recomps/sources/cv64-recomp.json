@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "spacefarergames/CV64-Recomp",
+  "name": "CV64-Recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Static Recomp and Remaster of Castlevania 64",
+    "license": null,
+    "stars": 34,
+    "release": "Releases",
+    "released": "2026-02-15",
+    "files": {
+      "windows": "Castlevania.64_Recomp_Claude1.1_Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

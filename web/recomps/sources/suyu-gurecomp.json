@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "GURecomp/SUYU-GURecomp",
+  "name": "SUYU-GURecomp",
+  "game": "Monster Hunter Generations Ultimate",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A Version of Suyu that has AArch32 Static Recompilation for Games Like MHGU which are 32 Bit",
+    "license": "GPL-3.0",
+    "stars": 34,
+    "release": "v0.10.0-test",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "suyu-mhgu-0.10.0-test-windows-x64.zip",
+      "linux": "suyu-mhgu-0.10.0-test-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

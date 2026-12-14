@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "freddy913/Neural-Decompiler",
+  "name": "Neural-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "release": "frdyv2-35",
+    "released": "2026-02-11",
+    "files": {
+      "windows": "EvalFRDYV2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

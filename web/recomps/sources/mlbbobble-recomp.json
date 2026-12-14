@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "Wndwsqrrl/MLBBobble-recomp",
+  "name": "MLBBobble-recomp",
+  "game": "MLB Bobblehead Pros and MLB Bobblehead Battle",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows PC ports of the Xbox 360 games MLB Bobblehead Pros and MLB Bobblehead Battle, made with ReXGlue and static recompilation.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.2",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "MLB-Bobblehead-Recomp-0.1.2-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

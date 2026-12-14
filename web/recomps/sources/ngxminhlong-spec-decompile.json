@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ngxminhlong-spec/Decompile",
+  "name": "Decompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "1.0.0",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "Froggate_Croackpocallypse.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

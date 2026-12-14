@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "veritr1x/populous-recomp",
+  "name": "populous-recomp",
+  "game": "Populous: The Beginning",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native macOS recompilation of Populous: The Beginning with Metal rendering, native audio and a C/Lua mod API. Bring your own game files.",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "latest",
+    "released": "2026-09-12",
+    "files": {
+      "windows": "PopRecomp-latest-4-gb450dfa-windows-x64.zip",
+      "linux": "PopRecomp-latest-4-gb450dfa-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

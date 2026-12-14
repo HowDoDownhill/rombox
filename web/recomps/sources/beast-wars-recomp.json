@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ONLYUSEmeFEET/beast-wars-recomp",
+  "name": "beast-wars-recomp",
+  "game": "Beast Wars: Transformers",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Windows 11 native revival & multiplayer recomp for Beast Wars: Transformers (1998 PC)",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.2.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "beast-wars-recomp-0.2.1-windows-x86.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

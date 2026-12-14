@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "gabegm/nfshp2-recomp",
+  "name": "nfshp2-recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name"
+    ],
+    "description": "Build the PS2 edition of Hot Pursuit 2 locally from your own disc image using ps2-native-recomp. Setup and runtime patches only; no game data.",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.2.0",
+    "released": "2026-11-15",
+    "files": {
+      "linux": "nfshp2-recomp-v0.2.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

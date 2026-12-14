@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "hojoworks/likethewind",
+  "name": "likethewind",
+  "game": "Power Drift",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Power Drift (Sega, 1988)",
+    "license": "NOASSERTION",
+    "stars": 33,
+    "release": "v1.6",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "LikeTheWind-1.6-win64.zip",
+      "linux": "LikeTheWind-1.6-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

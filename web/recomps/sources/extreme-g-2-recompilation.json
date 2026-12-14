@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Darkluiside305/Extreme-G-2-Recompilation",
+  "name": "Extreme-G-2-Recompilation",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name"
+    ],
+    "description": "Extreme-G 2 Nintendo 64 recompilation and alpha launcher work.",
+    "license": null,
+    "stars": 3,
+    "release": "v0.1.0-alpha.1",
+    "released": "2026-08-24",
+    "files": {
+      "windows": "Extreme-G-2-ROM-Fix-Test-20260824-131929.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

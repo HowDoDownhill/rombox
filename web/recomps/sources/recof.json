@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "caixax/ReCoF",
+  "name": "ReCoF",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Cry of Fear improved version.",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "v0.2.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "recof-0.2.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -229,12 +229,16 @@ files, checksums, virus check and setup come from RomBox's own tools. recomp.fyi
   listing only when its newest release has a Windows, Linux or macOS build. Game, console and IGDB
   id are guesses. Flags: no license, archived, fork, pre-release, only installers, console still on
   sale. At most 40 new a run.
-- **Build** (`tools/recomps/build_index.py`, nightly): for each `listed` recomp, the newest
+- **Build** (`tools/recomps/build_index.py`, four times a day): for each `listed` recomp, the newest
   release, the Windows and Linux file with GitHub's published sha256, the license, stars, and
   `recomplauncher.json` from the release or the repo at that tag. A new release of a recomp whose
   current release was checked waits under `next`; the checked one stays on offer. A recomp seen
   for the first time is offered at once with `pending` files, which RomBox won't install. An
-  unchanged release reuses yesterday's details (about one API request per recomp a night).
+  unchanged release reuses yesterday's details (about one API request per recomp).
+  Each run asks about at most 450 recomps (`--max-checks`): new ones first, then the ones with the
+  oldest `checked` date. The rest keep their entry, with details from their listing. The Actions
+  token allows 1,000 requests an hour, and the list passed 2,500 recomps on 2026-12-14, so every
+  recomp is asked about every day or two.
   Output `recomps/index.json` keeps the catalog's field names and holds the recipes too, so
   switching RomBox is a change of address.
 - **GitLab** (2026-12-13): a listing with `"host": "gitlab.com"` is read through GitLab's API in
@@ -248,13 +252,25 @@ files, checksums, virus check and setup come from RomBox's own tools. recomp.fyi
   most-starred recomps first; a file VirusTotal hasn't seen becomes `unknown` and is retried once a
   day at the hour its checksum picks. 3+ engines red, any flag yellow, none green. Nothing is
   uploaded. A waiting release replaces the offered one once every file is green, or yellow with
-  its sha256 in the listing's `cleared` (which also marks it `reviewed` for RomBox).
+  its sha256 in the listing's `cleared` (which also marks it `reviewed` for RomBox). A flagged
+  file records the engines and their verdicts in `flagged_by`. From 2026-12-14 only green files
+  are offered: no new yellow file is cleared (project owner's decision).
 - **Review:** discovery commits to one standing branch, `recomps/found`, with one draft pull
   request. Setting a listing to `listed` and merging lists it.
+- **Listing rules** (`tools/recomps/review.py`, after discovery; decided 2026-12-13 and 14): a
+  recomp or port of a game with a PC build is listed, including consoles still on sale, projects
+  without a license, installer-only releases and accounts that publish hundreds of recomps.
+  Rejected with a reason: app stores, launchers, tools and toolchains, mod managers, resource
+  packs, add-ons for another port (mods, online play, patches, repackaged AppImages), builds that
+  only run on a console (PS5 packages, Vita, Wii U, Xbox Developer Mode), and programs that aren't
+  games. A candidate whose game or console can't be worked out stays `new` for a person. The game
+  name comes from the project's `.recomp.json`, then RecompLauncher's list, then the description.
+  `build/recomps/review.md` sums up each run for the person checking it.
 - **Requests:** issue forms "Request a recomp" and "List my recomp". A labelled issue runs
   discovery for just the requests at once. `recomps/request/` on gh-pages forwards to the form
   with `?game=` filled in, for a link from inside RomBox.
-- **Running:** `.github/workflows/recomp-list.yml`, nightly at 06:17 UTC, on every push to main
+- **Running:** `.github/workflows/recomp-list.yml`: the build at 00:17, 06:17, 12:17 and 18:17 UTC,
+  discovery at 06:17, on every push to main
   that touches `web/recomps/` or `tools/recomps/`, and on request issues. The build publishes
   `index.json`, `recipes.json` and the request page to gh-pages when they changed.
 

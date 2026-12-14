@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "holdmysocks/rusty-mcla",
+  "name": "rusty-mcla",
+  "game": "Midnight Club: Los Angeles Complete Edition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of Midnight Club: Los Angeles (Complete Edition). Bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 133,
+    "release": "v0.25.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "RustyMCLA.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

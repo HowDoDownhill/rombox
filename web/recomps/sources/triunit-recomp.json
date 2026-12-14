@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "macielrecomp/triunit-recomp",
+  "name": "triunit-recomp",
+  "game": "Mortal Kombat",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Static recompiler for TMS34010 arcade boards (T-Unit, Wolf Unit): turns the program of your own ROM into native C++ for Windows, generated and built locally. Visual setup, CRT filters, VRR. No game files included.",
+    "license": "BSD-3-Clause",
+    "stars": 34,
+    "release": "v0.33.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "TriUnit-Recomp-v0.33.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

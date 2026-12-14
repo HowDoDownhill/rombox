@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nextcode4u/jEnesisDS-Decomp-REA",
+  "name": "jEnesisDS-Decomp-REA",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "REA and Ghidra analysis of jEnesisDS 0.7.4 with a byte-matching devkitARM r20 rebuild",
+    "license": null,
+    "stars": 0,
+    "release": "20261120",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "jEnesisDS-descriptive-handoff-20261120.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

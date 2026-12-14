@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "leonardwohl/crystal-legacy-gen1recomp",
+  "name": "crystal-legacy-gen1recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "dev",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "crystal_legacy_encounters-0.5.1-dev.59.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

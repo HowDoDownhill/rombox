@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "CBJaxxx/Recomp360",
+  "name": "Recomp360",
+  "game": "Recomp360: an Xbox 360 style dashboard and store for",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Recomp360: an Xbox 360 style dashboard and store for recompiled Xbox 360 games",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "Recomp360-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

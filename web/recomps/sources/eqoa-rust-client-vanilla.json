@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "DabDavis/eqoa-rust-client-vanilla",
+  "name": "eqoa-rust-client-vanilla",
+  "game": "EverQuest Online Adventures",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "EverQuest Online Adventures: Frontiers client in Rust, ported from the matching decomp, without mods. No game data included.",
+    "license": "AGPL-3.0",
+    "stars": 9,
+    "release": "dev",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "eqoa-vanilla-windows-x86_64.zip",
+      "linux": "eqoa-vanilla-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

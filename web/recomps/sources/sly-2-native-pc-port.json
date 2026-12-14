@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "tanihad/Sly-2-Native-Pc-port",
+  "name": "Sly-2-Native-Pc-port",
+  "game": "Sly 2: Band of Thieves",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Sly 2: Band of Thieves as a native Windows game. Unofficial fan port, bring your own disc.",
+    "license": null,
+    "stars": 7,
+    "release": "v0.1.1247",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Sly2-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

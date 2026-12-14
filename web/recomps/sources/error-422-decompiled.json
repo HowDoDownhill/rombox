@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "gibbiandod/Error-422-Decompiled",
+  "name": "Error-422-Decompiled",
+  "game": "Minecraft mod",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "This is the decompiled version of the Minecraft mod port of Error 422",
+    "license": null,
+    "stars": 0,
+    "release": "1.0",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "error422.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

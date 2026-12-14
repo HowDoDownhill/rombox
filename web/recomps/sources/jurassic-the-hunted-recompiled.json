@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PopSmokeThe2nd/jurassic-the-hunted-recompiled",
+  "name": "jurassic-the-hunted-recompiled",
+  "game": "Jurassic: The Hunted",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows recompilation of Jurassic: The Hunted (Xbox 360) with ReXGlue. Code only; bring your own game.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v2.0.0",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "JurassicTheHunted-v2.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

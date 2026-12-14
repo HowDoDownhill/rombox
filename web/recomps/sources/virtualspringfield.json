@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/virtualspringfield",
+  "name": "virtualspringfield",
+  "game": "Simpsons: Virtual Springfield",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of The Simpsons: Virtual Springfield (1997) to native C, on the pcrecomp toolkit. Bring your own copy; no game files or generated source in the repo.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.0-alpha.1",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "VirtualSpringfield-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

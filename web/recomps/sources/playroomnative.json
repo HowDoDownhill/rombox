@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "KakaoXI/PlayroomNative",
+  "name": "PlayroomNative",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Astro's Playroom (PS5, PPSA01325) on Windows via AnyKyty: build scripts, game patches and notes. No game files included.",
+    "license": "GPL-2.0",
+    "stars": 53,
+    "release": "v0.3.12-preview",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "PlayroomNative-v0.3.12-preview-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

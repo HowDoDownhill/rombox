@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Tokatta007/OpenTM2",
   "name": "OpenTM2",
-  "game": null,
-  "origin": null,
+  "game": "Twisted Metal 2",
+  "origin": "ps1",
   "igdb": null,
   "found": {
     "where": [

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "baldosa/uniracers-recomp",
+  "name": "uniracers-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "uniracers-recomp",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.4.1",
+    "released": "2026-10-09",
+    "files": {
+      "windows": "uniracers-windows-x64.zip",
+      "linux": "uniracers-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

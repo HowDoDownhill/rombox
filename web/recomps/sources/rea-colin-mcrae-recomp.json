@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "akitaonrails/rea-colin-mcrae-recomp",
+  "name": "rea-colin-mcrae-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental attempt at using REA to recreate the original Colin McRae Rally in Rust",
+    "license": null,
+    "stars": 11,
+    "release": "v0.1.10",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Colin-McRae-Rally-Modern-v0.1.10-windows-x86_64.zip",
+      "linux": "Colin-McRae-Rally-Modern-v0.1.10-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

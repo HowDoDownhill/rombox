@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/DK3SNESRecomp",
+  "name": "Donkey Kong Country 3 Recomp",
+  "game": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Donkey Kong 3 SNES Recompilation",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.2.2",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "donkeykongcountry3-0.2.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

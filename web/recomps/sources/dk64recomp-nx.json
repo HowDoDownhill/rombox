@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Trinalord777/DK64Recomp-NX",
   "name": "DK64Recomp-NX",
-  "game": null,
+  "game": "Donkey Kong 64",
   "origin": "n64",
   "igdb": null,
   "found": {

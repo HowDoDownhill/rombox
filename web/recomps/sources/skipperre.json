@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jjmhalew/SkipperRE",
+  "name": "SkipperRE",
+  "game": "Skipper & Skeeto in Pretpark",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Skipper & Skeeto in Pretpark native w11 versie",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.0.1",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "SkipperRE-v1.0.1-windows.zip",
+      "linux": "SkipperRE-v1.0.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

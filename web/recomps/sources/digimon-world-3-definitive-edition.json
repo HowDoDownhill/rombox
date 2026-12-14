@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "al4xdev/digimon-world-3-definitive-edition",
   "name": "digimon-world-3-definitive-edition",
-  "game": null,
+  "game": "Digimon World 3",
   "origin": "ps1",
   "igdb": null,
   "found": {

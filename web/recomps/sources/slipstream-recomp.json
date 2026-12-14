@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Slipstream-Recomp",
+  "name": "Slipstream-Recomp",
+  "game": "Capcom's 1995 arcade racer Slip Stream",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Native recompilation of Capcom's 1995 arcade racer Slip Stream (Sega System 32, Brazil 950515). V60 program translated to C with arcade-decomp, System 32 board model, MSM6253 analog controls, SDL2 port and MAME frame-by-frame validation. ROM-free source under PolyForm Noncommercial; work in progress, not yet playable. No ROMs or BIOS included.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0-dev",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "SlipStream-Windows-x64-Dev.zip",
+      "linux": "SlipStream-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

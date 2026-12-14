@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "mdonaberger/hwh-decompiled",
+  "name": "hwh-decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "decomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A machine-assisted, preservation-focused decompilation and static recompilation effort for 'Hollywood High' (1996), by Theatrix Interactive. It runs natively on Windows, MacOS ARM64, and Linux (AppImage), and includes a clean-room re-implementation of a famous early TTS engine.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.9.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Hollywood_High-Windows-x64.exe",
+      "linux": "Hollywood_High-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

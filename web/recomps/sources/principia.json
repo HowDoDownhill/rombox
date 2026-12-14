@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Bithack/principia",
+  "name": "principia",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open source physics-based sandbox game with electronic circuitry, mechanics, robots, puzzles, Lua scripting and more.",
+    "license": "NOASSERTION",
+    "stars": 439,
+    "release": "2026.10.22",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "principia_2026.10.22_win64.7z",
+      "linux": "principia_2026.10.22_x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

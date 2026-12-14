@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "johnnygentoo/MaxiboostPort",
+  "name": "MaxiboostPort",
+  "game": "Mobile Suit Gundam: Extreme Vs. Maxi Boost ON - Collector's Edition",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Linux port of MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON (PS4). Bring your own legal dump; no game files included.",
+    "license": "GPL-2.0",
+    "stars": 12,
+    "release": "v0.1",
+    "released": "2026-10-23",
+    "files": {
+      "linux": "MAXIBOOST-ON-mbport-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

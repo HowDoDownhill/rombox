@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Mega-Man-The-Power-Fighters-Recomp",
+  "name": "Mega Man 2: The Power Fighters Recomp",
+  "game": "Mega Man 2: The Power Fighters",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Native Windows/Linux recomp port of Mega Man 2: The Power Fighters (CPS-2), made with cps2recomp. You supply your own megaman2 ROM set.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0-beta.1",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "Mega-Man-2-The-Power-Fighters-windows-x64.zip",
+      "linux": "Mega-Man-2-The-Power-Fighters-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

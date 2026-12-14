@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "j0braun/overbright",
+  "name": "overbright",
+  "game": "Need for Speed: Underground 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Reimplementation of Need for Speed: Underground 2 (2004) in Rust and wgpu.",
+    "license": "GPL-3.0",
+    "stars": 102,
+    "release": "v0.10.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "overbright-0.10.0-windows-x86_64.zip",
+      "linux": "overbright-0.10.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

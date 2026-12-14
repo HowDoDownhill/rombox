@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/Splashdown-Recompiled",
+  "name": "Splashdown-Recompiled",
+  "game": "Splashdown",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Splashdown (Xbox) for Windows, built with XboxXBERecomp. No game data included.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.1.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Splashdown-v1.1.0-Windows-x64.zip",
+      "linux": "Splashdown-v1.1.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

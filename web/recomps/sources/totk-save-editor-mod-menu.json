@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "chamoy223/totk-save-editor-mod-menu",
+  "name": "totk-save-editor-mod-menu",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "In-game mod menu and save editor for the Tears of the Kingdom PC recompile (v1.4.3). Cheats, fly, spawning, teleport, buffs, gear editing, gravity and time control as a Vulkan overlay, plus a Windows save editor. No game files included: data is extracted from your own copy.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "TotK-Mod-Menu-1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

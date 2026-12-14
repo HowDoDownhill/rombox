@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "TheWishin/T5DROnline",
+  "name": "T5DROnline",
+  "game": "Tekken 5: Dark Resurrection Online",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Tekken 5 Dark Resurrection Online Native Port",
+    "license": "NOASSERTION",
+    "stars": 133,
+    "release": "v1.2.5",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "T5DR-Online-1.2.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

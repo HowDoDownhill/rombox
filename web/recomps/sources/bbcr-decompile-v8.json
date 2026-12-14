@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Nicecoolkidd/BBCR-DECOMPILE-V8",
+  "name": "BBCR-DECOMPILE-V8",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Just go to unity hub i recommended unity editor 2020.3.36f1!",
+    "license": "Unlicense",
+    "stars": 1,
+    "release": "baldi",
+    "released": "2025-02-27",
+    "files": {
+      "windows": "ReShade_Setup_6.4.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

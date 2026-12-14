@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "patchzyy/Wiicompiled",
+  "name": "WiiCompiled",
+  "game": "Mario Kart Wii",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Wiicompiled",
+    "license": "GPL-3.0",
+    "stars": 1526,
+    "release": "v0.9.10",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "WiiCompiled-Setup.exe",
+      "linux": "WiiCompiled-Setup-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "antoniomoscato1512/Recomp-of-Nintendogs-Cats-Golden-Retriever-New-Friends-",
+  "name": "Recomp-of-Nintendogs-Cats-Golden-Retriever-New-Friends-",
+  "game": "Nintendogs + Cats: Golden Retriever & New Friends",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recomp of Nintendogs + Cats: Golden Retriever & New Friends for 3DS, with Zakuro",
+    "license": null,
+    "stars": 0,
+    "release": "Game",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Nintendogs.+.Cats.-.Golden.Retriever.New.Friends.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "alexa-w/decompetitivifier",
+  "name": "decompetitivifier",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Firefox extension that removes the \"Social News\" and \"Leaderboard\" sections entirely from the Puzzmo dashboard, and the \"Leaderboard\" section from every puzzle",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2023-12-14",
+    "files": {
+      "windows": "decompetitivifier-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

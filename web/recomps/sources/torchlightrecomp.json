@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "retrogameworld/TorchlightRecomp",
+  "name": "Torchlight Recompiled",
+  "game": "Torchlight",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Torchlight Xbox 360 Recomp",
+    "license": null,
+    "stars": 23,
+    "release": "v1.2",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "Torchlight-Recompiled-v1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

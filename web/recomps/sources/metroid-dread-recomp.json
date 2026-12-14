@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "yozander2009-stack/Metroid-Dread-Recomp",
   "name": "Metroid-Dread-Recomp",
-  "game": null,
+  "game": "Metroid Dread",
   "origin": "switch",
   "igdb": null,
   "found": {

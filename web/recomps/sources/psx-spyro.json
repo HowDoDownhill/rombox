@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/psx-spyro",
+  "name": "psx-spyro",
+  "game": "Spyro the Dragon, Spyro 2: Ripto's Rage! and Spyro: Year of the Dragon",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Spyro the Dragon (PS1), built on the psxport static-recompilation framework. Supply your own disc.",
+    "license": "MIT",
+    "stars": 18,
+    "release": "v0.2.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Spyro_Classic_Collection-v0.2.0-windows-x86_64.zip",
+      "linux": "Spyro_Classic_Collection-v0.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

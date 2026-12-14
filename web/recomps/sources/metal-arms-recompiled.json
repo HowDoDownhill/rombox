@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "matheussvml/Metal-Arms-Recompiled",
+  "name": "Metal-Arms-Recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "MetalArmsRecompiled-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

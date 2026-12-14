@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "officialmelon/OpenWheels",
+  "name": "OpenWheels",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open source implementation of the mobile version of Happy Wheels.",
+    "license": "NOASSERTION",
+    "stars": 20,
+    "release": "v0.5.8",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "OpenWheels-windows.zip",
+      "linux": "OpenWheels-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

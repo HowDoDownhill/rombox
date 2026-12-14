@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Forstepp/dll-decompil-modefed",
+  "name": "dll-decompil-modefed",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "Program_decompiler",
+    "released": "2026-04-08",
+    "files": {
+      "windows": "dll_scanner.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

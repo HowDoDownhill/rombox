@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "G30vamv/MH3U-NativePC",
   "name": "MH3U-NativePC",
-  "game": null,
+  "game": "Monster Hunter 3 Ultimate",
   "origin": "wii",
   "igdb": null,
   "found": {

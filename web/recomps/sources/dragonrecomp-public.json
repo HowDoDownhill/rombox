@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "DerianCardenas/DragonRecomp-Public",
+  "name": "DragonRecomp-Public",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Static recompiler for NES, SNES, Game Boy, and Game Boy Advance binaries into native C99 with SDL3 runtime & studio",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "DragonRecomp-Studio-v1.0.0-windows-x64.zip",
+      "linux": "DragonRecomp-Studio-v1.0.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

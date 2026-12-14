@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "billtookahit420/PS2-Native-Recomp-Tools",
+  "name": "PS2-Native-Recomp-Tools",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "PS2NativeRecompTools.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "God-Hand-Rearmed/God-Hand-Rearmed",
+  "name": "God-Hand-Rearmed",
+  "game": "God Hand",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "God Hand: Rearmed (Project Kamite) is an unofficial native PC port of the PS2 cult classic, built by static recompilation. No game data included. Play your own damn copy!",
+    "license": "GPL-3.0",
+    "stars": 308,
+    "release": "tester-build",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "GHR-tester-dfb9640-1797175458.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of LasVola/godhand-recomp",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "second-save/persona-digital-collection-recomp",
+  "name": "persona-digital-collection-recomp",
+  "game": "Megami Ibunroku Persona Digital Collection",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation + English translation of Megami Ibunroku Persona Digital Collection (1998, Director 5) for macOS, Linux and Windows. No game data included.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "PersonaDC-1.0.0-Windows-x64.zip",
+      "linux": "PersonaDC-1.0.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

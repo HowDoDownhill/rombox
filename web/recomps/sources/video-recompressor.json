@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "fejikso/video_recompressor",
+  "name": "video_recompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "FFmpeg-powered desktop app for easily recompressing large video files, like those from smartphones. Apply filters such as resizing, trimming, and denoising to save storage space.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.5.8",
+    "released": "2025-11-20",
+    "files": {
+      "windows": "Video.Reprocessor_0.5.8_x64-setup.exe",
+      "linux": "Video.Reprocessor_0.5.8_amd64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

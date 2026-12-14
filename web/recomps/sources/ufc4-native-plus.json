@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "abdullah-tech7/UFC4-Native-Plus",
+  "name": "UFC4-Native-Plus",
+  "game": "EA Sports UFC 4",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Community fork of UFC4-PC-Port with US/EU support, performance and stability improvements, optional DLC patch, and a dedicated launcher. Game files are not included.",
+    "license": "GPL-2.0",
+    "stars": 76,
+    "release": "1.3.2",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "UFC4-Native-Plus-v1.3.2--windows.zip",
+      "linux": "UFC4-Native-Plus-v1.3.2--Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of schans-arg/UFC4-PC-Port"
+    ]
+  }
+}

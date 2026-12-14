@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mario-ttide/Inhale",
+  "name": "Inhale",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 147,
+    "release": "v0.8.2",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "Inhale-Windows-x64.zip",
+      "linux": "Inhale-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

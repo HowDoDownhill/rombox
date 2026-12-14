@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "arsdaemonia-design/Gen1Recomp-ZoneDisplay",
+  "name": "Gen1Recomp-ZoneDisplay",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v2.1",
+    "released": "2026-08-09",
+    "files": {
+      "windows": "Gen1Recomp-ZoneDisplayposition-config.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

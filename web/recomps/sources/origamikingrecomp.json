@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "WenVil/OrigamiKingRecomp",
+  "name": "OrigamiKingRecomp",
+  "game": "Paper Mario: The Origami King",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "OrigamiKing Recomp Project",
+    "license": "NOASSERTION",
+    "stars": 26,
+    "release": "v0.1.0-beta.6",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "OrigamiKingRecomp-v0.1.0-beta.6-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

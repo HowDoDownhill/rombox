@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mamesj/fulldex",
+  "name": "ssrecomp",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "FullDex: an all-in-one launcher for DS, GBA and 3DS games on PC, Mac, Steam Deck, Android, iPhone and Switch. Widescreen, 60 fps. Bring your own ROMs.",
+    "license": "GPL-3.0",
+    "stars": 1704,
+    "release": "fulldex-native-builder-1.9.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "FullDex-Native-WinKit-1.9.2.zip",
+      "linux": "FullDex-Native-Builder-1.9.2-linux.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of ClickingMaster/ssrecomp"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

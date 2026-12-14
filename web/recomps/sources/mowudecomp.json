@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MohistMC/MoWuDecomp",
+  "name": "MoWuDecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "循墨家五行之道，解数字代码之困",
+    "license": "Apache-2.0",
+    "stars": 2,
+    "release": "dev",
+    "released": "2025-05-29",
+    "files": {
+      "windows": "MoWuDecomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

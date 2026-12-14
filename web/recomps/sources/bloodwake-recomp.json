@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "minimalice92/bloodwake-recomp",
   "name": "bloodwake-recomp",
-  "game": null,
+  "game": "Blood Wake",
   "origin": "xbox",
   "igdb": null,
   "found": {

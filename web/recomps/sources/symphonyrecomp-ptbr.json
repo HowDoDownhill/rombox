@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "chawpsthiago/SymphonyRecomp-PTBR",
+  "name": "SymphonyRecomp-PTBR",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Tradução PT-BR do Castlevania: Symphony of the Night para o SymphonyRecomp",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "SOTN-Recomp-PTBR-v1.0-instalador-bat.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

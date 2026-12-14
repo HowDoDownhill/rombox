@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "JNechaevsky/CRY",
+  "name": "CRY",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "CRY is a non-conservative recreation of Jaguar Doom for PC.",
+    "license": "GPL-2.0",
+    "stars": 22,
+    "release": "nightly",
+    "released": "2025-11-10",
+    "files": {
+      "windows": "cry-win64.zip",
+      "linux": "cry-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

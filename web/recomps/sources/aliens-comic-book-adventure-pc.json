@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "kingzmanh/aliens-comic-book-adventure-pc",
+  "name": "aliens-comic-book-adventure-pc",
+  "game": "Aliens: A Comic Book Adventure",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Aliens: A Comic Book Adventure (1995) via static recompilation - bring your own CDs and the 1.03 update",
+    "license": null,
+    "stars": 3,
+    "release": "v0.2.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "Aliens-PC-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

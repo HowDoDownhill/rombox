@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "bigevilmods/World-of-Magic-Starring-Mickey-Mouse",
+  "name": "World-of-Magic-Starring-Mickey-Mouse",
+  "game": "Kid Dracula",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "World of Magic Starring Mickey Mouse Recomp",
+    "license": null,
+    "stars": 0,
+    "release": "release",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "WorldOfMagic.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

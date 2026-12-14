@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "nextcore/zenoengine",
+  "name": "zenoengine",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "ZenoEngine adalah aplikasi native dengan runtime berperforma tinggi yang dirancang untuk membangun aplikasi web tanpa recompile via script .zl (Zenolang), dengan arsitektur modular dan DB agnostik (MySQL/Postgres/SQLite/MSSQL), sistem templating Zeno Blade, dan bisa diextend via plugin. ",
+    "license": "Apache-2.0",
+    "stars": 3,
+    "release": "v0.7.1",
+    "released": "2026-02-13",
+    "files": {
+      "windows": "zenoengine-0.7.1-binary.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ElKev118/summitstrike-recomp",
+  "name": "summitstrike-recomp",
+  "game": "Tom Clancy's Ghost Recon 2: Summit Strike",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Tom Clancy's Ghost Recon 2: Summit Strike (Xbox) via static recompilation — Vulkan renderer, up to 6x resolution, SMAA, FSR 1. Bring your own game files",
+    "license": null,
+    "stars": 33,
+    "release": "v1.1",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "SummitStrike-v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

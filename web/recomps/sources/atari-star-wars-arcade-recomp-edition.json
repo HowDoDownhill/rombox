@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "zerdarker/ATARI-STAR-WARS-Arcade-RECOMP-edition",
+  "name": "ATARI-STAR-WARS-Arcade-RECOMP-edition",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "ATARI Star Wars Arcade — Recomp Edition: Atari's Star Wars (1983) and The Empire Strikes Back (1985) recompiled for PC - true 16:9, vector options menu, 120 Hz+, autofire, yoke support. Bring your own MAME ROMs.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v1.9",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "Atari-Star-Wars-Arcade-RE-v1.9-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

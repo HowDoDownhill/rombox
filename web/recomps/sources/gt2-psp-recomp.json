@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "gutster95/gt2-psp-recomp",
+  "name": "gt2-psp-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Static recompiler bringing Gran Turismo 2 (PS1) to the PSP. No game data included.",
+    "license": "MIT",
+    "stars": 19,
+    "release": "v0.1",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "gt2-psp-converter-v0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

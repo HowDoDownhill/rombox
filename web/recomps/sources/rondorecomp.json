@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gminustwo/RondoRecomp",
+  "name": "RondoRecomp",
+  "game": "Castlevania: Rondo of Blood",
+  "origin": "pce",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 104,
+    "release": "v1.6",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "RondoRecomp-1.6-windows-x64-update-zig0.17.0.zip",
+      "linux": "RondoRecomp-1.6-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

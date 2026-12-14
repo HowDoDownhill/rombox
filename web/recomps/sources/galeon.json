@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "miguelsb-dev/galeon",
+  "name": "galeon",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Galeón pirata — launcher local para biblioteca de PC, ports de consolas y amigos",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Galeon-Portable-1.0.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

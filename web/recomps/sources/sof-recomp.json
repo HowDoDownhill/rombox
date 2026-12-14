@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/sof-recomp",
+  "name": "sof-recomp",
+  "game": "Soldier of Fortune",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Soldier of Fortune (Raven, 2000; GOG 1.07f) to native C on pcrecomp. Bring your own copy.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "SoF-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ilariodeangelis77/ZigguratRecomp",
+  "name": "ZigguratRecomp",
+  "game": "ZiGGURAT",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial native PC port of ZiGGURAT (2012, iOS) - bring your own copy of the game",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.9.1",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "ZigguratRecomp-0.9.1-windows-x64.zip",
+      "linux": "ZigguratRecomp-0.9.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

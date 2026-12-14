@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "frost662/Persona-5-Royal-switch-recomp-for-pc",
+  "name": "Persona-5-Royal-switch-recomp-for-pc",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Its a recomp project to recompile your switch P5R into native windows app.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "p5r-Windows.recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

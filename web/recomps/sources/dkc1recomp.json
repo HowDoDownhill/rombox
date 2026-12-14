@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "elliotttate/DKC1Recomp",
+  "name": "DKC1Recomp",
+  "game": "Donkey Kong Country",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Donkey Kong Country (SNES USA v1.0) with native widescreen presentation and deterministic debugging tools",
+    "license": "MIT",
+    "stars": 321,
+    "release": "v0.0.17",
+    "released": "2026-09-19",
+    "files": {
+      "windows": "DKC1Recomp-v0.0.17-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

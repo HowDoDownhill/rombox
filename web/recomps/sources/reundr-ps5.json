@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "bystritskiy/reUndr-ps5",
+  "name": "reUndr-ps5",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Need for Speed: Underground (Xbox), statically recompiled for PS5. Bring your own game.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "01.003.000",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "PPSA99025-01.003.000.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

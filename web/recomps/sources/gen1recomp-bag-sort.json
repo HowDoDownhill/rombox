@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "eduardocalafell/gen1recomp-bag-sort",
+  "name": "gen1recomp-bag-sort",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Sort your Pokemon Gen1Recomp bag by name, quantity, type, or how recently you got each item — press START in the bag.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-08-07",
+    "files": {
+      "windows": "bag_sort-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

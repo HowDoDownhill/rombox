@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Heromachine/AlienResurrection-Recompilation",
+  "name": "AlienResurrection-Recompilation",
+  "game": "Alien Resurrection",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 40,
+    "release": "v0.3.0",
+    "released": "2026-10-01",
+    "files": {
+      "linux": "AlienResurrectionRecompilation-v0.3.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

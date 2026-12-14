@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "negroISO/doax3-fortune-pc",
+  "name": "DOAX3 Fortune PC",
+  "game": "Dead or Alive Xtreme 3 Fortune",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Experimental DOAX3 Fortune CUSA04555 1.19 Windows/Vulkan source port. Bring your own game data; optional NR, no frame generation.",
+    "license": "GPL-2.0",
+    "stars": 30,
+    "release": "windows-native-2026.12.03.1",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "DOAX3-Fortune-Windows-native-x86_64-candidate.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

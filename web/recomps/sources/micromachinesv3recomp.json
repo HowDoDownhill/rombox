@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "BenGlut/MicroMachinesV3Recomp",
+  "name": "MicroMachinesV3Recomp",
+  "game": "Micro Machines V3",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Micro Machines V3 (PS1, PAL) native port by static recompilation with psxrecomp. No game data: bring your own disc.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MicroMachinesV3Recomp-0.2.0-windows-x64.zip",
+      "linux": "MicroMachinesV3Recomp-0.2.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

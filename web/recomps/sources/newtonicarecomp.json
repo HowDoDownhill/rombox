@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ilariodeangelis77/NewtonicaRecomp",
+  "name": "NewtonicaRecomp",
+  "game": "Newtonica",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial native PC port of Newtonica (2008, iPhone) - bring your own copy of the game",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "NewtonicaPC-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/ghost-in-the-shell-recomp",
+  "name": "ghost-in-the-shell-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Portable PSXRecomp setup candidate. Owned game disc and retail BIOS required.",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "ghost-in-the-shell-0.1.4-windows-x64.zip",
+      "linux": "ghost-in-the-shell-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

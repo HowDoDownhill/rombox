@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ONLYUSEmeFEET/frogger-1997-recomp",
+  "name": "frogger-1997-recomp",
+  "game": "Frogger",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Frogger (1997) Windows 11 Native Recomp – High-FPS, 16:9 Widescreen, 4P Local & TCP/IP Network Race, 3D Frog Customizer",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.3.3",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "frogger-1997-recomp-v1.3.3-windows-x86.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

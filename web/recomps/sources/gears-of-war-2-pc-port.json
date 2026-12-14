@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "santiquiroz/gears-of-war-2-pc-port",
   "name": "gears-of-war-2-pc-port",
-  "game": null,
+  "game": "Gears of War 2",
   "origin": "x360",
   "igdb": null,
   "found": {

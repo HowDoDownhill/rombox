@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "FIZL0/openmx",
+  "name": "openmx",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "openMX: a remaster and rewrite of MX Unleashed (PS2 motocross) for PC, Steam Deck and the browser, with online play and mods (MX vs. ATV Unleashed tracks too)",
+    "license": "GPL-3.0",
+    "stars": 22,
+    "release": "v0.30.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "openmx-windows-x86_64.zip",
+      "linux": "openmx-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

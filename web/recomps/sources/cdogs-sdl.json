@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "cxong/cdogs-sdl",
+  "name": "cdogs-sdl",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Classic overhead run-and-gun game",
+    "license": "GPL-2.0",
+    "stars": 1118,
+    "release": "2.5.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "C-Dogs.SDL-2.5.0-win32.zip",
+      "linux": "C-Dogs.SDL-2.5.0-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

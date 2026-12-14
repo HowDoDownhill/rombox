@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mbracali/prj-gd-engine",
+  "name": "prj-gd-engine",
+  "game": "Guitar Hero, Guitar Hero II, Encore: Rocks the 80s and III",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "This repo contains re-implementations of guitar musical games",
+    "license": "NOASSERTION",
+    "stars": 123,
+    "release": "gdul/v1.1.19",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "gdul-1.1.19-windows-x86_64.zip",
+      "linux": "gdul-1.1.19-steamdeck-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LucretiaArc/Decomplicator",
+  "name": "Decomplicator",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A tool to set up build environments for Nintendo 64 decompilation projects on Windows.",
+    "license": null,
+    "stars": 14,
+    "release": "v1.0.7",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "decomplicator_v1.0.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

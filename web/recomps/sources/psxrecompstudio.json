@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "mao2009/PSXRecompStudio",
+  "name": "PSXRecompStudio",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "I'm building PSXRecompStudio, an open-source project exploring PlayStation analysis, recompilation, and native porting.  Your sponsorship supports the continued development of PSXRecompStudio and my related open-source research and development.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.0.0-alpha.2",
+    "released": "2026-09-26",
+    "files": {
+      "windows": "psxrecomp-v0.0.0-alpha.2-win-x64.zip",
+      "linux": "psxrecomp-v0.0.0-alpha.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Decomp-And-Recomp/Castle-Master-3D",
+  "name": "Castle-Master-3D",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "decomp in:name"
+    ],
+    "description": "Old unity game made by Alpha Cloud. Lightly modified to make it playable and moddable.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.2",
+    "released": "2026-08-27",
+    "files": {
+      "windows": "Castle.Master.3D.Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "GABRIELNNK/Bigodao",
+  "name": "Bigodao",
+  "game": "Wario Land: Super Mario Land 3",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation study and native port of Wario Land: Super Mario Land 3 with native widescreen support, 3D gameplay (experimental), mods support for HD tile and remastered music.",
+    "license": "MIT",
+    "stars": 37,
+    "release": "1.8.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "bigodao_1.8_win.zip",
+      "linux": "bigodao_1.8_linux_x86.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

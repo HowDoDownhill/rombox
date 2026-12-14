@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "griches/PS5_Burnout3",
+  "name": "PS5_Burnout3",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Burnout 3: Takedown on PlayStation 5: a port of Takedawn, the static recompilation of the original Xbox game. Bring your own USA disc.",
+    "license": "GPL-3.0",
+    "stars": 13,
+    "release": "v0.2.2",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "Burnout3-PS5-0.2.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

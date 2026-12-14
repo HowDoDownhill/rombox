@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "catsandsoup/2Xtreme-recomp",
+  "name": "2Xtreme-recomp",
+  "game": "2Xtreme",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "2Xtreme (PS1) static recompilation for macOS — bring your own disc",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0-preview",
+    "released": "2026-10-09",
+    "files": {
+      "windows": "2Xtreme.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

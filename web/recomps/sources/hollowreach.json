@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Anonymous-Floof/Hollowreach",
+  "name": "Hollowreach",
+  "game": "WebGL2 original",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A vibecoded voxel sandbox, built from scratch in C++ and OpenGL. Own engine, procedural world and textures, deferred lighting, synthesised audio, mob AI and LAN multiplayer. A native port of the WebGL2 original.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v2.18.0",
+    "released": "2026-09-23",
+    "files": {
+      "windows": "Hollowreach-v2.18.0-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

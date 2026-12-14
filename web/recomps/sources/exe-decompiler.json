@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "itsKayWat/Exe-Decompiler",
+  "name": "Exe-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A powerful GUI tool for decompiling and analyzing Electron-based .exe applications. Features ASAR extraction, source map analysis, and live modifications with recompilation support. Built for developers and security researchers.",
+    "license": null,
+    "stars": 37,
+    "release": "v1.0.0",
+    "released": "2026-08-27",
+    "files": {
+      "windows": "Exe-Decompiler-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

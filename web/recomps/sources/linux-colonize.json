@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "AbuDhabi/linux-colonize",
+  "name": "linux-colonize",
+  "game": "Sid Meier's Colonization",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of Sid Meier's Colonization for Linux",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "1.2.5",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "opencol-1.2.5-windows-x86_64.zip",
+      "linux": "opencol-1.2.5-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

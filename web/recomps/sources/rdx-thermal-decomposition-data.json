@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kate-liu-623/RDX-thermal-decomposition-data",
+  "name": "RDX-thermal-decomposition-data",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Data_availibility.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

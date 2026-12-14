@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "PrimeTimerer/Make-Baseball-Team-Game-Project",
+  "name": "Urban Reign — PS2 Static Recompilation",
+  "game": "Pro Yakyuu Team wo Tsukurou! 3",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Pro Yakyuu Team wo Tsukurou! 3 (PS2, SLPM-65853) by static recompilation. No game data included: bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "yktk3-2026.11.16",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "YKTK3-Korean-2026.11.16.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

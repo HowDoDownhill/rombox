@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "emerdg/Recomp-Buoy",
+  "name": "Recomp-Buoy",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A complete and interactive script that does everything to recompile any PS1 game with RecompOne. (In other words: Makes the RecompOne easier to use... Or try!)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "Beta_0.5",
+    "released": "2026-08-14",
+    "files": {
+      "windows": "recomp_bouy_en_Windows.zip",
+      "linux": "recomp_bouy_en_Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

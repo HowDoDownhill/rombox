@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElGuslml/PiratesAtWorldsEndRecomp",
   "name": "PiratesAtWorldsEndRecomp",
-  "game": null,
+  "game": "Pirates of the Caribbean: At World's End",
   "origin": "x360",
   "igdb": null,
   "found": {

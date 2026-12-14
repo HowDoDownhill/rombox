@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "irolup/skate3-nx2",
+  "name": "skate3-nx2",
+  "game": "Skate 3 static",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial Nintendo Switch 2 homebrew port of the Skate 3 static recompilation (skate3recomp). No game files included.",
+    "license": "BSD-3-Clause",
+    "stars": 8,
+    "release": "v1.0.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "skate3-nx2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "cq1307/pyc-decompiler",
+  "name": "pyc-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "pyc反编译器：Windows 拖拽式 .pyc 反编译工具",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-07-02",
+    "files": {
+      "windows": "pyc-decompiler.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

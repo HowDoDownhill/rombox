@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "pablocpas/OpenCMR2",
+  "name": "OpenCMR2",
+  "game": "Colin McRae Rally 2.0",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "Native SDL3 port of Colin McRae Rally 2.0 built from the CMR2Decomp decompilation. No game data included.",
+    "license": "GPL-3.0",
+    "stars": 258,
+    "release": "v1.9.1",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "OpenCMR2-Windows-x64.zip",
+      "linux": "OpenCMR2-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

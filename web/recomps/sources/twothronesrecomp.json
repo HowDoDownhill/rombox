@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/TwoThronesRecomp",
+  "name": "TwoThronesRecomp",
+  "game": "Prince of Persia: The Two Thrones",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Prince of Persia: The Two Thrones (Xbox) static recompilation port for PC, built on Xbox XBE Recomp",
+    "license": null,
+    "stars": 3,
+    "release": "v0.6.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "TwoThrones-v0.6.1-Windows-x64.zip",
+      "linux": "TwoThrones-v0.6.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

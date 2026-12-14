@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Lightn1ng0/bad-piggies-decompiled",
+  "name": "bad-piggies-decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "0.1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "bad-piggies-decompiled-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

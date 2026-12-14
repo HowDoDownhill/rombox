@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "0x1F9F1/Open1560",
+  "name": "Open1560",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A partial rewrite of Midtown Madness 1, primarily focused on supporting modern computers and fixing bugs.",
+    "license": "GPL-3.0",
+    "stars": 210,
+    "release": "build",
+    "released": "2023-04-19",
+    "files": {
+      "windows": "Open1560.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

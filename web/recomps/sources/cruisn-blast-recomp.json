@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "darkuni/cruisn-blast-recomp",
+  "name": "cruisn-blast-recomp",
+  "game": "Cruis'n Blast",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A Nintendo Switch recompile of a delisted game.",
+    "license": null,
+    "stars": 33,
+    "release": "v1.4",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "CruisnBlast-windows.zip",
+      "linux": "CruisnBlast-linux.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

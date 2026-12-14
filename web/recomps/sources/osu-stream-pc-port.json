@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "StickNazar/osu-stream-pc-port",
+  "name": "osu-stream-pc-port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Modified osu!stream PC build by Stickqq",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "release",
+    "released": "2026-06-02",
+    "files": {
+      "windows": "osu.stream.pc-port.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

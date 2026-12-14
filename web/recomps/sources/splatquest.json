@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "cpstest-tech/SplatQuest",
+  "name": "SplatQuest",
+  "game": "Splatoon",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "SplatQuest: unofficial native VR port of Splatoon (Wii U) for Meta Quest 3 and 3S, statically recompiled. Bring your own game dump.",
+    "license": "MPL-2.0",
+    "stars": 2,
+    "release": "v0.1.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "SplatQuest-Builder-Windows-x64.zip",
+      "linux": "SplatQuest-Builder-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

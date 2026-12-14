@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "MarkPremier/PrimeRecomp",
+  "name": "PrimeRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Barebones Recompilation for classic Mac FPS Prime Target",
+    "license": null,
+    "stars": 2,
+    "release": "v0.3-beta",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "PrimeTargetRecomp-Beta-v0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

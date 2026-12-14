@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MaxTomahawk/gen1recomp-savestates",
+  "name": "gen1recomp-savestates",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native save states for Gen1Recomp",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-08-12",
+    "files": {
+      "windows": "savestates-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Kaizer-Knuckle-Recomp",
+  "name": "Kaizer-Knuckle-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation project for Taito's classic arcade fighting game Kaiser Knuckle (Global Champion). Aims to bring the original arcade experience to modern hardware through native Windows and Steam Deck/Linux support, with an AppImage distribution planned for Linux-based systems. Please provide your own roms.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "KaiserKnuckle-Windows-x86_64.zip",
+      "linux": "KaiserKnuckle-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

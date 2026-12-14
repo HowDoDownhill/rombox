@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "KuroRaiden/Gundam-Seed-Destiny-Battle-Assault-PC-Port",
+  "name": "Gundam-Seed-Destiny-Battle-Assault-PC-Port",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GBA recomp bringing single-screen Local VS to Gundam SEED, inspired by SNES Super Game Boy multiplayer. Replaces US Password Mode with Local VS, integrates the JP roster and battle system, and adds a launcher palette editor.",
+    "license": null,
+    "stars": 5,
+    "release": "v0.1.12",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "GundamSeedDestinyBattleAssaultPC-Portable-Windows-x64-0.1.12.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

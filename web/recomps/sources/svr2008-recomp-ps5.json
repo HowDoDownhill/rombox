@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "elripalda/SvR2008-Recomp-PS5",
+  "name": "SvR2008-Recomp-PS5",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "WWE SmackDown vs. Raw 2008 on PS5: a port of nefariousjosiah's WWE-SVR2008-RECOMP, with a DualSense hub and PlayStation buttons.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "PPSA92008.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "LT-Schmiddy/zelda64recomp-python-extlibs-mod",
+  "name": "zelda64recomp-python-extlibs-mod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "CC0-1.0",
+    "stars": 2,
+    "release": "release-2.0.1",
+    "released": "2026-09-02",
+    "files": {
+      "windows": "RecompExternalPython_for_DonkeyKong64Recompiled.thunderstore.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

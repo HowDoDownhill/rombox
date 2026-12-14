@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "MiddleDucky/HP-PS-Xbox-Recomp",
+  "name": "HP: Philosopher's Stone Xbox Recomp",
+  "game": "Harry Potter and the Philosopher's Stone",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of Harry Potter and the Philosopher's Stone (Xbox) for PC",
+    "license": null,
+    "stars": 34,
+    "release": "v0.11.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "HPPS-0.11.0-NTSC_win64.zip",
+      "linux": "HPPS_0.11.0_NTSC_X86_64_LINUX_APPIMAGE.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "JoshuaDoes/pixel-tensor-audio-decompressor",
+  "name": "pixel-tensor-audio-decompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Patches mixer_paths.xml on Pixel Tensor devices to decompress the digital PCM volume.",
+    "license": null,
+    "stars": 65,
+    "release": "210",
+    "released": "2023-07-31",
+    "files": {
+      "windows": "pixel-tensor-audio-decompressor-v2.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

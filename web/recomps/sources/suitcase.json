@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Cuyler36/suitcase",
+  "name": "suitcase",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Animal Crossing: City Folk/Animal Crossing: Let's go to the City PC Port through Aurora",
+    "license": "CC0-1.0",
+    "stars": 33,
+    "release": "v0.1.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "Suitcase-v0.1.0-RUUE01_00-windows-x86_64.zip",
+      "linux": "Suitcase-v0.1.0-RUUE01_00-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

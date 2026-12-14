@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "OpenSmash-Ultimate/OpenSmash-Ultimate",
   "name": "OpenSmash-Ultimate",
-  "game": null,
-  "origin": null,
+  "game": "Super Smash Bros. Ultimate",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [

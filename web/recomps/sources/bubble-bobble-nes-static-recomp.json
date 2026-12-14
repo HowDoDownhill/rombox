@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Junior-Jones/Bubble-Bobble-NES-Static-Recomp",
+  "name": "Bubble Bobble (NES) Static Recomp",
+  "game": "Bubble Bobble",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Bubble Bobble (NES) for Windows 10 and 11. ROM not included.",
+    "license": null,
+    "stars": 7,
+    "release": "v1.1.1",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "Bubble-Bobble-NES-Static-Recomp-Windows-v1.1.1.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

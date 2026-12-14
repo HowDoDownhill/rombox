@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "maxyo/seawolves",
+  "name": "seawolves",
+  "game": "Sea Dogs: To Each His Own",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Seawolves: an unofficial Android port of Sea Dogs: To Each His Own (Корсары: Каждому своё) on a fork of Storm Engine. Needs your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v1.0.0-alpha.3",
+    "released": "2026-12-06",
+    "files": {
+      "linux": "seawolves-1.0.0-alpha.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

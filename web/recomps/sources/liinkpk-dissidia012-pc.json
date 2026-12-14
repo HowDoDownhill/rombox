@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "LiinkPK/Dissidia012-PC",
+  "name": "Dissidia012-PC",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "A native PC Remaster of Dissidia 012 Final Fantasy made entirely in C++",
+    "license": null,
+    "stars": 21,
+    "release": "v1.2.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "d012_native-windows.zip",
+      "linux": "d012_native-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

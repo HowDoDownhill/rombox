@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ToShredsYouSay/RumbleRecomp",
   "name": "RumbleRecomp",
-  "game": null,
+  "game": "Pokémon Rumble",
   "origin": "gc",
   "igdb": null,
   "found": {

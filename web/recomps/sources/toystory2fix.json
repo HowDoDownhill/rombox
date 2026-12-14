@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "grasmanek94/ToyStory2Fix",
+  "name": "ToyStory2Fix",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "AndetSTK's ToyStory2Fix fork with WinterSnowfall (d7vk) advice about max render distance value.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "version_3_0_0",
+    "released": "2026-10-04",
+    "files": {
+      "windows": "ToyStory2Fix-grasmanek94.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of Juan-Antonio-Doe/ToyStory2Fix"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

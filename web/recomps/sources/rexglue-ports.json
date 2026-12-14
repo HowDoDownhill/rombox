@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "batatinhafcbatatinha-pixel/rexglue-ports",
+  "name": "rexglue-ports",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC ports of Xbox 360 games on the ReXGlue recompiler: per-game profiles + shared native renderer, XMA audio and PC settings. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v2026.12.05.48",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "rexglue-ports-windows.zip",
+      "linux": "rexglue-ports-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

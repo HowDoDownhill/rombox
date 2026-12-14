@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "NoobClearZ/XC3Recomp",
+  "name": "XC3Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.2.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "XC3Recomp-v0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

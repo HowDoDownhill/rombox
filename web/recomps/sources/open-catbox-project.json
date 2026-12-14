@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "vVKamiVv/Open-Catbox-Project",
+  "name": "Open-Catbox-Project",
+  "game": "Umineko no Naku Koro ni Saku: Nekobako to Musou no Koukyoukyoku",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Umineko no Naku Koro ni Saku (Switch) with the Catbox English patch: an independent continuation of the shin engine, built from reverse engineering the original",
+    "license": "MPL-2.0",
+    "stars": 4,
+    "release": "v1.2.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "OpenCatbox-1.2.2-windows-x64.zip",
+      "linux": "OpenCatbox-1.2.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

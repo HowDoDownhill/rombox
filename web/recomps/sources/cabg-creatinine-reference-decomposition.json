@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "liuyi-pp/cabg-creatinine-reference-decomposition",
+  "name": "cabg-creatinine-reference-decomposition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Code and selected aggregate review materials for creatinine-reference decomposition in CABG-related ICU admissions. No patient records.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "ci-audit-2026-11-17-r3",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "Additional_file_2_Code_and_aggregates.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

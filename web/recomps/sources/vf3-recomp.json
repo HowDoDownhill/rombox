@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "mr-finster/vf3-recomp",
+  "name": "vf3-recomp",
+  "game": "Virtua Fighter 3",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Virtua Fighter 3 (Sega Model 3, 1996) for Mac, Windows and Steam Deck: the arcade's PowerPC program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf3.zip.",
+    "license": "NOASSERTION",
+    "stars": 139,
+    "release": "v0.1.23-alpha",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "VirtuaFighter3Recomp-windows.zip",
+      "linux": "VirtuaFighter3Recomp-linux-arm64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

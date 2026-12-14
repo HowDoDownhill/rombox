@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "cylonicboom/pd-friends-of-joanna",
+  "name": "pd-friends-of-joanna",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "An experimental local-multiplayer-focused fork of the Perfect Dark PC port which replaces Co-Operative and Counter-Operative with Team Missions, a new 2-4 player PvE / PvP mode.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "friends-of-joanna-v0.3.9.6",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "foj-friends-of-joanna-v0.3.9.6-x86_64-windows.zip",
+      "linux": "foj-friends-of-joanna-v0.3.9.6-x86_64-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

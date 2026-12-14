@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "BioRhythmicStudios/Maximo-GTG",
+  "name": "Maximo-GTG",
+  "game": "Maximo: Ghosts to Glory",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static Recompilation of Maximo Ghosts To Glory ",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "1.0.3",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "MaximoLauncher-1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "0herculabs/hl360-forza4",
+  "name": "hl360-forza4",
+  "game": "Forza Motorsport 4",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Forza Motorsport 4 native on PC",
+    "license": null,
+    "stars": 237,
+    "release": "v0.3.11",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "FM4-v0.3.11-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

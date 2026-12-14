@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "guideahon/BOTW-VR-RECOMP",
+  "name": "BOTW-VR-RECOMP",
+  "game": "The Legend of Zelda: Breath of the Wild",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Breath of the Wild PC-VR (OpenXR) on Savage Wind Recomp: stereo, 6DOF, VR controllers, motion combat. Bring your own game dump.",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "vr-2026.12.10.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "BOTW-VR-Recomp-alpha-2026.12.10.2-Windows.zip",
+      "linux": "BOTW-VR-Recomp-alpha-2026.12.10.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

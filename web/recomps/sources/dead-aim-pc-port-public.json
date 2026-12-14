@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "haaisexyz/dead-aim-pc-port-public",
+  "name": "dead-aim-pc-port-public",
+  "game": "Resident Evil: Dead Aim",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Fan-made native Windows port of Resident Evil: Dead Aim (PS2). Requires your own original disc image. No game data included.",
+    "license": "MIT",
+    "stars": 48,
+    "release": "v1.4.5-alpha",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DeadAimPort-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

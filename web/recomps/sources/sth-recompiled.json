@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "FlyinRabit205/STH-Recompiled",
+  "name": "STH-Recompiled",
+  "game": "Shadow the Hedgehog",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "A Recompilation of Shadow The Hedgehog (2005) for PC",
+    "license": "NOASSERTION",
+    "stars": 23,
+    "release": "v1.2",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "ShadowNativePort-v1.2-Windows.zip",
+      "linux": "ShadowNativePort-v1.2-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

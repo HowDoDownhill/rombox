@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MrMybal/CyDecompilator",
+  "name": "CyDecompilator",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Multi-engine decompiler with AI-assisted analysis, editable project reconstruction and MCP support.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.5.8",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "CyDecompilator-1.5.8-win-x64-portable-payload.zip",
+      "linux": "CyDecompilator-1.5.8-linux-x64-portable-payload.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

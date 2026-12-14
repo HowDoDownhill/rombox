@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "imjustadudegamer/Klingon-Honor-GUARD-Android-Linux",
+  "name": "Klingon-Honor-GUARD-Android-Linux",
+  "game": "Star Trek: The Next Generation - Klingon Honor Guard",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A port of the 1998 Star Trek Klingon Honor Guard FPS to android and Linux.",
+    "license": null,
+    "stars": 12,
+    "release": "v1.1.0",
+    "released": "2026-12-09",
+    "files": {
+      "linux": "KlingonHonorGuard-1.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

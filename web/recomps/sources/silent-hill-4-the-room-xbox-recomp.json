@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "AlexXT/Silent-Hill-4-The-Room-Xbox-Recomp",
+  "name": "Silent-Hill-4-The-Room-Xbox-Recomp",
+  "game": "by static",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Silent Hill 4: The Room (Xbox) Recomp - a native PC port of the Xbox version by static recompilation",
+    "license": null,
+    "stars": 11,
+    "release": "v0.2.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "SH4-Recomp-v0.2.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

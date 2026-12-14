@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Azzulin/FEW-Recomp",
+  "name": "FEW-Recomp",
+  "game": "Fire Emblem Warriors",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Fire Emblem Warriors Recomp ",
+    "license": "NOASSERTION",
+    "stars": 41,
+    "release": "v0.6.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "FEW-Recomp-v0.6.1-Windows-x64.zip",
+      "linux": "FEW-Recomp-v0.6.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

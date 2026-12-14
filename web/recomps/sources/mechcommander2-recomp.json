@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/mechcommander2-recomp",
+  "name": "mechcommander2-recomp",
+  "game": "MechCommander 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of MechCommander 2 (2001) to native C, on pcrecomp. Bring your own disc.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "MC2-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

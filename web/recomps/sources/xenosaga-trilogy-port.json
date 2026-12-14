@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "xenosagaport/xenosaga-trilogy-port",
   "name": "xenosaga-trilogy-port",
-  "game": null,
+  "game": "Xenosaga trilogy",
   "origin": "ps2",
   "igdb": null,
   "found": {

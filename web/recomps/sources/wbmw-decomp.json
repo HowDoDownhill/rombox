@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "matthewkris/wbmw-decomp",
+  "name": "wbmw-decomp",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Wonder Boy in Monster World (Genesis) as a native PC game: every routine rewritten in C and verified against the original. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "wbmw-v1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

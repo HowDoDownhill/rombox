@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "josiahg2502-glitch/TomodachiLife-recomp",
+  "name": "TomodachiLife-recomp",
+  "game": "Tomodachi Life: Living the Dream",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Tomodachi Life: Living the Dream to a native Windows program: tools and runtime only, bring your own dump",
+    "license": "GPL-3.0",
+    "stars": 134,
+    "release": "v1.0.3",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "Tomodachi-Life-PC-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

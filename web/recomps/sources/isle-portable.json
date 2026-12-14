@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "isledecomp/isle-portable",
+  "name": "isle-portable",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A portable version of LEGO Island (1997)",
+    "license": "LGPL-3.0",
+    "stars": 1117,
+    "release": "continuous",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "isle-0.1-Windows-x64.zip",
+      "linux": "isle-0.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

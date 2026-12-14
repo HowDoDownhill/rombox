@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "FOTLabs/wwe2k14-nx",
+  "name": "wwe2k14-nx",
+  "game": "WWE 2K14",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial native Nintendo Switch port of WWE 2K14 (Xbox 360) by static recompilation. Bring your own game.",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "v1.0.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "WWE2K14-NX-1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "ChronoRixun/legends-classic",
+  "name": "legends-classic",
+  "game": "X-Men Legends",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Build a PC version of X-Men Legends (2004, Xbox) from your own disc image and your own copy of X-Men Legends II. Unofficial fan project; ships no game content.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.6.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "xml1-builder-0.6.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

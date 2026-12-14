@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "haegemonia76/fepor-recomp",
+  "name": "fepor-recomp",
+  "game": "Fire Emblem: Path of Radiance",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Fire Emblem: Path of Radiance (GameCube, GFEP01). Read-only mirror of the Gitea repository.",
+    "license": "GPL-2.0",
+    "stars": 15,
+    "release": "v0.3.4",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "fepor-recomp-0.3.4-windows-x64.zip",
+      "linux": "fepor-recomp-0.3.4-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

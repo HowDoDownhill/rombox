@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ihhub/fheroes2",
+  "name": "fheroes2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "fheroes2 is a recreation of Heroes of Might and Magic II game engine",
+    "license": "GPL-2.0",
+    "stars": 3761,
+    "release": "1.1.18",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "fheroes2_windows_x64_SDL2.zip",
+      "linux": "fheroes2_ubuntu_x86-64_SDL2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "soyjxck/trails-in-the-sky-fc-recomp",
+  "name": "trails-in-the-sky-fc-recomp",
+  "game": "Legend of Heroes: Trails in the Sky",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of The Legend of Heroes: Trails in the Sky (FC) from its x86 exe to C, on pcrecomp",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.2.0-alpha",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "trails-fc-recomp-0.2.0-alpha-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

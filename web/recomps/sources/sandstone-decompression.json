@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "DBTDerpbox/Sandstone-Decompression",
+  "name": "Sandstone-Decompression",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Allows for crafting sandstone into sand",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "V1.1",
+    "released": "2024-06-24",
+    "files": {
+      "windows": "Sandstone-Decompression-V1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

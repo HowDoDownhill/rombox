@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "naante845/jar-decompiler",
+  "name": "jar-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Windows JAR decompiler GUI (CFR + Vineflower)",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-08-16",
+    "files": {
+      "windows": "JarDecompiler-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

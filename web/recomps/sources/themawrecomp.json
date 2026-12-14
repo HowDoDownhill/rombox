@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "thefixinhixon/TheMawRecomp",
+  "name": "The Maw Recomp",
+  "game": "The Maw",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Linux port of The Maw (Xbox 360 XBLA) — ReXGlue recomp with the bespoke TP Maw Launcher. Bring your own game data.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0",
+    "released": "2026-10-04",
+    "files": {
+      "linux": "TheMaw-x86_64-v1.0.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

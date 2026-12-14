@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "TheSlackbringer/dbziw-recomp",
+  "name": "dbziw-recomp",
+  "game": "Dragon Ball Z: Infinite World",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0-beta.2",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "DBZIW-v0.1.0-beta.2-windows-x64.zip",
+      "linux": "DBZIW-RECOMP-v0.1.0-beta.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

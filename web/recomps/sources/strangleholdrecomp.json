@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "recomp-arcadia/StrangleholdRecomp",
+  "name": "StrangleholdRecomp",
+  "game": "Stranglehold",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 7,
+    "release": "v0.4.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "StrangleholdRecomp-v0.4.1-Windows-x64.zip",
+      "linux": "StrangleholdRecomp-v0.4.1-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

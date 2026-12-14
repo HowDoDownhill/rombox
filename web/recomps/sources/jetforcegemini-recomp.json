@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "TK22-26/JetForceGemini-Recomp",
+  "name": "JetForceGemini-Recomp",
+  "game": "Jet Force Gemini",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows PC recompilation of Jet Force Gemini with modern mouse/keyboard and controller controls, high-refresh rendering, and easy setup. Playable release available. Requires your own game ROM; no game assets included.",
+    "license": "MIT",
+    "stars": 98,
+    "release": "v1.5.2",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "JFG-1.5.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

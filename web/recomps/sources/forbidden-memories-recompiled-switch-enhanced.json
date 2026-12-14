@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Hellsing/Forbidden-Memories-Recompiled-Switch-Enhanced",
+  "name": "Forbidden-Memories-Recompiled-Switch-Enhanced",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Native decompilation and recompilation of Yu-Gi-Oh! Forbidden Memories - Ported to Nintendo Switch",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.3.1.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "yfm-redecomp-v0.3.1.1-switch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "reason": "It's a Switch homebrew build, not a recomp of a game."
+}

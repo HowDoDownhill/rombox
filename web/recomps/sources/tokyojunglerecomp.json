@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sumeriangod/TokyoJungleRecomp",
+  "name": "TokyoJungleRecomp",
+  "game": "Tokyo Jungle",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Tokyo Jungle Recomp",
+    "license": "MIT",
+    "stars": 16,
+    "release": "v0.3.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "TokyoJungle-Recomp-v0.3.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

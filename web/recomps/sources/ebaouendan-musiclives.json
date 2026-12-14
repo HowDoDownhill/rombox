@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "BehonArt/ebaouendan_musiclives",
+  "name": "ebaouendan_musiclives",
+  "game": "Elite Beat Agents",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Elite Beat Ouendan: Music LIVES - Elite Beat Agents and both Osu! Tatakae! Ouendan games, recompiled from the DS to run natively on Windows. Bring your own cartridge dumps.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.3.3",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "eba-recomp-v1.3.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

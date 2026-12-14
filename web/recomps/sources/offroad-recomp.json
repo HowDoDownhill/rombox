@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "deten/offroad-recomp",
+  "name": "offroad-recomp",
+  "game": "Ivan \"Ironman\" Stewart's Super Off Road",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC runtime for the Super Off-Road arcade romset (bring your own files). Windows, Linux, Steam Machine.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.5.2",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "OffroadRecomp-v0.5.2-Windows-x64.zip",
+      "linux": "OffroadRecomp-v0.5.2-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "projectsawgod/sawgod",
+  "name": "sawgod",
+  "game": "The Final Fantasy Legend",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native port of the WonderSwan Color Makai Toushi SaGa (The Final Fantasy Legend), built on a cleaned static recomp",
+    "license": "CC0-1.0",
+    "stars": 24,
+    "release": "v1.1.4",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "sawgod-windows-x86_64.zip",
+      "linux": "sawgod-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

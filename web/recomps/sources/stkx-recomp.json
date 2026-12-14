@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "IShimoriginal/STKX-recomp",
+  "name": "STKX-recomp",
+  "game": "ShutokouBattleX",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recompilation of Xbox 360 title ShutokouBattleX",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.6.0",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "STKX-recomp-v0.6.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Danidark12/ValkyrieRecomp",
+  "name": "ValkyrieRecomp",
+  "game": "Valkyrie Profile",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC recompilation of Valkyrie Profile (PS1) powered by PSXRecomp. UNDUB - Support",
+    "license": null,
+    "stars": 2,
+    "release": "v1.2.0-undub",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "ValkyrieRecomp-1.2.0-undub-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of Ed1z19/ValkyrieRecomp"
+    ]
+  }
+}

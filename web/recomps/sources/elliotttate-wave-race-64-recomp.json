@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "elliotttate/wave-race-64-recomp",
+  "name": "wave-race-64-recomp",
+  "game": "Wave Race 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An AI-coded PC port of the Nintendo 64 game 'Wave Race 64'. Currently in beta.",
+    "license": "NOASSERTION",
+    "stars": 182,
+    "release": "v0.4.0-macos.3",
+    "released": "2026-09-07",
+    "files": {
+      "windows": "WaveRace64Recomp-0.4.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of danielgomesvieira2000/wave-race-64-recomp"
+    ]
+  }
+}

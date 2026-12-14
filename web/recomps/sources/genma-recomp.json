@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "rafaelkenedy/genma-recomp",
+  "name": "genma-recomp",
+  "game": "Genma Onimusha",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "genma-recomp",
+    "license": null,
+    "stars": 49,
+    "release": "v0.8.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "GenmaOnimusha-v0.8.0-win64.zip",
+      "linux": "GenmaOnimusha-v0.8.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

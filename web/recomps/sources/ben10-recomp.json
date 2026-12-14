@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "aitorcachero/Ben10-Recomp",
+  "name": "Ben10-Recomp",
+  "game": "Ben 10: Protector of Earth",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Ben 10: Protector of Earth (PS2) - Port nativo y entorno moderno para PC con graficos 4K UHD, 60 FPS, 16:9 panoramico y launcher estilo Terranigma/Snatcher Recomp",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "Ben10_Protector_of_Earth_PC_All_In_One_Portable_v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

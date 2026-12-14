@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "eduardocalafell/gen1recomp-modern-dialog",
+  "name": "gen1recomp-modern-dialog",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Modern rounded dialogue & menu boxes for Pokemon Gen1Recomp — shadow, translucency, size presets, speaker header, 6 themes + patterns.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.4.1",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "modern_dialog-0.4.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

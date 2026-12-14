@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ThatGuyMcd/DKR-R",
+  "name": "DKR-R",
+  "game": "Diddy Kong Racing",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Diddy Kong Racing - Recompiled (By ThatGuyMcd)",
+    "license": "MIT",
+    "stars": 286,
+    "release": "Version1.0.18",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "DKR-R-1.0.18-Windows-x64.zip",
+      "linux": "DKR-R-Version1.0.18-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

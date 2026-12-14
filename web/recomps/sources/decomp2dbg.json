@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "mahaloz/decomp2dbg",
+  "name": "decomp2dbg",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A plugin to introduce interactive symbols into your debugger from your decompiler",
+    "license": "BSD-2-Clause",
+    "stars": 838,
+    "release": "v4.0.0",
+    "released": "2026-02-18",
+    "files": {
+      "windows": "d2d-ghidra-plugin.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

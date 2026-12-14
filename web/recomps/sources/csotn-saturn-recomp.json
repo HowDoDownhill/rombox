@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Neguchads/csotn-saturn-recomp",
+  "name": "csotn-saturn-recomp",
+  "game": "Castlevania: Symphony of the Night",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Port experimental nativo de Castlevania Symphony of the Night Saturn: motor, recompilador, ferramentas e testes; sem arquivos do jogo.",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.1.0-preview",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "Csotn-Saturn-v0.1.0-preview-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "RodoLy/TraumaCenterSORecomp",
+  "name": "TraumaCenterSORecomp",
+  "game": "Trauma Center: Second Opinion",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Trauma Center Second Opinion Recompiled PC native",
+    "license": "GPL-3.0",
+    "stars": 19,
+    "release": "v0.2.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "TraumaCenterSO-v0.2.1-Windows-x64.zip",
+      "linux": "TraumaCenterSO-v0.2.1-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

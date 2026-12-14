@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "JojitaGamerHD/ArcadeBros1983-Recomp",
+  "name": "ArcadeBros1983-Recomp",
+  "game": "Mario Bros.",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilación nativa de Mario Bros. (1983) para Windows mediante NESRecomp.",
+    "license": null,
+    "stars": 8,
+    "release": "v1.0.10-rc.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ArcadeBros1983-Recomp-v1.0.10-rc.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

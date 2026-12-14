@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "davidptrssvea/Vampire-Night-Recomp",
+  "name": "Vampire-Night-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A full recomp with an easy installer, Sinden support, 16:9,4K, chapter select and lots more.",
+    "license": "GPL-3.0",
+    "stars": 24,
+    "release": "v0.1.7",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Vampire-Night-Recomp-Windows.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

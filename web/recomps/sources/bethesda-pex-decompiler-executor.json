@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Michael-wigontherun/Bethesda-Pex-Decompiler-Executor",
+  "name": "Bethesda-Pex-Decompiler-Executor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "https://www.nexusmods.com/skyrimspecialedition/mods/50920/",
+    "license": null,
+    "stars": 7,
+    "release": "Main1.0",
+    "released": "2021-06-07",
+    "files": {
+      "windows": "Bethesda.Pex.Decompiler.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

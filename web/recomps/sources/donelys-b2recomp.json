@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "donelysentretenimiento/Donelys-B2recomp",
+  "name": "Donelys-B2recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name"
+    ],
+    "description": "DONELYS Enhanced Edition de Bayonetta 2 Recomp para Windows: Vulkan, HDR10/scRGB preview, mods, audio y estabilidad. GPL-3.0-or-later.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.2.7-donelys-hdr-preview1",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "Donelys-B2recomp-builder-6b36c14.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

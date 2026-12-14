@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "LetsPlaymaker/vs4-2006-enhanced",
+  "name": "vs4-2006-enhanced",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Virtua Striker 4 Ver.2006 on a Windows PC, from your own disc image. Fan project, not affiliated with SEGA.",
+    "license": "GPL-3.0",
+    "stars": 69,
+    "release": "v1.3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "VS4-2006-Enhanced-v1.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

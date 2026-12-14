@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Interkarma/daggerfall-unity",
+  "name": "daggerfall-unity",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open source recreation of Daggerfall in the Unity engine",
+    "license": "MIT",
+    "stars": 3615,
+    "release": "v1.1.1-cve-2025",
+    "released": "2025-10-05",
+    "files": {
+      "windows": "dfu_windows_64bit-v1.1.1.zip",
+      "linux": "dfu_linux_64bit-v1.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

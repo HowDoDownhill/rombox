@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Blazing-Star-Recomp",
+  "name": "Blazing-Star-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "This is the recomp of the 1998 shoot em up Blazing Star for the neo geo MVS arcade board and please provide your own rom and bios",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "BlazingStar-Recomp-Windows-x64.zip",
+      "linux": "BlazingStar-Recomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

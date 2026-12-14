@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "riseio/Jet-Force-Capricorn",
+  "name": "Jet-Force-Capricorn",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Children and Dog go Pew Pew (CadgPP) - A static recompilation project of the N64 game Jet Force Gemini",
+    "license": null,
+    "stars": 10,
+    "release": "JetForceCapricorn_0.3.380",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "CadgPP-Portable.exe",
+      "linux": "CadgPP-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

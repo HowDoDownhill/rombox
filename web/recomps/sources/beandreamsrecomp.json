@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Tacitts/BeanDreamsRecomp",
+  "name": "BeanDreamsRecomp",
+  "game": "Bean Dreams",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Bean Dreams (Android) via static recompilation. No game files included: you need your own APK.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v1.1.1",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "BeanDreamsRecomp-1.1.1-windows-x64.zip",
+      "linux": "BeanDreamsRecomp-1.1.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

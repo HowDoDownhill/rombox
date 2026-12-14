@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ablindingnight/nice-crash",
+  "name": "Nice Crash",
+  "game": "Excite Truck",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Excite Truck (Wii), built from the matching decompilation. Bring your own disc: no game files included.",
+    "license": "CC0-1.0",
+    "stars": 4,
+    "release": "v0.4.4",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "NiceCrash-2026-12-13-7388634.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

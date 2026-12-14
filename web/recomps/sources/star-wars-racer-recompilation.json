@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PocketLucho/Star-Wars-Racer---Recompilation",
+  "name": "Star-Wars-Racer---Recompilation",
+  "game": "Star Wars: Racer Arcade",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 16,
+    "release": "v2026.11.21",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "StarWarsRacer-Recomp-win64.zip",
+      "linux": "StarWarsRacer-Recomp-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "codepdbh/melee360",
+  "name": "MELEE360",
+  "game": "Super Smash Bros. Melee",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Experimental native Super Smash Bros. Melee port to Xbox 360 using LibXenon and XeLL",
+    "license": null,
+    "stars": 13,
+    "release": "v0.1.0-alpha.4",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "MELEE360-v0.1.0-alpha.4-xbox360.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

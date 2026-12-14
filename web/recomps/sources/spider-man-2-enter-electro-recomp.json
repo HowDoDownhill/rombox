@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/spider-man-2-enter-electro-recomp",
+  "name": "spider-man-2-enter-electro-recomp",
+  "game": "Spider-Man 2: Enter Electro",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Spider-Man 2: Enter Electro (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v0.1.3",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "spiderman2enterelectro-0.1.3-windows-x64.zip",
+      "linux": "spiderman2enterelectro-0.1.3-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

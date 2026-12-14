@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "navasemanuel-lab/TSFP-XBE",
   "name": "TSFP-XBE",
-  "game": null,
+  "game": "TimeSplitters",
   "origin": "xbox",
   "igdb": null,
   "found": {

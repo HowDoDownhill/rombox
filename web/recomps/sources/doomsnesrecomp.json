@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Cacodemontube/DoomSNESRecomp",
+  "name": "DoomSNESRecomp",
+  "game": "Doom",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "This is a PC Recomp of the SNES Version of Doom using SNESrecomp.",
+    "license": "NOASSERTION",
+    "stars": 31,
+    "release": "v0.04",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "DoomSNESRecomp-v0.04-Windows-x64.zip",
+      "linux": "DoomSNESRecomp-v0.04-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

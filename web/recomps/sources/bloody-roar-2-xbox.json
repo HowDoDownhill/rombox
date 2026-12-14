@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/bloody-roar-2-xbox",
+  "name": "bloody-roar-2-xbox",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Run the BloodyRoar2Recomp static recompilation of Bloody Roar II on an Xbox Series X in Developer Mode: the UWP port, as a recipe you apply to your own checkout. 16:9, controller, on-screen FPS. Tested on Series X only. No disc, no C, no binaries.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.3",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "bloody-roar-2-xbox-1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

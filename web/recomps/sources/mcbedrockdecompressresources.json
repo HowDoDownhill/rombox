@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "daijunhaoMinecraft/MCBedrockDecompressResources",
+  "name": "MCBedrockDecompressResources",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "解压网易我的世界基岩互通版资源",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "1.0.0",
+    "released": "2026-05-04",
+    "files": {
+      "windows": "ResUnpack_Windows.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LegendarySavageGamer/ClockTower3Recompiled",
+  "name": "ClockTower3Recompiled",
+  "game": "Clock Tower 3",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 13,
+    "release": "1.4.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "ClockTower3Recompiled-1.4.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

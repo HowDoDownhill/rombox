@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OriginalSwayze/Streets-of-Rage-Collection-Recomp",
+  "name": "Streets-of-Rage-Collection-Recomp",
+  "game": "Streets of Rage",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 32,
+    "release": "v2.9.9",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Streets-of-Rage-Collection-Setup-v2.9.9.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

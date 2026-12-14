@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "VrilDox-Coluan/XMenMutantApocalypseRecomp",
+  "name": "XMenMutantApocalypseRecomp",
+  "game": "X-Men: Mutant Apocalypse",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "X-Men: Mutant Apocalypse (SNES, 1994) static recompilation for PC (WIP / Research Foundation)",
+    "license": null,
+    "stars": 0,
+    "release": "v0.6.0-alpha",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "XMenMutantApocalypseRecomp-v0.6.0-alpha-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

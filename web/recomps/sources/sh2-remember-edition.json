@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Loquendero-Dev/SH2-Remember-Edition",
+  "name": "SH2-Remember-Edition",
+  "game": null,
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Silent Hill 2 (2001) for PS Vita: a native port at a stable 60 FPS and 960×544, converted from your own PC copy. No game files included.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.00",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "SH2RE-Guide.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

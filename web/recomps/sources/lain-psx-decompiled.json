@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Y0oshi/lain-psx-decompiled",
+  "name": "lain-psx-decompiled",
+  "game": "Serial Experiments Lain",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Decompilation of Serial Experiments Lain (PlayStation) and a native Windows, macOS and Linux client ",
+    "license": "MIT",
+    "stars": 193,
+    "release": "v0.2.0",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "Lain-windows.zip",
+      "linux": "Lain-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

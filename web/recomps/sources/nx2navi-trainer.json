@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "Miragui/NX2navi-Trainer",
+  "name": "NX2navi-Trainer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Transparent trainer and real-time memory overlay for NX2navi (Ocarina of Time PC port)",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "NX2navi_Trainer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

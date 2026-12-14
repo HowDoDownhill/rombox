@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kuriimusoftcake/Silent-Hill-3-Definitive-Edition",
+  "name": "Silent-Hill-3-Definitive-Edition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows x64 + DirectX 12 static recompilation and remaster patch for Silent Hill 3 (2003 PC).",
+    "license": "NOASSERTION",
+    "stars": 329,
+    "release": "v0.9.261207-launcher2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "SH3DE_Launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

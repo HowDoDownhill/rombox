@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Eggscantfly/Rabbids-Go-Home-WiiConverted",
+  "name": "Rabbids-Go-Home-WiiConverted",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A Converter/Launcher to play the Wii Version of Rabbids Go Home on the 16 Level PC Ports exe",
+    "license": null,
+    "stars": 18,
+    "release": "v2.3",
+    "released": "2026-09-27",
+    "files": {
+      "windows": "WiiConverted-Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

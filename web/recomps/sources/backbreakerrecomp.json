@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "lionnnn1/BackbreakerRecomp",
+  "name": "Backbreaker: Vengeance Recompilation",
+  "game": "Backbreaker: Vengeance",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial PC port of the Xbox 360 version of Backbreaker: Vengeance",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "BackbreakerRecomp-windows-x64.zip",
+      "linux": "BackbreakerRecomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "MiddleDucky/HP-COS-Xbox-Recomp",
+  "name": "HP: Chamber of Secrets Xbox Recomp",
+  "game": "Harry Potter and the Chamber of Secrets",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of Harry Potter and the Chamber of Secrets (Xbox) for PC",
+    "license": "NOASSERTION",
+    "stars": 39,
+    "release": "v0.4.2",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "hpcos_v0.4.2_windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

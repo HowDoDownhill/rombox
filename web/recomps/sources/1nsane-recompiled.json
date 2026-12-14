@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "AntAir267/1nsane-recompiled",
+  "name": "1NSANE: Recompiled",
+  "game": "1nsane",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "1NSANE: Recompiled — an unofficial native Linux and Windows version of 1NSANE (2000), recompiled from your own GOG copy. Ray tracing, widescreen, 16 cars, fan cars and maps.",
+    "license": "Unlicense",
+    "stars": 22,
+    "release": "v0.2.0-alpha",
+    "released": "2026-11-24",
+    "files": {
+      "linux": "1NSANE_Recompiled-0.2.0-alpha-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

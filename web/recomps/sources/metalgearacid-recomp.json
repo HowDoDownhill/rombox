@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Tzeentchnet/MetalGearAcid-Recomp",
+  "name": "Metal Gear Acid Recomp",
+  "game": "Metal Gear Acid",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Experimental source-only Windows static recompilation of Metal Gear Acid (ULUS-10006)",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "v0.3.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "MetalGearAcid-Recomp-v0.3.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

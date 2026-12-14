@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "in0finite/SanAndreasUnity",
+  "name": "SanAndreasUnity",
+  "game": "Grand Theft Auto: San Andreas",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open source reimplementation of GTA San Andreas game engine in Unity",
+    "license": "MIT",
+    "stars": 2737,
+    "release": "v4.0",
+    "released": "2022-05-24",
+    "files": {
+      "windows": "SanAndreasUnity-4.0-windows.zip",
+      "linux": "SanAndreasUnity-4.0-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

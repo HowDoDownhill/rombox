@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mayur-jadhav07/Compressor_Decompressor",
+  "name": "Compressor_Decompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Objective of the project is to reduce the number of bits needed to represent data through compression technique. The project will only use lossless conversion to ensure no data loss occurs during compression",
+    "license": null,
+    "stars": 0,
+    "release": "1.0",
+    "released": "2023-06-29",
+    "files": {
+      "windows": "mysetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

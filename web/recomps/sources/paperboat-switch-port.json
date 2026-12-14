@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Angle-Brackets/PaperBoat-Switch-Port",
+  "name": "PaperBoat-Switch-Port",
+  "game": "PaperBoat",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Paper Mario 64 for Nintendo Switch: a native homebrew port of PaperBoat, the Harbour Masters PC port of Paper Mario. 60 FPS, builds from your own ROM on the console.",
+    "license": "CC0-1.0",
+    "stars": 4,
+    "release": "switch-v1.0.3-rc1",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "PaperBoat-Switch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

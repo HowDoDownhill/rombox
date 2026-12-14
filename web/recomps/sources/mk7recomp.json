@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/MK7Recomp",
+  "name": "MK7Recomp",
+  "game": "Mario Kart 7",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "MARIO KART 7 RECOMPILED (includes mod support, CTGP 7 support not confirmed)",
+    "license": "GPL-3.0",
+    "stars": 124,
+    "release": "v1.2.3",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "mario-kart-7-windows-x86_64.zip",
+      "linux": "mario-kart-7-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

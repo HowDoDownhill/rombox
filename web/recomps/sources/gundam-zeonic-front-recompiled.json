@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "Jaynes00/Gundam-Zeonic-Front-Recompiled",
+  "name": "Gundam-Zeonic-Front-Recompiled",
+  "game": "Mobile Suit Gundam: Zeonic Front",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Gundam Zeonic Front (2001) Recompiled",
+    "license": null,
+    "stars": 11,
+    "release": "v1.0.1-rc6.11",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Gundam-Zeonic-Front-Recompiled-1.0.1-rc6.11.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

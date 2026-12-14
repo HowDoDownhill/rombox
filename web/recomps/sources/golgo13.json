@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "naparuba-retro/golgo13",
+  "name": "golgo13",
+  "game": "Golgo 13",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Golgo 13 arcades games recomp with Wiimote supports",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.2.2",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "golgo13-v0.2.2-windows-x64.zip",
+      "linux": "golgo13-v0.2.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

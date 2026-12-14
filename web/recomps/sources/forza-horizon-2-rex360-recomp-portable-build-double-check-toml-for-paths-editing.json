@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "JK-4799/Forza-Horizon-2-REX360-Recomp-Portable-Build-double-check-.toml-for-paths-editing-",
+  "name": "Forza-Horizon-2-REX360-Recomp-Portable-Build-double-check-.toml-for-paths-editing-",
+  "game": "Forza Horizon 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Windows fork of https://github.com/Gabrick75/fh2-recompiled, build to run on Windows operating systems. ",
+    "license": null,
+    "stars": 3,
+    "release": "recomp",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "Forza.Horizon.2.REX360.Recomp.Portable.Build.double.check.toml.for.paths.editing.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

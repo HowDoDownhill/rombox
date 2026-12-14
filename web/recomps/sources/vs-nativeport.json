@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "JEschete/VS-NativePort",
+  "name": "VS-NativePort",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "CC0-1.0",
+    "stars": 115,
+    "release": "0.0.11",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "VS-NativePort-0.0.11-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

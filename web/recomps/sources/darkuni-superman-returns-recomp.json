@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "darkuni/superman-returns-recomp",
+  "name": "superman-returns-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "superman_returns-v0.1.0-win-amd64.zip",
+      "linux": "superman_returns-v0.1.0-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

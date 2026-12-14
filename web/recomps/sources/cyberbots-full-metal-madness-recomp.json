@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Cyberbots-Full-Metal-Madness-Recomp",
+  "name": "Cyberbots-Full-Metal-Madness-Recomp",
+  "game": "Cyberbots: Fullmetal Madness",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of Cyberbots: Fullmetal Madness (Capcom, 1995, CPS-2 arcade), made by static recompilation with cps2recomp. Cheats and training aids. Bring your own ROM set; not affiliated with Capcom.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "Cyberbots-windows-x64.zip",
+      "linux": "Cyberbots-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

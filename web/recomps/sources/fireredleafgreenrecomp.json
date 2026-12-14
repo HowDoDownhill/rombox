@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mstan/FireRedLeafGreenRecomp",
+  "name": "FireRedLeafGreenRecomp",
+  "game": "Pokemon FireRed",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Pokémon FireRed & LeafGreen recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 44,
+    "release": "v0.0.9",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "FireRedRecomp-firered-windows-x64-v0.0.9.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

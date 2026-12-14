@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "Ken5998/fh1-reimagined-arm64",
+  "name": "fh1-reimagined-arm64",
+  "game": "Forza Horizon 1 ReImagined (Xbox 360",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Forza Horizon 1 ReImagined (Xbox 360 recompiled) on ARM64 handhelds like the Retroid Pocket 6 with ArmadaOS: native Vulkan renderer, launcher and Steam integration",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-11-15",
+    "files": {
+      "linux": "FH1ReImagined-Launcher-linux-arm64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

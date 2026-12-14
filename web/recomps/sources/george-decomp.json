@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "2gifts/george-decomp",
+  "name": "george-decomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Matching decompilation research for George of the Jungle and the Search for the Secret (USA, PS2)",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "gcc29-windows-v1",
+    "released": "2026-10-06",
+    "files": {
+      "windows": "gcc29-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

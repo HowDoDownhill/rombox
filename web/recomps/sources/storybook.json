@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Zexyen/storybook",
+  "name": "storybook",
+  "game": "Bayonetta Origins: Cereza and the Lost Demon",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of Bayonetta Origins: Cereza and the Lost Demon. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "license": "GPL-3.0",
+    "stars": 43,
+    "release": "v0.1.6",
+    "released": "2026-12-10",
+    "files": {
+      "linux": "Storybook-v0.1.6-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

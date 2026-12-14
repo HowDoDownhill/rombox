@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "daaki85/darksun-recompiled",
+  "name": "darksun-recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.2.4-alpha",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "darksun-recompiled-windows-x64.zip",
+      "linux": "darksun-recompiled-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

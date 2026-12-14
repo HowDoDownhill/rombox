@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "LBALab/lba2-classic-community",
+  "name": "lba2-classic-community",
+  "game": "Twinsen's Little Big Adventure 2 Classic",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Community-maintained source port of the original Little Big Adventure 2 (Twinsen’s Odyssey) engine.",
+    "license": "GPL-2.0",
+    "stars": 124,
+    "release": "latest",
+    "released": "2026-05-10",
+    "files": {
+      "windows": "lba2cc-0.14.0-dev-windows-x64.zip",
+      "linux": "lba2cc-0.14.0-dev-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

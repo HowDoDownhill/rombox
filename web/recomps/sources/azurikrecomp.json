@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "isifire/AzurikRecomp",
+  "name": "AzurikRecomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental Azurik Xbox recompilation for Windows. Requires your own compatible ISO/XISO or extracted game.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.2.1-experimental",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "AzurikRecomp-windows-x64-experimental.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "davidkalil10/Heroes-Lore-5-Covenant-of-Darkness-Recomp",
+  "name": "Heroes-Lore-5-Covenant-of-Darkness-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 6,
+    "release": "v1.1.6",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "heroes_lore_5_windows_x64.zip",
+      "linux": "heroes_lore_5_linux_x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

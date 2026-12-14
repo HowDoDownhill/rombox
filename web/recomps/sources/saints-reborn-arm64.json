@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Ken5998/saints-reborn-arm64",
+  "name": "saints-reborn-arm64",
+  "game": "Saints Reborn (Saints Row, Xbox 360",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Saints Reborn (Saints Row, Xbox 360 recompiled with ReXGlue) running natively on ARM64 handhelds like the Retroid Pocket 6 with ArmadaOS: patches, launcher and Steam integration",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-10-18",
+    "files": {
+      "linux": "SaintsReborn-Launcher-linux-arm64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

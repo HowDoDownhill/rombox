@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "WR3CKINGBALL/tssm-recomp",
+  "name": "tssm-recomp",
+  "game": "SpongeBob SquarePants Movie",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of The SpongeBob SquarePants Movie (GameCube) to native Windows/Android in Rust. Bring your own disc image.",
+    "license": null,
+    "stars": 8,
+    "release": "v1.1.0",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "TSSM-Builder.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

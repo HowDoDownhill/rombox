@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "FrankHUN88453/CoD3Recomp",
+  "name": "CoD3Recomp",
+  "game": "Call of Duty 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Call of Duty 3 (Xbox 360) static recompilation: host runtime, tools and notes",
+    "license": null,
+    "stars": 468,
+    "release": "v0.5.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "CoD3SP_s.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

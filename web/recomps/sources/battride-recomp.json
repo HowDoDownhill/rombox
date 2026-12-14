@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "CrimsonSZ-Q/battride-recomp",
+  "name": "battride-recomp",
+  "game": "Kamen Rider: Battride War - Premium TV Sound Edition",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Experimental native Windows PC port of Kamen Rider: Battride War - Premium TV Sound Edition (PS3, BLJS10219 v1.02) via static recompilation with ps3recomp, Direct3D 12 & Vulkan 1.0. Requires your own game files to play or build.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Windows-BattrideRecomp-v0.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

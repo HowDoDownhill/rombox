@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Buyukcaglar/silmarils-maya",
+  "name": "Le Fétiche Maya 64bit",
+  "game": "Le Fetiche Maya",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Le Fétiche Maya 64bit: a native port of Silmarils' 1989 Amiga adventure by static recompilation (Windows x64; macOS in progress). Game files not included.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "maya64-1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

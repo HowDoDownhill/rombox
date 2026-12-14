@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "KaikoClanworth1/mua3-native",
+  "name": "mua3-native",
+  "game": "Marvel Ultimate Alliance 3: The Black Order",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Marvel Ultimate Alliance 3 running natively on Windows: up to 4K, high frame rates, mods. Bring your own game.",
+    "license": null,
+    "stars": 46,
+    "release": "v0.4.8",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MUA3Native-v0.4.8-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

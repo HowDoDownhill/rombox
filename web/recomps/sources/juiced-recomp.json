@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "hk21x/juiced-recomp",
+  "name": "Juiced recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Juiced recompiliation of the Xbox game to a PC Port.",
+    "license": null,
+    "stars": 30,
+    "release": "v1.0.1",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "JuicedLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

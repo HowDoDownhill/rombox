@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "AsukaNeo/titanium-legion",
+  "name": "Titanium Legion",
+  "game": "Steel Battalion",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Pre-alpha static recompilation of Steel Battalion (Xbox) for Windows. Not playable yet; bring your own copy.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.1.0-prealpha",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "TitaniumLegion-0.1.0-prealpha-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

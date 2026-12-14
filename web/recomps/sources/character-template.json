@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "coop-deluxe/character-template",
+  "name": "character-template",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A character Template of Mario that allows more possibilities of what's possible. Created for Super Mario 64 PC Port, specifically for Coop Deluxe!",
+    "license": null,
+    "stars": 51,
+    "release": "V4.0",
+    "released": "2025-06-10",
+    "files": {
+      "windows": "The-Base-Cast.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a template for other projects, not a recomp of a game."
+}

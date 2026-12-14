@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LucaPazienza/gravityrush_pc",
+  "name": "gravityrush_pc",
+  "game": "Gravity Rush Remastered",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Gravity Rush PC Native Port A community-driven project aiming to bring Gravity Rush to PC as a native port, building upon the technical foundation and approach of the God of War PC port. The goal is to make the game run natively on PC while preserving its original gameplay, unique gravity mechanics, and artistic vision.",
+    "license": "GPL-2.0",
+    "stars": 454,
+    "release": "v0.1.15",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "GravityRush-PC-0.1.15-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

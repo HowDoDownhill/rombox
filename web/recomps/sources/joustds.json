@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "costlyclick/joustds",
+  "name": "joustds",
+  "game": "Joust",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the arcade game Joust for the Nintendo DS",
+    "license": null,
+    "stars": 0,
+    "release": "main",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "JoustDS.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

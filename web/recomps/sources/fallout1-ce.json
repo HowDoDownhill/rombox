@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbatalov/fallout1-ce",
+  "name": "fallout1-ce",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fallout for modern operating systems",
+    "license": "NOASSERTION",
+    "stars": 3026,
+    "release": "v1.1.0",
+    "released": "2024-03-03",
+    "files": {
+      "windows": "fallout-ce-windows-x64.zip",
+      "linux": "fallout-ce-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

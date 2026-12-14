@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "catsandsoup/eod-recomp",
   "name": "eod-recomp",
-  "game": null,
-  "origin": null,
+  "game": "Test Drive: Eve of Destruction",
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [

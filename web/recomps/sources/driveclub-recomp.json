@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "OverkillLabs3/driveclub-recomp",
+  "name": "driveclub-recomp",
+  "game": "Driveclub",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "DriveClub (PS4, version 1.28) running natively on Windows",
+    "license": "GPL-2.0",
+    "stars": 1199,
+    "release": "v0.5.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "driveclub-recomp-0.5.0-win64.zip",
+      "linux": "driveclub-recomp-0.5.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

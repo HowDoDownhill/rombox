@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "VoltTMC/SonicColorsRecomp",
+  "name": "SonicColorsRecomp",
+  "game": "Sonic Colors",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native PC recompilation of Sonic Colors (Wii)",
+    "license": null,
+    "stars": 21,
+    "release": "v0.5.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SonicColorsRecomp-v0.5.0-windows-x86_64.zip",
+      "linux": "SonicColorsRecomp-v0.5.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

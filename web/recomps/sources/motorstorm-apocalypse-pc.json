@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "millennium-h4x0r/motorstorm-apocalypse-pc",
+  "name": "motorstorm-apocalypse-pc",
+  "game": "MotorStorm: Apocalypse",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Linux port of PS3 Motorstorm Apocalypse. No game files included. ",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v0.3.1",
+    "released": "2026-11-29",
+    "files": {
+      "linux": "motorstorm-apocalypse-pc-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

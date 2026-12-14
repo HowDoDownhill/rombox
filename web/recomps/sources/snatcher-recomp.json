@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "aitorcachero/Snatcher-Recomp",
+  "name": "Snatcher-Recomp",
+  "game": "Snatcher",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 11,
+    "release": "v1.0.6",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "Snatcher-Recomp-v1.0.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

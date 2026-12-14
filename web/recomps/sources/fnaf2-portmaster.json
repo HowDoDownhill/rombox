@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "justaporter/FNAF2-Portmaster",
+  "name": "FNAF2-Portmaster",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of Scott Cawthon's Five Nights at Freddy's 2 for all handhelds via Portmaster",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "Release",
+    "released": "2026-10-03",
+    "files": {
+      "windows": "fnaf2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

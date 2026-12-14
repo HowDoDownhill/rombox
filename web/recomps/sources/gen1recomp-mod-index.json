@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "DuskPromised/gen1recomp-mod-index",
+  "name": "gen1recomp-mod-index",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "    Comprehensive GenRecomp-compatible index for FAFF0x/gen1recomp mods, dependencies, optional integrations, conflicts, and author-hosted downloads.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.11",
+    "released": "2026-09-18",
+    "files": {
+      "windows": "red_earth_gate2_fennekin_fx-0.2.11.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

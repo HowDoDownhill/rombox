@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "drakolordx7/DurangoRuntime",
+  "name": "DurangoRuntime",
+  "game": null,
+  "origin": "xone",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Runs Xbox One games natively on Windows by rebinding the game's own executable to a PC system layer. Main target: Halo 5: Guardians. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.1.0-preview",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "DurangoRuntime-0.1.0-preview-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

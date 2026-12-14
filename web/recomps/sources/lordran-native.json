@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Nishikori-Yui/lordran-native",
+  "name": "lordran-native",
+  "game": "Dark Souls Remastered",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "lordran-native is an experimental native port of Dark Souls Remastered (Nintendo Switch) to macOS and iOS, targeting Apple Silicon and Metal.",
+    "license": "MIT",
+    "stars": 20,
+    "release": "v0.2.1",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "LordranNative-shell-build-input-v0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

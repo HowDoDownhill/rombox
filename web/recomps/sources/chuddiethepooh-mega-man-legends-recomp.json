@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ChuddieThePooh/mega-man-legends-recomp",
+  "name": "mega-man-legends-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "I made Mega Man Legends playable on Android (APK) and Windows (exe), with dual-screen Android support (tested on my AYN Thor). Bring your own USA disc — no game files included.",
+    "license": null,
+    "stars": 0,
+    "release": "v27",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "mega-man-legends-recomp-v27-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

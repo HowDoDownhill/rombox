@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Game-Boy-Recomp-Launcher-Carousel",
+  "name": "Game-Boy-Recomp-Launcher-Carousel",
+  "game": null,
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A experimental Game Boy Recomp Launcher where you can store your GB or GBC recomps into the program and they can launch inside of the program without taking much space. ",
+    "license": null,
+    "stars": 0,
+    "release": "program",
+    "released": "2026-08-26",
+    "files": {
+      "windows": "GB_Carousel_fixed.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

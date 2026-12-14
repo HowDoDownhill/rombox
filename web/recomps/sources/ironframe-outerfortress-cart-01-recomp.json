@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "StreamItAllGit/IronFrame-OuterFortress-Cart-01-Recomp",
+  "name": "IronFrame-OuterFortress-Cart-01-Recomp",
+  "game": "Clean-room .NET 8.0",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Clean-room .NET 8.0 static recompilation cartridge module (IronFrame OuterFortress Cart 01) for reCart and reEngine",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "IronFrame-OuterFortress-Cart-01-v0.1.0-win-x64-Portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

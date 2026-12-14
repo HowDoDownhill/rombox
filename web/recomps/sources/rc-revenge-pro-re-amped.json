@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "BTTFForever/rc-revenge-pro-re-amped",
+  "name": "rc-revenge-pro-re-amped",
+  "game": "RC Revenge Pro",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "RC Revenge Pro: Re-Amped, a native decompilation PC Port of the PS2 game \"RC Revenge Pro\" for the PS2 released in 2000",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.4.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "RC_Revenge_Pro_Re-Amped-v0.4.2-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

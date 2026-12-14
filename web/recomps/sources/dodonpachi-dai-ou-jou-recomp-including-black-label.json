@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/DoDonPachi-Dai-Ou-Jou-Recomp-including-black-label",
+  "name": "DoDonPachi-Dai-Ou-Jou-Recomp-including-black-label",
+  "game": "DoDonPachi Dai-Ou-Jou",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An open-source static recompilation project for CAVE's DoDonPachi Dai-Ou-Jou, including Black Label. Aims to translate the original game executable into native code while preserving the arcade experience and bringing both versions toward modern PC compatibility.",
+    "license": "GPL-2.0",
+    "stars": 9,
+    "release": "v1.0.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "DoDonPachiDaiOuJou-Windows-x86_64.zip",
+      "linux": "DoDonPachiDaiOuJou-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

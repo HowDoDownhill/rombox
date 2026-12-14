@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ojsaucer/gen1recomp-hotkey-suite",
+  "name": "gen1recomp-hotkey-suite",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A modular accessibility and input suite for Gen1Recomp with keyboard and gamepad hotkeys.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.17.6",
+    "released": "2026-09-30",
+    "files": {
+      "windows": "hotkey_suite-1.17.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

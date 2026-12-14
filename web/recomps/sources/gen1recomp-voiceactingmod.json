@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "1-Camp0-1/Gen1recomp-VoiceActingMod",
+  "name": "Gen1recomp-VoiceActingMod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Voice Acting for Gen1Recomp by Bryanthaboi - Current release contains full voice acting up to Pewter City.",
+    "license": null,
+    "stars": 5,
+    "release": "v1.17.10",
+    "released": "2026-08-05",
+    "files": {
+      "windows": "pokemon_red_voice_acting-1.17.10.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

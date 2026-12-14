@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/YoshisCookieRecomp",
+  "name": "YoshisCookieRecomp",
+  "game": "Yoshi's Cookie",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Yoshi's Cookie recompiled for the NES using nesrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "release": "v1.2.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "YoshisCookieRecomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

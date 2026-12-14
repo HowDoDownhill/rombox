@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lab313ru/RecompTester",
+  "name": "RecompTester",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Compression tools tester",
+    "license": null,
+    "stars": 1,
+    "release": "v1.1",
+    "released": "2016-03-10",
+    "files": {
+      "windows": "RecompTester_v1_1.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

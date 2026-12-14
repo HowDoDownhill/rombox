@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Haehnchen/pc-game-toca-touring-car-championship",
+  "name": "pc-game-toca-touring-car-championship",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "A native remake of TOCA Touring Car Championship (Codemasters, 1997), based on the Windows version with the official 1.1a patch",
+    "license": null,
+    "stars": 1,
+    "release": "nightly",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "toca-Windows-x86_64.zip",
+      "linux": "toca-Linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

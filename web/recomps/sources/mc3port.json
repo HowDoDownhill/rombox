@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "SickSartori/mc3port",
   "name": "mc3port",
-  "game": null,
+  "game": "Midnight Club 3: DUB Edition Remix",
   "origin": "xbox",
   "igdb": null,
   "found": {

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "encounter/decomp-toolkit",
+  "name": "decomp-toolkit",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A GameCube & Wii decompilation toolkit",
+    "license": "Apache-2.0",
+    "stars": 347,
+    "release": "v1.9.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "dtk-windows-x86_64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

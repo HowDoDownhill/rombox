@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "IceReaper/OpenKrush",
+  "name": "OpenKrush",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A KKnD and KKnD2 mod on OpenRA engine.",
+    "license": "GPL-3.0",
+    "stars": 132,
+    "release": "playtest-20261211",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "OpenKrush-playtest-20261211-x64-winportable.zip",
+      "linux": "OpenKrush-playtest-20261211-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

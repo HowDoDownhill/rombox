@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "lakshya16157/midtown-madness-3-PC-Native",
+  "name": "midtown-madness-3-PC-Native",
+  "game": "Midtown Madness 3",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Play Midtown Madness 3 natively on Windows 10/11 and Linux: your resolution, widescreen, up to 120 fps, controller or keyboard, and optional mods. Get the installer from Releases; you need your own copy of the Xbox game.",
+    "license": "GPL-3.0",
+    "stars": 125,
+    "release": "v2.8.9",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "MM3-Setup.exe",
+      "linux": "MM3-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

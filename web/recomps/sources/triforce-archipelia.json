@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "drizztdourden08/triforce-archipelia",
+  "name": "triforce-archipelia",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Ocarina of Time remake randomizer and Archipelago/Archipelia multiworld, built into the Triforce Project PC port (GPL-3.0)",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.6.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "TriforceSetup.exe",
+      "linux": "Triforce-v0.6.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

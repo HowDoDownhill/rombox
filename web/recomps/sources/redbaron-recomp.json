@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "BTr-RJ/RedBaron_Recomp",
+  "name": "RedBaron_Recomp",
+  "game": "Snoopy Flying Ace",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 recompilation of Snoopy Flying Ace with a local-build launcher, modern video options and EOS online integration.",
+    "license": null,
+    "stars": 19,
+    "release": "v0.30",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "RedBaron_Recomp-v0.30-windows-x64-offline.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

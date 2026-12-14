@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "HalmyLyseas/VandalHearts-PcPort",
+  "name": "VandalHearts-PcPort",
+  "game": "Vandal Hearts",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of the PlayStation game Vandal Hearts, built on a byte-exact matching decompilation. Windows & Linux; bring your own disc.",
+    "license": "GPL-2.0",
+    "stars": 72,
+    "release": "v2.1.0",
+    "released": "2026-08-31",
+    "files": {
+      "windows": "VandalHearts-v2.1.0-windows-x64.zip",
+      "linux": "VandalHearts-v2.1.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

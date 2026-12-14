@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Fatal-Fury-Wild-Ambition-Recomp",
+  "name": "Fatal-Fury-Wild-Ambition-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-09-09",
+    "files": {
+      "windows": "fatal.fury.wild.ambition.recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

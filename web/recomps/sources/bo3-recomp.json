@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "arieco57/bo3-recomp",
+  "name": "bo3-recomp",
+  "game": "Call of Duty: Black Ops III",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Black Ops III (Xbox 360) recompilado a Linux y Android - proyecto personal, muy beta",
+    "license": null,
+    "stars": 29,
+    "release": "v0.2.0",
+    "released": "2026-12-04",
+    "files": {
+      "linux": "BO3Recomp-v0.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

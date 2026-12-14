@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dougchansan/pkmn-colosseum-recomp",
+  "name": "Pokémon Colosseum Recomp",
+  "game": "Pokémon Colosseum",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Source-only Pokemon Colosseum static recompilation with optional ultrawide, HD text, minimap, and 60 FPS modes",
+    "license": "GPL-3.0",
+    "stars": 17,
+    "release": "v1.4.0",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "PokemonColosseumRecomp-v1.4.0-win64.zip",
+      "linux": "PokemonColosseumRecomp-v1.4.0-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

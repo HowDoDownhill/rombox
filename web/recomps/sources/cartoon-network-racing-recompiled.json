@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "TekRantGaming/cartoon-network-racing-recompiled",
   "name": "cartoon-network-racing-recompiled",
-  "game": null,
+  "game": "Cartoon Network Racing",
   "origin": "ps2",
   "igdb": null,
   "found": {

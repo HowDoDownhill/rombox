@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "CaiusCodes/MechAssault-Xbox-PC-Recomp",
   "name": "MechAssault-Xbox-PC-Recomp",
-  "game": null,
+  "game": "MechAssault",
   "origin": "xbox",
   "igdb": null,
   "found": {

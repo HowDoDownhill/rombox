@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "grant-might/Colosseum_Recomp",
+  "name": "Colosseum_Recomp",
+  "game": "PKMN Colosseum for NGC",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recomp of PKMN Colosseum for NGC",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.2",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "launcher.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

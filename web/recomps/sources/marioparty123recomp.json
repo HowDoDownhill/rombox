@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jcoker85/MarioParty123Recomp",
+  "name": "MarioParty123Recomp",
+  "game": "Mario Party, Mario Party 2 and Mario Party 3",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Mario Party 1-3 (USA) recompiled for PC using n64recomp",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "MarioParty123Recomp-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

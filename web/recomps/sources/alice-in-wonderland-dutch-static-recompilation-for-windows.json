@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "domol2/alice-in-wonderland-dutch-static-recompilation-for-Windows",
+  "name": "alice-in-wonderland-dutch-static-recompilation-for-Windows",
+  "game": "Philips CD-i game alice in wonderland",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the Philips CD-i game alice in wonderland for Windows (bring your own disc image)",
+    "license": null,
+    "stars": 0,
+    "release": "recomp",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "alice-in-wonderland.dutch.-static-recomp.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

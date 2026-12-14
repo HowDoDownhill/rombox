@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "MIXIDtheSilly/kart-recomp",
+  "name": "kart-recomp",
+  "game": "Mario Kart World",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Kart World, static recomp",
+    "license": "GPL-3.0",
+    "stars": 126,
+    "release": "v0.2.1",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "kart-recomp-0.2.1-windows.zip",
+      "linux": "kart-recomp-0.2.1-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

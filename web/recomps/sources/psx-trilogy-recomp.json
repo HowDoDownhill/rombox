@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "LevonFrench/PSX-Trilogy-Recomp",
+  "name": "PSX-Trilogy-Recomp",
+  "game": "Die Hard Trilogy, Die Hard Trilogy 2: Viva Las Vegas and Alien Trilogy",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A PSX Recomp Trilogy of Three Trilogy Games",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.2.0",
+    "released": "2026-09-08",
+    "files": {
+      "windows": "PSXTrilogyRecomp-0.2.0-windows-x64.zip",
+      "linux": "PSXTrilogyRecomp-0.2.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

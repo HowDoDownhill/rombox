@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "YuriDrak/mikuflick-recomp",
+  "name": "mikuflick-recomp",
+  "game": "Miku Flick/02",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Hatsune miku's game, Miku Flick/02 ported from Ios 5.0 to linux ",
+    "license": "MIT",
+    "stars": 26,
+    "release": "v0.4.0",
+    "released": "2026-11-28",
+    "files": {
+      "linux": "MikuFlick-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

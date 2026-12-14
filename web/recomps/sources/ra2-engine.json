@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "omarelarab/ra2-engine",
+  "name": "ra2-engine",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial open-source Red Alert 2 / Yuri's Revenge engine for Windows and Android — play with your own game files, LAN and online multiplayer",
+    "license": "0BSD",
+    "stars": 49,
+    "release": "v0.9.0",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "ra2engine-0.9.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

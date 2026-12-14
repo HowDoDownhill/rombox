@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "unbalanced69/KowloonsGateRecomp",
+  "name": "KowloonsGateRecomp",
+  "game": "Kowloon's Gate",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC build of Kowloon's Gate - Kowloon Fuusuiden (九龍風水傳; PlayStation, Japan, 1997, 4 discs, SLPS-00669 to SLPS-00672). The game's MIPS executable is statically recompiled to C by psxrecomp and linked against a runtime that stands in for the console hardware. It is an ordinary Windows program, not an emulator.",
+    "license": null,
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "KowloonsGate-0.1.0-windows-kit.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

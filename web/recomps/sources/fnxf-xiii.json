@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "recomp-nx/fnxf_xiii",
+  "name": "fnxf_xiii",
+  "game": "Final Fantasy XIII",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static Recompilation of Final Fantasy XIII for Nintendo Switch ",
+    "license": "GPL-3.0",
+    "stars": 29,
+    "release": "1.0.1",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "fnxf_xiii.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "decomp-meadow/ee-gcc-macos",
+  "name": "ee-gcc-macos",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Native Apple Silicon build of EE-GCC 2.9-ee-991111-01 (PS2), byte-identical output to the original Linux compiler",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "2.9-ee-991111-01-r2",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "ee-gcc-2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "jyjubileu/PS2Native-Maximo-Recomp",
+  "name": "PS2Native-Maximo-Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native recompilation research and compatibility improvements for Maximo vs. Army of Zin (PS2).",
+    "license": "MIT",
+    "stars": 19,
+    "release": "launcher-native-v0.6.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "MaximoReX-NATIVE-0.6.0-leve.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

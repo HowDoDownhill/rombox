@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AdamLovattDevOps/elfbowling-recomp",
+  "name": "elfbowling-recomp",
+  "game": "Elf Bowling",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Byte-matched decompilation of Elf Bowling (1999) with native macOS/Windows/Linux/Android/iOS/web ports. Bring your own original exe.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.1",
+    "released": "2026-09-30",
+    "files": {
+      "linux": "ElfBowling-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

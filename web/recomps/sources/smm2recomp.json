@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "smm2recomp/smm2recomp",
+  "name": "smm2recomp",
+  "game": "Super Mario Maker 2",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Super Mario Maker 2 Recomp",
+    "license": "GPL-3.0",
+    "stars": 339,
+    "release": "v0.7.22",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "SMM2Recomp-windows-x86_64.zip",
+      "linux": "SMM2Recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

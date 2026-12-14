@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "javi5cript/gen1recomp-mouse-adventure",
+  "name": "gen1recomp-mouse-adventure",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Mouse-first controls for Gen1Recomp: Diablo-style held steering, clickable dialogue and menus, and an on-screen controller dock.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.4.0",
+    "released": "2026-09-08",
+    "files": {
+      "windows": "click_to_move-1.4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

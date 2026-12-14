@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "rcostanza/Super-Stardust-Ultra-VR-PC",
+  "name": "Super-Stardust-Ultra-VR-PC",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Super Stardust Ultra VR (PS4) - now on PC",
+    "license": "GPL-2.0",
+    "stars": 17,
+    "release": "v0.2",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "stardust-pc-v0.2-2026-11-23-windows-x64.zip",
+      "linux": "stardust-pc-v0.2-2026-11-23-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

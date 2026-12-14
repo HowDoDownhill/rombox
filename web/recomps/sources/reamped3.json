@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "malinkicat/ReAmped3",
+  "name": "ReAmped3",
+  "game": "Amped 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "ReAmped 3: native PC port of Amped 3 (Xbox 360) via static recompilation (ReXGlue). Bring your own disc.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "ReAmped3-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "GaetanVigner/MirrorsEdgeRewrite",
+  "name": "MirrorsEdgeRewrite",
+  "game": "Mirror's Edge,",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Mirror's Edge (Xbox 360, 2008), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+    "license": null,
+    "stars": 0,
+    "release": "v2026.11.26",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "MirrorsEdgeRewrite-v2026.11.26-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

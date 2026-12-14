@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "nozomisuperexpress/classicmacapeiron",
+  "name": "classicmacapeiron",
+  "game": "Apeiron",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Attempting to decompile the classic version of Ambrosia's game Apeiron for 68k/PPC Classic Mac OS 7/8/9.",
+    "license": null,
+    "stars": 0,
+    "release": "claude12",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "apeiron-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "d4rksp4rt4n/SpartanPort",
+  "name": "SpartanPort",
+  "game": "SpartanPort (God of War III",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "SpartanPort (God of War III PC port) with NVIDIA DLSS - based on FelipePrado0/SpartanPort",
+    "license": "GPL-2.0",
+    "stars": 14,
+    "release": "v2.7.0-dlss.1",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "spartanport-windows-dlss.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

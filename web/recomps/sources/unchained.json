@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "devall96/Unchained",
   "name": "Unchained",
-  "game": null,
+  "game": "Whiplash",
   "origin": "xbox",
   "igdb": null,
   "found": {

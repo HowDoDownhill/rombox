@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "longshot-oot/longshot-oot",
+  "name": "longshot-oot",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "longshot-oot statically recompiles Switch 2 Ocarina of Time dumps into native Vulkan binaries with pre-bloom DLAA, FSR upscaling, community modding hooks, and uncapped physics.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v3.1.1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "longshot-oot-v3.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

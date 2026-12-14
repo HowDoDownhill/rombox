@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "meandmydawgcoco-collab/face-raiders-pc",
+  "name": "face-raiders-pc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "face-raiders-pc-v0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

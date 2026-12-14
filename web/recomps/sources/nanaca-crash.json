@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Nyaldee/nanaca-crash",
+  "name": "nanaca-crash",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC ports of NANACA†CRASH!!",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "11/27/26",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "Nanaca.Crash.All.Windows.zip",
+      "linux": "Nanaca.Crash.All.Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Link4Electronics/Carpocalypse2",
+  "name": "Carpocalypse2",
+  "game": "Carmageddon II: Carpocalypse Now",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Decompilation and native port of Carmageddon 2",
+    "license": "GPL-3.0",
+    "stars": 44,
+    "release": "0.81",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "carpocalypse2-windows-x86_64.zip",
+      "linux": "carpocalypse2-dbe5060-anylinux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

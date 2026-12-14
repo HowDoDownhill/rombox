@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "DavidisOwnage/ReSqueezed",
+  "name": "ReSqueezed",
+  "game": "Juiced",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "ReSqueezed is a recompilation project for the Xbox version of Juiced, as the PC version has been historically hard to run and prone to crashing.",
+    "license": null,
+    "stars": 6,
+    "release": "0.2a",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "ReSqueezed_Launcher_win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

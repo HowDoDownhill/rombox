@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "spy-jam/MVP05-Plus",
+  "name": "MVP05-Plus",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "MVP Baseball 2005 on Windows and SteamOS, with Xbox, GameCube and PlayStation controller support, matching button art and a launcher.",
+    "license": "MIT",
+    "stars": 14,
+    "release": "beta-4.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "MVP05-Plus-Beta-4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

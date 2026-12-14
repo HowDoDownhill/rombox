@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "DohmBoy64Bit/RecompHamr2",
+  "name": "RecompHamr2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "RecompHamr 2.0 clean Go rewrite",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v2.0.0",
+    "released": "2026-07-10",
+    "files": {
+      "windows": "recomphamr_windows_amd64.zip",
+      "linux": "recomphamr_linux_amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

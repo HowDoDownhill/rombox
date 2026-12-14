@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Spaced1127/Aggressive-Inline-Static-Recomp",
+  "name": "Aggressive-Inline-Static-Recomp",
+  "game": "Aggressive Inline",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Aggressive Inline Static Recomp: native Windows 60 FPS Aggressive Inline (GameCube, GILE51) port. RecompLauncher-ready. No game data included.",
+    "license": null,
+    "stars": 4,
+    "release": "v0.1.3",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "AggressiveInline-Recomp-v0.1.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

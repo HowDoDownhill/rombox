@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "harryw4444/green_sgb_palette_gen1recomp",
+  "name": "green_sgb_palette_gen1recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Green SGB Palette Mod for bryanthaboi's Gen1Recomp Project",
+    "license": null,
+    "stars": 0,
+    "release": "FirstRelease",
+    "released": "2026-08-05",
+    "files": {
+      "windows": "green_sgb_palette.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dennisabalo18-bot/yugioh-tdod-pc",
+  "name": "yugioh-tdod-pc",
+  "game": "Yu-Gi-Oh! The Dawn of Destiny",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Yu-Gi-Oh! The Dawn of Destiny (Xbox, PAL/Europe version) running natively on PC — static recompilation port",
+    "license": null,
+    "stars": 17,
+    "release": "v1,5",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "YuGiOh-TDOD-PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

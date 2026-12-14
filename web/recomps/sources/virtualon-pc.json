@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "drakenabarion/virtualon_pc",
+  "name": "virtualon_pc",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Cyber Troopers Virtual-On Masterpiece 1995-2001 (PS4) running natively on Linux. Built on the Uncharted and Bloodborne PC ports and the shadPS4 renderer. Bring your own dump.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "virtualon-windows.zip",
+      "linux": "Virtual-On-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

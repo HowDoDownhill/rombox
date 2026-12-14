@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "iron-jay/banjo_tooie_xbla_recomp",
+  "name": "banjo_tooie_xbla_recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 9,
+    "release": "v0.1.1",
+    "released": "2026-08-12",
+    "files": {
+      "windows": "Banjo-Tooie.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ff-on-anything/xi-on-anything",
+  "name": "xi-on-anything",
+  "game": "Final Fantasy XI",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Native FINAL FANTASY XI x64 Port for macOS, Linux, Win, Android, iOS, and more.",
+    "license": "MIT",
+    "stars": 63,
+    "release": "v0.4.22",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "XI-on-Anything-windows-x64-setup.exe",
+      "linux": "XI-on-Anything-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

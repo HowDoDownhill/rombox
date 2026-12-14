@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "Jepjr/Dark-Cloud-Co-op",
+  "name": "Dark-Cloud-Co-op",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Online co-op for Dark Cloud, built on Chronicle, the native PC port",
+    "license": null,
+    "stars": 5,
+    "release": "v0.4",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Dark.Cloud.Co-op.v0.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "nfroggy/openmadoola",
+  "name": "openmadoola",
+  "game": "The Wing of Madoola",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Free software reimplementation of \"The Wing of Madoola\" (マドゥーラの翼)",
+    "license": "GPL-2.0",
+    "stars": 26,
+    "release": "v1.26",
+    "released": "2026-01-11",
+    "files": {
+      "windows": "openmadoola-1.26-windows-amd64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

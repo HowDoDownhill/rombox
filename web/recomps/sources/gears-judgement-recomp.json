@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "OverkillLabs3/gears-judgement-recomp",
+  "name": "gears-judgement-recomp",
+  "game": "Gears of War: Judgment",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Gears of War Judgement Native on Windows",
+    "license": "BSD-3-Clause",
+    "stars": 143,
+    "release": "v0.2.1",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "GearsOfWarJudgment-PC-v0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

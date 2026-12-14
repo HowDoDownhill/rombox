@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Arkana-Mechanika-Studios/dark-sun-shattered-lands-enhanced",
+  "name": "dark-sun-shattered-lands-enhanced",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dark Sun: Shattered Lands (SSI, 1993) rebuilt in C# to run natively on Windows and Linux, without DOSBox, exactly like the original. Requires your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.9.7.2",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "DarkSunShatteredLandsEnhanced-0.9.7.2-win-x64.zip",
+      "linux": "DarkSunShatteredLandsEnhanced-0.9.7.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

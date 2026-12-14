@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "FT775/fe8-pc-port",
+  "name": "fe8-pc-port",
+  "game": "Fire Emblem: The Sacred Stones",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "PC port of Fire Emblem: The Sacred Stones (GBA, USA), built from the fireemblem8u decompilation. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v1.34.1",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "fe8-pc-port-v1.34.1-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/fighting-force-recomp",
+  "name": "fighting-force-recomp",
+  "game": "Fighting Force",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Fighting Force static recompilation setup project",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "fighting-force-recomp-0.1.4-windows-x64.zip",
+      "linux": "fighting-force-recomp-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "theurbanninja1993-sketch/lcs-recomp",
+  "name": "lcs-recomp",
+  "game": "Grand Theft Auto: Liberty City Stories",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Grand Theft Auto: Liberty City Stories recompiled for PC. Source only - builds from your own disc; no game code or data is distributed.",
+    "license": null,
+    "stars": 13,
+    "release": "v0.1.15",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "LCS-Recomp-v0.1.15-Windows-x64.zip",
+      "linux": "LCS-Recomp-v0.1.15-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

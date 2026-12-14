@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Ninja-Gaiden-III-The-Ancient-Ship-of-Doom",
+  "name": "Ninja-Gaiden-III-The-Ancient-Ship-of-Doom",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native Windows x64 recompilation project of Ninja Gaiden III: The Ancient Ship of Doom (NES), powered by mstan's NESRecomp framework. Recompiles 6502 code into native C for modern PCs. Requires a legally obtained USA NES ROM.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "NinjaGaidenIIIRecomp-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

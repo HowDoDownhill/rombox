@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "sonsegajp/Sonic-Adventure-2-Battle-Recompiled",
+  "name": "Sonic-Adventure-2-Battle-Recompiled",
+  "game": "Sonic Adventure 2: Battle",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Sonic Adventure 2 Battle: Recompiled - a native PC version of the GameCube game by static recompilation. No game data included: bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 17,
+    "release": "v1.1.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "SA2BRecompiled-1.1.0-windows-x64.zip",
+      "linux": "SA2BRecompiled-1.1.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

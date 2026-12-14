@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Akumi-xu/MHRS-Style-Long-Sword-for-MHGU-Recomp",
+  "name": "MHRS-Style-Long-Sword-for-MHGU-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "崛起风格太刀 v1.24 · 自制特效，无需修改启动器 | Rise-Style Long Sword for MHGU Recomp · Custom VFX, no launcher changes · Windows / Android",
+    "license": null,
+    "stars": 32,
+    "release": "v1.24.0-Recomp",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "MHRS-Style-Long-Sword-v1.24.0-Recomp-Universal-Standard-Bilingual.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

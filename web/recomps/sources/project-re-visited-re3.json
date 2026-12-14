@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "BrazilianHobbyist/Project-RE-Visited-RE3",
+  "name": "Project-RE-Visited-RE3",
+  "game": "Resident Evil 3: Nemesis",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Experimental PC port of Resident Evil 3: Nemesis (PS1), built on the PSXRecomp static recompiler",
+    "license": null,
+    "stars": 105,
+    "release": "v2.3.1",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "Project_RE_Visited_Resident_Evil_3_v2.3.1_Win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LUUKASR1/disgaea-d2-recomp-windows",
+  "name": "disgaea-d2-recomp-windows",
+  "game": "Disgaea D2: A Brighter Darkness",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental Windows x64 adaptation of Disgaea D2 static recompilation (US 1.40, Direct3D 12), based on Sean13128/disgaea-d2-recomp and ps3recomp. Includes a launcher for local preparation from your own game files. No game data included. Android planned.",
+    "license": "MIT",
+    "stars": 31,
+    "release": "v1.0.53",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "DisgaeaD2Launcher-1.0.53-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of Sean13128/disgaea-d2-recomp"
+    ]
+  }
+}

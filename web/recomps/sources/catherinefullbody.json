@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ThreeToucansInATrenchcoat/catherinefullbody",
+  "name": "catherinefullbody",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Catherine Full Body, now on PC! Uncapped framerate too!",
+    "license": null,
+    "stars": 109,
+    "release": "v2.0.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Catherine-Full-Body-PC-2.0.3-Windows-x86_64.zip",
+      "linux": "Catherine-Full-Body-PC-2.0.3-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

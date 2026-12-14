@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Cor3Duo/kirikae",
+  "name": "kirikae",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Static recompiler that turns Nintendo Switch executables into native PC programs, written in Rust.",
+    "license": "Apache-2.0",
+    "stars": 117,
+    "release": "v0.1.2",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "kirikae-0.1.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Marvel-vs-Capcom-Clash-of-Super-Heroes-Recomp",
+  "name": "Marvel vs. Capcom Recomp",
+  "game": "Marvel vs",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native PC recomp of Marvel vs. Capcom: Clash of Super Heroes (Capcom 1998, CPS-2; MAME set mvsc, Europe 980123), built with cps2recomp. Playable beta: Windows, Linux and Steam Deck builds with a launcher. No game data included - bring your own ROM set. GPL-3.0.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.0-beta.1",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "Marvel-vs-Capcom-windows-x64.zip",
+      "linux": "Marvel-vs-Capcom-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

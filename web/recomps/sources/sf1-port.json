@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "johnstreetfighter/sf1-port",
+  "name": "Street Fighter': The World Tournament",
+  "game": "Street Fighter",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Fan-made Windows port of 1987 Street Fighter in Rust, with 12 playable fighters, rollback netplay, live spectating, and Dramatic Battle.",
+    "license": null,
+    "stars": 2,
+    "release": "v2.0.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "sf1-port-v2.0.1-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

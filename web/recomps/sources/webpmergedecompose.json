@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ditys/WebpMergeDecompose",
+  "name": "WebpMergeDecompose",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "WebpMergeDecompose",
+    "license": "MIT",
+    "stars": 0,
+    "release": "08-20-2019",
+    "released": "2019-08-20",
+    "files": {
+      "windows": "auto_rename_cs.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

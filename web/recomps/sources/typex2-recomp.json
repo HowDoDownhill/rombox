@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PabloVSouza/typex2-recomp",
+  "name": "typex2-recomp",
+  "game": "Taito Type X and Type X2 arcade games",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Taito Type X / Type X2 arcade games to native code: Android (app + RetroArch core) and macOS, with Linux and Windows in progress. Bring your own games.",
+    "license": "GPL-3.0",
+    "stars": 32,
+    "release": "v0.9.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Type.X.Recomp_0.9.3_x64-setup.exe",
+      "linux": "Type.X.Recomp_0.9.3_amd64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

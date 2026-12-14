@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "jedeyesniv-art/Galaga-Legions-DX-PC-Recomp",
+  "name": "Galaga-Legions-DX-PC-Recomp",
+  "game": "XBLA Galaga Legions DX",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of XBLA Galaga Legions DX (2011) for PC and Steam Deck",
+    "license": "MIT-0",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "GalagaLegionsDX-1.0.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

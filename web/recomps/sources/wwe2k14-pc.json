@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "itsbybanshee/wwe2k14-pc",
+  "name": "wwe2k14-pc",
+  "game": "WWE 2K14",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "WWE 2K14 on PC recomp!",
+    "license": null,
+    "stars": 40,
+    "release": "v1.2.2",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "WWE2K14-PC-v1.2.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

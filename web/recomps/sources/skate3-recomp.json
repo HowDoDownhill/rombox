@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "FermataRest/skate3-recomp",
+  "name": "skate3-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "nightly-20261103-17217bca",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "rexglue-sdk-0.8.0.0-dev.unknown-win-amd64.zip",
+      "linux": "rexglue-sdk-0.8.0.0-dev.unknown-linux-amd64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

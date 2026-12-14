@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Gzh0821/pvzg_site",
+  "name": "pvzg_site",
+  "game": "Plants vs. Zombies 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "PvZ2 Gardendless Official Website | A rewritten Plants vs Zombies 2 PC port",
+    "license": "Apache-2.0",
+    "stars": 2034,
+    "release": "0.16.31",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "pvzge-0.16.31.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

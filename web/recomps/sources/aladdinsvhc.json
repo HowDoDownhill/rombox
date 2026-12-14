@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "jeff-strutb/aladdinsvhc",
+  "name": "aladdinsvhc",
+  "game": "Disney's Aladdin",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Disney's Aladdin for Super Nintendo: bit-exact decompilation",
+    "license": "CC0-1.0",
+    "stars": 65,
+    "release": "v1.04",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "AladdinBuilder-1.04-Windows.zip",
+      "linux": "AladdinBuilder-1.04-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

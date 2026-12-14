@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Blizz127/Companions-Of-Xanth-Decompile",
+  "name": "Companions-Of-Xanth-Decompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Old 1993 game Companions of Xanth decompiled byte for byte. Port for windows 11 and bazzite linux. You need the old game cd. ",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0-alpha.5",
+    "released": "2026-09-30",
+    "files": {
+      "linux": "xanth-port-v0.1.0-alpha.5-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

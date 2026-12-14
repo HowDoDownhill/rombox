@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/3DSClassicsRecompiled",
+  "name": "3DSClassicsRecompiled",
+  "game": "3D Classics: Excitebike, Kid Icarus, Kirby's Adventure, TwinBee, Urban Champion and Xevious",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "6-in-1 Recompilation of Nintendo 3DS 3D classics line! so fucking stupid xDDDDDD",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "3DSClassicsRecompiled-windows-x86_64.exe",
+      "linux": "3DSClassicsRecompiled-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

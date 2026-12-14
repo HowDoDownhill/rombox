@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "doukutsu-rs/doukutsu-rs",
+  "name": "doukutsu-rs",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A faithful and open-source remake of Cave Story's engine written in Rust",
+    "license": "MIT",
+    "stars": 1337,
+    "release": "1.0.0",
+    "released": "2026-06-03",
+    "files": {
+      "windows": "doukutsu-rs_windows_1.0.0.x86_64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

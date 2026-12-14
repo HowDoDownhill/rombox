@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/ApeEscapeRecompiled",
+  "name": "ApeEscapeRecompiled",
+  "game": "Ape Escape",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Better version of the Ape Escape recomp. Also making it available on MacOS for the first time ever.",
+    "license": "NOASSERTION",
+    "stars": 40,
+    "release": "macos-nightly",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "ApeEscapeRecomp-v2.0.0-windows-x64.zip",
+      "linux": "ApeEscapeRecomp-v2.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of mstan/ApeEscapeRecomp"
+    ]
+  }
+}

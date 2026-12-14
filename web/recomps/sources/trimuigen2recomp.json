@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AleWiccan/TrimuiGen2Recomp",
+  "name": "TrimuiGen2Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Version para la TSP de Gen2Recomp",
+    "license": null,
+    "stars": 0,
+    "release": "0.7.5",
+    "released": "2026-08-15",
+    "files": {
+      "windows": "Gen2Recomp.0.7.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

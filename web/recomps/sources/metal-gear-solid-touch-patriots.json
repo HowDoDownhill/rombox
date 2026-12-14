@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "TheAti1/metal-gear-solid-touch-patriots",
+  "name": "metal-gear-solid-touch-patriots",
+  "game": "Metal Gear Solid Touch",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "Metal Gear Solid Touch for Windows x64 · AOT iOS port, independent launcher/game language packs, keyboard/gamepad controls and Discord Rich Presence.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "v1.2.1",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "MGS_Touch_Patriots_PC_v1.2.1.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

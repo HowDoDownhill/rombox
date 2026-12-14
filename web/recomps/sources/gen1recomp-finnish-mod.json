@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "eioo/gen1recomp-finnish-mod",
+  "name": "gen1recomp-finnish-mod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Finnish translation mod for Gen1Recomp project",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-08-14",
+    "files": {
+      "windows": "finnish-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

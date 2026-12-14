@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "hibikifukui22/Dead-or-Alive-Xtreme-2-Recompilation",
+  "name": "Dead-or-Alive-Xtreme-2-Recompilation",
+  "game": "Dead or Alive Xtreme 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "DOAX 2 Recompilation with RexGlue",
+    "license": "NOASSERTION",
+    "stars": 106,
+    "release": "v1.2.4",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "DOAX2-Recomp-v1.2.4-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

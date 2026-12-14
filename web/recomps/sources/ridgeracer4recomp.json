@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/RidgeRacer4Recomp",
+  "name": "RidgeRacer4Recomp",
+  "game": "Ridge Racer Type 4",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": null,
+    "stars": 55,
+    "release": "v1.0.0",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "Ridge_Racer_4_Recomp_Windows.zip",
+      "linux": "Ridge_Racer_4_Recomp-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

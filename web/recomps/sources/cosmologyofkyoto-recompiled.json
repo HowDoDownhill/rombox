@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "seamusduncmcgrath/CosmologyOfKyoto-Recompiled",
+  "name": "CosmologyOfKyoto-Recompiled",
+  "game": "Cosmology of Kyoto",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of Cosmology of Kyoto (1993) for modern Windows, MacOS, and Switch",
+    "license": "MIT",
+    "stars": 4,
+    "release": "1.0.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "cok.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

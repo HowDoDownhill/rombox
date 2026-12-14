@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "BKMbigo/compose-decompiler",
+  "name": "compose-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A Desktop Application that decompiles your Compose Functions",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "1.9.22-unspecified-0.0.1",
+    "released": "2024-02-18",
+    "files": {
+      "windows": "compose-decompiler_1.9.22-unspecified-0.0.1_windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

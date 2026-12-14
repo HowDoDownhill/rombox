@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "goodshepherd23/MOHFrontline-Recomp",
+  "name": "MOHFrontline-Recomp",
+  "game": "Medal of Honor: Frontline",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Medal of Honor: Frontline (GameCube, USA) statically recompiled to native Windows code from your own disc — DolRecomp + ModernGekko build kit",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "v0.3.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "MOHFrontline-Recomp-v0.3.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

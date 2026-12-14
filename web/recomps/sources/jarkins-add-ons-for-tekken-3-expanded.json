@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Jarkins556/Jarkins-Add-Ons-for-Tekken-3-Expanded",
+  "name": "Jarkins-Add-Ons-for-Tekken-3-Expanded",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Jarkins - an add-on for Tekken 3 Expanded (alpha 0.3.0): costume packs for the stock fighters and the guest characters, and a training overlay for Practice and real matches. Install with one git clone into addons\\jarkins, or from the release zip. Windows, no game files included.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.3.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Jarkins-Alpha-0.3.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "bouchacha/Darklands-plus",
+  "name": "Darklands-plus",
+  "game": "Darklands",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Darklands Source Port plus Improvements",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "release": "v1.6.1-beta1",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "DarklandsPlus-1.6.1-RC1-b1367-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Nostalgia_Realm/RedCat-SuperKarts",
+  "host": "gitlab.com",
+  "name": "RedCat SuperKarts",
+  "game": "earlier JavaScript reconstruction",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab topic:static-recompilation",
+      "gitlab topic:recompilation"
+    ],
+    "description": "RedCat SuperKarts (2000) as a static recompilation: the original race program runs as WebAssembly in the browser and on the desktop, with the menus, saves, widescreen, touch and controller support of the earlier JavaScript reconstruction (branch javascript-port). Developed through AI-assisted reverse engineering using GPT-6 and Opus 5.5",
+    "license": null,
+    "stars": 0,
+    "release": "v2.1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "RedCat-SuperKarts-2.1.0-win-x64.zip",
+      "linux": "RedCat-SuperKarts-2.1.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

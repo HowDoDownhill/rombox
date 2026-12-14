@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "jedeyesniv-art/Pacman-CE-PC-Recomp",
+  "name": "Pacman-CE-PC-Recomp",
+  "game": "Pac-Man Championship Edition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A Recompilation of XBLA Pac-Man Championship Edition (2007) for PC and Steam Deck",
+    "license": "MIT-0",
+    "stars": 23,
+    "release": "v1.0.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "PacManCE-1.0.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

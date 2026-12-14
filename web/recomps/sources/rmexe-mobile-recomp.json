@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "masuexe/rmexe-mobile-recomp",
+  "name": "rmexe-mobile-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Static JVM-to-C++20 AOT Recompiler and Native SDL2 Runtime for Rockman EXE: Phantom of Network (PoN) & Legend of Network (LoN)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "rmexe-mobile-recomp-win64.zip",
+      "linux": "rmexe-mobile-recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

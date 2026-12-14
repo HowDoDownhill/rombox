@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "channelramble/RIDGE-RACER-MARATHON",
+  "name": "RIDGE-RACER-MARATHON",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "One app for the whole Ridge Racer series: recompilations and ports first, emulators otherwise, with 4K, ultrawide and high-refresh settings. Bring your own games.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.2.3",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "RidgeRacerMarathon-windows-x64.zip",
+      "linux": "RidgeRacerMarathon-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

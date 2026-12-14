@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "IraFunesto/TomJerryRecomp",
+  "name": "TomJerryRecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.4",
+    "released": "2026-10-04",
+    "files": {
+      "windows": "tomjerry-0.2.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

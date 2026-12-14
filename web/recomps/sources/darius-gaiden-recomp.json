@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Darius-Gaiden-Recomp",
+  "name": "Darius-Gaiden-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Darius Gaiden Native Recomp brings Taito's classic arcade shoot-'em-up to Windows, Linux, and Steam Deck. Designed to support both the original Darius Gaiden and Extra Edition, featuring native execution, edition switching, save states, controller support, customizable settings, and modern arcade enhancements.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v.1.0.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "DariusGaiden-Recomp-Windows-x64.zip",
+      "linux": "DariusGaiden-Recomp-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

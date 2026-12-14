@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "n64hub/dinosaur-planet-recomp",
+  "name": "Dinosaur Planet: AI Slop Recomp",
+  "game": "Dinosaur Planet prototype",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "AI slop: an AI-written recomp of the Dinosaur Planet prototype. You probably want Dinosaur Planet: Recompiled instead.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.5",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "DinosaurPlanet-v0.1.5-windows-x64.zip",
+      "linux": "DinosaurPlanet-v0.1.5-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

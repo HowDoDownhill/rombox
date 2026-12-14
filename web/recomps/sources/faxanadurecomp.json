@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mstan/FaxanaduRecomp",
+  "name": "FaxanaduRecomp",
+  "game": "Faxanadu",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Faxanadu recompiled for the NES using nesrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 24,
+    "release": "v2.5.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "FaxanaduRecomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

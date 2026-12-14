@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "LomoXSoft/ZoidsAssaultRecomp",
+  "name": "ZoidsAssaultRecomp",
+  "game": "Zoids Assault",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial static recompilation of Zoids Assault (Xbox 360) to native Windows x64 with ReXGlue. Source only: bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.1.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "ZoidsAssaultRecomp-v0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

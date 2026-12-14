@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "DevOldSchool/conkers-bfd-recomp",
   "name": "conkers-bfd-recomp",
-  "game": null,
+  "game": "Conker's Bad Fur Day",
   "origin": "n64",
   "igdb": null,
   "found": {

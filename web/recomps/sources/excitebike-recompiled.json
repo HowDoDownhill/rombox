@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "samerixx/Excitebike-Recompiled",
+  "name": "Excitebike-Recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0-beta",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Excitebike-Recompiled-v0.1.0-beta-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

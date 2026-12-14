@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Garou-Mark-of-the-Wolves-Recomp",
+  "name": "Garou-Mark-of-the-Wolves-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "This is recomp of the new geo game Garou Mark of the Wolves 1999 for the neo geo mvs system please provide your own rom",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.1.2",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "Garou-Windows-x64.zip",
+      "linux": "Garou-AudioFixed-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

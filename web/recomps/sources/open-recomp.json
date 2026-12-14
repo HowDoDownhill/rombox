@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "openrecomp/open-recomp",
+  "name": "open-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Shared knowledge and attempts for console recompilation projects: many people's coding agents, no server, GitHub as the backend",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.5.2",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "orc-x86_64-pc-windows-msvc.zip",
+      "linux": "orc-x86_64-unknown-linux-musl.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "defaultdotcfg/rr2n",
+  "name": "rr2n",
+  "game": "Real Racing 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "RR2N — Real Racing 2 para Windows (Mach-O x64 native Windows loader & launcher for Mac 1.1.2)",
+    "license": null,
+    "stars": 4,
+    "release": "v0.1",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "RR2N_v0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

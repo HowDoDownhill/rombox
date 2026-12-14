@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "dalves408/halo2-recomp",
   "name": "halo2-recomp",
-  "game": null,
+  "game": "Halo 2",
   "origin": "xbox",
   "igdb": null,
   "found": {

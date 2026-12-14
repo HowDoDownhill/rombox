@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MoreOldRoblox/RBX2007Decomp",
+  "name": "RBX2007Decomp",
+  "game": "December 29th",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Work-In-Progress 1:1 decompilation of the December 29th, 2007 (0.3.676.0) RobloxApp client back into human-readable C++",
+    "license": null,
+    "stars": 0,
+    "release": "MSVCPackRev0",
+    "released": "2026-08-01",
+    "files": {
+      "windows": "msvc2005.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/supermetroid-recomp-xbox",
+  "name": "supermetroid-recomp-xbox",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Run the SuperMetroidRecomp static recompilation of Super Metroid on an Xbox Series in Developer Mode: the UWP port, as a recipe you apply to your own checkout. A Direct3D 11 presenter on CoreWindow, 16:9 at 58 fps. No ROM, no game code, no binaries.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.2",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "supermetroid-recomp-xbox-1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

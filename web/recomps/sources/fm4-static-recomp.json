@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "i2kiselev/fm4-static-recomp",
+  "name": "fm4-static-recomp",
+  "game": "Forza Motorsport 4",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Forza Motorsport 4 recompilation based on ShiftGlue",
+    "license": "BSD-3-Clause",
+    "stars": 242,
+    "release": "v0.4.0-linux-test.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "FM4StaticRecomp-Launcher.zip",
+      "linux": "FM4StaticRecomp-Launcher-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

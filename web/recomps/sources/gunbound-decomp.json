@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "colemancda/GunBound-Decomp",
+  "name": "GunBound-Decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "GunBound Thor's hammer decompilation project",
+    "license": null,
+    "stars": 7,
+    "release": "0.1.0",
+    "released": "2026-07-08",
+    "files": {
+      "windows": "msvc7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

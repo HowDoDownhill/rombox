@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MichaelHinrichs/KXR-Decompresser",
+  "name": "KXR-Decompresser",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Written for the game Onigiri, by CyberStep, Inc.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2024-04-21",
+    "files": {
+      "windows": "KXR-Decompresser-Release-v1.0.1.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sidihakim744-bot/RecompDeck",
+  "name": "RecompDeck",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "RecompDeck: recompiled PC games launcher with user-supplied download sources",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.18",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "RecompDeck_1.0.18_x64-setup.exe",
+      "linux": "RecompDeck_1.0.18_amd64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

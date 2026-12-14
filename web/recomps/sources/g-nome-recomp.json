@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "rages4calm/g-nome-recomp",
+  "name": "g-nome-recomp",
+  "game": "G-Nome natively",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "G-Nome (7th Level, 1997) natively recompiled for modern Windows. Original game logic, Direct3D 11, a GPU renderer with MSAA and texture packs, controller support, LAN/TCP-IP multiplayer restored, and a Companion launcher. WIP. Bring your own disc.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.16-beta",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "GNome.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

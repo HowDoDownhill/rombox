@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "cheviman/sunset-port",
+  "name": "sunset-port",
+  "game": "Sunset Riders",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native port of Konami's Sunset Riders (1991 arcade), built on the verified decompilation sunset-decomp: Sunset Riders Arcade, the arcade game 1:1, and Most Wanted Edition, made for home. Windows, Linux, macOS, Raspberry Pi, Android, iOS, Nintendo Switch and Anbernic. Bring your own ROM set.",
+    "license": "BSD-3-Clause",
+    "stars": 37,
+    "release": "v1.0.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ssriders-windows-x64.zip",
+      "linux": "ssriders-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "bigmak94/GalaxyQuest",
+  "name": "GalaxyQuest",
+  "game": "Super Mario Galaxy",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "GalaxyQuest: Super Mario Galaxy in VR on Meta Quest 3, a native port built on the Petari decompilation. Bring your own game files. 100% made by AI (Claude Opus 5.5 in Claude Code).",
+    "license": "Unlicense",
+    "stars": 152,
+    "release": "v0.1.12",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "GalaxyQuest-Installer-windows-x86_64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

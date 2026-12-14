@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "mstan/cdirecomp",
+  "name": "cdirecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Philips CD-i game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v0.0.3",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "cdirecomp-0.0.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

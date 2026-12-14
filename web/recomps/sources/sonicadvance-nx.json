@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Niecks90/sonicadvance-nx",
+  "name": "sonicadvance-nx",
+  "game": "Sonic Advance",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation port of Sonic Advance for Nintendo Switch",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.3",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "sonicadvance-nx-v0.1.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

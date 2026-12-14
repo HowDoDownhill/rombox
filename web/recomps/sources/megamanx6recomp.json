@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "mstan/MegaManX6Recomp",
+  "name": "MegaManX6Recomp",
+  "game": "Mega Man X6",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Mega Man X6 (USA) recompiled for the Sony PlayStation using psxrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 92,
+    "release": "v1.3.12-alpha",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "MegaManX6Recomp-v1.3.12-alpha-windows-x64.zip",
+      "linux": "MegaManX6Recomp-v1.3.12-alpha-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

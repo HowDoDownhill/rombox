@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "0diax/diax-mkarmageddon",
+  "name": "diax-mkarmageddon",
+  "game": "Mortal Kombat: Armageddon",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompilação para PC do Mortal Kombat: Armageddon (Xbox original). Sem o jogo: traga a sua própria ISO.",
+    "license": "MIT",
+    "stars": 24,
+    "release": "v0.1.2",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "MKArmageddon-0.1.2-starter.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

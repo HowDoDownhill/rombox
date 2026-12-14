@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/dune-2000-recomp",
+  "name": "dune-2000-recomp",
+  "game": "Dune 2000",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Dune 2000 (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "dune-2000-0.1.1-windows-x64.zip",
+      "linux": "dune-2000-0.1.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mcsoderh/BodyHarvestRecomp",
+  "name": "BodyHarvestRecomp",
+  "game": "Body Harvest",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Body Harvest: Recompiled - a native port of Body Harvest (N64) made with N64: Recompiled",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-03",
+    "files": {
+      "windows": "BodyHarvestRecompiled-v1.0.0-Windows.zip",
+      "linux": "BodyHarvestRecompiled-v1.0.0-Linux-X64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

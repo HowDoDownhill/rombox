@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ItsNotRexed/Hookshot",
+  "name": "Hookshot",
+  "game": "Switch 2 Ocarina Of Time Remake",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Hookshot Is A Native PC Recompilation Of The Switch 2 Ocarina Of Time Remake",
+    "license": "GPL-3.0",
+    "stars": 918,
+    "release": "v3.0.2",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Hookshot-v3.0.2-Windows-x64.zip",
+      "linux": "Hookshot-v3.0.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

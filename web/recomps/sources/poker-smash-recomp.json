@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "darkuni/poker-smash-recomp",
+  "name": "poker-smash-recomp",
+  "game": "Poker Smash",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of a 360 XBLA game",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "PokerSmash-v1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "conning-tower/SilentHeritage",
+  "name": "SilentHeritage",
+  "game": "Silent Hunter",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open source reimplementation of the original Silent Hunter game, requires the game’s assets to play",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.3.0",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "SilentHeritage-0.3.0-windows-x64.zip",
+      "linux": "SilentHeritage-0.3.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

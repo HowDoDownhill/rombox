@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "fgsfds/BuildLauncher",
+  "name": "BuildLauncher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "BuildLauncher is THE frontend for Build Engine games",
+    "license": "GPL-3.0",
+    "stars": 129,
+    "release": "1.19.0",
+    "released": "2026-09-22",
+    "files": {
+      "windows": "buildlauncher_1190_win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

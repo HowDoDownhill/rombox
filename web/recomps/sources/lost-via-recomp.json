@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jaylikesbunda/Lost-Via-Recomp",
+  "name": "Lost-Via-Recomp",
+  "game": "Lost: Via Domus",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Lost: Via Domus (X360) into a native Windows game",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.3",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "LostViaDomus-v0.1.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

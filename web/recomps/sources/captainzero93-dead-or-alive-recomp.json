@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "captainzero93/Dead-Or-Alive-Recomp",
+  "name": "Dead-Or-Alive-Recomp",
+  "game": "Dead Or Alive PSX",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Decomp/Recomp of Dead Or Alive PSX",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "Release",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "DOA-Native-0.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

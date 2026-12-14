@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SilvioDiaz/cadence-pc-recomp",
+  "name": "cadence-pc-recomp",
+  "game": "Cadence of Hyrule",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilação estática de Cadence of Hyrule para PC (feito por IA, baseado no totk-pc-recomp, em desenvolvimento)",
+    "license": "MIT",
+    "stars": 11,
+    "release": "v0.1.3",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Cadence-Setup-0.1.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

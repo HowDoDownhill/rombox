@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "dafioram/dead-space-mobile-pc",
+  "name": "dead-space-mobile-pc",
+  "game": "Dead Space mobile",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of Dead Space mobile (2011 Android release). Game files not included.",
+    "license": null,
+    "stars": 47,
+    "release": "v1.3.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "deadspace-v1.3.1-windows-x86_64-portable.zip",
+      "linux": "deadspace-v1.3.1-linux-x86_64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

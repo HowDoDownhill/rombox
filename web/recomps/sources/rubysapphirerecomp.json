@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mstan/RubySapphireRecomp",
+  "name": "RubySapphireRecomp",
+  "game": "Pokemon Ruby",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Pokémon Ruby & Sapphire recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 32,
+    "release": "v0.0.12",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "RubyRecomp-ruby-windows-x64-v0.0.12.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

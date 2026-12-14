@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "AETHER-AR/aether-ar",
+  "name": "aether-ar",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Unofficial mixed-reality mod for Budokai Tenkaichi 3 (PS2): the fighters fight in your real room. Runs on a Windows PC and streams to Meta Quest over Link or Air Link. Needs your own copy of the game as an ISO (PS2, USA); no game files included.",
+    "license": "GPL-3.0",
+    "stars": 13,
+    "release": "v1.0.17",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "AETHER-AR-1.0.17.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

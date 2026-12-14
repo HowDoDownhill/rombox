@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ddagent/gen1recomp-dex-pages",
+  "name": "gen1recomp-dex-pages",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Extra POKeDEX pages for gen1recomp: type matchups, catch odds, locations, level moves, TM/HM and evolution. The vanilla entry page is untouched.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.8.0",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "dex_pages-1.8.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

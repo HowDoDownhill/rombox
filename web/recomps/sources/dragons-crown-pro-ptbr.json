@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "WenderSky/dragons-crown-pro-ptbr",
+  "name": "dragons-crown-pro-ptbr",
+  "game": "Dragon's Crown Pro",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomplauncher list"
+    ],
+    "description": "Traducao PT-BR (amadora, pode conter erros) de Dragon's Crown Pro na versao recompilada para PC/Steam Deck (saulob/dragons-crown-pro-pc). Historia, missoes, habilidades, itens, menus e tutoriais - 12.272 textos. Uso nao-comercial.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.1",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "DragonsCrownPro-PTBR-v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

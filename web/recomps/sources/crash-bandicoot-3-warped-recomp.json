@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/crash-bandicoot-3-warped-recomp",
+  "name": "crash-bandicoot-3-warped-recomp",
+  "game": "Crash Bandicoot 3: Warped",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Portable PSXRecomp setup candidate. Owned game disc and retail BIOS required.",
+    "license": "NOASSERTION",
+    "stars": 26,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "crash-bandicoot-3-warped-0.1.4-windows-x64.zip",
+      "linux": "crash-bandicoot-3-warped-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

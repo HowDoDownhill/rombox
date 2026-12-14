@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SlyGuy23/Agent-Under-fire-Recomp",
+  "name": "Agent-Under-fire-Recomp",
+  "game": "007: Agent Under Fire",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "This is a Recompilation of 007 Agent Under Fire",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v0.1.1",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "AgentUnderFire-0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

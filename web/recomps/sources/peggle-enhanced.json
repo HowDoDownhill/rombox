@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "aidrum/peggle-enhanced",
+  "name": "peggle-enhanced",
+  "game": "Peggle",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An enhanced Peggle iOS decompilation ported to MonoGame for Android, iOS, Windows, Linux and MacOS. ",
+    "license": null,
+    "stars": 51,
+    "release": "1.3",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Peggle-windows-x64.zip",
+      "linux": "Peggle-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

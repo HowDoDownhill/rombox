@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "rac08241988/XalabaiasAdventure-Recomp",
+  "name": "XalabaiasAdventure-Recomp",
+  "game": "Xalabaias Adventure",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows/Linux PC port tooling for Xalabaias Adventure (MaxwelHacks SMW hack) via SNES static recompilation. Bring your own ROM; no ROM or game code included.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.2",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "XalabaiasAdventure-SNESRecomp-windows-x64-v0.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

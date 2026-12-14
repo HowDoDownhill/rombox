@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Spaced1127/WMXIX-Static-Recomp",
+  "name": "WMXIX-Static-Recomp",
+  "game": "WWE WrestleMania XIX",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of WWE WrestleMania XIX (GameCube, GW9E78) for Windows. DolRecomp + ModernGekko. No game data.",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "v0.4.4",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "WMXIX-v0.4.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

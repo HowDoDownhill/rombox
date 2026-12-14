@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LTSchmiddy/metroid-zero-mission-pc-edition",
+  "name": "metroid-zero-mission-pc-edition",
+  "game": "Metroid Zero Mission",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A PC Port of Metroid Zero Mission, based on SDL2 and VBA-M.",
+    "license": null,
+    "stars": 7,
+    "release": "v1.0.0",
+    "released": "2020-07-29",
+    "files": {
+      "windows": "Metroid.Zero.Mission.-.PC.Edition.-.1_0_0.Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "marcocatena/TheSimsVita-release",
+  "name": "TheSimsVita-release",
+  "game": null,
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "The Sims (2000) on PS Vita: an unofficial native port that plays from your own copy of the game (Legacy Collection or Complete Collection)",
+    "license": null,
+    "stars": 39,
+    "release": "v1.3.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "TheSimsVita-v1.3.1-relink-kit.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

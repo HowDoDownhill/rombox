@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Exo-MDR-CD2000/MageBrosNative",
+  "name": "MageBrosNative",
+  "game": "Mage Bros",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Unofficial native port of Mage Bros (2003) using SDL3 + OpenGL. Requires your own copy of the original game.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.4.47",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "MageBrosNative-0.4.47-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

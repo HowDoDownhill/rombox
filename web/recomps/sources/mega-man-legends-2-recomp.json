@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/mega-man-legends-2-recomp",
+  "name": "mega-man-legends-2-recomp",
+  "game": "Mega Man Legends 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Mega Man Legends 2 (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v0.1.3",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "megamanlegends2-0.1.3-windows-x64.zip",
+      "linux": "megamanlegends2-0.1.3-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

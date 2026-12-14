@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "aidrum/bookworm-enhanced",
+  "name": "bookworm-enhanced",
+  "game": "Bookworm",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An enhanced Bookworm iOS decompilation ported to MonoGame for Android, iOS, Windows, Linux and MacOS.",
+    "license": null,
+    "stars": 19,
+    "release": "1.2.0-prerelease+14",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Bookworm-windows-x64.zip",
+      "linux": "Bookworm-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

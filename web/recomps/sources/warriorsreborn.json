@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "mattiasribera/WarriorsReborn",
+  "name": "WarriorsReborn",
+  "game": "The Warriors",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of The Warriors (Xbox, 2005): runs your own copy natively with a Vulkan renderer, 60 FPS, widescreen and a modern launcher. No game data included.",
+    "license": "GPL-3.0",
+    "stars": 46,
+    "release": "v0.2.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "WarriorsReborn-v0.2.0-windows-x64.zip",
+      "linux": "WarriorsReborn-0.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

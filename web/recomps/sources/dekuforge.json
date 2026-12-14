@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "BrutusBossNL/DekuForge",
+  "name": "DekuForge",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Reforging a legend. Independent launcher and game-tooling project.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.4.9-preview.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "DekuForge-0.4.9-preview.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

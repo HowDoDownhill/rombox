@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "cat-in-136/jaDice",
+  "name": "jaDice",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "PDIC viewer for PC ported from android app \"adice\"",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.4.0",
+    "released": "2021-01-02",
+    "files": {
+      "windows": "jaDice-v0.4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

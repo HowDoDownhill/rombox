@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "eliasm4r/AgeOfCalamityRecomp",
+  "name": "AgeOfCalamityRecomp",
+  "game": "Hyrule Warriors: Age of Calamity",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Hyrule Warriors: Age of Calamity 1.3.0 for PC (Vulkan)",
+    "license": "GPL-3.0",
+    "stars": 196,
+    "release": "v0.5.16-alpha",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "AgeOfCalamityRecomp-v0.5.16-alpha-Windows-x64.zip",
+      "linux": "AgeOfCalamityRecomp-v0.5.16-alpha-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

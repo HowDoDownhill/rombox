@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "vfjoo888/SuperTreasure",
+  "name": "SuperTreasure",
+  "game": "Captain Toad: Treasure Tracker",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Toad Treasure Tracker for the original Nintendo Switch ",
+    "license": "NOASSERTION",
+    "stars": 78,
+    "release": "v0.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SuperTreasure-v0.2.0-Windows-x64.zip",
+      "linux": "SuperTreasure-v0.2.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

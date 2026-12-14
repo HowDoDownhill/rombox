@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "StreamItAllGit/HMBackToNature-Recomp",
+  "name": "HMBackToNature-Recomp",
+  "game": "MeadowValley BackToEarth",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Clean-room static recompilation of MeadowValley BackToEarth (SLUS-01115) powered by reSlate v0.4.0, reEngine v0.7.0, and Foundation v0.6.0.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.5.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "MeadowValley-BackToEarth-SlateOne-04-v0.5.0-win-x64-Portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

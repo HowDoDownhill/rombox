@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "sergiomanzur/MoonDancer",
+  "name": "MoonDancer",
+  "game": "Michael Jackson's Moonwalker",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Moon Dancer - a from-scratch native runtime for Michael Jackson's Moonwalker (Sega System 18, 1990): FD1094 static recompilation, true widescreen, 3-player gamepad support, and a launcher with a generated synthwave soundtrack. Bring your own ROM.",
+    "license": "MIT",
+    "stars": 17,
+    "release": "v0.9.2b",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Moon-Dancer-0.9.2b-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

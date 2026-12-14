@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ravenx444/RGO-Recomp",
+  "name": "RGO-Recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Rocket Group Orion (RGO): an open, unofficial PC recompilation with modern controls, widescreen and configurable gameplay. Your own supported ROM is required.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "rgo-v0.1.1-preview.3",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "RGO-Launcher-0.1.1-preview.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

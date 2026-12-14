@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "One-Piece-Unlimited-Cruise/opuc1-recomp",
+  "name": "One Piece: Unlimited Recompilation Episode 1",
+  "game": "One Piece: Unlimited Cruise Episode 1",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name"
+    ],
+    "description": "A recompilation toolchain for the Wii game \"One Piece Unlimited Cruise Episode 1\".",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "opuc1-recomp-setup.exe",
+      "linux": "opuc1-recomp-setup-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "reason": "It's a recompiler or toolchain, not a recomp of a game."
+}

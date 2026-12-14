@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "LuisDevGaming/Mansion2Recomp",
+  "name": "Mansion2Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Port No Oficial para PC de Luigi Mansion 2! 4k hasta 120FPS",
+    "license": "AGPL-3.0",
+    "stars": 11,
+    "release": "Sistemas",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "LuigisMansion2HD-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Godark14/compose-recomposition-auditor",
+  "name": "compose-recomposition-auditor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 6,
+    "release": "v2026.1.2",
+    "released": "2026-09-29",
+    "files": {
+      "windows": "compose-recomposition-auditor-2026.1.2-signed.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

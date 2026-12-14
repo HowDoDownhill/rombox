@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "JohnCarter2021/gow-betrayal-pc",
+  "name": "gow-betrayal-pc",
+  "game": "God of War: Betrayal",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Rust PC port of God of War: Betrayal (J2ME) — MIDP shim, RP/sprite decoding, boot, language select, audio prompt and main menu (slices 1-2). No game assets included; supply your own jar.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.5.1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "gow-betrayal-pc-v1.5.1-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

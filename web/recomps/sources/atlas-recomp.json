@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "HerobrineTV/atlas-recomp",
+  "name": "atlas-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Atlas Recomp: launcher, tools and runtime for a static ARM64-to-C recompilation for PC. No game files, code or keys included: bring your own legally obtained copy.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.7.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "AtlasRecomp.zip",
+      "linux": "AtlasRecomp-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

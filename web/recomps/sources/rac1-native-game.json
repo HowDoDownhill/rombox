@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "RAC-Native/rac1-native-game",
+  "name": "rac1-native-game",
+  "game": "Ratchet & Clank",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Ratchet And Clank 1 (PS2) Native Port",
+    "license": "MIT",
+    "stars": 109,
+    "release": "v0.8.3",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "rac1-launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

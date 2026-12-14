@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "conongnang/totk-sw2-recomp",
+  "name": "totk-sw2-recomp",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of The Legend of Zelda: Tears of the Kingdom Switch 2 Edition to native Windows x86-64, with a Vulkan renderer. Game files not included.",
+    "license": "GPL-3.0",
+    "stars": 35,
+    "release": "v0.4.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "TotK-NS2E-Setup-v0.4.0-windows-x64.exe"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

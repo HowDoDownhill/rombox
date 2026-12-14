@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "pauloalves86/alien-storm-decomp",
+  "name": "alien-storm-decomp",
+  "game": "Alien Storm",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "v0.2.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "alien-storm-v0.2.0-Windows-x64.zip",
+      "linux": "alien-storm-v0.2.0-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

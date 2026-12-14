@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Denis-Postal/Stone-Simulator-Pc-Port-Russian-",
+  "name": "Stone-Simulator-Pc-Port-Russian-",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "1.4_bug_fix_4",
+    "released": "2026-04-13",
+    "files": {
+      "windows": "Stone.Simulator.1.4.Bug.Fix.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

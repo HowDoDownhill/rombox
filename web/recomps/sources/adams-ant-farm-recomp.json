@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "LunarLaurus/adams-ant-farm-recomp",
   "name": "adams-ant-farm-recomp",
-  "game": null,
+  "game": "Body Harvest",
   "origin": "n64",
   "igdb": null,
   "found": {

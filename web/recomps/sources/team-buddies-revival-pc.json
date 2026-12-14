@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LostTheCodeInside/team-buddies-revival-pc",
+  "name": "team-buddies-revival-pc",
+  "game": "Team Buddies",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native PC port of Team Buddies (PlayStation), statically recompiled: up to 8x resolution, 60+ fps, HD text, online play, no BIOS needed. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "v0.13.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "TeamBuddies-0.13.0-win.zip",
+      "linux": "TeamBuddies-0.13.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "FlapjackRetro/gizmos-and-gadgets-recomp",
+  "name": "Gizmos & Gadgets Recompiled",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.3",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "gizmos-recomp-scripts.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

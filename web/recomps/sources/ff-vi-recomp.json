@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "aitorcachero/FF-VI-Recomp",
+  "name": "FF-VI-Recomp",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Port nativo para PC de Final Fantasy VI (SNES) mediante recompilacion estatica a C/C++ con soporte 16:9, 16:10 Steam Deck y launcher moderno.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "FF_VI_Recompiled_v1.0_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

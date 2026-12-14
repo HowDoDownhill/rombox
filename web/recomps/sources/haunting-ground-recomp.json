@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "KunoDemetries/Haunting-Ground-Recomp",
+  "name": "Haunting-Ground-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "Beta",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "HauntingGroundRecomp-build5-2026-11-01.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

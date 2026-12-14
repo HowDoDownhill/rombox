@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Guernica4u/GTA6-PC-Port-Archive",
+  "name": "GTA6-PC-Port-Archive",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "An archive of information about the Greater Toronto Area ",
+    "license": null,
+    "stars": 106,
+    "release": "launcher-v1.14.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "GTA-VI-Launcher.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/rol",
+  "name": "rol",
+  "game": "Rise of Nations: Rise of Legends",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Rise of Nations: Rise of Legends (2006) - the Big Huge Games rts2 engine lifted to native C. Bring your own disc; no game files included.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.1.0-alpha.1",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "RoL-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

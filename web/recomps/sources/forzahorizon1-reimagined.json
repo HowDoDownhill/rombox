@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "FH1-ReImagined/ForzaHorizon1-ReImagined",
   "name": "ForzaHorizon1-ReImagined",
-  "game": null,
+  "game": "Forza Horizon",
   "origin": "x360",
   "igdb": null,
   "found": {

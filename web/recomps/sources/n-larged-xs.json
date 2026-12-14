@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "NitorikoSkye/N-Larged-XS",
+  "name": "CrashBandicootXS-decomp",
+  "game": "Crash Bandicoot XS",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "PC Port of Crash Bandicoot XS / The Huge Adventure",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v1.0.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "N-Larged-XS-v1.0.0-Windows-x64.zip",
+      "linux": "N-Larged-XS-v1.0.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

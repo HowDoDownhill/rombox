@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "GetLostIn/CTR-NitroFueled-PC",
+  "name": "CTR-NitroFueled-PC",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Crash Team Racing: Nitro-Fueled (PS4) running natively on Windows 10/11. Windows fork of SacredFire, built on bbport and shadPS4. No game files included.",
+    "license": "GPL-2.0",
+    "stars": 787,
+    "release": "v0.4",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "CTR-NitroFueled-PC-portable-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

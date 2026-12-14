@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "erikomis/infamous1-recomp",
+  "name": "infamous1-recomp",
+  "game": "inFAMOUS",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "inFAMOUS (PS3, NPUA80480) statically recompiled to native macOS/arm64 with ps3recomp. No game data included.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.1.3",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "infamous1-recomp_0.1.3_aarch64.app.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

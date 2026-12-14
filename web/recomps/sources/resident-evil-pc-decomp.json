@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ecruells/resident-evil-pc-decomp",
+  "name": "resident-evil-pc-decomp",
+  "game": "Resident Evil",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Resident Evil 1 PC Port Decomp",
+    "license": "GPL-3.0",
+    "stars": 219,
+    "release": "residentevil-v1.4.3",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "asset-migrator-1.4.3-windows-x64.zip",
+      "linux": "asset-migrator-1.4.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

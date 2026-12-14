@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "boboben1/world_of_tanks_decompiled",
+  "name": "world_of_tanks_decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "World of Tanks decompiled scripts. Use for modding.",
+    "license": null,
+    "stars": 1,
+    "release": "1.6.0.1514",
+    "released": "2019-08-08",
+    "files": {
+      "windows": "1.6.0.1514.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

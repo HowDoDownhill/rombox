@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "savageforengland-hue/Triggered-Chrono-RecompHD2D",
+  "name": "Triggered-Chrono-RecompHD2D",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description"
+    ],
+    "description": "HD-2D-style native port built on ct-recomp (GPL-3.0-or-later). Bring your own ROM: no game data included.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "CT5-1.0-PS5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Wuteva/RogueTripRecomp",
+  "name": "RogueTripRecomp",
+  "game": "Rogue Trip: Vacation 2012",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Rogue Trip: Vacation 2012 PS1 recompilation using PSXRecomp. Tested on Linux.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-09-07",
+    "files": {
+      "linux": "RogueTripRecomp-0.1.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

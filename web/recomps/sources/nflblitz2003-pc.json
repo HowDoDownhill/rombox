@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "8bitninja64/NFLBlitz2003-PC",
   "name": "NFLBlitz2003-PC",
-  "game": null,
+  "game": "NFL Blitz 2003",
   "origin": "gc",
   "igdb": null,
   "found": {

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SSunnKing/Open-Nectar---Pikmin-Native-PC-Mobile-Port",
+  "name": "Open-Nectar---Pikmin-Native-PC-Mobile-Port",
+  "game": "Pikmin",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Pikmin Windows/Linux/Android Port",
+    "license": null,
+    "stars": 340,
+    "release": "1.4",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "nectar-windows.zip",
+      "linux": "Open_Nectar-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

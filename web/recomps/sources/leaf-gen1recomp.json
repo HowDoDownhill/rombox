@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Helaas/Leaf-Gen1Recomp",
+  "name": "Leaf-Gen1Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Investigation and PortMaster integration plan for Gen1Recomp on Leaf (Miniloong Pocket 1).",
+    "license": null,
+    "stars": 1,
+    "release": "v0.2.56-leaf-2",
+    "released": "2026-09-06",
+    "files": {
+      "windows": "gen1recomp-0.2.56-leaf.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

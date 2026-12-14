@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ASarafanov/skate2recomp",
+  "name": "skate2recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Skate 2 PC (Xbox 360 recompilation) with a one-file ISO setup and a PowerShell-free launcher for Proton / Steam Deck. Fork of christianortel/skate2-recompile-pc.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.2.1",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Skate2-PC-Setup-v0.2.1.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

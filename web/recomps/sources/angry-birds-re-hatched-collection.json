@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TekRantGaming/angry-birds-re-hatched-collection",
+  "name": "angry-birds-re-hatched-collection",
+  "game": "Angry Birds Trilogy",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC ports of Angry Birds Classic, Seasons, Rio and Star Wars (Xbox 360) via static recompilation, in one launcher",
+    "license": "GPL-3.0",
+    "stars": 52,
+    "release": "v2.0.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "AngryBirdsCollection-v2.0.0-windows-x64.zip",
+      "linux": "AngryBirdsCollection-v2.0.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

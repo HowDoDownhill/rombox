@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "konikatsu/msaccess-decompile-helper",
+  "name": "msaccess-decompile-helper",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Small Windows helper for launching Microsoft Access with /decompile",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.7",
+    "released": "2026-07-03",
+    "files": {
+      "windows": "msaccess-decompile-helper-v0.1.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

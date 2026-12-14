@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Karlos-fr/fun-tracks-recomp-releases",
+  "name": "fun-tracks-recomp-releases",
+  "game": "Fun Tracks",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Multi-platform releases (Windows, Android) of the Fun Tracks (1997) decompilation / recompilation. Original game files required.",
+    "license": null,
+    "stars": 60,
+    "release": "v0.10.0-alpha",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "FunTracks-0.10.0-alpha-windows-x64.zip",
+      "linux": "FunTracks-0.10.0-alpha-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

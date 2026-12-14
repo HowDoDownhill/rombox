@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Gaia-Crusaders-Recomp",
+  "name": "Gaia-Crusaders-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made recompilation project for Gaia Crusaders (1999), Noise Factory's arcade beat-'em-up. Aims to bring the classic side-scrolling action game to modern platforms through native recompilation, preserving its original gameplay and arcade experience. Requires your own legally obtained game files.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "GaiaCrusaders-Windows-x86_64.zip",
+      "linux": "GaiaCrusaders-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "danielgomesvieira2000/beetle-adventure-racing-recomp",
+  "name": "beetle-adventure-racing-recomp",
+  "game": "Beetle Adventure Racing!",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation port of Beetle Adventure Racing (N64) to native PC, with widescreen, high-FPS and modern input support. Requires your own ROM.",
+    "license": "AGPL-3.0",
+    "stars": 83,
+    "release": "v0.4.2-alpha",
+    "released": "2026-09-20",
+    "files": {
+      "windows": "beetle-adventure-racing-recomp-v0.4.2-alpha-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

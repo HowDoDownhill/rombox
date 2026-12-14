@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MTG9T4/strikers-recomp",
   "name": "strikers-recomp",
-  "game": null,
+  "game": "Mario Strikers: Battle League",
   "origin": "switch",
   "igdb": null,
   "found": {

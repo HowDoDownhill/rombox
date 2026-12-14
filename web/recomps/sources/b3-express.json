@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LuvAbyss/B3-Express",
+  "name": "B3-Express",
+  "game": "Bayonetta 3",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Bayonetta 3 v1.2.0 running natively on Windows through ScarletNX static recompilation, with an NVN renderer on Vulkan and a friendly launcher. Aiming for butter-smooth 60 FPS. No game files included: bring your own dump.",
+    "license": "GPL-3.0",
+    "stars": 145,
+    "release": "0.4.3",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "B3-Express-0.4.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

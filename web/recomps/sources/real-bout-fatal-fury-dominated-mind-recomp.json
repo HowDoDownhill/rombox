@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Real-Bout-Fatal-Fury-Dominated-Mind-Recomp",
+  "name": "Real-Bout-Fatal-Fury-Dominated-Mind-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan made port using mstans psxrecomp and no assets from the game nor bios or the game itself is included.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-09-09",
+    "files": {
+      "windows": "Real.Bout.Fatal.Fury.Dominant.Mind.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

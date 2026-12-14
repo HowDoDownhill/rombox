@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "NJH-1001/UmJamLamRecomp",
+  "name": "UmJamLamRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Source-only PSXRecomp project for Um Jammer Lammy (Europe, SCES-01753)",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.1-playtest",
+    "released": "2026-09-26",
+    "files": {
+      "windows": "ujl-0.1.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

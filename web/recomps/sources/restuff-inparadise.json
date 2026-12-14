@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "MaxDeadBear/restuff_inParadise",
+  "name": "restuff_inParadise",
+  "game": "Naughty Bear: Panic in Paradise",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompilation Project For Naughty Bear Panic in Paradise",
+    "license": null,
+    "stars": 9,
+    "release": "release_v1.1",
+    "released": "2026-06-27",
+    "files": {
+      "windows": "restuff_inparadise-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Oficina-do-Berg/POU-PORT",
+  "name": "POU-PORT",
+  "game": "Pou",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native desktop port of Pou for Windows & Linux — no Android emulator required. Gamepad support, ultrawide, unlocked FPS & 270 achievements.",
+    "license": null,
+    "stars": 7,
+    "release": "v1.0.1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "PouPC-v1.0.1-Windows-x64.zip",
+      "linux": "PouPC-v1.0.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

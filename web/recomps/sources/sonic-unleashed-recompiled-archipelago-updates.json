@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ZMGBZak/Sonic-Unleashed-Recompiled-Archipelago-Updates",
+  "name": "Sonic-Unleashed-Recompiled-Archipelago-Updates",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "V0.9",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "Medals.textures.MODS.FOLDER.zip",
+      "linux": "LINUX.Sonic.X.Archipelago.Linux.V0.9.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

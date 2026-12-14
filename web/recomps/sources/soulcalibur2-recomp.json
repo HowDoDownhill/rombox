@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "tmcleroy/soulcalibur2-recomp",
+  "name": "soulcalibur2-recomp",
+  "game": "Soulcalibur II",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Soulcalibur II (Xbox) as a native port for macOS, Linux/Steam Deck and Windows, with Link and Heihachi from your own discs",
+    "license": "GPL-3.0",
+    "stars": 200,
+    "release": "v1.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Soulcalibur2Recomp-windows-x64.zip",
+      "linux": "Soulcalibur2Recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

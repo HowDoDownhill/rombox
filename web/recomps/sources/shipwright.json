@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "HarbourMasters/Shipwright",
+  "name": "Shipwright",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 6251,
+    "release": "9.3.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "SoH-Dewey-Charlie-Win64.zip",
+      "linux": "SoH-Dewey-Charlie.appimage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

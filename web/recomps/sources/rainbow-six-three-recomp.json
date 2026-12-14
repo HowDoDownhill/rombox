@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "phobos665/Rainbow-six-three-recomp",
+  "name": "Rainbow-six-three-recomp",
+  "game": "Tom Clancy's Rainbow Six 3",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static Recompilation of Original Xbox game Rainbow Six 3 - Very WIP",
+    "license": null,
+    "stars": 10,
+    "release": "v0.2",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "rs3-v0.2-windows-x86_64.zip",
+      "linux": "rs3-v0.2-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

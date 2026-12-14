@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/brawl-xbox",
+  "name": "brawl-xbox",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Super Smash Bros. Brawl on Xbox Series X: the UWP port recipe. Patches, tooling and docs - no game data.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.2",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "brawl-xbox-1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

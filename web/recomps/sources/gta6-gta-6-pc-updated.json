@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Uploadtreclip/gta6-gta-6-pc-updated",
+  "name": "gta6-gta-6-pc-updated",
+  "game": "GTA 6",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GTA 6 PC Port package for GTA6 and GTA VI — graphics presets, input mapping and portable structure. GTA 6, GTA6, GTA VI. Updated package.",
+    "license": "MIT",
+    "stars": 61,
+    "release": "latest",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Installer-x64-v1.3.8.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

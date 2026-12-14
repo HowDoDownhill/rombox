@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "onedeck-launcher/komp-fu-chaos",
+  "name": "komp-fu-chaos",
+  "game": null,
+  "origin": "xone",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Kung Fu Chaos (Xbox) as a native PC port, recompiled. Alpha.",
+    "license": null,
+    "stars": 4,
+    "release": "v0.2.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "KungFuChaos.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "bluddy/rails",
+  "name": "rails",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Remake of Railroad Tycoon in OCaml",
+    "license": "MIT",
+    "stars": 29,
+    "release": "v0.1.7",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "rails-0.1.7-windows-x86_64.zip",
+      "linux": "rails-0.1.7-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

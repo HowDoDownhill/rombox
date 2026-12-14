@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "alox-dev/redbound",
+  "name": "redbound",
+  "game": "Bounce Evolution",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Redbound is a source port of Bounce Evolution, the 3D tech demo that Rovio Mobile made for the Nokia N900 in 2009. The goal is to free the demo from the N900: the original levels, physics, logic, sounds and menus running natively on modern devices, with modern controls, without emulation.",
+    "license": "GPL-2.0",
+    "stars": 17,
+    "release": "v1.2.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "redbound-1.2.0-windows-x86_64.zip",
+      "linux": "redbound-1.2.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

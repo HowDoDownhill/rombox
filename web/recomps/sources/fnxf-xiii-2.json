@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "recomp-nx/fnxf_xiii-2",
+  "name": "fnxf_xiii-2",
+  "game": "Final Fantasy XIII-2",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static Recompilation of Final Fantasy XIII-2 for Nintendo Switch ",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "1.0.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "fnxf_xiii-2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

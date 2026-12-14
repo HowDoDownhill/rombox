@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "madramdesign/gen1recomp-exp-share",
+  "name": "gen1recomp-exp-share",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Always-on Exp Share for Gen1Recomp (modern Gen 6+ or classic EXP.ALL)",
+    "license": null,
+    "stars": 1,
+    "release": "v1.1.0",
+    "released": "2026-08-10",
+    "files": {
+      "windows": "exp_share-1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

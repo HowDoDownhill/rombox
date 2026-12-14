@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "lfarroco/ogre-battle-64-recomp",
+  "name": "ogre-battle-64-recomp",
+  "game": "Ogre Battle 64: Person of Lordly Caliber",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation project for the game \"Ogre Battle 64: Person of Lordly Caliber\"",
+    "license": null,
+    "stars": 104,
+    "release": "v0.9.1",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "ogre-battle-64-recomp-windows-x86_64.zip",
+      "linux": "ogre-battle-64-recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

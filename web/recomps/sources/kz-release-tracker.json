@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "kingpinzero/kz-release-tracker",
+  "name": "kz-release-tracker",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "A multi-purpose release tracker, with loads of options for customize categories and such. Multi languange!",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v3.4.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "KZReleaseTracker.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

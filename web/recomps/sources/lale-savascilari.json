@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Buyukcaglar/Lale-Savascilari",
+  "name": "Lale Savaşçıları 64bit (Lale64)",
+  "game": "İstanbul Efsaneleri: Lale Savaşçıları",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "İstanbul Efsaneleri - Lale Savaşçıları: decompilation of the DOS game to portable C (SDL3)",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "Lale64-1.0-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

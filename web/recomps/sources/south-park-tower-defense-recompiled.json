@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TekRantGaming/south-park-tower-defense-recompiled",
+  "name": "south-park-tower-defense-recompiled",
+  "game": "South Park: Let's Go Tower Defense Play!",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "South Park: Let's Go Tower Defense Play! (Xbox 360 XBLA) running natively on Windows and Linux: static recompilation with ReXGlue and the TRG launcher. Bring your own game.",
+    "license": "GPL-3.0",
+    "stars": 17,
+    "release": "v2.0.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "SouthParkTD-v2.0.0-windows-x64.zip",
+      "linux": "SouthParkTD-v2.0.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

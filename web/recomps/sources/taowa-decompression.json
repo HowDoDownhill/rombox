@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mxiaonian/taowa-decompression",
+  "name": "taowa-decompression",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "套娃解压小脚本",
+    "license": null,
+    "stars": 0,
+    "release": "v0.3.4",
+    "released": "2024-09-18",
+    "files": {
+      "windows": "v0.3.4.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

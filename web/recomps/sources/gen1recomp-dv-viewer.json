@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "mfsierpe/gen1recomp-dv-viewer",
+  "name": "gen1recomp-dv-viewer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gen1Recomp mod: see every Pokémon's DVs and Stat Exp on a third STATS page, graded, right after each catch.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "dv_viewer-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

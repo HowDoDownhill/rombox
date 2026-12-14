@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "dhewm/dhewm3",
+  "name": "dhewm3",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "dhewm 3 (Doom3 sourceport) main repository",
+    "license": "GPL-3.0",
+    "stars": 2221,
+    "release": "1.5.5",
+    "released": "2026-06-08",
+    "files": {
+      "windows": "dhewm3-1.5.5_win32.zip",
+      "linux": "dhewm3-1.5.5_Linux_amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

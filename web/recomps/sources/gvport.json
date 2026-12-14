@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "johnnygentoo/gvport",
+  "name": "gvport",
+  "game": "Gundam Versus",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Linux port of GUNDAM VERSUS (PS4), built on the Bloodborne port. Bring your own legal dump; no game files here.",
+    "license": "GPL-2.0",
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-10-23",
+    "files": {
+      "linux": "GUNDAM-VERSUS-gvport-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

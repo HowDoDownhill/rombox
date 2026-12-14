@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mstan/PuyoPuyoRecomp",
+  "name": "PuyoPuyoRecomp",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Puyo Puyo native Genesis recompilation using the shared Genesis engine.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "PuyoPuyoRecomp-0.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "crabsmack/xmen2-pc",
   "name": "xmen2-pc",
-  "game": null,
+  "game": "X-Men 2: Clone Wars",
   "origin": "genesis",
   "igdb": null,
   "found": {

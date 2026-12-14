@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "galarianpikachu2021-hue/Racing-8-DX-Recomp",
   "name": "Racing-8-DX-Recomp",
-  "game": null,
-  "origin": null,
+  "game": "Mario Kart 8 Deluxe",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "rages4calm/earthbound-companion",
+  "name": "earthbound-companion",
+  "game": "EarthBound",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "EarthBound Companion 1.0: native Windows port with Original and MaternalBound Redux, widescreen/4K, MSU music, controllers, Story Shuffle and 46 offline achievements. Linux, macOS and Android community previews. Bring your own clean USA ROM.",
+    "license": "NOASSERTION",
+    "stars": 68,
+    "release": "v1.0.44",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "EarthBound-Companion-Windows-v1.0.44.zip",
+      "linux": "EarthBound-Companion-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

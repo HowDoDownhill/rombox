@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "moff3tt/jsrf-pc-recomp",
+  "name": "jsrf-pc-recomp",
+  "game": "Jet Set Radio Future",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Jet Set Radio Future PC port: static recompilation for Windows (bring your own ISO; no game code or assets included)",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "JSRF-PC-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

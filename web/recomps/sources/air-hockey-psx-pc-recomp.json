@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Bitsandbreakpoints/air-hockey-psx-pc-recomp",
+  "name": "air-hockey-psx-pc-recomp",
+  "game": "Air Hockey",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native Windows port of the PlayStation game Air Hockey - bring your own disc. No game files included.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "air-hockey-pc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

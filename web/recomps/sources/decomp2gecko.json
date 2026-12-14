@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "johnqherman/Decomp2Gecko",
+  "name": "Decomp2Gecko",
+  "game": "Turn Melee",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Turn Melee decomp edits into Gecko codes that work with Slippi",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-09-19",
+    "files": {
+      "windows": "Decomp2Gecko-1.0.0-win64.zip",
+      "linux": "Decomp2Gecko-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

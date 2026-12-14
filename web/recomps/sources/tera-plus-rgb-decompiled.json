@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "8opa/Tera-PLUS-RGB-decompiled",
+  "name": "Tera-PLUS-RGB-decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Skidded malware by KozaResponding2 but decompiled.",
+    "license": null,
+    "stars": 0,
+    "release": "release",
+    "released": "2026-03-19",
+    "files": {
+      "windows": "builds.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

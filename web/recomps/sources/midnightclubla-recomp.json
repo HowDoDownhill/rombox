@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "BeemerCodes/MidnightclubLA-Recomp",
+  "name": "MidnightclubLA-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Port nativo não-oficial de Midnight Club: Los Angeles para PC através de Recompilação Estática (PowerPC -> C++), com Launcher customizado.",
+    "license": "MIT",
+    "stars": 22,
+    "release": "v1.2.0",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "MidnightClubLA-Recomp-v1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

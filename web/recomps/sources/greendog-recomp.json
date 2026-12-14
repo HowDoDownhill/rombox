@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OriginalSwayze/greendog-recomp",
+  "name": "greendog-recomp",
+  "game": "Greendog: The Beached Surfer Dude!",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Greendog: The Beached Surfer Dude! (Mega Drive) to native PC, with HD and widescreen extras",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Greendog-Recomp-Setup-1.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

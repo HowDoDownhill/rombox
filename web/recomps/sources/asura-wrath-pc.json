@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RecompPort/asura-wrath-pc",
+  "name": "asura-wrath-pc",
+  "game": "Asura’s Wrath",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial native PC port of Asura’s Wrath (PS3) via static recompilation. No emulator or PS3 firmware: build it from your own EU copy (BLES01227). Any resolution up to 4K, 30-120 fps, gamepad or keyboard, update + DLC, trophies, launcher. Windows; Linux and Steam Deck experimental. No game files include",
+    "license": null,
+    "stars": 186,
+    "release": "port",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "AsurasWrath-PC-v1.1-Setup.exe",
+      "linux": "AsurasWrath-PC-v1.1-Linux-.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

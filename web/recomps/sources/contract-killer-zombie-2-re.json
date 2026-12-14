@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Feiyang0102sso/contract-killer-zombie-2-re",
+  "name": "contract-killer-zombie-2-re",
+  "game": "contract killer2 zombie origin ios 2.0.2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "reverse and port of contract killer2 zombie origin ios 2.0.2, an IOS game developed by Glu games back in 2013",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "Contract_Killer_Zombies_2_PC_V1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

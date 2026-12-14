@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TawhidI-602/The-House-of-the-Dead-ReWrithe",
+  "name": "The-House-of-the-Dead-ReWrithe",
+  "game": "The House of the Dead",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "The House of the Dead: ReWrithe - a rewrite of the arcade game and its 1998 PC port combined",
+    "license": "NOASSERTION",
+    "stars": 190,
+    "release": "v1.4.1",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "hotd-rewrithe-v1.4.1-win64.zip",
+      "linux": "hotd-rewrithe-v1.4.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/metal-slug-x-recomp",
+  "name": "metal-slug-x-recomp",
+  "game": "Metal Slug X",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Metal Slug X static recompilation setup project",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "metal-slug-x-recomp-0.1.4-windows-x64.zip",
+      "linux": "metal-slug-x-recomp-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

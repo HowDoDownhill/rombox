@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "LetsPlaymaker/TIF2-Enhanced",
+  "name": "TIF2-Enhanced",
+  "game": "This Is Football 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "PC version of This Is Football 2 (PS1) by static recompilation – bring your own disc",
+    "license": null,
+    "stars": 6,
+    "release": "TIF2psx0-1-0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "TIF2psx-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

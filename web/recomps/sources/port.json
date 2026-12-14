@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "gouthwut/PORT",
+  "name": "PORT",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Windows catalog and download manager for native PC ports, static recompilations, and decompilations.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0-beta.4",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "PORT-Setup-0.1.0-beta.4.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

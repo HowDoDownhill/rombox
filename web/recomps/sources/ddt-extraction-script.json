@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "hertz98/DDT-extraction-script",
+  "name": "DDT-extraction-script",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "A simple script that helps faster modding of Age of Mithology by extracting and recompiling multiple ddt texture files at time",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1",
+    "released": "2022-05-21",
+    "files": {
+      "windows": "ddt-extraction-script.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

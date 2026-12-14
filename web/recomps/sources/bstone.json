@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "bibendovsky/bstone",
+  "name": "bstone",
+  "game": "Blake Stone: Aliens of Gold",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial source port for Blake Stone series",
+    "license": "NOASSERTION",
+    "stars": 378,
+    "release": "v1.3.4",
+    "released": "2026-05-27",
+    "files": {
+      "windows": "bstone-1.3.4+e65a6b40-win64.zip",
+      "linux": "bstone-1.3.4+e65a6b40-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

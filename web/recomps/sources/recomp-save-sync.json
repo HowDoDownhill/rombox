@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "harleybong/recomp-save-sync",
+  "name": "recomp-save-sync",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Sincroniza os saves de jogos recompilados entre o PC (Windows) e o celular (Android), só na rede local, sem nuvem e sem root. Reescrito em Rust: mais leve e rápido, com a mesma interface no Windows e no Android.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v2.0.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "recomp-sync.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

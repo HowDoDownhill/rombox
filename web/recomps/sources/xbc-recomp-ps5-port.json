@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "KongaTime/XBC-Recomp-PS5-Port",
+  "name": "XBC-Recomp-PS5-Port",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "V1.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "XBC.Recomp.V1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AdricCustoms/oddballz-recomp",
+  "name": "oddballz-recomp",
+  "game": "Oddballz",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native 64-bit Windows rebuild of Oddballz (1996) with a launcher and breed editor",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.1",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Oddballz.Recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

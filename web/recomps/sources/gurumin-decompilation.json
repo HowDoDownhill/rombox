@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Tenome/Gurumin-Decompilation",
+  "name": "Gurumin-Decompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "Matching decompilation and modding tools for Gurumin (PC, JP 2006) APP.dll. No game files included.",
+    "license": null,
+    "stars": 4,
+    "release": "modtools-v1.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "GuruminModTools.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

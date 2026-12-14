@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lvplay2/PvZ-Decomp",
+  "name": "PvZ-Decomp",
+  "game": "Plants vs",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "The original version of the Plants vs. Zombies decompilation",
+    "license": null,
+    "stars": 7,
+    "release": "debug",
+    "released": "2025-07-05",
+    "files": {
+      "windows": "PvZ-Decomp-Build.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

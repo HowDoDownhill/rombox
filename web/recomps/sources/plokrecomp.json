@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "NineKain/plokrecomp",
+  "name": "plokrecomp",
+  "game": "Plok",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Plok-v1.0.0-win64.zip",
+      "linux": "Plok-v1.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

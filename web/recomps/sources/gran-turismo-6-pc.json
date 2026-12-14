@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Mabec-games/Gran-Turismo-6-PC",
+  "name": "Gran-Turismo-6-PC",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Gran Turismo 6 on PC (Linux & Windows): GT6-tuned Launcher, one-click setup, modern graphics, wheels, mods, LAN and more.",
+    "license": "GPL-3.0",
+    "stars": 304,
+    "release": "v1.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "GT6-Launcher-win64.zip",
+      "linux": "GT6-Launcher-Ubuntu-SDL2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

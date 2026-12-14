@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Drommedhar/mgs-reintegral",
+  "name": "mgs-reintegral",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 75,
+    "release": "v0.3.1",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "reintegral-0.3.1-windows-x86.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

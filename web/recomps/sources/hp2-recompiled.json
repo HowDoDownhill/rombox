@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Barthes-Recompiled/HP2-Recompiled",
+  "name": "HP2-Recompiled",
+  "game": "Harry Potter and the Chamber of Secrets",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "v1.0.2",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "hpcos-1.0.2-windows-PAL.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "VitorL02/inazumaEleven3Recomp",
+  "name": "inazumaEleven3Recomp",
+  "game": "Inazuma Eleven 3: Sekai e no Chousen!! The Ogre",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recomp project inazuma eleven 3 , NDS for PC , first recomp ",
+    "license": null,
+    "stars": 7,
+    "release": "v0.3",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "IE3Recomp-v0.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

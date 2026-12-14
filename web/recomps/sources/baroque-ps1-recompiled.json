@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "goodshepherd23/Baroque-PS1-Recompiled",
+  "name": "Baroque Recompiled",
+  "game": "Baroque",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native PC build of Baroque (PlayStation, SLPM-86328, English v1.02) with PSXRecomp. Bring your own disc.",
+    "license": null,
+    "stars": 9,
+    "release": "v0.1.7",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "baroque-0.1.7-windows-x64.zip",
+      "linux": "baroque-0.1.7-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

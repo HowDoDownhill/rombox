@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Flippage/gears-of-war-3-recomp",
   "name": "gears-of-war-3-recomp",
-  "game": null,
+  "game": "Gears of War 3",
   "origin": "x360",
   "igdb": null,
   "found": {

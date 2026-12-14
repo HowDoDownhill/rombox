@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "negroISO/doax3-scarlet-pc",
+  "name": "DOAX3 Scarlet PC",
+  "game": "Dead or Alive Xtreme 3 Scarlet",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Experimental DOAX3 Scarlet CUSA14173 1.08 Windows/Vulkan source port. Bring your own game data; optional NR, no frame generation.",
+    "license": "GPL-2.0",
+    "stars": 22,
+    "release": "steamdeck-native-2026.12.04.3",
+    "released": "2026-12-05",
+    "files": {
+      "linux": "DOAX3-Scarlet-SteamDeck-native-linux-x86_64-candidate.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

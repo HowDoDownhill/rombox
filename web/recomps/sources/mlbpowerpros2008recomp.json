@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "HopeAero/MLBPowerPros2008Recomp",
+  "name": "MLBPowerPros2008Recomp",
+  "game": "MLB Power Pros 2008",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation of MLB Power Pros 2008 (Wii) on Wiicompiled. No game data included.",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v0.1.8.1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "MLBPP-0.1.8.1-buildtools.zip",
+      "linux": "MLB-Power-Pros-2008-Linux-0.1.8.1.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

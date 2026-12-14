@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "odamex/odamex",
+  "name": "odamex",
+  "game": "Doom",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Odamex - Online Multiplayer Doom port with a strong focus on the original gameplay while providing a breadth of enhancements.  ",
+    "license": "GPL-2.0",
+    "stars": 308,
+    "release": "12.4.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "odamex-win64-12.4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

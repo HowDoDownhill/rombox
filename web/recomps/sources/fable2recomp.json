@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "FenrisSkoll/Fable2Recomp",
+  "name": "Fable2Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "release": "phase4-evidence-2026-09-02",
+    "released": "2026-09-02",
+    "files": {
+      "windows": "phase4-manual-001-002-merged.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

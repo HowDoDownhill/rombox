@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "congzhangzh/ghostty-release-kit",
+  "name": "ghostty-release-kit",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Ghostty for Windows: builds, tests and releases an early native port (Win32 host on libghostty, WGL)",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "release": "20261205.4",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "ghostty-1.4.1-dev+r20261205.4-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

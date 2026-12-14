@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "CaiusCodes/Aegis-Wing-XBLA-PC-Recomp",
   "name": "Aegis-Wing-XBLA-PC-Recomp",
-  "game": null,
+  "game": "Aegis Wing",
   "origin": "x360",
   "igdb": null,
   "found": {

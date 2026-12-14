@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "desmou/MMX8Recomp",
   "name": "MMX8Recomp",
-  "game": null,
+  "game": "Mega Man X8",
   "origin": "ps2",
   "igdb": null,
   "found": {

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "drakolordx7/switch2-recomp",
+  "name": "switch2-recomp",
+  "game": "Pokopia",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Nintendo Switch 2 games recompiled to run natively on PC.",
+    "license": "GPL-3.0",
+    "stars": 540,
+    "release": "v0.2.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "PokopiaRecomp-0.2.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of ArtBreguez/pokopia-recomp",
+      "console still on sale"
+    ]
+  }
+}

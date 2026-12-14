@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PaulloDEC/techbot",
+  "name": "techbot",
+  "game": "Duke Nukem",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "An enhanced PC port of Apogee's \"Duke Nukem\" (plus a level editor!)",
+    "license": null,
+    "stars": 14,
+    "release": "v1.0.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "techbot-v1.0.2-windows-x64.zip",
+      "linux": "techbot-v1.0.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

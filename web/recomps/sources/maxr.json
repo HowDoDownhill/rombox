@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "maxr-dot-org/maxr",
+  "name": "maxr",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A turn based strategy game",
+    "license": "NOASSERTION",
+    "stars": 52,
+    "release": "release-0.2.17",
+    "released": "2024-11-07",
+    "files": {
+      "windows": "maxr-0.2.17.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

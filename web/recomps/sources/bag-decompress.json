@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "gmazy/bag-decompress",
+  "name": "bag-decompress",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Tool to remove LZ4 compression of Wreckfest Bagfiles.",
+    "license": null,
+    "stars": 6,
+    "release": "v0.3",
+    "released": "2025-03-27",
+    "files": {
+      "windows": "BagDecompress_Alpha3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

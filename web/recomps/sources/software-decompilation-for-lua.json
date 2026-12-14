@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "L1Ang-B/software_Decompilation-for-.lua",
+  "name": "software_Decompilation-for-.lua",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "反编译.lua文件",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.1.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "LuaJIT-Decompiler.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

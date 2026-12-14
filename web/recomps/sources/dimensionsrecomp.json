@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "NeverCookFirst/DimensionsRecomp",
   "name": "DimensionsRecomp",
-  "game": null,
+  "game": "LEGO Dimensions",
   "origin": "x360",
   "igdb": null,
   "found": {

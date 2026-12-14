@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "mrfox-1/GoldenEye-Recomp-Watch-Music-Fix",
+  "name": "GoldenEye-Recomp-Watch-Music-Fix",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Community fixes for GoldenEye Recomp 1.2.4: native XACT audio, tank mouse aiming, dead-body fades, and Frigate water in one tested Windows executable.",
+    "license": "MIT",
+    "stars": 15,
+    "release": "v2.2.2",
+    "released": "2026-08-05",
+    "files": {
+      "windows": "GoldenEye-Recomp-Community-Fix-v2.2.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

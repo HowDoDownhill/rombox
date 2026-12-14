@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "amritadyne/gallian-chronicles",
+  "name": "gallian-chronicles",
+  "game": "Valkyria Chronicles 2",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows ports of Valkyria Chronicles II and III (PSP) - bring your own disc images",
+    "license": "MIT",
+    "stars": 41,
+    "release": "v1.0.4",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "GallianChronicles-v1.0.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

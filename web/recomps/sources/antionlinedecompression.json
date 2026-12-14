@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "dawn-lc/AntiOnlineDecompression",
+  "name": "AntiOnlineDecompression",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "反在线解压，防止文件在不安全的网盘中被在线解压。",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "release": "1.0.1",
+    "released": "2023-07-18",
+    "files": {
+      "windows": "Windows-AntiOnlineDecompression.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

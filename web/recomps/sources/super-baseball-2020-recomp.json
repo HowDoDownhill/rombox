@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "owmyback/super-baseball-2020-recomp",
+  "name": "super-baseball-2020-recomp",
+  "game": "Super Baseball 2020",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of 2020 Super Baseball (Neo Geo CD) for Linux and Windows. No game data.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "super-baseball-2020-recomp-v0.1.0-windows-x64.zip",
+      "linux": "super-baseball-2020-recomp-v0.1.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

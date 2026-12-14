@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "geno55/wg3d-recomp",
+  "name": "W.G. 3D Hockey: Recompiled",
+  "game": "Wayne Gretzky's 3D Hockey",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Wayne Gretzky's 3D Hockey (N64) via N64Recomp static recompilation",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "release": "v0.8.1",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "wg3d-recomp-v0.8.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

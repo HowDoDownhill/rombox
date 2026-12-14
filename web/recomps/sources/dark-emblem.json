@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "chivien99999/Dark-Emblem",
+  "name": "Dark-Emblem",
+  "game": "Dark Emblem —",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Dark Emblem — Native Windows x86-64 static recompilation runtime, shader compiler, and desktop launcher.",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v1.2.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "toolchain-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

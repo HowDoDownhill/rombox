@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "NeroJin/TimePilot",
+  "name": "TimePilot",
+  "game": "TimePilot",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "TimePilot (XBLA) static recompilation via ReXGlue SDK",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "TimePilot-PC_v0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "itsvolkee/nba2k18-recomp",
+  "name": "nba2k18-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "NBA 2k18 repo",
+    "license": null,
+    "stars": 0,
+    "release": "toolchain",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "llvm-mingw.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

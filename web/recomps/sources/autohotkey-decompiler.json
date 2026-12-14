@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "A-gent/AutoHotkey-Decompiler",
+  "name": "AutoHotkey-Decompiler",
+  "game": "compiled .exe variant of an AHK script",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Batch-based decompiler system for any version of compiled .exe variant of an AHK script.",
+    "license": null,
+    "stars": 10,
+    "release": "v2.97.00C",
+    "released": "2020-03-17",
+    "files": {
+      "windows": "AutoHotkey-Decompiler-v2.97.00C.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

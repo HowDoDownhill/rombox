@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "technicrain0/ReKANGED",
+  "name": "ReKANGED",
+  "game": "True Crime: Streets of LA",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial Xbox PC Port of True Crime: Streets of LA via Static Recompilation",
+    "license": null,
+    "stars": 23,
+    "release": "0.2.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "TCSOLA-PC-RELEASE-0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

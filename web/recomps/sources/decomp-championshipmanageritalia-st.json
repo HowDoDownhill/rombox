@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "GRHOnline/Decomp_ChampionshipManagerItalia_ST",
+  "name": "Decomp_ChampionshipManagerItalia_ST",
+  "game": "Atari ST game Championship Manager Italia",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "An assembler decompilation of the Atari ST game Championship Manager Italia. This is the hard drive install of the game and not the floppy disk based version",
+    "license": "MIT",
+    "stars": 4,
+    "release": "practically_complete",
+    "released": "2026-05-29",
+    "files": {
+      "windows": "ITALIA.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "MatyMeatBoy/SS2Recomp",
+  "name": "SS2Recomp",
+  "game": "Shining Soul II",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Shining Soul II static recompilation with adaptive 16:9 widescreen and 2–4 player GBA link-cable netplay.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.2.4",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "ShiningSoul2Recomp-v0.2.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/vampire-hunter-d-recomp",
+  "name": "vampire-hunter-d-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Source-only Windows setup host for Vampire Hunter D; Wave 2 release draft.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.3.8",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Vampire-Hunter-D-Recomp-0.3.8-windows-x64.zip",
+      "linux": "Vampire-Hunter-D-Recomp-0.3.8-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

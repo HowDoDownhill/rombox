@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Vitorvzp/PcPortal",
+  "name": "PcPortal",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Desbloqueio remoto do Windows via smartphone (biometria/NFC) — projeto fechado, binário disponível em Releases",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.26",
+    "released": "2026-08-14",
+    "files": {
+      "windows": "PcPortalSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

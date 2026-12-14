@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "sconus/NES-RECOMP",
+  "name": "NES-RECOMP",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A static recompiler that turns NES (6502) games into C, and a Mac app for it: drop a ROM on a pixel-art TV and it recompiles, builds and plays it. Records gameplay, and shows how much became C, with the 6502 next to its C. Needs only Apple’s free C compiler. For educational purposes only. By Serge and Claude for Polygon Legends. MIT License.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v2.1",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "NES-RECOMP-2.1-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "MustafaSamer93/Apocalypse-PC-Native-Port",
+  "name": "Apocalypse-PC-Native-Port",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "A Static Recomplation of PSX Game Apocalypse",
+    "license": null,
+    "stars": 24,
+    "release": "v1.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Repocalypse-v1.1-win64.zip",
+      "linux": "Repocalypse-v1.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

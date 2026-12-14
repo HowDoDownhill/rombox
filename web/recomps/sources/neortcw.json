@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "klaussilveira/neortcw",
+  "name": "neortcw",
+  "game": "Return to Castle Wolfenstein",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Return to Castle Wolfenstein SP/MP/ET source port, based on iortcw and ioq3. ",
+    "license": "GPL-3.0",
+    "stars": 18,
+    "release": "1.0.0",
+    "released": "2026-02-21",
+    "files": {
+      "windows": "iortcw-1.0.0-windows-x86_64.zip",
+      "linux": "iortcw-1.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of iortcw/iortcw"
+    ]
+  }
+}

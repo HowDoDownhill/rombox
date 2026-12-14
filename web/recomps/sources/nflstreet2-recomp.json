@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "rac08241988/NFLStreet2-Recomp",
+  "name": "NFLStreet2-Recomp",
+  "game": "NFL Street 2",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "NFL Street 2 (GameCube, GN7E69) static recompilation to native Windows x64 — built on gcn-recomp. Bring your own disc; no game code included.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.2.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "NFLStreet2-GCRecomp-windows-x64-v1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

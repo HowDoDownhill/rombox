@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OverkillLabs3/vice-city-stories-recomp",
+  "name": "vice-city-stories-recomp",
+  "game": "Grand Theft Auto: Vice City Stories",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Vice City Stories Native on Windows and MacOS",
+    "license": "MIT",
+    "stars": 69,
+    "release": "v1.0.0",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "VCSNative-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  }
+}

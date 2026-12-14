@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "kurokumo-l/Motrix-By-ImGui",
+  "name": "Motrix-By-ImGui",
+  "game": "Motrix powered by aria2-next",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Unofficial C++23 & Dear ImGui native port of Motrix powered by aria2-next, keeping the Motrix 1.0 experience with low memory usage.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.8",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "MotrixByImGui-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

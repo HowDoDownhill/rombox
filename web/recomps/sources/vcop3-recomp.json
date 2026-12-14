@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "KG2G/vcop3-recomp",
+  "name": "vcop3-recomp",
+  "game": "Virtua Cop 3",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Virtua Cop 3 (Sega Chihiro arcade) to native Windows and Linux, including the Steam Deck. Features: widescreen · up to 8x resolution · Vulkan / OpenGL · netplay (experimental) · lightguns, Wiimotes and gamepads · recoil outputs. No game data included.",
+    "license": "NOASSERTION",
+    "stars": 72,
+    "release": "v0.1.28",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "VirtuaCop3-recomp-windows-x64.exe",
+      "linux": "VirtuaCop3-recomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

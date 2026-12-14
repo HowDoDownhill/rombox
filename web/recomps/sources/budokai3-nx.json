@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ramonDias07/Budokai3-nx",
+  "name": "Budokai3-nx",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Dragon Ball Z: Budokai 3 HD for Nintendo Switch (homebrew). Xbox 360 static recompilation with ReXGlue and Deko3D. Build from your own USA/Japan disc dump.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.1.62-installer",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "B3deko-0.1.62.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

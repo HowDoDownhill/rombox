@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "elripalda/RecompAchievements",
+  "name": "RecompAchievements",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Achievements for recompiled games, in RecompLauncher. The SDK, list format and how to add it. Free for any game.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.2.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "rl-achievements-windows-x64.zip",
+      "linux": "rl-achievements-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

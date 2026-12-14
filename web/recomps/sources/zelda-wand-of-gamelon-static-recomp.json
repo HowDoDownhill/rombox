@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tools81/zelda-wand-of-gamelon-static-recomp",
+  "name": "zelda-wand-of-gamelon-static-recomp",
+  "game": "Zelda: The Wand of Gamelon",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of the Philips CD-i game Zelda: Wand of Gamelon for Windows (bring your own disc image)",
+    "license": null,
+    "stars": 6,
+    "release": "v1.0.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "wand-of-gamelon-1.0.0-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

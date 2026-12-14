@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "liolu/sims-2-the-decomp",
+  "name": "sims-2-the-decomp",
+  "game": "Sims 2",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Matching decompilation of The Sims 2 (Nintendo DS, ASJP). No game assets included.",
+    "license": "CC0-1.0",
+    "stars": 6,
+    "release": "runtime-v1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "native-runtime-1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

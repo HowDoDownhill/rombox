@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "YuutaTsubasa/Free-Riders-Recompiled-Traditional-Chinese-Mod",
+  "name": "Free-Riders-Recompiled-Traditional-Chinese-Mod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-10-07",
+    "files": {
+      "windows": "FreeRidersRecompiled-zhTW-0.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

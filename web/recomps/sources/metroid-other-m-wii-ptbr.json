@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dhverso/metroid-other-m-wii-ptbr",
+  "name": "metroid-other-m-wii-ptbr",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Tradução PT-BR de fã do Metroid: Other M (Wii, USA rev 1). Mod Riivolution para o otherm-recomp e o Dolphin, e instalador da ISO.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "MOM_PTBR_Recomp_v1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

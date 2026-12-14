@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AdmiralCurtiss/dgs_hackfix",
+  "name": "dgs_hackfix",
+  "game": "Ace Attorney Chronicles",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Fix for various issues in the PC port of Ace Attorney Chronicles.",
+    "license": "NOASSERTION",
+    "stars": 169,
+    "release": "v12",
+    "released": "2023-07-15",
+    "files": {
+      "windows": "dgs_hackfix_v12.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

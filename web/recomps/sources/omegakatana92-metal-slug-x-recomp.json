@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Metal-Slug-X-Recomp",
+  "name": "Metal-Slug-X-Recomp",
+  "game": "Metal Slug X",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of Metal Slug X (SNK, 1999) for Windows x64 and Steam Deck. The 68000 program is translated to C and runs against a Neo Geo MVS board model - no emulator frontend - with Z80/YM2610 sound, real BIOS boot, SDL2 video and input, 90.04% native coverage and 0 verify mismatches. Bring your own ROMs.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "Metal_Slug_X-Windows-x64.zip",
+      "linux": "Metal_Slug_X-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

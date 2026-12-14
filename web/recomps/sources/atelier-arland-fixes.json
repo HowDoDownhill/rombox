@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nicoverbruggen/atelier-arland-fixes",
+  "name": "atelier-arland-fixes",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A mod that fixes the severe hitching in the Arland Atelier DX games on PC. Especially effective on Proton, but includes various quality of life improvements for anyone playing the PC ports.",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "release": "v0.25",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "arland-fix-v0.25.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "malinkin-s/destinia-nx",
+  "name": "destinia-nx",
+  "game": "Destinia",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial clean-room Nintendo Switch & PC port of Destinia (Gamevil, 2011): ARM Thumb interpreter + HLE, no game assets included",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "destinia-switch-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

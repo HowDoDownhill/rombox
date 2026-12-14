@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Donwaztok/Gen3Recomp",
+  "name": "Gen3Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.3",
+    "released": "2026-08-07",
+    "files": {
+      "windows": "gen3recomp-v0.1.3-windows-x64.zip",
+      "linux": "gen3recomp-v0.1.3-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "crow15669/STAR-Shadow-Tower-Abyss-Recomp",
+  "name": "STAR-Shadow-Tower-Abyss-Recomp",
+  "game": "Shadow Tower: Abyss",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native Windows version of Shadow Tower Abyss (PS2) by static recompilation using your own disc image",
+    "license": "GPL-3.0",
+    "stars": 37,
+    "release": "v0.9.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "STAR-v0.9.5-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

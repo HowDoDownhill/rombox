@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "hadyyyfjjfgjvfhjjbv-glitch/Ben-10-Ultmate-Alien-PC-Port",
+  "name": "Ben-10-Ultmate-Alien-PC-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "COSMIC.RECOMP.PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

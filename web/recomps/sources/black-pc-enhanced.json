@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "byteloonNobbxx1/black-pc-enhanced",
+  "name": "black-pc-enhanced",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Mods for the BLACK PC port 0.2.0: MODS menu (god mode, infinite ammo, ESP, aim assist, unlock all...), keyboard prompts, skip intro/cutscenes, fast loading. No game data included.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "black-pc-enhanced-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

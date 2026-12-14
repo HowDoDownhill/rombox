@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "offp001/exetopy_nuitka_decompiler",
+  "name": "exetopy_nuitka_decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Convert .exe files compiled with Nuitka to readable python files",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "1.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "exetopy_nuitka_decompiler.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "crowded-street/3sx",
+  "name": "3sx",
+  "game": "Street Fighter III: 3rd Strike",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "\"The Third of the Third\" ported to modern platforms",
+    "license": "AGPL-3.0",
+    "stars": 387,
+    "release": "rolling-pre-release",
+    "released": "2026-02-20",
+    "files": {
+      "windows": "3SX-01a6bd1-windows.zip",
+      "linux": "3SX-01a6bd1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

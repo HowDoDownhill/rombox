@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ilariodeangelis77/TuffyRecomp",
+  "name": "TuffyRecomp",
+  "game": "Tuffy the Corgi and the Tower of Bones",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomp in:name"
+    ],
+    "description": "Unofficial Windows port of Tuffy the Corgi and the Tower of Bones (PlayStation Mobile). Bring your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "TuffyRecomp-0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

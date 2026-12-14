@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AetiasHax/ds-decomp",
+  "name": "ds-decomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Toolkit for decompiling DS games",
+    "license": "MIT",
+    "stars": 118,
+    "release": "v0.12.1",
+    "released": "2026-09-07",
+    "files": {
+      "windows": "dsd-windows-x86_64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

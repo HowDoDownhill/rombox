@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dxmxlxtxxn/mw3nx",
+  "name": "mw3nx",
+  "game": "Call of Duty: Modern Warfare 3 natively",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Call of Duty: Modern Warfare 3 (Xbox 360) natively recompiled for Nintendo Switch. Campaign + multiplayer, no emulator.",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "v0.2.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "mw3nx-setup-0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

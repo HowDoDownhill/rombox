@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "drDOOM69GAMING/Condemned2Recomp-Linux",
+  "name": "Condemned2Recomp-Linux",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Linux build fixes for Condemned 2: Bloodshot static recompilation",
+    "license": "BSD-3-Clause",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-08-17",
+    "files": {
+      "linux": "Condemned2Recomp-Linux-v0.2.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

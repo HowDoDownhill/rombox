@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "CapsLock4284/DoDonPachi-Recomp",
+  "name": "DoDonPachi-Recomp",
+  "game": "DoDonPachi",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recomp of DoDonPachi from the Arcade to C",
+    "license": "BSD-3-Clause",
+    "stars": 46,
+    "release": "v0.10.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "DoDonPachi-0.10.2-win64.zip",
+      "linux": "DoDonPachi-0.10.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

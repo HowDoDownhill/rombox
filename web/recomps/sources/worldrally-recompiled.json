@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "DaBlackDeath/WorldRally_Recompiled",
+  "name": "WorldRally_Recompiled",
+  "game": "World Rally",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "World Rally Championship Static Recompilation",
+    "license": null,
+    "stars": 5,
+    "release": "_",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "WorldRally_Recompiled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "Eladerino/spm-nx",
+  "name": "spm-nx",
+  "game": "New Super Paper Bros",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Switch port of New Super Paper Bros, JosiahG's Super Paper Mario recompilation, for Nintendo Switch. Unofficial fan project; runs as a native deko3d homebrew app and needs game files dumped from your own Wii disc.",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v0.5.4",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "spm-nx-v0.5.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "1llu50ry/Decompile",
+  "name": "Decompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "MCP (Model Context Protocol) server for game hacking & reverse engineering. A structured knowledge base of 6.000+ skills with full source code archives, specialized agents, and workflow tools - designed to be plugged into Claude, Codex, Cursor, or any MCP-compatible client.",
+    "license": "MIT",
+    "stars": 653,
+    "release": "v0.0.1",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "decompile-x86_64-pc-windows-msvc.zip",
+      "linux": "decompile-powerpc64le-unknown-linux-gnu.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

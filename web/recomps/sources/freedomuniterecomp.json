@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "PateeerQ/FreedomUniteRecomp",
   "name": "FreedomUniteRecomp",
-  "game": null,
-  "origin": null,
+  "game": "Monster Hunter Freedom Unite",
+  "origin": "psp",
   "igdb": null,
   "found": {
     "where": [

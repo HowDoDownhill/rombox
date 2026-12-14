@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/18Wheeler--QilinRecomp",
+  "name": "18Wheeler--QilinRecomp",
+  "game": "18 Wheeler: American Pro Trucker",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.1.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "18Wheeler--QilinRecomp-0.1.1-windows-x64.zip",
+      "linux": "18Wheeler--QilinRecomp-0.1.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

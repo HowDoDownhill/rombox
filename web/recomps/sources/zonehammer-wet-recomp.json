@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "zonehammer/wet-recomp",
+  "name": "wet-recomp",
+  "game": "WET",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "“Native Windows port of WET (Xbox 360) via static recompilation. Requires your own copy of the game.”",
+    "license": "NOASSERTION",
+    "stars": 31,
+    "release": "v0.3.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "WetSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived",
+      "only installers"
+    ]
+  }
+}

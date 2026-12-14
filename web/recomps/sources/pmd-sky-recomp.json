@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "DarthMDev/pmd-sky-recomp",
+  "name": "pmd-sky-recomp",
+  "game": "Pokémon Mystery Dungeon: Explorers of Sky",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "SkyRecompiled is a native ahead-of-time (AOT) static recompilation PC port of Pokémon Mystery Dungeon: Explorers of Sky, built on ndsrecomp and pmdsky-debug",
+    "license": "GPL-3.0",
+    "stars": 30,
+    "release": "v0.2.3",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "SkyRecompiled-v0.2.3-windows-x64.zip",
+      "linux": "SkyRecompiled-v0.2.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

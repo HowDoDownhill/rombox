@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "EDGX73/KOn-Houkago-Live-Recompiled",
+  "name": "KOn-Houkago-Live-Recompiled",
+  "game": "K-On! Houkago Live!!",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows and Android port of K-On! Houkago Live!! (PSP). Bring your own ISO.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.4.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "K-On.Houkago.Live.Recompiled-v0.4.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

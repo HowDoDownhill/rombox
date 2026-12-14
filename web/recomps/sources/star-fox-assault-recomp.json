@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "xSNAIRZx/star-fox-assault-recomp",
+  "name": "star-fox-assault-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Experimental native Star Fox Assault launcher for Windows. Build locally from your own USA ISO/CISO.",
+    "license": "NOASSERTION",
+    "stars": 16,
+    "release": "v0.2.0-rc.9",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Star-Fox-Assault-Recomp-v0.2.0-rc.9-Windows-x64-20261129-013724.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

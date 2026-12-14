@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "scandro1d/HyperZone-PC-recomp",
+  "name": "HyperZone-PC-recomp",
+  "game": "HyperZone",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial PC port of HyperZone (SNES) by static recompilation: true widescreen, 4K, 120 Hz+ motion interpolation, CRT shaders, 3D box/manual viewer. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "HyperZone-Recomp-v1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

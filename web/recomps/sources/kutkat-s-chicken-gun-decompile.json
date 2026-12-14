@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "KutKatttt/KutKat-s-Chicken-Gun-Decompile-",
+  "name": "KutKat-s-Chicken-Gun-Decompile-",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Chicken Gun is a game created by chaloapps, it blew up when its 2020/2021. but we have came across this cool decompile! so you dont wanna waste your time deleting the compile errors!",
+    "license": null,
+    "stars": 1,
+    "release": "DECOMPILED-PROJECT",
+    "released": "2026-05-05",
+    "files": {
+      "windows": "ExportedProject.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tmcleroy/sfa2-recomp",
   "name": "sfa2-recomp",
-  "game": null,
+  "game": "Street Fighter Alpha 2",
   "origin": "arcade",
   "igdb": null,
   "found": {

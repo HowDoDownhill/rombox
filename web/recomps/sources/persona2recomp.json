@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "jermspeaks/Persona2Recomp",
+  "name": "Persona 2 Innocent Sin Recomp",
+  "game": "Persona 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "PS1 Recomp of Persona 2",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v0.1.0",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "pis-0.1.0-windows-x64.zip",
+      "linux": "pis-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

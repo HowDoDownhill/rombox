@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexgbor/Makaimura-Recomp",
+  "name": "Makaimura-Recomp",
+  "game": "original Makaimura",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recomp of the original Makaimura (also known as Ghosts 'n Goblins)",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.5.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Makaimura-0.5.0-win64.zip",
+      "linux": "Makaimura-0.5.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "The128ReBits/obiwan-pc-port",
+  "name": "obiwan-pc-port",
+  "game": "Star Wars: Obi-Wan",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Star Wars: Obi-Wan (Xbox) PC port by static recompilation - source only, bring your own game",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v0.5.5",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Instalar-Obi-Wan.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

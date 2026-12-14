@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "gmmelo127/NUN5-Recomp",
+  "name": "NUN5-Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Projeto independente dedicado à recompilação de Naruto: Ultimate Ninja 5, originalmente lançado para PlayStation 2, para execução em PC, utilizando como base a ferramenta PS2 Web Recomp.",
+    "license": null,
+    "stars": 5,
+    "release": "v0.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "naruto5-recomp-toolchain-0.2-win64.7z",
+      "linux": "naruto5-recomp-toolchain-0.2-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

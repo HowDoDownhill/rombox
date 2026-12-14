@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PlayingKarrde/NBAShowtime-Recomp",
+  "name": "NBAShowtime-Recomp",
+  "game": "NBA Showtime: NBA on NBC",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "v0.4.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "NBAShowtime-Recomp-v0.4.1-Windows-x64.zip",
+      "linux": "NBAShowtime-Recomp-v0.4.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

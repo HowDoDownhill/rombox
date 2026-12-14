@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "devall96/TempleFrog",
   "name": "TempleFrog",
-  "game": null,
+  "game": "Frogger's Adventures: Temple of the Frog",
   "origin": "gba",
   "igdb": null,
   "found": {

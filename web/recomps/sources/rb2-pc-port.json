@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Castlesea/rb2-pc-port",
+  "name": "rb2-pc-port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Dragon Ball: Raging Blast 2 PC Port - launcher and updates",
+    "license": null,
+    "stars": 14,
+    "release": "v1.0.15",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "RB2-PC-Port-v1.0.15-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "josiahg2502-glitch/Mother3Recomp",
+  "name": "MOTHER 3 Recomp",
+  "game": "MOTHER 3",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "MOTHER 3 for Windows, Linux and Android, with fan translation patch support.",
+    "license": "NOASSERTION",
+    "stars": 139,
+    "release": "v1.0.8",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "Mother3Recomp-v1.0.8-windows-x64.zip",
+      "linux": "Mother3Recomp-v1.0.8-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

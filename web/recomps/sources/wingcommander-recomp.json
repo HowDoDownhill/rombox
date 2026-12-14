@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/wingcommander-recomp",
+  "name": "wingcommander-recomp",
+  "game": "Wing Commander",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Wing Commander (Origin, 1990; DOS) to native Windows C, on pcrecomp: VROOMM overlays resident, run-time-unpacked drivers lifted. Bring your own game.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "WingCommander-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

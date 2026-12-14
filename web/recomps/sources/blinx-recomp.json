@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "magicseb/blinx-recomp",
+  "name": "blinx-recomp",
+  "game": "Blinx: The Time Sweeper",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Blinx: The Time Sweeper (Xbox) - static recompilation to PC with xboxrecomp. No game data included.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.1.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "BlinxSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

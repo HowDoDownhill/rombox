@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "edremix/GOAL-Amiga-PC-Port-by-edremix",
+  "name": "GOAL-Amiga-PC-Port-by-edremix",
+  "game": "Goal",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "GOAL! Amiga PC-Port by edremix — Windows and Android. Without-ROM editions only; original game disk images must be supplied by the user.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.9",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "GOAL-v1.0.9-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "rejected",
+  "repo": "leafyjerk/PS5_LuigisMansion",
+  "name": "PS5_LuigisMansion",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Luigi's Mansion (GameCube) as native PS5 homebrew, at 4K/60: Luigi's Mansion Recompiled built for the console, with Windows and Linux builder apps that make the title from your own disc.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v1.0.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "LuigisMansion-PS5-Builder-1.0.0-windows.zip",
+      "linux": "LuigisMansion-PS5-Builder-1.0.0-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

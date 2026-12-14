@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "h4mu/rott94",
+  "name": "rott94",
+  "game": "Rise of the Triad: Dark War",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Rise of the Triad source port to SDL2, Android and WinRT",
+    "license": "GPL-2.0",
+    "stars": 40,
+    "release": "v0.91-beta",
+    "released": "2026-02-18",
+    "files": {
+      "windows": "Rott94.Windows.Release.CDROM.files.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

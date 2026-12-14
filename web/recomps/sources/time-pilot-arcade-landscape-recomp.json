@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "darkuni/time-pilot-arcade-landscape-recomp",
+  "name": "time-pilot-arcade-landscape-recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of an arcade game with landscape orientation fixes",
+    "license": null,
+    "stars": 4,
+    "release": "v1.2.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "timepilot.exe",
+      "linux": "TimePilot-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "paulopcpo123-lgtm/Kupreto-for-AMD",
+  "name": "Kupreto-for-AMD",
+  "game": "Xbox Series X|S",
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Xbox Series X|S PC Port & DX12 Compatibility Layer for AMD RDNA 2/3/4 (PortWatch) — FSR 4.0.2 ML Proxy, XeSS FG, Direct VRAM, Tier 4 Sparse RT, EN/PT-BR",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Kupreto-for-AMD_v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

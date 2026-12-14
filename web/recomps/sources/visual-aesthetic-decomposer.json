@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "22570994-creator/visual-aesthetic-decomposer",
+  "name": "visual-aesthetic-decomposer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "把参考图或主题拆成审美 DNA、原创图文系列与模型可用提示词的公开 Skill",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-08-31",
+    "files": {
+      "windows": "visual-aesthetic-decomposer-v1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

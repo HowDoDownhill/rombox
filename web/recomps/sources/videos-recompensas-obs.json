@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kysbebe/videos-recompensas-obs",
+  "name": "videos-recompensas-obs",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v3.0.0",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "recompensas-obs-v3.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

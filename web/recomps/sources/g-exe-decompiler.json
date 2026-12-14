@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "GTH1235/g-EXE_Decompiler",
+  "name": "g-EXE_Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "EXE_Decompiler.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

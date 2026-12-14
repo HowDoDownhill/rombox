@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BurnerAccount-dec/linnut1.6.2-decomp",
+  "name": "linnut1.6.2-decomp",
+  "game": "Angry Birds 1.6.2 PC engine in C++",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Un-official reimplementation of the Angry Birds 1.6.2 PC engine in C++ (SDL, OpenGL, Lua 5.1, Box2D). No game assets included; one must provide files himself.",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "release": "v4.9.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "AngryBirdsEngine-v4.9.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

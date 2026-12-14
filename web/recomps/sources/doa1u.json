@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "DeadlySync/doa1u",
+  "name": "doa1u",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Recompilation for Dead or Alive 1 - ULTIMATE from the OG XBOX",
+    "license": null,
+    "stars": 1,
+    "release": "v.0.9.5",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "doa1u_recomp-x86_64-v0.9.5-windows-final.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

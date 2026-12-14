@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "NoxiousGit/NitroKart3D-Recomp",
+  "name": "NitroKart3D-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Experimental Android ARM64 port research and release documentation for NitroKart3D static recompilation.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "2.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "NitroKart3D-Recomp-Builder-1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

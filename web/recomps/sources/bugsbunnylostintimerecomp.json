@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "PeriBluGaming/BugsBunnyLostinTimeRecomp",
+  "name": "BugsBunnyLostinTimeRecomp",
+  "game": "BugsBunnyLostinTime",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Bugs Bunny: Lost in Time (USA, SLUS-00838) statically recompiled to a native PC executable with PSXRecomp.",
+    "license": null,
+    "stars": 11,
+    "release": "v0.2.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "bblt-0.2.0-windows-x64.zip",
+      "linux": "bblt-0.2.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

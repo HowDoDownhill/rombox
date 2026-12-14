@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "MaikelChan/SM64SaveEditor",
+  "name": "SM64SaveEditor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Super Mario 64 - Save Editor",
+    "license": "MIT",
+    "stars": 15,
+    "release": "v1.4.1",
+    "released": "2026-05-10",
+    "files": {
+      "windows": "SM64SaveEditor-windows-x64-v1.4.1.7z",
+      "linux": "SM64SaveEditor-linux-x64-v1.4.1.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

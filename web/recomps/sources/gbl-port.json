@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "BatMahn/GBL-Port",
+  "name": "GBL-Port",
+  "game": "MechWarrior 2: Ghost Bear's Legacy",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of MechWarrior 2: Ghost Bear's Legacy",
+    "license": null,
+    "stars": 16,
+    "release": "v1.0.22",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "GBL-Port-v1.0.22-windows-x64.zip",
+      "linux": "GBL-Port-v1.0.22-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

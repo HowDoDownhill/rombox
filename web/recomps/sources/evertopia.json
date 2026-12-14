@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PoultryTumor/Evertopia",
+  "name": "Evertopia",
+  "game": "Secret of Evermore",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "PC Static recompilation of Secret of Evermore",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "release": "v1.2.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "evertopia-1.2.2-windows-x64.zip",
+      "linux": "evertopia-1.2.2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

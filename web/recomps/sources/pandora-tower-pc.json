@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RecompPort/pandora-tower-pc",
+  "name": "pandora-tower-pc",
+  "game": "Pandora's Tower",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Pandora's Tower PC v1.0    Native Windows port created using static recompilation (wiikit).  Does not include any game files: you'll need your own copy (ISO),  and the game is compiled on your PC during installation (about 5 minutes).",
+    "license": null,
+    "stars": 74,
+    "release": "wii",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "PandorasTower-PC-v1.2.exe",
+      "linux": "pandoras-tower-pc-v1.2-linux-.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

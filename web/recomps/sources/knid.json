@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sweatyeggs69/KNID",
+  "name": "KNID",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Kirby: Nightmare in Dreamland running natively in Windows, macOS and Linux",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "v1.11.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "KNID-1.11.1-Windows-x64.exe",
+      "linux": "KNID-1.11.1-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

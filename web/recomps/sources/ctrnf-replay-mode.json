@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Erluinzo/ctrnf-replay-mode",
+  "name": "ctrnf-replay-mode",
+  "game": "Replay Mode for CTR Nitro-Fueled on the OCTR",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Replay Mode (Beta) for CTR Nitro-Fueled on the OCTR PC port: records every race, online too, and plays it back as a real race.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.2-beta",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "replay-mode-0.2.2-beta.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

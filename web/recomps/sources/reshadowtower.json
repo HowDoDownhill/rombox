@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "JFryy/reshadowtower",
+  "name": "reshadowtower",
+  "game": "Shadow Tower",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Shadow Tower native port (recompiled) with modern PC controls, graphical improvements.",
+    "license": "MIT",
+    "stars": 61,
+    "release": "v0.4.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "ReShadowTower-0.4.0-windows-x64-setup.exe",
+      "linux": "ReShadowTower-0.4.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "hedge-dev/UnleashedRecomp",
+  "name": "UnleashedRecomp",
+  "game": "Sonic Unleashed",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial PC port of the Xbox 360 version of Sonic Unleashed created through the process of static recompilation.",
+    "license": "GPL-3.0",
+    "stars": 5479,
+    "release": "v1.0.3",
+    "released": "2025-04-03",
+    "files": {
+      "windows": "UnleashedRecomp-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

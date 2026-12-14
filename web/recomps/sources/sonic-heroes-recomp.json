@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "teclilla18/sonic-heroes-recomp",
+  "name": "Sonic Heroes Recomp",
+  "game": "Sonic Heroes",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Sonic Heroes (GameCube) native port by static recompilation: Switch first, then PC, Android, Linux, iOS. Work in progress, no release yet. Bring your own disc.",
+    "license": "MPL-2.0",
+    "stars": 25,
+    "release": "v0.1.0-alpha.1",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "SonicHeroes-PC-Setup-0.1.0-alpha.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

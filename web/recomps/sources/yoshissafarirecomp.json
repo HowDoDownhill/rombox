@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "desmou/YoshisSafariRecomp",
+  "name": "YoshisSafariSNESRecomp",
+  "game": "Yoshi's Safari",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.0.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Yoshis-Safari-Recomp-v1.0.1-Windows-x64.zip",
+      "linux": "Yoshis-Safari-Recomp-v1.0.1-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

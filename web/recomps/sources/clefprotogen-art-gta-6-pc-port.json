@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "clefprotogen-art/gta-6-pc-port",
+  "name": "gta-6-pc-port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GTA 6 port",
+    "license": "Unlicense",
+    "stars": 1,
+    "release": "Release",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "GTA6_PC_Port_Windows.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

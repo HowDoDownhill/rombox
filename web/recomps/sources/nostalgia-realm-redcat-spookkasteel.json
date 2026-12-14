@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Nostalgia_Realm/RedCat-Spookkasteel",
+  "host": "gitlab.com",
+  "name": "RedCat-Spookkasteel",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab search:recompiled"
+    ],
+    "description": "RedCat Spookkasteel (Davilex, 2000) as a static recompilation: the original game module RcHcGame.dat, with its Genesis3D engine and Davi-Script runtime, recompiled from x86 to WebAssembly. Runs in the browser and as Linux, Windows, macOS and Android builds. Includes the full decompile. The earlier JavaScript reconstruction stays at classic/.",
+    "license": null,
+    "stars": 0,
+    "release": "v2.0.2",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "RedCat-Spookkasteel-2.0.2-windows-x64.zip",
+      "linux": "RedCat-Spookkasteel-2.0.2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

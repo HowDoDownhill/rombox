@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Hailey-Ross/nativeMons",
+  "name": "nativeMons",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Every Pokémon generation, Red to Ultra Moon, in one Windows launcher: native PC ports for Gen 1-7, shared saves with backups, a collection manager, and Pokémon moving between all seven generations. Game assets not included.",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "release": "bleeding-edge",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "nativeMons-windows-x64.zip",
+      "linux": "nativeMons-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

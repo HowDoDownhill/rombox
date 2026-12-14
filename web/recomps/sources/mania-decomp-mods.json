@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Awuwunya/Mania-Decomp-Mods",
+  "name": "Mania-Decomp-Mods",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Some fun stuffs and things because yes",
+    "license": "MIT",
+    "stars": 0,
+    "release": "extraplayers-0",
+    "released": "2022-08-25",
+    "files": {
+      "windows": "extrraplayers.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

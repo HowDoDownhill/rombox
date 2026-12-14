@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "CarlosExabyte/Arceuszada",
+  "name": "Arceuszada",
+  "game": "Pokemon Legends: Arceus",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Amateur Pokémon Legends: Arceus recompilation project. Requires your own game files. More optimizations and size reductions are coming in future updates!",
+    "license": "NOASSERTION",
+    "stars": 155,
+    "release": "v1.2.4",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Arceuszada.v1.2.4.Windows.-.Proton.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

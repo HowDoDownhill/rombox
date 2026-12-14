@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "FulGerNet/rePOP",
+  "name": "rePOP",
+  "game": "Prince of Persia: The Sands of Time",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation project bringing the original Xbox Prince of Persia trilogy natively to PC and Android with modern enhancements and unlocked performance.",
+    "license": "NOASSERTION",
+    "stars": 145,
+    "release": "reSOTv0.5.0",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "sot-xbox-demo.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

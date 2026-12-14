@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "kinduff/TLKRecomp",
+  "name": "TLKRecomp",
+  "game": "Lion King",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "TLKRecomp is a static recompilation of The Lion King (SNES), built with snesrecomp",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "v0.3.5",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "TLKRecomp-windows-x86_64.zip",
+      "linux": "TLKRecomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

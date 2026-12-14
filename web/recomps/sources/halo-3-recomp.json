@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "george0815/halo-3-recomp",
+  "name": "halo-3-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules",
+      "recomp in:name",
+      "\"native port\" in:description"
+    ],
+    "description": "Halo 3 recomp and native port (in progress)",
+    "license": "MIT",
+    "stars": 33,
+    "release": "0.75",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "halo3-recomp-0.75.0-windows-x86_64.zip",
+      "linux": "halo3-recomp-0.75.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

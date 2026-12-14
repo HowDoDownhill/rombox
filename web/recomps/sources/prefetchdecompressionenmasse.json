@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nisargsuthar/PrefetchDecompressionEnMasse",
+  "name": "PrefetchDecompressionEnMasse",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Built upon @dfirfpi's w10pfdecomp.py, a prefetch decompressor for KAPE Module.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.3",
+    "released": "2023-07-07",
+    "files": {
+      "windows": "PrefetchDecompressionEnMasse.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

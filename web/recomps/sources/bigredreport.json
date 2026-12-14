@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BigRedReport/bigredreport",
   "name": "bigredreport",
-  "game": null,
+  "game": "Big Red Racing",
   "origin": "dos",
   "igdb": null,
   "found": {

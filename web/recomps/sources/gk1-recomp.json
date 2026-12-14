@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/gk1-recomp",
+  "name": "gk1-recomp",
+  "game": "Gabriel Knight: Sins of the Fathers",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Gabriel Knight: Sins of the Fathers (DOS CD, 1993): Sierra's SCI interpreter lifted to native code with pcrecomp",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "GK1-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

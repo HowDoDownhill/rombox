@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "imalti0r/uo-pc-recomp",
+  "name": "uo-pc-recomp",
+  "game": "Unicorn Overlord",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unicorn Overlord 1.05 on Windows: static recompilation with a Vulkan renderer, DLSS/FSR output scaling and a setup that builds the game from your own files. Game files not included.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.0-alpha.2",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "UO-Setup-0.1.0-alpha.2-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

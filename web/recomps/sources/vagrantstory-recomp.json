@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "riotashley81-jpg/vagrantstory_recomp",
+  "name": "psxrecomp.ico",
+  "game": "VagrantStory",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of PS1 game Vagrant Story using PSXRecomp",
+    "license": null,
+    "stars": 37,
+    "release": "v0.1.11",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "VagrantStoryRecompiled-0.1.11-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

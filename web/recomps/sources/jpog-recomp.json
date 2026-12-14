@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "cpressland/jpog-recomp",
+  "name": "jpog-recomp",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Jurassic Park: Operation Genesis Recomp",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Jurassic-Park-Operation-Genesis-1.0.4.zip",
+      "linux": "Jurassic-Park-Operation-Genesis-1.0.4-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

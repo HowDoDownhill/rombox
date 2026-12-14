@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Maslin0/DoubleSteal-XBERecomp",
+  "name": "DoubleSteal-XBERecomp",
+  "game": "Double S.T.E.A.L. - The Second Clash",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "xberecomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial native PC port of Double S.T.E.A.L. - The Second Clash (Xbox), built with Xbox XBE Recomp",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "DoubleSteal.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

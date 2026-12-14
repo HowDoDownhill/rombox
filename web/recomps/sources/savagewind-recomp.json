@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "savagewindrecomp/savagewind-recomp",
+  "name": "savagewind-recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "savagewindrecomp statically recompiles The Legend of Zelda: Breath of the Wild Switch dumps into a native desktop executable with high-framerate pacing, upscalers, and cross-platform Vulkan/D3D12 support.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.7.0-beta.1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "savagewindrecomp-0.7.0-beta.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

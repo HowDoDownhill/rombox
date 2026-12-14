@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "VirtuaQuest/SSX-Recomp",
+  "name": "SSX-Recomp",
+  "game": "SSX",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "recomp of SSX for the Xbox 360",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "1.0.2",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "SSX-Recomp-v1.0.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

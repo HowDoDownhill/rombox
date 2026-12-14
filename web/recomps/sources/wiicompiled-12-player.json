@@ -22,5 +22,6 @@
     "flags": [
       "only installers"
     ]
-  }
+  },
+  "waiting": "not clearly a recomp or port"
 }

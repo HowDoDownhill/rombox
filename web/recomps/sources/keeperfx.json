@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "dkfans/keeperfx",
+  "name": "keeperfx",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open source remake and Fan Expansion of Dungeon Keeper.",
+    "license": "GPL-2.0",
+    "stars": 1074,
+    "release": "v1.4.0",
+    "released": "2026-07-04",
+    "files": {
+      "windows": "keeperfx_1_4_0_complete.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

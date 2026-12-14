@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Longyuyeee/long_Decompress",
+  "name": "long_Decompress",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "全格式解压神器，做最棒的解压缩软件，批量自动化处理、全生命周期密码管理、文件管理一站式解决方案",
+    "license": "MIT",
+    "stars": 38,
+    "release": "v1.9.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Long-Decompress_1.9.1_x64-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "danisandoval/Stratos",
+  "name": "Stratos",
+  "game": null,
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Stratos: PC port of Sega Rally for the Saturn",
+    "license": "NOASSERTION",
+    "stars": 27,
+    "release": "v1.0.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Stratos-1.0.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

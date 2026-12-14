@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "pdromnt/tou_decomp",
+  "name": "tou_decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "decomp in:name"
+    ],
+    "description": "A RE/Decomp of Tunnels of Underworld",
+    "license": null,
+    "stars": 1,
+    "release": "v0.12",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Tunnels-of-Underworld-v0.12-windows-x64.zip",
+      "linux": "Tunnels-of-Underworld-v0.12-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

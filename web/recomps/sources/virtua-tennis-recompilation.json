@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PocketLucho/Virtua-Tennis---Recompilation",
+  "name": "Virtua-Tennis---Recompilation",
+  "game": "Virtua Tennis",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 33,
+    "release": "2026.11.23",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "VirtuaTennis-Recomp-win64.zip",
+      "linux": "VirtuaTennis-Recomp-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

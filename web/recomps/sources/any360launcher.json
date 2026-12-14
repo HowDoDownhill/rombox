@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "GaetanVigner/Any360Launcher",
+  "name": "Any360Launcher",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Launcher for games ported with Any360: library, Big Picture, saves, editions (NetVue + Tauri)",
+    "license": null,
+    "stars": 0,
+    "release": "v0.3.1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "any360-launcher-0.3.1-windows-x64-setup.exe",
+      "linux": "any360-launcher-0.3.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

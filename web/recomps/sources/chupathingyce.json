@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ChupathingyCE/chupathingyce",
+  "name": "chupathingyce",
+  "game": "Halo: Combat Evolved",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Halo CE: Ported for Everyone. Windows, Mac, Linux, Steam Deck, Android and FreeBSD, with online play and stats. Bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 170,
+    "release": "nightly",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "chupathingyce-server-windows-x64.zip",
+      "linux": "chupathingyce-linux64-release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

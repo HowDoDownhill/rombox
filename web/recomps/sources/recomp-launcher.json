@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "holymolystar/recomp-launcher",
+  "name": "recomp-launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description"
+    ],
+    "description": "One window to install, update and play PC recomps and native ports",
+    "license": null,
+    "stars": 0,
+    "release": "v2.6.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "Cove-Setup-2.6.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

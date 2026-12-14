@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Nostalgia_Realm/Barbie-Paardrijclub",
+  "host": "gitlab.com",
+  "name": "Barbie-Paardrijclub",
+  "game": "Dutch Barbie Paardrijclub CD-ROM game",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab search:recompiled"
+    ],
+    "description": "Browser and desktop port of the Dutch Barbie Paardrijclub CD-ROM game: the original main program and its Miles and Smacker libraries recompiled from x86 to WebAssembly, running the original data unmodified. Includes the full decompile.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Barbie-Paardrijclub-1.0.4-win-x64.zip",
+      "linux": "Barbie-Paardrijclub-1.0.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

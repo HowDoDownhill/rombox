@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "DCRecomp/HeadHunterRecomp",
   "name": "HeadHunterRecomp",
-  "game": null,
+  "game": "Headhunter",
   "origin": "dc",
   "igdb": null,
   "found": {

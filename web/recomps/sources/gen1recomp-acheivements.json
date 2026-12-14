@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MrKrisSatan/Gen1recomp-acheivements",
+  "name": "Gen1recomp-acheivements",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "acheivements for gen 1 recomp",
+    "license": null,
+    "stars": 1,
+    "release": "1.7.0",
+    "released": "2026-08-12",
+    "files": {
+      "windows": "achievements-1.7.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

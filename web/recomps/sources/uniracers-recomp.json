@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "rac08241988/Uniracers-Recomp",
+  "name": "Uniracers-Recomp",
+  "game": "Uniracers",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial Windows PC port of Uniracers (SNES). You supply your own ROM. (WIP — not a release.)",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Uniracers-SNESRecomp-windows-x64-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Berry-Wilson/Drakengard-PC",
+  "name": "Drakengard-PC",
+  "game": "Drakengard",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static Recompilation of Drakengard (PS2, USA, SLUS-20732)",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v1.0.0",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "DrakengardPC-v1.0.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

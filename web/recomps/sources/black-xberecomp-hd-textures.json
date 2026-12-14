@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "guilhermehanti/BLACK-XBERecomp-HD-Textures",
+  "name": "BLACK-XBERecomp-HD-Textures",
+  "game": "BLACK",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Modified fork of TGP482/BLACK-XBERecomp adding automated BLACK HD Reimagined texture pack support (adapting portingpete/Black-2006-Recomp's texture map) + Windows GUI Launcher.",
+    "license": null,
+    "stars": 5,
+    "release": "v1.3",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "BLACK-XBERecomp-HD-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of TGP482/BLACK-XBERecomp"
+    ]
+  }
+}

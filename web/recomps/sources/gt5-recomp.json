@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MormonFTP-hub/gt5-recomp",
   "name": "gt5-recomp",
-  "game": null,
+  "game": "Gran Turismo 5",
   "origin": "ps3",
   "igdb": null,
   "found": {

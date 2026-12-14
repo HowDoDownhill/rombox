@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Decryptu/ctr-decrypted",
+  "name": "ctr-decrypted",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "CTR Decrypted: native Crash Team Racing port with enhancements and Archipelago built in",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.21.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ctr-decrypted-v1.21.2-box-authoring-windows-x86.zip",
+      "linux": "ctr-decrypted-v1.21.2-box-authoring-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

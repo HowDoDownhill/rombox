@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "saulob/god-of-war-sons-of-sparta-pc",
+  "name": "God of War: Sons of Sparta PC Port",
+  "game": "God of War: Sons of Sparta",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "God of War: Sons of Sparta native PC port with exclusive online co-op, worldwide leaderboards, trophies, True Ultrawide, 4K and 240 FPS for Windows, Linux and Steam Deck",
+    "license": "GPL-2.0",
+    "stars": 122,
+    "release": "v0.2.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "SonsOfSpartaPC-v0.2.0-windows-x64.zip",
+      "linux": "SonsOfSpartaPC-v0.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

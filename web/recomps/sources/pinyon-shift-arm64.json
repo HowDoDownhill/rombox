@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Ken5998/pinyon-shift-arm64",
+  "name": "pinyon-shift-arm64",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Pinyon Shift (recompiled Xbox 360 Forza Horizon) running natively on ARM64 handhelds like the Retroid Pocket 6 with ArmadaOS: patches, launcher and Steam integration",
+    "license": "BSD-3-Clause",
+    "stars": 3,
+    "release": "v0.8.2",
+    "released": "2026-11-09",
+    "files": {
+      "linux": "PinyonShift-Launcher-linux-arm64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

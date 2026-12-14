@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Junior-Jones/Adventure-Island-II-NES-Static-Recomp",
+  "name": "Adventure Island II (NES) Static Recomp",
+  "game": "Adventure Island II",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Adventure Island II (NES) for Windows 10 and 11. ROM not included.",
+    "license": null,
+    "stars": 7,
+    "release": "v1.0.0",
+    "released": "2026-08-26",
+    "files": {
+      "windows": "Adventure-Island-II-NES-Static-Recomp-1.0.0-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

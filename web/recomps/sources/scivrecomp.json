@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/SCIVRecomp",
+  "name": "Super Castlevania IV Recomp",
+  "game": "Super Castlevania IV",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Super Castlevania IV Recomp",
+    "license": "MIT",
+    "stars": 15,
+    "release": "v0.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "supercastlevania4-0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

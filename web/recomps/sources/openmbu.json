@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "MBU-Team/OpenMBU",
+  "name": "OpenMBU",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenMBU is a revival of Marble Blast Ultra, the 2006 Xbox 360 arcade classic.",
+    "license": "NOASSERTION",
+    "stars": 270,
+    "release": "Beta-1.17.4",
+    "released": "2024-03-31",
+    "files": {
+      "windows": "OpenMBU-Beta-1.17.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

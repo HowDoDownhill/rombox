@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "JosueMora918/peggle360-decomp",
+  "name": "peggle360-decomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Recompilación estática de Peggle (XBLA) via ReXGlue SDK v0.10.0",
+    "license": "MIT",
+    "stars": 5,
+    "release": "release",
+    "released": "2026-10-04",
+    "files": {
+      "windows": "Peggle-PC-v0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

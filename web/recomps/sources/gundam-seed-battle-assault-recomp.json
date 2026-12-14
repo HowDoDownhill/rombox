@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Gundam-Seed-Battle-Assault-Recomp",
+  "name": "Gundam-Seed-Battle-Assault-Recomp",
+  "game": "Gundam SEED: Battle Assault for Game Boy Advance",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made recompilation of Gundam SEED: Battle Assault for Game Boy Advance. Requires the user's own legally obtained ROM. No copyrighted ROM or game assets are included. Supports fullscreen with Alt+Enter, keyboard controls, and community contributions.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "WIP",
+    "released": "2026-08-28",
+    "files": {
+      "windows": "Gundam.Seed.Battle.Assault.Recomp.WIP.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

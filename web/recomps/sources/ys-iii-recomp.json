@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "aitorcachero/Ys-III-Recomp",
+  "name": "Ys-III-Recomp",
+  "game": "Ys III: Wanderers from Ys",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Port nativo para PC de Ys III: Wanderers from Ys (SNES) mediante recompilacion estatica a C/C++ con soporte 16:9, 16:10 Steam Deck y launcher moderno.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Ys_III_Recompiled_v1.0_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

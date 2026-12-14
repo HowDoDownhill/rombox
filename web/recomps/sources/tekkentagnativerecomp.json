@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Isaaki87/TekkenTagNativeRecomp",
+  "name": "TekkenTagNativeRecomp",
+  "game": "Tekken Tag Tournament",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native static recompilation of Tekken Tag Tournament (PS2), focused on accuracy, performance and portability.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.2.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "TekkenTagNativeRecomp-v0.2.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

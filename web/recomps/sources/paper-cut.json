@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "LLCOOLT/paper-cut",
+  "name": "paper-cut",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Paper Cut brings a paper adventure to PC and mobile platforms with a variety of fixes and improvements (AI-assisted)",
+    "license": "MIT",
+    "stars": 205,
+    "release": "v0.6.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "papercut-0.6.0-windows-x64.zip",
+      "linux": "papercut-0.6.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

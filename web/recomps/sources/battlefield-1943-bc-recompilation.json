@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "papand7/Battlefield-1943-BC-Recompilation",
+  "name": "Battlefield-1943-BC-Recompilation",
+  "game": "Battlefield 1943",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC ports of Battlefield 1943 and Bad Company (Xbox 360) via static recompilation",
+    "license": null,
+    "stars": 62,
+    "release": "v0.4.5",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "BattlefieldLauncher-0.4.5.exe",
+      "linux": "BattlefieldLauncher-0.4.5-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

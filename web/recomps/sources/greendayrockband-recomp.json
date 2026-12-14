@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mercurialw0rld/greendayrockband-recomp",
+  "name": "greendayrockband-recomp",
+  "game": "Green Day: Rock Band",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A PC recompilation for Green Day: Rock Band from Xbox 360",
+    "license": null,
+    "stars": 6,
+    "release": "v0.2.0-preview",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "GreenDayRockBand-v0.2.0-preview-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

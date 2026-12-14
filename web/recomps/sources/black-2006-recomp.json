@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "portingpete/Black-2006-Recomp",
+  "name": "Black-2006-Recomp",
+  "game": "Black",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows recompilation of BLACK (2006) for original Xbox. Bring your own game files.",
+    "license": "MIT",
+    "stars": 263,
+    "release": "v0.1.0-alpha.5",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "BLACK-0.1.0-alpha.5-starter.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

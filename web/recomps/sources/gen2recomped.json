@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "UNDERdecoded/Gen2Recomped",
+  "name": "Gen2Recomped",
+  "game": "Pokémon Crystal",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Generation 2 Pokemon Recomp forked from Gen1Recomp and modified ",
+    "license": "NOASSERTION",
+    "stars": 491,
+    "release": "v0.8.68",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Gen2Recomped-0.8.68-windows.zip",
+      "linux": "Gen2Recomped-0.8.68-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

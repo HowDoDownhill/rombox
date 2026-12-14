@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "luispolis124/AnimalForest64-Recomp",
+  "name": "AnimalForest64-Recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "native PC recompilation project for the classic N64 Animal Forest (Dōbutsu no Mori). Bring your own ROM.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-08-16",
+    "files": {
+      "windows": "AnimalForest64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

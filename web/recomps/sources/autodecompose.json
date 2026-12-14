@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "aaditx23/AutoDecompose",
+  "name": "AutoDecompose",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Jetbrains plugin for automating decompose (kmp) navigation file creation",
+    "license": null,
+    "stars": 0,
+    "release": "0.1-alpha-personal",
+    "released": "2025-04-24",
+    "files": {
+      "windows": "AutoDecompose-0.1-alpha-personal.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

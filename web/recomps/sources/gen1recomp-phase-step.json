@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "HubGit8/Gen1Recomp-Phase-Step",
+  "name": "Gen1Recomp-Phase-Step",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A Gen1Recomp mod that moves the player two spaces forward through blocked objects and doors.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-08-03",
+    "files": {
+      "windows": "phase_step_v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

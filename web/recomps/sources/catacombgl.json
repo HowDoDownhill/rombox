@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ArnoAnsems/CatacombGL",
+  "name": "CatacombGL",
+  "game": "Catacomb 3-D",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "CatacombGL is a source port with OpenGL graphics for Catacomb 3D (1991), The Catacomb Abyss (1992), The Catacomb Armageddon (1992) and The Catacomb Apocalypse (1993).",
+    "license": "GPL-3.0",
+    "stars": 204,
+    "release": "v0.5.7-beta",
+    "released": "2025-01-04",
+    "files": {
+      "windows": "CatacombGL-Windows-64bit-0-5-7.zip",
+      "linux": "CatacombGL-Linux-0-5-7.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

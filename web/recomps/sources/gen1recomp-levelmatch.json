@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "aaronjenkins/gen1recomp-levelmatch",
+  "name": "gen1recomp-levelmatch",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.10.0",
+    "released": "2026-08-30",
+    "files": {
+      "windows": "level_match-v0.10.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

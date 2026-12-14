@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/pod-recomp",
+  "name": "pod-recomp",
+  "game": "POD Gold",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of POD Gold (Ubi Soft, 1997): the MMX build, PODMMX.EXE, lifted to C with pcrecomp and running on a current PC. Bring your own disc.",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v0.1.0",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "POD-Gold-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

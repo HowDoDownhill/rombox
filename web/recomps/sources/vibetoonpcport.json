@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "wsplrt/VibeToonPcPort",
+  "name": "VibeToonPcPort",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "build-48957872957",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "VibeToonPreview-portable-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

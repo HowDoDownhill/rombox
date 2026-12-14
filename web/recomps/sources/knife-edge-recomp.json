@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "haydenmc/knife-edge-recomp",
+  "name": "knife-edge-recomp",
+  "game": "Knife Edge: Nose Gunner",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name"
+    ],
+    "description": "An LLM-generated recomp of the N64 game \"Knife Edge: Nose Gunner\"",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.0.3",
+    "released": "2026-08-03",
+    "files": {
+      "windows": "KnifeEdgeRecompiled-windows-x86_64-v0.0.3.zip",
+      "linux": "KnifeEdgeRecompiled-linux-x86_64-v0.0.3.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

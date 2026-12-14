@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "jakehasemeyer/joy-ride-turbo-recompiled",
+  "name": "joy-ride-turbo-recompiled",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows x64 static recompilation toolkit & PC Builder for Joy Ride Turbo (Xbox 360 XBLA), powered by ReXGlue SDK and 360sona. No ROMs or copyrighted game files included.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "JoyRideTurboBuilder.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

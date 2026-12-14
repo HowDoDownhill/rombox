@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "ass-org/ass-mod-shader-hotreload",
+  "name": "ass-mod-shader-hotreload",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "ASS mod for shader live recompiling, triggers ASS to hotreload them",
+    "license": "AGPL-3.0",
+    "stars": 0,
+    "release": "v0.5.4",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "ass-mod-shader-hotreload-v0.5.4-1-windows-x64-RelWithDebInfo-portable.zip",
+      "linux": "ass-mod-shader-hotreload-v0.5.4-1-linux-x64-RelWithDebInfo-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

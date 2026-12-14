@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "TekRantGaming/Trials-ReVolution-Collection",
+  "name": "Trials-ReVolution-Collection",
+  "game": "Trials HD, Trials Evolution, Trials Fusion",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Trials HD, Trials Evolution and Trials Fusion on PC, recompiled from the Xbox 360 games, with their DLC, in one launcher",
+    "license": "GPL-3.0",
+    "stars": 48,
+    "release": "v1.0.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "TrialsCollection-v1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

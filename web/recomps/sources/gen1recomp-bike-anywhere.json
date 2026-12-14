@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "eduardocalafell/gen1recomp-bike-anywhere",
+  "name": "gen1recomp-bike-anywhere",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Ride the bike on any map, press B to mount/dismount, with a digital speedometer — a QoL mod for Gen1Recomp.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "bike_anywhere-0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

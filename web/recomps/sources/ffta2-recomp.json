@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "hitsmaxft/ffta2-recomp",
+  "name": "ffta2-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "FFTA2 EU resource recovery, Chinese patch tools and macOS recompilation research; bring your own ROM",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.0.1-cn-font-test",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "ffta2-cn-font-test.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "darkuni/star-trek-arcade-recomp",
+  "name": "star-trek-arcade-recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v1.1.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "startrek.exe",
+      "linux": "StarTrek-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "madramdesign/gen1recomp-settings-hotkeys",
+  "name": "gen1recomp-settings-hotkeys",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gen1Recomp mod: show settings hotkeys on the title screen",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-08-10",
+    "files": {
+      "windows": "settings_hotkeys-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

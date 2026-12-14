@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "dreamsailing59-ops/PS1Recomp",
+  "name": "PS1Recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Tool to statically recompile a PS1 games into native executables",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-03-13",
+    "files": {
+      "windows": "PS1Recomp1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

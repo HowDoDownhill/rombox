@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "eyalnathan/hcp-portal-service-for-pcm",
+  "name": "hcp-portal-service-for-pcm",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "3.20.0",
+    "released": "2016-11-02",
+    "files": {
+      "windows": "pcmapps.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "luanti-org/luanti",
+  "name": "luanti",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Luanti (formerly Minetest) is an open source voxel game-creation platform with easy modding and game creation",
+    "license": "NOASSERTION",
+    "stars": 13972,
+    "release": "5.18.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "luanti-5.18.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

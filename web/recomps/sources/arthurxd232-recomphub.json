@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ArthurxD232/RecompHUB",
+  "name": "RecompHUB",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Launcher 1-Click para jogar jogos descompilados e recompilados no PC (catálogo PortsDR.com por TinSoldier97). Linux & Windows.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "beta-0.2",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "RecompHUB-beta-0.2-win-x64.zip",
+      "linux": "RecompHUB-beta-0.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

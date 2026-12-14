@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ItsNotRexed/Blueshell",
+  "name": "Blueshell",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 124,
+    "release": "v1.0.1",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "BlueShellBuilder.exe"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

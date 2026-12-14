@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/-Power-Instinct-Matrimelee-Recomp",
+  "name": "-Power-Instinct-Matrimelee-Recomp",
+  "game": "Power Instinct Matrimelee",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of Power Instinct Matrimelee (Neo Geo, 2003) for Windows x64 and Steam Deck. Motorola 68000 translated to C with NeoGeoRecomp; no emulator frontend. No ROMs or BIOS included.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "Matrimelee-Windows-x64.zip",
+      "linux": "Matrimelee-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

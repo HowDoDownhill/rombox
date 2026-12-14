@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MihomoManager/MihomoReleasesDecompressed",
+  "name": "MihomoReleasesDecompressed",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.19.25",
+    "released": "2026-05-27",
+    "files": {
+      "windows": "mihomo-Windows-X64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

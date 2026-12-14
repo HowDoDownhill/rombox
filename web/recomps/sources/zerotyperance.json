@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "DarthNuts/ZeroTyperance",
+  "name": "ZeroTyperance",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.3.8",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ZeroTyperance-0.3.8-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "catmidori/gogoackman1recomp",
+  "name": "gogoackman1recomp",
+  "game": "Go Go Ackman",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation version of Go Go Ackman for the SNES made using the Snesercomp project, from https://github.com/RetroPortingToolKit/snesrecomp",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v1.0.1",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "GoGoAckmanRecompiled-1.0.1-Windows-x86-64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

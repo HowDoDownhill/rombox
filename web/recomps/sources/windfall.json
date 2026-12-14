@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "odinong/windfall",
+  "name": "windfall",
+  "game": "Wind Waker HD",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of The Wind Waker HD (Wii U) to native Windows x64",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.2.1",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "Windfall-0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

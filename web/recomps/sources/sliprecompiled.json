@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "defaultdotcfg/SlipRecompiled",
+  "name": "SlipRecompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Recompilação estática do Ridge Racer Slipstream (iOS) para Windows x64. Sem arquivos do jogo.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "SlipRecompiled-v1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

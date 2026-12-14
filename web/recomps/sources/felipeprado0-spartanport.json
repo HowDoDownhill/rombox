@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "FelipePrado0/SpartanPort",
+  "name": "SpartanPort",
+  "game": "God of War III Remastered",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SpartanPort: unofficial PC port of God of War III Remastered (PS4) for Windows and Linux (AppImage). Original x86-64 code runs directly on the CPU with a custom runtime; graphics use shadPS4's Vulkan video core. Launcher, in-game menu, controller icons and up to 240 FPS. Requires your own game dump. No game files included.",
+    "license": "GPL-2.0",
+    "stars": 5165,
+    "release": "windows-v3.2.1-issue1422-test1",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "spartanport-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of Supermedo/bloodborne_pc",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

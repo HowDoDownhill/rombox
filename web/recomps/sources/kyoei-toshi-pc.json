@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "ioritree/kyoei_toshi_pc",
+  "name": "kyoei_toshi_pc",
+  "game": "City Shrouded in Shadow",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of the PS4 version of City Shrouded in Shadow (巨影都市), built on hachi23/unicorn_overlord_pc. No game files included.",
+    "license": "GPL-2.0",
+    "stars": 14,
+    "release": "v1.0.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "Kyoei-Toshi-PC-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

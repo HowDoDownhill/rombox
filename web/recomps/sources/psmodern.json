@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "carbiecarbie/psmodern",
+  "name": "psmodern",
+  "game": "Phantasy Star",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Open-source C++ reimplementation of Phantasy Star (Sega Master System) for Windows and Android — no Z80 emulator",
+    "license": "GPL-3.0",
+    "stars": 48,
+    "release": "v1.10.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "PSModern-1.10.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

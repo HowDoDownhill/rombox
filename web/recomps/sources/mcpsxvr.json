@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Migcar69/mcpsxvr",
+  "name": "mcpsxvr",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Magic Carpet (PS1, PAL) in VR on PC: the original game code, the world redrawn in stereoscopic 3D, spells cast from your hands. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "mcvr-1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

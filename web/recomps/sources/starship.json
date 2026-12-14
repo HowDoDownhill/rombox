@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "HarbourMasters/Starship",
+  "name": "Starship",
+  "game": "Star Fox 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "SF64 PC Port",
+    "license": "CC0-1.0",
+    "stars": 2167,
+    "release": "v2.0.0",
+    "released": "2025-05-25",
+    "files": {
+      "windows": "Starship-Barnard-Alfa-Windows.zip",
+      "linux": "Starship-Barnard-Alfa-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

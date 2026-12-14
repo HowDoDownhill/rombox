@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "littlegraycells/recompose",
+  "name": "recompose",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A tiny utility for moving variables from docker-compose files to .env",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.0.4",
+    "released": "2026-01-24",
+    "files": {
+      "windows": "recompose-windows-amd64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

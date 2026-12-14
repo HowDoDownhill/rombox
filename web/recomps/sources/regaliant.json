@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SulphurS16/Regaliant",
+  "name": "Regaliant",
+  "game": "Demon's Souls",
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows PC port of Demon's Souls (2020), Bluepoint's PS5 remake. Runs your own copy of the PS5 game (PPSA01341, version 1.07). No game files included.",
+    "license": "GPL-3.0",
+    "stars": 625,
+    "release": "v0.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Regaliant-0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

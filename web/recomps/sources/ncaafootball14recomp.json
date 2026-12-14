@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "LegendaryDoors/NCAAFootball14Recomp",
+  "name": "NCAAFootball14Recomp",
+  "game": "NCAA Football 14",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "NCAA Football 14 (Xbox 360) recompiled for Windows and Linux with the ReXGlue SDK",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.1.1",
+    "released": "2026-09-13",
+    "files": {
+      "windows": "NCAAFootball14-v0.1.1-Windows-x64.zip",
+      "linux": "NCAAFootball14-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "sp-hy/OpenCross",
+  "name": "OpenCross",
+  "game": "Chrono Cross: The Radical Dreamers Edition",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Replacement game engine for Chrono Cross: The Radical Dreamers Edition",
+    "license": "GPL-3.0",
+    "stars": 53,
+    "release": "v0.8.4",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "opencross.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

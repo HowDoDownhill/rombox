@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "artesanalintelligence/PLARecomp",
+  "name": "PLARecomp",
+  "game": "Pokemon Legends: Arceus",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation and native PC port toolkit",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.1.6",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "PLARecompSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

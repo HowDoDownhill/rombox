@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "mathewdouglas/Tourline-Prologue",
+  "name": "Tourline-Prologue",
+  "game": "Gran Turismo 5 Prologue",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Tourline Prologue — native Windows recompilation of Gran Turismo 5 Prologue (BCUS98158 v03.00).",
+    "license": "MIT",
+    "stars": 56,
+    "release": "v0.2.5",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "tourline-prologue-v0.2.5-windows-x64-1696885a93e6285ef3eafa3caf7c34f209b17e4c.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

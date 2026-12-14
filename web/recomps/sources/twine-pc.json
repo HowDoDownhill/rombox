@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "CipherNovaa/twine-pc",
+  "name": "twine-pc",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A Fan Remake of the Original PlayStation Classic \"007: The World is Not Enough\"  ",
+    "license": "MPL-2.0",
+    "stars": 66,
+    "release": "v0.1.4",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "twine-pc-v0.1.4-windows-x86.zip",
+      "linux": "twine-pc-v0.1.4-linux-x86.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

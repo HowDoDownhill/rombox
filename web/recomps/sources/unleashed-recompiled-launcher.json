@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "devshi2x/unleashed_recompiled_launcher",
+  "name": "unleashed_recompiled_launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A Unleashed Recompiled Launcher that designed to change video and key settings of unleashed recompiled easily.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2025-03-14",
+    "files": {
+      "windows": "UnleashedLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

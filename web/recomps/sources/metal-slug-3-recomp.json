@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Metal-Slug-3-Recomp",
+  "name": "Metal-Slug-3-Recomp",
+  "game": "Metal Slug 3",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of Metal Slug 3 for Windows x64 and Steam Deck/Linux—not an emulator frontend. Runs the real MVS BIOS with user-supplied ROMs; no ROMs or BIOS bundled. 99.8% native 68000 code, Z80/YM2610 audio, SDL2 gamepads, 4:3 fullscreen, and PolyForm Noncommercial licensing. Download Windows/AppImage builds from Releases.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.2.1",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "Metal_Slug_3-Windows-x64-AudioFixed.zip",
+      "linux": "Metal_Slug_3-AudioFixed-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

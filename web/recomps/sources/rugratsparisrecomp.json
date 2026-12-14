@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "goblinbutler-was-taken/RugratsParisRecomp",
+  "name": "RugratsParisRecomp",
+  "game": "Rugrats in Paris: The Movie",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Rugrats in Paris: The Movie (Game Boy Color) to native C, built from your own ROM. SameBoy-accurate hardware, frame-exact vs the interpreter.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.8",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "RugratsParis-v0.1.8-windows-x64-interpreter.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

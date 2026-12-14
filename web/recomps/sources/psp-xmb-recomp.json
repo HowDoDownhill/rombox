@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mstan/psp-xmb-recomp",
+  "name": "psp-xmb-recomp",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "The PSP system menu (XMB) as a native desktop application, built on PSPLLR",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.0.1",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "PSPXMB-0.0.1-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

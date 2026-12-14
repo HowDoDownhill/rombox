@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "m-x-d/Heretic2R",
+  "name": "Heretic2R",
+  "game": "Heretic II",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Heretic II (1998, Raven Software) reverse-engineered source port.",
+    "license": "GPL-3.0",
+    "stars": 287,
+    "release": "R6",
+    "released": "2026-08-03",
+    "files": {
+      "windows": "Heretic2R_R6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

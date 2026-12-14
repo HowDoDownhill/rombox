@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "TimBuckrue/RETUBED",
+  "name": "RETUBED",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation"
+    ],
+    "description": "Play Hot Dogs, Horseshoes & Hand Grenades 2 (Quest) natively in PC VR, built on your PC from your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.2.10",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "RETUBED-v0.2.10-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

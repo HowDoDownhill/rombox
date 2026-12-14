@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "celsowm/vf3-decomp",
+  "name": "vf3-decomp",
+  "game": "Virtua Fighter 3tb",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A clean-room, readable C source port of Virtua Fighter 3tb (Sega Dreamcast, MK-51001 V1.002). Byte-matching is not the goal; a readable C mirror of the game's behavior is. Every port is checked against captured hardware-form state (strict register/RAM replay), not just compiled.",
+    "license": null,
+    "stars": 9,
+    "release": "oracle-recovery-v1",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "flycast_capsule_extended_v3.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

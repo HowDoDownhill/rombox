@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "HydraDragonAntivirus/ExelaV2StealerDecompiler",
+  "name": "ExelaV2StealerDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A tool to autmoatically decompile Exela Stealer Malware to get his discord webhook",
+    "license": "GPL-2.0",
+    "stars": 8,
+    "release": "v0.1",
+    "released": "2024-11-21",
+    "files": {
+      "windows": "build.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

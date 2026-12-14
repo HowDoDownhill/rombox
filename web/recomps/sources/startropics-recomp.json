@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "jsp244/startropics-recomp",
+  "name": "startropics-recomp",
+  "game": "StarTropics",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "▶ Video: https://youtu.be/DCeECN3S5bE · Native port of StarTropics (NES) by static recompilation; runs only with your own cartridge dump",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v1.3.4",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "startropics-win64.zip",
+      "linux": "startropics-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

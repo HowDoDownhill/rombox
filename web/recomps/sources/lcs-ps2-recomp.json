@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "NicoWayne95/lcs-ps2-recomp",
+  "name": "lcs-ps2-recomp",
+  "game": "Grand Theft Auto: Liberty City Stories",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Experimental PS2-to-Windows recompilation project focused on compatibility, graphics rendering and performance.",
+    "license": null,
+    "stars": 177,
+    "release": "v0.3.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "LCS-Recomp-Beta-0.3.0-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

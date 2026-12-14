@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "bromurok/TheKingofFightersNeowaveRecomp",
+  "name": "TheKingofFightersNeowaveRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 11,
+    "release": "v1.0.0",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "KOF.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

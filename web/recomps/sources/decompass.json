@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "akso7077/decompass",
+  "name": "decompass",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "The fast, read-only MongoDB GUI that doesn't get stuck. Many clusters, zero freezes, no accidental writes. A Compass alternative; writes go through mongosh.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "Decompass.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

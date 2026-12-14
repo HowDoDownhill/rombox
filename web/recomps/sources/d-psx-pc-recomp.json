@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Bitsandbreakpoints/d-psx-pc-recomp",
+  "name": "d-psx-pc-recomp",
+  "game": "D",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of the PlayStation game D (1995) with save states and pause anywhere - bring your own discs. No game files included.",
+    "license": null,
+    "stars": 8,
+    "release": "v1.0.2",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "d-pc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

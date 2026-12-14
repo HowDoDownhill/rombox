@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "jeffzxc992/Super-Bandicoot-Racer-Remake",
+  "name": "Super-Bandicoot-Racer-Remake",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Semi Native Port (Apple Silicon) launcher for CTR Nitro-Fueled. for M1 Base. Bring your own game dump.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.7",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Super-Bandicoot-Racer-Remake.app.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

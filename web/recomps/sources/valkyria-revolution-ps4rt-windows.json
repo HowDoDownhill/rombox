@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "DiamondDogz/Valkyria-Revolution-PS4RT-Windows",
+  "name": "Valkyria-Revolution-PS4RT-Windows",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 32,
+    "release": "windows-1.2.2",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Ravn-windows-1.2.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of HekamiAeon/valkyria-revolution-ps4rt"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

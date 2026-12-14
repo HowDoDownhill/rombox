@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/FBSNESRecomp",
+  "name": "Flashback: The Quest for Identity Recomp",
+  "game": "Flashback: The Quest for Identity",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Flashback - The Quest for Identity Recomp",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.7",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "flashback-0.1.7-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

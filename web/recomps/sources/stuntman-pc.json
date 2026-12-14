@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "LAB0ULANGE/stuntman-pc",
+  "name": "stuntman-pc",
+  "game": "Stuntman",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Stuntman (PS2, 2002) - bring your own disc",
+    "license": "NOASSERTION",
+    "stars": 36,
+    "release": "v0.2.0-alpha",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "Stuntman-PC-0.2.0-alpha-windows-x64.zip",
+      "linux": "Stuntman-PC-0.2.0-alpha-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

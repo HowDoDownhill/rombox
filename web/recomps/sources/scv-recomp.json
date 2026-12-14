@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Jstackzz/scv-recomp",
+  "name": "scv-recomp",
+  "game": "Soulcalibur V",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "release": "v0.1.8",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "SC5-Online-0.1.8-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

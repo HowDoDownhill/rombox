@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Jacxpearce/Rock-Band-Blitz-Recompilation",
+  "name": "Rock-Band-Blitz-Recompilation",
+  "game": "Rock Band Blitz",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of an XBLA Rock Band game",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.1.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "RBBRecomp-1.1.0.zip",
+      "linux": "RBBRecomp-1.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

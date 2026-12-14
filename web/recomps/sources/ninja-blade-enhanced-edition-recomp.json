@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OriginalSwayze/ninja-blade-enhanced-edition-recomp",
+  "name": "ninja-blade-enhanced-edition-recomp",
+  "game": "Ninja Blade",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Ninja Blade (Xbox 360) running natively on Windows: modern graphics, high frame rates, keyboard and mouse. Work in progress, testers welcome. Needs your own disc image.",
+    "license": null,
+    "stars": 33,
+    "release": "v1.0.6",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Ninja-Blade-Enhanced-Edition-1.0.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

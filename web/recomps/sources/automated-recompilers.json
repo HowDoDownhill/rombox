@@ -1,0 +1,30 @@
+{
+  "status": "rejected",
+  "repo": "yefan911/automated-recompilers",
+  "name": "automated-recompilers",
+  "game": "Experimental ROM-to-C",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Experimental ROM-to-C static recompilation for GBA, N64, PS1 and SNES. Includes a homebrew demo, native execution tests and an interactive CFG explorer.",
+    "license": "MIT",
+    "stars": 19,
+    "release": "v0.1.0-beta",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "recompiler-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "reason": "It's a recompiler toolkit, not a recomp of a game."
+}

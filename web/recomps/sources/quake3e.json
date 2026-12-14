@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ec-/Quake3e",
+  "name": "Quake3e",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Improved Quake III Arena engine",
+    "license": "GPL-2.0",
+    "stars": 1588,
+    "release": "latest",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "quake3e-windows-mingw-x86_64.zip",
+      "linux": "quake3e-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "plinkr/Wild9Recomp",
   "name": "Wild9Recomp",
-  "game": null,
+  "game": "Wild 9",
   "origin": "ps1",
   "igdb": null,
   "found": {

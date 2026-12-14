@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "MrWifi1143/PLA-Recomp",
+  "name": "PLA-Recomp",
+  "game": "Pokémon Legends: Arceus",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "PL:A Recomp releases (Pokémon Legends: Arceus for PC) - source: MrWifi1143/LZA-Recomp",
+    "license": null,
+    "stars": 14,
+    "release": "v1.4.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "LZA-Recomp-PLA-windows-x64-v1.4.0.zip",
+      "linux": "LZA-Recomp-PLA-linux-x86_64-v1.4.0.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

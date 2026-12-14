@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "in4ri/SegaRally4KTexturePack",
+  "name": "SegaRally4KTexturePack",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "HD 3D textures and HUD for Sega Rally Championship (Model 2) - for Wanszai's native PC port, Model 2 Emulator and Port0r",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.9.9",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SegaRally4KTexturePack-0.9.9-Model2Emulator-Port0r.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

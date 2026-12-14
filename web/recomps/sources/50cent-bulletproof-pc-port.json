@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Atecep/50Cent-Bulletproof-PC-Port",
+  "name": "50Cent-Bulletproof-PC-Port",
+  "game": "50 Cent: Bulletproof",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native PC port of 50 Cent: Bulletproof for Windows and Linux, powered by Vulkan, featuring high-resolution rendering, enhanced controls and automatic game recompilation.",
+    "license": "MIT",
+    "stars": 20,
+    "release": "v0.8.5",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Bulletproof-v0.8.5-windows-x86_64.zip",
+      "linux": "Bulletproof-v0.8.5-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

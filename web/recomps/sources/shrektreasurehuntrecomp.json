@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Blake20039/ShrekTreasureHuntRecomp",
+  "name": "ShrekTreasureHuntRecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native PC build of Shrek Treasure Hunt (PlayStation, USA, 2002, SLUS-01463; The Code Monkeys / TDK Mediactive). The game's MIPS executables are statically recompiled to C by psxrecomp and linked against a runtime that stands in for the console hardware. It is an ordinary Windows program, not an emulator.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ShrekTreasureHunt-0.1.0-Windows-x64-kit.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

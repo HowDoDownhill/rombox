@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "SilvioDiaz/mua3-pc-recomp",
+  "name": "mua3-pc-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name"
+    ],
+    "description": "Recompilação estática de Marvel Ultimate Alliance 3 para PC (feito por IA, baseado no totk-pc-recomp, em desenvolvimento)",
+    "license": "MIT",
+    "stars": 5,
+    "release": "mua3-v0.2.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "MUA3-Setup-0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

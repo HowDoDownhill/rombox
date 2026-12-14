@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/tribes2-recomp",
+  "name": "tribes2-recomp",
+  "game": "Tribes 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Tribes 2 (2001, Torque engine) to native C on pcrecomp",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Tribes2-Recomp-Installer-windows-x64.exe",
+      "linux": "Tribes2-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "fabiangonzadev/recomplauncher-rom-auto-extract",
+  "name": "recomplauncher-rom-auto-extract",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental ROM archive extraction plugin and compatible RecompLauncher build (ZIP/RAR/7z). GPL-3.0-or-later.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "ROM-Auto-Extract-1.0.0-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

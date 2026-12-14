@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "United-Team-Dev/Reorder-PTU-Decompilation",
+  "name": "Reorder-PTU-Decompilation",
+  "game": "Reorders",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "Reorders Decomp IDs",
+    "license": "MIT",
+    "stars": 0,
+    "release": "Windows",
+    "released": "2023-09-15",
+    "files": {
+      "windows": "RorderPtuDecomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

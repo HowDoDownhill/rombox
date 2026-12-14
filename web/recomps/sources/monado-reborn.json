@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Ivanprestef2/Monado-Reborn",
+  "name": "Monado-Reborn",
+  "game": "Xenoblade Chronicles: Definitive Edition",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Xenoblade Chronicles Definitive Edition Recompilacion Estatica con Mejoras. / Xenoblade Chronicles Definitive Edition Static Compilation with Enhancements",
+    "license": "NOASSERTION",
+    "stars": 282,
+    "release": "v21.0.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Monado-Windows-x64-21.0.0.zip",
+      "linux": "Monado-21.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of vinitaison/Monado"
+    ]
+  }
+}

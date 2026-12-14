@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "pkgforge-dev/MarioKart64Recomp-AppImage",
+  "name": "MarioKart64Recomp-AppImage",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial AppImage of MarioKart 64 Recompiled [Maintainer=@Link4Electronics]",
+    "license": "MIT",
+    "stars": 3,
+    "release": "0.9.2@2026-12-02_1796184259",
+    "released": "2026-12-02",
+    "files": {
+      "linux": "MarioKart64Recompiled-0.9.2-anylinux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

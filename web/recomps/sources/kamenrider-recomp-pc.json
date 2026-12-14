@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "indrasundanese/KamenRider-Recomp-PC",
+  "name": "KamenRider-Recomp-PC",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Recompile Kamen Rider Launcher (PS4) untuk PC — masih dalam tahap development (test).",
+    "license": "GPL-2.0",
+    "stars": 11,
+    "release": "v1.3test",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "KamenRider_PC_Vulkan_v1.3.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

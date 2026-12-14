@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "griches/PS5_EternalDarkness",
   "name": "PS5_EternalDarkness",
   "game": null,
@@ -23,5 +23,7 @@
     "flags": [
       "console still on sale"
     ]
-  }
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
 }

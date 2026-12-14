@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "switchmaxfx/DetanaTwinBeeRecomp",
+  "name": "psxrecomp.ico",
+  "game": "Detana TwinBee Yahho! Deluxe Pack",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Detana TwinBee Yahho! Deluxe Pack (PS1, Japan, SLPS-00100) to native PC, built on PSXRecomp. Bring your own disc.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "dtb-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

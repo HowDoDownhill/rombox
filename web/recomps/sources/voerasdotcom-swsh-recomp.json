@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "voerasdotcom/swsh-recomp",
+  "name": "swsh-recomp",
+  "game": "Pokémon Sword and Pokémon Shield",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of Pokemon Sword/Shield - Forked from Pokemon Let's Go Eevee Recomp",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "1.0.1",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "SwShRecomp-0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

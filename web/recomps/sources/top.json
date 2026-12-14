@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "thibautbus/top",
+  "name": "top",
+  "game": "The Legend of Zelda: Oracle of Seasons / Oracle of Ages",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "The Oracles Project - A faithful, moddable port of Oracle of Ages and Oracle of Seasons for Windows, macOS, Linux and Android: your own ROM runs unmodified in SameBoy or mGBA, with a widescreen Enhanced mode, European languages, item hotkeys, Lua mods and fan games.",
+    "license": "MIT",
+    "stars": 181,
+    "release": "v1.5.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "the-oracles-project-1.5.0-windows.zip",
+      "linux": "the-oracles-project-1.5.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

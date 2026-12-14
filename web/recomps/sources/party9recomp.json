@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Hottuck71/Party9Recomp",
+  "name": "Party9Recomp",
+  "game": "Mario Party 9",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Builds your own copy of Mario Party 9 into a native Windows program. Contains no game code or assets.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.3.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Party9Recomp-0.3.0-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "LegendaryXP/Mechassault2-recomp",
   "name": "Mechassault2-recomp",
-  "game": null,
+  "game": "MechAssault 2: Lone Wolf",
   "origin": "xbox",
   "igdb": null,
   "found": {

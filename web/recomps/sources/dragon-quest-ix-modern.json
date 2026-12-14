@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "recompsmith/Dragon-Quest-IX-Modern",
+  "name": "Dragon-Quest-IX-Modern",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 58,
+    "release": "v4.9",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Dragon-Quest-IX-Modern-v4.9-Windows-x64.zip",
+      "linux": "Dragon-Quest-IX-Modern-v4.9-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

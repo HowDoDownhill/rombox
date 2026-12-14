@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "luisxl15/Midnight-Club-L.A-RECOMP",
+  "name": "Midnight-Club-L.A-RECOMP",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 18,
+    "release": "v1.0",
+    "released": "2026-08-30",
+    "files": {
+      "windows": "Midnight-Club-LA-RECOMP-v1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

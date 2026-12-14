@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Decomp-And-Recomp/iSniper-Arctic-Warfare",
+  "name": "iSniper-Arctic-Warfare",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "decomp in:name"
+    ],
+    "description": "Sniper mobile game created by Triniti Interactive",
+    "license": null,
+    "stars": 0,
+    "release": "T-0.1",
+    "released": "2026-05-30",
+    "files": {
+      "windows": "Test.0.1.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

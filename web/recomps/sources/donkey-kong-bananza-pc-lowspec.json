@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "evolis-game/donkey-kong-bananza-pc-lowspec",
   "name": "donkey-kong-bananza-pc-lowspec",
-  "game": null,
-  "origin": null,
+  "game": "Donkey Kong Bananza",
+  "origin": "switch2",
   "igdb": null,
   "found": {
     "where": [

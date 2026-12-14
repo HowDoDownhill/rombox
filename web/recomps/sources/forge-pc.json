@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "GURecomp/forge-pc",
+  "name": "forge-pc",
+  "game": "MHGU Forge)",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Drag-and-drop mod loader for the recompiled PC build of Monster Hunter Generations Ultimate (port of MHGU Forge), with the UI Fix mod",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.7.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "ForgePC-0.7.0-with-UIFix.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

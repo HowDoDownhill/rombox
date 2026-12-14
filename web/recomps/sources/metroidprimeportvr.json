@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "iChris4/MetroidPrimePortVR",
+  "name": "MetroidPrimePortVR",
+  "game": "Metroid Prime",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native VR port of Metroid Prime (GameCube) for Windows and Meta Quest, built from the PrimeDecomp decompilation. No emulator, no game assets included: bring your own disc image.",
+    "license": "CC0-1.0",
+    "stars": 44,
+    "release": "v2.0.0-beta.11",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "PrimedGun-v2.0.0-beta.11-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

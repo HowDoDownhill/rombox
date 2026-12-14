@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "meathax/inthehunt",
+  "name": "inthehunt",
+  "game": "In the Hunt",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows decompilation of In the Hunt, work in progress",
+    "license": null,
+    "stars": 32,
+    "release": "v0.9.23",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "InTheHunt-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

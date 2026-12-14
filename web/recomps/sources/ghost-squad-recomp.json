@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "darkuni/ghost-squad-recomp",
+  "name": "ghost-squad-recomp",
+  "game": "Ghost Squad",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.2",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "GhostSquad-v0.2-win64.zip",
+      "linux": "GhostSquad-v0.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

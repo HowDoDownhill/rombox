@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "geno55/deja-vu",
+  "name": "Deja Vu for PC",
+  "game": "Deja Vu",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of Deja Vu (NES): matching disassembly, C port, frame-by-frame comparison",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.0",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "dejavu_v0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

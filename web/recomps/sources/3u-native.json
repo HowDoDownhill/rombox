@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "khorne-hub/3u-native",
+  "name": "3u-native",
+  "game": "Monster Hunter 3 Ultimate",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Monster Hunter 3 Ultimate recompiled to native code for Android and PC. Bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 54,
+    "release": "v1.2.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MH3U-PC-1.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

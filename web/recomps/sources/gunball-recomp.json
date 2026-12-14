@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexgbor/GunBall-Recomp",
+  "name": "GunBall-Recomp",
+  "game": "original Gun Ball",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recomp of the original Gun Ball (also known as Nitro Ball in the US)",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "GunBall-0.2.0-win64.zip",
+      "linux": "GunBall-0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kshmirko/aerosol-decomposition",
+  "name": "aerosol-decomposition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Программа для восстановления функции распределения числа частиц по размерам. Использует подход разложения по основным компонентам, описанным в статье Hess & Keopke.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.3.2",
+    "released": "2024-05-24",
+    "files": {
+      "windows": "aerosol-decomposition-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

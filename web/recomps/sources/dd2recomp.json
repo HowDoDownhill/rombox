@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/DD2Recomp",
+  "name": "DD2Recomp",
+  "game": "Double Dragon II: The Revenge",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Double Dragon II (NES) recompiled for PC: smooth scrolling, character glide, 180/240 Hz, no flicker",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v1.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "DD2Recomp-Windows-x64.zip",
+      "linux": "DD2Recomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

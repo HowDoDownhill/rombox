@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "YuutaTsubasa/Chaotix-Recompiled-Traditional-Chinese-Mod",
+  "name": "Chaotix-Recompiled-Traditional-Chinese-Mod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "ChaotixRecompiled-zhTW-1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "CalenCyr/superbowling64-decomp",
+  "name": "Super Bowling 64 decompilation",
+  "game": "Super Bowling",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "decomp in:name"
+    ],
+    "description": "Matching decompilation of Super Bowling 64 (N64)",
+    "license": "CC0-1.0",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "sb64-windows-x64.zip",
+      "linux": "sb64-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

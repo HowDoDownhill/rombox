@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/swgb-recomp",
+  "name": "swgb-recomp",
+  "game": "Star Wars: Galactic Battlegrounds",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Star Wars: Galactic Battlegrounds (2001, Genie engine) to native C on pcrecomp native32. Bring your own copy.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "SWGB-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

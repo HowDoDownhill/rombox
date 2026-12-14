@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Jerahya/RedAce-port",
+  "name": "RedAce-port",
+  "game": "Master of the Skies: The Red Ace",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of Master of the Skies: The Red Ace, the World War I dogfighting game from 2000, with the game code reconstructed in C++. ",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.0.2",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "RedAce-port-0.0.2-windows-x64.zip",
+      "linux": "RedAce-port-0.0.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

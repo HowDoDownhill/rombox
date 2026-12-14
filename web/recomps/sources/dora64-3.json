@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "citrongames/Dora64-3",
+  "name": "Dora64-3",
+  "game": "Doraemon 3: Nobita no Machi SOS!",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation of Doraemon 3: Nobita no Machi SOS! for Windows, Linux and Android.",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v1.0.0",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "Dora64-3-1.0.0-Windows-x64.zip",
+      "linux": "Dora64-3-1.0.0-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

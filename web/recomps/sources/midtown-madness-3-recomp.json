@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MattSG/midtown-madness-3-recomp",
   "name": "midtown-madness-3-recomp",
-  "game": null,
+  "game": "Midtown Madness 3",
   "origin": "xbox",
   "igdb": null,
   "found": {

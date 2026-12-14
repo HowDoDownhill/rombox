@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "Alejandro-Estrada-1/crash2-native",
+  "name": "crash2-native",
+  "game": "Crash Bandicoot 2: Cortex Strikes Back",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Native Linux port of Crash Bandicoot 2: Cortex Strikes Back (PS1, SCUS-94154) built on psxrecomp, with independent clean-room reverse engineering and an AI-assisted, human-verified workflow.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-17",
+    "files": {
+      "linux": "crash2-native-0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

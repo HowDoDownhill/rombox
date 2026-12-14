@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MrStPL-codes/Arthur-KPP-KWN-extractor",
+  "name": "Arthur-KPP-KWN-extractor",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "This tool is from my archive !! I programmed it while I was still learning to program.  It's horribly programmed and only works with the Polish and English versions, but it works.  I wrote the program a long time ago in order to transfer the Polish translation from PC to PSP.  If someone wants to change the character set, they have to manually add them to the code and recompile them.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "1.0",
+    "released": "2021-05-01",
+    "files": {
+      "windows": "Arthur_Dumper.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

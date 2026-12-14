@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "louisvarley/ffers",
+  "name": "ffers",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A rust implemention of Frontier First Encounters : Elite 3",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.9.30",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "ffers-v0.9.30-Windows-x64.zip",
+      "linux": "ffers-v0.9.30-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

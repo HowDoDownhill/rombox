@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "iCosiSenpai/Deluxe8",
+  "name": "Deluxe8",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Tailored PC runtime for your own copy of Mario Kart 8 Deluxe: a tuned emulator, the game recompiled for your CPU (DLSS, FSR 3.1, frame generation, HDR10) and online races on the Nextendo Network. No Nintendo files included.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Deluxe8_0.1.0_x64-setup.exe",
+      "linux": "Deluxe8_0.1.0_amd64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "micha1l-31337/FlashForge-AD5M-GCode-Converter-Decompiler",
+  "name": "FlashForge-AD5M-GCode-Converter-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A simple Windows converter that translates modern .gcode files from Flash Studio Desktop, OrcaSlicer, and other new slicers into a format that the older FlashPrint 5 software can properly preview and print.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "1.5",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "FlashDecompiler.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

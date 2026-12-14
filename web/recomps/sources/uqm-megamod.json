@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "JHGuitarFreak/UQM-MegaMod",
+  "name": "UQM-MegaMod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A fork of The Ur-Quan Masters + HD-mod that remasters the HD graphics with a veritable smorgasbord of extra features, options, QoL improvements, and much more...",
+    "license": "GPL-2.0",
+    "stars": 114,
+    "release": "0.8.5",
+    "released": "2026-06-06",
+    "files": {
+      "windows": "mm-0.8.5-installer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

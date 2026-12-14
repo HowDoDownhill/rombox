@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "jmars125/xcx-recomp",
+  "name": "xcx-recomp",
+  "game": "Xenoblade Chronicles X: Definitive Edition",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Xenoblade Chronicles X : Definitive Edition to native Windows x86-64, with a Vulkan renderer. Game files not included.",
+    "license": "MIT",
+    "stars": 454,
+    "release": "test-0.2.0-rc1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "XCX-Setup-test-0.2.0-rc1-windows.zip",
+      "linux": "XCX-Setup-test-0.2.0-rc1-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

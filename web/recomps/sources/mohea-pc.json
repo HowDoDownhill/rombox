@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "marmitoTH/mohea-pc",
+  "name": "mohea-pc",
+  "game": "Medal of Honor: European Assault",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "An unofficial PC port of Medal of Honor: European Assault (original Xbox)",
+    "license": null,
+    "stars": 3,
+    "release": "v1.1.1",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "MOHEA.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

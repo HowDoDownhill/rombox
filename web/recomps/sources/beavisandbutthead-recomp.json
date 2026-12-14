@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "rac08241988/BeavisAndButtHead-Recomp",
+  "name": "BeavisAndButtHead-Recomp",
+  "game": "Beavis and Butt-head",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows PC port of Beavis and Butt-Head (SNES) via snesrecomp. Bring your own ROM; no game code included.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.0.3",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "BeavisAndButtHead-SNESRecomp-windows-x64-v1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

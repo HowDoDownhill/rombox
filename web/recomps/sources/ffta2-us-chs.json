@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ffta-decomp/FFTA2-US-CHS",
+  "name": "FFTA2-US-CHS",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "FFTA2 USA Chinese localization: user changelog and binary patch releases. No ROMs, saves, source scripts or raw assets.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.8-fix4",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "ffta2-us-cn-1.0.8-fix4-offline-upgrader.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

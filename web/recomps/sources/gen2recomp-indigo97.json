@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "n47h4ni3l/gen2recomp-indigo97",
+  "name": "gen2recomp-indigo97",
+  "game": null,
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "ROM-safe late-1990s anime-inspired true-colour player mod for Gen2Recomped",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.5.0",
+    "released": "2026-08-22",
+    "files": {
+      "windows": "indigo_97-1.5.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

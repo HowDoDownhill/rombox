@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mrgr8/Tactical-Combat-Overhaul-Gen1Recomp-",
+  "name": "Tactical-Combat-Overhaul-Gen1Recomp-",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Tactical Combat Overhaul transforms the classic Gen 1 battle system into a deep, RPG-inspired tactical combat engine for Gen1Recomp.  By nerfing raw super-effective damage and introducing an 18-Type Status Detonation System, this mod rewards setup play, status manipulation, and team synergy over raw attack spam.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-09-20",
+    "files": {
+      "windows": "Tactical.Combat.Overhaul.1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

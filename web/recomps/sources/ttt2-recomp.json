@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "760hdz-creator/TTT2-Recomp",
+  "name": "TTT2-Recomp",
+  "game": "Tekken Tag Tournament 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Tekken Tag Tournament 2 (Xbox 360) static recompilation: a native Windows x64 port with online play fixes. No game files included.",
+    "license": null,
+    "stars": 8,
+    "release": "v0.2.19",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "TTT2-Recomp-0.2.19-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Ibnuard/pes13_nx",
+  "name": "pes13_nx",
+  "game": "PES13",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "PES13 PC port for Nintendo Switch",
+    "license": "LGPL-2.1",
+    "stars": 15,
+    "release": "v0.4.2",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "FEXTendo-v0.4.2-sd.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

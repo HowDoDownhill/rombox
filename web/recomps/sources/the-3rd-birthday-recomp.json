@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "BasedYuki/the-3rd-birthday-recomp",
+  "name": "the-3rd-birthday-recomp",
+  "game": "The 3rd Birthday",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of The 3rd Birthday (PSP) via static recompilation. Bring your own ISO; no game data included.",
+    "license": null,
+    "stars": 65,
+    "release": "v0.9.26",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "The3rdBirthday-0.9.26.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

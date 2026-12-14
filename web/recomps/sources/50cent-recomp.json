@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "hk21x/50cent-recomp",
+  "name": "50cent-recomp",
+  "game": "50 Cent: Bulletproof",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of 50 Cent Bulletproof from an Xbox/PS2 original to Native PC Port.",
+    "license": null,
+    "stars": 41,
+    "release": "v1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "BulletproofLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

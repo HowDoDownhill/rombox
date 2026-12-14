@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "bwasilewski/superb-hunch-out",
+  "name": "superb-hunch-out",
+  "game": "SNES boxing game Super Punch-Out!!",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial native Linux port of the SNES boxing game Super Punch-Out!!, statically recompiled to C. Bring your own ROM. Educational use only.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.4.1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "superb-hunch-out-0.4.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

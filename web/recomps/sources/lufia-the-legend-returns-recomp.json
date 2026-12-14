@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Lufia-The-Legend-Returns-Recomp",
+  "name": "Lufia-The-Legend-Returns-Recomp",
+  "game": "Lufia: The Legend Returns for Game Boy Color",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made recompilation of Lufia: The Legend Returns for Game Boy Color. Requires the user's own legally obtained ROM. No copyrighted ROM or game assets are included. Supports fullscreen with Alt+Enter, keyboard controls, and community contributions. Switch 2 support may be considered.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "recomp",
+    "released": "2026-08-26",
+    "files": {
+      "windows": "Lufia.the.legend.returns.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

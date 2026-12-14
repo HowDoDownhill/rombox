@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "The-OPERATIONS-Team/Ace-combat-infinity-recomp",
+  "name": "Ace-combat-infinity-recomp",
+  "game": "ace combat infinity",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of ace combat infinity",
+    "license": "Apache-2.0",
+    "stars": 33,
+    "release": "v0.1.1",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "ACI-Recomp-v0.1.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

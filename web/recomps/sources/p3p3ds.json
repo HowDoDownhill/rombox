@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "endercodezz/P3P3DS",
+  "name": "P3P3DS",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Persona 3 Portable port for New Nintendo 3DS",
+    "license": "GPL-3.0",
+    "stars": 75,
+    "release": "v0.4.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "P3P3DS-Builder-0.4.1.zip",
+      "linux": "P3P3DS-Builder-0.4.1-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Epikou/gta-vi-recomp-watch",
+  "name": "gta-vi-recomp-watch",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Follow the race to run GTA VI on PC: an eye-shaped Windows widget. Milestones and scores by PortWatch VI.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.2.1",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "GtaPcWatch.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

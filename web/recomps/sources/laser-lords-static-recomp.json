@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "tools81/laser-lords-static-recomp",
+  "name": "laser-lords-static-recomp",
+  "game": "Laser Lords",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Laser Lords (Philips CD-i) statically recompiled to a native Windows program, with an HD edition. Bring your own disc image.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "LaserLords-1.0.0-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

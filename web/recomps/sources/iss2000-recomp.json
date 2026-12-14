@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Mabec-games/ISS2000-RECOMP",
   "name": "ISS2000-RECOMP",
-  "game": null,
+  "game": "International Superstar Soccer 2000",
   "origin": "n64",
   "igdb": null,
   "found": {

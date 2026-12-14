@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/battletech-recomp",
+  "name": "battletech-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "BATTLETECH (Unity 2018, x64) with its managed code statically recompiled to C by netrecomp; plays skirmish combat.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "BattleTech-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

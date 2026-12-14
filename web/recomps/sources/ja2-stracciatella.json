@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ja2-stracciatella/ja2-stracciatella",
+  "name": "ja2-stracciatella",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The continuation of the venerable JA2-Stracciatella project.",
+    "license": null,
+    "stars": 555,
+    "release": "v0.22.1",
+    "released": "2025-10-05",
+    "files": {
+      "windows": "ja2-stracciatella_0.22.1-git+11e9430_win-mingw64-cross.zip",
+      "linux": "ja2-stracciatella_0.22.1-git+11e9430_x86-64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

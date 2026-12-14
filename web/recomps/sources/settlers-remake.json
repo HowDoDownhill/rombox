@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "dos-ise/settlers-remake",
+  "name": "settlers-remake",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A Remake of \"The Settlers III\" for Windows, Linux and Android",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.7.0.3",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "JSettlers-0.7.0.3-windows.zip",
+      "linux": "JSettlers-0.7.0.3-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of TheRealDrNick/settlers-remake"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

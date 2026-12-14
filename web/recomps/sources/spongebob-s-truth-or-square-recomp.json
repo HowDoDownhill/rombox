@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "TheREALChosen8ball/Spongebob-s-Truth-or-Square-Recomp",
+  "name": "Spongebob-s-Truth-or-Square-Recomp",
+  "game": "Nickelodeon SpongeBob's Truth or Square",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation of Nickelodeon SpongeBob's Truth or Square (USA) for the Xbox 360 on PC. Please let me know of any issues you may run into.",
+    "license": null,
+    "stars": 1,
+    "release": "BETA-2",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "Spongebob.s-Truth-or-Square-RECOMPILED-BETA-0.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

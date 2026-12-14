@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "tools81/link-faces-of-evil-static-recomp",
+  "name": "link-faces-of-evil-static-recomp",
+  "game": "Link: The Faces of Evil",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of the Philips CD-i game Link: The Faces of Evil for Windows (bring your own disc image)",
+    "license": null,
+    "stars": 8,
+    "release": "v1.0.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "LinkFacesOfEvil-v1.0.0-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

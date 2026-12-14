@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LaLemniscata/ben10-nx",
+  "name": "ben10-nx",
+  "game": "Ben 10: Protector of Earth",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Native Nintendo Switch port of Ben 10: Protector of Earth (PSP). Build it from your own copy with a one-click Windows installer. No game files.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v1.1.4",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "Ben10-NX-Installer.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

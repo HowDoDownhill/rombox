@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "maxdantas/recompdragon",
+  "name": "recompdragon",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Open-source Linux & Windows configurator (GUI + CLI) for Redragon Cobra M711 v3 (PAW3327 / 2710-H) gaming mouse",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "recompdragon-cli-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

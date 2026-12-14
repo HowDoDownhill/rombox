@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "carnevil-recomp/carnevil-recomp",
+  "name": "carnevil-recomp",
+  "game": "Midway's CarnEvil",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Decompilation and port of Midway's CarnEvil",
+    "license": null,
+    "stars": 8,
+    "release": "v0.2.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "carnevil-v0.2.2-windows.zip",
+      "linux": "carnevil-v0.2.2-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "AlmazProud/metal-slug-5-recomp",
+  "name": "metal-slug-5-recomp",
+  "game": "Metal Slug 5",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows port of Metal Slug 5 (Neo Geo) by static recompilation. Bring your own copy (MAME set).",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v1.0.2",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "metal-slug-5-recomp-v1.0.2-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

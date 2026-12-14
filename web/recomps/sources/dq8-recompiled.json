@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Sinan-Karakaya/DQ8-Recompiled",
+  "name": "DQ8-Recompiled",
+  "game": "Dragon Quest VIII: Journey of the Cursed King",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of Dragon Quest VIII (PS2) to run natively on PC and Mac.",
+    "license": "GPL-3.0",
+    "stars": 156,
+    "release": "9042b5c",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "DQ8Recomp-9042b5c-Windows-x86_64.zip",
+      "linux": "DQ8Recomp-9042b5c-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

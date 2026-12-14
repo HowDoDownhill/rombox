@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "bc160201983/GoW-Ascension-Recomp",
+  "name": "GoW-Ascension-Recomp",
+  "game": "God of War: Ascension",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of God of War: Ascension (PS3) to native Windows. Bring your own game. Single player and community online multiplayer.",
+    "license": "NOASSERTION",
+    "stars": 325,
+    "release": "v0.2.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "GodOfWarAscension-0.2.2-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "dimchang/TOTK_RECOMP_LAUCHER",
+  "name": "TOTK_RECOMP_LAUCHER",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.2.1",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "TotkProfileLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

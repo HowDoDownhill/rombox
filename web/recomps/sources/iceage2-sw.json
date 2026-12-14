@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Meluxz/iceage2-sw",
+  "name": "iceage2-sw",
+  "game": "Ice Age 2: The Meltdown",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Ice Age 2: The Meltdown (Xbox) - static recompilation for Nintendo Switch and Linux",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.3.2",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "iceage2-switch-v0.3.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

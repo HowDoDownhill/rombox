@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Khalid-Rafiq-01/Proper-Orthogonal-Decomposition",
+  "name": "Proper-Orthogonal-Decomposition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "POD for a simple 2D Limit cycle flow.",
+    "license": null,
+    "stars": 0,
+    "release": "Dataset_v0",
+    "released": "2025-01-11",
+    "files": {
+      "windows": "DATA.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

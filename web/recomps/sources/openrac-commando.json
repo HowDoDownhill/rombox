@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mikedesigns101-cell/OpenRAC-Commando",
+  "name": "OpenRAC-Commando",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "OpenRAC: Commando - a standalone test build of OpenRAC (Ratchet & Clank: Going Commando PC port) with the RAC 2: Commando Protocol mod. Bring your own disc.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.16",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "OpenRAC-Commando_0.2.16_x64-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "VuloB1/MegaManLegendsRecomp",
+  "name": "psxrecomp.ico",
+  "game": "MegaManLegends",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Mega Man Legends (SLUS-00603) static recompilation with widescreen, modern controls, high frame rate and PGXP, built on psxrecomp",
+    "license": null,
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "mml-0.1.0-windows-x64.zip",
+      "linux": "mml-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

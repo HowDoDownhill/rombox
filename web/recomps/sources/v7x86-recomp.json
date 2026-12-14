@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/v7x86-recomp",
+  "name": "v7x86-recomp",
+  "game": "Seventh Edition UNIX userland",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Seventh Edition UNIX (V7/x86) userland statically recompiled to C on a V7 syscall layer: sh, ed, cc rebuild 113/113 commands identical.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "linux": "V7x86-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "dalves408/RoboTechBC-Xbox",
+  "name": "RoboTechBC-Xbox",
+  "game": "Robotech: Battlecry",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Robotech: Battlecry (Xbox) by static recompilation: high frame rates, frame interpolation, widescreen and an optional hi-res texture pack. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v1.0.2",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "RobotechBC-Recomp-v1.0.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

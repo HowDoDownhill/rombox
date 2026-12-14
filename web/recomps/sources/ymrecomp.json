@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "hashil-3503/YMRecomp",
+  "name": "YMRecomp",
+  "game": "Yoshi and the Mysterious Book",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial static recompilation of Yoshi and the Mysterious Book (fork of Longshot)",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "YMRecomp-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

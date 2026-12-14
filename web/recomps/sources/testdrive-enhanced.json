@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kylofon/testdrive-enhanced",
+  "name": "testdrive-enhanced",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Test Drive (1987) on an SDL3 engine",
+    "license": "NOASSERTION",
+    "stars": 33,
+    "release": "v1.2.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "testdrive-enhanced-v1.2.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

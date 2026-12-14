@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "leitoga/the-aegis-oppai-xc2s2",
+  "name": "the-aegis-oppai-xc2s2",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Linux launcher (one AppImage) for the Xenoblade Chronicles 2 Switch 2 Edition static recompilation: builds from your own dump, plays through Wine/Proton with real DLSS",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.23",
+    "released": "2026-11-28",
+    "files": {
+      "linux": "The-Aegis-Oppai-XC2S2-0.1.23-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

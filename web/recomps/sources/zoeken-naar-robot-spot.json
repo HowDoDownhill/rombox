@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Nostalgia_Realm/Zoeken-naar-Robot-Spot",
+  "host": "gitlab.com",
+  "name": "Zoeken-naar-Robot-Spot",
+  "game": "Zoeken naar Robot Spot",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab search:recompiled"
+    ],
+    "description": "Browser port of Zoeken naar Robot Spot (1996), the Dutch Math Blaster Episode I: the original Windows 3.1 programs (game, Sommenmaker, Uitslagen) recompiled from 16-bit x86 to WebAssembly on a JavaScript Win16 host, running the original data. Includes the full decompile. Developed through AI-assisted reverse engineering with Claude.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.2.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Zoeken-naar-Robot-Spot-1.2.1-win-x64.exe",
+      "linux": "Zoeken-naar-Robot-Spot-1.2.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

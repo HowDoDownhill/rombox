@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "wellingtonraam/PicaPauRecomp",
+  "name": "PicaPauRecomp",
+  "game": "Férias frustradas do Pica-Pau",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v1.1.4",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "PicaPauRecomp-v1.1.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "gdegoulet/jpeg-recompress.go",
+  "name": "jpeg-recompress.go",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Portable tool to lossy recompress JPEGs",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.4.2",
+    "released": "2026-02-16",
+    "files": {
+      "linux": "jpeg-recompress.go-v1.4.2-linux-x86_64.tar.bz2"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

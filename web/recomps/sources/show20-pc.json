@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ChronoRixun/show20-pc",
+  "name": "show20-pc",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "MLB The Show 20 on PC, with a local stand-in for the online card mode. Bring your own game. ",
+    "license": "MIT",
+    "stars": 0,
+    "release": "set-v0.1.4",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "show20-emulator-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

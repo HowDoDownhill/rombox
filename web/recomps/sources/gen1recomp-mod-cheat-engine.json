@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "hdbreaker/gen1recomp-mod-cheat_engine",
+  "name": "gen1recomp-mod-cheat_engine",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gen1Recomp mod: cheat engine with battle, field and pokemon powers",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-08-09",
+    "files": {
+      "windows": "cheat_engine-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

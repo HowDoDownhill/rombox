@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "irnutsmurt/Cubic.Heroes",
+  "name": "Cubic.Heroes",
+  "game": "3D Dot Game Heroes",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port (Windows/Linux) of the US PS3 version of 3D Dot Game Heroes via static recompilation. Bring your own legally acquired disc; no game data included.",
+    "license": "GPL-3.0",
+    "stars": 120,
+    "release": "v0.2.0-beta.7",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Cubic.Heroes-0.2.0-beta.7-windows-x86_64.zip",
+      "linux": "Cubic.Heroes-0.2.0-beta.7-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

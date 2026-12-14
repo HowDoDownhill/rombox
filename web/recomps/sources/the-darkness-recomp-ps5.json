@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "KongaTime/The-Darkness-Recomp-PS5",
+  "name": "The Darkness Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental PS5 homebrew port of The Darkness Recomp",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "V1.1.0",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "The.Darkness.PS5.Port.V1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

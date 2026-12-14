@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "DayvuJoness/nfs-undercover-mac",
+  "name": "nfs-undercover-mac",
+  "game": "Need for Speed: Undercover",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Apple Silicon Mac version of Need for Speed: Undercover, built by a Setup app from your own Steam copy of the game (static recompilation, Metal). No game files included.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.2.3",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Need-for-Speed-Undercover-Setup-1.2.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "vini1264/Breakdown-XBERecomp",
+  "name": "Breakdown-XBERecomp",
+  "game": "Breakdown",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "xberecomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An unofficial original Xbox version PC port of Breakdown (2004) via static recompilation.",
+    "license": "MIT",
+    "stars": 10,
+    "release": "Breakdown-XBERecomp-V2",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Breakdown-XBERecomp.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

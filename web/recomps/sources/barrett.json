@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "lunarmeadow/barrett",
+  "name": "barrett",
+  "game": "Rise of the Triad: Dark War",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modern Rise of the Triad source port deep in features and enhancements.",
+    "license": "GPL-2.0",
+    "stars": 40,
+    "release": "v1.3.1-beta",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "barrett-win64.zip",
+      "linux": "barrett-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

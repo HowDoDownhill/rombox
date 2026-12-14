@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "DrummingBird1/PortHub",
+  "name": "PortHub",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Install, update and launch native PC ports of classic console games, safely. Bring your own ROM; no game files hosted.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.0.2",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "PortHub-windows-x64-setup.exe",
+      "linux": "PortHub-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

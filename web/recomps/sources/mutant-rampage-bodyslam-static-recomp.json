@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tools81/mutant-rampage-bodyslam-static-recomp",
+  "name": "mutant-rampage-bodyslam-static-recomp",
+  "game": "Mutant Rampage: Bodyslam",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of the Philips CD-i game Mutant Rampage: Bodyslam by static recompilation (68000 to C), with FMV cartridge emulation, run-ahead, quicksaves and an HD build",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "MutantRampageBodyslam-1.0.0-win64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

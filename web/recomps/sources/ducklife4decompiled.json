@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "acecrescendo/DuckLife4Decompiled",
+  "name": "DuckLife4Decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Duck Life 4 Decompiled Files",
+    "license": null,
+    "stars": 0,
+    "release": "decompile",
+    "released": "2023-10-21",
+    "files": {
+      "windows": "Duck.Life.4.Decompile.Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

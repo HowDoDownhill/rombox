@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "nopdan/rime-table-decompiler",
+  "name": "rime-table-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "反编译 rime *.table.bin 文件",
+    "license": "BSD-3-Clause",
+    "stars": 8,
+    "release": "v1.0",
+    "released": "2023-12-12",
+    "files": {
+      "windows": "windows.zip",
+      "linux": "linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

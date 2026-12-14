@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "kingzmanh/curse-of-enchantia-pc-native",
+  "name": "curse-of-enchantia-pc-native",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Curse of Enchantia (Core Design, 1992 DOS) as a native Windows program: recompiled game code, own AdLib/Sound Blaster, installer uses your own disks",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Curse-of-Enchantia-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

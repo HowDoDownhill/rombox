@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "kevinfoley/Herculan",
+  "name": "Herculan",
+  "game": "Earthsiege 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Reverse engineering Earthsiege 2; ported from herc-works-mdk.",
+    "license": "NOASSERTION",
+    "stars": 28,
+    "release": "v2.0.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "HERCULAN-2.0.0-win-x64.zip",
+      "linux": "HERCULAN-2.0.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

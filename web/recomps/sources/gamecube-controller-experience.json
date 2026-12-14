@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dahnmills/gamecube-controller-experience",
+  "name": "gamecube-controller-experience",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Wind Waker HD native port (ZeldaWWHDRecomp) mod: play with a real GameCube controller (8BitDo NGC Mod Kit) and the GameCube game's HUD and button icons.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "GameCube-Controller-Experience-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

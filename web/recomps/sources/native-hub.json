@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Edunknown/native-hub",
+  "name": "native-hub",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Launcher for native PC recompilations and ports of video games for Windows (Tauri + Rust + React + SQLite)",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.5.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "NATIVE.HUB_1.5.1_x64-setup.exe",
+      "linux": "NATIVE.HUB_1.5.1_amd64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jorio/Bugdom",
+  "name": "Bugdom",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "🐛 Pangea Software's Bugdom for modern systems",
+    "license": "NOASSERTION",
+    "stars": 519,
+    "release": "1.3.4",
+    "released": "2024-01-03",
+    "files": {
+      "windows": "Bugdom-1.3.4-windows-x64.zip",
+      "linux": "Bugdom-1.3.4-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

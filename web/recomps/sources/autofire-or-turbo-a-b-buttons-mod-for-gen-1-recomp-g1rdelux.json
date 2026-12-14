@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Amey89/autofire-or-turbo-a-b-buttons-mod-for-gen-1-recomp-G1Rdelux-",
+  "name": "autofire-or-turbo-a-b-buttons-mod-for-gen-1-recomp-G1Rdelux-",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "- Toggle auto-fire on or off via the native Options Menu (under the Mods section). - Choose the exact firing speed (from 0.50s down to 0.01s). - Fully supports PC, Touchscreen, and Gamepad interfaces.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-09-27",
+    "files": {
+      "windows": "autofire_ab.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

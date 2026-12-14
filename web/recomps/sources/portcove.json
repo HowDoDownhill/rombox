@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "boburning/portcove",
+  "name": "portcove",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Local-first manager for decompilations, recompilations, and native PC ports.",
+    "license": "Apache-2.0",
+    "stars": 14,
+    "release": "nightly-0.1.0-preview.31",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "portcove-cli-0.1.0-preview.31-windows-x86_64.zip",
+      "linux": "portcove-cli-0.1.0-preview.31-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

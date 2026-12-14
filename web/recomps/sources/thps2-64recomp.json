@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "THPS64Recomp/THPS2-64Recomp",
   "name": "THPS2-64Recomp",
-  "game": null,
+  "game": "Tony Hawk's Pro Skater 2",
   "origin": "n64",
   "igdb": null,
   "found": {

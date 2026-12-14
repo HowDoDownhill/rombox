@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "harryw4444/mute_low_HP_alarm_gen1recomp",
+  "name": "mute_low_HP_alarm_gen1recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Mute Low HP Alarm Mod for bryanthaboi's Gen1Recomp Project",
+    "license": null,
+    "stars": 2,
+    "release": "Update",
+    "released": "2026-08-06",
+    "files": {
+      "windows": "mute_low_hp_alarm_v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

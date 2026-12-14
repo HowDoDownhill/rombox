@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "edremix/BustEm-HD-Remake",
+  "name": "BustEm-HD-Remake",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Bust'Em HD Remake Windows Mobile PC-Port by edremix. Native Windows and Android reconstruction with HD graphics, 100 original levels, fine confetti, complete explosions and save backups.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v2.1.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "Bustem-2.1.0-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

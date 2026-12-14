@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "brande77/jiangshi-2-recomp",
+  "name": "jiangshi-2-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental Windows recompilation and English translation project for Kyonshiizu 2, using NESRecomp.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.0-preview",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "Jiangshi2-v0.2.0-preview-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

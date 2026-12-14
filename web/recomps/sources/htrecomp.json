@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "visibou/htrecomp",
+  "name": "htrecomp",
+  "game": "Hydro Thunder Hurricane",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "A native PC build of the Xbox 360 game Hydro Thunder Hurricane.",
+    "license": null,
+    "stars": 37,
+    "release": "2.2.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "HydroThunderHurricane-Recompiled-v2.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "DuckyNerdball/Mercenaries-Recompiled",
+  "name": "Mercenaries-Recompiled",
+  "game": "Mercenaries: Playground of Destruction",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recompilation project for Mercenaries: Playground of Destruction",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.1",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "MercenariesCheatBuild-v0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of KraftMacAndChee/Mercenaries-Recompiled"
+    ]
+  }
+}

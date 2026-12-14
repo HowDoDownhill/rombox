@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Mabec-games/F-ZERO-GLINUX",
+  "name": "F-ZERO-GLINUX",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "F-ZERO GX on Linux & Windows: controller-friendly launcher, Full Widescreen support with AA & FXAA, Online gameplay and more!",
+    "license": null,
+    "stars": 149,
+    "release": "v0.9.5",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "F-ZERO-GLINUX-0.9.5-windows-x64.zip",
+      "linux": "F-ZERO-GLINUX-0.9.5-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

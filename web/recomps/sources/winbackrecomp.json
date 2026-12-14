@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "RetroPulse03/WinBackRecomp",
+  "name": "WinBackRecomp",
+  "game": "WinBack: Covert Operations",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of WinBack: Covert Operations (N64) via static recompilation. ROM not included.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "v0.3.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "WinBackRecompiled-v0.3.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

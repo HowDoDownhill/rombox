@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "sp00nznet/win311-recomp",
+  "name": "win311-recomp",
+  "game": "Windows 3.11",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Windows 3.11 statically recompiled (pcrecomp): Program Manager and its apps on Windows, Linux and the 3DS, from your own disks",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Win311-Recomp-Installer-windows-x64.exe",
+      "linux": "Win311-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "reason": "It's Windows 3.11, not a game."
+}

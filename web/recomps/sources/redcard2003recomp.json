@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dalves408/redcard2003recomp",
+  "name": "redcard2003recomp",
+  "game": "RedCard 20-03",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Windows PC recompilation of RedCard 20-03 (Xbox) — version 1.0. Direct3D 11, controller and keyboard, optional 4x hi-res textures, RecompLauncher support. Bring your own USA disc.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "RedCard2003-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

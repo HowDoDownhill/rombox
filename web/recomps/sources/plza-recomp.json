@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "linuxopt/plza-recomp",
+  "name": "plza-recomp",
+  "game": "Pokémon Legends: Z-A",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Pokémon Legends: Z-A for Linux: static recompilation (from LZA-Recomp) as a portable AppImage. Bring your own dump.",
+    "license": "NOASSERTION",
+    "stars": 27,
+    "release": "v1.1.0-rc8-appimage",
+    "released": "2026-11-20",
+    "files": {
+      "linux": "ZARecomp-1.1.0-rc8-appimage-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "mleo2003/gen1recomp-gblink",
+  "name": "gen1recomp-gblink",
+  "game": null,
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "gen1recomp mod: Cable Club trades with real Game Boys and emulators online, in the same rooms as pokemon.gblink.io",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "gblink-0.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

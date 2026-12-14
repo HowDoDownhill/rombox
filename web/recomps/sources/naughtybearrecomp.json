@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MegaCadeDev/NaughtyBearRecomp",
+  "name": "NaughtyBearRecomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules",
+      "recomp in:name"
+    ],
+    "description": "A Recompilation for Naughty Bear (Xbox 360) for PC and PS5",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "v1.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "NaughtyBear.Recomp.V1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

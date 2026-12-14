@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "AlmazProud/metal-slug-x-recomp",
+  "name": "metal-slug-x-recomp",
+  "game": "Metal Slug X",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native Windows port of Metal Slug X (Neo Geo) by static 68000 recompilation, verified against MAME. Bring your own copy: no game data included.",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "v2.0.0",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "metal-slug-x-recomp-v2.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

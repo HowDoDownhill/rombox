@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MadeinTaly/gen1recomp-gen3-dex",
+  "name": "gen1recomp-gen3-dex",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.23.1",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "gen3_dex-0.23.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

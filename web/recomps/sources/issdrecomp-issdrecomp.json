@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "issdrecomp/issdrecomp",
+  "name": "issdrecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Recomp from International Superstar Soccer Deluxe from PS1",
+    "license": null,
+    "stars": 48,
+    "release": "v0.1.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "iss-deluxe-recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

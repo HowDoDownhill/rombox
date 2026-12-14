@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Matt-code-d/TheWarriorsRecomp",
+  "name": "TheWarriorsRecomp",
+  "game": "The Warriors",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial EUR The Warriors (Xbox) XBE recomp — bring your own dump",
+    "license": "NOASSERTION",
+    "stars": 53,
+    "release": "v0.1.5-alpha",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "TheWarriorsRecomp-v0.1.5-alpha-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

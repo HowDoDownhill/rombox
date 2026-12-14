@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/winxp",
+  "name": "winxp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Windows XP's own userland, statically recompiled with pcrecomp; runs on Windows 11 with no emulator",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "WindowsXP-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

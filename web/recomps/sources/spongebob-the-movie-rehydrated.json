@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lilsy372/SpongeBob-The-Movie-Rehydrated",
+  "name": "SpongeBob-The-Movie-Rehydrated",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Official documentation repository for SpongeBob: The Movie Rehydrated.",
+    "license": null,
+    "stars": 5,
+    "release": "v1.1.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "SpongeBob.The.Movie.Rehydrated.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "codemasterv/Soulcalibur-II-HD-PS5",
+  "name": "Soulcalibur-II-HD-PS5",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "This is a native PS5 build of the PS3 game Soulcalibur II HD Online, made with static recompilation. It runs as an ordinary PS5 homebrew app on a jailbroken console, at 60 fps with full audio. It’s based on the PC recompilation by n0madic and the ps3recomp toolchain, carried over to the PS5’s FreeBSD-based system and Vulkan graphics.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.55",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "PPSA77069.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

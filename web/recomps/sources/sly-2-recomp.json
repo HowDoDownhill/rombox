@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "menaman123/Sly-2-Recomp",
+  "name": "Sly-2-Recomp",
+  "game": "Sly Cooper 2 done through",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of Sly Cooper 2 done through recompilation.",
+    "license": "Apache-2.0",
+    "stars": 13,
+    "release": "win-test-7",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "sly2-win-test-7-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

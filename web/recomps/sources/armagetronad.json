@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ArmagetronAd/armagetronad",
+  "name": "armagetronad",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 91,
+    "release": "v0.2.9.3.1",
+    "released": "2026-10-10",
+    "files": {
+      "windows": "armagetronad-0.2.9.3.1.win32.exe",
+      "linux": "ArmagetronAdvanced.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

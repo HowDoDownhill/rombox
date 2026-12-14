@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "SirL0LL0/Zool_AMIGA_Recomp",
+  "name": "Zool_AMIGA_Recomp",
+  "game": "Zool",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows port of Zool (Amiga, Gremlin 1992: AGA, ECS and CD32) by static recompilation, with real 16:9 widescreen. Bring your own disks.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Zool_AMIGA_Recomp-v1.2-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "BioRhythmicStudios/warioland4",
+  "name": "warioland4",
+  "game": "Wario Land 4",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "AI-assisted matching decompilation of Wario Land 4 (GBA), with future native Windows, Linux and Android port development.  ",
+    "license": "MIT",
+    "stars": 29,
+    "release": "v0.3.2-beta",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "WarioLand4-Native-PC-Port-v0.3.2-beta-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of TsilaAllaoui/warioland4"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/resident-evil-2-recomp",
+  "name": "resident-evil-2-recomp",
+  "game": "Resident Evil 2: Dual Shock Ver.",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Resident Evil 2: Dual Shock Ver. (Leon and Claire) (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.3.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "resident-evil-2-0.3.0-windows-x64.zip",
+      "linux": "resident-evil-2-0.3.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

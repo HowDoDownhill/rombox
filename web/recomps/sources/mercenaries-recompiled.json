@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "KraftMacAndChee/Mercenaries-Recompiled",
+  "name": "Mercenaries-Recompiled",
+  "game": "Mercenaries: Playground of Destruction",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation project for Mercenaries: Playground of Destruction",
+    "license": "MIT",
+    "stars": 228,
+    "release": "v1.1.1",
+    "released": "2026-10-06",
+    "files": {
+      "windows": "Mercenaries.Recompiled.Public.1.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

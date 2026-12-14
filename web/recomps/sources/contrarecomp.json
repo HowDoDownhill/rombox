@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/ContraRecomp",
+  "name": "ContraRecomp",
+  "game": "Contra",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Contra (NES) with 240 Hz smooth motion. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v1.0.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "ContraRecomp-Windows-x64.zip",
+      "linux": "ContraRecomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

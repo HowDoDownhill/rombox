@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "CaiusCodes/Outrun-Online-Arcade-XBLA-PC-Recomp",
   "name": "Outrun-Online-Arcade-XBLA-PC-Recomp",
-  "game": null,
+  "game": "OutRun Online Arcade",
   "origin": "x360",
   "igdb": null,
   "found": {

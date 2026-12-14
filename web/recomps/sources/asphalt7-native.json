@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mrbaazzman/Asphalt7-Native",
+  "name": "Asphalt7-Native",
+  "game": "Asphalt 7: Heat",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows x86-64 static recompilation port of Asphalt 7: Heat (v1.1.2h) — no emulator, no JIT, no Android runtime.",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v0.0.4",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Asphalt7_Installer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

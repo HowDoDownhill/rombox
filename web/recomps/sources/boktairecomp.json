@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Shy/BoktaiRecomp",
+  "name": "BoktaiRecomp",
+  "game": "Boktai: The Sun Is in Your Hand,",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Boktai: The Sun Is in Your Hand, statically recompiled with gbarecomp — the cartridge solar sensor driven by real local weather",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-08-03",
+    "files": {
+      "linux": "BoktaiBuilder-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

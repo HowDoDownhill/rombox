@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/WarriorWithin-Recompiled",
+  "name": "WarriorWithin-Recompiled",
+  "game": "Prince of Persia: Warrior Within",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of Prince of Persia: Warrior Within (original Xbox) by static recompilation",
+    "license": null,
+    "stars": 3,
+    "release": "v0.1.12",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "WarriorWithin-Recompiled-v0.1.12-Windows-x64.zip",
+      "linux": "WarriorWithin-Recompiled-v0.1.12-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

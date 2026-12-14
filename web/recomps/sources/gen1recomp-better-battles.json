@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "arsdaemonia-design/Gen1Recomp-better-battles",
+  "name": "Gen1Recomp-better-battles",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Mejora de batallas para el port Gen1Recomp de Pokemon ",
+    "license": null,
+    "stars": 0,
+    "release": "v2.1",
+    "released": "2026-08-14",
+    "files": {
+      "windows": "better-battles.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

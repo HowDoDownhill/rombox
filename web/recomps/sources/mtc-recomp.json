@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "depressobbq/mtc-recomp",
+  "name": "mtc-recomp",
+  "game": "Magical Tetris Challenge",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "a static recomp of Magical Tetris Challenge for the n64",
+    "license": null,
+    "stars": 0,
+    "release": "0.1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "MagicalTetrisChallenge-Windows-x64.zip",
+      "linux": "MagicalTetrisChallenge-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

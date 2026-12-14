@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "codemerx/CodemerxDecompile",
+  "name": "CodemerxDecompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "The first standalone .NET decompiler for Mac, Linux and Windows",
+    "license": "AGPL-3.0",
+    "stars": 399,
+    "release": "1.5.0",
+    "released": "2024-11-18",
+    "files": {
+      "windows": "CodemerxDecompile-windows-x64.zip",
+      "linux": "CodemerxDecompile-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

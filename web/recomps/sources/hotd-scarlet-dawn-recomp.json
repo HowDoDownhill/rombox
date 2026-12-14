@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "davidptrssvea/HOTD-Scarlet-Dawn-recomp",
+  "name": "HOTD-Scarlet-Dawn-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "House of The Dead Scarlet Dawn Pc Recomp with lots of graphic settings and full lightgun support.",
+    "license": null,
+    "stars": 50,
+    "release": "v1.0.20",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "ScarletDawn-Local-Builder-v1.0.20.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

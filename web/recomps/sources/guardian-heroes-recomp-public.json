@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "rashevskyv/guardian-heroes-recomp-public",
+  "name": "Guardian Heroes Recompiled",
+  "game": "Guardian Heroes",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Guardian Heroes (2011 XBLA) on Nintendo Switch and Linux: static recompilation with ReXGlue. Build it from your own XBLA package; no game data.",
+    "license": "NOASSERTION",
+    "stars": 22,
+    "release": "v0.118.8c36d23",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "gh-0.118.8c36d23-windows-x86_64.zip",
+      "linux": "gh-0.118.8c36d23-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

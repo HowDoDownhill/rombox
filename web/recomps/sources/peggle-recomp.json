@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/peggle-recomp",
+  "name": "peggle-recomp",
+  "game": "Peggle Deluxe",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Peggle Deluxe (PopCap 2007) statically recompiled to native C on pcrecomp",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Peggle-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

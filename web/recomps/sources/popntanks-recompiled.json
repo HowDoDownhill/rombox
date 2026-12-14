@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "strider973/PopnTanks-Recompiled",
+  "name": "PopnTanks-Recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-08-23",
+    "files": {
+      "windows": "popntanks-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

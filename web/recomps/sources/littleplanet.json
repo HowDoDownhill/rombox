@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "carl0srmz/littleplanet",
+  "name": "Little Planet",
+  "game": "Sonic CD",
+  "origin": "segacd",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Sonic the Hedgehog CD recompilation",
+    "license": "NOASSERTION",
+    "stars": 57,
+    "release": "1.1",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "littleplanet-windows-portable.zip",
+      "linux": "littleplanet-linux.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

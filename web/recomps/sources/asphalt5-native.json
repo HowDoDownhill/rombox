@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "mrbaazzman/Asphalt5-Native",
+  "name": "Asphalt5-Native",
+  "game": "Asphalt 5",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Native x86-64 recompilation of Asphalt 5 ; APK-driven builder, no emulator.",
+    "license": "NOASSERTION",
+    "stars": 45,
+    "release": "v3.0.4",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Asphalt5_Installer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

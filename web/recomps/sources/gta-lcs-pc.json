@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "illustricious/gta-lcs-pc",
+  "name": "gta-lcs-pc",
+  "game": "GTA: Liberty City Stories",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of GTA: Liberty City Stories (Android) for Windows. Bring your own copy: the installer pulls your game over ADB and builds it on your PC.",
+    "license": null,
+    "stars": 8,
+    "release": "v0.3.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "LCS-PC-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

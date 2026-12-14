@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "nawaf-al-hussain/Tenkaichi3Decomp",
+  "name": "Tenkaichi3Decomp",
+  "game": "Dragon Ball Z: Budokai Tenkaichi 3",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "PC port of Dragon Ball Z: Budokai Tenkaichi 3, built on the BT3-Decompiled project. (Mirror of stufno102/Tenkaichi3Decomp)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.35.2",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "Tenkaichi3Decomp-windows-x64.zip",
+      "linux": "Tenkaichi3Decomp-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

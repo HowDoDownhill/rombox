@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tolotratlt/rival-schools-nekketsu-seishun-nikki-2-recomp",
+  "name": "rival-schools-nekketsu-seishun-nikki-2-recomp",
+  "game": "Shiritsu Justice Gakuen: Nekketsu Seishun Nikki 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Shiritsu Justice Gakuen: Nekketsu Seishun Nikki 2 (Rival Schools 2, PS1)",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v0.2.0",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "rival-schools-sjgnsn-0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

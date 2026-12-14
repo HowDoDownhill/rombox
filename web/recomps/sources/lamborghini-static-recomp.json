@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "trev82usa/Lamborghini-static-recomp",
+  "name": "Lamborghini-static-recomp",
+  "game": "Lamborghini",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Linux port of Rage's unreleased Xbox racer Lamborghini via static recompilation (xboxrecomp). Bring your own game files.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.2.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Lamborghini-recomp-v0.2.0-windows-x64.zip",
+      "linux": "Lamborghini-recomp-v0.2.0-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

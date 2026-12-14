@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "OMKR/DuckTales-The-Quest-for-Gold-Amiga-Recompilation",
+  "name": "DuckTales-The-Quest-for-Gold-Amiga-Recompilation",
+  "game": "DuckTales: The Quest for Gold",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Simply try to recompile Amiga ducktales game to modern platform using Claude",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v.0.90",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "DuckTalesPort_v0.90.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Nexhas28/gen1recomp-widescreen-battle-intro",
+  "name": "gen1recomp-widescreen-battle-intro",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Extends the battle intro's flash effect across the whole window, so on non-4:3 displays it no longer plays inside a centered 4:3 square.",
+    "license": null,
+    "stars": 10,
+    "release": "v1.6.0",
+    "released": "2026-08-29",
+    "files": {
+      "windows": "widescreen_battle_intro-1.6.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

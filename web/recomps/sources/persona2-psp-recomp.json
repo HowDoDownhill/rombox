@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Saumayd/Persona2-PSP-Recomp",
+  "name": "Persona2-PSP-Recomp",
+  "game": "Shin Megami Tensei: Persona 2 - Innocent Sin",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 35,
+    "release": "linux-alpha.1",
+    "released": "2026-12-12",
+    "files": {
+      "linux": "Persona2-PSP-Recompiler-linux-alpha.1.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

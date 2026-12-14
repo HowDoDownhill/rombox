@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tools81/hotel-mario-static-recomp",
+  "name": "hotel-mario-static-recomp",
+  "game": "Hotel Mario",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Hotel Mario (Philips CD-i) for Windows - tools and runtime only, build from your own disc",
+    "license": null,
+    "stars": 11,
+    "release": "v1.0.3",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "HotelMarioRecomp-1.0.3-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

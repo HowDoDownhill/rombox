@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "highcmd/ssx-on-tour-psp-recomp",
+  "name": "ssx-on-tour-psp-recomp",
+  "game": "SSX On Tour",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of SSX On Tour (PSP, ULUS-10042) to native Linux and Windows. Bring your own UMD dump; no game data included.",
+    "license": "GPL-2.0",
+    "stars": 12,
+    "release": "v0.2.2",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "SSXLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

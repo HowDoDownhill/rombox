@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Puddz/AstralChain-PC",
+  "name": "AstralChain-PC",
+  "game": "Astral Chain",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Astral Chain by static recompilation. Bring your own dump and keys.",
+    "license": "MIT",
+    "stars": 126,
+    "release": "2026-12-08.3",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "AstralChain-PC-2026-12-08.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

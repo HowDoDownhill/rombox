@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "MadranFoyle/pentamoor",
+  "name": "pentamoor",
+  "game": "MicroProse's 1997 Magic: The Gathering",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of MicroProse's 1997 Magic: The Gathering (Shandalar), built from your own game disc",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0-rc2",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "pentamoor-0.1.0-rc2-windows-x86_64.zip",
+      "linux": "pentamoor-0.1.0-rc2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "amykaname/smbcd",
+  "name": "smbcd",
+  "game": "Super Mario Bros. CD",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fork of Mari0_AE to act as a faithful PC port of the SMBCD rom hack",
+    "license": "WTFPL",
+    "stars": 4,
+    "release": "beta-0.9",
+    "released": "2024-04-10",
+    "files": {
+      "windows": "SMBCD_beta0.9_setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of alesan99/mari0_ae",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

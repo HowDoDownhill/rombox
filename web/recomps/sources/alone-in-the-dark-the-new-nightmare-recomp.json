@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/alone-in-the-dark-the-new-nightmare-recomp",
+  "name": "alone-in-the-dark-the-new-nightmare-recomp",
+  "game": "Alone in the Dark: The New Nightmare",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Owned-input PSX recompilation project for Alone in the Dark: The New Nightmare",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "release": "v0.3.8",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Alone-in-the-Dark-The-New-Nightmare-Recompiled-0.3.8-windows-x64.zip",
+      "linux": "Alone-in-the-Dark-The-New-Nightmare-Recompiled-0.3.8-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

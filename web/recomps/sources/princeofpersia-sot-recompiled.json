@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/PrinceOfPersia-SoT-Recompiled",
+  "name": "PrinceOfPersia-SoT-Recompiled",
+  "game": "Prince of Persia: The Sands of Time",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Prince of Persia: The Sands of Time (Xbox) for Windows. Source only; bring your own game disc image.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.6.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "POPSoT-v0.6.0-Windows-x64.zip",
+      "linux": "POPSoT-v0.6.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

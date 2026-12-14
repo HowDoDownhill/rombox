@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "jkobierczynski/Gravity-QuickBASIC-decompiled",
+  "name": "Gravity-QuickBASIC-decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Old 1997 QuickBASIC N-Body Gravity simulation",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "gravity-v0.1.0-win64.zip",
+      "linux": "gravity-v0.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

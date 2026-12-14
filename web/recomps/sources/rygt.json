@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "RyGT-Team/RyGT",
+  "name": "RyGT",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Gran Turismo Sport & Gran Turismo 7 on PC",
+    "license": "GPL-2.0",
+    "stars": 279,
+    "release": "rygt-2026-12-03",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "RyGT-2026-12-03.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

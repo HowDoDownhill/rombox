@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Kirby-s-Dream-Land-2-Recomp",
+  "name": "Kirby-s-Dream-Land-2-Recomp",
+  "game": "Kirby's Dream Land 2",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A fan-made recompilation of Kirby's Dream Land 2 for Game Boy. Work in progress. Requires the user's own legally obtained ROM. No copyrighted ROM or Nintendo assets are included. Supports fullscreen with Alt+Enter, keyboard controls, forking, and community contributions. Switch 2 support may be considered.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "recomp",
+    "released": "2026-08-30",
+    "files": {
+      "windows": "Kirby.s.Dream.Land.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

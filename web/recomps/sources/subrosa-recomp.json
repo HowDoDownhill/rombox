@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mrboyplayz/subrosa-recomp",
+  "name": "subrosa-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A decompile of the steam game \"Sub Rosa\".",
+    "license": "AGPL-3.0",
+    "stars": 13,
+    "release": "recomp-debug-20261005",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "subrosa-recomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

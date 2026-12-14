@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "tokeneffortports/ReCompiledSteel",
+  "name": "ReCompiled Steel",
+  "game": "Real Steel",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Real Steel (Xbox 360) recompiled to native code: Windows, Linux / Steam Deck and Android, with a Vulkan renderer, online play and mods. Bring your own game files.",
+    "license": "GPL-3.0",
+    "stars": 41,
+    "release": "v0.2.0",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "ReCompiledSteel-windows-x64-0.2.0.zip",
+      "linux": "ReCompiledSteel-linux-x64-0.2.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "fabioap-cpu/WWF-SmackDown-2-Recomp",
+  "name": "WWF-SmackDown-2-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "WWF SmackDown 2 (USA) for the Sony PlayStation recompiled using psxrecomp",
+    "license": null,
+    "stars": 2,
+    "release": "v1.1",
+    "released": "2026-08-28",
+    "files": {
+      "windows": "WWF_SmackDown2_Recomp_Release_Windows_x64_v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

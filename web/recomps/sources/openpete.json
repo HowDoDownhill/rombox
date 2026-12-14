@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tyscorp/openpete",
+  "name": "OpenPete",
+  "game": "Spyro the Dragon",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Spyro 1/2/3 Recompilation",
+    "license": "MIT",
+    "stars": 50,
+    "release": "v0.4.3",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "openpete-spyro1-v0.4.3-windows-x86_64.zip",
+      "linux": "openpete-spyro1-v0.4.3-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

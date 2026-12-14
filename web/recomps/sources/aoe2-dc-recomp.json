@@ -1,0 +1,31 @@
+{
+  "status": "rejected",
+  "repo": "javierbule/aoe2-dc-recomp",
+  "name": "aoe2-dc-recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation toolchain and Dreamcast compatibility layer (KallistiOS / PowerVR2 / AICA) for Age of Empires II: The Age of Kings (PS2). Requires original game assets.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "AoE2DC-Builder-Windows.exe",
+      "linux": "AoE2DC-Builder-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "reason": "It's a recompiler or toolchain, not a recomp of a game."
+}

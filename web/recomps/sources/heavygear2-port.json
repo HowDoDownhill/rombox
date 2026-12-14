@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "BatMahn/HeavyGear2-Port",
+  "name": "Heavy Gear II Port",
+  "game": "Heavy Gear II",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Port of the 1999 game Heavy Gear 2 - for modern Windows/Linux/Mac",
+    "license": null,
+    "stars": 6,
+    "release": "v0.33.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "hg2-port-windows-x64.zip",
+      "linux": "hg2-port-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

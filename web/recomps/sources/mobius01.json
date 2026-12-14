@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "marcoscd2203/Mobius01",
+  "name": "Mobius01",
+  "game": "Ace Combat 04: Shattered Skies",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Ace Combat 04: Shattered Skies PC port (Vulkan), basado en el AC04 PC Port de PresidentRaptor. Sin datos del juego: necesitas tu propia copia.",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "release": "v1.2",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "Mobius01-Setup-v1.2.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

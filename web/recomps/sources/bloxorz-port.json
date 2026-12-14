@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Oficina-do-Berg/Bloxorz-Port",
+  "name": "Bloxorz-Port",
+  "game": "Bloxorz",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native remaster port of Bloxorz (2007) for Windows, Linux and macOS in Rust OpenGL (without Flash). 4x Ultra HD with GPU clarity, 16:9 widescreen",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.2.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "Bloxorz-PC-Port-Windows-x64.zip",
+      "linux": "Bloxorz-PC-Port-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

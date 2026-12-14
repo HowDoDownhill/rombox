@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Ninja-Gaiden-II-The-Dark-Sword-of-Chaos-Recomp",
+  "name": "Ninja-Gaiden-II-The-Dark-Sword-of-Chaos-Recomp",
+  "game": "Ninja Gaiden II: The Dark Sword of Chaos",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native Windows x64 recompilation of Ninja Gaiden II: The Dark Sword of Chaos (NES), powered by mstan's NESRecomp framework. Recompiles original 6502 machine code into native C for modern PCs. Requires a compatible, legally obtained NES ROM.",
+    "license": "GPL-2.0",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "NinjaGaidenIIRecomp-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

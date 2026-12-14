@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Dittobyte/Crest",
   "name": "Crest",
-  "game": null,
+  "game": "Fire Emblem",
   "origin": "switch",
   "igdb": null,
   "found": {

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/The-King-of-Fighters-97-Recomp",
+  "name": "The-King-of-Fighters-97-Recomp",
+  "game": "King of Fighters '97",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of The King of Fighters '97 (Neo Geo MVS) with neogeorecomp: the 68000 program is translated to C and runs against a modeled MVS board with real BIOS boot, LSPC video, Z80/YM2610 audio and SDL2 input. Source only; build with your own legally obtained kof97 and neogeo ROMs. Windows x64 and Steam Deck AppImage packages.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v1.0.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "The-King-of-Fighters-97-Windows-x64.zip",
+      "linux": "KOF97-AudioFixed-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

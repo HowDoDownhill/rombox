@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dpjudas/SurrealEngine",
+  "name": "SurrealEngine",
+  "game": "Unreal / Unreal Tournament (1999)",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unreal Engine 1 Reimplementation",
+    "license": "NOASSERTION",
+    "stars": 1157,
+    "release": "nightly",
+    "released": "2025-08-14",
+    "files": {
+      "windows": "SurrealEngine-windows-prerelease.zip",
+      "linux": "SurrealEngine-linux-prerelease.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

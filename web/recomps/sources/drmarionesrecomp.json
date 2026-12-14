@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/DrMarioNesRecomp",
+  "name": "DrMarioNesRecomp",
+  "game": "Dr. Mario",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Dr. Mario recompiled for the NES using nesrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "release": "v1.4.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "DrMarioRecomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -22,5 +22,6 @@
     "has_recomplauncher_json": true,
     "igdb_name": null,
     "flags": []
-  }
+  },
+  "waiting": "might be a launcher"
 }

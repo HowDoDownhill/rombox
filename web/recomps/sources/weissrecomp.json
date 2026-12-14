@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "ps4star/WeissRecomp",
+  "name": "WeissRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:recomplauncher.json",
+      "recomp in:name"
+    ],
+    "description": "WeissRecomp: builds LIGHTNING RETURNS: FINAL FANTASY XIII from your Steam copy. Compiles for native Windows or Linux (ARM64 Supported).",
+    "license": "NOASSERTION",
+    "stars": 39,
+    "release": "v9",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "WeissRecomp-v9-windows-x64.zip",
+      "linux": "WeissRecomp-v9-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

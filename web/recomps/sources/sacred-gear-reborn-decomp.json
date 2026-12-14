@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kirides/sacred-gear-reborn-decomp",
+  "name": "sacred-gear-reborn-decomp",
+  "game": "Sacred ReBorn HD v4.6",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Sacred ReBorn HD v4.6 Decomp for use with Sacred-Gear Mod API",
+    "license": null,
+    "stars": 1,
+    "release": "2026-12-03-0809-9d66c61",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "mods.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

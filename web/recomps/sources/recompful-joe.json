@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "IlluminaeX/Recompful-Joe",
+  "name": "Recompful-Joe",
+  "game": "Viewtiful Joe",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation PC port of Viewtiful Joe (GameCube). Built from your own disc; no game data included.",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v1.3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "RecompfulJoe-1.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

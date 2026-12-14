@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jhaizhou-ops/S2Arm",
+  "name": "S2Arm",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Run your own Switch games natively on iPhone, iPad, Mac and Android (Beta): game code rewritten to ARM64, graphics direct to Metal on Apple and Vulkan on Android, one app for the whole library. Bring your own games and keys. 把你自己的 Switch 游戏原生带到 iPhone / iPad / Mac / 安卓（Beta）。",
+    "license": "Apache-2.0",
+    "stars": 5020,
+    "release": "v0.8.3",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "S2Arm-windows-x64.zip",
+      "linux": "S2Arm-0.8.3-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

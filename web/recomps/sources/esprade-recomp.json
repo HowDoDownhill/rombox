@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Esprade-recomp",
+  "name": "Esprade-recomp",
+  "game": "ESP Ra.De. natively",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "ESP Ra.De. (Cave, 1998) natively recompiled for Windows and Steam Deck. A Python tool translates the 68000 program to C, verified bit-exact against an interpreter; the Cave board’s video, YMZ280B sound and EEPROM are rebuilt in C. RetroFront, an M2-inspired frontend, adds CRT filters, save states, rewind, remapping and gadgets. ROM not included.",
+    "license": "GPL-2.0",
+    "stars": 4,
+    "release": "v7.0.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "ESPRaDe-RetroFront-Windows-x64.zip",
+      "linux": "ESPRaDe-RetroFront-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

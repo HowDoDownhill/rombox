@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "griches/PS5_Sunshine",
+  "name": "PS5_Sunshine",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Super Mario Sunshine on the PS5: a homebrew port of chasem-dev's sms-pc-port, as a builder kit (4K, 60 fps, your own disc image)",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v0.10.0",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "Sunshine-PS5-v0.10.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

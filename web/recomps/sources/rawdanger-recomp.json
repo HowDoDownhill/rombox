@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "rams95blue/rawdanger-recomp",
+  "name": "rawdanger-recomp",
+  "game": "Raw Danger!",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "recomp in:name"
+    ],
+    "description": "Raw Danger! (PS2) as a native Windows game, built from your own discs: widescreen, high resolution, Enhanced Edition with Japanese voices, orbit camera, offline achievements.",
+    "license": null,
+    "stars": 9,
+    "release": "v0.10.23",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "rawdanger-recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

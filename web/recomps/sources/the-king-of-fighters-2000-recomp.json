@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/The-King-of-Fighters-2000-Recomp",
+  "name": "The-King-of-Fighters-2000-Recomp",
+  "game": "King of Fighters 2000",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of The King of Fighters 2000 (Neo Geo). Source only; you supply your own ROMs and BIOS.",
+    "license": "GPL-2.0",
+    "stars": 8,
+    "release": "v0.1.1",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "KOF2000-win64.zip",
+      "linux": "KOF2000-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

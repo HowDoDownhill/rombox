@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "LucaBarden/rhf-recomp",
+  "name": "rhf-recomp",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Rhythm Heaven Fever running natively on Windows and Linux: a static recompilation built on your PC from your own disc. No emulator.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0-alpha",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "rhf-recomp-launcher-windows-x64.exe",
+      "linux": "rhf-recomp-launcher-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

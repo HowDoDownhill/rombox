@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ilitirit-za/ssf2t-decomp",
+  "name": "ssf2t-decomp",
+  "game": "Super Street Fighter II Turbo arcade game",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A decompilation of Super Street Fighter II Turbo arcade game",
+    "license": "BSD-3-Clause",
+    "stars": 12,
+    "release": "v0.4.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "ssf2t-decomp-v0.4.0-windows-x86_64.zip",
+      "linux": "ssf2t-decomp-v0.4.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

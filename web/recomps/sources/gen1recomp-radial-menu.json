@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ojsaucer/gen1recomp-Radial-Menu",
+  "name": "gen1recomp-Radial-Menu",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Creates a radial menu for all menus within the start menu. Works with mods such as Kanto Ascension that add menus to the start menu. Mmmmm. Menu.",
+    "license": null,
+    "stars": 0,
+    "release": "1.0",
+    "released": "2026-09-14",
+    "files": {
+      "windows": "radial_menu-1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

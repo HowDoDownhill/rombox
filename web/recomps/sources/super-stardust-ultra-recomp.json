@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "darkuni/super-stardust-ultra-recomp",
+  "name": "super-stardust-ultra-recomp",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of a PS4 game.",
+    "license": "GPL-2.0",
+    "stars": 7,
+    "release": "v1.0.0",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "stardust-win64.zip",
+      "linux": "stardust-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

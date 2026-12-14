@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "waifoof/MagiciansQuest-Recomp",
   "name": "MagiciansQuest-Recomp",
-  "game": null,
+  "game": "Magician's Quest: Mysterious Times",
   "origin": "ds",
   "igdb": null,
   "found": {

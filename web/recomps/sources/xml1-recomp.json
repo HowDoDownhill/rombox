@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "GTTeancum/XML1-recomp",
+  "name": "XML1-recomp",
+  "game": "X-Men Legends",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "X-Men Legends original Xbox to Windows recompilation feasibility project targeting Direct3D 8",
+    "license": null,
+    "stars": 75,
+    "release": "1.0.2",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "XML1-recomp-1.0.2-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

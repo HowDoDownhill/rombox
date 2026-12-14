@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "JoeyAW/TPVR",
+  "name": "TPVR",
+  "game": "The Legend of Zelda: Twilight Princess",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "TPVR (short for Twilight Princess VR) is a modification of the Dusklight PC port for The Legend of Zelda: Twilight Princess.",
+    "license": "CC0-1.0",
+    "stars": 121,
+    "release": "2.5.0",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "tpvr-windows-x64.zip",
+      "linux": "tpvr-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of TwilitRealm/dusklight"
+    ]
+  }
+}

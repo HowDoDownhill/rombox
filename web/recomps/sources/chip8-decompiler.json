@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Erickson400/chip8-decompiler",
+  "name": "chip8-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Chip8 rom decompiler",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "1.0.0",
+    "released": "2026-04-04",
+    "files": {
+      "windows": "chip8-decompiler-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

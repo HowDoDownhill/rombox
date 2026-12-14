@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "rishwajeet/ben10-protector-of-earth-ios",
   "name": "ben10-protector-of-earth-ios",
-  "game": null,
+  "game": "Ben 10: Protector of Earth",
   "origin": "wii",
   "igdb": null,
   "found": {

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jjmhalew/RampageRE",
+  "name": "RampageRE",
+  "game": "Rampage: Total Destruction",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "A native PC / Android / Linux / Switch / Steam Deck port of Rampage: Total Destruction (PS2)",
+    "license": "GPL-3.0",
+    "stars": 75,
+    "release": "v1.2.8",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "RampageRE-windows-v1.2.8.zip",
+      "linux": "RampageRE-linux-x86_64-v1.2.8.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

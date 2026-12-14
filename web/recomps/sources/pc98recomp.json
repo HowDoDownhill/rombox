@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MilesLitteral/PC98Recomp",
+  "name": "PC98Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A toolkit for translating PC-98 games and packaging them for modern OS, with text discovery, editable machine translations, FDI patching, and emulator-based playback.",
+    "license": null,
+    "stars": 1,
+    "release": "wabt",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "PC98Recomp_v0.2_TypeScript_WABT.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "STS78721/OOT-MASTERSWORD",
+  "name": "OOT-MASTERSWORD",
+  "game": "Ocarina of Time",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "MasterSword — Pure-Rust static recompilation of Ocarina of Time (1.1.3 & 1.1.1) for PC with automatic Vulkan 1.4 fast-path, DLSS 4.5 / 2x-6x MFG, FSR 4.1, XeSS 2.0 & native MSVC Setup Wizard",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "0.3.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "MasterSword-0.3.0-Full-Setup-Wizard.exe"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

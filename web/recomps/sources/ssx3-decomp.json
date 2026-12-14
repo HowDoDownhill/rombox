@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "andersfischernielsen/ssx3-decomp",
+  "name": "ssx3-decomp",
+  "game": "SSX 3 in Rust",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A decompilation/port of SSX 3 in Rust.",
+    "license": "MIT",
+    "stars": 64,
+    "release": "v0.1.153",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SSX3-Launcher-windows-x64.exe",
+      "linux": "SSX3-Launcher-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

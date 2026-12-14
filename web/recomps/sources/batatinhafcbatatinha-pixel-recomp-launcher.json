@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "batatinhafcbatatinha-pixel/recomp-launcher",
+  "name": "recomp-launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Shared offline game launcher: ISO or folder, verified extraction, live progress and ETA",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.10.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "Launcher.exe",
+      "linux": "Launcher-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

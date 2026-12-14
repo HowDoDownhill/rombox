@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Heromachine/Burnout-Recompilation",
+  "name": "Burnout-Recompilation",
+  "game": "Burnout",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Burnout (Xbox, Criterion 2002) to a native Windows build. Ships the tool, not the game: you supply your own disc image.",
+    "license": null,
+    "stars": 20,
+    "release": "v0.1.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Burnout-Recompilation-v0.1.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

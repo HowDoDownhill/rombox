@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "cortex-command-community/Cortex-Command-Community-Project",
+  "name": "Cortex-Command-Community-Project",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Cortex Command - Open Source under GNU AGPL v3",
+    "license": "AGPL-3.0",
+    "stars": 352,
+    "release": "nightly",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "CortexCommand.windows.zip",
+      "linux": "CortexCommand.linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "surblazer/legobatman-recomp",
+  "name": "legobatman-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "LEGO Batman: The Videogame (Xbox 360) on Nintendo Switch by static recompilation (ReXGlue, deko3d). No game data included.",
+    "license": null,
+    "stars": 10,
+    "release": "v0.1.2",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "legobatman-0.1.2-switch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

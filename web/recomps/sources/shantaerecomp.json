@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "vibecodekun/shantaerecomp",
+  "name": "Shantae Recomp",
+  "game": "Shantae",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Shantae (GBC) static recompilation for Windows and Linux, with an expanded view, no slowdown, rewind and shader presets. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "v0.2.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "shantae-recomp-0.2.0-windows-x64.zip",
+      "linux": "shantae-recomp-0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

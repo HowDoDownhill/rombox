@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ChunchunQ/fifa09-recomp",
+  "name": "fifa09-recomp",
+  "game": "FIFA 09",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "FIFA 09 PC Port based on Xbox 360 Version.",
+    "license": "NOASSERTION",
+    "stars": 97,
+    "release": "v1.4.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "NOBK-FIFA09-1.4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

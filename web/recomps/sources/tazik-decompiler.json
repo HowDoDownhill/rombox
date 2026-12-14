@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "L0LeR/Tazik-Decompiler",
+  "name": "Tazik-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Compile back your .dll files to a readable C# Code! (gets only .cs files)",
+    "license": "MIT",
+    "stars": 1,
+    "release": "Decompiler",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "TazikDecompilator.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

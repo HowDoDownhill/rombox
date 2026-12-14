@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Nabiscan58/WWHD-Recomp-PS4-Port",
+  "name": "WWHD-Recomp-PS4-Port",
+  "game": "WWHD",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A PS4 Port of the WWHD Recomp project for PC.",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.1.13",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "WWHD-PS4-Maker-0.1.13.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

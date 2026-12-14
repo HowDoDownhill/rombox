@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "awkto/zeliard-decomp",
+  "name": "zeliard-decomp",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Reverse engineering Zeliard (DOS, 1990, Game Arts/Sierra) — tools and documentation",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.18.0",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "zeliard-0.18.0-windows-x64.zip",
+      "linux": "zeliard-decomp-0.18.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

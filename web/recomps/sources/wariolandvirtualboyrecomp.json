@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "GameRecomp/WarioLandVirtualBoyRecomp",
   "name": "WarioLandVirtualBoyRecomp",
-  "game": null,
+  "game": "Wario Land for VirtualBoy",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,5 +22,6 @@
     "has_recomplauncher_json": false,
     "igdb_name": null,
     "flags": []
-  }
+  },
+  "waiting": "console unknown"
 }

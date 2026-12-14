@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Pallypots/ProjectOogie",
+  "name": "ProjectOogie",
+  "game": "The Nightmare Before Christmas: Oogie's Revenge",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows PC port of The Nightmare Before Christmas: Oogie's Revenge (Xbox, 2005) by static recompilation",
+    "license": "NOASSERTION",
+    "stars": 32,
+    "release": "v0.3.1",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "ProjectOogie-v0.3.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

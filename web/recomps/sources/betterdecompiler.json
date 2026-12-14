@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "officialmelon/BetterDecompiler",
+  "name": "BetterDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A better luau (AI powered) decompiler. (using standard executor decompile function)",
+    "license": null,
+    "stars": 43,
+    "release": "v2.0.0",
+    "released": "2026-10-08",
+    "files": {
+      "windows": "betterdecompiler-v2.0.0-windows-amd64.zip",
+      "linux": "betterdecompiler-v2.0.0-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

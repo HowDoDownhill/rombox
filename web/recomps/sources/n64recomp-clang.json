@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "LT-Schmiddy/n64recomp-clang",
+  "name": "n64recomp-clang",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "release-22.1.8",
+    "released": "2026-07-02",
+    "files": {
+      "windows": "Windows-AMD64-ClangEssentialsAndN64Recomp-ClangVersion22.1.8-MipsOnly.zip",
+      "linux": "Linux-x86_64-ClangEssentialsAndN64Recomp-ClangVersion22.1.8-MipsOnly.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

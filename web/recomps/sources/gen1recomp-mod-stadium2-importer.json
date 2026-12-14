@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Deftones565/gen1recomp-mod-stadium2-importer",
+  "name": "gen1recomp-mod-stadium2-importer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 18,
+    "release": "v0.25.0",
+    "released": "2026-10-02",
+    "files": {
+      "windows": "STADIUM2_IMPORTER-0.25.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

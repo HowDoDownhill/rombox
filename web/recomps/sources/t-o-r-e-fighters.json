@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "john-overton/T.O.R.E-Fighters",
+  "name": "T.O.R.E-Fighters",
+  "game": "Jane's Combat Simulations: Fighters Anthology",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A tastefully opinionated reverse engineered rebuild of sim class Jane's Fighters Anthology.",
+    "license": "GPL-3.0",
+    "stars": 35,
+    "release": "v0.2.2",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "T.O.R.E-Fighters-0.2.2-windows-x86_64-portable.zip",
+      "linux": "T.O.R.E-Fighters-0.2.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

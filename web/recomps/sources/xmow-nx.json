@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ramonDias07/XMOW-nx",
+  "name": "XMOW-nx",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "X-Men Origins: Wolverine (Uncaged Edition) for Nintendo Switch (homebrew, work in progress, not playable yet). Xbox 360 static recompilation with ReXGlue, the gears2-nx app layer and Deko3D. Build from your own disc dump.",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v1.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "XMOW-nx-v1.0-chinese.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

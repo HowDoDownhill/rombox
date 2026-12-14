@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Adriansyah101/GTRacingMotorAcademy-PC-Port",
+  "name": "GTRacingMotorAcademy-PC-Port",
+  "game": "GT Racing: Motor Academy HD",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial PC port of GT Racing: Motor Academy HD (iPad) by static recompilation: ARMv7 → C → x86. Widescreen, keyboard/mouse/gamepad, LAN and online multiplayer. No game files included; bring your own copy.",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v1.0.3",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "GTRacing-PC-Port-1.0.3-Windows-x86.zip",
+      "linux": "GTRacing-PC-Port-1.0.3-Linux-x86.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

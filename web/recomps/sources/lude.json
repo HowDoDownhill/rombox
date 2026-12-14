@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "DaragonTech/Lude",
+  "name": "Lude",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Lua 5.1, natively ported to Delphi and FreePascal, implementing the Lua 5.1 C ABI as a drop-in replacement for lua5.1.dll / .so / .dylib",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v1.0",
+    "released": "2026-09-27",
+    "files": {
+      "windows": "lua51pas-5.1.4-fpc-bin.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

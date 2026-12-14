@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "DanimanX/SegaRallyArm",
+  "name": "SegaRallyArm",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Sega Rally Championship 1995 ARM64 / Anbernic RG34XX PortMaster Port (Sega Model 2A CRX static recompilation + OpenGL ES 2.0 Mali-G31)",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0-arm64",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "SegaRallyArm-PortMaster-aarch64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

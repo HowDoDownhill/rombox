@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "pkgforge-dev/BanjoRecomp-AppImage",
+  "name": "BanjoRecomp-AppImage",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial AppImage of Banjo: Recompiled [Maintainer=@Link4Electronics]",
+    "license": "MIT",
+    "stars": 2,
+    "release": "1.0.1@2026-12-02_1796197501",
+    "released": "2026-12-02",
+    "files": {
+      "linux": "BanjoRecompiled-1.0.1-anylinux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

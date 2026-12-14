@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Dekirai/DW4_PC",
+  "name": "DW4_PC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Digimon World 4 for PC with seamless online multiplayer",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.2.5",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DW4_PC-0.2.5-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

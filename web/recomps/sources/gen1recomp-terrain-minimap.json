@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Battlica/gen1recomp-terrain-minimap",
+  "name": "gen1recomp-terrain-minimap",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A clean, player-centred terrain minimap mod for Pokémon Red in Gen1Recomp.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.6",
+    "released": "2026-09-05",
+    "files": {
+      "windows": "terrain_minimap-1.0.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

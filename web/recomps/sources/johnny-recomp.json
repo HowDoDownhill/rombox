@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/johnny-recomp",
+  "name": "johnny-recomp",
+  "game": "Johnny Castaway",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Johnny Castaway (Sierra/Dynamix Screen Antics, 1992, Win16) into an installable Windows screen saver, on pcrecomp",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Johnny-Castaway-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

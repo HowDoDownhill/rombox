@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Darkone83/PokeRBXB",
+  "name": "PokeRBXB",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of a popular pocket monster game",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "Alpha",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "PokeRBXB.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

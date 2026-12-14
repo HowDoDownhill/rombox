@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "BENDER35/PokemonStadiumRecomp",
+  "name": "PokemonStadiumRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.4.7-beta",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "PokemonStadiumRecomp-v0.4.7-beta-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

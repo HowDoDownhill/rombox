@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "linkzenic/Zelda64Recomp-Fork",
+  "name": "Zelda64Recomp-Fork",
+  "game": "Linkzenic desktop fork of Zelda 64",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Linkzenic desktop fork of Zelda 64: Recompiled",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "0.6.9",
+    "released": "2026-07-13",
+    "files": {
+      "windows": "Zelda64Recompiled-Windows.zip",
+      "linux": "Zelda64Recompiled-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "spartaque12/c12-recomp",
+  "name": "c12-recomp",
+  "game": "C-12: Final Resistance",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of C-12: Final Resistance (PS1) to native Windows: native 3D renderer, widescreen, smooth 50 fps / high-refresh motion, HD textures, KB+M, save states, first-person and OpenXR VR mods. Bring your own disc.",
+    "license": "MIT",
+    "stars": 24,
+    "release": "v1.7",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "C12Recomp-v1.7-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "rydof/PaperCutRecomp",
+  "name": "PaperCutRecomp",
+  "game": "Snipperclips",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation port of Snipperclips (Nintendo Switch, Unity 5.5 IL2CPP) for Linux, Windows, and macOS with Vulkan, SDL3, 4K60, FSR/DLSS, and dynamic controller prompts.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "PaperCut-v0.1.0-windows-x64.zip",
+      "linux": "PaperCut-v0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

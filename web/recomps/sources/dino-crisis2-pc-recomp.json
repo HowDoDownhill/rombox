@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "andruxaster/dino-crisis2-pc-recomp",
+  "name": "dino-crisis2-pc-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Dino Crisis 2 PC recompilation",
+    "license": null,
+    "stars": 3,
+    "release": "v1.1",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "dinocrisis2-windows-x64.zip",
+      "linux": "dinocrisis2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

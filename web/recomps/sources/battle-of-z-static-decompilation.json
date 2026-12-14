@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SayaModding/battle-of-z-static-decompilation",
+  "name": "battle-of-z-static-decompilation",
+  "game": "Dragon Ball Z: Battle of Z",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "Static decompilation of Dragon Ball Z: Battle of Z (PS3) that runs natively on Windows. Needs your own copy of the game.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.8",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "battle-of-z-static-decompilation-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

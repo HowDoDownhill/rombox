@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "E-Sieben/Hytale-Decompiled-Code-Search-RAG",
+  "name": "Hytale-Decompiled-Code-Search-RAG",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A Hytale decompiler workflow with RAG support via Docker",
+    "license": null,
+    "stars": 0,
+    "release": "v1.2.2",
+    "released": "2026-05-05",
+    "files": {
+      "windows": "Hytale-Decompiler-RAG.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

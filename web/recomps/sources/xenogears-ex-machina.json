@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "brianblakely/xenogears-ex-machina",
   "name": "xenogears-ex-machina",
-  "game": null,
-  "origin": null,
+  "game": "Xenogears",
+  "origin": "ps1",
   "igdb": null,
   "found": {
     "where": [

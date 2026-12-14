@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/epicpinball",
+  "name": "epicpinball",
+  "game": "Epic Pinball",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Epic Pinball (DOS, 1993) with pcrecomp",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.2.0-alpha.2",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "EpicPinball-Recomp-Installer-windows-x64.exe",
+      "linux": "EpicPinball-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

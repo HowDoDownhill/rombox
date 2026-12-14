@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/FroggerAncientShadow-Recompiled",
+  "name": "FroggerAncientShadow-Recompiled",
+  "game": "Frogger: Ancient Shadow",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of Frogger: Ancient Shadow (original Xbox) by static recompilation. Source only; bring your own game disc image.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "FroggerAncientShadow-Recompiled-v0.2.0-Windows-x64.zip",
+      "linux": "FroggerAncientShadow-Recompiled-v0.2.0-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

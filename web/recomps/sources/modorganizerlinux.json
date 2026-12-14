@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "FM0Ura/ModOrganizerLinux",
+  "name": "ModOrganizerLinux",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A Linux-native port of Mod Organizer 2 for Steam games running through Proton. Available as an AppImage.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v2.5.2.4",
+    "released": "2026-10-28",
+    "files": {
+      "linux": "ModOrganizer-2.5.2.4-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

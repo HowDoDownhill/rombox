@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Santorayo3/icftd-recomp",
+  "name": "icftd-recomp",
+  "game": "It Came From the Desert",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of the Amiga game \"It Came from the Desert\"",
+    "license": "MIT",
+    "stars": 11,
+    "release": "v1.0.10",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "ItCameFromTheDesert-1.0.1.0-windows-x86.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Syncr0ndi/LOHT-Recomp",
+  "name": "LOHT-Recomp",
+  "game": "Legend of Hero Tonma",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Legend of Hero Tonma (Irem, 1989) statically recompiled to run natively on Windows. Bring your own ROM - no game data included.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.9.1-beta",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "LOHT-Recomp-v0.9.1-beta-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "thiagordsfx/urban-reign-recomp",
+  "name": "Urban Reign — PS2 Static Recompilation",
+  "game": "Urban Reign",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Urban Reign (PS2) static recompilation: native PC port with 60 FPS, high resolution, HD textures and up to 8 players",
+    "license": "GPL-3.0",
+    "stars": 96,
+    "release": "v1.4.1",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "UrbanReignPC-1.4.1.zip",
+      "linux": "UrbanReignPC-1.4.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

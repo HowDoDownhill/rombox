@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "danilopaulinodasilva/kof98recomp",
+  "name": "kof98recomp",
+  "game": "The King of Fighters '98",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 25,
+    "release": "v0.2.1",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "KOF98-Installer-windows-x64.exe",
+      "linux": "KOF98-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

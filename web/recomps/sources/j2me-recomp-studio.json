@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "H-boby/J2ME-ReComp-Studio",
+  "name": "J2ME-ReComp-Studio",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Cross-platform Java ME Game Modding & Rebuilding Studio",
+    "license": "MIT",
+    "stars": 0,
+    "release": "Retro",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "J2ME-ReComp-Studio-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

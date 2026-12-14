@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/GundamBattleMaster2Recomp",
+  "name": "GundamBattleMaster2Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Fan-made Gundam Battle Master 2 PlayStation recompilation project. Requires your own legally obtained game disc. No copyrighted game disc images or assets are distributed. Work in progress.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "Gundam_Battle_Master_2_Recomp_Windows.zip",
+      "linux": "Gundam_Battle_Master_2_Recompiled-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

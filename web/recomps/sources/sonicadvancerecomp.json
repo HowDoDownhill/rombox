@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "smiluredev/SonicAdvanceRecomp",
+  "name": "SonicAdvanceRecomp",
+  "game": "Sonic Advance",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Sonic Advance Recompilation Project",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "V1",
+    "released": "2026-08-22",
+    "files": {
+      "linux": "SonicAdvanceRecomp_Linux1-0-0.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

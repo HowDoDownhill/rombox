@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "suzinaramendesdasilvacidral-wq/MarathonRecomp_android-test-edition-32-bits",
+  "name": "MarathonRecomp_android-test-edition-32-bits",
+  "game": "Sonic the Hedgehog",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "Sonic",
+    "released": "2026-09-01",
+    "files": {
+      "windows": "Sonic.06.remcomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

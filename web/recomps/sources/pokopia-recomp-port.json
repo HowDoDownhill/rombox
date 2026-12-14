@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ZuanCrisp/Pokopia-Recomp-Port",
+  "name": "Pokopia-Recomp-Port",
+  "game": "Pokémon Pokopia",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Pokémon Pokopia to native Windows x86-64, with a Vulkan renderer. (This project is discontinue feel free to fork/clone it as well.)",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "PokopiaRecomp-0.2.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OAleex/MojoRecomp",
+  "name": "MojoRecomp",
+  "game": "Crash of the Titans",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A native PC recompilation project for the Crash Titans era.",
+    "license": "ISC",
+    "stars": 89,
+    "release": "v1.1.0",
+    "released": "2026-10-06",
+    "files": {
+      "windows": "MojoRecomp-COT-Runtime-0.2.0-alpha-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  }
+}

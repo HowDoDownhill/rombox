@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "TheRealityBin/Lost-Planet-Mobile-Recompilation",
+  "name": "Lost-Planet-Mobile-Recompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name"
+    ],
+    "description": "AI assited Recompilation and Launcher of the Lost Planet mobile games",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "Recompilation",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "MobileRecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

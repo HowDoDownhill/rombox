@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Fahze/Mercenaries-Recompiled",
+  "name": "Mercenaries-Recompiled",
+  "game": "Mercenaries: Playground of Destruction",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recompilation project for Mercenaries: Playground of Destruction",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.1.1-eu-fr.3",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "Mercenaries-Recompiled-USA-EU-FR-v1.1.1-eu-fr.3-RecompLauncher.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of KraftMacAndChee/Mercenaries-Recompiled"
+    ]
+  }
+}

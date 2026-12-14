@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "gerisson1996/SHH-NX-PORT",
+  "name": "SHH-NX-PORT",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Silent Hill: Homecoming (Xbox 360) running natively on Nintendo Switch through static recompilation with ReXGlue. 30 fps in most of the game at the stock clock; stable at 600p or with a higher GPU clock. Android and iOS planned. No game files included: bring your own copy.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v1.1",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "SHH-NX-V1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

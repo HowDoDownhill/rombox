@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OriginalSwayze/beyond-oasis-recomp",
+  "name": "beyond-oasis-recomp",
+  "game": "Beyond Oasis",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 23,
+    "release": "v1.9",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Beyond-Oasis-Setup-v1.9.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

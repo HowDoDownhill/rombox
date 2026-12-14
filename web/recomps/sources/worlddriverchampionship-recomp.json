@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "alondero/worlddriverchampionship-recomp",
   "name": "worlddriverchampionship-recomp",
-  "game": null,
+  "game": "World Driver Championship",
   "origin": "n64",
   "igdb": null,
   "found": {

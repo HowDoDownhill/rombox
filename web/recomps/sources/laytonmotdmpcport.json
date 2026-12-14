@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LaytonLostMedia/LaytonMotdmPcPort",
+  "name": "LaytonMotdmPcPort",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "This is a PC port of the DoCoMo mobile phone game \"Professor Layton and the Mansion of the Deathly Mirror\", also known as \"レイトン教授と死鏡の館\"",
+    "license": "GPL-3.0",
+    "stars": 17,
+    "release": "2.0",
+    "released": "2025-10-30",
+    "files": {
+      "windows": "LaytonMotdmPlayer_win-x64.zip",
+      "linux": "LaytonMotdmPlayer_linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

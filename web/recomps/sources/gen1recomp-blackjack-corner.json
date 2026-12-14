@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "martin2844/gen1recomp-blackjack-corner",
+  "name": "gen1recomp-blackjack-corner",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Blackjack, expanded prizes, shinies, and a Master Ball for Pokemon Gen1Recomp",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.8.2",
+    "released": "2026-08-25",
+    "files": {
+      "windows": "blackjack_corner-0.8.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

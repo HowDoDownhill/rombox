@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/star-wars-rebel-assault-ii-the-hidden-empire-recomp",
+  "name": "star-wars-rebel-assault-ii-the-hidden-empire-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Star Wars - Rebel Assault II - The Hidden Empire (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "star-wars-rebel-assault-ii-the-hidden-empire-0.1.1-windows-x64.zip",
+      "linux": "star-wars-rebel-assault-ii-the-hidden-empire-0.1.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -24,5 +24,6 @@
     "flags": [
       "only installers"
     ]
-  }
+  },
+  "waiting": "game unknown"
 }

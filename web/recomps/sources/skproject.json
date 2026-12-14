@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "gbsphenx/skproject",
+  "name": "skproject",
+  "game": "Dungeon Master II: The Legend of Skullkeep",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dungeon Master ][ Skullkeep, unofficial port for Windows",
+    "license": null,
+    "stars": 30,
+    "release": "rel-20210703",
+    "released": "2021-07-03",
+    "files": {
+      "windows": "Setup_skproject_20210703.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

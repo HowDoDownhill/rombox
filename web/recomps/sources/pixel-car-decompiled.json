@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Imdraks/pixel-car-decompiled",
+  "name": "pixel-car-decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "v0.19.1-native-preview",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "PixelCarRacerNative-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

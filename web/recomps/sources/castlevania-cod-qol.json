@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "fasipe/Castlevania-COD-QOL",
   "name": "Castlevania-COD-QOL",
-  "game": null,
+  "game": "Castlevania: Curse of Darkness",
   "origin": "ps2",
   "igdb": null,
   "found": {

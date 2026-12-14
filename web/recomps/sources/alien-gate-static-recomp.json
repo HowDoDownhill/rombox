@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tools81/alien-gate-static-recomp",
+  "name": "alien-gate-static-recomp",
+  "game": "Philips CD-i game Alien Gate",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the Philips CD-i game Alien Gate to native Windows (bring your own disc image)",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "AlienGate-1.0.0-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

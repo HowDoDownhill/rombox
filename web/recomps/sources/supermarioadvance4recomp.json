@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "mstan/SuperMarioAdvance4Recomp",
+  "name": "SuperMarioAdvance4Recomp",
+  "game": "Super Mario Advance 4: Super Mario Bros. 3",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Super Mario Advance 4: Super Mario Bros. 3 · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 31,
+    "release": "v0.0.10",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SuperMarioAdvance4Recomp-usa-windows-x64-v0.0.10.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

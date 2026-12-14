@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "spy-jam/MVP06-Plus",
+  "name": "MVP06-Plus",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "MVP 06: NCAA Baseball on Windows and SteamOS, with Xbox, PlayStation and GameCube controller support, matching button art and a launcher.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "beta-2",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "MVP06-Plus-Beta-2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

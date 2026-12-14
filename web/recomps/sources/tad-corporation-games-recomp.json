@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "mehmetraif/TAD-Corporation-Games-reComp",
+  "name": "TAD-Corporation-Games-reComp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Static recompiler and mod toolkit for TAD Corporation arcade games (Cabal, Toki, Blood Bros., Exzisus): 68000/Z80 recompilation, SDL3 frontend, 4- and 6-player Blood Bros., netplay through the libretro core, and the tadedit editor. Bring your own ROMs.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.0.4",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "TADreComp-windows-x64.zip",
+      "linux": "TADreComp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

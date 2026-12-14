@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sonicnext-dev/MarathonRecomp",
   "name": "MarathonRecomp",
-  "game": null,
+  "game": "Sonic the Hedgehog (2006)",
   "origin": "x360",
   "igdb": null,
   "found": {

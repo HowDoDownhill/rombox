@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "AACooper1/MM-Recomp-Music-Randomizer",
+  "name": "MM-Recomp-Music-Randomizer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A mod for Majora's Mask Recompiled to allow custom music, similar to MMR",
+    "license": "CC0-1.0",
+    "stars": 5,
+    "release": "v1.1.0",
+    "released": "2026-07-17",
+    "files": {
+      "windows": "mm_recomp_music_randomizer_v1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

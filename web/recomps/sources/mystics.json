@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "WeAreTommyBruh/Mystics",
+  "name": "Mystics",
+  "game": "Legaia 2: Duel Saga",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "Experimental static recomp of Legaia 2: Duel Saga (SLUS-20414)",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.1.7",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Mystics-v0.1.7-Windows-x64.zip",
+      "linux": "Mystics-v0.1.7-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

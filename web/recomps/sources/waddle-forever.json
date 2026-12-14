@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "nhaar/Waddle-Forever",
+  "name": "Waddle-Forever",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Singleplayer and playable digital archive version of Club Penguin",
+    "license": "NOASSERTION",
+    "stars": 229,
+    "release": "v1.5.1",
+    "released": "2026-09-07",
+    "files": {
+      "windows": "WaddleForever-Setup-1.5.1.exe",
+      "linux": "WaddleForeverClient-1.5.1.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MatzeLoCal/NOLF2",
+  "name": "NOLF2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "NOLF2 compiled for macOS 26 / Apple Silicon ",
+    "license": null,
+    "stars": 34,
+    "release": "0.7.6",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "NOLF2Launcher.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "cubikx/bomberman-ultra-live-recomp",
+  "name": "bomberman-ultra-live-recomp",
+  "game": "Bomberman Ultra",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.6",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "bomberman-ultra-live-recomp-v1.0.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

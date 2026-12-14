@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Sirhalo23/RidgeRacer6-Recompilation",
+  "name": "RidgeRacer6-Recompilation",
+  "game": "Ridge Racer 6",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of the Xbox 360 release for Ridge Racer 6 on PC",
+    "license": "BSD-3-Clause",
+    "stars": 137,
+    "release": "v0.1.5",
+    "released": "2026-10-09",
+    "files": {
+      "windows": "RidgeRacer6-PC-v0.1.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

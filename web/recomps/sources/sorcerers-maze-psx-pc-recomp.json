@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Bitsandbreakpoints/sorcerers-maze-psx-pc-recomp",
+  "name": "sorcerers-maze-psx-pc-recomp",
+  "game": "Sorcerer's Maze",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native Windows port of the PlayStation game Sorcerer's Maze - bring your own disc. No game files included.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "sorcerers-maze-pc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

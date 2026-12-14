@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kalasyan/fire-emblem-ss-recomp",
+  "name": "fire-emblem-ss-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.1",
+    "released": "2026-10-23",
+    "files": {
+      "linux": "Fire_Emblem_Sacred_Stones-eu-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

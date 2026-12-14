@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Blizz127/xenogears-decomp-port",
+  "name": "xenogears-decomp-port",
+  "game": "Xenogears",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Xenogears Decomp and Port",
+    "license": "NOASSERTION",
+    "stars": 16,
+    "release": "v0.7.96-preview",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "xenogears-v0.7.96-preview-windows-x64.zip",
+      "linux": "xenogears-v0.7.96-preview-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

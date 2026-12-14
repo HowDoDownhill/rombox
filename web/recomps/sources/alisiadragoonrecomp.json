@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ohackercego/AlisiaDragoonRecomp",
+  "name": "AlisiaDragoonRecomp",
+  "game": "Alisia Dragoon",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native x64 static recompilation of Alisia Dragoon (Sega Mega Drive) for Windows — 68K and Z80 run generated C. No ROM included.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "AlisiaDragoonRecomp-windows-x64-v0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

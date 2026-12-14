@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MHO-Revival/MHO-Executable-Decompressor",
+  "name": "MHO-Executable-Decompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "This tools permits to decompress the packed data inside of the game executable",
+    "license": "MIT",
+    "stars": 12,
+    "release": "1.0.0",
+    "released": "2022-04-14",
+    "files": {
+      "windows": "MHODecompressor.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

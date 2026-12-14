@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "wbalmung/Rugrats-Search-for-Reptar-Recomp",
+  "name": "Rugrats-Search-for-Reptar-Recomp",
+  "game": "Rugrats: Search for Reptar",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of Rugrats: Search for Reptar for the PS1.",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "pre-release-7.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "RugratsRecomp-PR-7.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ElKev118/ghostrecon2-recomp",
+  "name": "ghostrecon2-recomp",
+  "game": "Ghost Recon 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Tom Clancy's Ghost Recon 2 (Xbox) via static recompilation — Vulkan renderer, up to 6x resolution, SMAA, FSR 1. Bring your own game files",
+    "license": null,
+    "stars": 60,
+    "release": "v1.3",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "GhostRecon2-v1.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

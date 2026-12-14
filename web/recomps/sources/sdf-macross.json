@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Tzeentchnet/SDF_Macross",
+  "name": "Chou Jikuu Yousai Macross PC Recomp",
+  "game": "Choujikuu Yousai Macross",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Vulkan PC static recompilation research for Chou Jikuu Yousai Macross (PS2)",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "v0.1.3",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SDF_Macross-v0.1.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

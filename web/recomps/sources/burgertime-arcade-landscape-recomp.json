@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "darkuni/burgertime-arcade-landscape-recomp",
+  "name": "burgertime-arcade-landscape-recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation and landscape enhanced arcade game classic.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.4.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "burgertime.exe",
+      "linux": "BurgerTime-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

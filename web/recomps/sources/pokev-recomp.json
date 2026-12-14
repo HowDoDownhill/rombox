@@ -1,0 +1,31 @@
+{
+  "status": "rejected",
+  "repo": "didslima/PokeV-Recomp",
+  "name": "PokeV-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port and static recompiler for Pokémon Violet & Scarlet (Vulkan) — multi-game launcher, cheats, shared mods, independent saves",
+    "license": "NOASSERTION",
+    "stars": 26,
+    "release": "v0.18.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "PokeV-Recomp-windows-x64.zip",
+      "linux": "PokeV-Recomp-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

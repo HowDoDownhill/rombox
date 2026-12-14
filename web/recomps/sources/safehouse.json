@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "FridiNaTor1/SafeHouse",
+  "name": "SafeHouse",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "SafeHouse is a launcher and PC port project for all the Sly Cooper games.",
+    "license": null,
+    "stars": 254,
+    "release": "v0.4.189",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "SafeHouse-Launcher-Windows-x86_64-Portable.zip",
+      "linux": "SafeHouse-Launcher-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

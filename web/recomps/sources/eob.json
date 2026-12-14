@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Buyukcaglar/eob",
+  "name": "Eye of the Beholder Trilogy 64bit",
+  "game": "Eye of the Beholder",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Eye of the Beholder I-III (DOS) as one native 64-bit program. Bring your own game files.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v1.2.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "EOB64-v1.2.0-Windows-x64.zip",
+      "linux": "EOB64-v1.2.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Junior-Jones/Theme-Park-SNES-Static-Recomp",
+  "name": "Theme Park (SNES) Static Recompilation",
+  "game": "Theme Park",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 static recompilation of Theme Park (SNES), version 1.0.1. Original PAL ROM required; no ROM included.",
+    "license": "Zlib",
+    "stars": 5,
+    "release": "v1.0.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Theme-Park-SNES-Static-Recomp-1.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

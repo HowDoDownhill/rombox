@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "cheviman/outrunners-port",
+  "name": "outrunners-port",
+  "game": "OutRunners",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native port of OutRunners (Sega arcade, 1992) for PC and consoles, built on the verified C decompilation cheviman/outrunners-decomp. Bring your own ROM.",
+    "license": "BSD-3-Clause",
+    "stars": 161,
+    "release": "v1.4.4",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "outrunners-v1.4.4-windows-x64.zip",
+      "linux": "outrunners-v1.4.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Gamingwithgoose/UniversalUnityAssemblyDecompiler",
+  "name": "UniversalUnityAssemblyDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.2",
+    "released": "2026-07-09",
+    "files": {
+      "windows": "UniversalUnityAssemblyDumper.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

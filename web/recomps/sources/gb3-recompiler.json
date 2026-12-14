@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Jazzneo/gb3-recompiler",
+  "name": "gb3-recompiler",
+  "game": "GUNDAM BREAKER 3 BREAK EDITION",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 4,
+    "release": "v1.2.0",
+    "released": "2026-11-26",
+    "files": {
+      "linux": "GB3-Recompiler-v1.2.0-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "PepperBelly01/AARoaS-XBERecomp",
+  "name": "AARoaS-XBERecomp",
+  "game": "America's Army: Rise of a Soldier",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "xberecomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of America's Army: Rise of a Soldier (Xbox), made with Xbox XBE Recomp. No game assets included.",
+    "license": "MIT",
+    "stars": 25,
+    "release": "v1.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "AARoaS-1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

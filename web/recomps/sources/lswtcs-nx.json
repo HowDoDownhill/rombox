@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "lswtcs-nx/lswtcs-nx",
+  "name": "lswtcs-nx",
+  "game": "LEGO Star Wars: The Complete Saga",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native Nintendo Switch port of LEGO Star Wars: The Complete Saga, statically recompiled from the Xbox 360 version. Bring your own game files. Two-player co-op included.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v0.6.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "lswtcs-v0.6.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "chrissotraidis/kartpad",
+  "name": "kartpad",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Mario Kart Wii and Retro Rewind, native for Android, iOS, iPadOS and macOS, with an experimental tvOS preview.",
+    "license": "GPL-3.0",
+    "stars": 785,
+    "release": "v0.8.14",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "KartPad-v0.8.14-notices.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

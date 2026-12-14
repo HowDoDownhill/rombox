@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ClickingMaster/pokeheartgold-single-screen",
+  "name": "pokeheartgold-single-screen",
+  "game": "Pokémon HeartGold",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Single-screen decompilation build of Pokemon HeartGold/SoulSilver (pokeheartgold), the source for the ssrecomp single-screen recomp.",
+    "license": "MIT",
+    "stars": 110,
+    "release": "v0.1.4",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "pokeheartgold-single-screen-setup-windows-x86_64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

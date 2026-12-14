@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Alex4DB/bitcoin-0.1.0-launch-recomp",
+  "name": "bitcoin-0.1.0-launch-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Bitcoin v0.1.0 launch-day build (8-9 Jan 2009): a compatible reconstruction, not the original; Hal Finney's crash explained",
+    "license": null,
+    "stars": 0,
+    "release": "v1",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "bitcoin-0.1.0-reconstruction.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

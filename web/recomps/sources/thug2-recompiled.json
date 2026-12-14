@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/THUG2-Recompiled",
+  "name": "THUG2-Recompiled",
+  "game": "Tony Hawk's Underground 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Tony Hawk's Underground 2 (Xbox) by static recompilation. No game code or assets included.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.6.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "THUG2-v0.6.0-Windows-x64.zip",
+      "linux": "THUG2-v0.6.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "JuliaBinaryWrappers/DecompUtil_jll.jl",
+  "name": "DecompUtil_jll.jl",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "DecompUtil-v0.1.2+0",
+    "released": "2023-03-22",
+    "files": {
+      "linux": "DecompUtil-logs.v0.1.2.x86_64-linux-gnu.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

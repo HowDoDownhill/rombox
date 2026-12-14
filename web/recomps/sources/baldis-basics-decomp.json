@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Junimeek/baldis-basics-decomp",
+  "name": "baldis-basics-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A backup of Jumpman25 and PSPLeafFox's decompile of Baldi's Basics Classic",
+    "license": null,
+    "stars": 0,
+    "release": "party-decomp",
+    "released": "2026-07-05",
+    "files": {
+      "windows": "baldis_basics_1_year_birthday_bash_decompile_15.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

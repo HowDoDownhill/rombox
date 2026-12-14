@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "hokagocafe/open-amagami",
+  "name": "open-amagami",
+  "game": null,
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Amagami (PS Vita) on Windows from your own copy of the game. A non-profit fan project.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.3.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "open-amagami-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

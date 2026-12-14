@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Mwrnk/desktop-melee",
+  "name": "desktop-melee",
+  "game": "Desktop Dungeons",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Super Smash Bros. Melee on your Mac's desktop: fighters on the Dock, screen edges as blastzones. Built on the Melee decompilation via melee-pc. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 49,
+    "release": "v0.1.3",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "Desktop-Melee-0.1.3-windows-x86_64.zip",
+      "linux": "Desktop-Melee-0.1.3-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

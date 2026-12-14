@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "SerenityG4K/SpaceAnimalsRecomp",
+  "name": "SpaceAnimalsRecomp",
+  "game": "Star Fox",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "StarFox Remake [recompiled]: static recompilation of Star Fox (Nintendo Switch 2) into a native Windows app, built on your PC from your own copy. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 394,
+    "release": "v1.2.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "SpaceAnimalsRecomp-1.2.0-windows.zip",
+      "linux": "SpaceAnimalsRecomp-1.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

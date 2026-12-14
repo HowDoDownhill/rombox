@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ericodeoliveira/international-rally-championship-recomp",
+  "name": "international-rally-championship-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Static recompiler that turns International Rally Championship (1997) into a native 64-bit Windows game - no emulator, no CD. / Recompilador estático: IRC nativo no Windows moderno.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.0.1",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "IRC-Recompilador.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

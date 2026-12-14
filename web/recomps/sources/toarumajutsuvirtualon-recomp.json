@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "kitaaaaaa/ToaruMajutsuVirtualOn-recomp",
+  "name": "ToaruMajutsuVirtualOn-recomp",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation project for A Certain Magical Virtual-On M.S.B.S. Ver. 55.55 (PS4)",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "release": "v0.1.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "vox-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

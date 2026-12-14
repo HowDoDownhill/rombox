@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "vxz-dev/Dragon-Quest-Mori-Mori-Recompilation-",
+  "name": "Dragon-Quest-Mori-Mori-Recompilation-",
+  "game": "Slime MoriMori Dragon Quest",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "Dragon Quest Mori Mori Recompilation for PC",
+    "license": null,
+    "stars": 2,
+    "release": "release",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "SlimeMoriMoriRecomp_Release-1.0.0-win64.zip",
+      "linux": "SlimeMoriMoriRecomp_Release-1.0.0-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

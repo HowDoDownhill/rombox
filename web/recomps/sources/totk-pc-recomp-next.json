@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "naufalalamsyah453/Totk-pc-recomp-next",
+  "name": "Totk-pc-recomp-next",
+  "game": "Tears of the Kingdom",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Tears of the Kingdom to native Windows/Linux x86-64 with Vulkan. Personal next fork: native in-game Options (SavageWind-style), CI/CD + automatic Windows releases. Game files not included.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.3.10-1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "TotK-Setup-v0.3.10-1-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

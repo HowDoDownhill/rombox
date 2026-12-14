@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Cybermoon14/xc3-ns2-recomp",
   "name": "xc3-ns2-recomp",
-  "game": null,
+  "game": "Xenoblade Chronicles 3",
   "origin": "switch2",
   "igdb": null,
   "found": {

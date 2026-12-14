@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "geralcinoj-ctrl/Celeste64-portmaster",
+  "name": "Celeste64-portmaster",
+  "game": "Celeste 64 for PortMaster",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native Port of Celeste 64 for PortMaster",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-01-31",
+    "files": {
+      "windows": "Celeste64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

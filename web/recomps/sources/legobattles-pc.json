@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "AgitationSkeleton/legobattles-pc",
+  "name": "LEGO Battles PC",
+  "game": "LEGO Battles",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native Windows port of LEGO Battles (Nintendo DS), recompiled from the game's own code. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "release": "v0.4.30",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "LegoBattles-PC-0.4.30.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

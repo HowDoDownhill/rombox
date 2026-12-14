@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "n0madic/Soulcalibur2HD-recomp",
+  "name": "Soulcalibur2HD-recomp",
+  "game": "SoulCalibur II HD Online",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Soulcalibur II HD native recompilation",
+    "license": "GPL-3.0",
+    "stars": 61,
+    "release": "v0.3.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "sc2hd-0.3.0-windows-x86_64.zip",
+      "linux": "sc2hd-0.3.0-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "bigevilmods/FInal-Fantasy-NSE-Recomp",
+  "name": "FInal-Fantasy-NSE-Recomp",
+  "game": "Final Fantasy",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "FInal Fantasy NSE Static Recomp",
+    "license": null,
+    "stars": 1,
+    "release": "1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "FinalFantasy.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

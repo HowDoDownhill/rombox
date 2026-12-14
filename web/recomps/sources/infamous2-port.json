@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "SamiEnazi/infamous2-port",
   "name": "infamous2-port",
-  "game": null,
+  "game": "inFAMOUS 2",
   "origin": "ps3",
   "igdb": null,
   "found": {

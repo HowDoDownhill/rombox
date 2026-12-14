@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "reset-hightide/heros-shield-artwork-hd",
+  "name": "heros-shield-artwork-hd",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "\"recompiled\" in:description"
+    ],
+    "description": "🛡️ The Hero's Shield, straight from the official artwork. HD relief shield, Hyrule Warriors Young Link and mirror-steel gear for Zelda 64: Recompiled.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.2.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "Heros-Shield-Artwork-HD.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

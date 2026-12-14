@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "n64hub/super-smash-bros-recomp",
+  "name": "Super Smash Bros.: Recompiled",
+  "game": "Super Smash Bros.",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "AI-written static recompilation of Super Smash Bros. (N64, USA) for PC. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.14",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "SmashBrosRecompiled-v0.1.14-windows-x64.zip",
+      "linux": "SmashBrosRecompiled-v0.1.14-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "possessed1911/AATS-XEXRecomp",
+  "name": "AATS-XEXRecomp",
+  "game": "America's Army: True Soldiers",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial native PC port of America's Army: True Soldiers (Xbox 360) via static recompilation",
+    "license": null,
+    "stars": 2,
+    "release": "v1.2.0.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "aa_ts.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

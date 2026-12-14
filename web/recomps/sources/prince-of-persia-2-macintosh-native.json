@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Pessegos/prince-of-persia-2-macintosh-native",
+  "name": "Prince of Persia 2 Macintosh Native",
+  "game": "Prince of Persia 2: The Shadow & the Flame",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Native reimplementation of the Macintosh version of Prince of Persia 2.",
+    "license": "MIT",
+    "stars": 16,
+    "release": "v0.7",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "PoP2Mac-v0.7-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

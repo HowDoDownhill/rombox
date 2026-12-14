@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "harryw4444/fade_overlay_fix_gen1recomp",
+  "name": "fade_overlay_fix_gen1recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Fade Overlay Fix for bryanthaboi's Gen1Recomp Project",
+    "license": null,
+    "stars": 0,
+    "release": "FirstRelease",
+    "released": "2026-08-06",
+    "files": {
+      "windows": "face_overlay_fix.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

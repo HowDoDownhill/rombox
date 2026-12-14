@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "JojitaGamerHD/ArcadeKong-Recomp",
+  "name": "ArcadeKong-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Lanzador arcade en desarrollo para Windows y Android, con Arcade Bros 1983 Recomp como base de referencia.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.1-rc.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ArcadeKong-Recomp-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

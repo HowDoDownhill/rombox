@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "brayan0565/Nintendo-badge-arcade-recomp-pc-port",
+  "name": "Nintendo-badge-arcade-recomp-pc-port",
+  "game": "game!!!!!!!",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Nintendo badge arcade recomp pc port. You need to have your own version of the game!!!!!!!",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "nintendo-badge_arcade-recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "5C8/sk8pcport",
+  "name": "sk8pcport",
+  "game": "Skate",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of Skate (2007) for Windows and Linux, built from a decompilation. Bring your own game data.",
+    "license": null,
+    "stars": 6,
+    "release": "v1.0.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "sk8pcport-Windows-x86.zip",
+      "linux": "sk8pcport-Linux-x86.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

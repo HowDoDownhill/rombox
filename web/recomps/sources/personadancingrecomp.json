@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Ecstatic-Magician/PersonaDancingRecomp",
+  "name": "PersonaDancingRecomp",
+  "game": "Persona 5: Dancing in Starlight",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Persona Dancing Vita games running natively on PC, built on Project Nativ. Bring your own Vita dumps: no game data included.",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "release": "v0.9.1",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "PersonaDancingRecomp-P3D.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of TheLostPantheon/nativ"
+    ]
+  }
+}

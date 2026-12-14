@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "txdim25-del/Viva-Pinata-Recompiled-port",
+  "name": "Viva-Pinata-Recompiled-port",
+  "game": "Viva Pinata Xbox360",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Viva Pinata Xbox360 Recompiled port",
+    "license": null,
+    "stars": 3,
+    "release": "v0.1.0-beta",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "vivapinata-recompiled-xbox360-for-windwos-PC-010beta.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

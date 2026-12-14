@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Bluey683/Baldi-Decompile",
+  "name": "Baldi-Decompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "Relesae",
+    "released": "2025-07-15",
+    "files": {
+      "windows": "Assets.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

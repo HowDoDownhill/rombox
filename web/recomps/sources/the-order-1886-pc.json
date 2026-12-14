@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "JulioCacko/The-Order-1886_pc",
+  "name": "The-Order-1886_pc",
+  "game": "The Order: 1886",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC compatibility project for The Order: 1886 (PS4, CUSA00076). Windows launcher, Vulkan graphics. In development: 3D cinematics observed; gameplay validation ongoing. Uses your own dump; no game files included. | Projeto para PC em desenvolvimento; usa seu próprio dump.",
+    "license": "GPL-2.0",
+    "stars": 255,
+    "release": "v0.2.7",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "order1886-go-windows.zip",
+      "linux": "order1886-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of FelipePrado0/SpartanPort"
+    ]
+  }
+}

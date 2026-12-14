@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "nico3185/pixel_sorcery",
+  "name": "pixel_sorcery",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Hobbyist static recompiler: Sega Mega Drive / Genesis games (68000 + Z80) rebuilt as native C, checked against Genesis Plus GX at every controller poll. Non-commercial; no ROMs included.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.7.7",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "PixelSorcery-0.7.7-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

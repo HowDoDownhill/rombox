@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "wootbeer/PaxDino",
+  "name": "PaxDino",
+  "game": "Turok: Rage Wars",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Turok: Rage Wars Recomp and Modern PC Port",
+    "license": "GPL-3.0",
+    "stars": 22,
+    "release": "v0.1.10",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "PaxDino-0.1.10-beta-windows.zip",
+      "linux": "PaxDino-0.1.10-beta-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

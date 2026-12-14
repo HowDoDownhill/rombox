@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Dylan-Demolder/pascalpatch-plugins",
+  "name": "pascalpatch-plugins",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Plugins for PascalPatch, the offline mod loader for the Melee native port",
+    "license": null,
+    "stars": 0,
+    "release": "wavedash-trainer-v1.0.1",
+    "released": "2026-09-28",
+    "files": {
+      "windows": "wavedash-trainer-1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "KhabirTheGoat/gen1recomp-backup",
+  "name": "gen1recomp-backup",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "backup of the gen1 recomp",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.79",
+    "released": "2026-08-12",
+    "files": {
+      "windows": "gen1recomp-0.1.79-windows.zip",
+      "linux": "gen1recomp-0.1.79-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

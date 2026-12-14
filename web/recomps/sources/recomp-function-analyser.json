@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "LT-Schmiddy/recomp_function_analyser",
+  "name": "recomp_function_analyser",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "0.0.1",
+    "released": "2025-01-24",
+    "files": {
+      "windows": "assets.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

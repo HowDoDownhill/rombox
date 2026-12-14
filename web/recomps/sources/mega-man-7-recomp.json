@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Mega-Man-7-Recomp",
+  "name": "Mega-Man-7-Recomp",
+  "game": "Mega Man 7",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "An unofficial native Windows recompilation of Mega Man 7 (USA) for the SNES on modern PCs using your own legally obtained ROM. Features native gameplay, graphics, audio, and controls. No copyrighted game ROMs are included.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "MegaMan7-Windows-v0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kanppa/LuaDecompiler",
+  "name": "LuaDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A Lua Decompiler ",
+    "license": null,
+    "stars": 0,
+    "release": "v0.0.1",
+    "released": "2026-07-15",
+    "files": {
+      "windows": "LuaDecompiler-v0.0.1-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

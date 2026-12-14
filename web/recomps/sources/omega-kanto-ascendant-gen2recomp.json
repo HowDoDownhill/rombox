@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Ascedent-Omega/Omega-Kanto-Ascendant----Gen2Recomp",
+  "name": "Omega-Kanto-Ascendant----Gen2Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Kanto Omega Ascendant (KASC) on Gen2Recomp: a living 251-Pokémon Kanto for Pokémon Red, Blue and Yellow. By Team Omega Ascendant (Roxas2712 & OmegaDias).",
+    "license": null,
+    "stars": 0,
+    "release": "v6.7.35-rc.3",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "Kanto-Ascendant-6.7.35-rc.3-Universal.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "CX330Blake/human-decompiler",
+  "name": "human-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 9,
+    "release": "build-7",
+    "released": "2026-08-15",
+    "files": {
+      "windows": "human-decompiler-dist.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

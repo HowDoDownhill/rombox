@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Arkana-Mechanika-Studios/covert-action-enhanced",
+  "name": "covert-action-enhanced",
+  "game": "Sid Meier's Covert Action",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Sid Meier's Covert Action (1990) rewritten in C# as a native Windows program, faithful to the original. Bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v1.4.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "CovertAction-1.4.0-win-x64.zip",
+      "linux": "CovertAction-1.4.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

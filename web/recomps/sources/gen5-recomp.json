@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "danicenador/gen5-recomp",
+  "name": "gen5-recomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A static recompiler and Nintendo DS runtime for Pokémon Gen V (unofficial fan project)",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "gen5-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

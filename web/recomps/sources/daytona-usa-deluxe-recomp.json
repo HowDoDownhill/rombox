@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "MDashK/Daytona-USA-Deluxe-Recomp",
+  "name": "Daytona-USA-Deluxe-Recomp",
+  "game": "Daytona USA Deluxe",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of Daytona USA Deluxe to the PlayStation Vita, Xbox 360 and Windows.",
+    "license": null,
+    "stars": 18,
+    "release": "v1.10",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "DaytonaUSADX_Win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

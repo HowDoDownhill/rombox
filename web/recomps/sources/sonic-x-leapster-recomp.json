@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "IamMrUnemployed/sonic-x-leapster-recomp",
+  "name": "sonic-x-leapster-recomp",
+  "game": "Sonic X (LeapFrog Leapster)",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Sonic X Leapster recompilation for Windows x64. RecompStore edition; requires your own game data.",
+    "license": null,
+    "stars": 2,
+    "release": "windows",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "Sonic-X-Leapster-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

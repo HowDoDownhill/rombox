@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sageajnz-create/WhackedRecomp",
+  "name": "WhackedRecomp",
+  "game": "Whacked!",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Static x86-to-x64 recompilation of Whacked! (Original Xbox, 2002) for Windows and Linux (Bring Your Own Game)",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.0.4",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "WhackedRecomp-v1.0.4-Windows-x64.zip",
+      "linux": "WhackedRecomp-v1.0.4-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "pkgforge-dev/MegaMan64Recomp-AppImage",
+  "name": "MegaMan64Recomp-AppImage",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial AppImage of Mega Man 64 Recompiled [Maintainer=@Link4Electronics]",
+    "license": "MIT",
+    "stars": 2,
+    "release": "0.9.1@2026-12-02_1796197146",
+    "released": "2026-12-02",
+    "files": {
+      "linux": "MegaMan64Recompiled-0.9.1-anylinux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

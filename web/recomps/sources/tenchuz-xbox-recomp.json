@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Aulcreen/TenchuZ-Xbox-Recomp",
   "name": "TenchuZ-Xbox-Recomp",
-  "game": null,
+  "game": "Tenchu Z",
   "origin": "x360",
   "igdb": null,
   "found": {

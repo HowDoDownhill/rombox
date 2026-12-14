@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "efenlbnt/fitness-log-ios",
+  "name": "fitness-log-ios",
+  "game": "Android Fitness Log",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Offline-first workout log for iOS — SwiftUI, GRDB, HealthKit, Swift Charts. Native port of the Android Fitness Log.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "FitnessLog-1.0.0-simulator.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

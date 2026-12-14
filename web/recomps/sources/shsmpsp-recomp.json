@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Fantasy003/SHSMPSP-recomp",
+  "name": "SHSMPSP-recomp",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental Windows x64/Vulkan recompilation tools for Silent Hill Shattered Memories PSP. Requires a dump of your own ULUS10450 copy.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "betaV1",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "SHSMPSP.Builder_Windows_x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

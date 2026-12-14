@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ddagent/gen1recomp-battle-dex",
+  "name": "gen1recomp-battle-dex",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "In-battle Pokedex access for gen1recomp: SELECT reads the opponent, a DEX row in the PKMN menu reads your own.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.7.7",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "battle_dex-1.7.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

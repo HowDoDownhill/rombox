@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ramarivansyah/HMBTN-NativePort",
+  "name": "HMBTN-NativePort",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Ready-to-play builds of the Harvest Moon: Back to Nature native port for Windows x64, Linux x64 and Android, made by static recompilation - no emulator, no BIOS. This repository holds the release assets, the README and its logo only; the source stays private.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.2",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "HarvestMoonBTN-Windows-x64.zip",
+      "linux": "HarvestMoonBTN-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

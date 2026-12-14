@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "tvall43/metal-arms-pc-port",
+  "name": "metal-arms-pc-port",
+  "game": "Metal Arms: Glitch In The System",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 15,
+    "release": "R165",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "ma_win_release_r165_o2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

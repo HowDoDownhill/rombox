@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ignzio/CB2-Online",
+  "name": "CB2-Online",
+  "game": "CB2-Online: Crash Bandicoot 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "CB2-Online: Crash Bandicoot 2 (PS1) PC port with online multiplayer inside the original game. Bring your own game files.",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v0.8.6",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "Crash2-Server.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

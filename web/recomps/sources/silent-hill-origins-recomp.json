@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SirBraga/silent-hill-origins-recomp",
+  "name": "silent-hill-origins-recomp",
+  "game": "Silent Hill: Origins",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 25,
+    "release": "v1.0-windows",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "SilentHillOrigins-Recomp-Windows-1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

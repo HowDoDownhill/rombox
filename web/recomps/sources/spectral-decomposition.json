@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "CarlWhitfield/Spectral_decomposition",
+  "name": "Spectral_decomposition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2020-03-12",
+    "files": {
+      "windows": "Spectral_decomposition.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

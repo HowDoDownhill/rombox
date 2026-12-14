@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Raycrisis-Series-Termination-Recomp",
+  "name": "Raycrisis-Series-Termination-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan made port using mstan's psxrecomp tool and no offcial game assets and the bios as well as the game files arent included in this package.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-09-08",
+    "files": {
+      "windows": "Raycrisis.Series.Termination.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

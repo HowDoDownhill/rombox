@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "RFarrow9/ApocalypseRecomp",
+  "name": "ApocalypseRecomp",
+  "game": "Apocalypse",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Apocalypse: Recompiled for windows",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.1.0",
+    "released": "2026-09-26",
+    "files": {
+      "windows": "Apocalypse-Recompiled-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/CHDPS3Recomp",
+  "name": "Castlevania: Harmony of Despair PS3 Recomp",
+  "game": "Castlevania: Harmony of Despair",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Castlevania - Harmony of Despair PS3 Recomp",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "CHDPS3Recomp-v0.1.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "vitaslop/DinosaurPlanetRecomp-Vita",
+  "name": "DinosaurPlanetRecomp-Vita",
+  "game": "Dinosaur Planet",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial PS Vita port of Dinosaur Planet: Recompiled, made with AI assistance; not affiliated with the upstream project",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.8.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "DinosaurPlanetVita-ModConverter-v0.8.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

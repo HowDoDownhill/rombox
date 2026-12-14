@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Dekirai/MMXCM_PC",
+  "name": "MMXCM_PC",
+  "game": "Mega Man X Command Mission",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A native PC port of Mega Man X Command Mission",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "MMXCM_PC-0.1.0-1eabb60-win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

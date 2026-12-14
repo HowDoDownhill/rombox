@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Campfirecrucifix/scooby-doo-mystery-mayhem-pc",
+  "name": "scooby-doo-mystery-mayhem-pc",
+  "game": "Scooby-Doo! Mystery Mayhem",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Fan PC port of Scooby-Doo! Mystery Mayhem (PS2) in Rust/Bevy. No game assets: bring your own ISO.",
+    "license": null,
+    "stars": 16,
+    "release": "v1.0.0-rc.2",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "ScoobyMM-1.0.0-rc.2-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

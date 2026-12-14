@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "KongaTime/Dantes-Inferno-PS5-Port",
+  "name": "Dantes-Inferno-PS5-Port",
+  "game": "Dante's Inferno",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 8,
+    "release": "v1.3.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "Dantes.Inferno.PS5.Port.V1.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

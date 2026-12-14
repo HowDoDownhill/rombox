@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "giacomozama/live-and-recompiled",
   "name": "live-and-recompiled",
-  "game": null,
+  "game": "Conker: Live & Reloaded",
   "origin": "xbox",
   "igdb": null,
   "found": {

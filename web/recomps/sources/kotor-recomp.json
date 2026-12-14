@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "sp00nznet/kotor-recomp",
   "name": "kotor-recomp",
-  "game": null,
+  "game": "Star Wars: Knights of the Old Republic",
   "origin": null,
   "igdb": null,
   "found": {
@@ -24,5 +24,6 @@
       "no license",
       "only installers"
     ]
-  }
+  },
+  "waiting": "console unknown"
 }

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jorio/Bugdom2",
+  "name": "Bugdom2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Pangea Software’s Bugdom 2 for modern systems 🦗",
+    "license": "NOASSERTION",
+    "stars": 76,
+    "release": "v4.0.0",
+    "released": "2023-10-08",
+    "files": {
+      "windows": "Bugdom2-4.0.0-windows-x64.zip",
+      "linux": "Bugdom2-4.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

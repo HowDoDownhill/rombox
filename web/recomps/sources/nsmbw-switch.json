@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "schuler-ph/nsmbw-switch",
+  "name": "nsmbw-switch",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "New Super Mario Bros. Wii (NSMBW) as a native Nintendo Switch homebrew (.nro): static recompilation, no emulator, up to 4-player local multiplayer with Joy-Cons, ~60 fps docked with sys-clk. Build it from your own disc. Fork of WitherBlitz's NSMB Wii recompilation.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "v0.4.2",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "NsmbwSwitchBuilder-0.4.2-windows-x64.exe",
+      "linux": "NsmbwSwitchBuilder-0.4.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a Switch homebrew build, not a recomp of a game."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "drakenabarion/tombraider_pc",
+  "name": "tombraider_pc",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC implementation of Tomb Raider: Definitive Edition (PS4)",
+    "license": "GPL-2.0",
+    "stars": 6,
+    "release": "v0.3.0",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "tombraider-windows.zip",
+      "linux": "Tomb-Raider-DE-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

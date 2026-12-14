@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Dodonpachi-Recomp",
+  "name": "Dodonpachi-Recomp",
+  "game": "DoDonPachi",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native recompilation of DoDonPachi for Windows, Linux, and Steam Deck using arcade-decomp. Features a retro frontend, keyboard and controller support, and AppImage packaging. Experimental build with ongoing audio and performance improvements. Requires your own legally obtained ROM; no game assets included.",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "RetroFrontend-DoDonPachi-win64-experimental.zip",
+      "linux": "DoDonPachi-Frontend-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

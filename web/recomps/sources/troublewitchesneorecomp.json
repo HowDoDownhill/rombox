@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Danidark12/TroubleWitchesNeoRecomp",
+  "name": "TroubleWitchesNeoRecomp",
+  "game": "Trouble Witches Neo",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Trouble Witches Neo! (Xbox 360 XBLA) statically recompiled to native PC: Windows and Linux (Steam Deck experimental). Bring your own game files.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "1.0.3",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "TroubleWitchesNeoRecomp-1.0.3-windows-x64.zip",
+      "linux": "TroubleWitchesNeoRecomp-1.0.3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

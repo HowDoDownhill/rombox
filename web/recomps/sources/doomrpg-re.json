@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Erick194/DoomRPG-RE",
+  "name": "DoomRPG-RE",
+  "game": "Doom RPG",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Doom RPG Reverse Engineering By [GEC]",
+    "license": "GPL-3.0",
+    "stars": 169,
+    "release": "v.0.2.2",
+    "released": "2024-01-24",
+    "files": {
+      "windows": "DoomRPG_Port.-.v.0.2.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

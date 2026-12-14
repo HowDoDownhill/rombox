@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CapnJames95/gen1recomp-qol-suite",
+  "name": "gen1recomp-qol-suite",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "32 configurable components in one download; 31 per game.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.3.16",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "frlg-qol-suite-0.3.16.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

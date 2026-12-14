@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Nostalgia_Realm/RedCat-Kleuter-In-de-Supermarkt",
+  "host": "gitlab.com",
+  "name": "RedCat-Kleuter-In-de-Supermarkt",
+  "game": "RedCat Kleuter - In de Supermarkt",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab search:recompiled"
+    ],
+    "description": "Browser port of RedCat Kleuter - In de Supermarkt (Davilex, 2000): the original Director 6.5 projector and its Xtras recompiled from x86 to WebAssembly, running the original Lingo and game data unmodified. Includes the full decompile. Developed through AI-assisted reverse engineering with Claude.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "RedCat-Kleuter-In-de-Supermarkt-1.0.1-web.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

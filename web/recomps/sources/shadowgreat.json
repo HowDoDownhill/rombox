@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "CorrieDivitt/ShadowGreat",
+  "name": "ShadowGreat",
+  "game": "Shadowgate: MacVenture Series",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Shadowgate (NES) into a native Windows program",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v1.1.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Shadowgreat-1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

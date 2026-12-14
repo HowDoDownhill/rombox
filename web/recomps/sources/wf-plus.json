@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "okeBUDDY/wf-plus",
+  "name": "wf-plus",
+  "game": "Warning Forever",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Rust port of Warning Forever 1.08 for Windows and Android.",
+    "license": null,
+    "stars": 4,
+    "release": "v1.2.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "warning-forever-plus-1.2.0-windows-x64.zip",
+      "linux": "warning-forever-plus-1.2.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

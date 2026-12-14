@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "diegolix29/Grabhook",
+  "name": "Grabhook",
+  "game": "Fork of OOTR",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Fork of OOTR PC port",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "nightly",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "Hookshot-v0.0.0-0-g870ec2de-Windows-x64.zip",
+      "linux": "Hookshot-870ec2de-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

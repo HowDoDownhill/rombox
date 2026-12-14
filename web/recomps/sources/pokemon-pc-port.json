@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mingsenz955-code/pokemon-pc-port",
+  "name": "pokemon-pc-port",
+  "game": "Pocket Monster single-player",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native Windows PC port of Pocket Monster single-player (Tk/Pillow, original 1.20.4 data-driven runtime)",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.100",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "PocketPC-0.2.100-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

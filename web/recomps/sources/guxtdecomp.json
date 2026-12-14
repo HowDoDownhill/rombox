@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "alula/GuxtDecomp",
+  "name": "GuxtDecomp",
+  "game": "Guxt",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A decompilation of Guxt (v1.0.2.0, 2007 shmup by Studio Pixel)",
+    "license": null,
+    "stars": 5,
+    "release": "1.0.0-test2",
+    "released": "2021-11-15",
+    "files": {
+      "windows": "pxGame.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

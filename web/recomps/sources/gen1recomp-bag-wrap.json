@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "erereck/gen1recomp-bag-wrap",
+  "name": "gen1recomp-bag-wrap",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Circular item bag cursor navigation mod for Gen1Recomp.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-08-01",
+    "files": {
+      "windows": "erilab_bag_wrap.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

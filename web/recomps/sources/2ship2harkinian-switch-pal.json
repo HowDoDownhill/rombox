@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "Desperadas-G/2ship2harkinian-Switch-PAL",
+  "name": "2ship2harkinian-Switch-PAL",
+  "game": "2 Ship 2 Harkinian",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial Nintendo Switch port of 2 Ship 2 Harkinian (Majora's Mask PC port) with PAL 1.1 support: English, French, German, Spanish. No ROM included — you must own the game and dump your own cartridge.",
+    "license": "CC0-1.0",
+    "stars": 4,
+    "release": "v1.0.2",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "2Ship-Switch-PAL-v1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

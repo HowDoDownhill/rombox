@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "JinWooPT/Jinra-Recomp",
+  "name": "Jinra-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recompilador local do Ocarina of Time para Windows",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.9",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "Jinra-Recomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "MxAlfredo/dw3_port",
+  "name": "dw3_port",
+  "game": "Digimon World 3",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC/Android port of Digimon World 3 built from the dw3_decomp decompilation. Bring your own disc. Moddable.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v2.2.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "DW3Port-2.2.1-windows-portable.zip",
+      "linux": "DW3Port-2.2.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "CtRHome/CutTheRope-WindowsDecomp",
+  "name": "CutTheRope-WindowsDecomp",
+  "game": "Cut the Rope by gzhybfhhj",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompilation of the PC version of Cut the Rope by gzhybfhhj",
+    "license": null,
+    "stars": 15,
+    "release": "release",
+    "released": "2025-09-11",
+    "files": {
+      "windows": "WindowsCompiled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "console unknown"
+}

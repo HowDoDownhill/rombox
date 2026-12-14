@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "theclub654/ProjectCane",
+  "name": "ProjectCane",
+  "game": "Sly Cooper and the Thievius Raccoonus",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through reverse engineering.",
+    "license": null,
+    "stars": 419,
+    "release": "decompilation",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "ProjectCane-Windows-x64.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

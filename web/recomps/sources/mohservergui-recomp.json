@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "amir16yp/MOHServerGUI-recomp",
+  "name": "MOHServerGUI-recomp",
+  "game": "Medal of Honor Heroes UHS",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Decompilation/Recompilation of Medal of Honor Heroes UHS (User Hosted Server) GUI with additional features",
+    "license": null,
+    "stars": 1,
+    "release": "0.6",
+    "released": "2024-11-15",
+    "files": {
+      "windows": "MOHServer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "JRickey/BattleShip",
+  "name": "BattleShip",
+  "game": "Super Smash Bros.",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A smashin' port for PC, Mac, and Linux!",
+    "license": "NOASSERTION",
+    "stars": 553,
+    "release": "v1.6",
+    "released": "2026-08-12",
+    "files": {
+      "windows": "BattleShip-JP-windows.zip",
+      "linux": "BattleShip-JP-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

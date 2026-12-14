@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "kittycache9/OpenSA2",
+  "name": "OpenSA2",
+  "game": "A",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A native Sonic Adventure 2 port by static recompilation for Linux, Windows, and Android. Experimental source preview.",
+    "license": "GPL-3.0",
+    "stars": 66,
+    "release": "v0.1.0-alpha.7",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "OpenSA2-v0.1.0-alpha.7-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

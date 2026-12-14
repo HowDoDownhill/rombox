@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ilyakharlamov/Ghidra-Nes-Rom-Decompiler-Plugin",
+  "name": "Ghidra-Nes-Rom-Decompiler-Plugin",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Ghidra NES / Famicom ROM Decompiler Plugin",
+    "license": null,
+    "stars": 37,
+    "release": "2021-09-23.3",
+    "released": "2021-09-23",
+    "files": {
+      "windows": "ghidra_9.2.1_PUBLIC_20210923_Ghidra-Nes-Rom-Decompiler-Plugin.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

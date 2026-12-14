@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "springah/futari_recomp",
+  "name": "futari_recomp",
+  "game": "Mushihimesama Futari",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Mushihimesama Futari (Xbox 360) recompiled to native Windows and macOS on the ReXGlue SDK, with an opt-in Vulkan renderer (Renut). No game data included: build it from a copy you own.",
+    "license": "BSD-3-Clause",
+    "stars": 16,
+    "release": "v1.5.14",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Mushihimesama-Futari-PC-v1.5.14.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ADHD-TISM/N2O-Nitrous-Oxide-Recomp",
+  "name": "N2O-Nitrous-Oxide-Recomp",
+  "game": "N2O: Nitrous Oxide",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PC static recompilation of N2O: Nitrous Oxide (PS1). Bring your own disc.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "N2ONitrousOxide-v0.1.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

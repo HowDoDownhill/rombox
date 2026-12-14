@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "replayrevival/ste-recomp",
+  "name": "ste-recomp",
+  "game": "Godzilla: Save the Earth",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC static recompilation of Godzilla: Save the Earth (Xbox). Requires your own copy of the game. Alpha, work in progress.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "release": "v0.4.3-alpha",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "ReplayRevival-STE-v0.4.3-alpha-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "GnomeChimpsky/Draconus-Recomp",
+  "name": "Draconus-Recomp",
+  "game": "Draconus: Cult of the Wyrm",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of the 2000 Dreamcast game Draconus: Cult of the Wyrm (Dragon's Blood)",
+    "license": "GPL-2.0",
+    "stars": 7,
+    "release": "v1.2.7",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "DraconusRecomp-1.2.7-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

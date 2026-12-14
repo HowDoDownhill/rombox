@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/supermetroid-decomp-xbox",
+  "name": "supermetroid-decomp-xbox",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Run the snesrev/sm decompilation of Super Metroid on an Xbox Series in Developer Mode: the UWP port, as a recipe you apply to your own checkout. A patch over four files plus the WinRT pieces MSBuild needs. No ROM, no game assets, no binaries.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.4",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "supermetroid-decomp-xbox-1.0.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

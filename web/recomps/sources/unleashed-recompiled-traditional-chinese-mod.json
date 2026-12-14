@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "YuutaTsubasa/Unleashed-Recompiled-Traditional-Chinese-Mod",
+  "name": "Unleashed-Recompiled-Traditional-Chinese-Mod",
+  "game": "Traditional Chinese translation mod for Unleashed",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial Traditional Chinese (繁體中文) translation mod for Unleashed Recompiled (Sonic Unleashed PC port) — build it from your own game files",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.10",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "UnleashedTC_v1.10.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

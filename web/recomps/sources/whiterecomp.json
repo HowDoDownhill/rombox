@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "ps4star/WhiteRecomp",
+  "name": "WhiteRecomp",
+  "game": "Final Fantasy XIII",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "WhiteRecomp: builds FINAL FANTASY XIII from your Steam copy. Compiles for native Windows, macOS, Linux (ARM64 Supported), or Android.",
+    "license": "NOASSERTION",
+    "stars": 271,
+    "release": "v0.0.39",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "WhiteRecomp-v0.0.39-windows-x64.zip",
+      "linux": "WhiteRecomp-v0.0.39-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

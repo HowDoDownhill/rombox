@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "yuias/TOX2-recomp",
+  "name": "TOX2-recomp",
+  "game": "Tales of Xillia 2",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the PS3 title 'Tales of Xillia 2' for Windows/macOS (Apple Silicon)",
+    "license": "0BSD",
+    "stars": 5,
+    "release": "launcher-v2026.12.6",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "tox2-launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

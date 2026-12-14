@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "lesca-191204/killzone-shadowfall-pc",
+  "name": "killzone-shadowfall-pc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 392,
+    "release": "v0.8.1",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "KillzoneShadowFall-v0.8.1-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

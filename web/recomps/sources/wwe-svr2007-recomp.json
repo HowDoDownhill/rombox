@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "nefariousjosiah/WWE-SVR2007-RECOMP",
+  "name": "WWE-SVR2007-RECOMP",
+  "game": "WWE SmackDown vs. Raw 2007",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of WWE SmackDown vs. Raw 2007, working on Windows & Linux.",
+    "license": "GPL-3.0",
+    "stars": 35,
+    "release": "v3.0.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SVR2007-NATIVE.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Diehardgamer1983/Mega-Man-2-NES-Recomp",
+  "name": "Mega-Man-2-NES-Recomp",
+  "game": "Mega Man 2",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Mega Man 2 (NES) for native PC. Built with NESRecomp.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "MegaMan2NESRecomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

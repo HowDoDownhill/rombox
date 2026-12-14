@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ThatGuyMcd/Glover-R",
+  "name": "Glover-R",
+  "game": "Glover",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A Static Recompilation of Glover by ThatGuyMcd",
+    "license": "GPL-3.0",
+    "stars": 29,
+    "release": "v1.0.1",
+    "released": "2026-10-06",
+    "files": {
+      "windows": "Glover-R-1.0.1-Windows-x64.zip",
+      "linux": "Glover-R-1.0.1-Linux-x86_64-Portable.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

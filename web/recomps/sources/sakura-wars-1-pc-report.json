@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "johnnydcat/Sakura-Wars-1-PC-RePort",
+  "name": "Sakura-Wars-1-PC-RePort",
+  "game": "Sakura Wars 1",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A RePort of Sakura Wars 1 for the PC, based on a decompilation of the original PC port (with modern libraries and minor bugfixes/enhancements)",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0-hotfix2",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "sw1port-setup-v1.0-hotfix2-windows-x64.exe",
+      "linux": "sw1port-setup-v1.0-hotfix2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

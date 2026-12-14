@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mreimitz/qix-decomposition-tree",
+  "name": "qix-decomposition-tree",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "Release",
+    "released": "2026-04-07",
+    "files": {
+      "windows": "qdt-v49.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

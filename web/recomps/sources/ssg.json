@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "nmlgc/ssg",
+  "name": "ssg",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "秋霜玉 / Shuusou Gyoku",
+    "license": "MIT",
+    "stars": 36,
+    "release": "P0341",
+    "released": "2026-10-06",
+    "files": {
+      "windows": "GIAN07-2026-10-05.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived",
+      "fork of pbghogehoge/ssg"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

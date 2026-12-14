@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "darkuni/geometry-wars-wii-recomp",
+  "name": "geometry-wars-wii-recomp",
+  "game": "Geometry Wars: Galaxies",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A recompiled version of a Wii game.",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.5",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "GeometryWarsGalaxies-v0.5-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/ut99-recomp",
+  "name": "ut99-recomp",
+  "game": "Unreal Tournament",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Unreal Tournament (Epic, 1999; Steam v436) to native C, headed for a modern makeover: its own presenter, widescreen, a modern render device. Built on pcrecomp.",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "v0.1.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "UnrealTournament-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

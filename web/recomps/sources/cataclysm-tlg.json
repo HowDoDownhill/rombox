@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Cataclysm-TLG/Cataclysm-TLG",
+  "name": "Cataclysm-TLG",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Cataclysm: The Last Generation",
+    "license": "NOASSERTION",
+    "stars": 447,
+    "release": "cataclysm-tlg-1.0-2026-12-12-2113",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ctlg-windows-tiles-2026-12-12-2113.zip",
+      "linux": "ctlg-linux-curses-2026-12-12-2113.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

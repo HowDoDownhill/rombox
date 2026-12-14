@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "SickSartori/abyssport",
   "name": "abyssport",
-  "game": null,
+  "game": "Uncharted: Golden Abyss",
   "origin": "vita",
   "igdb": null,
   "found": {

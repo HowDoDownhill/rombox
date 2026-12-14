@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "SirL0LL0/TotalChaosAGA711Recomp",
+  "name": "TotalChaosAGA711Recomp",
+  "game": "Total Chaos AGA 7.11",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows, macOS and Linux port of Total Chaos AGA 7.11 (Amiga, James Conwell + Team Chaos, 2008) by static recompilation, with a full Italian translation. Installs from the free Aminet package.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.1.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "TotalChaosAGA711Recomp-v1.1.0-win64.zip",
+      "linux": "TotalChaosAGA711Recomp-1.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

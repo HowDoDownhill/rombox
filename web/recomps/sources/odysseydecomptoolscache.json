@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MonsterDruide1/OdysseyDecompToolsCache",
+  "name": "OdysseyDecompToolsCache",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Prebuilt binaries of tools and compilers for https://github.com/MonsterDruide1/OdysseyDecomp.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.2.6",
+    "released": "2026-09-22",
+    "files": {
+      "linux": "OdysseyDecomp-binaries_x86_64-Linux.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

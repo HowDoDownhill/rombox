@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "TheBozos/FightingForOnePiece_Recomp",
+  "name": "FightingForOnePiece_Recomp",
+  "game": "Fighting For One Piece",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Fighting for One Piece (Japan) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "FightingForOnePiece_Recomp-0.2.0.zip",
+      "linux": "FightingForOnePiece_Recomp-0.2.0-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

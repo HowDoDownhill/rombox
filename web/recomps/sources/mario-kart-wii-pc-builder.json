@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MarcPique/mario-kart-wii-pc-builder",
+  "name": "mario-kart-wii-pc-builder",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Compila tu disco PAL de Mario Kart Wii para Windows: opciones nativas, idioma en vivo y Retro WFC. No incluye ROM.",
+    "license": "GPL-3.0",
+    "stars": 34,
+    "release": "v1.2.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "MKWii-PC-Builder.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

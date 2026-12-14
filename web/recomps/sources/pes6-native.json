@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "iptory/pes6-native",
+  "name": "pes6-native",
+  "game": "PES6",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "ReXGlue build harness for a native Windows x64 recompilation of PES6. No game data, generated code, or binaries.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v1.0.3",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "PES6Builder.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

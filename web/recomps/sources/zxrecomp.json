@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "NephilimDM/zxrecomp",
+  "name": "zxrecomp",
+  "game": "ZX Spin",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompiler for ZX Spectrum games: native PC programs built from your own tapes",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.4.6",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "ZXRecomp-v0.4.6.zip",
+      "linux": "ZXRecomp-v0.4.6-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

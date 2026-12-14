@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "gage-marshall/newscc",
+  "name": "newscc",
+  "game": "Sony NEWS-OS MIPS compilers 2.11",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Sony NEWS-OS MIPS compilers 2.11 recompiled for modern hosts, with a compiler fingerprinting tool.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.2.0",
+    "released": "2026-11-28",
+    "files": {
+      "linux": "newscc-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

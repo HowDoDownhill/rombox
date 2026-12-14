@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "AirportSource/COD-Zombies-IOS-Recompiled",
+  "name": "COD-Zombies-IOS-Recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Independent Windows x64 recompilation and Android ARM32 runtime for Call of Duty: Zombies (iOS 1.5.0). Bring your own IPA.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.3.14",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "COD-Zombies-Recompiled-Windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Jeffsteelflex/nightfire-port",
+  "name": "nightfire-port",
+  "game": "007: Nightfire",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of 007: Nightfire (PS2), rebuilt from the game's own executables. No game data included: bring your own copy.",
+    "license": null,
+    "stars": 17,
+    "release": "v0.5",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "Nightfire-PC-0.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

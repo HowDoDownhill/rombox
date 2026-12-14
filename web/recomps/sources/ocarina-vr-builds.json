@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jamesmthorp-gif/ocarina-vr-builds",
+  "name": "ocarina-vr-builds",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Windows downloads: Lichii 3D Cinema for the Switch 2 remake, and the unofficial Ship of Harkinian VR mod for Harbour Masters’ original-game PC port.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.3.0",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "Lichii.3D.Cinema.Build386.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

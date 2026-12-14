@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "misterrageguy-cyber/OoT2026-PC-Recomp",
+  "name": "OoT2026-PC-Recomp",
+  "game": "The Legend of Zelda: Ocarina of Time",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Ocarina of Time — PC Native Build. Website moved to ocarina-pc-native-build.github.io. Development progress and reported test results; no playable release yet.",
+    "license": "GPL-3.0",
+    "stars": 46,
+    "release": "v1.1.10",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Ocarina-Reborn-Alpha-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

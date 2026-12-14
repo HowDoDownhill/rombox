@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/flashmx-recomp",
+  "name": "flashmx-recomp",
+  "game": "Macromedia Flash MX 2004",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Macromedia Flash MX 2004 (pcrecomp native32): opens the authoring window; exported .swf byte-identical to the original's. Bring your own licensed copy and serial.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "FlashMX-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

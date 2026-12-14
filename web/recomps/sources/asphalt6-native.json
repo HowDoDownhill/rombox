@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mrbaazzman/Asphalt6-Native",
+  "name": "Asphalt6-Native",
+  "game": "Asphalt 6: Adrenaline HD",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows x86-64 static recompilation port of Asphalt 6: Adrenaline HD (v3.7.0)",
+    "license": "MIT",
+    "stars": 16,
+    "release": "v0.0.9",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Asphalt6_Installer.exe"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

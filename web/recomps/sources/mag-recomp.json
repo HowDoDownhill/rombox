@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "tekulvw/mag-recomp",
+  "name": "mag-recomp",
+  "game": "MAG",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 12,
+    "release": "v0.18.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "mag-installer-v0.18.0-windows-x86_64.zip",
+      "linux": "mag-installer-v0.18.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

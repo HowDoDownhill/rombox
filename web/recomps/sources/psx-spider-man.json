@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/psx-spider-man",
+  "name": "psx-spider-man",
+  "game": "Spider-Man",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A native PC port of Spider-Man (PSX, SLUS_008.75) via static recompilation, built on the psxport framework. Work in progress.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.2.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Spider-Man_Classic_Collection-v0.2.0-windows-x86_64.zip",
+      "linux": "Spider-Man_Classic_Collection-v0.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

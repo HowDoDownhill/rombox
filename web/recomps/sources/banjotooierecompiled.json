@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Vidanox/BanjoTooieRecompiled",
+  "name": "BanjoTooieRecompiled",
+  "game": "Banjo-Tooie",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 42,
+    "release": "v1.0.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "BanjoTooieRecompiled-windows-x64.zip",
+      "linux": "BanjoTooieRecompiled-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

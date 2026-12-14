@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "MDashK/SegaRallyChampionshipPC",
+  "name": "SegaRallyChampionshipPC",
+  "game": "Sega Rally Championship",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of Sega Rally Championship PC to the PlayStation Vita, Xbox 360 and Windows",
+    "license": null,
+    "stars": 22,
+    "release": "v1.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "SegaRallyChPC_Win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

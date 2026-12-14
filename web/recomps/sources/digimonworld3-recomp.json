@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ArmDucks/DigimonWorld3-Recomp",
   "name": "DigimonWorld3-Recomp",
-  "game": null,
+  "game": "Digimon World 3",
   "origin": "ps1",
   "igdb": null,
   "found": {

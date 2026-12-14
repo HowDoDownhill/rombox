@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "edremix/Donkey-Kong-Arcade-PC-Port",
+  "name": "Donkey-Kong-Arcade-PC-Port",
+  "game": "Donkey Kong",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Standalone arcade reimplementation by edremix. ROM-free source and Windows installer; requires a user-supplied supported dkong.zip. No ROMs or extracted game assets are distributed.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.1.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DonkeyKong-v1.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

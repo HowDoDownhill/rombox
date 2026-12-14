@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Zorkats/G-Diffuser",
+  "name": "G-Diffuser",
+  "game": "F-Zero X",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC Port of F-Zero X based on the decompilation of inspectredc.",
+    "license": "NOASSERTION",
+    "stars": 347,
+    "release": "nightly",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "G-Diffuser-v1.2.3-nightly.20261206.4acc361-windows-x64.zip",
+      "linux": "G-Diffuser-v1.2.3-nightly.20261206.4acc361-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

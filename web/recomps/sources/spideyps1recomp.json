@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "GTTeancum/SpideyPS1recomp",
+  "name": "SpideyPS1recomp",
+  "game": "Spider-Man 2: Enter Electro",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "[No longer updated] Native recompilations of Neversoft's PlayStation Spider-Man games, built with RecompOne. Preserved as-is.",
+    "license": null,
+    "stars": 74,
+    "release": "sm2-v1.2",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "Spider-Man-2-1.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "TheFunHero/SRGZ-PC",
+  "name": "SRGZ-PC",
+  "game": "Sonic Riders: Zero Gravity made with static",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A native PC port of Sonic Riders: Zero Gravity made with static recompilation.",
+    "license": null,
+    "stars": 12,
+    "release": "v1.2.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SRZG-PC.v1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

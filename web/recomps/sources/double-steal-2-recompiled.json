@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "AntAir267/double-steal-2-recompiled",
+  "name": "Double-S.T.E.A.L: The Second Clash Recompiled",
+  "game": "Double-S.T.E.A.L: The Second Clash",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native Linux version of Double-S.T.E.A.L: The Second Clash (Xbox, 2004), recompiled from your own copy. Alpha. No game code or data included.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.0-alpha",
+    "released": "2026-11-01",
+    "files": {
+      "linux": "Double-S.T.E.A.L_Recompiled-0.1.0-alpha-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Suuumiii/FE-Fates-SE-recomp",
+  "name": "FE-Fates-SE-recomp",
+  "game": "Fire Emblem Fates: Special Edition",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recomp project for Fire Emblem Fates Special Edition. No game files are present, everything is built from your game files.",
+    "license": "MIT",
+    "stars": 11,
+    "release": "Release",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "FE-Fates-SE-Recomp-Release.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

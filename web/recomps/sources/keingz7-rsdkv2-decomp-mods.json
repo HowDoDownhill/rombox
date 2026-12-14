@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "Keingz7/Keingz7-RSDKv2-Decomp-Mods",
+  "name": "Keingz7-RSDKv2-Decomp-Mods",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A compilation of my mods for Sonic Nexus.",
+    "license": null,
+    "stars": 0,
+    "release": "s2a-hud-v2",
+    "released": "2025-12-18",
+    "files": {
+      "windows": "acurrate_sonic_2_absolute_hud_v2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

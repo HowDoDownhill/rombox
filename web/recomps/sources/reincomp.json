@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "veritr1x/reincomp",
   "name": "reincomp",
-  "game": null,
+  "game": "NieR Re[in]carnation",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,5 +22,6 @@
     "has_recomplauncher_json": false,
     "igdb_name": null,
     "flags": []
-  }
+  },
+  "waiting": "console unknown"
 }

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AlfonsPistoletti/gen1recomp-mod-immersive-field-moves",
+  "name": "gen1recomp-mod-immersive-field-moves",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gen1Recomp Immersive Field Moves. No more HM slaves!",
+    "license": null,
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-10-08",
+    "files": {
+      "windows": "immersive_field_moves-1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

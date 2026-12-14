@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "CapnJames95/gen1recomp-gen3dualscreen",
+  "name": "gen1recomp-gen3dualscreen",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A companion display that brings the collection together.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.4.18",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "frlg_dual_screen-0.4.18.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

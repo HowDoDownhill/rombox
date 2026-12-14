@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Vmarcelo49/wpj2-recomp",
+  "name": "wpj2-recomp",
+  "game": "Wonder Project J2",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of Wonder Project J2 (ワープロジェクトJ2), Enix/Givro, 1996, N64. Built using the N64Recomp methodology with RT64 hardware-accelerated renderer.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "0.1.0-rc4",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "wpj2-windows-x64-0.1.0-rc4.zip",
+      "linux": "WPJ2-Recomp-full-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

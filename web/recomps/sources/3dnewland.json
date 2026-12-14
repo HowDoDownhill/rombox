@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "gminustwo/3DNewLand",
+  "name": "3DNewLand",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 154,
+    "release": "v0.1.7",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "3dnewland-0.1.7-windows-x64.zip",
+      "linux": "3dnewland-0.1.7-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "NoahBPeterson/mountandblade-decomp",
+  "name": "mountandblade-decomp",
+  "game": "Mount & Blade",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "decomp in:name"
+    ],
+    "description": "Matching decompilation of Mount & Blade 1.011 (mount&blade.exe), rebuilt with the original cl 13.10 compiler",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "release": "v0.1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "mountandblade-v0.1.0-windows-x86_64.zip",
+      "linux": "mountandblade-v0.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

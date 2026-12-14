@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ChiliEater/DreamTeamSoundTool-decompiled",
+  "name": "DreamTeamSoundTool-decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "V1.0.0",
+    "released": "2022-08-22",
+    "files": {
+      "windows": "DreamTeamSoundToolConsole-win-64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

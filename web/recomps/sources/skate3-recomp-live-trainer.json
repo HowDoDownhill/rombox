@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "glorjb/skate3-recomp-live-trainer",
+  "name": "skate3-recomp-live-trainer",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Standalone external Windows live physics trainer for Skate 3 Recompiled+ (TU3) — genuine 0.1x-10x skating speed, DualSense/Xbox overlay, right-click pin locks, and Hall of Meat controls",
+    "license": null,
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Skate3LiveTrainer-v1.1.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

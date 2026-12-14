@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "lucasliet/BattleShip-remix",
+  "name": "BattleShip-remix",
+  "game": "Smash Remix",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A smashin' remixed port for PC, Mac, Linux, Nintendo Switch and PS5!",
+    "license": "NOASSERTION",
+    "stars": 31,
+    "release": "v2.0.1-port.16",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "BattleShip-Remix-windows-x64.zip",
+      "linux": "BattleShip-Remix-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of JRickey/BattleShip"
+    ]
+  }
+}

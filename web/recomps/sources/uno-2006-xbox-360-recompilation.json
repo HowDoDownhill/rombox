@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BlashtedPC/Uno-2006-Xbox-360-Recompilation",
   "name": "Uno-2006-Xbox-360-Recompilation",
-  "game": null,
+  "game": "Uno",
   "origin": "x360",
   "igdb": null,
   "found": {

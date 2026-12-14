@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "MohandL3G/RecompVault",
+  "name": "RecompVault",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Empty",
+    "license": "MIT",
+    "stars": 0,
+    "release": "0.0.2-pre-release",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "RecompVault_0.0.2_x64-setup.exe",
+      "linux": "RecompVault_0.0.2_amd64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

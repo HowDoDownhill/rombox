@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "nicnacnic/Witchersplit-Recompile",
+  "name": "Witchersplit-Recompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A recompile of WitcherSplit by Phillipp the Cat, with an easy launcher included.",
+    "license": null,
+    "stars": 0,
+    "release": "4.0",
+    "released": "2020-11-01",
+    "files": {
+      "windows": "Witchersplit-Recompile-Version.4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

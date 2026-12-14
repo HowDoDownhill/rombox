@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "boricuapab/quest64tale-recompiled",
+  "name": "quest64tale-recompiled",
+  "game": "Quest 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 19,
+    "release": "v1.1.6",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "quest64tale-recompiled-win_v1.1.6.zip",
+      "linux": "quest64tale-recompiled-linux_v1.1.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "voodatari/Gods-Atari-Recomp",
+  "name": "Gods-Atari-Recomp",
+  "game": "Gods",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows and Linux port of Gods (Atari ST), statically recompiled from 68000 to C: widened 16:9 view, smooth 60 fps, Atari ST or Amiga sound and graphics, save states, gamepad. Needs your own game disks.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.7",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Gods-Atari-Recomp-v1.0.7-Windows-x64.zip",
+      "linux": "Gods-Atari-Recomp-v1.0.7-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

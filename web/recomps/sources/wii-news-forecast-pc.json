@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "TechAlberto/wii-news-forecast-pc",
+  "name": "wii-news-forecast-pc",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC ports of the Wii News Channel and Forecast Channel (PAL WiiLink), plus source",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "wii-news-forecast-pc-1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

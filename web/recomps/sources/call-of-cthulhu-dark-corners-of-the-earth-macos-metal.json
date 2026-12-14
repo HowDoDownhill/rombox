@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Alyx-ML/Call-of-Cthulhu-Dark-Corners-of-the-Earth-MacOS-Metal",
+  "name": "Call-of-Cthulhu-Dark-Corners-of-the-Earth-MacOS-Metal",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation of Call of Cthulhu: Dark Corners of the Earth to MacOS ",
+    "license": null,
+    "stars": 0,
+    "release": "v1.6.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Call.of.Cthulhu.DCoTE.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

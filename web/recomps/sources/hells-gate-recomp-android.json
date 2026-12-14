@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "deivid22srk/hells-gate-recomp-android",
+  "name": "hells-gate-recomp-android",
+  "game": "Dante's Inferno",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Dante's Inferno (Xbox 360) static recompilation port to Android (arm64-v8a) — ReXGlue SDK + SDL3 + Vulkan",
+    "license": null,
+    "stars": 3,
+    "release": "Log,",
+    "released": "2026-09-04",
+    "files": {
+      "windows": "log3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

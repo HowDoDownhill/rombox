@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "MadeinTaly/gen1recomp-childhood-myths-are-real",
+  "name": "gen1recomp-childhood-myths-are-real",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.3.0-beta.4",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "childhood_myths_are_real-0.3.0-beta.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

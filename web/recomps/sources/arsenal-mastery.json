@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AsobiCodes/arsenal-mastery",
+  "name": "arsenal-mastery",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Ratchet & Clank 3 style weapon levels for Ratchet & Clank 1: a script mod for RAC-RS, the PC port",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.3.3",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "arsenal-mastery-0.3.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

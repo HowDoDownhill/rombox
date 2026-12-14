@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "HopedWall/Hajinmon",
+  "name": "Hajinmon",
+  "game": "Dead or Alive 4",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Dead or Alive 4 for Windows and Linux",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v2.0.7",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "Hajinmon-2.0.7-x86_64.exe",
+      "linux": "Hajinmon-2.0.7-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

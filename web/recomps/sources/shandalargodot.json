@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "b0realis/ShandalarGodot",
+  "name": "ShandalarGodot",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open-source, from-scratch remake of MicroProse's 1997 Magic: The Gathering (Shandalar) in GDScript on Godot 4.7",
+    "license": "GPL-3.0",
+    "stars": 48,
+    "release": "v0.70.20",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Shandalar-0.70.20-windows64-with-skin.zip",
+      "linux": "Shandalar-0.70.20-linux64-with-skin.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

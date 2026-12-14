@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "RemakerGamee/rush2049-original-pc",
+  "name": "rush2049-original-pc",
+  "game": "San Francisco Rush 2049 N64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "San Francisco Rush 2049 N64 PC port for Windows. Original and Remastered EXE downloads, with or without libultraship / Dear ImGui settings. Bring your own US ROM; checked every launch. Experimental fan project.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.3.3",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Rush2049-Remastered-Libultraship-PC-v0.3.3-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

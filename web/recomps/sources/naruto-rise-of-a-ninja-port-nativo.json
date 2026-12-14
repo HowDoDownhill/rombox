@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Masterllgod/naruto-rise-of-a-ninja-port-nativo",
+  "name": "naruto-rise-of-a-ninja-port-nativo",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Naruto: Rise of a Ninja (Xbox 360) rodando nativamente no Android ARM64 — recompilação estática, Vulkan, 360p a 4K, FXAA/FSR",
+    "license": null,
+    "stars": 39,
+    "release": "v0.4",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "NarutoRiseOfANinja-PortNativo-v0.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

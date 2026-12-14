@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "notquite28/gravity-rush-recomp",
+  "name": "gravity-rush-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gravity Rush Android recompilation development, based on h5nlol/GRportStaticRecomp",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "bootstrap-v0.4.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "faad2-2.11.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

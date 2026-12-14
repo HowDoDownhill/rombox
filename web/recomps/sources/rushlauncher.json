@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "defaultdotcfg/rushlauncher",
+  "name": "rushlauncher",
+  "game": null,
+  "origin": "xone",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Port de Onrush (Xbox One) para Windows",
+    "license": "GPL-3.0",
+    "stars": 39,
+    "release": "v0.4.3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "rushlauncher-v0.4.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

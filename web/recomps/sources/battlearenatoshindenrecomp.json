@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mstan/BattleArenaToshindenRecomp",
+  "name": "BattleArenaToshindenRecomp",
+  "game": "Battle Arena Toshinden",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Battle Arena Toshinden (USA) static recompilation with optional adaptive widescreen, Extra Roster mods, and two-player rollback netplay.",
+    "license": "NOASSERTION",
+    "stars": 24,
+    "release": "v0.1.5",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "BattleArenaToshindenRecomp-v0.1.5-playtest-windows-x64.zip",
+      "linux": "BattleArenaToshindenRecomp-v0.1.5-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

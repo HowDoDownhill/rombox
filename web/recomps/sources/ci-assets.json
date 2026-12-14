@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "nsmbu-recomp/ci-assets",
+  "name": "ci-assets",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "CI build assets for nsmbu-recomp. Clang and AppImage runtime builds.",
+    "license": null,
+    "stars": 0,
+    "release": "sdl3",
+    "released": "2026-12-06",
+    "files": {
+      "linux": "sdl3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "wuzzy450/OpenRaven",
+  "name": "OpenRaven",
+  "game": "Halo: Fireteam Raven",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "Play the Halo: Fireteam Raven arcade game on PC. Free, open-source, native on Windows 10/11 and Linux: one-click setup, controller + keyboard, any resolution, max-quality graphics, FSR 2, frame generation, HDR10 and an in-game settings menu.",
+    "license": "MIT",
+    "stars": 66,
+    "release": "v1.1.5",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "OpenRaven.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

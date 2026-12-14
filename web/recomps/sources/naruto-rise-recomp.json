@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jorjbarbosa/naruto-rise-recomp",
+  "name": "naruto-rise-recomp",
+  "game": "Naruto: Rise of a Ninja",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 276,
+    "release": "v0.4.2-beta",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "naruto-rise-recomp-win-amd64.zip",
+      "linux": "NarutoRise-0.4.2-beta-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

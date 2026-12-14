@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "kxrxh/lollipop-chainsaw-recomp",
+  "name": "lollipop-chainsaw-recomp",
+  "game": "Lollipop Chainsaw",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "The original Xbox 360 version of Lollipop Chainsaw, recompiled for Windows with 60 FPS by default and adjustable render resolution",
+    "license": "BSD-3-Clause",
+    "stars": 10,
+    "release": "v0.1.25",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Lollipop-Chainsaw-Recomp-0.1.25-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

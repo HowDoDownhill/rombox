@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "yngvifreyr1810/PowerfulMoon",
+  "name": "PowerfulMoon",
+  "game": "Super Mario Odyssey",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Customized MIT fork of Power Moon Recomp 0.2.0: integrated Windows installer, VRR 120 fps fix, Switch 2 Pro Controller motion and rumble. No game files.",
+    "license": "NOASSERTION",
+    "stars": 27,
+    "release": "v1.4.4.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "PowerfulMoon-1.4.4.1-windows.zip",
+      "linux": "PowerfulMoon-1.4.4.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "liolu/Rayman-RR-usa-decomp",
+  "name": "Rayman-RR-usa-decomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Moved to liolu/All-nds-decomp-games (games/R/rayman-rr). Matching decompilation, archived.",
+    "license": "CC0-1.0",
+    "stars": 6,
+    "release": "runtime-v3",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "native-runtime-3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

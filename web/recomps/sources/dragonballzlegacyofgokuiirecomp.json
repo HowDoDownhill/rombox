@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/DragonBallZLegacyofGokuIIRecomp",
+  "name": "DragonBallZLegacyofGokuIIRecomp",
+  "game": "Dragon Ball Z: The Legacy of Goku II",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Dragon Ball Z: The Legacy of Goku II with Adaptive Widescreen · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "release": "v0.0.7",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "DragonBallZLegacyofGokuIIRecomp-usa-windows-x64-v0.0.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

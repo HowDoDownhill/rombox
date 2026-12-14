@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "RaccoonRecomp/ResidentEvilOutbreakRecompiled",
+  "name": "ResidentEvilOutbreakRecompiled",
+  "game": "Resident Evil Outbreak",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows PC port (static recompilation) of Resident Evil Outbreak File #1 (USA). Bring your own legal copy.",
+    "license": "MIT",
+    "stars": 42,
+    "release": "v1.5.1",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "ResidentEvilOutbreakRecompiled-1.5.1-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

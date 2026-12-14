@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "techman771/nier-recomp",
+  "name": "nier-recomp",
+  "game": "NieR",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of NieR (Xbox 360) into a native Windows port, with Direct3D 12 rendering, high frame rates, FSR upscaling and Steam Deck support. Requires your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.7.2",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "NieR-Gestalt-Recompiled-0.7.2-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

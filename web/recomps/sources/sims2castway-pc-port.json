@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "SuperTimmothy/Sims2Castway-PC-Port",
+  "name": "Sims2Castway-PC-Port",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "The Sims 2 Castway PC-Port(PS2)",
+    "license": "Unlicense",
+    "stars": 0,
+    "release": "v0.2.9-1",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "Castaway-Windows11-x64-Experimental.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

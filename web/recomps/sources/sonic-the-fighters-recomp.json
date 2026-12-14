@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ZinexDa/sonic-the-fighters-recomp",
+  "name": "sonic-the-fighters-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Sonic the Fighters (Xbox 360 XBLA) static PowerPC-to-C++ recompilation for Windows/Linux PC and Android (arm64-v8a + Vulkan) with custom launchers, widescreen, and optimizations.",
+    "license": null,
+    "stars": 12,
+    "release": "v1.0.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Sonic-the-Fighters-v1.0.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sal063/Ace-Combat-5-Static-recompilation",
+  "name": "Ace-Combat-5-Static-recompilation",
+  "game": "Ace Combat 5: The Unsung War",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A Static recompilation of Ace Combat 5 with native rendering",
+    "license": "Apache-2.0",
+    "stars": 169,
+    "release": "V3.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "Release.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

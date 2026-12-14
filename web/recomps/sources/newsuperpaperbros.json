@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "josiahg2502-glitch/NewSuperPaperBros",
+  "name": "NewSuperPaperBros",
+  "game": "Super Paper Mario",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Super Paper Mario (Wii) by static recompilation: 4K, cinematic widescreen, 120 fps, HQ music, HD textures, gamepad and pointer support. Bring your own disc.",
+    "license": null,
+    "stars": 219,
+    "release": "v1.0.8",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "NewSuperPaperBros.zip",
+      "linux": "NewSuperPaperBros-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

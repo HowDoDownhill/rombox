@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "matfsouza/sh3vita",
+  "name": "sh3vita",
+  "game": null,
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Silent Hill 3 (PC) for PS Vita - unofficial fan port by static recompilation. Bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 27,
+    "release": "v1.2",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "sh3prep.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

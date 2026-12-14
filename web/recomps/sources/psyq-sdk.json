@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "nicoSWD/psyq-sdk",
+  "name": "psyq-sdk",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "PsyQ PlayStation (PS1) SDK recomp",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-13",
+    "files": {
+      "linux": "psyq-sdk-v0.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

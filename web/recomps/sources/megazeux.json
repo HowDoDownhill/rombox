@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MegaZeux/megazeux",
+  "name": "megazeux",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Official MegaZeux git repository",
+    "license": "GPL-2.0",
+    "stars": 156,
+    "release": "v2.93d",
+    "released": "2025-06-09",
+    "files": {
+      "windows": "mzx293d-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

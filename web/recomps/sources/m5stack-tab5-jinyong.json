@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Octo-o-o-o/m5stack_tab5_jinyong",
+  "name": "m5stack_tab5_jinyong",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "《金庸群侠传》原生移植到 M5Stack Tab5 / ESP32-P4 · Native port of the 1996 DOS RPG Heroes of Jin Yong to M5Stack Tab5 (ESP-IDF). Bring your own game data.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-09-13",
+    "files": {
+      "windows": "tab5_jinyong-v0.1.0-elf.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

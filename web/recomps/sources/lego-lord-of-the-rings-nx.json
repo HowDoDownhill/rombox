@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "g-brrzzn/lego-lord-of-the-rings-nx",
+  "name": "lego-lord-of-the-rings-nx",
+  "game": "LEGO The Lord of the Rings",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native Nintendo Switch port of LEGO The Lord of the Rings, statically recompiled from the Xbox 360 version (work in progress). Bring your own game files.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "lotr-v0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

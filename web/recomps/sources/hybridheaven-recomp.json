@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "ogdanimal/HybridHeaven-Recomp",
+  "name": "Hybrid Heaven: Recompiled",
+  "game": "Hybrid Heaven",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native port of Hybrid Heaven (N64) via static recompilation. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "v1.0.1",
+    "released": "2026-10-04",
+    "files": {
+      "windows": "HybridHeaven-1.0.1-windows-x64.zip",
+      "linux": "HybridHeaven-1.0.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

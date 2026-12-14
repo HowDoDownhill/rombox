@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Sasiraj123/Uncharted-Multiplayer-on-PC",
+  "name": "Uncharted-Multiplayer-on-PC",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "Uncharted 3 multiplayer is back: free community server on PC, and on PS3 with one DNS (89.168.33.77).",
+    "license": "GPL-2.0",
+    "stars": 26,
+    "release": "v2026.12.13-2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Uncharted-Multiplayer-PC.zip",
+      "linux": "UnchartedMultiplayer-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Kanin-020/Brisa",
+  "name": "Brisa",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Compiler and manager for native PC ports in the style of EmuDeck, based on manifests.",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "release": "0.8.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "Brisa-win-x64.exe",
+      "linux": "Brisa-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

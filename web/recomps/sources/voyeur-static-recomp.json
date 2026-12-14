@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tools81/voyeur-static-recomp",
+  "name": "voyeur-static-recomp",
+  "game": "Philips CD-i game Voyeur",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Windows port of the Philips CD-i game Voyeur (static recompilation + HD edition). Bring your own disc.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "Voyeur-1.0.0-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

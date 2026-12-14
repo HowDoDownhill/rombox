@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/wing-commander-iv-the-price-of-freedom-recomp",
+  "name": "wing-commander-iv-the-price-of-freedom-recomp",
+  "game": "Wing Commander IV - The Price of Freedom",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Wing Commander IV - The Price of Freedom (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "wing-commander-iv-the-price-of-freedom-0.1.1-linux-x64.zip",
+      "linux": "wing-commander-iv-the-price-of-freedom-0.1.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

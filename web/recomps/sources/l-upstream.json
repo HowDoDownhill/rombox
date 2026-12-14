@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "juliotec/L-Upstream",
+  "name": "L-Upstream",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "nightly-3282-8761efa6",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "longshot-builder-nightly-3282-8761efa6-windows-x64-recomplauncher.zip",
+      "linux": "longshot-builder-nightly-3282-8761efa6-linux-x64-recomplauncher.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

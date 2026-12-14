@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "enrique363/voldorium",
+  "name": "Voldorium",
+  "game": "SoulCalibur",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows and Linux port of SoulCalibur (Dreamcast) by static recompilation: 16:9, online versus with rollback netcode (Windows and Linux play together). Requires your own legal disc dump; no game files included.",
+    "license": null,
+    "stars": 112,
+    "release": "v1.2.5",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Voldorium-1.2.5-windows.zip",
+      "linux": "Voldorium-1.2.5-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

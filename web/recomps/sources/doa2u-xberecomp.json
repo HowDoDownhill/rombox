@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "vini1264/DOA2U-XBERecomp",
+  "name": "DOA2U-XBERecomp",
+  "game": "Dead or Alive 2 Ultimate",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "xberecomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An unofficial original Xbox version PC port of Dead or Alive 2 Ultimate via static recompilation.",
+    "license": "MIT",
+    "stars": 16,
+    "release": "DOA2U-XBERecomp-V1",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "DOA2U-XBERecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

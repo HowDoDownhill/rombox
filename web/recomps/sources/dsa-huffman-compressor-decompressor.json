@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "8ZAKISHAN8/DSA-Huffman-Compressor-Decompressor",
+  "name": "DSA-Huffman-Compressor-Decompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A high-performance C/C++ Huffman Compression & Decompression tool featuring a custom Gumball-themed WinForms UI. Implements efficient data structures for lossless file optimization.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-05-11",
+    "files": {
+      "windows": "GUMBALL.APP.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

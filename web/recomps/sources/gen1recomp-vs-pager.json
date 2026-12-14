@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "ByronAndrade/gen1recomp-vs-pager",
+  "name": "gen1recomp-vs-pager",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Automatic postgame trainer rematches for Pokemon Red in Gen1Recomp.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "trainer_rematch_pager-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

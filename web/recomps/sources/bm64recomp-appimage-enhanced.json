@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "pkgforge-dev/BM64Recomp-AppImage-Enhanced",
+  "name": "BM64Recomp-AppImage-Enhanced",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial AppImage of Bomberman 64 Recompiled [Maintainer=@Link4Electronics]",
+    "license": "MIT",
+    "stars": 2,
+    "release": "1.0.0@2026-12-02_1796196858",
+    "released": "2026-12-02",
+    "files": {
+      "linux": "BM64Recompiled-1.0.0-anylinux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

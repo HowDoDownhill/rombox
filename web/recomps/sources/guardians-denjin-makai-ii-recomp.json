@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Guardians-Denjin-Makai-II-Recomp",
+  "name": "Guardians-Denjin-Makai-II-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Guardians / Denjin Makai II Native Recomp brings the 1995 Seta 2 arcade beat-'em-up to Windows, Linux, and Steam Deck. Features ahead-of-time Motorola 68000-to-C recompilation, native arcade hardware recreation, SDL2 frontend, configurable controls, and ongoing graphics, audio, and gameplay development.",
+    "license": "GPL-2.0",
+    "stars": 4,
+    "release": "v.0.1.0",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "Guardians-Windows-x86_64.zip",
+      "linux": "Guardians-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

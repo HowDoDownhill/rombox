@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Antidoteseries/FLAC-Recompress-Tool",
+  "name": "FLAC-Recompress-Tool",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recompress your music with the cross-platform PowerShell script to get the same quality and save your disk space!",
+    "license": "GPL-3.0",
+    "stars": 19,
+    "release": "v1.0.0",
+    "released": "2020-04-17",
+    "files": {
+      "windows": "FLAC-Recompress-Tool_1.0.0-en.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

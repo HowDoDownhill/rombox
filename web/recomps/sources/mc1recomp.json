@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "jcoker85/MC1Recomp",
+  "name": "MC1Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Midnight Club Street Racing PS2 Recomp built using ps2-native-recomp",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.1.4",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "MC1Recomp-0.1.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

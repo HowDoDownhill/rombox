@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "elasota/Aerofoil",
+  "name": "Aerofoil",
+  "game": "Glider PRO",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Multiplatform desktop/mobile/browser port of Glider PRO, the classic Macintosh paper airplane game",
+    "license": "GPL-2.0",
+    "stars": 99,
+    "release": "1.1.7",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "Aerofoil-1.1.7-win64-PDBs.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of softdorothy/GliderPRO"
+    ]
+  }
+}

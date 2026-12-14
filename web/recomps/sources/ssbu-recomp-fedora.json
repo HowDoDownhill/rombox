@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Jotas19/ssbu-recomp-fedora",
+  "name": "OpenSmash-Ultimate (ssbu-recomp)",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "SSBU-Recomp (OpenSmash-Ultimate) port Fedora + dump 13.0.2. Sin archivos del juego.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "runtime-a87457d",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "ssbu-runtime-a87457d617.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

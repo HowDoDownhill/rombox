@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "dalves408/nhlhitz2003recomp",
+  "name": "nhlhitz2003recomp",
+  "game": "NHL Hitz 20-03",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "NHL Hitz 2003 (Xbox) statically recompiled to native Windows x64: x86 XBE lifted to C with xboxrecomp, D3D11/XAudio2/XInput runtime. Work in progress, no game data included.",
+    "license": null,
+    "stars": 11,
+    "release": "v1.0.3",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "NHLHitz2003-1.0.3-Windows-x64.zip",
+      "linux": "NHLHitz2003-1.0.3-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

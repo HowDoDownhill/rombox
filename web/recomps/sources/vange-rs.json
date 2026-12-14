@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "kvark/vange-rs",
+  "name": "vange-rs",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Rusty Vangers clone",
+    "license": "Apache-2.0",
+    "stars": 493,
+    "release": "v0.4.0",
+    "released": "2026-04-15",
+    "files": {
+      "windows": "vangers-windows-latest.zip",
+      "linux": "vangers-ubuntu-latest.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

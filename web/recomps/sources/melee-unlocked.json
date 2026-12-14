@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Hero88go/melee-unlocked",
+  "name": "melee-unlocked",
+  "game": "Super Smash Bros. Melee",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Super Smash Bros. Melee as a true Source Port for Windows and Linux: compiled natively from its decompiled C source, no emulation, unlocked FPS, Slippi and YouGame rollback online (Ranked, Unranked, Friends, Doubles, Squad Strike). A Static Recomp engine is included. Version 1.0. Bring your own NTSC 1.02 ISO.",
+    "license": "GPL-3.0",
+    "stars": 237,
+    "release": "v1.0.80",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "MeleeUnlocked-1.0.80-win64.zip",
+      "linux": "MeleeUnlocked-1.0.80-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

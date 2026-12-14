@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "MiddleDucky/HP-POA-Xbox-Recomp",
+  "name": "HP: Prisoner of Azkaban Xbox Recomp",
+  "game": "Harry Potter and the Prisoner of Azkaban",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of Harry Potter and the Prisoner of Azkaban (Xbox) for PC",
+    "license": "MIT",
+    "stars": 21,
+    "release": "v0.2.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "hppoa_v0.2.1_windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

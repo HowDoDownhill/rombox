@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "krixsan/Animal-Crossing-New-Horizons-PC",
+  "name": "Animal-Crossing-New-Horizons-PC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:pc-port"
+    ],
+    "description": "Animal Crossing: New Horizons PC — Standalone Windows x64 Minimalist Launcher & Vulkan Runtime Player",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "Animal-Crossing-New-Horizons-PC-v1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

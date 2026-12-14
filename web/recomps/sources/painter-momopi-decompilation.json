@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Tenome/Painter-Momopi-Decompilation",
+  "name": "Painter-Momopi-Decompilation",
+  "game": "Painter Momopie",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Claude disassembly, decompilation, and PC port of Painter Mompie, for the Game Boy.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "game_win.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

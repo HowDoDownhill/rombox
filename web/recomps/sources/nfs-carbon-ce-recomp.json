@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "mkalkhoven-po/nfs-carbon-ce-recomp",
+  "name": "nfs-carbon-ce-recomp",
+  "game": "Need for Speed: Carbon Collector's Edition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Need for Speed: Carbon Collector's Edition (Xbox 360) statically recompiled for PC with the ReXGlue SDK. Bring your own disc image.",
+    "license": "NOASSERTION",
+    "stars": 25,
+    "release": "v0.76",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "NFS-Carbon-CE-Recompiled-v0.76.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

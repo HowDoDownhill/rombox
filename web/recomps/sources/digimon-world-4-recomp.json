@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "lorransouzaaguiar/Digimon-World-4-Recomp",
   "name": "Digimon-World-4-Recomp",
-  "game": null,
+  "game": "game",
   "origin": "xbox",
   "igdb": null,
   "found": {

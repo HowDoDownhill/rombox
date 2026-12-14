@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ADHD-TISM/Tenchu-Fatal-Shadows-Recomp",
+  "name": "Tenchu-Fatal-Shadows-Recomp",
+  "game": "Tenchu: Fatal Shadows",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Tenchu: Fatal Shadows (PS2) to native Windows. Very early, not playable. Bring your own game.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "TenchuFatalShadows-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

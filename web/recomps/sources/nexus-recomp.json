@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "vagenam/nexus-recomp",
+  "name": "nexus-recomp",
+  "game": "Ratchet & Clank: Into the Nexus",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Ratchet and Clank: Into the Nexus PC recomp",
+    "license": "MIT",
+    "stars": 25,
+    "release": "v0.3.1",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "Project-Raccoon-v0.3.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

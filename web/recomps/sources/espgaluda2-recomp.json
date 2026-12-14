@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "cerroverb/espgaluda2-recomp",
+  "name": "espgaluda2-recomp",
+  "game": "Espgaluda II Black Label",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Linux recompilation of Espgaluda II Black Label (Xbox 360) using ReXGlue",
+    "license": "BSD-3-Clause",
+    "stars": 9,
+    "release": "v1.3.0",
+    "released": "2026-11-02",
+    "files": {
+      "linux": "espgaluda2-recomp-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

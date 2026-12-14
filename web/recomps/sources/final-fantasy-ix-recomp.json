@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/final-fantasy-ix-recomp",
+  "name": "final-fantasy-ix-recomp",
+  "game": "Final Fantasy IX",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "final-fantasy-ix: source for the standalone setup release candidate",
+    "license": "NOASSERTION",
+    "stars": 25,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "final-fantasy-ix-0.1.4-windows-x64.zip",
+      "linux": "final-fantasy-ix-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

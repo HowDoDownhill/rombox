@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "wastelandgunner/pokemon-colosseum-recompiled",
+  "name": "pokemon-colosseum-recompiled",
+  "game": "Pokémon Colosseum",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Pokémon Colosseum: Recompiled. A heavily AI-assisted hobby reimplementation in Rust; not a serious project. No game data included.",
+    "license": null,
+    "stars": 4,
+    "release": "v0.6.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "colo-viewer.exe",
+      "linux": "colo-viewer-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

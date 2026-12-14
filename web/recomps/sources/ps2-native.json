@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "fabegalo/ps2-native",
+  "name": "ps2-native",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Experimental PlayStation 2 AOT recompilation and native runtime for Windows, Linux and macOS, aiming to preserve the original PS2 experience.",
+    "license": "BSD-3-Clause",
+    "stars": 2,
+    "release": "v0.1.0-alpha.2",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "ps2-native-0.1.0-alpha.2-windows-x64.zip",
+      "linux": "ps2-native-0.1.0-alpha.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

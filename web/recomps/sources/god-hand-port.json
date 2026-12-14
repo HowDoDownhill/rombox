@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ElGuaman/god-hand-port",
+  "name": "god-hand-port",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Port nativo para Windows de God Hand (PS2) mediante recompilación estática, con lanzador, 16:9, reescalado hasta 4K, 60 FPS y actualizador automático.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.5",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "GodHandPC-Update-0.1.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

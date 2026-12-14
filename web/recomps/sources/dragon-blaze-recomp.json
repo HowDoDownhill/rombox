@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Dragon-Blaze-Recomp",
+  "name": "Dragon-Blaze-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation project bringing Psikyo's classic arcade shoot 'em up Dragon Blaze to modern hardware. Designed for native Windows gameplay and Steam Deck/Linux support through an AppImage package, offering a new way to experience this classic vertical-scrolling shooter.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "DragonBlaze-Windows-x86_64.zip",
+      "linux": "DragonBlaze-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

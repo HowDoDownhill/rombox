@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Tzeentchnet/MetalGearAcid2-Recomp",
+  "name": "Metal Gear Acid 2 Recomp",
+  "game": "Metal Gear Acid 2",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Source-only Metal Gear Acid 2 PSP static recompilation project",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "v0.1.1",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "MetalGearAcid2-Recomp-v0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

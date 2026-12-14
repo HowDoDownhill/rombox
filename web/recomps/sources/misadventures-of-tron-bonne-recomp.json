@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/misadventures-of-tron-bonne-recomp",
+  "name": "misadventures-of-tron-bonne-recomp",
+  "game": "Misadventures of Tron Bonne",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of The Misadventures of Tron Bonne (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.1.3",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "misadventuresoftronbonne-0.1.3-windows-x64.zip",
+      "linux": "misadventuresoftronbonne-0.1.3-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

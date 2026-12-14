@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "LetramChi/kofxi-port",
+  "name": "kofxi-port",
+  "game": "King of Fighters XI",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native Windows x64 recompiled port of The King of Fighters XI (Atomiswave) powered by Vulkan and SDL3, featuring an in-game F2 menu, controller remapping, custom overlays, Flycast save import.",
+    "license": null,
+    "stars": 7,
+    "release": "v9.12.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "KOFXI_9.12.1_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

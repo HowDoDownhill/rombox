@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "imhlq/unicorn-overlord-rewards-5222",
+  "name": "unicorn-overlord-rewards-5222",
+  "game": "Unicorn Overlord",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unicorn Overlord PC port standalone reward mod: gold x5, EXP x2, honors x2, renown x2. Exact-build XML patches and reversible installer.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Fevrith-Rewards-5-2-2-2-v0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

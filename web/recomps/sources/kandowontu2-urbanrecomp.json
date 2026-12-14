@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "kandowontu2/UrbanRecomp",
+  "name": "UrbanRecomp",
+  "game": "SimCity",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Enhanced Urban Recomp fork: faster zone development and power refresh, 64-bit population, much larger maps, and full-widescreen mouse construction.",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "enhanced-v1.0.4",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "UrbanRecomp-enhanced-v1.0.4-windows-x64-single.exe",
+      "linux": "UrbanRecomp-enhanced-v1.0.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of blackerking/UrbanRecomp"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "fabioschmidt01/PokeL-ARecomp",
+  "name": "PokeL-ARecomp",
+  "game": "Pokémon Legends: Arceus",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 147,
+    "release": "v0.27.3",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "PokeL-ARecomp-windows-x64.zip",
+      "linux": "PokeL-ARecomp-v0.27.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

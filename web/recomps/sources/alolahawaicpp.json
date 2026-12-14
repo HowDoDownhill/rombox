@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "1iokjamfdjoiasd/AlolaHawaiCpp",
+  "name": "AlolaHawaiCpp",
+  "game": "Pokémon Sun",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation toolkit + PC frontend for 2016-2017 3DS titles. Bring your own dump: no game code, assets or keys included.",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "release": "v0.6.0-alpha",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "AlolaHawaiCpp-v0.6.0-alpha-windows-x64-install-or-update.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

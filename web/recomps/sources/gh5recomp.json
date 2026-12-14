@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElGuslml/GH5Recomp",
   "name": "GH5Recomp",
-  "game": null,
+  "game": "Guitar Hero 5",
   "origin": "x360",
   "igdb": null,
   "found": {

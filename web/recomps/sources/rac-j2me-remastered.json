@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "samioan/rac-j2me-remastered",
+  "name": "rac-j2me-remastered",
+  "game": "Ratchet & Clank: Clone Home",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Ratchet & Clank: Going Mobile and Clone Home, remastered for Windows. Native PC ports of the J2ME phone games with widescreen, high frame rates and gamepad support. Bring your own .jar.",
+    "license": null,
+    "stars": 15,
+    "release": "goingmobile-v1.0.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "GoingMobileRemastered-goingmobile-v1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

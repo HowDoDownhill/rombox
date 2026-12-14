@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "luisbraganca/ps2n",
+  "name": "ps2n",
+  "game": "Converts PlayStation 2 games into",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Converts PlayStation 2 games into native applications by ahead-of-time static recompilation, with PCSX2's core as the console.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.11",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "PS2Native-0.11-windows-x64.zip",
+      "linux": "PS2Native-0.11-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

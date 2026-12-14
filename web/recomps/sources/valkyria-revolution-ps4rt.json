@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "HekamiAeon/valkyria-revolution-ps4rt",
+  "name": "valkyria-revolution-ps4rt",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 18,
+    "release": "v1.3",
+    "released": "2026-11-19",
+    "files": {
+      "linux": "valkyria-revolution-linux-x86_64-a901bd2.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

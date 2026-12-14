@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/WormsWorldPartyRecomp",
+  "name": "WormsWorldPartyRecomp",
+  "game": "WormsWorldParty",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name"
+    ],
+    "description": "Worms World Party Recomp for Windows, Mac, and Linux",
+    "license": null,
+    "stars": 6,
+    "release": "Nightly",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "wwp-0.0.0-nightly-windows-x64.zip",
+      "linux": "wwp-0.0.0-nightly-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

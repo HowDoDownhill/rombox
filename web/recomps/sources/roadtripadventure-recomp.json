@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "silentsudin/RoadTripAdventure-recomp",
+  "name": "RoadTripAdventure-recomp",
+  "game": "Road Trip Adventure",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Road Trip (Choro Q HG 2) for macOS and Android, built from your own disc",
+    "license": "GPL-3.0",
+    "stars": 34,
+    "release": "v0.2.3",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "RoadTripRecomp-0.2.3-Windows-x64-DLSS-XeSS-addon.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

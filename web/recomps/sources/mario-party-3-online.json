@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "drwienerful/mario-party-3-online",
+  "name": "mario-party-3-online",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Online play for Mario Party 3: Recompiled: up to 4 players, connect with two codes, no server or router settings",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.12.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Mario-Party-3-Online.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

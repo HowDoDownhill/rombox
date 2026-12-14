@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Lorentz114514/SRWOGMDRecomp",
+  "name": "SRWOGMDRecomp",
+  "game": "Super Robot Wars OG: The Moon Dwellers",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 16,
+    "release": "v1.2.4",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "SRWOGMDRecomp-v1.2.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

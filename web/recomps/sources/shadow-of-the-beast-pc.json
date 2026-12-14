@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "saulob/shadow-of-the-beast-pc",
+  "name": "Shadow of the Beast PC Port",
+  "game": "Shadow of the Beast",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 49,
+    "release": "v0.1.0",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "ShadowOfTheBeastPC-v0.1.0-windows-x64.zip",
+      "linux": "ShadowOfTheBeastPC-v0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

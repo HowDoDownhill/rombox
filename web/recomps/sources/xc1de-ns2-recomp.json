@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "MorpheusCode117/xc1de-ns2-recomp",
+  "name": "xc1de-ns2-recomp",
+  "game": "Xenoblade Chronicles 1 DE",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Xenoblade Chronicles 1 DE (Nintendo Switch 2 Edition) to Windows + Vulkan. GPL-3.0, no game data included.",
+    "license": "GPL-3.0",
+    "stars": 58,
+    "release": "0.0.3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "XC1DE-package-dist-0.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

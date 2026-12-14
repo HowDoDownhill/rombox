@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Dvrkie13/SparkPark",
+  "name": "SparkPark",
+  "game": "Poképark Wii: Pikachu's Adventure",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of PokePark Wii: Pikachu's Adventure by static recompilation. No game data included.",
+    "license": "CC0-1.0",
+    "stars": 4,
+    "release": "v0.4.1-alpha",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "SparkPark-v0.4.1-alpha.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of MildRain479/PokePark-Wiicompiled"
+    ]
+  }
+}

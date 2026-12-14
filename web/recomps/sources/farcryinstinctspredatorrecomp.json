@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "bugcoder00/FarCryInstinctsPredatorRecomp",
+  "name": "FarCryInstinctsPredatorRecomp",
+  "game": "Far Cry Instincts Predator",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "PC port of Far Cry Instincts Predator (Xbox 360) by static recompilation. Fan project. No game files included.",
+    "license": "MIT",
+    "stars": 36,
+    "release": "v1.0.2",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "FarCryPredatorRecompLauncher_1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

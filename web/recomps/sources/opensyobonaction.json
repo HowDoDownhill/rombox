@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "akemin-dayo/OpenSyobonAction",
+  "name": "OpenSyobonAction",
+  "game": "Shobon no Action",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open Syobon Action (オープンしょぼんのアクション) is an open-source cross-platform port of the unforgiving Japanese platformer using SDL.",
+    "license": null,
+    "stars": 138,
+    "release": "RC3",
+    "released": "2017-07-06",
+    "files": {
+      "windows": "OpenSyobonAction-rc3-win32-bin.zip",
+      "linux": "OpenSyobonAction-rc3-linux32-bin.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

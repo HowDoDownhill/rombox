@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "AmarilloNL/ssx3-recomp",
   "name": "ssx3-recomp",
-  "game": null,
-  "origin": null,
+  "game": "SSX 3",
+  "origin": "xbox",
   "igdb": null,
   "found": {
     "where": [

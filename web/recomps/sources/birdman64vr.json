@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "CorrieDivitt/Birdman64VR",
+  "name": "Birdman64",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Birdman64 experimental VR implementation",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "Birdman64VR-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of NoahVl/Birdman64"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

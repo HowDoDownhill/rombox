@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Hyper-Street-Fighter-II-Recomp-",
+  "name": "Hyper Street Fighter II Recomp",
+  "game": "Hyper Street Fighter II: The Anniversary Edition",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A native PC port of Hyper Street Fighter II: The Anniversary Edition (Capcom, 2004), built with the cps2recomp toolkit.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.1.0-beta.1",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Hyper-Street-Fighter-II-windows-x64.zip",
+      "linux": "Hyper-Street-Fighter-II-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

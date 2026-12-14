@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Bitsandbreakpoints/american-pool-psx-pc-recomp",
+  "name": "american-pool-psx-pc-recomp",
+  "game": "American Pool",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native Windows port of the PlayStation game American Pool - bring your own disc. No game files included.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "american-pool-pc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

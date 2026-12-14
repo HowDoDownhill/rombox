@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Armored-Core-Recomp",
+  "name": "Armored-Core-Recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan made port or recomp of armored core  for the psx or ps1 provide your own rom or iso.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "v1.0.0",
+    "released": "2026-09-13",
+    "files": {
+      "windows": "Armored.Core.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

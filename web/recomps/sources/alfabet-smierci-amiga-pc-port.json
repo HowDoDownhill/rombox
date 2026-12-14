@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "pete-roman/alfabet-smierci_amiga-pc_port",
+  "name": "alfabet-smierci_amiga-pc_port",
+  "game": "1996 Polish Amiga adventure",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Port gry Alfabet Śmierci (Amiga AGA, 1996) na Windows, na oryginalnych dyskietkach. PC port of the 1996 Polish Amiga adventure.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.0",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "AlfabetSmierci-1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

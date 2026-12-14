@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "CorrieDivitt/Cool-Boarders-2-recomp",
+  "name": "psxrecomp.ico",
+  "game": "Cool Boarders 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.2.0-beta",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "CoolBoarders2Recomp-selfcompile-0.2.0-beta-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

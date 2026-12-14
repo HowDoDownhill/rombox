@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "otavix010/saints-row-pc",
+  "name": "saints-row-pc",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Saints Row (Xbox 360) — port nativo para PC por recompilação estática (ReXGlue). Gera a partir da sua .iso.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "shaders",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "shaders.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

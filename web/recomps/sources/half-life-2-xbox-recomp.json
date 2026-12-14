@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "AlexXT/Half-Life-2-Xbox-Recomp",
+  "name": "Half-Life-2-Xbox-Recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "release": "v0.1",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "hl2xbe-v0.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

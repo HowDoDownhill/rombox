@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "franalepe/WuhuCompiled",
+  "name": "WuhuCompiled",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Port nativo a PC (Windows x64 / Vulkan) por recompilación estática de Wii Sports y Wii Sports Resort con interpolación >60 FPS, menú Wii nativo e integración MotionPlus/PepoMote",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "WuhuCompiled-v1.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

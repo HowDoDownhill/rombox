@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/rush2-xbox",
+  "name": "rush2-xbox",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp"
+    ],
+    "description": "How to take a game from the N64Recomp + RT64 family to an Xbox Series in Developer Mode, using Rush 2 as the real case. The port is unfinished and the README says so; the recipe transfers to any game in that family.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.2.4",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "rush2-xbox-v1.2.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tools81/lost-eden-static-recomp",
+  "name": "lost-eden-static-recomp",
+  "game": "Lost Eden",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Lost Eden (Philips CD-i) for Windows - tools and runtime only, build from your own disc",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "LostEden-1.0.0-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

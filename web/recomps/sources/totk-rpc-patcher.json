@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ioMakaron/TotK-RPC-Patcher",
+  "name": "TotK-RPC-Patcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Discord Rich Presence patcher for TotK Recomp",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "TotK-Discord-Patcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

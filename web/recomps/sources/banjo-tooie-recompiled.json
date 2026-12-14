@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "solbakk47-a11y/Banjo-Tooie-Recompiled",
+  "name": "Banjo-Tooie-Recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Experimental public demo/test build of Banjo-Tooie: Recompiled. Requires a legally obtained Banjo-Tooie ROM.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "demo-v0.1",
+    "released": "2026-08-30",
+    "files": {
+      "linux": "Banjo-Tooie-Recompiled-Demo-v0.1-SteamOS-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

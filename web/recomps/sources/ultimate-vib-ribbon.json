@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "CorrieDivitt/Ultimate-Vib-Ribbon",
+  "name": "Ultimate-Vib-Ribbon",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Vib-Ribbon in VR",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v1.2.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Ultimate-Vib-Ribbon-Windows-1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

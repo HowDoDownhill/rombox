@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Adeelshah001/bof1-Recomp",
+  "name": "bof1-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Breath of Fire Recomp",
+    "license": null,
+    "stars": 1,
+    "release": "v0.4.8",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "BOF1R-v0.4.8-windows-x86_64.zip",
+      "linux": "BOF1R-v0.4.8-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "AgitationSkeleton/lsw2ds-pc",
+  "name": "lsw2ds-pc",
+  "game": "LEGO Star Wars II: The Original Trilogy",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "PC port of LEGO Star Wars II: The Original Trilogy (Nintendo DS) by static recompilation, with online play for 2-4 players. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.3.5",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "LSW2DS-PC-v0.3.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

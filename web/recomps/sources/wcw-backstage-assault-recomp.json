@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "khant735/WCW-Backstage-Assault-RECOMP",
+  "name": "WCW-Backstage-Assault-RECOMP",
+  "game": "WCW Backstage Assault",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native Windows x64 recompilation of WCW Backstage Assault (PS1), using PSXRecomp and technical research from WCW-Mayhem-RECOMP. Features controller support, FPS diagnostics, enhanced graphics and experimental widescreen/ultrawide modes. Planned improvements include free camera control, faster HDD loading and enhanced MDEC video playback.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.15B.3",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "WCW-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

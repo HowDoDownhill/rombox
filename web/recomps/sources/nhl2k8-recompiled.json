@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "anishchandra24/NHL2K8-Recompiled",
+  "name": "NHL2K8-Recompiled",
+  "game": "NHL 2K8",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial port of NHL 2K8 for the Xbox 360, to PC, done via static recompilation with the ReXGlue SDK. No game files are provided.",
+    "license": "GPL-3.0",
+    "stars": 17,
+    "release": "v1.4.0",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "NHL2K8-Recompiled-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

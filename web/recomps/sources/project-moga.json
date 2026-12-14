@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Kiridor123/Project-Moga",
+  "name": "Project-Moga",
+  "game": "Monster Hunter Tri",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Project Moga — Bifurcación multiplataforma (Windows, Linux y Android) de OceanTriRecomp: Monster Hunter Tri nativo AOT con crossplay online (MH3SP), transmog, cámara de objetivo y 120 FPS",
+    "license": "GPL-3.0",
+    "stars": 68,
+    "release": "v1.8.5",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Project-Moga-Windows-v1.8.5-x64.zip",
+      "linux": "Project-Moga-Linux-v1.8.5-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of krisztsa/OceanTriRecomp"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "BoneyKK/Bright-Dawn",
+  "name": "Bright-Dawn",
+  "game": "vibecoded gsdd",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "vibecoded gsdd pc port",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "release": "v0.1.0-pre.245",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "bright-dawn-windows-x86_64.zip",
+      "linux": "bright-dawn-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

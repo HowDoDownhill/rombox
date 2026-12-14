@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "An-Untitled-Developer/tetr.io-ASAR-Decompile",
+  "name": "tetr.io-ASAR-Decompile",
+  "game": "tetr.io",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Quick decomp of the app version of tetr.io",
+    "license": null,
+    "stars": 0,
+    "release": "use-this-PLEASE",
+    "released": "2025-06-11",
+    "files": {
+      "windows": "ASAR-Decompile.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

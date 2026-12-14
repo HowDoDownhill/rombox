@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "elripalda/adventure-pants-recomp",
+  "name": "adventure-pants-recomp",
+  "game": "The Fancy Pants Adventures",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "The Fancy Pants Adventures (Xbox Live Arcade) recompled to run natively on Windows. 4K, 60 FPS, RecompLancher ready.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "AdventurePantsRecomp-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

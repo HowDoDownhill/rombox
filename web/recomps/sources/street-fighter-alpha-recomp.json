@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Street-Fighter-Alpha-Recomp-",
+  "name": "Street Fighter Alpha Recomp",
+  "game": "Street Fighter Alpha: Warriors' Dreams",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of Street Fighter Alpha: Warriors' Dreams (CPS-2), recompiled from the arcade board's code with cps2recomp - no emulator. Bring your own sfa ROM set.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.1.0-beta.2",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Street-Fighter-Alpha-windows-x64.zip",
+      "linux": "Street-Fighter-Alpha-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

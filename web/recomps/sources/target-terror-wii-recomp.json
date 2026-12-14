@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "darkuni/target-terror-wii-recomp",
+  "name": "target-terror-wii-recomp",
+  "game": "Target: Terror",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of a Wii game.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v1.0",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "TargetTerror-v1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

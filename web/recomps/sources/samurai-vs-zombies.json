@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Decomp-And-Recomp/Samurai-Vs-Zombies",
+  "name": "Samurai-Vs-Zombies",
+  "game": "Samurai Vs Zombies by Glu",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "decomp in:name"
+    ],
+    "description": "Decompilation of Samurai Vs Zombies by Glu",
+    "license": null,
+    "stars": 32,
+    "release": "1.2",
+    "released": "2025-11-25",
+    "files": {
+      "windows": "Samurai.Vs.Zombies.PC.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "jval1972/Speed",
+  "name": "Speed",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Remake of the game Speed Haste",
+    "license": "GPL-2.0",
+    "stars": 35,
+    "release": "1.0.4.745",
+    "released": "2022-04-24",
+    "files": {
+      "windows": "GLSpeed_1.0.4.745_bin.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

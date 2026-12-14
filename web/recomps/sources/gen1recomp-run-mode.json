@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "masterwebx/gen1recomp-run-mode",
+  "name": "gen1recomp-run-mode",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Run Mode mod for gen1recomp",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v1.2.0",
+    "released": "2026-08-02",
+    "files": {
+      "windows": "RUN_MODE-1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

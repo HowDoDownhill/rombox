@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "ricecgames/banjo-tooie-recompiled-ptbr",
+  "name": "banjo-tooie-recompiled-ptbr",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Mod de tradução PT-BR para Banjo-Tooie Recompiled, pr Ricecgames.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.4",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "BanjoTooiePTBRRICEC.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

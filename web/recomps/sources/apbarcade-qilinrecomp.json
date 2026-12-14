@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/ApbArcade--QilinRecomp",
+  "name": "ApbArcade--QilinRecomp",
+  "game": "APB",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of APB (Atari arcade, 1987) by static recompilation: arcade-exact frames, CRT look, direct-drive wheel support, saved high scores.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.26.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ApbArcade--QilinRecomp-0.26.1-windows-x64.zip",
+      "linux": "ApbArcade--QilinRecomp-0.26.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

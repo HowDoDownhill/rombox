@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/gta2-recomp",
+  "name": "gta2-recomp",
+  "game": "Grand Theft Auto 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Grand Theft Auto 2 (DMA Design, 1999) to native C with pcrecomp. Bring your own copy.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "GTA2-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

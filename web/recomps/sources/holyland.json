@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "verdite-project/holyland",
+  "name": "holyland",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "AI driven attempt at porting King's Field: The Ancient City (SLUS-20318) to PC with a variety of improvements",
+    "license": "MIT",
+    "stars": 138,
+    "release": "v0.4.3",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Holyland-0.4.3-win-x64.zip",
+      "linux": "Holyland-0.4.3-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

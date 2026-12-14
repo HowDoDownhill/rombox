@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "marlonmikami/eppc",
+  "name": "eppc",
+  "game": "Eternal Poison",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "PC port of Eternal Poison",
+    "license": null,
+    "stars": 19,
+    "release": "v1.0.0-beta.5",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Eternal-Poison-Recomp-1.0.0-beta.5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

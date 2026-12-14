@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jorio/MightyMike",
+  "name": "MightyMike",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Pangea Software's Mighty Mike (Power Pete) for modern systems",
+    "license": "NOASSERTION",
+    "stars": 218,
+    "release": "v3.0.2",
+    "released": "2023-01-28",
+    "files": {
+      "windows": "MightyMike-3.0.2-windows-x64-hotfix.zip",
+      "linux": "MightyMike-3.0.2-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

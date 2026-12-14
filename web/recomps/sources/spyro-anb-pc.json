@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Starkka15/spyro-anb-pc",
+  "name": "spyro-anb-pc",
+  "game": "The Legend of Spyro: A New Beginning",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of The Legend of Spyro: A New Beginning (Xbox), statically recompiled. Bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 19,
+    "release": "v1.1.0",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "SpyroANB-PC-1.1.0-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "CaiusCodes/Breakdown-Xbox-PC-Recomp",
   "name": "Breakdown-Xbox-PC-Recomp",
-  "game": null,
+  "game": "Breakdown",
   "origin": "xbox",
   "igdb": null,
   "found": {

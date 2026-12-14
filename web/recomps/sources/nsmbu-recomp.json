@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "nsmbu-recomp/nsmbu-recomp",
   "name": "nsmbu-recomp",
-  "game": null,
+  "game": "New Super Mario Bros. U",
   "origin": "wiiu",
   "igdb": null,
   "found": {

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "an1n-dya/kururin",
+  "name": "kururin",
+  "game": "Kuru Kuru Kururin",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Functional decompilation of Kuru Kuru Kururin (GBA, Europe) with a native PC port. No game data included.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "kururin_pc_win32.zip",
+      "linux": "kururin_pc_linux_x86.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Junior-Jones/Rock-N-Roll-Racing-SNES-Static-Recomp",
+  "name": "Rock n' Roll Racing (SNES) Static Recompilation",
+  "game": "Rock n' Roll Racing",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Rock n' Roll Racing (SNES) for Windows 10 and 11. ROM not included.",
+    "license": "Zlib",
+    "stars": 6,
+    "release": "v1.0.0",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "Rock-N-Roll-Racing-SNES-Static-Recomp-1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "aitorcachero/SoE-Recomp",
+  "name": "SoE-Recomp",
+  "game": "Secret of Evermore",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.1.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Secret_of_Evermore_Recompiled_v1.1_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

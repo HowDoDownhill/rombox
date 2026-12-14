@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "VirtuaQuest/DOA-Xtreme-3rd",
+  "name": "DOA-Xtreme-3rd",
+  "game": "Dead or Alive Xtreme 3 Scarlet",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "A recomp of the switch version of Dead or Alive Xtreme 3",
+    "license": "MIT",
+    "stars": 21,
+    "release": "v0.1.7",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "DOAX3Recomp-v0.1.7-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

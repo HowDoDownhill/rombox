@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/vig8",
+  "name": "vig8",
+  "game": "Vigilante 8 Arcade",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Vigilante 8 Arcade (Xbox 360 XBLA) statically recompiled to native Windows x86-64 with ReXGlue. Bring your own copy.",
+    "license": "MIT",
+    "stars": 19,
+    "release": "v0.1.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "Vig8-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

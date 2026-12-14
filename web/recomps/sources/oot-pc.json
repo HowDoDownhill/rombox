@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "NovaOOT/OOT-PC",
+  "name": "OOT-PC",
+  "game": "Zelda: Ocarina of Time",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "WORK IN PROGRESS: OOT-PC, a native PC port of Zelda: Ocarina of Time (Switch 2 recomp, Vulkan) with a live debug menu: child/adult warps, save states, teleport, fly/hover/infinite Hover Boots, no void-out, items, magic, speedrun timer, clips with a second camera, and views of collision, invisible walls, load zones, triggers and death barriers.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.11.3",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "OOT-PC-Setup-0.11.3.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale",
+      "only installers"
+    ]
+  }
+}

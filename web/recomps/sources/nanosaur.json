@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jorio/Nanosaur",
+  "name": "Nanosaur",
+  "game": "Nanosaur",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Nanosaur source port 🦖",
+    "license": "NOASSERTION",
+    "stars": 480,
+    "release": "v1.4.4",
+    "released": "2023-02-05",
+    "files": {
+      "windows": "Nanosaur-1.4.4-windows-x64.zip",
+      "linux": "Nanosaur-1.4.4-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "760hdz-creator/Project-Gauntlet",
   "name": "Project-Gauntlet",
-  "game": null,
+  "game": "Project Gauntlet",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,5 +23,6 @@
     "flags": [
       "no license"
     ]
-  }
+  },
+  "waiting": "console unknown"
 }

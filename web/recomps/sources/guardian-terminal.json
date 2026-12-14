@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "chonkmaster-22/Guardian-Terminal",
+  "name": "Guardian-Terminal",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A simple mod manager and DLC loader for Savage Wind, the Breath of the Wild PC port. Grab mods from GameBanana merge them and play. Supports the DLC (you must own it). Free and fan-made, not affiliated with Nintendo. AND PLEASE OWN THE GAME LEGALLY.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.5.0",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "GuardianTerminal-v0.5.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a mod tool, not a recomp of a game."
+}

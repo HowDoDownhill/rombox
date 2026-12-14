@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "elripalda/RecompStore",
   "name": "RecompStore",
   "game": null,
@@ -23,5 +23,6 @@
     "flags": [
       "console still on sale"
     ]
-  }
+  },
+  "reason": "It's an app store, not a recomp of a game."
 }

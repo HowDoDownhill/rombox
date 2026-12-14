@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "y4my4my4m/trio",
+  "name": "trio",
+  "game": "three SNES action platformers",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native port of three SNES action platformers, recompiled from your own ROMs",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "trio-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

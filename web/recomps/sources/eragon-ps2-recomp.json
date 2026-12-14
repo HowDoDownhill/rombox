@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "bigevilmods/Eragon-PS2-Recomp",
+  "name": "Eragon-PS2-Recomp",
+  "game": "Eragon",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static Recompilation of Eragon PS2 Game",
+    "license": "MIT",
+    "stars": 1,
+    "release": "1.1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "Eragon-Recomp-v1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

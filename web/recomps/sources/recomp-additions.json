@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "dscrete/recomp_additions",
+  "name": "recomp_additions",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.3",
+    "released": "2026-09-24",
+    "files": {
+      "windows": "gen1recomp_expansion-v0.2.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Nostalgia_Realm/A2-Racer-III-Europa-Tour",
+  "host": "gitlab.com",
+  "name": "A2-Racer-III-Europa-Tour",
+  "game": "A2 Racer III - Europa Tour",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab search:recompiled"
+    ],
+    "description": "Browser and desktop port of A2 Racer III - Europa Tour (Davilex, 1999) in WebGL and Three.js: both tours' spel.dat (M25 Racer and Autobahn Raser II) recompiled from x86 to WebAssembly, menus rebuilt from the original forms, original Dutch assets. Includes the full decompile. Developed through AI-assisted reverse engineering with Claude. Play: https://games.nostalgiarealm.com/a2racer3/",
+    "license": null,
+    "stars": 0,
+    "release": "v1.1.5",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "A2-Racer-III-Europa-Tour-1.1.5-win-x64.exe",
+      "linux": "A2-Racer-III-Europa-Tour-1.1.5-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

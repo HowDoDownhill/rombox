@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "naufalalamsyah453/SavageWindRecomp-Tbench",
+  "name": "SavageWindRecomp-Tbench",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Personal fork of Savage Wind Recomp with mouse input fixes (side buttons + camera lag).",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.3.1-alpha.3-mousefix",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "SavageWind-0.3.1-alpha.3-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

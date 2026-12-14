@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "Incognitwo2/DWM-PC-Port",
+  "name": "DWM-PC-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.8",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "dwm-port-installer-windows.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

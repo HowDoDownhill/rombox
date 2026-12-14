@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "rzrbld/ReConflict",
+  "name": "ReConflict",
+  "game": "Community ARM64",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Community ARM64 port for Conflict: Desert Storm using static recompilation, SDL2 and OpenGL ES. Players supply their own game.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v20261107-195926",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "reconflict.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

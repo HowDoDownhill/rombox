@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "hcc35980-ai/FASTRMX-Recomp",
   "name": "FASTRMX-Recomp",
-  "game": null,
+  "game": "Fast RMX",
   "origin": "switch",
   "igdb": null,
   "found": {

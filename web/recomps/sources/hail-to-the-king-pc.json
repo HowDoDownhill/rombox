@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "killersheaven/hail-to-the-king-pc",
+  "name": "Evil Dead: Hail to the King, unofficial recompilation",
+  "game": "Evil Dead: Hail to the King",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A highly WIP static recompilation of the Dreamcast version of Hail to the King",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.14.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "hail-to-the-king-pc-v0.14.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

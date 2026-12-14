@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Duw0ng/DreamcastRecompiled",
+  "name": "DreamcastRecompiled",
+  "game": null,
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "An experimental Dreamcast recompiler aiming to run Dreamcast games natively on PC through SH-4 recompilation and selective hardware emulation.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.2",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "DCRV1.2_Stable_WIN64_ES_EN_VMU_FIXED.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

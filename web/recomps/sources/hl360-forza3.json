@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "0herculabs/hl360-forza3",
   "name": "hl360-forza3",
-  "game": null,
-  "origin": null,
+  "game": "Forza Motorsport 3",
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [

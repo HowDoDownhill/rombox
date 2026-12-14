@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "gasparegas/tkdr-recomp",
   "name": "tkdr-recomp",
-  "game": null,
+  "game": "Tekken: Dark Resurrection",
   "origin": "psp",
   "igdb": null,
   "found": {

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "apexJCL/jsrf-recomp",
+  "name": "jsrf-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Jet Set Radio Future — xbox recomp",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v2026.12.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "skates-wizard-v2026.12.2-windows-x64.zip",
+      "linux": "skates-wizard-v2026.12.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

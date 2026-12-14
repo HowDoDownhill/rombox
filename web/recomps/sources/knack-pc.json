@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "AbdelmoumenDeghbouche/knack_pc",
   "name": "knack_pc",
-  "game": null,
+  "game": "Knack",
   "origin": "ps4",
   "igdb": null,
   "found": {

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dtdias/decompiler-progress",
+  "name": "decompiler-progress",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.5.4",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "progress-r-inspector.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

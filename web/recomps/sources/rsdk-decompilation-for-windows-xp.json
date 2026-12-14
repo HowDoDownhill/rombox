@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "platinumb3rlitz/RSDK-Decompilation-for-Windows-XP",
+  "name": "RSDK-Decompilation-for-Windows-XP",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "precompiled versions of every rsdk decompilation optimized to run natively on windows xp",
+    "license": null,
+    "stars": 0,
+    "release": "release",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "RSDKv3-XP.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

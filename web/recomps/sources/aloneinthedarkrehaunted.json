@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "spacefarergames/AloneInTheDarkReHaunted",
+  "name": "AloneInTheDarkReHaunted",
+  "game": "Alone in the Dark",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "A heavily enhanced port and dynamic recomp of Alone In The Dark 1, with Textured Models, HD-4K background replacements, QOL improvements, controller support and so much more.",
+    "license": "GPL-2.0",
+    "stars": 168,
+    "release": "3.0.0_Unity",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "AITD_Rehaunted_Unity_Windows-3.0.0.zip",
+      "linux": "TatouUnity-3.0.0-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

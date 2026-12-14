@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "evilHazzarD/ReHoMM4",
+  "name": "ReHoMM4",
+  "game": "Heroes of Might and Magic IV",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of Heroes of Might and Magic IV (including both expansions) for macOS, iOS, iPadOS, Android, Linux, Steam Deck, and Nintendo Switch. Runs directly on hardware—no Wine, emulators, or VMs.",
+    "license": "NOASSERTION",
+    "stars": 43,
+    "release": "v0.5.7",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "reHoMM4-v0.5.7-windows-x86_64.zip",
+      "linux": "reHoMM4-v0.5.7-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

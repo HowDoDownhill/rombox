@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/guardians-crusade-recomp",
+  "name": "guardians-crusade-recomp",
+  "game": "Guardian's Crusade",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Guardian's Crusade (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "guardians-crusade-0.1.1-windows-x64.zip",
+      "linux": "guardians-crusade-0.1.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

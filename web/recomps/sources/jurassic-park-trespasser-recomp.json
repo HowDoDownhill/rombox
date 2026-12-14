@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "saulob/jurassic-park-trespasser-recomp",
   "name": "Jurassic Park: Trespasser Recompiled",
   "game": "Jurassic Park: Trespasser",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "NoneGiven/MphRead",
+  "name": "MphRead",
+  "game": "Metroid Prime Hunters",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "MPH game port. Originally a model reader and viewer.",
+    "license": "MIT",
+    "stars": 121,
+    "release": "0.35.0.0",
+    "released": "2026-06-07",
+    "files": {
+      "windows": "MphRead-0.35.0.0-win-dbg.zip",
+      "linux": "MphRead-0.35.0.0-linux-dbg.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/colin-mcrae-rally-2-0-recomp",
+  "name": "colin-mcrae-rally-2-0-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Source-only Windows setup host for Colin McRae Rally 2.0; Wave 2 release draft.",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "v0.3.8",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Colin-McRae-Rally-2-0-Recomp-0.3.8-windows-x64.zip",
+      "linux": "Colin-McRae-Rally-2-0-Recomp-0.3.8-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

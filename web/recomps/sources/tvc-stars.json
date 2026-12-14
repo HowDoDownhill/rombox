@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kensaiken/TvC-Stars",
   "name": "TvC-Stars",
-  "game": null,
+  "game": "Tatsunoko vs. Capcom: Ultimate All Stars",
   "origin": "wii",
   "igdb": null,
   "found": {

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/MegaManX2Recomp",
+  "name": "MegaManX2Recomp",
+  "game": "Mega Man X2",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Mega Man X2 (SNES) via snesrecomp",
+    "license": "NOASSERTION",
+    "stars": 59,
+    "release": "v0.2.4",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "x2-0.2.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

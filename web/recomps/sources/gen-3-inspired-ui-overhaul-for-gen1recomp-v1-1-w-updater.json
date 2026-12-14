@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "HighDrexler/Gen-3-inspired-UI-overhaul-for-Gen1Recomp-V1.1-w-updater",
+  "name": "Gen-3-inspired-UI-overhaul-for-Gen1Recomp-V1.1-w-updater",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "This is the same Gen 3 inspired UI overhaul for Gen1Recomp, with major bug fixes and also an updater within the gen1recomp launcher (accessible by clicking on the mod in the mod menu) any future updates should be accesible from this build.",
+    "license": null,
+    "stars": 7,
+    "release": "v1.4.0",
+    "released": "2026-08-12",
+    "files": {
+      "windows": "gen3_battle_ui-1.4.0-final-release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

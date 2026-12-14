@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/redalert2-recomp",
+  "name": "redalert2-recomp",
+  "game": "Command & Conquer: Red Alert 2 - Yuri's Revenge",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Command & Conquer: Red Alert 2 / Yuri's Revenge (Westwood, 2000-01) to native C, with the remaster the engine never got: a D3D11 presenter, 720p to 4K, HD voxel units. Built on pcrecomp.",
+    "license": "MIT",
+    "stars": 273,
+    "release": "v0.1.4",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "RA2-Recomp-Installer-windows-x64.exe",
+      "linux": "RA2-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

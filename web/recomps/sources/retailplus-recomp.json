@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/retailplus-recomp",
+  "name": "retailplus-recomp",
+  "game": "Retail Plus Lite",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Retail Plus Lite (CA-Visual Objects POS, 2003) to native C on pcrecomp",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "RetailPlus-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

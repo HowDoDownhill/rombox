@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/The-King-of-Fighters-96-Recomp",
+  "name": "The-King-of-Fighters-96-Recomp",
+  "game": "King of Fighters '96",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of The King of Fighters '96 (Neo Geo MVS) for Windows x64 and Steam Deck/Linux. The 68000 program is translated to C and runs on neogeorecomp's MVS board model with the real BIOS, not an emulator. 100% native in tested sessions; no ROMs included-supply your own legally obtained dumps. PolyForm Noncommercial.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "kof.96-Windows-x64.zip",
+      "linux": "KOF96-AudioFixed-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

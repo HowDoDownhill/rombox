@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Re-TeRo17/ratchet-tod-recomp",
   "name": "ratchet-tod-recomp",
-  "game": null,
+  "game": "Ratchet & Clank Future: Tools of Destruction",
   "origin": "ps3",
   "igdb": null,
   "found": {

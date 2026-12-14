@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Ieatzcrayonz/RuffNSnooker",
+  "name": "RuffNSnooker",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Windows launcher and native PC port of the Amiga game Ruff 'n' Tumble. Bring your own game files.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.1",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "RuffNSnooker.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

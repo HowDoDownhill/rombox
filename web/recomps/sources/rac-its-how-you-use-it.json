@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "NeoGotYa/RaC-Its-How-You-Use-It",
+  "name": "RaC-Its-How-You-Use-It",
+  "game": "Ratchet & Clank: Size Matters",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A Native PC port of Size Matters ",
+    "license": null,
+    "stars": 11,
+    "release": "1.5",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Update.to.v1.5.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

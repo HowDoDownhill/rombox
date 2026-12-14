@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TechnicallyComputers/Street-Fighter-Alpha-3-Recomp",
+  "name": "Street-Fighter-Alpha-3-Recomp",
+  "game": "Street Fighter Alpha 3",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": null,
+    "stars": 88,
+    "release": "v0.2.16",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "sfa-0.2.16-windows-x64.zip",
+      "linux": "sfa-0.2.16-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "FriskTheFallenHuman/Prey2006",
+  "name": "Prey2006",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Prey 2006 SDK integrated with Doom 3 GPL release",
+    "license": null,
+    "stars": 148,
+    "release": "v1.5.4",
+    "released": "2026-04-14",
+    "files": {
+      "windows": "prey2006-windows-x86_64.zip",
+      "linux": "prey2006-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

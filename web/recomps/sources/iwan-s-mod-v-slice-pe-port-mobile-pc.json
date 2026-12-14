@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "iwanfnf456/Iwan-s-Mod-V-Slice-PE-Port---Mobile-PC",
+  "name": "Iwan-s-Mod-V-Slice-PE-Port---Mobile-PC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "Iwan's Mod is my first Friday Night Funkin' V-Slice mod.Features:  - 1 song: first-song  -3 Difficulties [Easy,Normal,Hard]  - Custom chart  -Custom Events  -Custom Background  - V-Slice 0.8.x+ support  -Psych Engine offical port. If you want to play any older version of the mod, you'll find it Under the latest version in Releases",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.4",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "Iwan.s.Mod.1.0.4.PE.Port.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

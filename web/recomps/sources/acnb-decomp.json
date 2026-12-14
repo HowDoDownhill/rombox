@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Nezara/ACNB-Decomp",
+  "name": "ACNB-Decomp",
+  "game": "Armored Core: Nine Breaker",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "ACNB - Decomp: a PC source port of Armored Core: Nine Breaker (PS2) Versus mode from decompiled game logic. Proof of concept; bring your own disc image.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "ACNB-Stage0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

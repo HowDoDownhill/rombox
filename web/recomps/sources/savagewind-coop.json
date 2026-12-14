@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Jaumjvrs/SavageWind-Coop",
+  "name": "SavageWind-Coop",
+  "game": "Breath of the Wild",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Online (up to 8 players) and split-screen co-op mod for Savage Wind, the native PC version of Breath of the Wild",
+    "license": "NOASSERTION",
+    "stars": 118,
+    "release": "v0.6.3.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SavageWind-Coop.zip",
+      "linux": "SavageWind-Coop-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

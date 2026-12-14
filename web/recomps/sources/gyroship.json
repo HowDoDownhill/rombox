@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Gelules/Gyroship",
+  "name": "Gyroship",
+  "game": "Star Fox Switch 2",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Star Fox Switch 2 PC Port made for speedrunning",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "gyroship-1.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

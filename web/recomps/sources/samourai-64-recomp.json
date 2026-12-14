@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "nnnns75/samourai-64-recomp",
+  "name": "samourai-64-recomp",
+  "game": "Samurai Shodown 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Samurai Shodown 64 (Hyper Neo Geo 64) into a native PC port, built on ReBuriki and N64Recomp. It runs the full game in colour, from title screen to fights. No ROMs or binaries are included, so you build it yourself from your own ROM dumps. Unofficial fan project, MIT licensed.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "SamuRecompv2",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "SamuRecomp-repo.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

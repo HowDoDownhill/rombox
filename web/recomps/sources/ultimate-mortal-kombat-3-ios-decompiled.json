@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled",
   "name": "Ultimate-Mortal-Kombat-3-iOS-Decompiled",
-  "game": null,
+  "game": "Ultimate Mortal Kombat 3",
   "origin": null,
   "igdb": null,
   "found": {
@@ -26,5 +26,6 @@
       "newest release is a pre-release"
     ]
   },
-  "prerelease": true
+  "prerelease": true,
+  "waiting": "console unknown"
 }

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kingpinzero/SSF2T-DOS-Edition-Remastered",
+  "name": "SSF2T DOS Edition Remastered",
+  "game": "1995 Gametek/Eurocom Super Street Fighter II Turbo DOS",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of 1995 Gametek/Eurocom Super Street Fighter II Turbo DOS port. Supports 1.0 and 1.5 patches, with CD audio (exlcusive soundtrack of this version), \"remaster\" in-game menu accessible with F1 for configure each aspect of the game, from graphics to sound and controls. Also, you can setup your own bezels.",
+    "license": "NOASSERTION",
+    "stars": 28,
+    "release": "v1.4.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ssf2t.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kylofon/acesofthepacific-enhanced",
+  "name": "acesofthepacific-enhanced",
+  "game": "Aces of the Pacific",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Enhanced native SDL3 port of Aces of the Pacific (1992) - smooth high-resolution 3D view, longer view distance, distance haze, key bindings. Requires the CD-ROM version 1.2.",
+    "license": "NOASSERTION",
+    "stars": 40,
+    "release": "v0.5.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "acesofthepacific-enhanced-0.5.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

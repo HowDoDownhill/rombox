@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "WNBDEV/alter-echo-recomp",
+  "name": "alter-echo-recomp",
+  "game": "Alter Echo",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Alter Echo (Xbox, 2003) statically recompiled to run natively on PC: Linux and Windows",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.2.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "AlterEchoInstaller.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

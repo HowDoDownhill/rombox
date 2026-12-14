@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Brawmario/infinite-mario-64-ever",
+  "name": "infinite-mario-64-ever",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fork of Inifinite Mario 64, originally by TwilightPB",
+    "license": "MIT",
+    "stars": 16,
+    "release": "v0.1.5",
+    "released": "2026-01-18",
+    "files": {
+      "windows": "infinite-mario-64-ever.v0.1.5.windows.zip",
+      "linux": "infinite-mario-64-ever.v0.1.5.linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

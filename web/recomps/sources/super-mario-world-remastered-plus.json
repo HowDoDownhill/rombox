@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BTFighter/Super-Mario-World-Remastered-Plus",
+  "name": "Super-Mario-World-Remastered-Plus",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A Remake / Remaster of the original Super Mario World, in Godot. Adds new features / improvements!",
+    "license": "ISC",
+    "stars": 94,
+    "release": "v1.1",
+    "released": "2026-01-16",
+    "files": {
+      "windows": "SMW.Remastered+.Windows.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of JHDev2006/Super-Mario-World-Remastered-Public"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

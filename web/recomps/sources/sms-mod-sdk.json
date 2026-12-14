@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "chasem-dev/sms-mod-sdk",
+  "name": "sms-mod-sdk",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Modding SDK for the Super Mario Sunshine PC port: the C API, C++ wrapper, CMake helper, manual and the Lua mod",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.8.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "sms-lua-mod-1.8.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

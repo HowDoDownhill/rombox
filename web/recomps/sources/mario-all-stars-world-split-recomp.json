@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Bentley734/Mario-All-Stars-World-Split-Recomp",
+  "name": "Mario-All-Stars-World-Split-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Five direct-launch Mario All-Stars + World games for Windows and macOS. Uses your own USA combination cartridge dump.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.7",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "MarioAllStarsWorldSplitRecomp-v0.1.7-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

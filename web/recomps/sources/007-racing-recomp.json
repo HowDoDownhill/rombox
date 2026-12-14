@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/007-racing-recomp",
+  "name": "007-racing-recomp",
+  "game": "007 Racing",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of 007 Racing (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.1",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "007-racing-0.1.1-windows-x64.zip",
+      "linux": "007-racing-0.1.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

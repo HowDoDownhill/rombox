@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "5C8/sk83_na_m",
+  "name": "sk83_na_m",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Skate 3 milestone recompilation with native graphics, full ZD debugging, online play, split screen and SteamVR integration.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.1.0-skate3.20261127",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "OpenVR-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

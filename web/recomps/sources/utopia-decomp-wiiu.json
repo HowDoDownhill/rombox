@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "ghbbeep/Utopia-Decomp-WiiU",
+  "name": "Utopia-Decomp-WiiU",
+  "game": null,
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A port of Sonic Utopia to the Wii U",
+    "license": null,
+    "stars": 5,
+    "release": "release_0.2",
+    "released": "2025-08-28",
+    "files": {
+      "windows": "UtopiaWiiU-WUP.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

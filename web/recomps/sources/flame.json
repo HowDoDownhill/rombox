@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "DiaLight/Flame",
+  "name": "Flame",
+  "game": "Dungeon Keeper 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dungeon Keeper II partial recompilation with bug fixes",
+    "license": null,
+    "stars": 146,
+    "release": "v261102-test2",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "Flame-1.7.0-261102-test2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

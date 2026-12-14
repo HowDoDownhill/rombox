@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Cloudiny/bayo2-ps5-recomp",
+  "name": "bayo2-ps5-recomp",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PlayStation 5 (x86_64-sie-ps5) static recompilation port & Desktop Builder for Bayonetta 2 (PPSA99205)",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "PS5Bayo2Builder-v0.1.0-windows-x64.zip",
+      "linux": "PS5Bayo2Builder-v0.1.0-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

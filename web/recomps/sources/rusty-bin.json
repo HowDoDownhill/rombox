@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "karmasugar/rusty-bin",
+  "name": "rusty-bin",
+  "game": "Rusty",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "native recompilation of Rusty (PC-98, C-Lab, 1993) ",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.1.0",
+    "released": "2026-10-10",
+    "files": {
+      "windows": "rusty-0.1.0-win-x64.zip",
+      "linux": "rusty-0.1.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

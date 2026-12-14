@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Elgeryy1/ocaso",
+  "name": "ocaso",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Easy launcher for GTA VI PC ports (LarpCity, VODKA, Darner, ReVIctory): one-click setup, a mod store, bring your Xbox/PS5 save, guided co-op. English and Spanish.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v3.0.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Ocaso_3.0.2_x64-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

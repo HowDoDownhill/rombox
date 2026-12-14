@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TechnicallyComputers/BombermanPartyEditionRecomp",
+  "name": "BombermanPartyEditionRecomp",
+  "game": "Bomberman Party Edition",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": null,
+    "stars": 12,
+    "release": "v0.3.18",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "bpe-0.3.18-windows-x64.zip",
+      "linux": "bpe-0.3.18-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -23,5 +23,6 @@
       "newest release is a pre-release"
     ]
   },
-  "prerelease": true
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
 }

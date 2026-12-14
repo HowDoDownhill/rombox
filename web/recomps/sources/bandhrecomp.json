@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElGuslml/BandHRecomp",
   "name": "BandHRecomp",
-  "game": null,
+  "game": "Band Hero",
   "origin": "x360",
   "igdb": null,
   "found": {

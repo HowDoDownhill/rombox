@@ -1,7 +1,9 @@
 # RomBox's recomp list, published to gh-pages where RomBox downloads it.
 #
-#   publish  nightly, and on every push to main that touches a listing or recipe: rebuilds
-#            recomps/index.json from GitHub. A new release waits under "next" until it is checked.
+#   publish  four times a day, and on every push to main that touches a listing or recipe:
+#            rebuilds recomps/index.json, asking GitHub about 450 recomps a run (new ones first,
+#            then the longest unchecked), inside the Actions token's 1,000 requests an hour. A new
+#            release waits under "next" until it is checked.
 #   scan     hourly: up to 20 VirusTotal lookups (about 480 a day, inside the free tier's 500),
 #            then offers new releases whose files came back clean.
 #   discover nightly, and when a request issue is opened: looks for recomps not listed yet and
@@ -16,6 +18,7 @@ name: Recomp list
 on:
   schedule:
     - cron: "17 6 * * *"
+    - cron: "17 0,12,18 * * *"
     - cron: "41 * * * *"
   workflow_dispatch:
   push:
@@ -31,9 +34,9 @@ permissions:
 
 jobs:
   publish:
-    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.schedule == '17 6 * * *'
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.schedule == '17 6 * * *' || github.event.schedule == '17 0,12,18 * * *'
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 90
     concurrency:
       group: recomp-list-pages
       cancel-in-progress: false
@@ -47,7 +50,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
         run: |
-          python tools/recomps/build_index.py
+          python tools/recomps/build_index.py --max-checks 450
           python tools/recomps/build_recipes.py --out build/recomps/recipes.json
           cat build/recomps/build-report.md >> "$GITHUB_STEP_SUMMARY"
       - name: Check new files
@@ -121,6 +124,9 @@ jobs:
           else
             python tools/recomps/discover.py --max-new 100
           fi
+          # The listing rules sort what was found; the pull request carries the result for a person to check.
+          python tools/recomps/review.py
+          cat build/recomps/review.md >> build/recomps/discovery.md
           cat build/recomps/discovery.md >> "$GITHUB_STEP_SUMMARY"
       - name: Update the draft pull request
         env:

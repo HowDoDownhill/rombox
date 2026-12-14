@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "KarlGhartler/ProjectStonehenge-UltrawideTesting",
+  "name": "ProjectStonehenge-UltrawideTesting",
+  "game": "Ace Combat 04: Shattered Skies",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native x86_64 PC port of Ace Combat 04: Shattered Skies, based on the North American release (NTSC-U SLUS-20152). Requires your own PS2 copy of the game. ",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.9.7-ultrawide-test1",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "ProjectStonehenge-0.9.7-ultrawide-test-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

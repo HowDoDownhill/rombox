@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "klx1204/types-mod-gen1recomp",
+  "name": "types-mod-gen1recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Add new types, e.g. Fairy, for gen 3 Pokémon and moves, etc.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "types_mod_gen1recomp-0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

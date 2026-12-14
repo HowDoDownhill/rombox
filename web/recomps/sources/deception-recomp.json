@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dannyowelch/deception-recomp",
+  "name": "deception-recomp",
+  "game": "Tecmo's Deception: Invitation to Darkness",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "AI driven attempt at porting Tecmo's Deception (SLUS-00340) to PC with a variety of improvements",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.4.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "Deception-0.4.0-win-x64.zip",
+      "linux": "Deception-0.4.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of verdite-project/verdite2"
+    ]
+  }
+}

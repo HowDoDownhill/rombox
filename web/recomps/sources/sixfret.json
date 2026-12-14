@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LilBigJP/SixFret",
+  "name": "SixFret",
+  "game": "Guitar Hero Live",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Six Fret: an unofficial native PC port of Guitar Hero Live (PS4). No game files included.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v0.1.2",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "sixfret-0.1.2-windows-x64.zip",
+      "linux": "sixfret-0.1.2-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

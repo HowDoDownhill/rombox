@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "Minuteworld94/Dawn-of-the-dragon-recomp",
+  "name": "Dawn-of-the-dragon-recomp",
+  "game": "The Legend of Spyro: Dawn of the Dragon",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of The Legend of Spyro Dawn of the Dragon",
+    "license": "NOASSERTION",
+    "stars": 31,
+    "release": "v0.2.7-prealpha-switch",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SpyroRecomp.v0.2.5-hotfix-windows-x86.zip",
+      "linux": "SpyroRecomp-v0.2.6-prealpha-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "moocd123/gen1recomp-bicycle-plus",
+  "name": "gen1recomp-bicycle-plus",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Automatic cycling, custom bicycle colours and advanced cycling audio controls for Gen1ReComp++.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v2.0.0",
+    "released": "2026-09-30",
+    "files": {
+      "windows": "bicycle_plus-2.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

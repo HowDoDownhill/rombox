@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Awis13/liberty-pro-max",
   "name": "liberty-pro-max",
-  "game": null,
-  "origin": null,
+  "game": "Grand Theft Auto IV",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [

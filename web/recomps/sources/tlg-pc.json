@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "HayatoG/tlg_pc",
+  "name": "tlg_pc",
+  "game": "The Last Guardian",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port (Linux/Windows) of The Last Guardian (PS4, CUSA03627) — runs your own game dump; no game or firmware files included. Mouse/keyboard, optional 60 FPS, SMAA/CAS filters. | Port nativo para PC de The Last Guardian — usa o seu próprio dump.",
+    "license": null,
+    "stars": 633,
+    "release": "v2026.11.14-ee3327d",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "tlg-windows-x86_64.zip",
+      "linux": "tlg-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

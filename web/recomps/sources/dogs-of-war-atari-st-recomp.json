@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "voodatari/Dogs-of-War-Atari-ST-Recomp",
+  "name": "Dogs-of-War-Atari-ST-Recomp",
+  "game": "Dogs of War",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Dogs of War (Atari ST) recompilation project: native Windows and Linux x86-64 ports with OpenGL CRT, shaders, audio and graphics packs.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v1.4.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Dogs-of-War-Atari-ST-Recomp-for-Windows-x64.zip",
+      "linux": "Dogs-of-War-Atari-ST-Recomp-for-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

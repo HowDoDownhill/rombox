@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Violent-storm-Recomp",
+  "name": "Violent-storm-Recomp",
+  "game": "Konami’s Violent Storm",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC & Steam Deck port of Konami’s Violent Storm (1993 arcade) by static recompilation: the 68000 and Z80 programs are translated to C at build time, the GX168 video/sound chips reimplemented. Windows x64 + Linux AppImage, M2-style frontend, save states, rewind, 3 players. Bring your own viostorm.zip.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "ViolentStorm-Windows-x86_64.zip",
+      "linux": "ViolentStorm-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

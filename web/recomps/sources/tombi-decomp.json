@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "afsenovilla/Tombi-Decomp",
+  "name": "Tombi-Decomp",
+  "game": "Tombi!",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A matching decompilation of Tombi! (known as Tomba! in North America and Ore! Tomba in Japan) for the original PlayStation. The goal is C source code that compiles, with the game's original toolchain, into byte-identical machine code.",
+    "license": "MIT",
+    "stars": 22,
+    "release": "v0.9.10",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "tombi-port-0.9.10-windows-x64.exe",
+      "linux": "tombi-port-0.9.10-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

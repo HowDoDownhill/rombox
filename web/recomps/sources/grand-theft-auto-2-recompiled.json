@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
   "name": "Grand Theft Auto 2 Recompiled",
   "game": "Grand Theft Auto 2",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [

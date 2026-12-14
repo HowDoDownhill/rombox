@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Hyper-Duel-Recomp-",
+  "name": "Hyper-Duel-Recomp-",
+  "game": "Hyper Duel",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native Windows x64 and Steam Deck recompilation of Hyper Duel (Japan) for Sega Saturn, built with satrecomp. Launcher, Arcade and Saturn modes, CD-DA music, saves and controller support. SH-2 code is translated ahead of time; no emulator is bundled. Requires your own CUE/BIN disc image; no ROM, BIOS or game data included. GPL-3.0. Source included.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "Hyper-Duel-v0.1.0-Windows-x64.zip",
+      "linux": "Hyper-Duel-v0.1.0-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

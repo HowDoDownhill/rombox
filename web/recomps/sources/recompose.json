@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "jautry7/Recompose",
+  "name": "Recompose",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A tool to reconstruct .icon files from compiled macOS asset catalogs",
+    "license": null,
+    "stars": 2,
+    "release": "v1.2",
+    "released": "2026-09-12",
+    "files": {
+      "windows": "Recompose-1.2-universal.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

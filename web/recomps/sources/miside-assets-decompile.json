@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ArtseeN/Miside-Assets-Decompile",
+  "name": "Miside-Assets-Decompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Miside Assets/Decompile version",
+    "license": null,
+    "stars": 2,
+    "release": "Asset",
+    "released": "2024-12-22",
+    "files": {
+      "windows": "Miside.decompile.ver.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

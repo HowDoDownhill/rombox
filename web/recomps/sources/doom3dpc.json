@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "3xnn/Doom3DPC",
+  "name": "Doom3DPC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Doom 3D PC ported by 3xnn on GitHub!",
+    "license": "MIT",
+    "stars": 0,
+    "release": "1.0.1",
+    "released": "2021-10-31",
+    "files": {
+      "windows": "Doom.3D.Computer.Edition.Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

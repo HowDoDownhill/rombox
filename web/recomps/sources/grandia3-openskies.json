@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "GranasSabre/Grandia3-OpenSkies",
+  "name": "Grandia3-OpenSkies",
+  "game": "Grandia III",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Grandia III: Open Skies - a native PC & Android port of Grandia III (PS2): widescreen, 60 fps, savestates, subtitles, optional undub. Bring your own ISO.",
+    "license": "MIT",
+    "stars": 71,
+    "release": "v1.0.12",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Grandia3-PC-v1.0.12.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

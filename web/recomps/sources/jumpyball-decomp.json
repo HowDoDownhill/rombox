@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Katamaran21/jumpyball-decomp",
+  "name": "jumpyball-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "JumpyBall (Pocket PC, 240x320) reimplementation in C89 + SDL2",
+    "license": null,
+    "stars": 3,
+    "release": "v1.4.3-crossplay-preview",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "jumpyball-3d-windows-x64.exe",
+      "linux": "jumpyball-3d-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

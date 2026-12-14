@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "guichafy/gunbound-recomp",
+  "name": "gunbound-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Godot/GDScript rewrite of GunBound Thor's Hammer, guided by evidence from the original client. Study prototype: offline 1v1 training against CPU, 16 mobiles and Avatar Shop. Cross-platform support and server on the roadmap; adaptations documented.",
+    "license": null,
+    "stars": 5,
+    "release": "v0.25.5",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Gunbound-Recomp-0.25.5-Windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

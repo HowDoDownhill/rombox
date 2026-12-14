@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "DreaXer/40WinksRecomp",
+  "name": "40WinksRecomp",
+  "game": "40 Winks",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 15,
+    "release": "v0.4.0",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "40WinksRecompiled-v0.4.0-windows.zip",
+      "linux": "40WinksRecompiled-v0.4.0-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

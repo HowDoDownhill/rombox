@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/BOSRecomp",
+  "name": "BOSRecomp",
+  "game": "Blades of Steel",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Blades of Steel (NES) recompiled: no flicker, gentle highlights, eased camera, 120/180 Hz",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-11-29",
+    "files": {
+      "linux": "BladesOfSteelRecompiled-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

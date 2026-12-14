@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "538Michael/recvx-ptbr",
+  "name": "recvx-ptbr",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Brazilian Portuguese language pack for recvx-enhanced-port (Resident Evil Code: Veronica X PC port): the game's text, its pictures with words and the map labels",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "recvx-ptbr-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

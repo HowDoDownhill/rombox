@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "apexJCL/breakdown-recomp",
+  "name": "breakdown-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "BREAKDOWN — xbox recomp",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v2026.12.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "breakdown-wizard-v2026.12.2-windows-x64.zip",
+      "linux": "breakdown-wizard-v2026.12.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

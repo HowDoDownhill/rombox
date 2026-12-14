@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Asphaltian/pmd-green",
+  "name": "pmd-green",
+  "game": "Pokémon Mystery Dungeon: Red Rescue Team",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Pokémon Mystery Dungeon: Red Rescue Team for PC",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "release": "v0.1.0",
+    "released": "2026-09-26",
+    "files": {
+      "windows": "GreenRescueTeam-v0.1.0-Windows.zip",
+      "linux": "GreenRescueTeam-v0.1.0-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

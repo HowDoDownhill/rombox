@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "nvd123-YT/Atari2600Recomp",
+  "name": "Atari2600Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "the most pointless shit in all the land. Framework translating Atari 2600 Executables into PC Native C++. Very early stages",
+    "license": null,
+    "stars": 1,
+    "release": "v0.2.15",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Atari2600Recomp-v0.2.15-windows-x64-CLI.zip",
+      "linux": "Atari2600Recomp-v0.2.15-linux-x86_64-CLI.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

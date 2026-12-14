@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "cdetv/conker-live-recompiled",
+  "name": "conker-live-recompiled",
+  "game": "Conker: Live & Reloaded",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native Windows/Linux PC version of Conker: Live & Reloaded, made by statically recompiling the original Xbox game. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 43,
+    "release": "v1.0.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "conker-live-recompiled-1.0.0.zip",
+      "linux": "conker-lr-recomp-linux-x64-1.0.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Chomenor/ioef-cmod",
+  "name": "ioef-cmod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Improved Elite Force multiplayer client and server based on ioEF",
+    "license": "GPL-2.0",
+    "stars": 31,
+    "release": "v1.32",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "ioEF-cMod_v1.32_win_x86_64.zip",
+      "linux": "ioEF-cMod_v1.32_linux_x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

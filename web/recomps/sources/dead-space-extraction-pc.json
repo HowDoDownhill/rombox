@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Piscacho/Dead-Space-Extraction-PC",
+  "name": "Dead-Space-Extraction-PC",
+  "game": "Dead Space: Extraction",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Dead Space: Extraction (Wii) for Windows (static recompilation, beta). No game files included.",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "v0.9.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Dead-Space-Extraction-PC-v0.9.1-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

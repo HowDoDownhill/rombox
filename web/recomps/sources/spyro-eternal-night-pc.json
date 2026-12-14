@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "RazielRavena/spyro-eternal-night-pc",
+  "name": "spyro-eternal-night-pc",
+  "game": "Legend of Spyro: The Eternal Night",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of The Legend of Spyro: The Eternal Night (PS2) via static recompilation — bring your own disc ISO",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.4.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "SpyroEternalNight-PC-0.4.0.0-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

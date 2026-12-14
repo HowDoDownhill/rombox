@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "awkto/deadly-tide-decomp",
+  "name": "deadly-tide-decomp",
+  "game": "Deadly Tide",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Reverse engineering + modern/WASM reimplementation of Deadly Tide (1996). No game data included.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.3.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "deadlytide-windows-x86_64.zip",
+      "linux": "deadlytide-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

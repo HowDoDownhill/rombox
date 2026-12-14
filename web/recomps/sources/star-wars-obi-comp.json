@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "onedeck-launcher/star-wars-obi-comp",
+  "name": "star-wars-obi-comp",
+  "game": "Star Wars: Obi-Wan",
+  "origin": "xone",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Star Wars: Obi-Wan (Xbox) as a native PC port, recompiled. Alpha.",
+    "license": null,
+    "stars": 14,
+    "release": "v0.2.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "ObiWan.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Joshspeakman/goldeneye-uplink",
+  "name": "goldeneye-uplink",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GoldenEye 007 (N64) online: deathmatch and the co-op campaign for up to four players across Windows, macOS and Linux, with its own launcher, match server and installers. Built on the GoldenEye 007 PC port.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "uplink-2026-12-09-2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "GoldenEye-007-Netplay-Setup.exe",
+      "linux": "GoldenEye-007-Netplay-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

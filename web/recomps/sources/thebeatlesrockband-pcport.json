@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mercurialw0rld/thebeatlesrockband-pcport",
+  "name": "thebeatlesrockband-pcport",
+  "game": "The Beatles: Rock Band",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A PC port from the Xbox 360 TBRB version using RexGlue",
+    "license": null,
+    "stars": 27,
+    "release": "v0.7.3",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "BeatlesRockBand-PC-v0.7.3-preview-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

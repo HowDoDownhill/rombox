@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "bmbelo87/decomp-it-up-NX2",
+  "name": "NXReconstructed",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "C reconstruction of Pump it Up NX2: Next Xenesis (SDL2/OpenGL)",
+    "license": null,
+    "stars": 6,
+    "release": "v0.5.53",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Pumpy-v0.5.53-win64.zip",
+      "linux": "PumpyReconstructed-v0.5.53-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

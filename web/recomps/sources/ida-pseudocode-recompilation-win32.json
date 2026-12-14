@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "daedsidog/ida-pseudocode-recompilation-win32",
+  "name": "ida-pseudocode-recompilation-win32",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name"
+    ],
+    "description": "Modifying program using IDA/Hexrays decompilation pseudocode",
+    "license": null,
+    "stars": 0,
+    "release": "1",
+    "released": "2021-03-06",
+    "files": {
+      "windows": "loader.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

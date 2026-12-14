@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "HikariCalyx/trill",
+  "name": "trill",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Mega Man Battle Network online with rollback netcode!",
+    "license": "AGPL-3.0",
+    "stars": 11,
+    "release": "v4.2.7",
+    "released": "2026-08-04",
+    "files": {
+      "windows": "trill-x86_64-windows.exe",
+      "linux": "trill-x86_64-linux.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of tangobattle/tango"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

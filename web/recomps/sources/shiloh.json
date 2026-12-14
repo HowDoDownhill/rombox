@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Asterber/shiloh",
+  "name": "shiloh",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Open-source engine that runs The X-Files Game (1998) on modern PCs and in the browser. Rust + SDL2 + WebAssembly.",
+    "license": "Apache-2.0",
+    "stars": 44,
+    "release": "v0.3.8",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "shiloh-v0.3.8-windows-x86_64.zip",
+      "linux": "shiloh-v0.3.8-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

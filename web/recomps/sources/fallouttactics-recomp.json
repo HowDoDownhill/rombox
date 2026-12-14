@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/fallouttactics-recomp",
+  "name": "fallouttactics-recomp",
+  "game": "Fallout Tactics: Brotherhood of Steel",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Fallout Tactics: Brotherhood of Steel (2001) to native C, on pcrecomp",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "FalloutTactics-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "samioan/soul-of-darkness-remastered",
+  "name": "soul-of-darkness-remastered",
+  "game": "Gameloft's 2010 J2ME action platformer",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Soul of Darkness, remastered for Windows. A native PC port of Gameloft's 2010 J2ME action platformer, decompiled and verified against the original bytecode, with widescreen, high frame rates, gamepad support and levelled music. Bring your own game file.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "SoulOfDarknessRemastered-v1.0.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

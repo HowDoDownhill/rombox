@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Super-Street-Fighter-II-The-New-Challengers-Recomp",
+  "name": "Super Street Fighter II Recomp",
+  "game": "Super Street Fighter II: The New Challengers",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of Super Street Fighter II: The New Challengers (Capcom 1993, CPS-2), built with tmcleroy's cps2recomp by static recompilation. No emulator; the player brings their own ROM set. Free play, cheats and training aids. No game data included - bring your own ROM set. GPL-3.0. Not affiliated with Capcom.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0-beta.2",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "Super-Street-Fighter-II-windows-x64.zip",
+      "linux": "Super-Street-Fighter-II-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mechplaysgames/Def-Jam-Vendetta-Remix-Public",
+  "name": "Def-Jam-Vendetta-Remix-Public",
+  "game": "Def Jam Vendetta",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Def Jam Vendetta (PS2, USA) recompiled to run natively on Linux. 4K rendering, 16:9 widescreen, launcher and in-game settings. Early test build. Bring your own disc: no game data included.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.2.5-test",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "defjam-vendetta-windows-x86_64.zip",
+      "linux": "defjam-vendetta-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

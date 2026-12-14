@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "cthedark/svc-cf2-decomp",
+  "name": "svc-cf2-decomp",
+  "game": "SNK vs. Capcom: Card Fighters 2 - Expand Edition",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Decomp / Recomp project of SNK vs. Capcom: Card Fighters 2 on NeoGeo Pocket Color",
+    "license": null,
+    "stars": 2,
+    "release": "v0.2.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "cf2-v0.2.0-windows-x64.zip",
+      "linux": "cf2-v0.2.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

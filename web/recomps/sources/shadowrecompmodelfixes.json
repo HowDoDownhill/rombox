@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ShadowTheHedgehogHacking/ShadowRecompModelFixes",
+  "name": "ShadowRecompModelFixes",
+  "game": "Model fixes for Shadow",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Model fixes for Shadow Recompiled (Fox Workshop)",
+    "license": null,
+    "stars": 0,
+    "release": "1.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "model-fixes.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "TheDemandingNinja/Pluckomp",
+  "name": "Pluckomp",
+  "game": "Pikmin 4",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Pikmin 4 to native x86-64 with a Vulkan renderer",
+    "license": "MIT",
+    "stars": 43,
+    "release": "v0.3.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Pluckomp-0.3.0-windows-x64.zip",
+      "linux": "Pluckomp-0.3.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

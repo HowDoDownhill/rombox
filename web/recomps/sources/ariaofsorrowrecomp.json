@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ZNRiver/AriaOfSorrowRecomp",
+  "name": "AriaOfSorrowRecomp",
+  "game": "Castlevania: Aria of Sorrow",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC & Android static recompilation of Castlevania: Aria of Sorrow (GBA) in C++20 — featuring a gothic Solar Eclipse launcher, built-in ARM/Thumb -> x86_64 recompiler, native GBA runtime, real-time controller & customizable mobile touch controls, safe Documents saves, and 7-language auto-localization.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "AriaOfSorrowRecomp-v1.0.0-windows-x64.zip",
+      "linux": "AriaOfSorrowRecomp-v1.0.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

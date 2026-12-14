@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "danny199012/StreetFighter-X-Tekken-Recomp",
+  "name": "StreetFighter-X-Tekken-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "StreetFighter X Tekken Recomp with Rexglue",
+    "license": null,
+    "stars": 8,
+    "release": "Releases",
+    "released": "2026-10-09",
+    "files": {
+      "windows": "Release.0.9.0.Pre-Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

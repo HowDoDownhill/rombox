@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "darkuni/resogun-recomp",
+  "name": "resogun-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 6,
+    "release": "v1.0.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "resogun-win64.zip",
+      "linux": "resogun-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

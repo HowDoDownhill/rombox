@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "atsb/BurgerDoom",
+  "name": "BurgerDoom",
+  "game": "Doom",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A faithful port of the original Doom 3DO code.",
+    "license": "MIT",
+    "stars": 13,
+    "release": "2.0.1",
+    "released": "2026-09-14",
+    "files": {
+      "windows": "BurgerDoom-Windows-x64.zip",
+      "linux": "BurgerDoom-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of BodbDearg/phoenix_doom"
+    ]
+  },
+  "waiting": "console unknown"
+}

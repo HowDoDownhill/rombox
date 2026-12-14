@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BevelTipDrip/medievil-dans-revival",
   "name": "medievil-dans-revival",
-  "game": null,
+  "game": "MediEvil",
   "origin": "ps4",
   "igdb": null,
   "found": {

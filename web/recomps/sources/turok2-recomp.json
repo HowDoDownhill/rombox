@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SirBraga/turok2-recomp",
+  "name": "turok2-recomp",
+  "game": "Turok 2: Seeds of Evil — N64Recomp static",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Turok 2: Seeds of Evil — N64Recomp static PC port",
+    "license": null,
+    "stars": 3,
+    "release": "Beta3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Turok2Recompiled-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

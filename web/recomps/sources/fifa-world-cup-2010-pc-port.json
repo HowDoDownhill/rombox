@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "RamiChaaben8/Fifa_World_Cup_2010_PC_Port",
+  "name": "Fifa_World_Cup_2010_PC_Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 52,
+    "release": "v0.8",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "FWC10-ReXGlue-SDK-0.3.3-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

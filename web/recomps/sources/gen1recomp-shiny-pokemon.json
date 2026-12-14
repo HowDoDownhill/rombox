@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "masterwebx/gen1recomp-shiny-pokemon",
+  "name": "gen1recomp-shiny-pokemon",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Shiny Pokemon for gen1recomp",
+    "license": "MIT",
+    "stars": 26,
+    "release": "v1.0.8",
+    "released": "2026-08-03",
+    "files": {
+      "windows": "SHINY_POKEMON-1.0.8.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Coluichedorme124/Minecraft-Xbox-360-Edition-LCE-Pc-port",
+  "name": "Minecraft-Xbox-360-Edition-LCE-Pc-port",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Lets revive 1 time more minecraft Xbox 360 edition TU75 Message for microsoft: Please microsoft dont take down this repostory its for other people want to revive 1 time more this old edition... Thanks microsoft if you read this❤️",
+    "license": null,
+    "stars": 0,
+    "release": "Nostalgia",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "LCEPCPORT.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

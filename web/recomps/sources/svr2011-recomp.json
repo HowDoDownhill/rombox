@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "shaneomac1337/SVR2011-Recomp",
+  "name": "SVR2011-Recomp",
+  "game": "WWE SmackDown vs. Raw 2011",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows version of WWE SmackDown vs. Raw 2011 (Xbox 360), recompiled with ReXGlue. Bring your own disc image.",
+    "license": "BSD-3-Clause",
+    "stars": 23,
+    "release": "v0.5.0",
+    "released": "2026-10-02",
+    "files": {
+      "windows": "SVR2011-2026.10.02-6a12d52.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

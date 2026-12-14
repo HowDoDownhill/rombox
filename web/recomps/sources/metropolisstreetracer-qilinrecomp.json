@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/MetropolisStreetRacer--QilinRecomp",
+  "name": "MetropolisStreetRacer--QilinRecomp",
+  "game": "Metropolis Street Racer",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of Metropolis Street Racer (Dreamcast) by static recompilation: races at 60 fps and beyond, up to 8x resolution, MSAA, SMAA, FSR 1.",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v0.13.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MetropolisStreetRacer--QilinRecomp-0.13.1-windows-x64.zip",
+      "linux": "MetropolisStreetRacer--QilinRecomp-0.13.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

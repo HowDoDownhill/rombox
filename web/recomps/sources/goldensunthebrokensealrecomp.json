@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Zaxaerith/GoldenSunTheBrokenSealRecomp",
+  "name": "Golden Sun: The Broken Seal Recomp",
+  "game": "Golden Sun: The Broken Seal",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Golden Sun: The Broken Seal (GBA) to native PC, powered by gbarecomp. Work in progress — no ROMs or copyrighted assets included.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0-preview",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "GoldenSunTheBrokenSealRecomp-windows-x64-v0.1.0-preview.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

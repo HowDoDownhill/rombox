@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "armaatus/maplethief-port",
+  "name": "maplethief-port",
+  "game": "MapleStory Thief Edition",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of MapleStory Thief Edition (iOS, 2010) to macOS/Windows/iOS",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "MapleThief-0.1.0-windows-x64.zip",
+      "linux": "MapleThief-0.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

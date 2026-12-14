@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "LegendarySavageGamer/SecondSight-Recompiled",
+  "name": "SecondSight-Recompiled",
+  "game": "Second Sight",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Second Sight Recompiled is an unofficial fan-made native PC port of the 2004 GameCube classic, developed by ThyHeroOfTime. Featuring modern PC enhancements, widescreen support, customizable controls, improved graphics, and a custom launcher. Players must provide their own legally dumped copy of Second Sight. No game files included.",
+    "license": null,
+    "stars": 6,
+    "release": "v1.0.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "SecondSight-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

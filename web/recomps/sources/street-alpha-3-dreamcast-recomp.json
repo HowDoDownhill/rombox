@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "irnutsmurt/Street-Alpha-3-Dreamcast-Recomp",
+  "name": "Street-Alpha-3-Dreamcast-Recomp",
+  "game": "Street Fighter Alpha 3",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port (Linux/Windows) of the US Dreamcast version of Street Fighter Alpha 3 via static recompilation. Bring your own legally acquired disc; no game data included.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.2.20",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "SFA3-Setup-windows-x86_64.zip",
+      "linux": "SFA3-Setup-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

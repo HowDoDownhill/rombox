@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "nayo186/AloneInTheDarkClassicReborn",
+  "name": "AloneInTheDarkClassicReborn",
+  "game": "Alone in the Dark",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A source port of the Alone in the Dark trilogy and Jack in the Dark for modern PCs (Windows and Linux): fixes, HD options and its own launcher. Built on FITD by yaz0r, with parts of Re-Haunted",
+    "license": "GPL-2.0",
+    "stars": 82,
+    "release": "v1.8.11",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "ClassicReborn-1.8.11-windows-x64.zip",
+      "linux": "ClassicReborn-1.8.11-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

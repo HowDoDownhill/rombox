@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "idkUsername-Star/Fdp-Decompiled",
+  "name": "Fdp-Decompiled",
+  "game": "fdp",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A decompiled version of fdp",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "Release",
+    "released": "2026-08-03",
+    "files": {
+      "windows": "FDPClient-b17.jar_Decompiled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "madkils/Naruto-Rise-of-a-Ninja-PC-Port",
+  "name": "Naruto-Rise-of-a-Ninja-PC-Port",
+  "game": "Naruto: Rise of a Ninja",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial PC port of Naruto: Rise of a Ninja, with PT-BR translation patches for PC, Xenia and Xbox 360 RGH.",
+    "license": null,
+    "stars": 4,
+    "release": "v0.1.0-beta1",
+    "released": "2026-10-02",
+    "files": {
+      "windows": "Naruto-PC-Port-Beta-1-Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "zenit2893-cmyk/Call-of-Duty-3-PC-Editon",
   "name": "Call-of-Duty-3-PC-Editon",
-  "game": null,
+  "game": "Call of Duty 3",
   "origin": "x360",
   "igdb": null,
   "found": {

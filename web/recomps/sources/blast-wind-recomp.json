@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Blast-Wind-Recomp",
+  "name": "Blast-Wind-Recomp",
+  "game": "Blast Wind",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A native Windows x64 and Linux/Steam Deck port of Blast Wind (Japan) for the Sega Saturn, built by static recompilation with satrecomp. The SH-2 code is translated to C++ and runs on a custom machine with CD-DA and SCSP audio, launcher, saves and full controller support. No emulator, no BIOS and no game data: players supply their own disc. GPL-3.0.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "Blast-Wind-Windows-x64.zip",
+      "linux": "Blast-Wind-v0.1.0-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

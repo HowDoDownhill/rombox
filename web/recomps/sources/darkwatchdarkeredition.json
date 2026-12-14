@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "linkssy2/DarkwatchDarkerEdition",
+  "name": "DarkwatchDarkerEdition",
+  "game": "Darkwatch",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Darkwatch: Darker Edition — PC port powered by XboxXBERecomp. Bring your own Xbox ISO.",
+    "license": "NOASSERTION",
+    "stars": 266,
+    "release": "v0.8.4",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Darkwatch-Darker-Edition-0.8.4-Windows-x64.zip",
+      "linux": "Darkwatch-Darker-Edition-0.8.4-Linux-Proton-Experimental.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

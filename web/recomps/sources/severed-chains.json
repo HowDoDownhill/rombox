@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Legend-of-Dragoon-Modding/Severed-Chains",
+  "name": "Severed-Chains",
+  "game": "Legend of Dragoon",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Legend of Dragoon decompiled, reverse engineered, and ported to PC/Mac/Linux/Steam Deck",
+    "license": null,
+    "stars": 611,
+    "release": "release-3.0.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Severed_Chains_Windows.zip",
+      "linux": "Severed_Chains_Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

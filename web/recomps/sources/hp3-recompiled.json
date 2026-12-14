@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Barthes-Recompiled/HP3-Recompiled",
+  "name": "HP3-Recompiled",
+  "game": "Harry Potter and the Prisoner of Azkaban",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "v0.5.2-beta",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "hppoa-0.5.2-windows-PAL.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

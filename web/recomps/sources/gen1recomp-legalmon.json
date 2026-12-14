@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CapnJames95/gen1recomp-legalmon",
+  "name": "gen1recomp-legalmon",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Build Pokemon with acquisition-specific legality checks.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.18.4",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "legalmon-0.18.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

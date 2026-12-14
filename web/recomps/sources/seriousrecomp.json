@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "MarkPremier/SeriousRecomp",
+  "name": "SeriousRecomp",
+  "game": "Serious Sam Classic The First Encounter",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Serious Sam (Xbox, 2002) to native PC",
+    "license": null,
+    "stars": 9,
+    "release": "v0.1.9-beta",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "SeriousRecomp-Beta-v0.1.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

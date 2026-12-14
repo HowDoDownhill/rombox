@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "yasumitsuru/Banjo-Tooie-XBLA-Recomp",
+  "name": "Banjo-Tooie-XBLA-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomp in:name"
+    ],
+    "description": "Port nativo para Windows do Banjo-Tooie XBLA (PT-BR, 4K/60) por recompilação estática com ReXGlue — requer a sua própria cópia do jogo; uso pessoal",
+    "license": null,
+    "stars": 1,
+    "release": "launcher-v1.0.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Banjo-Tooie-PT-BR-Recompiled-1.0.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

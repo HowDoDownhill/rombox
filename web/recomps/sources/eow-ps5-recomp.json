@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Cloudiny/eow-ps5-recomp",
+  "name": "eow-ps5-recomp",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PlayStation 5 static recompilation port of The Legend of Zelda: Echoes of Wisdom (PPSA99203)",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "PS5EowBuilder-v0.1.4-windows-x64.zip",
+      "linux": "PS5EowBuilder-v0.1.4-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/rush2049-xbox",
+  "name": "rush2049-xbox",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "\"recompiled\" in:description"
+    ],
+    "description": "The recipe for taking San Francisco Rush 2049: Recompiled (N64Recomp + RT64) to an Xbox Series X in Developer Mode. A recipe, not a product: no ROM, no binaries.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.2",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "rush2049-xbox-1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

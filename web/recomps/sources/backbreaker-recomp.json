@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "owmyback/backbreaker-recomp",
+  "name": "backbreaker-recomp",
+  "game": "Backbreaker",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Backbreaker (Xbox 360) for native Linux via XenonRecomp",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.6.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Backbreaker-Recompiled-windows-x86_64.zip",
+      "linux": "Backbreaker-Recompiled-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "sostenesfreitas/ocarina-recomp",
+  "name": "ocarina-recomp",
+  "game": "The Legend of Zelda: Ocarina of Time",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Ocarina of Time running natively on Windows, no emulator. Built on your PC from your own copy. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 1263,
+    "release": "v0.3.4",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Ocarina-Setup-0.3.4-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

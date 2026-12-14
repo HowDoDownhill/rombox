@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "noburuboer/gta6-no-honor",
+  "name": "gta6-no-honor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "No Honor: Jason and Lucia always stay Professional. A VISE mod for GTA VI's criminal profile (honor) - any PC port runner, one-click Easy Setup.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "NoHonor-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

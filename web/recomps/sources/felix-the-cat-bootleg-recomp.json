@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "minusthreenottree/felix-the-cat-bootleg-recomp",
+  "name": "felix-the-cat-bootleg-recomp",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "a recompile of felix the cat for sega genesis",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "Pre-Realese",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "FelixTheCat-PC_0.10.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "GHRecomp/GH-Recomp",
+  "name": "GH-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Guitar Hero III, Metallica and Warriors of Rock, running natively on PC. Bring your own game files.",
+    "license": null,
+    "stars": 14,
+    "release": "v2026.11.29",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "GH-Recomp-2026-11-29.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "HollywoodAkeem/SVR07-Recomp",
+  "name": "SVR07-Recomp",
+  "game": "WWE SmackDown vs. Raw 2007",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Using rexglue. Programs runs",
+    "license": "BSD-3-Clause",
+    "stars": 163,
+    "release": "v1.0",
+    "released": "2026-04-24",
+    "files": {
+      "windows": "svr07.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

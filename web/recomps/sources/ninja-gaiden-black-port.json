@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "angeldev07/ninja-gaiden-black-port",
+  "name": "ninja-gaiden-black-port",
+  "game": "Ninja Gaiden Black",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of Ninja Gaiden Black (Xbox). No game data included.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v0.8.0",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "ngb-port-v0.8.0-win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

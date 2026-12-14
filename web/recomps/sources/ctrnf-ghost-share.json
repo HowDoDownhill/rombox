@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Erluinzo/ctrnf-ghost-share",
+  "name": "ctrnf-ghost-share",
+  "game": "CTR Nitro-Fueled (OCTR",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "CTR Nitro-Fueled (OCTR PC port) patch: share your Time Trial ghosts and race other players' ghosts.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.2.3",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "ghost-share-1.2.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

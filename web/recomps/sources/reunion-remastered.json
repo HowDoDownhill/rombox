@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "axle-h/reunion-remastered",
+  "name": "reunion-remastered",
+  "game": "Reunion",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of Reunion (Amnesty Design / Grandslam, 1994) for modern systems; bring your own copy of the DOS game",
+    "license": null,
+    "stars": 3,
+    "release": "v1.1.1",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "reunion-v1.1.1-windows-x86_64.zip",
+      "linux": "reunion-v1.1.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

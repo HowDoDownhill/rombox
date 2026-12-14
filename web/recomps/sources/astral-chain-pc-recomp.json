@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "captainj-sparrow/astral-chain-pc-recomp",
+  "name": "astral-chain-pc-recomp",
+  "game": "Astral Chain",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Astral Chain to native Windows, with a Vulkan renderer. Game files not included.",
+    "license": "MIT",
+    "stars": 842,
+    "release": "1.25.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "Astral.Chain-Setup-1.25.1-windows.zip",
+      "linux": "Astral-Chain-Setup-1.25.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of valentderah/totk-pc-recomp",
+      "only installers"
+    ]
+  }
+}

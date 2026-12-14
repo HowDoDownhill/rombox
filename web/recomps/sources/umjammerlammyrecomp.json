@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/UmJammerLammyRecomp",
+  "name": "UmJammerLammyRecomp",
+  "game": "Um Jammer Lammy",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Um Jammer Lammy for Windows and Linux with rhythm timing assist, adaptive widescreen, 1080p rendering and fast resource loading.",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v0.1.2",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "ujl-v0.1.2-windows-x64.zip",
+      "linux": "ujl-v0.1.2-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

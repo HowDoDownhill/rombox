@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "jp244btc/vs-smb-recomp",
+  "name": "vs-smb-recomp",
+  "game": "Vs. Super Mario Bros.",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Moved to github.com/jsp244/vs-smb-recomp. Kept here only so copies of 1.3.4 and older can update themselves.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.3.5",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "vssmb-win64.zip",
+      "linux": "vssmb-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

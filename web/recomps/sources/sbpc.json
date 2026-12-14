@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "r44x/sbpc",
+  "name": "sbpc",
+  "game": "Saturn Bomberman",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of Saturn Bomberman (Sega Saturn), built from your own game dump.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.4.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "SBPC-0.4.2-windows-x64-portable.zip",
+      "linux": "SBPC-0.4.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

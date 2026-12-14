@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "nayo186/TimeGateClassicReborn",
+  "name": "TimeGateClassicReborn",
+  "game": "Time Gate: Knight's Chase",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Time Gate: Knight's Chase (1996) on modern PCs: a source port of the Infogrames engine with its original graphics, fixes and options. Bring your own copy of the game.",
+    "license": "GPL-2.0",
+    "stars": 17,
+    "release": "v1.0.8",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "TimeGateClassicReborn-1.0.8-windows-x64.zip",
+      "linux": "TimeGateClassicReborn-1.0.8-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

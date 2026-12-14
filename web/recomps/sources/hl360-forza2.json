@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "0herculabs/hl360-Forza2",
+  "name": "hl360-Forza2",
+  "game": "Forza Motorsport 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Forza Motorsport 2 native on PC",
+    "license": null,
+    "stars": 139,
+    "release": "v0.3.1",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "Forza2-Native-0.3.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

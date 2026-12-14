@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "agrofubris/starfox-enhanced-stereo",
+  "name": "starfox-enhanced-stereo",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial stereo 3D mod for the Star Fox Enhanced PC port: drop-in starfox_pc.exe with SBS, TaB, Crossview, Interlaced and Leia SR output modes.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.0.8-stereo",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "StarFoxEnhanced-Stereo-v0.0.8.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

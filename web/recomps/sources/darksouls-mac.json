@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "aplaino/darksouls-mac",
+  "name": "darksouls-mac",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Dark Souls: Prepare to Die Edition running natively on Apple silicon Macs, via static recompilation (x86recomp). No game files included.",
+    "license": "MIT",
+    "stars": 23,
+    "release": "v0.1",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Dark.Souls.Builder.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

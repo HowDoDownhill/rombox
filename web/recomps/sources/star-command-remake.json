@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "DrEvil-TitaniumHelix/star-command-remake",
+  "name": "star-command-remake",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Star Command (SSI, 1988) rebuilt in the browser from a full decode. Bring your own copy. Beta.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.8-beta",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "star-command-remake-0.1.8-beta-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

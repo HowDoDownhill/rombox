@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "liolu/pokemon-dash-decomp",
+  "name": "pokemon-dash-decomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Moved to liolu/All-nds-decomp-games (games/P/pokemon-dash). Matching decompilation, archived.",
+    "license": "CC0-1.0",
+    "stars": 1,
+    "release": "runtime-v2",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "native-runtime-2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

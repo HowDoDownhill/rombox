@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "davidptrssvea/HOTD-EX-recomp",
+  "name": "HOTD-EX-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recomp of HOTD EX - A spin off from the main HOTD-games",
+    "license": "MIT",
+    "stars": 16,
+    "release": "v1.1.8-linux.1",
+    "released": "2026-12-01",
+    "files": {
+      "linux": "HOTDEX-Local-Builder-v1.1.8-linux.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

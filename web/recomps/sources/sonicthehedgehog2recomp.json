@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/SonicTheHedgehog2Recomp",
+  "name": "SonicTheHedgehog2Recomp",
+  "game": "Sonic the Hedgehog 2",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Sonic the Hedgehog 2 recompiled for the Sega Genesis using segagenesisrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 48,
+    "release": "v1.2.9",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "SonicTheHedgehog2Recomp-1.2.9-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

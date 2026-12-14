@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "BlindChallengerX/Tekken3-Access",
+  "name": "Tekken3-Access",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Screen reader mod for the Tekken 3 PC port (Tekken3-PC): speech, fight sounds, audio-described movies.",
+    "license": null,
+    "stars": 5,
+    "release": "v1.0.4",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "Tekken3Access-1.0.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

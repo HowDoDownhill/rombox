@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "Kaito-Shirakumo/Project-Oracion-Seis-Recompiled",
+  "name": "Project-Oracion-Seis-Recompiled",
+  "game": null,
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Experimental native PC port (static recompilation) of Pokémon Omega Ruby & Alpha Sapphire based on XY-Project",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0-delta.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Project-Oracion-Seis-v0.1.0-delta.2-Windows.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

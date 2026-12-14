@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BlueCode10/dra2-recomp",
+  "name": "dra2-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1.3.1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "dra2-recomp-windows-v1.3.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

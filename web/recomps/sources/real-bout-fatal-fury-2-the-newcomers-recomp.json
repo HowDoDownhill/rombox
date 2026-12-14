@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Real-Bout-Fatal-Fury-2-The-Newcomers-Recomp",
+  "name": "Real-Bout-Fatal-Fury-2-The-Newcomers-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "This is a recomp of the fighting game real bout fatal fury 2 the newcomers 1998 for the neo geo mvs arcade board as a pc port please provide your own bios and rom",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "RBFF2-Windows-x64.zip",
+      "linux": "RBFF2-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

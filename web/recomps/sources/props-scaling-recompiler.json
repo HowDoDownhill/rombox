@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Ambiabstract/props_scaling_recompiler",
+  "name": "props_scaling_recompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "props_scaling_recompiler is an automatic assets recompiler that allows you to scale props and/or convert them to prop_static without leaving Hammer++.",
+    "license": "MIT",
+    "stars": 20,
+    "release": "v1.1.2",
+    "released": "2025-08-03",
+    "files": {
+      "windows": "props_scaling_recompiler_v1.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

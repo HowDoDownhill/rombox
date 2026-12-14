@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "maluramichael/re-silver",
+  "name": "re-silver",
+  "game": "Silver",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "A from-scratch C++ engine for Silver (Spiral House, 1999) that runs on Windows XP and reads the original game data.",
+    "license": "Apache-2.0",
+    "stars": 9,
+    "release": "v0.8.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "re-silver-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

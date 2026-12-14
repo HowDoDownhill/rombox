@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "guimaraf/haga-sn-recomp",
+  "name": "Hagane Recomp",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Hagane Snes Recomp",
+    "license": null,
+    "stars": 3,
+    "release": "v0.1.1",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Hagane-The-Final-Conflict-SNESRecomp-0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

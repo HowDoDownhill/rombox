@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "jfhutchi/NaviScout",
+  "name": "NaviScout",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Trainer for Zelda Ocarina of Time Native PC port NX2Navi",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.4.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "NaviScout-1.4.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

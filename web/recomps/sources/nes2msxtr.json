@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "neurohide/nes2msxtr",
+  "name": "nes2msxtr",
+  "game": "NES emulator reached using",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "NES emulator reached using static recompilation for MSX TurboR equipped with VDP9990",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.3",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "nes2msxtr-1.3-win-x64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

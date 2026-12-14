@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "dliedke/gta6master-vodka",
+  "name": "gta6master-vodka",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Open-source GTA VI single-player trainer for Windows x64 with player controls and Lua 5.4 scripting. Supports Vodka PC port",
+    "license": "MIT",
+    "stars": 38,
+    "release": "2026-12-13.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "gta6master-vodka-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

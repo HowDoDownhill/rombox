@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "VCKing101/Dissidia012-pc",
+  "name": "Dissidia012-pc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 127,
+    "release": "v0.10.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Dissidia012-PC-0.10.1-Windows-x64-Portable.zip",
+      "linux": "Dissidia012-BgmMaker-0.10.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

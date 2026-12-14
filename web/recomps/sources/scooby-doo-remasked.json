@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "josiahg2502-glitch/Scooby-Doo-ReMasked",
+  "name": "Scooby-Doo-ReMasked",
+  "game": "Scooby-Doo! Unmasked",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Statically recompiled PC port of Scooby-Doo! Unmasked (GameCube): 4K, true widescreen, 120 fps, HDR. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 28,
+    "release": "v1.0.1",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "ScoobyDooReMasked.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

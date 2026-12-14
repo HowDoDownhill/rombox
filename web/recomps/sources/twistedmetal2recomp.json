@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "12feihu/TwistedMetal2Recomp",
+  "name": "TwistedMetal2Recomp",
+  "game": "Twisted Metal 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of the PS1 version of Twisted Metal 2",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "0.1.0",
+    "released": "2026-08-31",
+    "files": {
+      "windows": "TM2Recomp-Win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

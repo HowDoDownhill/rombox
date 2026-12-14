@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "GaetanVigner/TDURewrite",
   "name": "TDURewrite",
-  "game": null,
+  "game": "Test Drive Unlimited,",
   "origin": "x360",
   "igdb": null,
   "found": {

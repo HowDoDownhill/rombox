@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "onedeck-launcher/crash-nitro-komp",
+  "name": "crash-nitro-komp",
+  "game": "Crash Nitro Kart",
+  "origin": "xone",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Crash Nitro Kart (Xbox), recompiled for PC",
+    "license": null,
+    "stars": 7,
+    "release": "v0.2.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "CrashNitroKart.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

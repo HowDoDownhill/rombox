@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Okxmir/chibi-robo-zip-lash-recompiled",
+  "name": "chibi-robo-zip-lash-recompiled",
+  "game": "Chibi-Robo! Zip Lash",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 and Linux x86-64 port of Chibi-Robo! Zip Lash with European rom",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.0.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Chibi-Robo-Zip-Lash-Windows-x64-v1.0.0.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

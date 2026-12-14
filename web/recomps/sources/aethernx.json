@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "iCosiSenpai/AetherNX",
+  "name": "AetherNX",
+  "game": "⚡ AetherNX — Universal Nintendo Switch",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "⚡ AetherNX — Universal Nintendo Switch Decompilation (DECOMP), Static Recompilation (RECOMP) & Native Apple Silicon Porting (COMP) Suite for macOS, iOS & iPadOS",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.3.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "AetherNX-1.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

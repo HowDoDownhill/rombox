@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AsobiCodes/rac-rs",
+  "name": "rac-rs",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 326,
+    "release": "v0.7.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "rac-rs-0.7.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

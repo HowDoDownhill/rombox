@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Diegots123/GH1Recomp-GHDS",
+  "name": "GH1Recomp-GHDS",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "Official_Release1.2",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "GH1Recomp-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

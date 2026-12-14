@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Five-Damned-Dollarz/fx_decomp",
+  "name": "fx_decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Lithtech Jupiter Ex Fx00p -> Fx00a decompiler",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2022-03-31",
+    "files": {
+      "windows": "fx_decomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

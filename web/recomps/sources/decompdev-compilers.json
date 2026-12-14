@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "archaic-toolchains/decompdev-compilers",
+  "name": "decompdev-compilers",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "decomp.dev dated compiler bundles",
+    "license": null,
+    "stars": 1,
+    "release": "2026-11-10",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "compilers_20240706.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

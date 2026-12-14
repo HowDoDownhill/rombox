@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Junior-Jones/Top-Gear-SNES-Static-Recomp",
+  "name": "Top Gear (SNES) Static Recompilation",
+  "game": "Top Gear",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Top Gear (SNES) for Windows 10 and 11. ROM not included.",
+    "license": null,
+    "stars": 25,
+    "release": "v2.2.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "Top-Gear-Definitive-Edition-2.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AIRTEspresso/DecompilerStudy",
+  "name": "DecompilerStudy",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "release": "V1.1",
+    "released": "2023-10-22",
+    "files": {
+      "windows": "JD-Tester-V1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

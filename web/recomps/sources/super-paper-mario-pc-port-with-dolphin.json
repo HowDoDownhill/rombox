@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "superpapermario/super-paper-mario-pc-port-with-dolphin",
+  "name": "super-paper-mario-pc-port-with-dolphin",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": " this is an app that launches super paper mario with dolphin's main window gone when you launch this app. you can even pin it to the taskbar, just like you could with a pc port. the app's taskabr icon is the icon of the game, not dolphin's icon. for controls and such, open the file in the resources folder of the app named \"readme.txt\"",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2024-05-21",
+    "files": {
+      "windows": "Super.Paper.Mario.Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

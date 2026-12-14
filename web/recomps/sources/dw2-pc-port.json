@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "emrah1818/dw2-pc-port",
+  "name": "Digimon World 2 decompilation",
+  "game": "Digimon World 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native Digimon World 2 PC port for Windows & Linux featuring HD graphics, 4K, ultrawide support, German fanmade translation, modern UI, modding tools and ongoing improvements.",
+    "license": "CC0-1.0",
+    "stars": 2,
+    "release": "v1.6.2-preview",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "DW2-PC-Port-windows-x64.zip",
+      "linux": "DW2-PC-Port-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

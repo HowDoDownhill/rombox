@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "cocick/GooseJavaDecompilier",
+  "name": "GooseJavaDecompilier",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "JavaDecompilier",
+    "released": "2025-04-28",
+    "files": {
+      "windows": "GooseJDeck.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

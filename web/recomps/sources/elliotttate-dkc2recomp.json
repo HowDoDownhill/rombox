@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "elliotttate/DKC2Recomp",
+  "name": "DKC2Recomp",
+  "game": "Donkey Kong Country 2: Diddy's Kong Quest",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 212,
+    "release": "v0.0.8",
+    "released": "2026-09-13",
+    "files": {
+      "windows": "DKC2Recomp-v0.0.8-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of mstan/DKC2Recomp"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Mishaadevv/MineDecompiler",
+  "name": "MineDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Small Minecraft Decompiler, full work!",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "MineDecompiler-v1.0.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

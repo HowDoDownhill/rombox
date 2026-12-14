@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "360recomper/RumbleRosesReX",
+  "name": "RumbleRosesReX",
+  "game": "Rumble Roses XX",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ReXGlue recompilation project for Rumble Roses XX",
+    "license": null,
+    "stars": 69,
+    "release": "v1.5.0.3",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "RRXX-Recomp-v1.5c.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of wowjinxy/RumbleRosesReX"
+    ]
+  }
+}

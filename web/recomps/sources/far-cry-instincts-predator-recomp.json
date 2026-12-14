@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "bassobr/Far-Cry-Instincts-Predator-Recomp",
+  "name": "Far Cry Instincts Predator Recomp",
+  "game": "Far Cry Instincts: Predator",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial static recompilation of Far Cry Instincts Predator (Xbox 360) for Windows. Bring your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 26,
+    "release": "v0.9.1",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "Far-Cry-Instincts-Predator-Recomp-v0.9.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

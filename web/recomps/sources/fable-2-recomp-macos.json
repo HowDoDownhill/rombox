@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "andrew17182/Fable-2-Recomp-macOS",
+  "name": "Fable-2-Recomp-macOS",
+  "game": "Fable II static",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Play Fable II natively on Apple Silicon Macs: a Metal port of the Fable II static recompilation",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "Fable.II.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

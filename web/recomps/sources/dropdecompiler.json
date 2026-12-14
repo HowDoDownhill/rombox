@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ddruutsss/DropDecompiler",
+  "name": "DropDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "a simple all in one decompiler but really good for decompiling .jar ",
+    "license": "MIT",
+    "stars": 1,
+    "release": "Decompiler",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "DropDecompiler-1.0.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

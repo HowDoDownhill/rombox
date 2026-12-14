@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "billfoldes/nightfire-online",
+  "name": "nightfire-online",
+  "game": "007: NightFire",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "007: NightFire (Xbox) PC port played online: multiplayer and co-op over the internet. Built on Harry's nightfire-recomp.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v2.0.12",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "NightFireOnlineLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

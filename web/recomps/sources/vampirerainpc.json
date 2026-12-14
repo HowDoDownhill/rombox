@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Fuzzret/VampireRainPC",
+  "name": "VampireRainPC",
+  "game": "Vampire Rain",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows port of Vampire Rain (Xbox 360) via static recompilation. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "0.2.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "VampireRainRecomp-Setup-0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

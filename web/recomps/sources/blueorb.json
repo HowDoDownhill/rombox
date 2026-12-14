@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Louka2b/BlueOrb",
+  "name": "BlueOrb",
+  "game": "Pokémon Alpha Sapphire",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation of Pokémon Alpha Sapphire (3DS) for native PC execution.",
+    "license": null,
+    "stars": 6,
+    "release": "latest",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "BlueOrb-Windows-x64.exe",
+      "linux": "BlueOrb-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

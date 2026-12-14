@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Lucario4LyfeYT/Minecraft-Consoles-Launcher",
+  "name": "Minecraft-Consoles-Launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Minecraft Legacy Edition PC port Launcher",
+    "license": null,
+    "stars": 1,
+    "release": "Standalone_Legacy_Launcher",
+    "released": "2026-03-12",
+    "files": {
+      "windows": "MCConsolesLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

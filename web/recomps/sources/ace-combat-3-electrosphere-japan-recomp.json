@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Ace-Combat-3-Electrosphere-Japan-Recomp",
+  "name": "Ace-Combat-3-Electrosphere-Japan-Recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "this is a recomp of the psx game ace combat 3 electrosphere the iso is not included please provide your own iso.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-09-24",
+    "files": {
+      "windows": "Ace.Combat.3.electrosphere.japan.zip",
+      "linux": "Ace-Combat-3-Electrosphere-Recompiled-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

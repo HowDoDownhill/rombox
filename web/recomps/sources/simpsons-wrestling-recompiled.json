@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TekRantGaming/simpsons-wrestling-recompiled",
+  "name": "The Simpsons Wrestling Recompiled",
+  "game": "The Simpsons Wrestling",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "The Simpsons Wrestling (PS1, USA) recompiled for Windows and Linux with psxrecomp and the TRG Launcher: 16:9, HD, 60 FPS, skip intro, everything unlocked. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 42,
+    "release": "v1.0.0",
+    "released": "2026-10-07",
+    "files": {
+      "windows": "SimpsonsWrestling-v1.0.0-windows-x64.zip",
+      "linux": "SimpsonsWrestling-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

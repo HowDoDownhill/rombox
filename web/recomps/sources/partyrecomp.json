@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Hottuck71/PartyRecomp",
+  "name": "PartyRecomp",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Builds your own copy of Wii Party into a native Windows program. Contains no game code or assets.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.3.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "PartyRecomp-0.3.0-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

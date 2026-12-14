@@ -1,0 +1,32 @@
+{
+  "status": "rejected",
+  "repo": "sp00nznet/rogue-squadron-recomp",
+  "name": "rogue-squadron-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Star Wars: Rogue Squadron 3D (1998 PC), statically recompiled with pcrecomp: windowed, no mode changes, F10 cheat menu",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.1.0-alpha.1",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "Rogue-Squadron-Recomp-Installer-windows-x64.exe",
+      "linux": "Rogue-Squadron-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

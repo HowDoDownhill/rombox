@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TechnicallyComputers/Star-wars---Episode-I---Jedi-Power-Battles-Recomp",
+  "name": "Star-wars---Episode-I---Jedi-Power-Battles-Recomp",
+  "game": "Star Wars Episode I: Jedi Power Battles",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 13,
+    "release": "v0.1.3",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "seijpb-0.1.3-windows-x64.zip",
+      "linux": "seijpb-0.1.3-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

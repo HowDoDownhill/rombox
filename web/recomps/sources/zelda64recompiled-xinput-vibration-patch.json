@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "thecactus1/Zelda64Recompiled-Xinput-Vibration-Patch",
+  "name": "Zelda64Recompiled-Xinput-Vibration-Patch",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Zelda64Recompiled, by default, does not support the left rumble motor, which is used exclusively by some controllers like the Tribute64V2. This DLL patches the xinput support so the right and left channels are combined.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "V1.0.0",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "Cactus-Left_Motor_Rumble_Fix.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

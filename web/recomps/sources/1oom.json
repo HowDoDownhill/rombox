@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "1oom-fork/1oom",
+  "name": "1oom",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "1oom is a Master of Orion Classic (1993) game engine recreation that requires the original files to run.",
+    "license": "GPL-2.0",
+    "stars": 119,
+    "release": "vanilla-RC5",
+    "released": "2026-08-27",
+    "files": {
+      "windows": "1oom-vanilla-beta-RC5-testing.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

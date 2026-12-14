@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/afterlife-recomp",
+  "name": "afterlife-recomp",
+  "game": "Afterlife",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Afterlife (LucasArts, 1996), the CD's Windows 95 build, to native C on pcrecomp native32. Bring your own CD; no game files or generated code included.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Afterlife-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

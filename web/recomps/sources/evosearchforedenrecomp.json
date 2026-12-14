@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Zaxaerith/EVOSearchForEdenRecomp",
+  "name": "EVOSearchForEdenRecomp",
+  "game": "E.V.O.: Search for Eden",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0-alpha",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "evosearchforeden-0.1.0-alpha-windows-x64.zip",
+      "linux": "evosearchforeden-0.1.0-alpha-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

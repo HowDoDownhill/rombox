@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "josiahg2502-glitch/Kirby-Redream",
+  "name": "Kirby-Redream",
+  "game": "Kirby’s Return to Dream Land Deluxe",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Kirby's Return to Dream Land Deluxe, built on your PC from your own copy of the game",
+    "license": "GPL-3.0",
+    "stars": 32,
+    "release": "v1.0.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "Kirby-Redream-PC-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "extremecoders-re/decompyle-builds",
+  "name": "decompyle-builds",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Precompiled Decompyle++ (pycdc) binaries for Windows & Linux",
+    "license": null,
+    "stars": 458,
+    "release": "build-28-May-2026-b428976",
+    "released": "2026-05-28",
+    "files": {
+      "windows": "pycdas.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

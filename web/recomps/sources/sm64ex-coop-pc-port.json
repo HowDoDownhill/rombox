@@ -1,0 +1,31 @@
+{
+  "status": "rejected",
+  "repo": "Aust20156/SM64ex-coop-PC-Port",
+  "name": "SM64ex-coop-PC-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "a port of SM64ex coop for pc. originally from: https://lixadero22.itch.io/sm64-excoop",
+    "license": null,
+    "stars": 0,
+    "release": "v36.1",
+    "released": "2024-07-31",
+    "files": {
+      "windows": "sm64pcbuilder2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

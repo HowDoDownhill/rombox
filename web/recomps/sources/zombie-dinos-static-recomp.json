@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "tools81/zombie-dinos-static-recomp",
+  "name": "zombie-dinos-static-recomp",
+  "game": "Philips CD-i game Zombie Dinos from Planet Zeltoid",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the Philips CD-i game Zombie Dinos from Planet Zeltoid for Windows (bring your own disc image)",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "ZombieDinos-1.0.0-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

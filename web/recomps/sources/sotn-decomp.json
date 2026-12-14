@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "rashevskyv/sotn-decomp",
+  "name": "sotn-decomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"native port\" in:description"
+    ],
+    "description": "Castlevania SOTN native port (Windows, Switch), based on Xeeynamo/sotn-decomp",
+    "license": "AGPL-3.0",
+    "stars": 13,
+    "release": "v0.8.200",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "sotn-0.8.200-windows-x64.zip",
+      "linux": "sotn-0.8.200-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

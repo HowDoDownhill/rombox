@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "FIZL0/opentennis",
+  "name": "opentennis",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenTennis: a remaster / rewrite of Hot Shots Tennis (Everybody's Tennis / Minna no Tennis) for PC, browser and online",
+    "license": "GPL-3.0",
+    "stars": 30,
+    "release": "v2.5.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "opentennis-windows-x86_64.zip",
+      "linux": "opentennis-linux-x86_64-vulkan.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

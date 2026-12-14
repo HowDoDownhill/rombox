@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "logicalangel/Recompal-woocommerce",
+  "name": "Recompal-woocommerce",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Your AI assistance on your woocommerce store | Recompal plugin for WooCommerce",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "0.9.5",
+    "released": "2025-11-11",
+    "files": {
+      "windows": "recompal.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

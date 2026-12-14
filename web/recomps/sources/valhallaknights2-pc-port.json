@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "CaptainEsude/valhallaknights2-PC-Port",
+  "name": "valhallaknights2-PC-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Updating Valhalla Knights 2 BS port to PC",
+    "license": null,
+    "stars": 1,
+    "release": "v0.03",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

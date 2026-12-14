@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "GurekamDhillon/gd-melee-workspace",
+  "name": "gd-melee-workspace",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Workspace for GD's Melee: launcher, release tooling, tests and research. The engine is at GurekamDhillon/melee (rust-port). No game data.",
+    "license": "GPL-2.0",
+    "stars": 31,
+    "release": "rust-prealpha-2",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "GDMelee-rust-prealpha2-win64.zip",
+      "linux": "GDMelee-rust-prealpha2-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

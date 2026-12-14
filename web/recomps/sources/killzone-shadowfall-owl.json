@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "buser2/killzone-shadowfall-owl",
+  "name": "killzone-shadowfall-owl",
+  "game": "Buser's fork of Lesca's Killzone Shadow Fall",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Buser's fork of Lesca's Killzone Shadow Fall PC port: true 4K, AI texture packs built from your own game files, HDR, DLSS/FSR, Reflex, presets and fixes. No game files included.",
+    "license": "GPL-2.0",
+    "stars": 37,
+    "release": "v1.0.4",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "KillzoneShadowFall-OWL-1.0.4-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

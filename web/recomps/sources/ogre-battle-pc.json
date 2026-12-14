@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "hoyajavis/ogre-battle-pc",
+  "name": "ogre-battle-pc",
+  "game": "Ogre Battle: The March of the Black Queen",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "1:1 Native PC port of Ogre Battle: The March of the Black Queen (SNES) via 65816 static recompilation and LakeSnes runtime.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "preview",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "ogre-battle-pc-windows-x64.zip",
+      "linux": "ogre-battle-pc-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

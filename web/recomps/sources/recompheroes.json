@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "projectarchangelrecomped/RecompHeroes",
+  "name": "RecompHeroes",
+  "game": "Sonic Heroes",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 79,
+    "release": "v0.9.5",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "SonicHeroes-PC.zip",
+      "linux": "SonicHeroes-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

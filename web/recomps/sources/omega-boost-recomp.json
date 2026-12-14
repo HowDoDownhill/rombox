@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Omega-Boost-Recomp",
+  "name": "Omega-Boost-Recomp",
+  "game": "Omega Boost",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A complete and playable PSX recompilation of Omega Boost, the 1999 3D action shooter developed by Polyphony Digital. Built using mstan's PSXRecomp tool. No original ROM, BIN, CUE, disc image, or copyrighted game assets are included.",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "v1.0.0",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "Omega_Boost_Recomp_Windows.zip",
+      "linux": "Omega_Boost_Recompiled-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

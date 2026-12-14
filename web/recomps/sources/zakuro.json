@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "fearkov/zakuro",
+  "name": "zakuro",
+  "game": null,
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Runtime for ports or recompilations of 3DS games.",
+    "license": "MIT",
+    "stars": 93,
+    "release": "v0.2.33",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "zakuro-windows-x86_64.zip",
+      "linux": "zakuro-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

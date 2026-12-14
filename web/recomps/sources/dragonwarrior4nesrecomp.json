@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "arichmondphoto/DragonWarrior4NESRecomp",
+  "name": "DragonWarrior4NESRecomp",
+  "game": "Dragon Warrior IV",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Dragon Warrior IV for the NES.",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v1.0.159",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "DragonWarriorIV-windows-x64-1.0.159.zip",
+      "linux": "DragonWarriorIV-linux-x86_64-1.0.159.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

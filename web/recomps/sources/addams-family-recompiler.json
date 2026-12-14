@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "inthe92/addams-family-recompiler",
+  "name": "addams-family-recompiler",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental native NES recompiler: import your own compatible ROM. No game code or assets included. English / Español. | Recompilador nativo experimental: importa tu ROM compatible, sin contenido del juego.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.9.0-beta",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "NES-Native-Lab-Windows-x86_64.zip",
+      "linux": "NES-Native-Lab-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

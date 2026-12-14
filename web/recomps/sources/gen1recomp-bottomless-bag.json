@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "erereck/gen1recomp-bottomless-bag",
+  "name": "gen1recomp-bottomless-bag",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Expands the Gen1Recomp item bag to 255 distinct item slots through the public mod API.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v1.1.0",
+    "released": "2026-08-01",
+    "files": {
+      "windows": "erilab_bottomless_bag.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

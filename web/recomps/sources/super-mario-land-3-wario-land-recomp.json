@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Super-Mario-Land-3-Wario-Land-Recomp-",
+  "name": "Super-Mario-Land-3-Wario-Land-Recomp-",
+  "game": "Super Mario Land 3: Wario Land Recomp",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A fan-made recompilation of Super Mario Land 3: Wario Land for modern systems. Requires the user to provide their own legally obtained ROM. No copyrighted ROM or Nintendo assets are included. Supports fullscreen with Alt+Enter. Nintendo retains all rights. Switch 2 support may be considered where possible.",
+    "license": null,
+    "stars": 9,
+    "release": "recomp",
+    "released": "2026-08-25",
+    "files": {
+      "windows": "Super.Mario.Land.3.-.Wario.Land.USA.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

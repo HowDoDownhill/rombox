@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "kazuyette/senjin-recomped",
+  "name": "senjin-recomped",
+  "game": "Senjin Aleste",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Senjin Aleste (M2, arcade APM3) to native Linux x86-64, plus a Windows apm_x86.dll replacement. No game data — bring your own copy.",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "v0.6.21",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "senjin-aleste-windows-tools-v0.6.21.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

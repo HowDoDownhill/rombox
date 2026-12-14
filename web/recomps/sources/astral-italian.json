@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "classicrob/Astral-Italian",
+  "name": "Astral-Italian",
+  "game": "Private fork of SMGCommunity/Garigari (SMG2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Private fork of SMGCommunity/Garigari (SMG2 decomp) for a native port. Not affiliated with Garigari.",
+    "license": "CC0-1.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "AstralItalian-0.1.0.dSYM.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

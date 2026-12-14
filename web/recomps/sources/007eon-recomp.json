@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "hk21x/007eon-recomp",
+  "name": "007: Everything or Nothing recomp",
+  "game": "James Bond 007: Everything or Nothing",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "007 Everything or Nothing recompilation for a native PC port.",
+    "license": "MIT",
+    "stars": 124,
+    "release": "v1.3.2",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "EoNLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

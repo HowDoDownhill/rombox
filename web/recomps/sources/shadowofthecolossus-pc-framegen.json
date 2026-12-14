@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "nakaionyt/ShadowOfTheColossus-PC-FrameGen",
+  "name": "ShadowOfTheColossus-PC-FrameGen",
+  "game": "Shadow of the Colossus",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Shadow of the Colossus (PS4) native PC port with DLSS-G / FSR 3 frame generation: 30 FPS locked, 60 shown. F7 uncaps live. Bring your own game files.",
+    "license": "GPL-2.0",
+    "stars": 49,
+    "release": "v0.57-fg2",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "SotC-PC_v0.57-fg2_bring-your-own-game-files.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

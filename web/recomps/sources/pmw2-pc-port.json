@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "FalconeeXX/pmw2-pc-port",
+  "name": "pmw2-pc-port",
+  "game": "Pac-Man World 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.2.8",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "PacManWorld2-PC-Port-v1.2.8-Win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

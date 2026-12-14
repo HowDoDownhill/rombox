@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Tiptup300/TheNewT64risRecomp",
+  "name": "TheNewT64risRecomp",
+  "game": "The New Tetris",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "This is a static recomplication of the N64 game created by H20",
+    "license": null,
+    "stars": 3,
+    "release": "v0.1.1",
+    "released": "2026-07-19",
+    "files": {
+      "linux": "TheNewTiptris-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

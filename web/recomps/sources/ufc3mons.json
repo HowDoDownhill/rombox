@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "monscriser/UFC3MONS",
+  "name": "UFC3MONS",
+  "game": "UFC Undisputed 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC version of UFC Undisputed 3 for Windows and Linux, built with ReXGlue static recompilation and Vulkan. Our main focus is the community Reborn mod. Career and Exhibition are playable at 60 FPS, with walkouts and other scenes at 60 FPS. You need your own copy of the game.",
+    "license": "MIT",
+    "stars": 39,
+    "release": "1.0.17-UFC3MONS",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "UFC3MONS-1.14-Windows.zip",
+      "linux": "UFC3MONS-1.14-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

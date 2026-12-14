@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "dropt1mx0/DecompFlow",
+  "name": "DecompFlow",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "DecompFlow: Professional AI-Powered Autonomous Reverse Engineering Studio & Multi-Model Orchestrator (DeepSeek, Ghidra, Capa, Radare2).",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.2.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "DecompFlow-Setup-0.2.0.exe",
+      "linux": "DecompFlow-0.2.0.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

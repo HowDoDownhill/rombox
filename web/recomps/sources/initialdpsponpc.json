@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "cassnadra/initialdpsponpc",
+  "name": "initialdpsponpc",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "initial d psp but it runs on ur pc requires initial d psp iso i wont provide u with it pls dont nuke me sega",
+    "license": null,
+    "stars": 11,
+    "release": "v0.99.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "InitialD_port_v0.99.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

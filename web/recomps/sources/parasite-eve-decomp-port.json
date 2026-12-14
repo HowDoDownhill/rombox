@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Blizz127/parasite-eve-decomp-port",
+  "name": "parasite-eve-decomp-port",
+  "game": "Parasite Eve",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A port and decompile of Parasite Ever for Linux and Windows. 1:1 Accuracy and preservation minded mods and upgrades soon too.",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "native-only-ef0f37a21",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "parasite-eve-native-only-ef0f37a21-windows-x64.zip",
+      "linux": "parasite-eve-native-only-ef0f37a21-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

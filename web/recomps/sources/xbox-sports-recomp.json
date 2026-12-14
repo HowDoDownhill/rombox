@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "Oantar/xbox-sports-recomp",
+  "name": "xbox-sports-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name"
+    ],
+    "description": "Football Launcher for PC: NCAA Football 12 and Madden NFL 12 (Madden 12) recomp for Windows, Linux and Steam Deck. NCAA 12 recomp, Madden 12 recomp. Unofficial fan project; uses your own game discs, no game files included.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.7.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

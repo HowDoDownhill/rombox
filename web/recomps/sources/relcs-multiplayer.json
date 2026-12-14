@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "nobody71004/relcs-multiplayer",
+  "name": "relcs-multiplayer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "SA-MP-style multiplayer platform for the reLCS (Liberty City Stories) PC port: launcher, dedicated server, master server, sync bot, HUD/chat/admin UI",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.5.2",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "reLCS-launcher-v0.5.2-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

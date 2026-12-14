@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "BlockBuilder57/XBC2ModelDecomp",
+  "name": "XBC2ModelDecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Extracts Xenoblade 2 models into XNALara and glTF format",
+    "license": null,
+    "stars": 14,
+    "release": "v2.1",
+    "released": "2019-06-17",
+    "files": {
+      "windows": "XBC2ModelDecomp-v2.1-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

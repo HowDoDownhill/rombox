@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "HighDrexler/RACiT",
+  "name": "RACiT",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "RACiT.",
+    "license": "NOASSERTION",
+    "stars": 231,
+    "release": "v1.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "RACiT_Windows_Launcher_1.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

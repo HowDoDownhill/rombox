@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ClickingMaster/ssrecomp",
+  "name": "ssrecomp",
+  "game": "Pokémon SoulSilver",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "A recomp of Pokemon Soul Silver for single screen devices. macOS support thanks to DarthMDev.",
+    "license": "GPL-3.0",
+    "stars": 151,
+    "release": "v0.4.2",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "ssrecomp-setup-windows-x86_64.exe",
+      "linux": "ssrecomp-setup-linux-aarch64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

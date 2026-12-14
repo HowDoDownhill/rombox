@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "denzi-gh/crashwoc-nuworld",
+  "name": "crashwoc-nuworld",
+  "game": "Crash Bandicoot: The Wrath of Cortex",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Crash Bandicoot: The Wrath of Cortex, built on its decompilation",
+    "license": "GPL-3.0",
+    "stars": 119,
+    "release": "v0.11.3",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "CrashWOC-NuWorld-v0.11.3-windows-x64.zip",
+      "linux": "CrashWOC-NuWorld-v0.11.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

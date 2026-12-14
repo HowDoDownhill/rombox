@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "IgorAugustoHH/The-Order-1886-PC-Port",
+  "name": "The-Order-1886-PC-Port",
+  "game": "The Order: 1886",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "The first PC port of The Order: 1886, and the one behind most of the bug fixes so far, now widely used by other projects. It runs natively on Windows 10/11: the PS4’s original cinematic camera, NVIDIA DLSS, up to 4K at 120 FPS, 21:9 ultrawide, 23 languages and its own launcher.",
+    "license": "GPL-2.0",
+    "stars": 324,
+    "release": "v0.2.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "TOport-Windows-AMD-Intel.zip",
+      "linux": "TOport-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

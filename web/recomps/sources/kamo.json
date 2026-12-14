@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "OmegaElMegadivo/KAMO",
+  "name": "KAMO",
+  "game": "Kirby & The Amazing Mirror",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Kirby & The Amazing Mirror + Online. A native PC recompilation with online co-op for up to four players. Unofficial fan project; bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "test/0.7.0-latency-1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "KAMO-0.7.0-test-latency-1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

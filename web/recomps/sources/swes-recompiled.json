@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Warden2048/swes-recompiled",
+  "name": "swes-recompiled",
+  "game": "Star Wars Battlefront: Elite Squadron",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation project for Star Wars Battlefront Elite Squadron",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "1.5",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "swes-pc1.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

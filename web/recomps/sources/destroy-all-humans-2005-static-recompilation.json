@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "Zippingrocks/Destroy-All-Humans-2005-Static-Recompilation",
+  "name": "Destroy All Humans! (2005) — Static Recompilation",
+  "game": "Destroy All Humans!",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "This is a vibe coded Destroy All Humans Static Recompilation, yeah I know it might bum some people out but nobody is gonna do and I at least want to make sure this is as accurate as humanly possible and as mod friendly as possible. ",
+    "license": null,
+    "stars": 16,
+    "release": "v0.1.0-dev-normal",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "Destroy-All-Humans-Recomp-Normal.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

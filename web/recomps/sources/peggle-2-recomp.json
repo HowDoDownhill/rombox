@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Goaisim/Peggle-2-Recomp",
+  "name": "Peggle-2-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Peggle 2 Recomp for iOS, Android, Windows, and Linux",
+    "license": "MIT",
+    "stars": 3,
+    "release": "latest-windows",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "Peggle2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

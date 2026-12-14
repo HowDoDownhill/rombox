@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jjmhalew/WoodyRE",
+  "name": "WoodyRE",
+  "game": "Woody Woodpecker: Escape from Buzz Buzzard Park",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Engine reimplementation of Woody Woodpecker: Escape from Buzz Buzzard Park (PC, 2001) - plays the original game from your own CD. Unofficial fan project, no game files included.",
+    "license": "GPL-3.0",
+    "stars": 39,
+    "release": "v1.0.12",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "WoodyRE-v1.0.12-switch.zip",
+      "linux": "WoodyRE-v1.0.12-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

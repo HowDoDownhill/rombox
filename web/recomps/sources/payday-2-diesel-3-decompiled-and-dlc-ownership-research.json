@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "IliyaCherkesov/PAYDAY-2-Diesel-3-decompiled-and-DLC-ownership-research",
+  "name": "PAYDAY-2-Diesel-3-decompiled-and-DLC-ownership-research",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "payday2",
+    "released": "2026-08-14",
+    "files": {
+      "windows": "PD2_decompiled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

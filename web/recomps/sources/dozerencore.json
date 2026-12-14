@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Doridian/DozerEncore",
+  "name": "DozerEncore",
+  "game": "Blast Corps",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "A Blast Corps decompilation/port",
+    "license": "AGPL-3.0",
+    "stars": 6,
+    "release": "v0.11.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "dozerencore-windows-x86_64.exe",
+      "linux": "dozerencore-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

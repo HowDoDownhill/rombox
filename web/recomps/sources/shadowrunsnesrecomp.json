@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mrweedster/ShadowrunSNESRecomp",
+  "name": "ShadowrunSNESRecomp",
+  "game": "Shadowrun",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "AI enhanced port of the SNESRecomp Shadowrun SNES Port",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "shadowrun-universal-0.1.0-windows-x64.zip",
+      "linux": "shadowrun-universal-0.1.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Letopa-Interactive/The-Dark-Forest-Enhanced-Edition",
+  "name": "The-Dark-Forest-Enhanced-Edition",
+  "game": "original from Replit",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Official PC port of the original from Replit, now with many new features.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.2.0",
+    "released": "2025-07-23",
+    "files": {
+      "windows": "TheDarkForestEE-Windows_x86p2.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

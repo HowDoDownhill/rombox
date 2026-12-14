@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SageChaozu/hook-arcade-recomp",
+  "name": "hook-arcade-recomp",
+  "game": "Hook",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Hook (Irem M92 arcade) to C with an SDL2 Windows port",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.5.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Hook-0.5.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

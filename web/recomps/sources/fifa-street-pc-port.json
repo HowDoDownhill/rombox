@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "samuelit0davila/fifa-street-pc-port",
   "name": "fifa-street-pc-port",
-  "game": null,
+  "game": "FIFA Street",
   "origin": "xbox",
   "igdb": null,
   "found": {

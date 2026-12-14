@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Castlesea/infamous-second-son-pc-port",
   "name": "infamous-second-son-pc-port",
-  "game": null,
+  "game": "Infamous: Second Son",
   "origin": "ps4",
   "igdb": null,
   "found": {

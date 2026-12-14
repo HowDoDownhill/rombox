@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jcsix694/def-jam-vendetta-recomp",
+  "name": "def-jam-vendetta-recomp",
+  "game": "Def Jam Vendetta",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Def Jam Vendetta (PS2) recompiled for PC with PS2Recomp — source only, build from your own disc",
+    "license": "GPL-3.0",
+    "stars": 69,
+    "release": "v0.8.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Def-Jam-Vendetta-Recompiled-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

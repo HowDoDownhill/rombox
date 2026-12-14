@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "Flame-Lurker/Fox-Eye",
+  "name": "Fox-Eye",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A mod for Starship (Star Fox 64 PC Port) that replaces the zoomed-out alternate camera in all-range mode with a true first-person cockpit view.",
+    "license": null,
+    "stars": 1,
+    "release": "v2.0",
+    "released": "2026-07-26",
+    "files": {
+      "windows": "Starship.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

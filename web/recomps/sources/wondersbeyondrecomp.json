@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "eliasm4r/WondersBeyondRecomp",
   "name": "WondersBeyondRecomp",
-  "game": null,
+  "game": "PokéPark 2: Wonders Beyond",
   "origin": "wii",
   "igdb": null,
   "found": {

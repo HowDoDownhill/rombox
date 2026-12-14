@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Cappuccin0PT/PapriumPC-Achievements",
+  "name": "PapriumPC-Achievements",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "beta-8.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "PapriumPC-Achievements-BETA-8.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

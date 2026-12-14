@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "dwreckgg/doa4-online",
+  "name": "doa4-online",
+  "game": "Dead or Alive 4",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dead or Alive 4 Online PC Recomp :  DoA4 recomp with original Xbox Live Online Mode",
+    "license": "MIT",
+    "stars": 150,
+    "release": "alpha-v0.4.33",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "DOA4-alpha-v0.4.33-Windows-x64.zip",
+      "linux": "DOA4-alpha-v0.4.33-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of parkerallan/doa4-recomp",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

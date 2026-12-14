@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "K11MCH1/badman_recompiled",
+  "name": "badman_recompiled",
+  "game": "Holy Invasion of Privacy, Badman! What Did I Do to Deserve This?",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows and Android versions of Holy Invasion of Privacy, Badman! built by static recompilation from your own copy of the game",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "Badman_Recompiled_Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

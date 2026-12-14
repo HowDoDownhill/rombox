@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Naitrate/ALittleNoahFix",
+  "name": "ALittleNoahFix",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "PC Port Improvement Mod for Little Noah: Scion of Paradise.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.85",
+    "released": "2024-05-07",
+    "files": {
+      "windows": "ALittleNoahFix.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

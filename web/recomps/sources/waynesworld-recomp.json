@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "rac08241988/WaynesWorld-Recomp",
+  "name": "WaynesWorld-Recomp",
+  "game": "Wayne's World",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows PC port of Wayne's World (SNES). You supply your own ROM.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "WaynesWorld-SNESRecomp-windows-x64-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

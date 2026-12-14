@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "apexJCL/quantum-redshift-recomp",
+  "name": "quantum-redshift-recomp",
+  "game": "Quantum Redshift",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Quantum Redshift — xbox recomp",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v2026.12.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "qrs-wizard-v2026.12.2-windows-x64.zip",
+      "linux": "qrs-wizard-v2026.12.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

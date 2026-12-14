@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "NJH-1001/Wipeout2K97XL",
+  "name": "Wipeout2K97XL",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Wipeout XL USA SCUS-94351 setup kits for Windows x64 and Linux/macOS previews. OpenBIOS, configurable NeGcon dual sticks, optional widescreen and extended draw distance. Supply your own disc.",
+    "license": null,
+    "stars": 66,
+    "release": "v0.2.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "wipeoutxl-0.2.0-windows-x64.zip",
+      "linux": "wipeoutxl-0.2.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

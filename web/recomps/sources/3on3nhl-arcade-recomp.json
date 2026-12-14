@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "DockingOnly/3on3NHL-Arcade---recomp",
+  "name": "3on3NHL-Arcade---recomp",
+  "game": "3 on 3 NHL Arcade",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of 3 on 3 NHL Arcade (Xbox 360 XBLA), statically recompiled from your own copy: original 2008-09 rosters or today's 2026-27 stars, up to 4K at 60 fps, achievements, online play.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.2.8",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "nhl3on3-1.2.8-win-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of Wndwsqrrl/3on3NHL-recomp"
+    ]
+  }
+}

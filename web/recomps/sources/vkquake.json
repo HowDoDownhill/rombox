@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Novum/vkQuake",
+  "name": "vkQuake",
+  "game": "Quake",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Vulkan Quake port based on QuakeSpasm",
+    "license": "GPL-2.0",
+    "stars": 2335,
+    "release": "1.37.0",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "vkQuake-1.37.0_windows_x64.zip",
+      "linux": "vkQuake-1.37.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

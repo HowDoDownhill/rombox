@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "gibletto/cvs2-naomi-dc",
+  "name": "cvs2-naomi-dc",
+  "game": "Capcom vs. SNK 2: Mark of the Millennium 2001",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "100% Byte Matching Decompilation and ports of NAOMI Game Capcom Vs. SNK 2",
+    "license": "AGPL-3.0",
+    "stars": 77,
+    "release": "0.9.6",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "cvs2-windows-0.9.6.zip",
+      "linux": "cvs2-relay-linux-x86_64-0.9.6.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

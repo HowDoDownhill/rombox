@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "naparuba-retro/ftl-ios-recomp",
+  "name": "ftl-ios-recomp",
+  "game": "FTL: Faster Than Light",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "FTL iOS with touch support, but for PC, steam deck and Android :)",
+    "license": null,
+    "stars": 0,
+    "release": "v0.3.2",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "FTL-Recomp-0.3.2-windows-x64.zip",
+      "linux": "FTL-Recomp-0.3.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

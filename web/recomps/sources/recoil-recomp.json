@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/recoil-recomp",
+  "name": "recoil-recomp",
+  "game": "Recoil",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Recoil (1999, Zipper Interactive) from its Win32 binary to C. Lifted code compiles; runtime bring-up next. Built on pcrecomp. Bring your own copy; no game files included.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Recoil-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

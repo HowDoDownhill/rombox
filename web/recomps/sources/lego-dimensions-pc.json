@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "vascon-es/lego-dimensions-pc",
+  "name": "lego-dimensions-pc",
+  "game": "LEGO Dimensions",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"native port\" in:description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native port of LEGO Dimensions (PS4) to Windows - requires your own dump of the game (THIS PROJECT IS NOT RELATED WITH DIMENSIONS RECOMPILED, ALL QUESTIONS SHOULD BE SUBMITTED ON THIS SERVER BELOW)",
+    "license": "GPL-2.0",
+    "stars": 49,
+    "release": "v4.5.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "LEGO_Dimensions_PC_Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

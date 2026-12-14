@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "davidptrssvea/HOTD-4-Special-recomp",
+  "name": "HOTD-4-Special-recomp",
+  "game": "House of The Dead 4 Special",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recomp of  House of The Dead 4 Special for PC and experimental support for VR",
+    "license": null,
+    "stars": 36,
+    "release": "v1.1.12-linux.1",
+    "released": "2026-12-01",
+    "files": {
+      "linux": "HOTD4SP-Local-Builder-v1.1.12-linux.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

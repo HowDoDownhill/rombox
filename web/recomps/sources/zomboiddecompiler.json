@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "demiurgeQuantified/ZomboidDecompiler",
+  "name": "ZomboidDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompilation tool specialised for Project Zomboid using Vineflower.",
+    "license": null,
+    "stars": 72,
+    "release": "v0.3.2",
+    "released": "2026-08-09",
+    "files": {
+      "windows": "ZomboidDecompiler.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

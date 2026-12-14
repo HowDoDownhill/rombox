@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "mstan/MegaManX5Recomp",
+  "name": "MegaManX5Recomp",
+  "game": "Mega Man X5",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Mega Man X5 (USA, SLUS-01334) statically recompiled to a native Windows executable with the PSXRecomp framework.",
+    "license": "NOASSERTION",
+    "stars": 71,
+    "release": "v1.0.5-mod-compat.1",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "MegaManX5Recomp-v1.0.5-mod-compat.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

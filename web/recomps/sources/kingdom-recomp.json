@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "aismor/kingdom-recomp",
+  "name": "kingdom-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.3.2-aismor",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Kingdom-Setup-0.3.2-aismor-windows.zip",
+      "linux": "Kingdom-Setup-0.3.2-aismor-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

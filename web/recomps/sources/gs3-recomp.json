@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "aitorcachero/GS3-Recomp",
+  "name": "GS3-Recomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Golden Sun 3: Oscuro Amanecer (Dark Dawn) - Nintendo DS PC Native Recompilation Suite con Pantalla Ancha 16:9/16:10, 4K UHD, AF 16x y Fix de Framebuffer",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.2",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "GS3-Recomp-v1.0.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

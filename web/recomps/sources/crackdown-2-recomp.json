@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "pacific-city-recompiled/crackdown-2-recomp",
+  "name": "crackdown-2-recomp",
+  "game": "Crackdown 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "BSD-3-Clause",
+    "stars": 18,
+    "release": "v1.0.1",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "Crackdown2-Windows-1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

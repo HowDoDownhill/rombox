@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jval1972/Mars3D",
+  "name": "Mars3D",
+  "game": "Mars - The Ultimate Fighter",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Source port of the game \"Mars - The Ultimate Fighter\" ",
+    "license": null,
+    "stars": 39,
+    "release": "1.0.13.755",
+    "released": "2022-05-04",
+    "files": {
+      "windows": "Mars3D_1.0.13.755_bin.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

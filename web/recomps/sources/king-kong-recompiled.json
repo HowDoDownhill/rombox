@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "TekRantGaming/king-kong-recompiled",
+  "name": "King Kong Recompiled",
+  "game": "Peter Jackson's King Kong: The Official Game of the Movie",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Peter Jackson's King Kong (Xbox 360) via static recompilation",
+    "license": "GPL-3.0",
+    "stars": 320,
+    "release": "v2.1.4",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "KingKong-v2.1.4-windows-x64.zip",
+      "linux": "KingKong-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

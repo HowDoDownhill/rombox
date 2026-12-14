@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aggc01/phantasy-star-nova-recomp",
   "name": "phantasy-star-nova-recomp",
-  "game": null,
+  "game": "Phantasy Star Nova",
   "origin": "vita",
   "igdb": null,
   "found": {

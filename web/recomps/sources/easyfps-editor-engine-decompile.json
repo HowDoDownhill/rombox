@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "eggplantredrage/EasyFPS-Editor-Engine-Decompile",
+  "name": "EasyFPS-Editor-Engine-Decompile",
+  "game": "EasyFPS Editor Engine for research",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "This repository contains a decompiled version of the EasyFPS Editor Engine for research, compatibility testing, and modding purposes.",
+    "license": null,
+    "stars": 5,
+    "release": "coderelase",
+    "released": "2026-02-07",
+    "files": {
+      "windows": "EasyFPSEditor_CE_DEV_2025-10-12_0241.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

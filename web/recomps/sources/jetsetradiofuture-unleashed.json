@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "JuMatt/JetSetRadioFuture-Unleashed",
+  "name": "JetSetRadioFuture-Unleashed",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Jet Set Radio Future for all",
+    "license": "MIT",
+    "stars": 348,
+    "release": "v0.6.10",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "JSRF-Unleashed-windows-x86_64.zip",
+      "linux": "JSRF-Unleashed-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

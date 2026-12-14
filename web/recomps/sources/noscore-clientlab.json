@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "NosCoreIO/NosCore.ClientLab",
+  "name": "NosCore.ClientLab",
+  "game": "NosTale client",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the NosTale client to C/WebAssembly, running in the browser against a NosCore server for automated testing. Bring your own client.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.2.113",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ClientLab-browser-0.2.113-win-x64.zip",
+      "linux": "ClientLab-browser-0.2.113-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

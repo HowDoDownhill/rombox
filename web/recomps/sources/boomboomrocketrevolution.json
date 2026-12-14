@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "CorrieDivitt/BoomBoomRocketRevolution",
+  "name": "BoomBoomRocketRevolution",
+  "game": "Boom Boom Rocket",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Boom Boom Rocket for XBLA",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v1.0.3",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "BoomBoomRocketRevolution-v1.0.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

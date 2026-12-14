@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "koenhendriks/SSX3-recomp",
+  "name": "SSX3-recomp",
+  "game": "SSX 3",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of SSX 3 (original Xbox, PAL) into a native Windows program",
+    "license": "GPL-2.0",
+    "stars": 124,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SSX3-recomp.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

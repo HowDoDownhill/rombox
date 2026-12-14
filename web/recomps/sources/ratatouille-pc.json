@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Miguel0827/Ratatouille-PC",
+  "name": "Ratatouille-PC",
+  "game": "Disney·Pixar Ratatouille",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Disney·Pixar Ratatouille (PS2) for Windows and Linux, built from your own disc. Widescreen, 480p, up to 4x resolution, F1 quick menu.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.1.1",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Ratatouille-PC-Port-v1.1.1.zip",
+      "linux": "Ratatouille-PC-Port-v1.1.1-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

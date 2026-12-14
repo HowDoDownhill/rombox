@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Battle-Arena-Toshinden-GB-Recomp",
+  "name": "Battle-Arena-Toshinden-GB-Recomp",
+  "game": "Battle Arena Toshinden",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A fan-made recompilation of the Game Boy version of Battle Arena Toshinden. Requires users to provide their own ROM. Windows is officially supported, with experimental Wine/Proton compatibility for Linux and Steam Deck users.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "Battle_Arena_Toshiden_G_B",
+    "released": "2026-08-25",
+    "files": {
+      "windows": "Battle.Arena.Toshinden.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

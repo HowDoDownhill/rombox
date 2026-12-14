@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "elyosh/OpenXW",
+  "name": "OpenXW",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 140,
+    "release": "v0.0.3",
+    "released": "2026-09-29",
+    "files": {
+      "windows": "openxw-0.0.3-windows-x86_64-release.zip",
+      "linux": "openxw-0.0.3-linux-x86_64-release.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

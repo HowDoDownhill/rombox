@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "ctrh-org/cuttherope-dx",
+  "name": "cuttherope-dx",
+  "game": "Cut the Rope",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Cut the Rope DX, a fan-made enhancement of the PC version of Cut the Rope. Now available on web!",
+    "license": null,
+    "stars": 156,
+    "release": "v1.0.0-prerelease+46",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "CutTheRopeDX-v1.0.0-prerelease_46-Windows-x64.7z",
+      "linux": "CutTheRopeDX-v1.0.0-prerelease_46-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

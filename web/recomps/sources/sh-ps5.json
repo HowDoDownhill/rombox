@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "ChaosTheory1075/sh-ps5",
+  "name": "sh-ps5",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Stranglehold: ReLoaded - Stranglehold (Xbox 360) recompiled to run natively on the PS5",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "Stranglehold-ReLoaded-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

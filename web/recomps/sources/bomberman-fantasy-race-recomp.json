@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TechnicallyComputers/Bomberman-Fantasy-Race-Recomp",
+  "name": "Bomberman-Fantasy-Race-Recomp",
+  "game": "Bomberman Fantasy Race",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": null,
+    "stars": 19,
+    "release": "v0.1.3",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "bfr-0.1.3-windows-x64.zip",
+      "linux": "bfr-0.1.3-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

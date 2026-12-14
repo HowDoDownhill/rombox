@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Khagatai/Lord-of-Apocalypse-Recompiled",
+  "name": "Lord-of-Apocalypse-Recompiled",
+  "game": "Lord of Apocalypse",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native PC port of Lord Of Apocalypse in English",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v1.2.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Lord-of-Apocalypse-Recompiled-v1.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

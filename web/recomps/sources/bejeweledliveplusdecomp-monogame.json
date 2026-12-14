@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "bognarit80/BejeweledLivePlusDecomp-MonoGame",
+  "name": "BejeweledLivePlusDecomp-MonoGame",
+  "game": "Bejeweled Classic",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "The Windows Phone 7 version of Bejeweled Classic decompiled and ported to MonoGame.",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v1.0",
+    "released": "2025-04-15",
+    "files": {
+      "windows": "BejeweledLivePlus-MonoGame-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

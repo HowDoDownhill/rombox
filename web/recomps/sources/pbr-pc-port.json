@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "wk0t/pbr-pc-port",
   "name": "pbr-pc-port",
-  "game": null,
+  "game": "Pokemon Battle Revolution",
   "origin": "wii",
   "igdb": null,
   "found": {

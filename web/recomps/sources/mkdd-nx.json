@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "digdat0/mkdd-nx",
+  "name": "mkdd-nx",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "mkdd-nx",
+    "license": "MIT",
+    "stars": 63,
+    "release": "v2.1.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MKDD-NX-Windows-2.1.1.zip",
+      "linux": "MKDD-NX-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gorigamia/DIVARECOMPSP",
+  "name": "DIVARECOMPSP",
+  "game": "Hatsune Miku: Project DIVA",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental native recompilation of Hatsune Miku: Project DIVA (PSP, ULJM05472) for Windows x64 - prototype, bring your own ISO",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.12",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "DIVARECOMPSP-v0.1.2-Windows-x64.zip",
+      "linux": "DIVARECOMPSP-v0.1.2-Linux-x64-Wine.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

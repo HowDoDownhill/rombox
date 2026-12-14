@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "dguillot-gh/phantom-tracks",
+  "name": "phantom-tracks",
+  "game": "Legend of Zelda: Phantom Hourglass by static",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC and Android port of The Legend of Zelda: Phantom Hourglass by static recompilation. Bring your own ROM: no game data included.",
+    "license": "GPL-3.0",
+    "stars": 167,
+    "release": "st-v0.6.3",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SpiritTracks.exe",
+      "linux": "SpiritTracks-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

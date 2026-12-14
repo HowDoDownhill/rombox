@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/crazytaxi-recomp",
+  "name": "crazytaxi-recomp",
+  "game": "Crazy Taxi",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Crazy Taxi (PC, 2002) statically recompiled to native C with pcrecomp: plays to a fare",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "CrazyTaxi-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "SulphurS16/ACFA-Port",
   "name": "ACFA-Port",
-  "game": null,
+  "game": "Armored Core: For Answer",
   "origin": "ps3",
   "igdb": null,
   "found": {

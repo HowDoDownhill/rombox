@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "CyberLifeYT/L4D2-PC-Port",
+  "name": "L4D2-PC-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "release": "v1.3.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "l4d2-launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

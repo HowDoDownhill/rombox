@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/tenchu-stealth-assassins-recomp",
+  "name": "tenchu-stealth-assassins-recomp",
+  "game": "Tenchu: Stealth Assassins",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Tenchu: Stealth Assassins static recompilation setup project",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.5",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "tenchu-stealth-assassins-recomp-0.1.5-windows-x64.zip",
+      "linux": "tenchu-stealth-assassins-recomp-0.1.5-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

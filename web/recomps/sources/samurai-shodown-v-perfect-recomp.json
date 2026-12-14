@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Samurai-Shodown-V-Perfect-Recomp-",
+  "name": "Samurai-Shodown-V-Perfect-Recomp-",
+  "game": "Samurai Shodown V Perfect",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of Samurai Shodown V Perfect (Neo Geo MVS) for Windows x64, Linux and Steam Deck. The game's 68000 code runs as a native PC program, booting through the real MVS BIOS - no emulator. No ROM or BIOS files are included: supply your own dumps.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "Samsh5pf-Windows-x64.zip",
+      "linux": "Samsh5pf-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "krisztsa/OceanTriRecomp",
+  "name": "OceanTriRecomp",
+  "game": "Monster Hunter Tri",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 61,
+    "release": "v1.9.5",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "Windows-OceanTriRecomp.1.9.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

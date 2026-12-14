@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "official-kryo-to/ctw-native",
+  "name": "ctw-native",
+  "game": "Grand Theft Auto: Chinatown Wars",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bringing GTA: Chinatown Wars to native PC with your own game files.",
+    "license": "GPL-3.0",
+    "stars": 104,
+    "release": "v0.7.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "CTW-Native-Porter.exe",
+      "linux": "CTW-Native-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

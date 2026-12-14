@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/ctr-xbox",
+  "name": "ctr-xbox",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Run CTRPad - the 64-bit native port of Crash Team Racing - on an Xbox Series in Developer Mode: the UWP port, as a recipe you apply to your own checkout. Full-screen 16:9, Spanish, 60 FPS available. No disc, no binaries.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.2",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "ctr-xbox-1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

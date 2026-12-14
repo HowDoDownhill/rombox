@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "missingno7/pre2_port",
+  "name": "pre2_port",
+  "game": "Prehistorik 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Prehistorik 2 DOS_RE Source-Port Workbench",
+    "license": null,
+    "stars": 32,
+    "release": "v0.4.0",
+    "released": "2026-07-12",
+    "files": {
+      "windows": "pre2native-v0.4.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

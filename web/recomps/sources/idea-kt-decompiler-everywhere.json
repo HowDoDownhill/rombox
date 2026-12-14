@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "lppedd/idea-kt-decompiler-everywhere",
+  "name": "idea-kt-decompiler-everywhere",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompile Kotlin .class files as Java code.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "0.2.1",
+    "released": "2020-10-26",
+    "files": {
+      "windows": "idea-kt-decompiler-everywhere-0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

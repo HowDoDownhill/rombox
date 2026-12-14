@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Arch61s/Baroque-Decomp",
+  "name": "Baroque-Decomp",
+  "game": "Baroque",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A faithful decompilation for Baroque 2004 with added QOL features and keyboard controls.",
+    "license": null,
+    "stars": 38,
+    "release": "v0.4.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Baroque-0.4.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

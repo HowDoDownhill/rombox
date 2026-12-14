@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/ExcitebikeNESRecompiled",
+  "name": "ExcitebikeNESRecompiled",
+  "game": "Excitebike",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "I love excited bikes... EXCITEBIKE recompilation for windows mac and linux",
+    "license": null,
+    "stars": 6,
+    "release": "build-32-1-88bf91b9ac83ef61afa011adb8e95ab2377e6a9a",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "ExcitebikeRecomp-Windows-x64.exe",
+      "linux": "ExcitebikeRecomp-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

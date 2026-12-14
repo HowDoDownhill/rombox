@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "panedivitasei/CrashCourseRecomp",
+  "name": "CrashCourseRecomp",
+  "game": "Doritos Crash Course",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Doritos Crash Course for PC.",
+    "license": null,
+    "stars": 6,
+    "release": "v0.1.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "CC1installer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

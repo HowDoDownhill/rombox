@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Okxmir/super-mario-3d-land-recompiled",
+  "name": "super-mario-3d-land-recompiled",
+  "game": "Super Mario 3D Land",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Super Mario 3D Land recompiled. Native Windows x64 and Linux port built from a local European 3DS ROM.",
+    "license": "MIT",
+    "stars": 179,
+    "release": "v1.1.11",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Super-Mario-3D-Land-Windows-x64-v1.1.11.rar",
+      "linux": "Super-Mario-3D-Land-Linux-x64-v1.1.11.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

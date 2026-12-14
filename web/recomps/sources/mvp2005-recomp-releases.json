@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "alexsharkey32-cyber/mvp2005-recomp-releases",
+  "name": "mvp2005-recomp-releases",
+  "game": "MVP Baseball 2005",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A decompilation of MVP Baseball 2005 for the PS2",
+    "license": null,
+    "stars": 25,
+    "release": "v1.7.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "MVPBaseball2005-v1.7.0-windows.zip",
+      "linux": "MVPBaseball2005-v1.7.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

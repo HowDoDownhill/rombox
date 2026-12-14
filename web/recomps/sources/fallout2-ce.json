@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbatalov/fallout2-ce",
+  "name": "fallout2-ce",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fallout 2 for modern operating systems",
+    "license": "NOASSERTION",
+    "stars": 2547,
+    "release": "v1.3.0",
+    "released": "2024-04-21",
+    "files": {
+      "windows": "fallout2-ce-windows-x64.zip",
+      "linux": "fallout2-ce-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

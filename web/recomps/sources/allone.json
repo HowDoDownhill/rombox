@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "Eddyzzero/allone",
+  "name": "allone",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Game launcher for emulated games and PC ports (Tauri 2 + React)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.5.0",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "allone-windows-setup.exe",
+      "linux": "allone-linux.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

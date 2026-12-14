@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "second-save/quarantine-recomp",
+  "name": "quarantine-recomp",
+  "game": "Quarantine",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Quarantine (1994, DOS) to native C for macOS/Linux/Windows. Bring your own game files.",
+    "license": null,
+    "stars": 26,
+    "release": "v0.1.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "Quarantine-0.1.0-Windows-x64.zip",
+      "linux": "Quarantine-0.1.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

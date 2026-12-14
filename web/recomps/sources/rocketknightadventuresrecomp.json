@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mstan/RocketKnightAdventuresRecomp",
+  "name": "RocketKnightAdventuresRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v1.0.4",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "RocketKnightAdventuresRecomp-v1.0.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Decomp-And-Recomp/Dead-Trigger",
+  "name": "Dead-Trigger",
+  "game": "Dead Trigger version 1.9.5 in Unity 2017.4.40f1",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "decomp in:name"
+    ],
+    "description": "Recompilation of Dead Trigger version 1.9.5 in Unity 2017.4.40f1.",
+    "license": null,
+    "stars": 9,
+    "release": "Release-1.1.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DeadTrigger_Windows-1.1.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

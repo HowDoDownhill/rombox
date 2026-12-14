@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "HaltCortez/nfsu2-recompiled-anbernic-h700",
+  "name": "nfsu2-recompiled-anbernic-h700",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Native ARM64 port of Need for Speed: Underground 2 adapted for Anbernic RG34XXSP / RG35XX / RG34XX / RG40XX (Allwinner H700) running muOS & PortMaster.",
+    "license": null,
+    "stars": 4,
+    "release": "1.1.0-h700-muos",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "NFSU2-RG34XXSP-muOS-PortMaster.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

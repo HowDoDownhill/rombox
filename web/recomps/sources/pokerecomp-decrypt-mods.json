@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "Decryptu/pokerecomp-decrypt-mods",
+  "name": "pokerecomp-decrypt-mods",
+  "game": null,
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "My collection of mods for PokeRecomp. Made with Godot 4.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "follower-0.5.2",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "follower-0.5.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

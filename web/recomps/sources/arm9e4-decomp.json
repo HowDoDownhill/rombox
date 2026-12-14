@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "NitroShellMKDS/ARM9e4-Decomp",
+  "name": "ARM9e4-Decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Ermelber's ARM9e4 for MKDS, decompiled.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "1.0",
+    "released": "2024-09-14",
+    "files": {
+      "windows": "ARM9e4.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

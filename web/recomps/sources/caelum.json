@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "theanine3D/Caelum",
+  "name": "Caelum",
+  "game": "Phantasy Star Online Episode III: C.A.R.D. Revolution",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Recompiled PC port of Phantasy Star Online Episode 3 C.A.R.D. Revolution with enhanced visuals, unlocked framerate, extensive modding support, and many quality-of-life features.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v1.1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "caelum-v1.1.0-windows-x64.zip",
+      "linux": "caelum-v1.1.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

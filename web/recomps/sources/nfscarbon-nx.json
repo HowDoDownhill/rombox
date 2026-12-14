@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Kaays/nfscarbon-nx",
+  "name": "nfscarbon-nx",
+  "game": "Need for Speed: Carbon",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial native Nintendo Switch port of Need for Speed: Carbon (Xbox 360), statically recompiled with ReXGlue and drawn with Vulkan on NVK",
+    "license": "GPL-3.0",
+    "stars": 16,
+    "release": "v1.1.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "nfscarbon-nx-collector_pal.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

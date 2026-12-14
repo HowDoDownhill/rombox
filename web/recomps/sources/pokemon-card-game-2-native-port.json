@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "brianblakely/pokemon-card-game-2-native-port",
+  "name": "pokemon-card-game-2-native-port",
+  "game": "Pokémon Trading Card Game 2: The Invasion of Team GR!",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native port of Pokemon TCG 2 for Game Boy Color.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.3",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "pokemon-tcg2-v0.1.3-windows-x86_64.zip",
+      "linux": "pokemon-tcg2-v0.1.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of pret/poketcg2"
+    ]
+  }
+}

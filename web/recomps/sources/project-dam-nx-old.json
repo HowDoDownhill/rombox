@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "christphe/project-dam-nx-old",
+  "name": "project-dam-nx-old",
+  "game": "jkdansereau/goldeneye-pc-port",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Project Dam: GoldenEye 007 on the Nintendo Switch (homebrew), a Switch port of jkdansereau/goldeneye-pc-port",
+    "license": "MIT",
+    "stars": 1,
+    "release": "project-dam-v0.1.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "project-dam-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived",
+      "console still on sale"
+    ]
+  }
+}

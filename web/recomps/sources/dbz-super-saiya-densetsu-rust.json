@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "JackRushante/DBZ-Super-Saiya-Densetsu-Rust",
+  "name": "DBZ-Super-Saiya-Densetsu-Rust",
+  "game": "Dragon Ball Z: Super Saiya Densetsu",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Dragon Ball Z: Super Saiya Densetsu (SNES) — Classic, Recompiled and HD Remastered, rewritten in Rust. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 49,
+    "release": "v0.7.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "dbz-ssd-recompiled-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

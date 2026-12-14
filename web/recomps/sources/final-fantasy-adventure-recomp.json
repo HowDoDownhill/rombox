@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Final-Fantasy-Adventure-Recomp",
+  "name": "Final-Fantasy-Adventure-Recomp",
+  "game": "Final Fantasy Adventure",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made recompilation of Final Fantasy Adventure (Seiken Densetsu: Final Fantasy Gaiden) for Game Boy. Work in progress. Requires the user's own legally obtained ROM. No copyrighted ROM or assets are included. Supports fullscreen with Alt+Enter, keyboard controls, forking, and community contributions.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "recomp",
+    "released": "2026-08-28",
+    "files": {
+      "windows": "Final.Fantasy.Adventure.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

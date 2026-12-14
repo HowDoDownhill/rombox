@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/blakestone",
+  "name": "blakestone",
+  "game": "Blake Stone: Aliens of Gold",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Blake Stone: Aliens of Gold + Planet Strike, statically recompiled from the DOS executables to native Windows (pcrecomp). Bring your own game files.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.2.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "BlakeStone-Recomp-Installer-windows-x64.exe",
+      "linux": "BlakeStone-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

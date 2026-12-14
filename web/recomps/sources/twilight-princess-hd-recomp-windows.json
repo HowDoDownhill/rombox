@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "buasfe/twilight-princess-hd-recomp-windows",
+  "name": "twilight-princess-hd-recomp-windows",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Source-only Windows x86-64 and Vulkan preview of Twilight Princess HD Recompiled.",
+    "license": "MPL-2.0",
+    "stars": 37,
+    "release": "v0.1.0-windows-setup.1",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "TwilightPrincessHD-Windows-Setup-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

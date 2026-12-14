@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nmlgc/ReC98",
+  "name": "ReC98",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The Touhou PC-98 Restoration Project",
+    "license": null,
+    "stars": 893,
+    "release": "P0335",
+    "released": "2026-03-16",
+    "files": {
+      "windows": "2026-03-16-ReC98.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

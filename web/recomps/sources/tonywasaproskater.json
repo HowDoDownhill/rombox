@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "LANCommander/TonyWasAProSkater",
+  "name": "TonyWasAProSkater",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 57,
+    "release": "v1.4.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "thps-windows-x64-1.4.0.zip",
+      "linux": "thps-linux-x64-1.4.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of LANCommander/THPS"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

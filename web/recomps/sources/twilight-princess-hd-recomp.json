@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "0r1as/Twilight-Princess-HD-Recomp",
+  "name": "Twilight-Princess-HD-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MPL-2.0",
+    "stars": 2,
+    "release": "v0.9.6",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "TwilightPrincessHD-0.9.6-windows-x86_64.zip",
+      "linux": "TwilightPrincessHD-0.9.6-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

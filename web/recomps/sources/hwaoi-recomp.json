@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Alano6678/hwaoi-recomp",
   "name": "hwaoi-recomp",
-  "game": null,
-  "origin": null,
+  "game": "Hyrule Warriors: Age of Imprisonment",
+  "origin": "switch2",
   "igdb": null,
   "found": {
     "where": [

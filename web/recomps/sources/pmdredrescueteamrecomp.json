@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Spacekillerz/PMDRedRescueTeamRecomp",
+  "name": "PMDRedRescueTeamRecomp",
+  "game": "Pokemon Mystery Dungeon: Red Rescue Team",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Linux and Steam Deck static recompilation of Pokemon Mystery Dungeon: Red Rescue Team (GBA) on gbarecomp",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0-beta.5",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "PMDRedRescueTeamRecomp-windows-x64-v0.1.0-beta.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

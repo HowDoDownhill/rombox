@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Sonny0720/WrathRecompiled",
+  "name": "WrathRecompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 4,
+    "release": "PC",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "Wrath.Unleashed.PC.V1.3.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

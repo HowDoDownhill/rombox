@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "To-Recomp/tos-recomp",
+  "name": "tos-recomp",
+  "game": "Tales of Symphonia",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Tales of Symphonia (GameCube). Bring your own dump.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.0-rc.14",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "tos-recomp-0.1.0-rc.14-windows-x86_64.zip",
+      "linux": "tos-recomp-0.1.0-rc.14-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

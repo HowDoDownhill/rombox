@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/incredible-crisis-recomp",
+  "name": "incredible-crisis-recomp",
+  "game": "Incredible Crisis",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Incredible Crisis (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.1.2",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "incrediblecrisis-0.1.2-windows-x64.zip",
+      "linux": "incrediblecrisis-0.1.2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Hexveil404/PokeZ-ARecomp",
+  "name": "PokeZ-ARecomp",
+  "game": "Pokémon Legends: Z-A",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 443,
+    "release": "v0.1.31",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "ZA-Recomp-windows.zip",
+      "linux": "ZA-Recomp-v0.1.31-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of peiikai/LASRecomp"
+    ]
+  }
+}

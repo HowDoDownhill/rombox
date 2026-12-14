@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Feiyang0102sso/contract-killer-re",
+  "name": "contract-killer-re",
+  "game": "contract killer ios 1.5.2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "reverse and port of contract killer ios 1.5.2, an IOS game developed by Glu games back in 2012",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Contract_Killer_PC_V1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

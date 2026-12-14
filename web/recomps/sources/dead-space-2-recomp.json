@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "bifftannen1/Dead-Space-2-Recomp",
+  "name": "Dead-Space-2-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 18,
+    "release": "tu2-playtest-20261017",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "DS2-TU2-Playtest-20261017-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

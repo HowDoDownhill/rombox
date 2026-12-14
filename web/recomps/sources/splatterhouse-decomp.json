@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "0c0de/splatterhouse-decomp",
   "name": "splatterhouse-decomp",
-  "game": null,
-  "origin": null,
+  "game": "Splatterhouse (2010)",
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [

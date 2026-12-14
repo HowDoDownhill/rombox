@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "TURKOMEN637/Vector-2-Pc-Port-By-Vito-Oyun-Indir",
+  "name": "Vector-2-Pc-Port-By-Vito-Oyun-Indir",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "Vector2",
+    "released": "2026-01-29",
+    "files": {
+      "windows": "Vector.2.Setup.By.Vitooyunindir.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

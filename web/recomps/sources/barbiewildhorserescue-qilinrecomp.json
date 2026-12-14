@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/BarbieWildHorseRescue--QilinRecomp",
+  "name": "BarbieWildHorseRescue--QilinRecomp",
+  "game": "Barbie Horse Adventures: Wild Horse Rescue",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of Barbie Horse Adventures: Wild Horse Rescue (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.19.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "BarbieWildHorseRescue--QilinRecomp-0.19.1-windows-x64.zip",
+      "linux": "BarbieWildHorseRescue--QilinRecomp-0.19.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

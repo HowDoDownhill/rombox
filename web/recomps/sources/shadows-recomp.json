@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/shadows-recomp",
+  "name": "shadows-recomp",
+  "game": "Star Wars: Shadows of the Empire,",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Star Wars: Shadows of the Empire (1997 PC), statically recompiled with pcrecomp: modern controls, F10 menu, widescreen",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.1.0-alpha.1",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "Shadows-Recomp-Installer-windows-x64.exe",
+      "linux": "Shadows-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

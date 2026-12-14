@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MetalSJ13/RecompStation",
+  "name": "RecompStation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": " A native game library frontend for managing and launching recompilation projects. Built with C++20, Qt 6, and QML, initially targeting Linux.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "RecompStation-0.2.0-windows-x86_64.zip",
+      "linux": "RecompStation-0.2.0-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

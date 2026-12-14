@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Endprodukt/midv-recomp",
+  "name": "midv-recomp",
+  "game": "Cruis'n USA",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "MidV Recomp: Midway V-Unit arcade racers (Cruis'n USA, Cruis'n World, Off Road Challenge) recompiled from the ROMs for Windows",
+    "license": "NOASSERTION",
+    "stars": 33,
+    "release": "v0.4.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "MidV-Recomp-0.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of historicalsource/cruisin-usa"
+    ]
+  }
+}

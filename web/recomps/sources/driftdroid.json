@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "dorPXP/driftdroid",
+  "name": "driftdroid",
+  "game": "Mario Kart Wii",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "A feature rich Android Port of Mario Kart Wii and Retro Rewind, fast and cool.",
+    "license": "GPL-3.0",
+    "stars": 191,
+    "release": "v1.4.1",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "DriftDroid-Builder-1.4.1-windows.zip",
+      "linux": "DriftDroid-Builder-1.4.1-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

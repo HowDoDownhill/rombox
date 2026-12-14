@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "burnedpopcorn/Pizza-Tower-GBA-Edition-Decompilation",
+  "name": "Pizza-Tower-GBA-Edition-Decompilation",
+  "game": "Pizza Tower GBA Edtion V2",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "A Decompilation of Pizza Tower GBA Edtion V2",
+    "license": null,
+    "stars": 6,
+    "release": "int",
+    "released": "2024-09-27",
+    "files": {
+      "windows": "PT_GBA_EDITION_WebBuild_int.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

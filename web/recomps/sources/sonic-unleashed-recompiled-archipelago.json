@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "ZMGBZak/Sonic-Unleashed-Recompiled-Archipelago",
+  "name": "Sonic-Unleashed-Recompiled-Archipelago",
+  "game": "Archipelago Multiworld integration for Sonic Unleashed",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Archipelago Multiworld integration for Sonic Unleashed Recompiled.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.8.0-beta.1",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "SONIC.UNLEASHED.X.ARCHIPELAGO.BetaV0.8.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

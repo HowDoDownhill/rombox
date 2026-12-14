@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "iceNo9/auto-decompress",
+  "name": "auto-decompress",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-03-19",
+    "files": {
+      "windows": "ad-windows-1.0.0.zip",
+      "linux": "ad-linux-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

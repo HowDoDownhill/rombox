@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "darkuni/muppet-monster-adventure-recomp",
+  "name": "muppet-monster-adventure-recomp",
+  "game": "Muppet Monster Adventure",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of a Playstation 1 game.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.1",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "MuppetMonsterAdventure-v0.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

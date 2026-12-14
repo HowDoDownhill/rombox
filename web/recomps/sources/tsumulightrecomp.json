@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mstan/TsumuLightRecomp",
+  "name": "TsumuLightRecomp",
+  "game": "Tsumu Light",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Tsumu Light (Japan) recompiled for the Sony PlayStation using psxrecomp, with an English fan-translation · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.1.2",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "TsumuLightRecomp-v0.1.2-playtest-windows-x64.zip",
+      "linux": "TsumuLightRecomp-v0.1.2-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

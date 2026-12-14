@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Marusame00/ff8-recomp-anydump",
+  "name": "ff8-recomp-anydump",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Fork of the Final Fantasy VIII PSX recompilation that accepts any working dump of the USA release, with a Quiver Launcher-installable Windows kit.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.7",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "final-fantasy-viii-0.1.7-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

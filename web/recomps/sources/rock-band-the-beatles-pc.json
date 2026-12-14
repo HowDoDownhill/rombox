@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Gu1r1ngacho/rock-band-the-beatles-pc",
+  "name": "rock-band-the-beatles-pc",
+  "game": "Beatles: Rock Band",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": " Unofficial PC port of The Beatles: Rock Band (Xbox 360), statically recompiled with the ReXGlue SDK. Requires your own copy of the game.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "RockBand-TheBeatles-PC-v1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

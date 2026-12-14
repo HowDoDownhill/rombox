@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "nyx2sw/XC2Recomp",
+  "name": "XC2Recomp",
+  "game": "Xenoblade Chronicles 2: Switch 2 Edition",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made Windows port of Xenoblade Chronicles 2: Switch 2 Edition, with in-game PC settings and Brazilian Portuguese. Bring your own game dump.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.2.8",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "XC2Recomp-v0.2.8-win-x64.zip",
+      "linux": "XC2Recomp-v0.2.8-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

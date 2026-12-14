@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Harteex/StorageIncDecomp",
+  "name": "StorageIncDecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Storage Inc decompiled and ported to PC",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.1",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "StorageInc-win-x64.zip",
+      "linux": "StorageInc-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Haehnchen/c64-river-raid",
+  "name": "c64-river-raid",
+  "game": "C64 game River Raid",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "A standalone desktop port of the C64 game River Raid",
+    "license": null,
+    "stars": 0,
+    "release": "nightly",
+    "released": "2026-10-03",
+    "files": {
+      "windows": "river-raid-Windows-x86_64-bundled.zip",
+      "linux": "river-raid-Linux-x86_64-bundled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

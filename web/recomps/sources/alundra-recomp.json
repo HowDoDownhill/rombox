@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "aitorcachero/alundra-recomp",
+  "name": "psxrecomp.ico",
+  "game": "Alundra",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 23,
+    "release": "v.1.0.0",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "Alundra_Recompiled_v1.0_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

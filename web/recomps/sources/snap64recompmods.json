@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "JackandBeans/Snap64RecompMods",
+  "name": "Snap64RecompMods",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Mods for Snap64 Recomp, the native PC port of Pokémon Snap: Island Skies, Unlimited Film and Unlock Everything",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.8",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "JackandBeans-Island_Skies-1.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

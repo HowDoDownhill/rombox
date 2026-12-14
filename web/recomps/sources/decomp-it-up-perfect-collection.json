@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "bmbelo87/decomp-it-up-Perfect-Collection",
+  "name": "decomp-it-up-Perfect-Collection",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Recompilacao em C do Pump It Up Perfect Collection (PIU.EXE DOS, build de 18/12/2000), fiel ao original",
+    "license": null,
+    "stars": 2,
+    "release": "v0.12.1",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "PerfectCollectionArcade-windows-x64.zip",
+      "linux": "PerfectCollectionArcade-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

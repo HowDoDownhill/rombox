@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kam0n4ik/inFAMOUS-First-Light-PC-Edition",
+  "name": "inFAMOUS-First-Light-PC-Edition",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "inFAMOUS: First Light on Windows on the Second Son PC Edition runtime: the PS4 game's own x86-64 code runs natively on the PC CPU, PM4 command processor, Vulkan 1.3 backend, GCN shader translator. PC settings, keyboard and mouse.",
+    "license": null,
+    "stars": 6,
+    "release": "v2026.10.28.2",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "FirstLightPC-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

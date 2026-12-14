@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "scandro1d/DoubleDragon-NES-Collection-PC-recomp",
+  "name": "DoubleDragon-NES-Collection-PC-recomp",
+  "game": "Double Dragon",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial PC port of Double Dragon, Double Dragon II and Double Dragon III (NES) by static recompilation - 16:9, 4K, 120 Hz, CRT shaders, no flicker/slowdown, rewind. Bring your own ROMs.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "DoubleDragonNESCollection-v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "HeartWorthBreaking/burnout-mashup",
+  "name": "burnout-mashup",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"native port\" in:description"
+    ],
+    "description": "A mod platform for Burnout 3: Takedown on PC, built on the Takedawn native port. Source only: you build the game from your own copy. Unofficial, experimental alpha.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.9.4",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "BurnoutMashup-0.9.4-windows-first-install.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

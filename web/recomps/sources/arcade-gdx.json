@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MrPinguimBr/Arcade-GDX",
+  "name": "Arcade-GDX",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 53,
+    "release": "v1.0.18",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ArcadeGDX-v1.0.18-Windows-x64.zip",
+      "linux": "ArcadeGDX-v1.0.18-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

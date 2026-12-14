@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "danielgomesvieira2000/hybrid-heaven-recomp",
+  "name": "hybrid-heaven-recomp",
+  "game": "Hybrid Heaven",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Hybrid Heaven: Recompiled - a native PC port of Hybrid Heaven (N64) via static recompilation. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "v0.2.0",
+    "released": "2026-09-19",
+    "files": {
+      "windows": "hybrid-heaven-recomp-0.2.0-windows-x64.zip",
+      "linux": "hybrid-heaven-recomp-0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

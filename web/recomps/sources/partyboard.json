@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mariopartyrd/partyboard",
+  "name": "partyboard",
+  "game": "Mario Party 4",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A WIP PC port of Mario Party 4.",
+    "license": "CC0-1.0",
+    "stars": 63,
+    "release": "partyboard_0.2.0",
+    "released": "2026-05-08",
+    "files": {
+      "windows": "partyboard_alpha_0.2.0_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

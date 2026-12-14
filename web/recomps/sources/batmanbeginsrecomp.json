@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "christiansmmc/BatmanBeginsRecomp",
   "name": "BatmanBeginsRecomp",
-  "game": null,
+  "game": "Batman Begins",
   "origin": "xbox",
   "igdb": null,
   "found": {

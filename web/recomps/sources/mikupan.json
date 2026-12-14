@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Mikompilation/MikuPan",
+  "name": "MikuPan",
+  "game": "Fatal Frame",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "PC Port Of Fatal Frame 1 Based On Himuro",
+    "license": "AGPL-3.0",
+    "stars": 167,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MikuPan_unified_windows_v1.0.0.zip",
+      "linux": "MikuPan_unified_linux_v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

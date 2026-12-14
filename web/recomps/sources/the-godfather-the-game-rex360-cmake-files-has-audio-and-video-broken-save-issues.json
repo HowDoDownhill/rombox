@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "JK-4799/The-Godfather-The-Game-REX360-Cmake-Files-Has-Audio-and-Video-Broken-Save-Issues-",
+  "name": "The-Godfather-The-Game-REX360-Cmake-Files-Has-Audio-and-Video-Broken-Save-Issues-",
+  "game": "The Godfather: The Game",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recomp Cmake files for The Godfather The Game (Xbox 360, USA iso with default.xex patched via xextools to Title Update 1). Has slow audio and visuals in cutscenes and fmvs as well as a broken save functionality. Publishing OG build assets so someone can help iron out these bugs!",
+    "license": null,
+    "stars": 3,
+    "release": "recomp",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "The.Godfather.The.Game.Xbox.360.USA.TU1.PATCHED.XEX.HAS.ISSUES.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

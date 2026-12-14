@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "AlonsoTlol/DS-Kart-Recompiled",
+  "name": "DS-Kart-Recompiled",
+  "game": "Mario Kart DS by static",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of Mario Kart DS by static recompilation. Port nativo para PC de Mario Kart DS.",
+    "license": "NOASSERTION",
+    "stars": 92,
+    "release": "v1.1.2",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "DS-Kart-Recompiled-Launcher-Windows-v1.1.2.zip",
+      "linux": "DS-Kart-Recompiled-v1.1.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

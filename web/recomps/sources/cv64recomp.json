@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "RevoSucks/CV64Recomp",
+  "name": "CV64Recomp",
+  "game": "Castlevania",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name"
+    ],
+    "description": "A recompilation of Castlevania for the N64.",
+    "license": "GPL-3.0",
+    "stars": 20,
+    "release": "v0.5.0",
+    "released": "2026-10-06",
+    "files": {
+      "windows": "CV64Recompiled-Windows-RelWithDebInfo.zip",
+      "linux": "CV64Recompiled-AppImage-X64-Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

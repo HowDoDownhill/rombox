@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "jeff-strutb/stuntracefx",
+  "name": "stuntracefx",
+  "game": "Stunt Race FX",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Stunt Race FX: byte-exact decompilation",
+    "license": "CC0-1.0",
+    "stars": 102,
+    "release": "v1.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "StuntRaceFXBuilder-1.0-Windows.zip",
+      "linux": "StuntRaceFXBuilder-1.0-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

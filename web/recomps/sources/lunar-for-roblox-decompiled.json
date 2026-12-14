@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "chiikabu/lunar-for-roblox-decompiled",
+  "name": "lunar-for-roblox-decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompiled Lunar for Roblox 1.0.16 - Electron app, NSIS installer and native DLLs",
+    "license": null,
+    "stars": 137,
+    "release": "v1.0.16",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "lunar-for-roblox-1.0.16-x64.nsis.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

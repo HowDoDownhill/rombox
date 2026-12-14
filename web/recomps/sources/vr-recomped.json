@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "kazuyette/vr-recomped",
+  "name": "vr-recomped",
+  "game": "Virtua Racing arcade version with some additions",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native windows(x64), Linux, Android version of Virtua Racing arcade version with some additions.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.4.4",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "VirtuaRacing-1.4.4-windows-x64.zip",
+      "linux": "VirtuaRacing-1.4.4-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

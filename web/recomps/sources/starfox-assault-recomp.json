@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Elroy1995/starfox-assault-recomp",
   "name": "starfox-assault-recomp",
-  "game": null,
+  "game": "Star Fox: Assault",
   "origin": "gc",
   "igdb": null,
   "found": {

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LionHeartChiptuner/2xGB-gen1recomp",
+  "name": "2xGB-gen1recomp",
+  "game": null,
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A work in progress recomposition of the original soundtrack onto two GameBoy soundchips.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1",
+    "released": "2026-08-14",
+    "files": {
+      "windows": "2xGB.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

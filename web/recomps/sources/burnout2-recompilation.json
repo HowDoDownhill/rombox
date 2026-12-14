@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "timftw21/burnout2-recompilation",
+  "name": "Burnout 2 Recompilation",
+  "game": "Burnout 2: Point of Impact",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Burnout 2: Point of Impact for the original Xbox.",
+    "license": "GPL-3.0",
+    "stars": 55,
+    "release": "v1.17.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Burnout2-Setup.exe",
+      "linux": "Burnout2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

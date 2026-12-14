@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "eendor/battle-realms-recomp",
+  "name": "battle-realms-recomp",
+  "game": "Battle Realms: Zen Edition for ARM64 Android",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name"
+    ],
+    "description": "Static x86-to-C recompilation of Battle Realms: Zen Edition for ARM64 Android (Win32/D3D9-to-GLES3/OpenSL ES runtime)",
+    "license": "MIT",
+    "stars": 26,
+    "release": "v0.11.23-recomp",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "BR-Online.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

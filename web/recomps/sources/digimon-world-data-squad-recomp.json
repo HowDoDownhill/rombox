@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "lorransouzaaguiar/Digimon-World-Data-Squad-Recomp",
   "name": "Digimon-World-Data-Squad-Recomp",
-  "game": null,
+  "game": "Digimon World Data Squad",
   "origin": "ps2",
   "igdb": null,
   "found": {

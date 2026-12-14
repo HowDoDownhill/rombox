@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TechnicallyComputers/MastersOfTerasKasiRecomp",
+  "name": "MastersOfTerasKasiRecomp",
+  "game": "Star Wars: Masters of Teräs Käsi",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": null,
+    "stars": 12,
+    "release": "v0.3.17",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "motk-0.3.17-windows-x64.zip",
+      "linux": "motk-0.3.17-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

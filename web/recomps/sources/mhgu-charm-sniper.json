@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "KoishiVI2035/mhgu-charm-sniper",
+  "name": "mhgu-charm-sniper",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "MHGU charm (talisman) sniper for the MHGURecomp PC port · MHGURecomp 护石狙击工具 (中文 / English)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "CharmSniper.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

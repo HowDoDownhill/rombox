@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "MrWifi1143/LZA-Recomp",
+  "name": "LZA-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "LZ&A Recomp: Pokémon Legends: Arceus and Legends: Z-A static recompilations (built on letsgo-recomp / LAS Recomp). No game files included.",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "LegendsZA-v1.3.1",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "LZA-Recomp-ZA-windows-x64-v1.3.1.zip",
+      "linux": "LZA-Recomp-ZA-linux-x86_64-v1.3.1.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

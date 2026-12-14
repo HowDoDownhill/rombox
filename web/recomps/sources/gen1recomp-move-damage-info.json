@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "cchrkk/gen1recomp-move-damage-info",
+  "name": "gen1recomp-move-damage-info",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gen1Recomp mod: damage range, stats and a short description of the move you are selecting in battle",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.2.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "move_damage_info-1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

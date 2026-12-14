@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "chrispanella/gen1recomp-mods",
+  "name": "gen1recomp-mods",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "My list of custom mods for gen1recomp and gen1recomp++",
+    "license": null,
+    "stars": 1,
+    "release": "visual_pack-v1.2.0",
+    "released": "2026-08-13",
+    "files": {
+      "windows": "visual_pack-1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "GMPranav/pop-time-run-relooped",
+  "name": "pop-time-run-relooped",
+  "game": "Prince of Persia: Time Run",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native engine reimplementation port of the mobile game Prince of Persia: Time Run for PC and Android.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v1.2",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "TimeRun-Relooped-v1.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

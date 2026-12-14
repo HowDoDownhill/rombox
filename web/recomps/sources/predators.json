@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Decomp-And-Recomp/PREDATORS",
+  "name": "PREDATORS",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "decomp in:name"
+    ],
+    "description": "An old mobile game made in 2010 developed by Angry Mob Games",
+    "license": null,
+    "stars": 1,
+    "release": "Release",
+    "released": "2026-05-30",
+    "files": {
+      "windows": "PREDATORS.Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

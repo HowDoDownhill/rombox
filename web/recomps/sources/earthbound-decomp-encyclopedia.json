@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "iSynic/Earthbound-Decomp-Encyclopedia",
+  "name": "Earthbound-Decomp-Encyclopedia",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "An Encyclopedic Earthbound Decomp browser with learning aids and explanatory guides to various subsystems.",
+    "license": "MPL-2.0",
+    "stars": 0,
+    "release": "v0.2.10",
+    "released": "2026-05-09",
+    "files": {
+      "windows": "EarthBound.Decomp.Encyclopedia.Setup.0.2.10.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Mhatxotic/Diggers",
+  "name": "Diggers",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A fan-remake of the classic strategy and platform game for MS-DOS and the Commodore Amiga remade for Microsoft Windows, Apple MacOS and Debian based Linux using Mhatxotic Engine.",
+    "license": "NOASSERTION",
+    "stars": 34,
+    "release": "Diggers-R64",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Diggers-R64-Windows-X64.7z",
+      "linux": "Diggers-R64-Ubuntu-X64.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

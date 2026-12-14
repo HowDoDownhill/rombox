@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mr-finster/vf1-recomp",
   "name": "vf1-recomp",
-  "game": null,
+  "game": "Virtua Fighter",
   "origin": "arcade",
   "igdb": null,
   "found": {

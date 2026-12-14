@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "eduardocalafell/gen1recomp-fakemons",
+  "name": "gen1recomp-fakemons",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Original fan-made Fakémons as real catchable species for the Gen1Recomp (stats, moves, learnsets, dex, original art). First: Cindrake (Fire/Dragon).",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "fakemons-0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

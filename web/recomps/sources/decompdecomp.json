@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "n-delic/decompdecomp",
+  "name": "decompdecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A desktop app where AI agents decompile the games you own into C/C++ that rebuilds them byte for byte. ",
+    "license": "AGPL-3.0",
+    "stars": 291,
+    "release": "v1.0.11-alpha.3",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "decompdecomp-1.0.11-alpha.3-windows-x64-portable.zip",
+      "linux": "decompdecomp-1.0.11-alpha.3-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

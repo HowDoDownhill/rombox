@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/stunts-recomp",
+  "name": "stunts-recomp",
+  "game": "Stunts",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Stunts (4D Sports Driving, DOS 1990) statically recompiled to native C with pcrecomp: menus, the 3D race and the track editor run natively. Bring your own copy.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Stunts-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

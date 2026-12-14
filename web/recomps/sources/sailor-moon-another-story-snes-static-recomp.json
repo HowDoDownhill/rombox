@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Junior-Jones/Sailor-Moon-Another-Story-SNES-Static-Recomp",
+  "name": "Sailor Moon: Another Story (SNES) Static Recompilation",
+  "game": "Bishoujo Senshi Sailor Moon: Another Story",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Sailor Moon: Another Story (SNES) for Windows 10 and 11. English translation v2.08 required; ROM not included.",
+    "license": "Zlib",
+    "stars": 6,
+    "release": "v1.0.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Sailor-Moon-Another-Story-1.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

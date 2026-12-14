@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "eduardocalafell/gen1recomp-mega-evolution",
+  "name": "gen1recomp-mega-evolution",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "In-battle Mega Evolution for Gen1Recomp: all 21 Gen1/2 mega forms as a temporary battle transform with animation. Depends on gen2_dex.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-08-10",
+    "files": {
+      "windows": "mega_evolution-0.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

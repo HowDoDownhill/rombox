@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Ninjacornix/reo",
+  "name": "reo",
+  "game": "Resident Evil Outbreak",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Resident Evil Outbreak native PC port: static recompilation of the PS2 game with online co-op (openSNAP), randomizer, cheats, controller support and 4K video settings.",
+    "license": "GPL-3.0",
+    "stars": 164,
+    "release": "v1.0.21-rc2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "RE-Outbreak-v1.0.21-rc2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of sp00nznet/reo",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

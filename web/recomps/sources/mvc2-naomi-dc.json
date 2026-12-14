@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "gibletto/mvc2-naomi-dc",
+  "name": "mvc2-naomi-dc",
+  "game": "Marvel vs. Capcom 2: New Age of Heroes",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "100% Byte Matching Decompilation and ports of NAOMI Game Marvel Vs. Capcom 2",
+    "license": "AGPL-3.0",
+    "stars": 119,
+    "release": "0.9.7",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "mvc2-windows-0.9.7.zip",
+      "linux": "mvc2-relay-linux-x86_64-0.9.7.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

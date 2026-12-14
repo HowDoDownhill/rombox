@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mstan/Tomba2Recomp",
+  "name": "Tomba2Recomp",
+  "game": "Tomba! 2 - The Evil Swine Return",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Tomba! 2: The Evil Swine Return (USA) recompiled for the Sony PlayStation using psxrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 33,
+    "release": "v0.3.7",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "Tomba2Recomp-v0.3.7-windows-x64.zip",
+      "linux": "Tomba2Recomp-v0.3.7-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

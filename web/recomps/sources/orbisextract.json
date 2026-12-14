@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "flugeru/OrbisExtract",
+  "name": "OrbisExtract",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Cross-platform PS4 PKG extractor for Windows, Linux, and Android, built with C#/.NET and Avalonia.  Extrator de PKG de PS4 para Windows, Linux e Android, desenvolvido em C#/.NET com Avalonia.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "1.0.8",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "OrbisExtract-1.0.8-windows-x64-portable.zip",
+      "linux": "OrbisExtract-1.0.8-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

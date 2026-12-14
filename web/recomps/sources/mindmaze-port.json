@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "rainthefrog/mindmaze-port",
+  "name": "mindmaze-port",
+  "game": "Microsoft Encarta MindMaze",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Open-source port of MindMaze, the castle trivia game from Microsoft Encarta. Bring your own Encarta disc (2006, or 95 to 98); runs on Windows and Android.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.0.5",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "MindMaze-1.0.5-windows-x86.zip",
+      "linux": "MindMaze-1.0.5-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

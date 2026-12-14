@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "bmbelo87/decomp-it-up-New-Xenesis",
+  "name": "NXReconstructed",
+  "game": "Pump It Up NX: New Xenesis",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 18,
+    "release": "v0.4.8",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Pumpy-v0.4.8-win64.zip",
+      "linux": "PumpyReconstructed-v0.4.8-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

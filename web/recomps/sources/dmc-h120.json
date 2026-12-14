@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Baishantao/DmC-H120",
+  "name": "DmC-H120",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "DmC: Devil May Cry Definitive Edition 高帧率 PC 移植层 (1080p/1440p/4K · 60/120 FPS) — 开源软件，GPL-2.0。基于 shadPS4 / bbport。不含游戏本体与密钥。",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v0.2.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "DmC-H120-v0.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

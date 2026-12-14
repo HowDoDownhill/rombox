@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "whompay/SaintsReborn",
+  "name": "Saints Reborn",
+  "game": "Saints Row",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "Apache-2.0",
+    "stars": 295,
+    "release": "V1.2.2",
+    "released": "2026-10-02",
+    "files": {
+      "windows": "SaintsReborn-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

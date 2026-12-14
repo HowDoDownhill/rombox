@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "flareteam/flare-game",
+  "name": "flare-game",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fantasy action RPG using the FLARE engine",
+    "license": "NOASSERTION",
+    "stars": 1375,
+    "release": "v1.15",
+    "released": "2026-05-08",
+    "files": {
+      "windows": "flare-engine-win-v1.15.zip",
+      "linux": "flare-linux64-v1.15.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

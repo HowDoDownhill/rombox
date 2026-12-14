@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "MrBaldyMod/project-golden-lion",
+  "name": "Project Golden Lion",
+  "game": "Medal of Honor: Frontline",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Medal of Honor: Frontline for the OG Xbox, using XBERecomp. Work in progress.",
+    "license": null,
+    "stars": 13,
+    "release": "v0.5.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "MOHF-v0.5.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

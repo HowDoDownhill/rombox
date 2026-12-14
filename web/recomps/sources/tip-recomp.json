@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SolarCookies/TiP-Recomp",
+  "name": "TiP-Recomp",
+  "game": "Viva Piñata: Trouble in Paradise",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A Recompilation of Viva Pinata: Trouble In Paradise",
+    "license": null,
+    "stars": 283,
+    "release": "1.15.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "retip-1.15-win-amd64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "JosiahJack/Citadel",
+  "name": "Citadel",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The System Shock Fan Remake Project",
+    "license": "NOASSERTION",
+    "stars": 174,
+    "release": "v0.99.93",
+    "released": "2025-04-27",
+    "files": {
+      "windows": "Citadel_v0.99.93_Windows_x64.zip",
+      "linux": "Citadel_v0.99.93_Linux_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "rimidalv333/oberon-webofshadows-native",
+  "name": "oberon-webofshadows-native",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native PS5 build of WoS (Xbox 360). Game code is statically recompiled for the PS5 and drawn by EoT renderer instead of GPU emulation: 60 fps target, up to 4K. Bring your own iso disc image, no copyrighted files supplied.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v1.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "oberon-webofshadows-native-v1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

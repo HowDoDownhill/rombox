@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "mizabmdgg/Ultimate-RenPy-Decompiler",
+  "name": "Ultimate-RenPy-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "An Gui For unrpyc and unrpa ",
+    "license": "MIT",
+    "stars": 0,
+    "release": "public",
+    "released": "2024-05-17",
+    "files": {
+      "windows": "Ultimate.RenPy.Decompiler.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

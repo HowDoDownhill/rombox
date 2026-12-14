@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "GameBreaker20XX/FullRumble",
+  "name": "FullRumble",
+  "game": "NASCAR Rumble",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Full Rumble — a static recompilation of NASCAR Rumble (PS1, SLUS-01068). No game files included: you supply your own disc.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.2.0.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "FullRumble-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

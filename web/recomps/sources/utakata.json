@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "vita-recomps/utakata",
+  "name": "utakata",
+  "game": "Shinobido 2: Revenge of Zen",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native port of Shinobido 2: Revenge of Zen",
+    "license": "MIT",
+    "stars": 29,
+    "release": "v0.5.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "utakata-v0.5.0-windows.zip",
+      "linux": "utakata-v0.5.0-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

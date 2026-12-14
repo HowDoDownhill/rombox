@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MiniBandit/MKW-3DS",
+  "name": "MKW-3DS",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Mario Kart Wii for 3DS: a native port continued from dudewhat's original. Builds a CIA from your own disc (Mac & Windows).",
+    "license": "NOASSERTION",
+    "stars": 313,
+    "release": "v0.8.3",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "MKW-3DS-Builder-v0.8.3-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

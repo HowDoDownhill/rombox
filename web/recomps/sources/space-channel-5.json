@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ZoomiesZaggy/Space-Channel-5",
+  "name": "Space-Channel-5",
+  "game": "Space Channel 5",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Space Channel 5 port for Windows, Linux and macOS. Compiler-free downloads, display options, controller support and modding.",
+    "license": "GPL-2.0",
+    "stars": 30,
+    "release": "v0.1.0-preview.2",
+    "released": "2026-09-17",
+    "files": {
+      "windows": "SpaceChannel5-v0.1.0-preview.2-Windows-X64.zip",
+      "linux": "SpaceChannel5-v0.1.0-preview.2-Linux-X64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

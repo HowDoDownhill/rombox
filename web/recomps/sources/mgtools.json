@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "GrzybDev/MGTools",
+  "name": "MGTools",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Collection of various tools for PC ports of Metal Gear / Metal Gear 2: Solid Snake!",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v1.0.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "MGTools_v1.0.0_Windows.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Spaced1127/SpongeBobRecomp",
+  "name": "SpongeBobRecomp",
+  "game": "SpongeBob SquarePants: Revenge of the Flying Dutchman",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Standalone PC static recompilation of SpongeBob SquarePants: Revenge of the Flying Dutchman (GameCube). No game assets included.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.1.8",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "SpongeBobRecomp-v0.1.8-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

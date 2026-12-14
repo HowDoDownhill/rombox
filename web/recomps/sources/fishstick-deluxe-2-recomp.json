@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lowttaperfade/Fishstick-Deluxe-2-ReComp",
+  "name": "Fishstick-Deluxe-2-ReComp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A sequel that showed Guppys Greasy Games are capable, now ported to PC",
+    "license": null,
+    "stars": 0,
+    "release": "Recomp",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "Fishstick.Deluxe.2.Re-Battered.ReComp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

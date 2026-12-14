@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "antoniotorres02/isaac-switch-native",
+  "name": "isaac-switch-native",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Nintendo Switch (libnx) and PC host for The Binding of Isaac: Repentance+, built on the-browsing-of-isaac's static recompilation. Bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 28,
+    "release": "v0.2.6",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "isaac-switch-builder-cli.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

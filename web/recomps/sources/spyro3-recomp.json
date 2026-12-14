@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "husainsandouk10-beep/spyro3-recomp",
+  "name": "spyro3-recomp",
+  "game": "Spyro: Year of the Dragon",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.1-alpha",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Spyro3Recomp-v0.1.1-alpha-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

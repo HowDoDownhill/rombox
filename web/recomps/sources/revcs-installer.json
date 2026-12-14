@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "DasIstEin20/reVCS_Installer",
+  "name": "reVCS_Installer",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Automated PS2 ISO converter and installer for reVCS, bringing GTA Vice City Stories assets to the native PC port.",
+    "license": null,
+    "stars": 4,
+    "release": "v1.35.20",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "reVCS-Manager-1.35.20.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

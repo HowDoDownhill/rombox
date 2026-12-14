@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "FridiNaTor1/ProjectCane-old",
+  "name": "ProjectCane-old",
+  "game": "Sly Cooper and the Thievius Raccoonus",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A playable PC port of Sly Cooper and the Thievius Raccoonus, rebuilt through reverse engineering.",
+    "license": null,
+    "stars": 4,
+    "release": "0.4",
+    "released": "2026-10-04",
+    "files": {
+      "windows": "ProjectCane-Windows-x86_64-Portable.zip",
+      "linux": "ProjectCane-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

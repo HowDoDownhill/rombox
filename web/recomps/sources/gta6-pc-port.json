@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "veriyertiezra/Gta6-pc-port",
+  "name": "Gta6-pc-port",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GTA VI PC Port is an unofficial fan-made project bringing Grand Theft Auto VI to Windows and Linux.  Features include DLSS 3.5, FSR 3.0, XeSS, Ray Tracing (Beta), ultra-wide support (21:9 / 32:9),  HDR10, full keyboard & mouse controls, gamepad support (DualSense, Xbox, Switch Pro),  and a modding framework (Script Hook VI, OpenIV). ",
+    "license": "MIT",
+    "stars": 1,
+    "release": "Download",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Gta6-Launcher.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a mod tool, not a recomp of a game."
+}

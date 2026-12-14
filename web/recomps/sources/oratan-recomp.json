@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "kitaaaaaa/Oratan-recomp",
+  "name": "Oratan-recomp",
+  "game": "Cyber Troopers Virtual-On Oratorio Tangram",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recomp project for Cybertroopers Virtual-On Oratorio Tangram MSBS Ver. 5.66",
+    "license": null,
+    "stars": 13,
+    "release": "0.4.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Oratan-recomp-0.4.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

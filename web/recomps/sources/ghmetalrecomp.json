@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElGuslml/GHMetalRecomp",
   "name": "GHMetalRecomp",
-  "game": null,
+  "game": "Guitar Hero: Metallica",
   "origin": "x360",
   "igdb": null,
   "found": {

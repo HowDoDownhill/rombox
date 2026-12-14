@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "TURKOMEN637/Vector-1-Pc-Port-Setup-By-Vito-Oyun-ndir",
+  "name": "Vector-1-Pc-Port-Setup-By-Vito-Oyun-ndir",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "Vector1",
+    "released": "2026-01-29",
+    "files": {
+      "windows": "Vector.1.Setup.By.Vitooyunindir.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

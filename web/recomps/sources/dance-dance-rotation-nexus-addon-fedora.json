@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "insightfulrival/Dance-Dance-Rotation-Nexus-Addon-Fedora",
+  "name": "Dance-Dance-Rotation-Nexus-Addon-Fedora",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Dance Dance Rotation for Guild Wars 2 Nexus on x86_64 Linux via Wine/Proton. Native port of the Blish HUD rotation trainer: prebuilt DLL, Linux setup and install guides; tested on Fedora.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "dance-dance-rotation-nexus-fedora-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ChronoRixun/show26-pc",
+  "name": "show26-pc",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "MLB The Show 26 on PC, with a local stand-in for the online card mode. Bring your own game. ",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.15-beta.3",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "show26-pc-0.1.15-beta.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

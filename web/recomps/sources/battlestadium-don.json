@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "dvilelaf/battlestadium-don",
+  "name": "Battle Stadium D.O.N for PC",
+  "game": "Battle Stadium D.O.N",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "PC port (Linux, Windows) of Battle Stadium D.O.N (PS2) by static recompilation. No game material included: bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 27,
+    "release": "v1.1",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "don-windows-1.1.zip",
+      "linux": "BattleStadiumDON-1.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

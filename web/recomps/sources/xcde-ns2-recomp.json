@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Duck912/xcde-ns2-recomp",
+  "name": "xcde-ns2-recomp",
+  "game": "Xenoblade Chronicles: Definitive Edition - Nintendo Switch 2 Edition",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Xenoblade Chronicles: Definitive Edition (Switch 2 Edition) to native PC",
+    "license": "GPL-3.0",
+    "stars": 39,
+    "release": "v0.1.4",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "n2den-nvnhle-0.5.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

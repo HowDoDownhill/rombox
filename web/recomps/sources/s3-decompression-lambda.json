@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "jamesiarmes/s3-decompression-lambda",
+  "name": "s3-decompression-lambda",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "release": "1.0.0",
+    "released": "2020-11-29",
+    "files": {
+      "windows": "s3-decompression-lambda.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

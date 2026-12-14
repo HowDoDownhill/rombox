@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "tukidev-lgtm/Tera-recomp",
+  "name": "Tera-recomp",
+  "game": "Pokemon Scarlet and Violet",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "pokemon scarlet native port",
+    "license": "MIT",
+    "stars": 96,
+    "release": "v0.5.1",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "Tera-Setup-Windows-x64.zip",
+      "linux": "Tera-Setup-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "NeonLightning/AC1Recomp",
+  "name": "AC1Recomp",
+  "game": "AC1",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 9,
+    "release": "0.2.0",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "armored-core-recomp-0.2.0-windows-x64.zip",
+      "linux": "armored-core-recomp-0.2.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

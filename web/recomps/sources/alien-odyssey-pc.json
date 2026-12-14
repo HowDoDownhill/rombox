@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "kingzmanh/alien-odyssey-pc",
+  "name": "alien-odyssey-pc",
+  "game": "Alien Odyssey",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows port of Alien Odyssey (1995) via static recompilation - HD 3D, xBR, HD text, widescreen. Bring your own CD.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "Alien.Odyssey.PC.Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

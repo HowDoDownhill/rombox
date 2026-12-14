@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "rac08241988/UrbanStrike-Recomp",
+  "name": "UrbanStrike-Recomp",
+  "game": "Urban Strike",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows PC port of Urban Strike (SNES). You supply your own ROM; no game code is shipped.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "UrbanStrike-SNESRecomp-windows-x64-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

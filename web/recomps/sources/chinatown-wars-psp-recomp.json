@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "highcmd/chinatown-wars-psp-recomp",
+  "name": "chinatown-wars-psp-recomp",
+  "game": "GTA: Chinatown Wars",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of GTA: Chinatown Wars (PSP, ULUS-10490 v1.01) to native Linux and Windows, code overlays included. Bring your own UMD dump; no game data included.",
+    "license": "GPL-3.0",
+    "stars": 15,
+    "release": "v0.1.5",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "CTWLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

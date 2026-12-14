@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AgilistTim/goal-decomposition-coach",
+  "name": "goal-decomposition-coach",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A Claude skill that coaches you through breaking one business goal into small, valuable, demonstrable slices of work",
+    "license": "MIT",
+    "stars": 0,
+    "release": "latest",
+    "released": "2026-08-17",
+    "files": {
+      "windows": "goal-decomposition-coach.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

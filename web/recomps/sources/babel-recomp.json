@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mrOt4/babel-recomp",
+  "name": "babel-recomp",
+  "game": "Illusion of Gaia",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Illusion of Gaia (SNES) native port: Linux, Windows, macOS, Switch, Android, 3DS and PS Vita. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 33,
+    "release": "v1.0.1",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "babel-recomp-1.0.1-windows-x86_64.zip",
+      "linux": "babel-recomp-1.0.1-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

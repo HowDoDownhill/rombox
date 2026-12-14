@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TechnicallyComputers/Marvel-vs.-Capcom-Clash-of-Super-Heroes-Recomp",
+  "name": "Marvel-vs.-Capcom-Clash-of-Super-Heroes-Recomp",
+  "game": "Marvel vs. Capcom: Clash of Super Heroes",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": null,
+    "stars": 20,
+    "release": "v0.3.19",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "mccsh-0.3.19-windows-x64.zip",
+      "linux": "mccsh-0.3.19-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

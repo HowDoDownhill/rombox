@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Petexy/Golden-Fist-Launcher",
+  "name": "Golden-Fist-Launcher",
+  "game": null,
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native port of Tekken Tag Tournament 2 Wii U Edition by static recompilation with the possibility to add new characters and mod the game easily. No files included.",
+    "license": "MIT",
+    "stars": 181,
+    "release": "v0.9.1",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Golden_Fist_Launcher-x86_64.exe",
+      "linux": "Golden_Fist_Launcher-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "matiasak47/vs2-recomp",
+  "name": "vs2-recomp",
+  "game": "Virtua Striker 2 —",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Virtua Striker 2 (Step 1.5) — Native PC Static Recompilation (Windows x64)",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "vs2-recomp-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

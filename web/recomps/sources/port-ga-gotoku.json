@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ItalianKuze/port-ga-gotoku",
+  "name": "port-ga-gotoku",
+  "game": "Fist of the North Star: Lost Paradise",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Windows port of Fist of the North Star: Lost Paradise (Hokuto ga Gotoku, PS4), based on bbport. Unofficial, no game files included.",
+    "license": "GPL-2.0",
+    "stars": 47,
+    "release": "v0.1.4-alpha",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "PortGaGotoku-0.1.4-alpha.zip",
+      "linux": "PortGaGotoku-0.1.4-alpha-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

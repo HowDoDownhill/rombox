@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ObeseCatLord/Galaxy-Angel-II-PC",
+  "name": "Galaxy-Angel-II-PC",
+  "game": "Galaxy Angel II",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Galaxy Angel 2 PC: a native PC port of the Galaxy Angel II PS2 trilogy, built with PS2Recomp static recompilation",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.14.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "galaxy-angel-2-pc-v0.14.0-windows-x86_64.zip",
+      "linux": "galaxy-angel-2-pc-v0.14.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

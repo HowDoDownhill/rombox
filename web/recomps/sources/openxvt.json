@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "elyosh/OpenXvT",
+  "name": "OpenXvT",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 75,
+    "release": "v0.0.6",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "openxvt-0.0.6-windows-x86_64-release.zip",
+      "linux": "openxvt-0.0.6-linux-x86_64-release.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Recompost/STILLBLEED",
+  "name": "STILLBLEED",
+  "game": "Illbleed",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Illbleed (Dreamcast, USA) for Windows. Bring your own disc.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "STILLBLEED-v1.0.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

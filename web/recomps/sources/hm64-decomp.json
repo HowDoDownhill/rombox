@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "harvestwhisperer/hm64-decomp",
+  "name": "hm64-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Harvest Moon 64 Decompilation",
+    "license": "CC0-1.0",
+    "stars": 225,
+    "release": "sprite-editor-v0.1.0",
+    "released": "2026-05-26",
+    "files": {
+      "windows": "sprite-editor-windows-x64.zip",
+      "linux": "sprite-editor-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "elliotttate/BombermanRecomp",
+  "name": "BombermanRecomp",
+  "game": "Super Bomberman",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation of Super Bomberman (USA) for Windows using snesrecomp",
+    "license": null,
+    "stars": 17,
+    "release": "v0.1.1",
+    "released": "2026-08-26",
+    "files": {
+      "windows": "BombermanRecomp-windows-x64-v0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

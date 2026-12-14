@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "RecompTeam/DisruptorRecomp",
   "name": "DisruptorRecomp",
-  "game": null,
+  "game": "Disruptor",
   "origin": "ps1",
   "igdb": null,
   "found": {

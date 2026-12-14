@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "noureldeen216/sonic-3-and-knuckles-Cheat-Trainer",
+  "name": "sonic-3-and-knuckles-Cheat-Trainer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A Simple Cheat Trainer Tool For sonic 3 and knuckles PC Port",
+    "license": null,
+    "stars": 5,
+    "release": "1.1",
+    "released": "2026-07-29",
+    "files": {
+      "windows": "S3K.Cheat.Trainer.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

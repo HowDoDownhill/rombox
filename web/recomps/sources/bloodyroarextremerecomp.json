@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "bromurok/BloodyRoarExtremeRecomp",
+  "name": "BloodyRoarExtremeRecomp",
+  "game": "Bloody Roar Extreme (Bloody Roar: Primal Fury)",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 66,
+    "release": "v.1.0.5",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "bloodyextreme.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OriginalSwayze/crusader-of-centy-recomp",
+  "name": "crusader-of-centy-recomp",
+  "game": "Crusader of Centy",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Crusader of Centy (Mega Drive) to native PC, with HD and widescreen extras",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v1.1",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "Crusader-of-Centy-Setup-v1.1.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

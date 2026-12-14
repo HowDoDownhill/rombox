@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "berettachilona-source/Cat-Sim-2015-Decomp",
+  "name": "Cat-Sim-2015-Decomp",
+  "game": "cs 2015",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decomp of the android version of cs 2015",
+    "license": null,
+    "stars": 0,
+    "release": "V1.6",
+    "released": "2026-10-10",
+    "files": {
+      "windows": "2015.Scripts.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

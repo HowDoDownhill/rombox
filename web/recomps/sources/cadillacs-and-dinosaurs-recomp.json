@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Cadillacs-and-Dinosaurs-Recomp",
+  "name": "Cadillacs and Dinosaurs Recomp",
+  "game": "Cadillacs and Dinosaurs",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of Cadillacs and Dinosaurs (Capcom, 1993), built by static recompilation with cps2recomp: the CPS-1 68000 and QSound Z80 programs translated to C++ with no emulator inside. Windows, Linux and Steam Deck. Bring your own dino ROM set; no game files are included.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.1.0-beta.1",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "Cadillacs-and-Dinosaurs-windows-x64.zip",
+      "linux": "Cadillacs-and-Dinosaurs-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

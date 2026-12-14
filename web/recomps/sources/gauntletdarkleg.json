@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "meathax/gauntletdarkleg",
+  "name": "gauntletdarkleg",
+  "game": "Gauntlet Dark Legacy",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Gauntlet Dark Legacy for the retail DL 2.52 ROM set | Discord: https://discord.gg/aeMXqasU5",
+    "license": null,
+    "stars": 30,
+    "release": "v1.6.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "GauntletDarkLegacy-v1.6.4-Windows-x64.zip",
+      "linux": "GauntletDarkLegacy-v1.6.4-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

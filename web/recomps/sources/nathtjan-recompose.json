@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "nathtjan/RECompose",
+  "name": "RECompose",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Live multitrack stem playback and hands-free service control for church music directors, with arrangements, voice commands, MIDI cues, and rehearsal tools.",
+    "license": "AGPL-3.0",
+    "stars": 1,
+    "release": "v0.5.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "RECompose-win-x64-Portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

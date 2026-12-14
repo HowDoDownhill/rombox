@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "cptlamarca/RecompTrophy",
+  "name": "RecompTrophy",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native PS5 trophies for your Xbox 360 games on a jailbroken PS5: ReXGlue ports, the PS5X360 emulator and disc images. Offline.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "RecompTrophy-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

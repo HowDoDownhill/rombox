@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/sfexpa-xbox",
+  "name": "sfexpa-xbox",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Run the plusalpha-recomp static recompilation of Street Fighter EX Plus Alpha on an Xbox Series in Developer Mode: the UWP port, as a recipe you apply to your own checkout. 16:9 at 60 FPS. No disc, no BIOS, no binaries.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.3",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "sfexpa-xbox-1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

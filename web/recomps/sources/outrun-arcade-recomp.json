@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "darkuni/outrun-arcade-recomp",
+  "name": "outrun-arcade-recomp",
+  "game": "OutRun Online Arcade",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of an Xbox 360 game.",
+    "license": "MIT",
+    "stars": 69,
+    "release": "v1.0.0-rc3",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "outrun_arcade-v1.0.0-rc3-win-amd64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

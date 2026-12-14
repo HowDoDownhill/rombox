@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "arnaldolima1/totk-recomp",
+  "name": "totk-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "TotK PC recomp (base: valentderah/totk-pc-recomp) + launcher",
+    "license": "MIT",
+    "stars": 8,
+    "release": "game-v0.5.2",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "TotK-Setup-0.5.2-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

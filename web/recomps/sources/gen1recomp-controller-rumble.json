@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "masterwebx/gen1recomp-controller-rumble",
+  "name": "gen1recomp-controller-rumble",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Controller Rumble mod for gen1recomp",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.0.3",
+    "released": "2026-08-02",
+    "files": {
+      "windows": "CONTROLLER_RUMBLE-1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

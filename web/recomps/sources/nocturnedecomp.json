@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "NearlyTRex/NocturneDecomp",
+  "name": "NocturneDecomp",
+  "game": "Nocturne",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Nocturne Engine Decompilation - Covering Nocturne and its sibling Blair Witch games",
+    "license": "NOASSERTION",
+    "stars": 51,
+    "release": "v0.1.14",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "nocturne-0.1.14-exe-windows-vanilla-x86_64.zip",
+      "linux": "nocturne-0.1.14-exe-linux-vanilla-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

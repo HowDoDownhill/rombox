@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "power-pudu/egg-of-time",
+  "name": "egg-of-time",
+  "game": "Chrono Trigger",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Chrono Trigger (DS) by static recompilation. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 162,
+    "release": "v1.7.6",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "EggOfTime-v1.7.6-windows-x64.zip",
+      "linux": "EggOfTime-v1.7.6-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/bcc55-recomp",
+  "name": "bcc55-recomp",
+  "game": "Borland C++ 5.5 command-line compiler and linker",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the Borland C++ 5.5 command-line compiler and linker (bcc32, ilink32) on pcrecomp; output byte-identical to the originals",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "BCC55-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

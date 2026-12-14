@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Coldzer0/LuaDecompiler",
+  "name": "LuaDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Lua bytecode disassembler and decompiler for Lua 5.1, 5.2, 5.3, 5.4, and 5.5 binary chunks.",
+    "license": "AGPL-3.0",
+    "stars": 46,
+    "release": "v1.0.0",
+    "released": "2026-05-18",
+    "files": {
+      "windows": "cLuaDecompiler_windows_x86-64.zip",
+      "linux": "cLuaDecompiler_linux_x86-64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

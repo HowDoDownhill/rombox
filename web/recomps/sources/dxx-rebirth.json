@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "alexstrout/dxx-rebirth",
+  "name": "dxx-rebirth",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Occasional rolling releases for DXX-Rebirth.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v2026.06.15-test",
+    "released": "2026-06-15",
+    "files": {
+      "windows": "DXX-Rebirth-Windows-x86_64.zip",
+      "linux": "DXX-Rebirth-Linux-AppImage-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of dxx-rebirth/dxx-rebirth",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "darrensongedeon-debug/Samurai-II-Vengeance-PC",
+  "name": "Samurai-II-Vengeance-PC",
+  "game": "Samurai II: Vengeance",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "The 2011 pc port of Samurai II: Vengeance ",
+    "license": null,
+    "stars": 0,
+    "release": "game",
+    "released": "2026-01-27",
+    "files": {
+      "windows": "Samurai-II-Vengeance_Win_EN.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

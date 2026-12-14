@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "SakuraiTsubaki/PocketMonsters-OmegaRuby-Decompilation",
+  "name": "PocketMonsters-OmegaRuby-Decompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "gen6-toolchain-v1",
+    "released": "2026-09-16",
+    "files": {
+      "windows": "ghidra_12.1.3_PUBLIC_20260817.zip",
+      "linux": "ctrtool-v1.3.0-ubuntu_x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

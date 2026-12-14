@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "DarkIzuku/bloodborne_pc",
+  "name": "bloodborne_pc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Custom Windows port of Bloodborne with a WPF launcher, Vulkan, DLSS model presets, FSR upscaling, keyboard/mouse controls, ultrawide support and stability fixes.",
+    "license": "GPL-2.0",
+    "stars": 114,
+    "release": "v0.4.1-stability.6",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "Bloodborne-PC-Stability-2f9f1c0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of deadinside28/bloodborne_pc"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

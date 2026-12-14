@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "lexULL/GHMTexTool",
+  "name": "GHMTexTool",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Texture file extraction and re-importing tool for the PC ports of Killer7 and No More Heroes (1/2)",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.3",
+    "released": "2025-02-24",
+    "files": {
+      "windows": "DDSExtractor.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

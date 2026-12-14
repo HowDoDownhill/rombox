@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "360recomper/eamma-recomp",
+  "name": "eamma-recomp",
+  "game": "EA Sports MMA",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "EA Sports MMA Xbox 360 static recomp (ReXGlue) with native renderer; no game files",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.2.1",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "EAMMA-Recomp-v0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

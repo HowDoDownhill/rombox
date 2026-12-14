@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "daniel-madrid-07/NSW-Home",
+  "name": "NSW-Home",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Switch-style home menu for PC: an emulator frontend and game launcher for your own Switch dumps (Ryujinx, Ryubing, Eden, Citron, Suyu) and native PC ports. Native C++, one small exe, no Electron.",
+    "license": "GPL-3.0",
+    "stars": 74,
+    "release": "v0.3.11",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "NSW-Home.exe",
+      "linux": "NSW-Home-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

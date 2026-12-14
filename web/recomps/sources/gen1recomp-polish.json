@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Czajo/gen1recomp-polish",
+  "name": "gen1recomp-polish",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Polish translation for gen1recomp",
+    "license": null,
+    "stars": 0,
+    "release": "1.0.0",
+    "released": "2026-08-03",
+    "files": {
+      "windows": "gen1recomp_polish.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

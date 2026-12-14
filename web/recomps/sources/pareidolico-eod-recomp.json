@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "pareidolico/eod-recomp",
+  "name": "eod-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.2",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "eod-win64.zip",
+      "linux": "eod-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

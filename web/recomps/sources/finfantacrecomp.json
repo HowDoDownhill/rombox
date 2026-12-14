@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "NJH-1001/FinFanTacRecomp",
+  "name": "FinFanTacRecomp",
+  "game": "Final Fantasy Tactics",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Final Fantasy Tactics USA (SCUS-94221) PSXRecomp setup project for Windows x86-64, with OpenBIOS, modern controllers and optional 16:9.",
+    "license": null,
+    "stars": 31,
+    "release": "v0.1.0",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "FinFanTacRecomp-setup-0.1.0-windows-x64.zip",
+      "linux": "FinFanTacRecomp-setup-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

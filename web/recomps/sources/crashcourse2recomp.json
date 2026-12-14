@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "panedivitasei/CrashCourse2Recomp",
+  "name": "CrashCourse2Recomp",
+  "game": "Crash Course 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Doritos Crash Course 2 for PC.",
+    "license": null,
+    "stars": 11,
+    "release": "v0.1.2",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "CC2installer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "MrJackSpade/SuperMetroidDecomp",
+  "name": "SuperMetroidDecomp",
+  "game": "Super Metroid",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 150,
+    "release": "v1.5.9",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SuperMetroid-Rebirth-windows-x64.zip",
+      "linux": "SuperMetroid-Rebirth-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

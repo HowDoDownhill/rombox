@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ElKiro1311/pmtok-recompiled",
+  "name": "pmtok-recompiled",
+  "game": "Paper Mario: The Origami King",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PMTOK Recomp: an unofficial static recompilation of Paper Mario: The Origami King (Switch, 2020) for Windows, built on LAS Recomp. No game files included.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "0.12.0-alpha",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "PMTOK-Recomp-0.12.0-alpha-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

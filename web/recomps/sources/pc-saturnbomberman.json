@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "callumjenkins/pc-saturnbomberman",
+  "name": "pc-saturnbomberman",
+  "game": null,
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 6,
+    "release": "playtest-20261010-95f36a36",
+    "released": "2026-10-10",
+    "files": {
+      "windows": "playtest-20261010-95f36a36-windows-x64.zip",
+      "linux": "playtest-20261010-95f36a36-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

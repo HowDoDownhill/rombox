@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Aghaei-Dev/visual-latex-decompiler",
+  "name": "visual-latex-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "dataset",
+    "released": "2026-07-20",
+    "files": {
+      "windows": "Data_Im2Latx.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

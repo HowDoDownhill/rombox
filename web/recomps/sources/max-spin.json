@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "djultra64/Max-Spin",
+  "name": "Max Spin",
+  "game": "Top Spin",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental native PC recompilation of the original Xbox Top Spin for Linux and Windows. Requires original game files.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Max-Spin-v0.2.0-windows-x86_64.zip",
+      "linux": "Max-Spin-v0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

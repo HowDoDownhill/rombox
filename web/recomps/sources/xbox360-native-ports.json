@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "CrownParkComputing/Xbox360-Native-Ports",
+  "name": "Xbox360-Native-Ports",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Xbox 360 titles recompiled to native Linux - launchers only. You import your own copy of each game; releases carry no game data.",
+    "license": null,
+    "stars": 180,
+    "release": "splitsecond-v1",
+    "released": "2026-09-16",
+    "files": {
+      "windows": "splitsecond-launcher-windows-x86_64.zip",
+      "linux": "splitsecond-launcher-linux-x86_64.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

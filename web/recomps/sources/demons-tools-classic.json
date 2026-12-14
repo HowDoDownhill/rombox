@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "JeanSansTerre/Demons-Tools-Classic",
+  "name": "Demons-Tools-Classic",
+  "game": "Cheat tools for Demon's Souls",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Cheat tools for Demon's Souls PC port Soulbrandt",
+    "license": "MIT",
+    "stars": 0,
+    "release": "1.0.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Demons_Tools_Classic.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

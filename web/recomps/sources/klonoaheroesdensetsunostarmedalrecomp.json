@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Zaxaerith/KlonoaHeroesDensetsuNoStarMedalRecomp",
+  "name": "KlonoaHeroesDensetsuNoStarMedalRecomp",
+  "game": "Klonoa Heroes: Densetsu no Star Medal",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0-preview",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "klonoa-heroes-setup-pack-v-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "2ez4gcx/yugioh-fm-recompiled-vi",
+  "name": "yugioh-fm-recompiled-vi",
+  "game": "Việt hoá Yu-Gi-Oh! Forbidden Memories",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Việt hoá Yu-Gi-Oh! Forbidden Memories Recompiled (PC + Android): mod tiếng Việt, đủ 722 lá, rơi 5 lá, APK gói sẵn mod - không kèm dữ liệu game",
+    "license": null,
+    "stars": 0,
+    "release": "v2.2",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "yfm-viet-hoa-mods-v2.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

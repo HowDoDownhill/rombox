@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "DanimanX/Replicant-Recompiled-Card",
+  "name": "Replicant-Recompiled-Card",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Hybrid FPGA (Cyclone V) + ARM (Allwinner H700) cartridge for Analogue Pocket - recompiled games",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "0.0.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "DanimanX.RRCard-openFPGA-0.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

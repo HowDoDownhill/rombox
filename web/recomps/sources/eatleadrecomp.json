@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "HandsomeStrife/EatLeadRecomp",
+  "name": "EatLeadRecomp",
+  "game": "Eat Lead: The Return of Matt Hazard",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial native PC port of Eat Lead: The Return of Matt Hazard (Xbox 360), statically recompiled with ReXGlue. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0-playtest.3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "EatLeadRecomp-0.1.0-playtest.3-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

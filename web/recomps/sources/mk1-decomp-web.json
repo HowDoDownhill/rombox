@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "dotnexus/mk1-decomp-web",
+  "name": "mk1-decomp-web",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "MK 1 (1992) arcade engine for the browser (WebAssembly). Bring your own ROMs.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "mk1-web-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

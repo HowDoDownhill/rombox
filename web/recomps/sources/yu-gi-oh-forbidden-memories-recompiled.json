@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "krystalgamer/Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+  "name": "Yu-Gi-Oh-Forbidden-Memories-Recompiled",
+  "game": "Yu-Gi-Oh! Forbidden Memories",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native decompilation and recompilation of Yu-Gi-Oh! Forbidden Memories",
+    "license": "NOASSERTION",
+    "stars": 362,
+    "release": "v0.3.1-preview.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "fm-editor-v0.3.1-preview.4-windows.zip",
+      "linux": "fm-editor-v0.3.1-preview.4-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Buyukcaglar/ugh-re",
+  "name": "UGH! 64bit",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "UGH! (Play Byte, 1992) for 64-bit Windows: the emulator, hooks and host. Needs your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "UGH.64-1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

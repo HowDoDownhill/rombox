@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "peiikai/ReTri",
+  "name": "ReTri",
+  "game": "The Legend of Zelda: Echoes of Wisdom",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Echoes of Wisdom (Switch) to native macOS, Windows, Linux, iOS and Android.",
+    "license": "NOASSERTION",
+    "stars": 169,
+    "release": "nightly",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "ReTri-nightly-202612130144-cc62574-windows-x64.zip",
+      "linux": "ReTri-nightly-202612130144-cc62574-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true
+}

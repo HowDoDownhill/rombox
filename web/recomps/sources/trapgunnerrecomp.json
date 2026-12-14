@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "thomasgroch/TrapGunnerRecomp",
+  "name": "TrapGunnerRecomp",
+  "game": "TrapGunner",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "🔫 Static recompilation of Trap Gunner (PS1, SLUS-00679) to native, built on psxrecomp + Zig tooling",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.1.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "TrapGunner_Recompiled-windows-x64.zip",
+      "linux": "TrapGunner_Recompiled-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

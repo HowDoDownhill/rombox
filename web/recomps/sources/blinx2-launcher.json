@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "bruce-smith/Blinx2-Launcher",
+  "name": "Blinx2-Launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "One-click setup for the Blinx 2 static recompilation: extracts your own ISO, installs the tools, clones, recompiles and builds",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "Blinx2Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

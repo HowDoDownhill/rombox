@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "cpinan/godot-skyroads",
+  "name": "godot-skyroads",
+  "game": "SkyRoads",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SkyRoads (Bluemoon Interactive, 1993) ported to Godot 4 — simulation verified tick-for-tick and screen verified pixel-for-pixel against the DOS original",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-09-01",
+    "files": {
+      "windows": "SkyRoads-1.0.0-windows-x86_64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

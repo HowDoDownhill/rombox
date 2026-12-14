@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Dudux42/FreedomUnbound",
+  "name": "FreedomUnbound",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 28,
+    "release": "v0.1.6-alpha",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "FreedomUnbound-0.1.6-alpha-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

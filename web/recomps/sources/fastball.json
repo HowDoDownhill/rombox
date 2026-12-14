@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "sam110411/fastball",
+  "name": "fastball",
+  "game": "MLB The Show 26",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "MLB The Show 26 Recompiled For PC",
+    "license": "MIT",
+    "stars": 67,
+    "release": "nightly",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "Fastball-nightly-20261126-e2b0b77-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

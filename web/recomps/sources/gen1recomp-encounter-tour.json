@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CapnJames95/gen1recomp-encounter-tour",
+  "name": "gen1recomp-encounter-tour",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Visit static encounters, gifts, fossils and NPC trades.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.3.4",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "encounter-tour-0.3.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

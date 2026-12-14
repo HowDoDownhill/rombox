@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "frknue/tekken-recomp",
+  "name": "tekken-recomp",
+  "game": "Tekken",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Classic Tekken as native Windows x64 programs with rollback online play. No game code or data included: bring your own disc image.",
+    "license": null,
+    "stars": 4,
+    "release": "v0.2.4",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "Tekken1Recompiled-0.2.4.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

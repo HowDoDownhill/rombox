@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Clank700/The-Right-Mix-Decomp",
+  "name": "The-Right-Mix-Decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Bytecode-matching decompilation tooling and native Windows/Android ports for The Right Mix (Flash, 2004). Build from your own copy; no game files included.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "the-right-mix-tools-v0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

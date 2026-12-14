@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "m4ym4y/museum-of-all-things",
+  "name": "museum-of-all-things",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "a nearly infinite 3d museum, dynamically generated from wikipedia",
+    "license": "MIT",
+    "stars": 591,
+    "release": "v1.2.0",
+    "released": "2026-06-06",
+    "files": {
+      "windows": "MuseumOfAllThings.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

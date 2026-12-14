@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mauricristiano95-hub/F1_CE_PS3",
+  "name": "F1_CE_PS3",
+  "game": "Formula One Championship Edition",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompilation for modern system of Formula One Championship Edition (PS3)",
+    "license": null,
+    "stars": 119,
+    "release": "0.7",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "F1CE_launcher_0.7.1_windows.zip",
+      "linux": "F1CE_0.7.1_linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

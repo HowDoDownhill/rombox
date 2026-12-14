@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/WiiSports-WiiPlay--QilinRecomp",
+  "name": "WiiSports-WiiPlay--QilinRecomp",
+  "game": "Wii Play",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.2.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "WiiSports-WiiPlay--QilinRecomp-0.2.5-windows-x64.zip",
+      "linux": "WiiSports-WiiPlay--QilinRecomp-0.2.5-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

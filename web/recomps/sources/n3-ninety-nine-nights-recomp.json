@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "WK2D/N3-Ninety-Nine-Nights-Recomp",
+  "name": "N3-Ninety-Nine-Nights-Recomp",
+  "game": "N3: Ninety-Nine Nights",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native C/C++ recompilation for N3 - Ninety-Nine Nights (360).",
+    "license": null,
+    "stars": 17,
+    "release": "v0.1.0-alpha.12",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "N3-Recompiled-v0.1.0-alpha.12-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "gage-marshall/lp-engine",
+  "name": "lp-engine",
+  "game": "LovePlus+",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Rust runtime for LovePlus+",
+    "license": "MIT",
+    "stars": 18,
+    "release": "v0.1.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "LovePlus+-0.1.0-windows-x64.exe",
+      "linux": "LovePlus+-0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

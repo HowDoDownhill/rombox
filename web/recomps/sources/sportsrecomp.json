@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Hottuck71/SportsRecomp",
+  "name": "SportsRecomp",
+  "game": "Wii Sports",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Builds your own copy of Wii Sports into a native Windows program. Contains no game code or assets.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "SportsRecomp-0.2.0-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

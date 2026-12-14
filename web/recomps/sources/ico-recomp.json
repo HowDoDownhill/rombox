@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "feanor-noldorin/ico-recomp",
+  "name": "ICO PC Port",
+  "game": "ICO",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.2.4",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "ICO.PC.Port.Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

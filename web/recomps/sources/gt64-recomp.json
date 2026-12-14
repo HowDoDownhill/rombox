@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "tijayfly/gt64_recomp",
+  "name": "gt64_recomp",
+  "game": "GT 64: Championship Edition",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "PC recomp of classic racer. Claude assisted.",
+    "license": "GPL-3.0",
+    "stars": 16,
+    "release": "v1.0.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "GT64Recompiled-v1.0.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

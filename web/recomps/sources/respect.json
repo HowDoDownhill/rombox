@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "MachinaAeon/RESPeCt",
+  "name": "RESPeCt",
+  "game": "Resident Evil Survivor",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of Resident Evil Survivor (PS1) with mouse aiming, full 3d movement, widescreen and high resolutions. Bring your own disc; no game data included.",
+    "license": "GPL-3.0",
+    "stars": 61,
+    "release": "v0.5",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "RESPeCt.zip",
+      "linux": "RESPeCt-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

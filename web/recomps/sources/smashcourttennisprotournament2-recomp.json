@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "TheBozos/SmashCourtTennisProTournament2_Recomp",
+  "name": "SmashCourtTennisProTournament2_Recomp",
+  "game": "Smash Court Tennis Pro Tournament 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Smash Court Tennis Pro Tournament 2 (USA) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "SmashCourtTennisProTournament2_Recomp-0.2.0.zip",
+      "linux": "SmashCourtTennisProTournament2_Recomp-0.2.0-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

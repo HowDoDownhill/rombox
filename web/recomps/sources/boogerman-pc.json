@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "demerest/boogerman-pc",
+  "name": "boogerman-pc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Boogerman: A Pick and Flick Adventure - web port framework + native static-recompilation port (PC / Steam Deck). ROM not included.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.6.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "boogerman-engine-win64.zip",
+      "linux": "boogerman-engine-linux64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

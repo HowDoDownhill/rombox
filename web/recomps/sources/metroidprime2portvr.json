@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "iChris4/MetroidPrime2PortVR",
+  "name": "MetroidPrime2PortVR",
+  "game": "Metroid Prime 2: Echoes",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native VR port of Metroid Prime 2: Echoes (GameCube) for PC and Quest, built from the PrimeDecomp decompilation. No emulator, no game assets included: bring your own disc image.",
+    "license": "CC0-1.0",
+    "stars": 24,
+    "release": "v1.0.0-beta.3",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "PrimedGunEchoes-v1.0.0-beta.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

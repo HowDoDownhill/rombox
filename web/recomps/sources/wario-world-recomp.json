@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "BigSnek9/wario-world-recomp",
+  "name": "wario-world-recomp",
+  "game": "Wario World",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows static recompilation of Wario World (GameCube) - made entirely by Claude. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 35,
+    "release": "v1.1",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "WarioWorldRecomp-v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "drglitchyphd/aio-recomp",
+  "name": "aio-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.9.93",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "gen2-aio-0.9.93.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

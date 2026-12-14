@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "xenophobentx/takedawn",
+  "name": "Takedawn",
+  "game": "Burnout 3: Takedown",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC/handheld port of Burnout 3: Takedown (static recompilation). Bring your own disc.",
+    "license": "MIT",
+    "stars": 702,
+    "release": "v0.3.1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "Takedawn-0.3.1-windows-x64-setup.exe",
+      "linux": "Takedawn-0.3.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

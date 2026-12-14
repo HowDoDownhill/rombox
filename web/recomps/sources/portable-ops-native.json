@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "zexk/portable-ops-native",
+  "name": "portable-ops-native",
+  "game": "Metal Gear Solid: Portable Ops",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Metal Gear Solid: Portable Ops and Portable Ops+ as native PC programs (static recompilation, BYO disc image)",
+    "license": "MIT",
+    "stars": 65,
+    "release": "v0.1.0-rc3",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "PortableOpsNative-0.1.0-rc3-windows-x64.zip",
+      "linux": "portable-ops-native-0.1.0-rc3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

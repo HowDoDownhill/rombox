@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/SuperMarioLand2Recomp",
+  "name": "SuperMarioLand2Recomp",
+  "game": "Super Mario Land 2: 6 Golden Coins",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Super Mario Land 2: 6 Golden Coins (Game Boy) static recompilation with adaptive widescreen and DX mods",
+    "license": "NOASSERTION",
+    "stars": 25,
+    "release": "v0.3.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "super-mario-land-2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

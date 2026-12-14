@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "LeithSilver/mgsm",
+  "name": "mgsm",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 70,
+    "release": "v0.1",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "MGS_Mobile_0.1_Windows_x64.zip",
+      "linux": "MGS_Mobile_0.1_Linux_x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

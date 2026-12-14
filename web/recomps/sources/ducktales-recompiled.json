@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "formae-group/ducktales-recompiled",
   "name": "ducktales-recompiled",
-  "game": null,
+  "game": "DuckTales",
   "origin": "nes",
   "igdb": null,
   "found": {

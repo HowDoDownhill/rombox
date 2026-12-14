@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "bitburner-official/bitburner-src",
+  "name": "bitburner-src",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bitburner source code.",
+    "license": "NOASSERTION",
+    "stars": 1673,
+    "release": "v3.0.2",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "bitburner-win32-x64.zip",
+      "linux": "bitburner-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "usaginoyami/Dragon-Ball-GT-Final-Bout-Recomp",
+  "name": "Dragon-Ball-GT-Final-Bout-Recomp",
+  "game": "Dragon Ball GT: Final Bout",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Dragon Ball GT: Final Bout (PS1) for Windows and Linux. Translates MIPS code from your own disc into C, with GPU/GTE/SPU/MDEC/memory card emulated. Tool only; bring your own disc.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "FinalBout-Recomp-win64.zip",
+      "linux": "FinalBout-Recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

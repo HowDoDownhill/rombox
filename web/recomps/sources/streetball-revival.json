@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "luckvj/streetball-revival",
+  "name": "streetball-revival",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Complete NBA Street Vol. 2 Rust Remake",
+    "license": "MIT",
+    "stars": 53,
+    "release": "v0.1.11-beta",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "streetball-revival-v0.1.11-beta-windows.zip",
+      "linux": "streetball-revival-v0.1.11-beta-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

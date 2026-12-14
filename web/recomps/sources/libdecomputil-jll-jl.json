@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dev10110/LibDecompUtil_jll.jl",
+  "name": "LibDecompUtil_jll.jl",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "DecompUtil-v0.1.0+0",
+    "released": "2023-02-23",
+    "files": {
+      "linux": "DecompUtil-logs.v0.1.0.armv6l-linux-gnueabihf.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

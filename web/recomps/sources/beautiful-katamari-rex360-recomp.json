@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "JK-4799/Beautiful-Katamari-REX360-Recomp",
+  "name": "Beautiful-Katamari-REX360-Recomp",
+  "game": "Beautiful Katamari",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Static Windows recomp of Beautiful Katamari (Xbox 360, USA). Main release contains the game in Beautiful Katamari REX360 Recomp 1.0, along with a folder containing the code generated to make this build for community improvement! Screen has common emulator glitch where the left side is blacked out on menus until an option is selected",
+    "license": null,
+    "stars": 5,
+    "release": "recomp",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Beautiful.Katamari.REX360.Recomp.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

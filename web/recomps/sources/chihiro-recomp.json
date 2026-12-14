@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "lialan/chihiro-recomp",
+  "name": "chihiro-recomp",
+  "game": "Virtua Cop 3",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Virtua Cop 3 (Sega Chihiro) static recompilation: flat on macOS/Linux, VR on the Steam Frame and Quest (Vulkan, per-eye 3D)",
+    "license": null,
+    "stars": 17,
+    "release": "vc3-v0.2.2",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "VC3Recomp-v0.2.2-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

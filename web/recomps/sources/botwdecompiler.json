@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ArchLeaders/BotwDecompiler",
+  "name": "BotwDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Asset decompiler for Breath of the Wild. Aims to decompile AAMP, Bars, EvFl, Bfres, Byml, Havok and Sarc formats.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "1.0.0",
+    "released": "2022-04-25",
+    "files": {
+      "windows": "BOTW-Decompiler.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

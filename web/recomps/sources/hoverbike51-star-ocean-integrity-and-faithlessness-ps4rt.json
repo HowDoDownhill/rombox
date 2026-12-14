@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Hoverbike51/Star-Ocean-Integrity-and-Faithlessness-PS4RT",
+  "name": "Star-Ocean-Integrity-and-Faithlessness-PS4RT",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Star Ocean 5 Compatibility Runtime for PC (Windows 10-11) through PS4RT",
+    "license": "GPL-2.0",
+    "stars": 61,
+    "release": "v1.1.4",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "ps4rt-star-ocean-5-windows-x64-v1.1.4-latest.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of HekamiAeon/Star-Ocean-Integrity-and-Faithlessness-PS4RT"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

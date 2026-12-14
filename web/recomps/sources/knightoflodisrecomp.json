@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "lucdubois/KnightOfLodisRecomp",
+  "name": "KnightOfLodisRecomp",
+  "game": "Tactics Ogre: The Knight of Lodis",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recomp project for Tactics Ogre: The Knight of Lodis, enhanced with modern features.",
+    "license": "NOASSERTION",
+    "stars": 58,
+    "release": "v1.4.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "KnightOfLodisRecomp-1.4.0-windows-x64.zip",
+      "linux": "KnightOfLodisRecomp-1.4.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

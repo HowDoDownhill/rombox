@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "edremix/Moon-Patrol-HD-Remake",
+  "name": "Moon-Patrol-HD-Remake",
+  "game": "Moon Patrol",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Moon Patrol HD Remake by edremix. ROM-import edition only; no ROMs or extracted original assets included.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.3.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Moon-Patrol-HD-1.3.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

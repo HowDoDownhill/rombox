@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ewing002/walker-amiga",
+  "name": "walker-amiga",
+  "game": "Walker",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of Walker (Amiga, 1993): static 68k-to-C recompilation, SDL2 output",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Walker-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

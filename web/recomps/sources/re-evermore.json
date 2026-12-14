@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "maluramichael/re-evermore",
+  "name": "re-evermore",
+  "game": "Secret of Evermore",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "A new C++ engine for Secret of Evermore (SNES) that converts your own ROM once and then runs on its own data.",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "release": "v0.7.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "re-evermore-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

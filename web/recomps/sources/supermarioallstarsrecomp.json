@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TanookiStudios/SuperMarioAllStarsRecomp",
+  "name": "SuperMarioAllStarsRecomp",
+  "game": "Super Mario All-Stars",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Super Mario All-Stars (SNES), native for Mac, Windows and Linux. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 74,
+    "release": "v0.2.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "SuperMarioAllStars-Windows.zip",
+      "linux": "SuperMarioAllStars-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

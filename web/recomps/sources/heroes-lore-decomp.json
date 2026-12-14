@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Dima353/heroes_lore_decomp",
+  "name": "heroes_lore_decomp",
+  "game": "Heroes Lore: Wind of Soltia",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A decompilation-based native port of the J2ME action RPG Heroes Lore: Wind of Soltia",
+    "license": null,
+    "stars": 11,
+    "release": "v0.9.3",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "HeroesLore-0.9.3-Windows-x64.zip",
+      "linux": "HeroesLore-0.9.3-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

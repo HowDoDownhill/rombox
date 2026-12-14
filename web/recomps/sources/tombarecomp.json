@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mstan/TombaRecomp",
+  "name": "TombaRecomp",
+  "game": "Tomba!",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Tomba! (USA) recompiled for the Sony PlayStation using psxrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 88,
+    "release": "v1.0.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "TombaRecomp-USA-v1.0.1-windows-x64.zip",
+      "linux": "TombaRecomp-USA-v1.0.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ElvieBlooms/recomp_achievements",
+  "name": "recomp_achievements",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A local achievement framework for Gen1Recomp",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v2.9.1",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "recomp_achievements-2.9.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

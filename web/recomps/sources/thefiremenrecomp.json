@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Zaxaerith/TheFiremenRecomp",
+  "name": "TheFiremenRecomp",
+  "game": "The Firemen",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0-alpha",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "thefiremen-0.1.0-alpha-windows-x64.zip",
+      "linux": "thefiremen-0.1.0-alpha-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

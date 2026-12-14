@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "danfreitas97/turok-evolution-recomp",
   "name": "turok-evolution-recomp",
-  "game": null,
+  "game": "Turok: Evolution",
   "origin": "xbox",
   "igdb": null,
   "found": {

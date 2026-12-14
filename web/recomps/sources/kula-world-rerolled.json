@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "zap0xfce2/Kula-World-Rerolled",
+  "name": "Kula World Rerolled",
+  "game": "Kula World",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Kula World (PAL, SCES-01000) to native Linux, Windows and macOS using psxrecomp. No game data included – please bring your own disc image.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "Kula_World_Rerolled-1.0.0-Windows-x64.zip",
+      "linux": "Kula_World_Rerolled-1.0.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

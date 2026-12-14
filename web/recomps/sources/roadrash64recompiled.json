@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "linkssy2/RoadRash64Recompiled",
+  "name": "RoadRash64Recompiled",
+  "game": "Road Rash 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Road Rash 64 PC recompilation with 60 FPS presentation, MAX LOD, widescreen, custom music and experimental multiplayer. Requires your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 113,
+    "release": "v1.5.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "RoadRash64Recompiled-v1.5.1-Win64.zip",
+      "linux": "RoadRash64Recompiled-v1.5.1-Linux-Experimental.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

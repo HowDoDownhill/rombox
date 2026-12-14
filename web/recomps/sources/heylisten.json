@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Sacrappy/HeyListen",
+  "name": "HeyListen",
+  "game": "The Legend of Zelda: Ocarina of Time",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "A Native Recompilation for The Legend of Zelda Ocarina of Time Remake on Switch 2 based on Hookshot.",
+    "license": "GPL-3.0",
+    "stars": 347,
+    "release": "v0.4.4",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "HeyListen-v0.4.4-Windows-x64.zip",
+      "linux": "HeyListen-v0.4.4-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

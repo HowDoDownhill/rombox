@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/mhp3rd-xbox",
+  "name": "mhp3rd-xbox",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Run the Yakumo static recompilation of Monster Hunter Portable 3rd HD on an Xbox Series in Developer Mode: the UWP port, as a recipe. An Xbox has no Vulkan, so this goes through Mesa Dozen. With music and movies, via an FFmpeg built for UWP. No ISO, no game data, no binaries.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.3",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "mhp3rd-xbox-1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

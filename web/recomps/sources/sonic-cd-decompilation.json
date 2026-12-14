@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Clownacy/Sonic-CD-Decompilation",
+  "name": "Sonic-CD-Decompilation",
+  "game": "Sonic Gems Collection's Sonic CD",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "Decompilation of Sonic Gems Collection's Sonic CD port, and a custom executable to run it with.",
+    "license": "CC0-1.0",
+    "stars": 5,
+    "release": "v0.1",
+    "released": "2025-12-06",
+    "files": {
+      "windows": "sonic-cd-decompilation-port-v0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

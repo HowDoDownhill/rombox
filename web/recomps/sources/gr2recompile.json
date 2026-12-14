@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Deman139/Gr2Recompile",
+  "name": "Gr2Recompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v4.72e",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "GravityRush2-v4.72e-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

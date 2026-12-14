@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Marvel-Super-Heroes-Recomp",
+  "name": "Marvel Super Heroes Recomp",
+  "game": "Marvel Super Heroes",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Native PC recomp of Marvel Super Heroes (Capcom, 1995, CPS-2), built with cps2recomp: Windows, Linux and Steam Deck builds from your own msh ROM set.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0-beta.1",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "Marvel-Super-Heroes-windows-x64.zip",
+      "linux": "Marvel-Super-Heroes-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

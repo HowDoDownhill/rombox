@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dxx-redux/dxx-redux",
+  "name": "dxx-redux",
+  "game": "Descent 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Descent 1&2 source port based on DXX-Retro",
+    "license": "NOASSERTION",
+    "stars": 82,
+    "release": "v1.1",
+    "released": "2025-01-25",
+    "files": {
+      "windows": "d1x-redux-1.1-win-32bit.zip",
+      "linux": "d1x-redux-1.1-linux-sdl12compat.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

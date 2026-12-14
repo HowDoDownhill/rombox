@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "deivid22srk/pinyon-shift-android",
+  "name": "pinyon-shift-android",
+  "game": "Pinyon Shift",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Forza Horizon (Xbox 360) recompiled to run natively on Android - Android port of the Pinyon Shift recomp",
+    "license": "BSD-3-Clause",
+    "stars": 36,
+    "release": "Log",
+    "released": "2026-10-03",
+    "files": {
+      "windows": "build33.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

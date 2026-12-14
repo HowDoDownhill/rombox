@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "andrewnakas/openhalo2",
+  "name": "openhalo2",
+  "game": "Halo 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Open Halo 2: tools, runtime patches and web port scripts for a static recompilation of Halo 2 (original Xbox). No game files.",
+    "license": "CC0-1.0",
+    "stars": 3,
+    "release": "v0.2.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "OpenHalo2-0.2.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

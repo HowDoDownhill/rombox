@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Ajustor/dq9Recomp-releases",
+  "name": "dq9Recomp-releases",
+  "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 12,
+    "release": "v2.0.557",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "dq9recomp-windows-x64.zip",
+      "linux": "dq9recomp-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

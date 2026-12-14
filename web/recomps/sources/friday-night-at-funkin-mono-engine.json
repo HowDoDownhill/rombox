@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "dgamermohammad09/friday-night-at-funkin-mono-engine",
+  "name": "friday-night-at-funkin-mono-engine",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "friday night at funkin base in engine called monoengine the project sill in devolopmnet and its ",
+    "license": null,
+    "stars": 4,
+    "release": "alpha-2.3",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "FNF_MonoEngine-Alpha2.3-windows-x64.zip",
+      "linux": "FNF_MonoEngine-Alpha2.3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

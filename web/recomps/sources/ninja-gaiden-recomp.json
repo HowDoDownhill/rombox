@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Ninja-Gaiden-Recomp",
+  "name": "Ninja-Gaiden-Recomp",
+  "game": "ninja gaiden",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "This is a recomp of the nes game ninja gaiden using mstan's nesrecomp tool and no rom comes with the game please provide your own.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "ninja.gaiden.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

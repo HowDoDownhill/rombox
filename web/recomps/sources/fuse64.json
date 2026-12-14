@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Doridian/Fuse64",
+  "name": "Fuse64",
+  "game": "Bomberman 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": " A Bomberman64 decompilation/port ",
+    "license": "AGPL-3.0",
+    "stars": 4,
+    "release": "v0.2.1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "fuse64-windows-x86_64.exe",
+      "linux": "fuse64-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

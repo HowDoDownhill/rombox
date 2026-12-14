@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "jake-r-r-w/crash_bash_decomp",
+  "name": "crash_bash_decomp",
+  "game": "Crash Bash",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A vibe decomp of crash bash, disk 2 disk. also Windows, Linux and Android port",
+    "license": "NOASSERTION",
+    "stars": 46,
+    "release": "v1.7.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "crash-bash-port-1.7.1-windows-x64.zip",
+      "linux": "crash-bash-port-1.7.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

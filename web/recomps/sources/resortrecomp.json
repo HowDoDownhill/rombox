@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Hottuck71/ResortRecomp",
+  "name": "ResortRecomp",
+  "game": "Wii Sports Resort",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Builds your own copy of Wii Sports Resort into a native Windows program. Contains no game code or assets.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v1.2.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "ResortRecomp-1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

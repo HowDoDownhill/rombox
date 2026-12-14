@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "arcadematicas/traduccion-gen1recomp-pokemon-espa-ol",
+  "name": "traduccion-gen1recomp-pokemon-espa-ol",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.4.1",
+    "released": "2026-09-07",
+    "files": {
+      "windows": "translation-es-goldilvercrystal-0.4.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "obaidr1/hercules-recompiled",
+  "name": "hercules-recompiled",
+  "game": "Disney's Hercules",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of the 1997 PlayStation game Disney's Hercules (SCES-00893) plus its decompilation. No game data included.",
+    "license": null,
+    "stars": 136,
+    "release": "v0.5.9",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "hercules-recompiled-windows-x64.zip",
+      "linux": "hercules-recompiled-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

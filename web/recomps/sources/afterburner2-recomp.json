@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "duduke/AfterBurner2-Recomp",
+  "name": "AfterBurner2-Recomp",
+  "game": "After Burner II",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Work-in-progress native reimplementation of SEGA After Burner II arcade, inspired by Cannonball.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.0-preview.11",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "AfterBurner2-v0.1.0-preview.11-Windows-x64-20261212-base-experimental-UNSIGNED.zip",
+      "linux": "AfterBurner2-v0.1.0-preview.11-Linux-x86_64-SteamDeck-preview.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

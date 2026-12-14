@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "afrowebster/1nsane-Android-port",
+  "name": "1nsane-Android-port",
+  "game": "1nsane",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of 1nsane (2000) for Android and Linux: bring your own GOG copy, the APK builder does the rest",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.5.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "insane-apk-builder-1.5.0-windows-x64-full.zip",
+      "linux": "insane-apk-builder-1.5.0-linux-x64-full.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

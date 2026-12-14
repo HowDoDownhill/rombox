@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "edremix/Frogger-Hyper-Arcade-HD-PC-Port-by-edremix",
+  "name": "Frogger-Hyper-Arcade-HD-PC-Port-by-edremix",
+  "game": "Frogger: Hyper Arcade Edition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Frogger Hyper Arcade HD Edition XBOX 360 PC-Port by edremix. Windows x64, HD graphics and ultrawide support. Without-ROM installer; requires your own matching XBLA game data.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.7",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Frogger-Hyper-Arcade-HD-Edition-1.0.7-Windows-x64-Without-ROM.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

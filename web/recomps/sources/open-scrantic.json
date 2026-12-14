@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "glauberlima/open-scrantic",
+  "name": "Open Scrantic",
+  "game": "Screen Antics: Johnny Castaway",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Reverse-engineered Rust reimplementation of the Johnny Castaway screensaver (Screen Antics, Sierra/Dynamix, 1992) for Windows, macOS and Linux",
+    "license": "MIT",
+    "stars": 77,
+    "release": "v0.6.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "open-scrantic-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

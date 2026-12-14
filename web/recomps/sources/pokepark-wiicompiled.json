@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "MildRain479/PokePark-Wiicompiled",
+  "name": "PokePark-Wiicompiled",
+  "game": "PokéPark Wii: Pikachu's Adventure",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of PokePark Wii: Pikachu's Adventure by static recompilation (open beta). No game data included.",
+    "license": "CC0-1.0",
+    "stars": 31,
+    "release": "v0.2.0-beta",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "PokePark-Wiicompiled-v0.2.0-beta-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "kirby-letsgo/nightmare-creatures-decomp",
+  "name": "nightmare-creatures-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "latest",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "NightmareCreatures-windows-x64.exe",
+      "linux": "NightmareCreatures-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

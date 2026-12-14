@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "LuisDevGaming/EchoesRecomp",
+  "name": "EchoesRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "AGPL-3.0",
+    "stars": 1,
+    "release": "Archivos-Necesarios",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "ZeldaEoW_PC_Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

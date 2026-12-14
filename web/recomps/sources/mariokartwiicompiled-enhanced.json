@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "nvd123-YT/MarioKartWiiCompiled-Enhanced",
+  "name": "MarioKartWiiCompiled-Enhanced",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "mario kart wiicompiled fork but better... or worse... who knows at this point haha?",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v1.0.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "WiiCompiled-Setup.exe",
+      "linux": "WiiCompiled-Setup-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of patchzyy/Wiicompiled",
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

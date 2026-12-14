@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "JNechaevsky/international-doom",
+  "name": "international-doom",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Small, functional and simple source ports, created with help, efforts and bits of code from people around the world.",
+    "license": "GPL-2.0",
+    "stars": 54,
+    "release": "9.1",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "inter-doom-9.1-win64.zip",
+      "linux": "inter-doom-9.1-linux64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

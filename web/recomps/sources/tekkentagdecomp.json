@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "adanft/TekkenTagDecomp",
+  "name": "TekkenTagDecomp",
+  "game": "Tekken Tag Tournament",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Matching decompilation and native PC port of Tekken Tag Tournament (PS2). Contains no game data.",
+    "license": "AGPL-3.0",
+    "stars": 18,
+    "release": "v0.2.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ttt-v0.2.1-windows-x86_64.zip",
+      "linux": "ttt-v0.2.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

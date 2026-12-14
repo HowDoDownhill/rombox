@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Mabec-games/Stunt-Race-FX-DECOMP",
+  "name": "Stunt-Race-FX-DECOMP",
+  "game": "Stunt Race FX",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Stunt Race FX (SNES) native PC port, work in progress: smooth 60 fps, low input lag, high-resolution 3D, experimental widescreen/no-bezel view, SDL3 launcher. Fork of jeff-strutb/stuntracefx. Beta 0.2 released.",
+    "license": "CC0-1.0",
+    "stars": 38,
+    "release": "v1.0-rebooted",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "StuntRaceFX-DECOMP-1.0-Rebooted-windows-x86_64.zip",
+      "linux": "StuntRaceFX-DECOMP-1.0-Rebooted-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of jeff-strutb/stuntracefx"
+    ]
+  }
+}

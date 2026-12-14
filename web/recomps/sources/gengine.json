@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "kromenak/gengine",
+  "name": "gengine",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A 3D game engine capable of parsing and running data files from the classic Sierra Studio's adventure game Gabriel Knight 3",
+    "license": "GPL-3.0",
+    "stars": 130,
+    "release": "v0.5.1",
+    "released": "2025-10-17",
+    "files": {
+      "windows": "GK3-Win-0.5.1.zip",
+      "linux": "GK3-Linux-0.5.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

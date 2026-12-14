@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "goliathret/PKZLib",
+  "name": "PKZLib",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules"
+    ],
+    "description": "C++ Library for reading Beenox's proprietary PKZ/PAK file format, used exclusively in the Goliath Engine.",
+    "license": null,
+    "stars": 4,
+    "release": "v1.1",
+    "released": "2026-10-08",
+    "files": {
+      "windows": "pkztool-Windows.zip",
+      "linux": "pkztool-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

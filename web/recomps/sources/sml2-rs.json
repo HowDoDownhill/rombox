@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "patricksmill/sml2-rs",
+  "name": "sml2-rs",
+  "game": "Super Mario Land 2: 6 Golden Coins",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Super Mario Land 2: 6 Golden Coins rebuilt as a native Rust desktop game: widescreen, DX colors, bring your own ROM",
+    "license": "MIT",
+    "stars": 29,
+    "release": "v0.4.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "SixGoldenCoins-v0.4.1-windows-x64.zip",
+      "linux": "SixGoldenCoins-v0.4.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

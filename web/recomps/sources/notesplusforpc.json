@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "nct32/NotesPlusForPC",
+  "name": "NotesPlusForPC",
+  "game": "Notes+",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Notes+ PC port",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "alpha-0.0.2",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "npinstall-alpha-0.0.2-win-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

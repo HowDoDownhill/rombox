@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Nezara/NineBreaker-PC",
+  "name": "NineBreaker-PC",
+  "game": "Armored Core: Nine Breaker",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Armored Core: Nine Breaker rebuilt as a native PC game (Vulkan + SDL3): MODERN / ORIGINAL looks, 16-AC Versus, LAN / online play. Bring your own disc.",
+    "license": null,
+    "stars": 21,
+    "release": "v0.1.5.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "NineBreaker-PC-v0.1.5.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

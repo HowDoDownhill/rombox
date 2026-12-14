@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Erick194/WolfensteinRPG-RE",
+  "name": "WolfensteinRPG-RE",
+  "game": "Wolfenstein RPG",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Wolfenstein RPG Reverse Engineering By [GEC]",
+    "license": "GPL-3.0",
+    "stars": 60,
+    "release": "WolfensteinRPG-v.0.1",
+    "released": "2025-02-23",
+    "files": {
+      "windows": "WolfensteinRPG.v0.1.zip",
+      "linux": "WolfensteinRPG-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

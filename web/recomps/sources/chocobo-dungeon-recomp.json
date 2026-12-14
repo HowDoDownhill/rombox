@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "darkuni/chocobo-dungeon-recomp",
+  "name": "chocobo-dungeon-recomp",
+  "game": "Final Fantasy Fables: Chocobo's Dungeon",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of the Wii game.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v1.1",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "ChocoboDungeon-v1.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

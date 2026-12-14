@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "hitagila/EternalSonataReprise-PS5",
+  "name": "EternalSonataReprise-PS5",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PS5 port of Eternal Sonata Reprise (static recompilation). Bring your own game.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.4.0-ps5",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "EternalSonataReprise-PS5-PPSA99979.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

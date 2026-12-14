@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "rzrbld/The-ReThing",
+  "name": "The-ReThing",
+  "game": "Thing",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "The ReThing — ARM64 Linux port of The Thing (2002), using static recompilation, SDL2 and OpenGL ES. Users supply their own game files.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "portmaster-v20261107-portmaster-fit-alpha",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "the_rething.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

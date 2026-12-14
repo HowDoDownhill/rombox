@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dalves408/nbaunrivaledrc",
+  "name": "nbaunrivaledrc",
+  "game": "NBA Unrivaled",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows recompilation of NBA Unrivaled",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "NBAUnrivaled-Recompiled-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "UC-Resurrected/UCMR",
+  "name": "UCMR",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "UCMR - Multiplayer restoration for the Uncharted Collection",
+    "license": "GPL-2.0",
+    "stars": 31,
+    "release": "v0.86.036",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "UCMR_windows_x64.zip",
+      "linux": "UCMR_linux_x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

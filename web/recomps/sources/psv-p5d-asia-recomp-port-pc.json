@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kaimeng114514/PSV-P5D-Asia-Recomp-port-PC",
+  "name": "PSV-P5D-Asia-Recomp-port-PC",
+  "game": "Persona 5: Dancing in Starlight",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "pc-port in:name",
+      "recomplauncher list"
+    ],
+    "description": "这是一个实验性的仓库，本人计划把PSV版P5D重编译移植到PC，一有相关成果就会发到这个仓库",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.2.5",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "P5D.Windows.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

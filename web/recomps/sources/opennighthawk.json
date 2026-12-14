@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "TideGear/OpenNighthawk",
+  "name": "OpenNighthawk",
+  "game": "F-117A Nighthawk Stealth Fighter 2.0",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "F-117A Nighthawk Stealth Fighter 2.0 (PC DOS, 1991) statically recompiled to native Windows code, verified 1:1 against the original. Code only: bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v2026.12.09-2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "OpenNighthawk-setup-20261209-2.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

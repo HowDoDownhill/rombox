@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lcsmcm/re-adventures-billy-mandy",
+  "name": "re-adventures-billy-mandy",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Port nativo para PC de The Grim Adventures of Billy & Mandy (PS2), a 60 fps. O launcher prepara o jogo a partir da sua própria ISO. Projeto de fã: não contém o jogo.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "ReAdventures-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

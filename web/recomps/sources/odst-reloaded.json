@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "madebyjordan/odst-reloaded",
+  "name": "odst-reloaded",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ODST Reloaded: the original Halo 3: ODST (2009), rebuilt for PC",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.3.2-beta.3",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Halo3ODST-Windows-Portable.zip",
+      "linux": "Halo3ODST-v0.3.2-beta.3-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

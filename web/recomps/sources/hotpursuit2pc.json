@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "awtomi/HotPursuit2PC",
+  "name": "HotPursuit2PC",
+  "game": "Need for Speed: Hot Pursuit 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "The PS2 version of Need for Speed: Hot Pursuit 2, statically recompiled to run natively on Windows x64, built from your own disc. An AI-assisted project (Claude Code).",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.5.10",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "HotPursuit2PC-v0.5.10-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

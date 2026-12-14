@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Debiprasad2002/Compressor_Decompressor",
+  "name": "Compressor_Decompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 5,
+    "release": "1.0",
+    "released": "2023-06-27",
+    "files": {
+      "windows": "mysetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

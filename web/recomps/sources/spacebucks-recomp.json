@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/spacebucks-recomp",
+  "name": "spacebucks-recomp",
+  "game": "Space Bucks",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Space Bucks (Impressions/Sierra, 1996), a Win16 game, to native C on pcrecomp's Win16 host. Bring your own copy.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "SpaceBucks-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

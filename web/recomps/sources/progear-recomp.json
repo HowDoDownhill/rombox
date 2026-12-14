@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Progear-Recomp",
+  "name": "Progear-Recomp",
+  "game": "Progear",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native PC port of Progear (Capcom/Cave, 2001, CPS-2), statically recompiled with cps2recomp. No game data: bring your own ROM set.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "Progear-windows-x64.zip",
+      "linux": "Progear-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

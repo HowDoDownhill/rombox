@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "comtel2000/mokka7",
+  "name": "mokka7",
+  "game": "Snap7 core in pure Java",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Mokka7 is native port of Snap7 core in pure Java (fork of moka7 http://snap7.sourceforge.net) and parts of Sharp7.",
+    "license": "EPL-1.0",
+    "stars": 71,
+    "release": "0.1.1",
+    "released": "2017-05-21",
+    "files": {
+      "windows": "mokka7-setup_win_x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

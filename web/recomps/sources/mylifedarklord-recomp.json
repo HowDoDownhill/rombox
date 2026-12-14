@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "darkuni/mylifedarklord-recomp",
+  "name": "mylifedarklord-recomp",
+  "game": "Final Fantasy: Crystal Chronicles - My Life as a Darklord",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of a WiiWare game.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.2",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "MyLifeAsADarklord-v0.2-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

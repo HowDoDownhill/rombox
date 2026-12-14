@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Bentley734/Mario-All-Stars-World-Recomp",
+  "name": "Mario-All-Stars-World-Recomp",
+  "game": "Super Mario All-Stars + Super Mario World",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Desktop recomp of the USA Super Mario All-Stars + Super Mario World SNES combination cartridge.",
+    "license": null,
+    "stars": 3,
+    "release": "v0.1.4",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "MarioAllStarsWorldRecomp-v0.1.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

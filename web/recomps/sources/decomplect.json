@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "hotlinehq/decomplect",
+  "name": "decomplect",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Untangle before you build. A language-agnostic architect for Claude Code that reviews designs, PRs and APIs for complected concerns, hidden state and breaking changes.",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "release": "v0.2.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "decomplect-skill-v0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

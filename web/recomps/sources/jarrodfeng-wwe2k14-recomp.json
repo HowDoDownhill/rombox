@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Jarrodfeng/wwe2k14-recomp",
+  "name": "wwe2k14-recomp",
+  "game": "WWE 2K14",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A native PC recompilation of WWE 2K14 focused not just on improving performance, but adding features to improve the original game.",
+    "license": "BSD-3-Clause",
+    "stars": 72,
+    "release": "v0.5.4.3",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "wwe2k14-recomp-v0.5.4.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

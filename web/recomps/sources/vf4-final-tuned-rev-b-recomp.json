@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "djanice1980/VF4-Final-Tuned-Rev-B-Recomp",
+  "name": "VF4-Final-Tuned-Rev-B-Recomp",
+  "game": "Virtua Fighter 4 Final Tuned (Ver. B)",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 66,
+    "release": "v0.5.50",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "vf4ft-0.5.50-windows.zip",
+      "linux": "vf4ft-0.5.50-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

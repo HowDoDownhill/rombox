@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "birabittoh/NocturneRecomp-Mods",
+  "name": "NocturneRecomp-Mods",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "My own mods for NocturneRecomp",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.1.0",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "blackboard-v1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

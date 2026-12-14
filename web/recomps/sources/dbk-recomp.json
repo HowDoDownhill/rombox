@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "teasergames/dbk-recomp",
+  "name": "dbk-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:recomplauncher.json",
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 169,
+    "release": "v0.4.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "DKB-Setup-0.4.1+39037e9-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

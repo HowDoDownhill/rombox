@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "boomhower34/NascarThunder2004Recomp",
+  "name": "NascarThunder2004Recomp",
+  "game": "NASCAR Thunder 2004",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recomp of Nascar Thunder 2004 with many different settings for improvements",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "1.1.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "NT04-Recomp-2026.12.03-win-x64.zip",
+      "linux": "NT04-Recomp-2026.12.03-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

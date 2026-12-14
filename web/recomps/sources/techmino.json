@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "26F-Studio/Techmino",
+  "name": "Techmino",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Techmino:方块研究所唯一官方仓库(Github)",
+    "license": "LGPL-3.0",
+    "stars": 942,
+    "release": "v0.17.21",
+    "released": "2024-08-08",
+    "files": {
+      "windows": "Techmino_Windows_x64.zip",
+      "linux": "techmino_Linux.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

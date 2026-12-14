@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "LuizmarCardozo/Guitar-Flash-PORT-PC",
+  "name": "Guitar-Flash-PORT-PC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "Port de GuitarFlash para PC",
+    "license": null,
+    "stars": 1,
+    "release": "PortPC",
+    "released": "2025-05-30",
+    "files": {
+      "windows": "GuitarFlashSETUP.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

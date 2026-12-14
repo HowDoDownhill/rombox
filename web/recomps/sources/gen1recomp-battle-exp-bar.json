@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "madramdesign/gen1recomp-battle-exp-bar",
+  "name": "gen1recomp-battle-exp-bar",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gen1Recomp mod: Gen 3+ style battle EXP bar",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.1",
+    "released": "2026-08-10",
+    "files": {
+      "windows": "battle_exp_bar-1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

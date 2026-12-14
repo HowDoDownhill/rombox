@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "dos-ise/power-moon-recomp-k10",
+  "name": "power-moon-recomp-k10",
+  "game": "Super Mario Odyssey",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Power Moon Recomp (Super Mario Odyssey static recompilation) Fork of gitlab.com/zzzarathustra-dev/power-moon-recomp. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 58,
+    "release": "v0.2.30",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "Power.Moon.Recomp-0.2.30-windows.zip",
+      "linux": "Power.Moon.Recomp-0.2.30-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of rarcos/power-moon-recomp-k10"
+    ]
+  }
+}

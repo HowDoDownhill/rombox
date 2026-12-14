@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "moechofe/AmigaRecomp",
+  "name": "AmigaRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name"
+    ],
+    "description": "A collection of Amiga games that runs on desktop with some quality-of-life improvements.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v9.1-slamtilt",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "deuteros-windows-x86_64.exe",
+      "linux": "deuteros-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

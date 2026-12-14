@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/jackie-chan-stuntmaster-recomp",
+  "name": "jackie-chan-stuntmaster-recomp",
+  "game": "Jackie Chan Stuntmaster",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Jackie Chan Stuntmaster static recompilation setup project",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "jackie-chan-stuntmaster-recomp-0.1.4-windows-x64.zip",
+      "linux": "jackie-chan-stuntmaster-recomp-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

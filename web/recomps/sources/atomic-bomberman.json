@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "elraro/atomic-bomberman",
+  "name": "atomic-bomberman",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 31,
+    "release": "v1.0",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "atomic-bomberman-modern-windows-x64.zip",
+      "linux": "atomic-bomberman-modern-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

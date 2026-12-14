@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "dazacode/keystone",
+  "name": "keystone",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "The open mod loader for GTA VI PC ports: one mods folder for every build, a simple mod.json format, ScriptHook VI support and a crash guard that names the broken mod.",
+    "license": "Apache-2.0",
+    "stars": 3,
+    "release": "v0.2.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "keystone-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a mod tool, not a recomp of a game."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Zexyen/Witch-Time",
+  "name": "Witch-Time",
+  "game": "Bayonetta 3",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial static recompilation of Bayonetta 3. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "license": "GPL-3.0",
+    "stars": 531,
+    "release": "v0.25.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "WitchTime-v0.25.0-windows-x86_64.zip",
+      "linux": "WitchTime-v0.25.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "KOXAIN48/KOXAIN48-PES2018-Recomp-KOX",
+  "name": "KOXAIN48-PES2018-Recomp-KOX",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "vm-fps-reference",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "VM_GAMEDROID_FPS_REFERENCE.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

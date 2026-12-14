@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dj3400/islands-of-nyne-decompile",
+  "name": "islands-of-nyne-decompile",
+  "game": "Islands of Nyne Battle Royale",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Full static decompilation of Islands of Nyne Battle Royale (UE4.20): 13,046 package dumps, pak catalogues, Ghidra ION native decompile",
+    "license": null,
+    "stars": 0,
+    "release": "v1.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "IslandsOfNyne-Decompile-v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

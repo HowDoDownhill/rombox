@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mattkuhnQAAI/sfiii-native",
   "name": "sfiii-native",
-  "game": null,
+  "game": "Shining Force III",
   "origin": "saturn",
   "igdb": null,
   "found": {

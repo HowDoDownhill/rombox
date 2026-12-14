@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "SonyEntertainmentNetwork/BBPSX-Decompilation",
+  "name": "BBPSX-Decompilation",
+  "game": "modder and developer Lilith",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "Decompilation of modder and developer Lilith (Steven) Walther's remake of Bloodborne - styled for the PlayStation classic.",
+    "license": null,
+    "stars": 11,
+    "release": "1.05v",
+    "released": "2022-04-25",
+    "files": {
+      "windows": "BBPSX_1.05.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

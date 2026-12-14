@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "madebyjordan/halo-3-reloaded",
+  "name": "halo-3-reloaded",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Halo 3 Reloaded also referred to as OpenH3 is the original Halo 3 (2007), rebuilt for PC",
+    "license": "NOASSERTION",
+    "stars": 45,
+    "release": "v0.21.0-beta.30",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Halo3-Windows-Portable.zip",
+      "linux": "Halo3-v0.21.0-beta.30-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

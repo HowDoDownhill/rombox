@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "kroplabeskidu/flipendo",
+  "name": "flipendo",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source engine for Harry Potter and the Philosopher's Stone / Sorcerer's Stone (2001 PC): widescreen, any resolution, no SafeDisc. Built on SurrealEngine. Requires your own game files.",
+    "license": "GPL-3.0",
+    "stars": 68,
+    "release": "v1.11",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "flipendo-v1.11-windows.zip",
+      "linux": "flipendo-v1.11-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

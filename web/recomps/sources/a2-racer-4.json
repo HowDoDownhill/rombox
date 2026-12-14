@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Nostalgia_Realm/A2-Racer-4",
+  "host": "gitlab.com",
+  "name": "A2-Racer-4",
+  "game": "A2 Racer 4 - De politie slaat terug!",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab search:recompiled"
+    ],
+    "description": "Browser and desktop port of A2 Racer 4 - De politie slaat terug! (Davilex, 2000) in WebGL and Three.js: spel.dat recompiled from x86 to WebAssembly, the menu rewritten by hand, original assets, Dutch. Includes the full decompile. Developed through AI-assisted reverse engineering with Claude.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.2.2",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "A2-Racer-4-1.2.2-win-x64.exe",
+      "linux": "A2-Racer-4-1.2.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "hydhyro/gen1recomp_portuguese_ui",
+  "name": "gen1recomp_portuguese_ui",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Tradução da interface do Laucher do gen1recomp",
+    "license": null,
+    "stars": 0,
+    "release": "0.1.5",
+    "released": "2026-10-08",
+    "files": {
+      "windows": "gen1recomp_portuguese_ui-0.1.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

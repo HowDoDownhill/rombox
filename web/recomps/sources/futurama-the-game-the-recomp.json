@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "hiburn8/Futurama-The-Game-The-Recomp",
+  "name": "Futurama-The-Game-The-Recomp",
+  "game": "Futurama",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "The 2003 Futurama Xbox game, rebuilt to run natively on Windows. Bring your own disc!",
+    "license": "CC0-1.0",
+    "stars": 75,
+    "release": "v1.8.0",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "FuturamaRecomp-v1.8.0-win64.zip",
+      "linux": "FuturamaRecomp-v1.8.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "octagram-labs-group/Project-Gauntlet",
+  "host": "gitlab.com",
+  "name": "Project-Gauntlet",
+  "game": "Gauntlet Dark Legacy",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list",
+      "gitlab topic:static-recompilation"
+    ],
+    "description": "Gauntlet: Dark Legacy (Xbox) static recompilation for Windows: native x86-64 build, D3D11, HD texture packs, widescreen, launcher. No game data included.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.14",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ProjectGauntlet-0.2.14-Windows-x64.zip",
+      "linux": "ProjectGauntlet-Linux-x64-0.2.14.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "bertibertig/SSX3-Recomp",
+  "name": "SSX3-Recomp",
+  "game": "SSX 3",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of SSX 3 (Xbox) to a native PC port with xboxrecomp",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v0.3.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "SSX3-Recomp-v0.3.0-windows-x86_64.zip",
+      "linux": "SSX3-Recomp-v0.3.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

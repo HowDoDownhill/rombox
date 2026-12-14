@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "DrEvil-TitaniumHelix/MegaTraveller-Remaster",
+  "name": "MegaTraveller-Remaster",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "MegaTraveller 1 Plus: a remaster of MegaTraveller 1: The Zhodani Conspiracy (1990). You need your own copy of the original game.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.9.2-beta",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "MegaTraveller-1-Plus-v0.9.2-beta-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

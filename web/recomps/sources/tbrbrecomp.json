@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElGuslml/TBRBRecomp",
   "name": "TBRBRecomp",
-  "game": null,
+  "game": "The Beatles: Rock Band",
   "origin": "x360",
   "igdb": null,
   "found": {

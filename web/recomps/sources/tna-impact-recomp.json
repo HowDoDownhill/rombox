@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dotGrx/TNA-IMPACT-Recomp",
+  "name": "TNA-IMPACT-Recomp",
+  "game": "TNA iMPACT!",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 12,
+    "release": "recomp",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "TNA-Impact-Recomp-v0.1.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

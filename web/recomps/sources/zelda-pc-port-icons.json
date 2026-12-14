@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "xlGameHeadlx/zelda-pc-port-icons",
+  "name": "zelda-pc-port-icons",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:pc-port",
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Custom-made Windows desktop icons for Zelda PC ports. Six game-inspired designs available in multi-resolution ICO and PNG formats.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "Zelda_PC_Port_Desktop_Icons.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "holdmysocks/mcla-recomp",
+  "name": "mcla-recomp",
+  "game": "Midnight Club: Los Angeles",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Midnight Club: Los Angeles (Xbox 360) for PC and PS5. No game data included.",
+    "license": "GPL-3.0",
+    "stars": 256,
+    "release": "v1.0.14",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "mcla-recomp-v1.0.14.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

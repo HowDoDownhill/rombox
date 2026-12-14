@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BirdSentinel/TurismoPC",
+  "name": "TurismoPC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port from the decompilation.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "2026-12-10",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "turismo-windows-x86-2026-12-10.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

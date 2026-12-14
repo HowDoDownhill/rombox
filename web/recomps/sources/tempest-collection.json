@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "jedeyesniv-art/Tempest-Collection",
+  "name": "Tempest-Collection",
+  "game": null,
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Jeff Minter's Tempest games on PC and Steam Deck: arcade Tempest, Tempest 2000, Tempest 3000 and TxK with remastered renderers and stick controls, plus Space Giraffe and Tempest 4000 via Steam - one launcher",
+    "license": null,
+    "stars": 33,
+    "release": "v2.0.6",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "TempestCollection-v2.0.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Foxvic/ACZeroPCremap",
+  "name": "ACZeroPCremap",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Portable keyboard and mouse control remapper for the Ace Combat Zero PC port. No installation required. Includes mouse movement capture, automatic backups and six languages.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.8.1",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "ACZeroPCremap-0.8.1-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

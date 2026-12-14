@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Eukaryot/sonic3air",
+  "name": "sonic3air",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Source and data to build Sonic 3 A.I.R. (Angel Island Revisited) and the Oxygen Engine",
+    "license": "GPL-3.0",
+    "stars": 705,
+    "release": "v26.08.15.0-test",
+    "released": "2026-08-15",
+    "files": {
+      "windows": "artifacts.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

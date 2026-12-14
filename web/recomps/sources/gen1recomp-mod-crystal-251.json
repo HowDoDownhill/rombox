@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Deftones565/gen1recomp-mod-crystal-251",
+  "name": "gen1recomp-mod-crystal-251",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 37,
+    "release": "v0.12.0",
+    "released": "2026-09-15",
+    "files": {
+      "windows": "CRYSTAL_251-0.12.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

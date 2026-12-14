@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Dix01/gen1recomp-FireRed-FX",
+  "name": "gen1recomp-FireRed-FX",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "FireRed battle & item FX for Gen1Recomp.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.3.3",
+    "released": "2026-08-14",
+    "files": {
+      "windows": "firered_move_fx-0.3.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Rainchus/ChameleonTwist1-JP-Recomp",
+  "name": "ChameleonTwist1-JP-Recomp",
+  "game": "Chameleon Twist",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 65,
+    "release": "v0.1",
+    "released": "2024-12-14",
+    "files": {
+      "windows": "ChameleonTwistJPRecompiled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

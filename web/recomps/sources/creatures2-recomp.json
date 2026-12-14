@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "andusro5-sketch/creatures2-recomp",
+  "name": "creatures2-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Creatures2-v0.1.0-Windows-x64.zip",
+      "linux": "Creatures2-v0.1.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

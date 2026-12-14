@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kelvin-quida/rock-band-recomp",
+  "name": "rock-band-recomp",
+  "game": "Rock Band",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 static recompilation of Rock Band (Xbox 360) using ReXGlue, with Vulkan and Direct3D 12 rendering.",
+    "license": "BSD-3-Clause",
+    "stars": 2,
+    "release": "v0.7.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "RockBandRecomp-0.7.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

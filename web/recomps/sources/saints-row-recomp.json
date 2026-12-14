@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Lewis-Allen-2001/Saints-Row-Recomp",
+  "name": "Saints-Row-Recomp",
+  "game": "Saints Row",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native Windows version of Saints Row (Xbox 360), statically recompiled with the ReXGlue SDK (v0.10.0) plus our own game fixes, keyboard / mouse layer and SDK patches.",
+    "license": null,
+    "stars": 1,
+    "release": "Test2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SaintsRowPC-test-20261211-c5c5062.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

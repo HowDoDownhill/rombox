@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LucianoCirino/SoH_PauseBuffer",
+  "name": "SoH_PauseBuffer",
+  "game": "Ship of Harkinian Ocarina of Time",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Ship of Harkinian Ocarina of Time PC Port - Pause Buffering AHK Script",
+    "license": null,
+    "stars": 3,
+    "release": "SoH",
+    "released": "2022-09-06",
+    "files": {
+      "windows": "SoHv3.0.1_PauseBuffer.x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

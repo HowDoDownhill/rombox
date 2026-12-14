@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "d4rksp4rt4n/HMBTN-ReFarmed",
+  "name": "HMBTN-ReFarmed",
+  "game": "Harvest Moon: Back to Nature",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Harvest Moon: Back to Nature as a native PC game. 2-8x resolution, PGXP, widescreen, 60 fps camera, texture packs, mods, online co-op and QOL options. The launcher builds the game from your own disc and updates itself.",
+    "license": "MIT",
+    "stars": 35,
+    "release": "v1.20",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "HarvestMoonBTN-v1.20-Windows-x64.zip",
+      "linux": "HarvestMoonBTN-v1.20-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

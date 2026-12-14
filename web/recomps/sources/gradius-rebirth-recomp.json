@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "darkuni/gradius-rebirth-recomp",
+  "name": "gradius-rebirth-recomp",
+  "game": "Gradius ReBirth",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A decompiled and recompiled version of a WiiWare game.",
+    "license": "MIT",
+    "stars": 19,
+    "release": "v0.4",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "GradiusReBirth-v0.4-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

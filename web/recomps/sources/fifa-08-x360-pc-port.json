@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "pr7games/FIFA-08-X360-PC-PORT",
+  "name": "FIFA-08-X360-PC-PORT",
+  "game": "FIFA 08 X360",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "FIFA 08 X360 PC PORT",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "FIFA08-PR7-Setup-1.0.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

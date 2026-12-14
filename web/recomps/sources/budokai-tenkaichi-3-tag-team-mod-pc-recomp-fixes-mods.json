@@ -1,0 +1,31 @@
+{
+  "status": "rejected",
+  "repo": "TheIntruder666/Budokai-Tenkaichi-3-Tag-Team-Mod-PC_Recomp--Fixes-Mods",
+  "name": "Budokai-Tenkaichi-3-Tag-Team-Mod-PC_Recomp--Fixes-Mods",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Community fixes and mods for the Budokai-Tenkaichi-3-Tag-Team-Mod-PC_Recomp ",
+    "license": null,
+    "stars": 2,
+    "release": "Beta6-Performance-fix-v1.0.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "Patch-Beta6-Mods-Performance-Fix-Linux-Windows.zip",
+      "linux": "Patch-Beta6-Mods-Performance-Fix-Linux-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

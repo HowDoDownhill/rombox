@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Ken5998/fh2-recompiled-arm64",
+  "name": "fh2-recompiled-arm64",
+  "game": "Forza Horizon 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-10",
+    "files": {
+      "linux": "FH2Recompiled-Launcher-linux-arm64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

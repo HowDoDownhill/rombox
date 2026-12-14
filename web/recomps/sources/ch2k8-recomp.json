@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "kima1810/CH2K8-recomp",
+  "name": "CH2K8-recomp",
+  "game": "College Hoops 2K8",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of College Hoops 2K8 (Xbox 360)",
+    "license": "Zlib",
+    "stars": 7,
+    "release": "ZMO-beta1-20261106",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "CH2K8-ZMO-beta1-Windows-x64-06ab704.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

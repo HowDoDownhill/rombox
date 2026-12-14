@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BlackHatLab-INC/ByteArrayEx-Decompiler",
+  "name": "ByteArrayEx-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "ByteArrayEx Decompiler is a dnSpyEx extension that renders managed method bodies as annotated hex dumps with RVA and file offsets, one-click Copy-As in seven languages, single and bulk export, hex search, entropy analysis, statistics, forensics verdicts, diff reports plus a fully customizable grouped options page designed for reverse engineers.",
+    "license": null,
+    "stars": 12,
+    "release": "v1.2.0",
+    "released": "2026-10-09",
+    "files": {
+      "windows": "ByteArrayEx.Decompiler-NET.10.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

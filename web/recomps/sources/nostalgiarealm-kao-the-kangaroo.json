@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "NostalgiaRealm/KAO-the-Kangaroo",
+  "name": "KAO-the-Kangaroo",
+  "game": "KAO the Kangaroo",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Browser port of KAO the Kangaroo (Titus/X-Ray Interactive, 2000): since 2.0 the original kao.exe and rdx6f.dll recompiled from x86 to WebAssembly, on a DirectX 6 host with a WebGL2 renderer. The 1.x Three.js port stays at kao/classic/. Includes the decompile and the original game files. Developed through AI-assisted reverse engineering with Claude.",
+    "license": null,
+    "stars": 0,
+    "release": "v2.1.3",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "KAO-the-Kangaroo-2.1.3-web.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

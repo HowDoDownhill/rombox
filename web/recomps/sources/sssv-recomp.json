@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Cellenseres/SSSV_Recomp",
+  "name": "SSSV_Recomp",
+  "game": "Space Station Silicon Valley",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Space Station Silicon Valley Recompilation Project",
+    "license": null,
+    "stars": 110,
+    "release": "v0.2.0",
+    "released": "2026-03-13",
+    "files": {
+      "windows": "SSSVRecompiled_v0.2.0_Windows.zip",
+      "linux": "SSSVRecompiled_v0.2.0_Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

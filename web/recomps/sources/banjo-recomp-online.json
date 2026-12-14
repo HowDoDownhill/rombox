@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "wilrojasdev/Banjo-Recomp-Online",
+  "name": "Banjo-Recomp-Online",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.6.0",
+    "released": "2026-04-28",
+    "files": {
+      "windows": "BK64-Online-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

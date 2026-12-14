@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ProjectHorizons/Horizons",
+  "name": "Horizons",
+  "game": "Animal Crossing: New Horizons",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Project Horizons: a fan-made native port of Animal Crossing: New Horizons for Windows, Linux, macOS and Android, by static recompilation.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ProjectHorizons-1.1.0-windows-x64.zip",
+      "linux": "ProjectHorizons-1.1.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

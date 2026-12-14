@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "0DEStyle/PrimeFactorDecomposition",
+  "name": "PrimeFactorDecomposition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A simple console program to find the prime factor decomposition of a number",
+    "license": null,
+    "stars": 0,
+    "release": "c#",
+    "released": "2022-10-19",
+    "files": {
+      "windows": "PrimeFactorDecomposition.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

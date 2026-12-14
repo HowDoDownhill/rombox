@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "JHDev2006/Super-Mario-World-Remastered-Public",
+  "name": "Super-Mario-World-Remastered-Public",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A Remake / Remaster of the original Super Mario World, in Godot. Adds new features / improvements!",
+    "license": "ISC",
+    "stars": 282,
+    "release": "v1.0.1",
+    "released": "2025-03-07",
+    "files": {
+      "windows": "Windows.zip",
+      "linux": "Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

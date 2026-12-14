@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "konovalov-aleks/reSL",
+  "name": "reSL",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The reversed source code for ShortLine v1.1 game",
+    "license": "GPL-3.0",
+    "stars": 45,
+    "release": "release-1.1.3",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "resl-1.1.3-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

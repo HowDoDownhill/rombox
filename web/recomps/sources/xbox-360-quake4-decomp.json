@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "cyberheater/Xbox-360-Quake4-decomp",
+  "name": "Xbox-360-Quake4-decomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 19,
+    "release": "v0.2.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "Quake4-Setup-0.2.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

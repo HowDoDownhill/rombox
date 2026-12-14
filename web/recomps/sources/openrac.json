@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "OpenRAC/OpenRAC",
+  "name": "OpenRAC",
+  "game": "Ratchet & Clank",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A matching decompilation and PC port for the Ratchet & Clank series",
+    "license": "NOASSERTION",
+    "stars": 296,
+    "release": "launcher-dev-develop",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "OpenRAC.Launcher_1.2.1_x64-setup.exe",
+      "linux": "OpenRAC.Launcher_1.2.1_amd64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

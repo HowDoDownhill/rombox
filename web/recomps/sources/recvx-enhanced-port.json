@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "aikatore/recvx-enhanced-port",
+  "name": "recvx-enhanced-port",
+  "game": "Resident Evil Code: Veronica X",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A enhanced RE CVX port/recompilation including online co-op and enhanced rendering options",
+    "license": "MIT",
+    "stars": 337,
+    "release": "v0.8.4",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "recvx-enhanced-port-0.8.4-windows-x64.zip",
+      "linux": "recvx-enhanced-port-0.8.4-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

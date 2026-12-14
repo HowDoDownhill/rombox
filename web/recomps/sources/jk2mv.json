@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "mvdevs/jk2mv",
+  "name": "jk2mv",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "JK2MV - improved, modernized JK2 client and server",
+    "license": "GPL-2.0",
+    "stars": 144,
+    "release": "1.4.1",
+    "released": "2018-02-15",
+    "files": {
+      "windows": "jk2mv-v1.4.1-win32-x64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

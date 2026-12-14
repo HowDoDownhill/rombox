@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "segovia-no/MotoRacerRecomp",
   "name": "MotoRacerRecomp",
-  "game": null,
+  "game": "Moto Racer",
   "origin": "psp",
   "igdb": null,
   "found": {

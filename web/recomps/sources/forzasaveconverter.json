@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "defaultdotcfg/forzasaveconverter",
+  "name": "forzasaveconverter",
+  "game": null,
+  "origin": "xone",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A Xbox One save converter tool for Forza PC Ports",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "0.2",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Forza.Save.Converter.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

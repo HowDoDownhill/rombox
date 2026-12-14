@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Mitra-88/WorkshopDecompressor",
+  "name": "WorkshopDecompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A fast, cross-platform CLI tool that unpacks Garry's Mod addons and archives. No installs, no dependencies, just drop it in.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v2.9.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "WorkshopDecompressor-v2.9.0-Windows-x64.zip",
+      "linux": "WorkshopDecompressor-v2.9.0-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

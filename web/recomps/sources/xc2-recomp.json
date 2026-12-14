@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "AksharDP/xc2-recomp",
   "name": "xc2-recomp",
-  "game": null,
-  "origin": null,
+  "game": "Xenoblade Chronicles 2",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [

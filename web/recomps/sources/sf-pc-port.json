@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Madxbio97/SF-pc-port",
+  "name": "SF-pc-port",
+  "game": "Syphon Filter",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 170,
+    "release": "0.2.0-beta.4",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "SyphonFilterPC-0.2.0-beta.4-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

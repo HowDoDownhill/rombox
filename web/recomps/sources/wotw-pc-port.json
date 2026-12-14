@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Ricky69Gameplays69Caballo/wotw-pc-port",
+  "name": "wotw-pc-port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "wotw-pc-port-v1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

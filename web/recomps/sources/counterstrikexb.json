@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dalves408/CounterStrikeXB",
+  "name": "CounterStrikeXB",
+  "game": "Counter-Strike",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Original Xbox Counter-Strike (2003), statically recompiled to native Windows x64: D3D11 up to 4K, hi-res texture pack, Xbox and PlayStation controllers, System Link (LAN, VPN, xemu), and Xbox Live through Insignia. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v1.0.7",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "CounterStrike-v1.0.7-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "Czajo/gen1recomp-autosave",
+  "name": "gen1recomp-autosave",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A mod for Gen1Recomp that adds automatic saving at a user-defined time interval.  The game will automatically save only when no player action is being performed, preventing saves from interrupting gameplay. The save interval can be configured by the user to suit their preferences.",
+    "license": null,
+    "stars": 1,
+    "release": "latest",
+    "released": "2026-08-17",
+    "files": {
+      "windows": "gen1recomp_autosave.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

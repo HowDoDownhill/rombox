@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "KevinL50-sysadmin/F1-05-PC",
   "name": "F1-05-PC",
-  "game": null,
+  "game": "Formula One 05",
   "origin": "ps2",
   "igdb": null,
   "found": {

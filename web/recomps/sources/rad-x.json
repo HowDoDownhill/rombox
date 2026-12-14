@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "jval1972/Rad-X",
+  "name": "Rad-X",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "RAD: Remake of the game \"Radix - Beyond the void\"",
+    "license": "GPL-2.0",
+    "stars": 46,
+    "release": "1.2.21.755",
+    "released": "2022-05-04",
+    "files": {
+      "windows": "RAD_1.2.21.755.r1274_win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

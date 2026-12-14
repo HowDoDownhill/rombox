@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "neuromancer/wc2-re",
+  "name": "wc2-re",
+  "game": "Wing Commander II: Vengeance of the Kilrathi",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Wing Commander 2 source reconstruction and SDL2 port",
+    "license": "GPL-3.0",
+    "stars": 50,
+    "release": "v1.0.0-rc4",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "wc2-re-v1.0.0-rc4-windows-x86_64-sdl2.zip",
+      "linux": "wc2-re-v1.0.0-rc4-linux-x86_64-sdl2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

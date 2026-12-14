@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ryderclanky/BotW-Native",
   "name": "BotW-Native",
-  "game": null,
+  "game": "The Legend of Zelda: Breath of the Wild",
   "origin": "wiiu",
   "igdb": null,
   "found": {

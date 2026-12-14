@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "aitorcachero/Illusion-Recomp",
+  "name": "Illusion-Recomp",
+  "game": "Illusion of Gaia",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Illusion of Time / Gaia SNES Recompiled (Native PC & Linux Port) - Widescreen 16:9 FOV, High-DPI Launcher, 60/144/240Hz, Modern Presets & Shaders",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.1.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Illusion_of_Time_Recompiled_v1.1_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

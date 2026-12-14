@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "857seif/UNIVERSAL_DECOMPILER",
+  "name": "UNIVERSAL_DECOMPILER",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 20,
+    "release": "java",
+    "released": "2026-08-18",
+    "files": {
+      "windows": "java_killer.x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

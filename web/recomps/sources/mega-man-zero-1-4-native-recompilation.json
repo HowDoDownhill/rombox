@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Andrew-2435/Mega-Man-Zero-1-4-native-recompilation",
+  "name": "Mega-Man-Zero-1-4-native-recompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name"
+    ],
+    "description": "Mega Man Zero 1-4 — Native Recompilation (PC)  Native (static-recomp) ports of Mega Man Zero 1 , Mega Man Zero 2, Mega Man Zero 3, Mega Man Zero 4",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.2",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "MegaManZero-1-4-native-recomp-v0.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

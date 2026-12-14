@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Asli-s/NeoTS2",
+  "name": "NeoTS2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A 64-bit engine for The Sims 2 that runs on your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 133,
+    "release": "v0.3.4",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "NeoTS2-0.3.4-windows-x64.zip",
+      "linux": "NeoTS2-0.3.4-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

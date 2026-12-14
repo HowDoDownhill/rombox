@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "CleverRaven/Cataclysm-DDA",
+  "name": "Cataclysm-DDA",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Cataclysm - Dark Days Ahead. A turn-based survival game set in a post-apocalyptic world.",
+    "license": "NOASSERTION",
+    "stars": 13656,
+    "release": "cdda-experimental-2026-12-13-1512",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "cdda-windows-with-graphics-and-sounds-x64-2026-12-13-1512.zip",
+      "linux": "cdda-linux-terminal-only-x64-2026-12-13-1512.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

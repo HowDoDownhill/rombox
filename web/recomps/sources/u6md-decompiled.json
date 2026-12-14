@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "KarlClinckspoor/u6md-decompiled",
+  "name": "u6md-decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "port-v1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "mdport-windows-x64.zip",
+      "linux": "mdport-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

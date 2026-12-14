@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "highcmd/half-minute-hero-psp-recomp",
+  "name": "half-minute-hero-psp-recomp",
+  "game": "Half-Minute Hero",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Half-Minute Hero (PSP, ULUS-10491) to native Linux and Windows. Bring your own UMD dump; no game data included.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "HMHLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

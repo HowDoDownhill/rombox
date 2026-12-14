@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
   "name": "TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
-  "game": null,
+  "game": "TimeSplitters 2",
   "origin": "ps2",
   "igdb": null,
   "found": {

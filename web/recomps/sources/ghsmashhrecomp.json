@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElGuslml/GHSmashHRecomp",
   "name": "GHSmashHRecomp",
-  "game": null,
+  "game": "Guitar Hero: Smash Hits",
   "origin": "x360",
   "igdb": null,
   "found": {

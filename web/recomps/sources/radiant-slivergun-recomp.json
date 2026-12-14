@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Radiant-Slivergun-Recomp",
+  "name": "Radiant-Slivergun-Recomp",
+  "game": "Radiant Silvergun",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native Windows x64 and Linux/Steam Deck port of Radiant Silvergun (Japan), built by static SH-2 recompilation with satrecomp. Runs your own T-32902G V1.002 disc. No ROM, BIOS or game data. Toolkit/binary GPL-3.0; original files PolyForm Noncommercial. Launcher, CD-DA/SCSP audio, saves. Prebuilt downloads on the releases page.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "Radiant-Silvergun-Windows-x64.zip",
+      "linux": "Radiant-Silvergun-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

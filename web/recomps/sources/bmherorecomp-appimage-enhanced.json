@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "pkgforge-dev/BMHeroRecomp-AppImage-Enhanced",
+  "name": "BMHeroRecomp-AppImage-Enhanced",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial AppImage of Bomberman Hero Recompiled [Maintainer=@Link4Electronics]",
+    "license": "MIT",
+    "stars": 3,
+    "release": "0.7.1@2026-12-02_1796193529",
+    "released": "2026-12-02",
+    "files": {
+      "linux": "BMHeroRecompiled-0.7.1-anylinux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

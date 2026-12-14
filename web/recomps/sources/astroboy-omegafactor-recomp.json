@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "goodshepherd23/AstroBoy-OmegaFactor-Recomp",
+  "name": "Astro Boy: Omega Factor native Windows port",
+  "game": "Astro Boy: Omega Factor",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Astro Boy: Omega Factor (GBA) as a native Windows program: a build-from-your-own-ROM kit for mstan's gbarecomp",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "AstroBoy-OmegaFactor-Recomp-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

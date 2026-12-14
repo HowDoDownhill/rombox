@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/SonicTheHedgehogRecomp",
+  "name": "SonicTheHedgehogRecomp",
+  "game": "Sonic the Hedgehog",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Sonic the Hedgehog recompiled for the Sega Genesis using segagenesisrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 35,
+    "release": "v1.2.5",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SonicTheHedgehogRecomp-1.2.5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

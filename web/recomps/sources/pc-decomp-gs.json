@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "phys-winner/pc_decomp_gs",
+  "name": "pc_decomp_gs",
+  "game": "Grief Syndrome",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Grief Syndrome for Android with ARM64/ARM32, touch controls, widescreen and LAN co-op.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "grief-syndrome-widescreen-data.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

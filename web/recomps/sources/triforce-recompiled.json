@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Tillundmausi/Triforce-Recompiled",
+  "name": "Triforce-Recompiled",
+  "game": "Triforce Heros!",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "A (super) vibe coded recompilation of Triforce Heros!",
+    "license": "GPL-2.0",
+    "stars": 4,
+    "release": "v0.2.0",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "TriforceRecompiled-v0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

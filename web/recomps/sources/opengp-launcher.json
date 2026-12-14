@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "OpenGP-dev/opengp-launcher",
+  "name": "opengp-launcher",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "The OpenGP launcher: play, set up and manage Mario Kart Arcade GP 1 and 2 on OpenGP",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.1.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "OpenGP-1.1.1-windows-x64.zip",
+      "linux": "OpenGP-1.1.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

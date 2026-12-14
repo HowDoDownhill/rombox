@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "aitorcachero/final-fantasy-8-recomp",
+  "name": "final-fantasy-8-recomp",
+  "game": "Final Fantasy VIII",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Final Fantasy VIII Recompiled - PC Port nativo (Windows x64) mediante ingenieria inversa y recompilacion estatica LLVM/Clang de MIPS R3000A con soporte 4K, 60fps, widescreen y mejoras visuales modernas.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Final_Fantasy_VIII_Recompiled_v1.0_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

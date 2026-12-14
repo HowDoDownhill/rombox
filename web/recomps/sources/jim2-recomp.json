@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "elprogramadorloco-arch/jim2-recomp",
+  "name": "jim2-recomp",
+  "game": "Earthworm Jim 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 27,
+    "release": "v0.2",
+    "released": "2026-10-03",
+    "files": {
+      "windows": "EarthwormJim2Recomp-update.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

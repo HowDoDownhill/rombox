@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Blsilvery/MHGU-Recomp-QoL",
+  "name": "MHGU-Recomp-QoL",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A Forge QoL plugin for Monster Hunter Generations Ultimate Recompiled.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.18.1-item-box-camera",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "MHGU_Recomp_QoL_v1.18.1_Item_Box_Camera.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

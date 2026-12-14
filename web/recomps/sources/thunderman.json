@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "Ald3b4r4n/ThunderMan",
+  "name": "ThunderMan",
+  "game": "Rayman",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port runtime for the Sega Saturn release of Rayman. Bring your own disc; contains no game data.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.5.11",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "ThunderMan-1.5.11-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

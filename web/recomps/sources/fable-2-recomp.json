@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "himdo/Fable-2-Recomp",
+  "name": "Fable-2-Recomp",
+  "game": "Fable II",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 764,
+    "release": "1.6.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Fable_2_recomp_v1.6.1_windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

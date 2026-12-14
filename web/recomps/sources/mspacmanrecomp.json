@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "vibecodekun/mspacmanrecomp",
+  "name": "Ms. Pac-Man Recomp",
+  "game": "Ms. Pac-Man",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Tengen Ms. Pac-Man (Genesis) static recompilation for PC, with a full-maze view. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.2.0",
+    "released": "2026-10-09",
+    "files": {
+      "windows": "mspacman-recomp-0.2.0-windows-x64.zip",
+      "linux": "mspacman-recomp-0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

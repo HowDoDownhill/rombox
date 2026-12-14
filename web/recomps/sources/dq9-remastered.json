@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "dq9-remastered/DQ9-Remastered",
+  "name": "DQ9-Remastered",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Dragon Quest IX (EU) research: Nintendo DS decompilation tooling, ARM/Thumb static recompilation, and experimental SDL2/Godot native runtime. No game data.",
+    "license": "NOASSERTION",
+    "stars": 22,
+    "release": "v0.5.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "dq9-decomp-windows-kit-v0.5.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

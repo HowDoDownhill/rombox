@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "5C8/rexglue-skate3",
+  "name": "rexglue-skate3",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "ReXGlue SDK snapshot with the runtime and code-generation fixes used by the Skate 3 projects.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.8.2.95-skate3.20261127",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "rexglue-skate3-Windows-x64.zip",
+      "linux": "rexglue-skate3-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

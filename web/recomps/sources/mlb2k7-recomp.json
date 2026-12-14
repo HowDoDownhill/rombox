@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "elripalda/mlb2k7-recomp",
+  "name": "mlb2k7-recomp",
+  "game": "Major League Baseball 2K7",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Major League Baseball 2K7 (Xbox 360) recompiled to run natively on Windows. 1440p 60 FPS, up to 4K, RecompLauncher ready.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "MLB2K7Recomp-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

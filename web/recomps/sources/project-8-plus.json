@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MaxLeiter/project-8-plus",
   "name": "project-8-plus",
-  "game": null,
-  "origin": null,
+  "game": "Tony Hawk's Project 8",
+  "origin": "ps3",
   "igdb": null,
   "found": {
     "where": [

@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "castdrian/recomp-rider",
+  "name": "recomp-rider",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "KITT outdoor driving mod for gen1recomp",
+    "license": null,
+    "stars": 0,
+    "release": "v0.4.0",
+    "released": "2026-08-11",
+    "files": {
+      "windows": "recomp-rider-0.4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

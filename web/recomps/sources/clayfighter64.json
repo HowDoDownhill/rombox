@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "djultra64/ClayFighter64",
+  "name": "ClayFighter 64",
+  "game": "ClayFighter 63⅓ and ClayFighter: Sculptor's Cut",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ClayFighter 64: native Linux and Windows fusion of ClayFighter 63⅓ gameplay and Sculptor's Cut characters, by djultra64",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v2.1.1",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "clayfighter64-2.1.1-windows-x86_64.zip",
+      "linux": "clayfighter64-2.1.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

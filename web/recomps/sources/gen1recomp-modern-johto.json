@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MadeinTaly/gen1recomp-modern-johto",
+  "name": "gen1recomp-modern-johto",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Modern Johto: Gen 4's physical/special split, an Atlas for Johto, and the mechanics Gold never got -- a Gen 2 mod for Gen1Recomp.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.2.1",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "modern_johto-0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

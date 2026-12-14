@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Deftones565/gen1recomp-mod-roaming-events",
+  "name": "gen1recomp-mod-roaming-events",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "release": "1.4.4",
+    "released": "2026-08-05",
+    "files": {
+      "windows": "roaming_events-1.4.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

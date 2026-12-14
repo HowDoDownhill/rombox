@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "MotaviaWorks/PSIVRecomp",
+  "name": "PSIVRecomp",
+  "game": "Phantasy Star IV: The End of the Millennium",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native port of Phantasy Star IV: the game's own code, recompiled. Widescreen, modern text, rewind and more. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 34,
+    "release": "v0.9.0-beta",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "PSIV-Recomp-0.9.0-beta-windows-x64.zip",
+      "linux": "PSIV-Recomp-0.9.0-beta-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

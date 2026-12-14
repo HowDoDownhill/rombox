@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/Pitfall2600Recomp",
+  "name": "Pitfall2600Recomp",
+  "game": "Pitfall!",
+  "origin": "atari2600",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "PITFALL! Fall in a Pit!",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Pitfall-2600-Recomp-v1.0-windows-x64.zip",
+      "linux": "Pitfall-2600-Recomp-v1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

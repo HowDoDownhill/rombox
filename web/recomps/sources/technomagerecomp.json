@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "GameRecomp/TechnoMageRecomp",
   "name": "TechnoMageRecomp",
-  "game": null,
-  "origin": null,
+  "game": "TechnoMage: Return of Eternity",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [

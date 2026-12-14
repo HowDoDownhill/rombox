@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/r-type-delta-recomp",
+  "name": "r-type-delta-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "r-type-delta: source for the standalone setup release candidate",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "r-type-delta-0.1.4-windows-x64.zip",
+      "linux": "r-type-delta-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

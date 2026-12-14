@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "jotd666/gods-deluxe",
+  "name": "gods-deluxe",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 53,
+    "release": "0.10.0",
+    "released": "2025-03-09",
+    "files": {
+      "windows": "gods-deluxe-0.10.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

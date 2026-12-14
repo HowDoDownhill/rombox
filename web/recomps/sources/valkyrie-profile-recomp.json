@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/valkyrie-profile-recomp",
+  "name": "valkyrie-profile-recomp",
+  "game": "Valkyrie Profile",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Valkyrie Profile static recompilation setup project",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.1.5",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "valkyrie-profile-recomp-0.1.5-windows-x64.zip",
+      "linux": "valkyrie-profile-recomp-0.1.5-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "portingpete/Saros-Recomp",
+  "name": "Saros-Recomp",
+  "game": "Saros",
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Saros running on Windows with AnyPS5. Prologue gameplay and native 1440p movement benchmarks.",
+    "license": null,
+    "stars": 97,
+    "release": "v0.4.0-rc3",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Saros-Windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

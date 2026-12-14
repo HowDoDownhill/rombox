@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "JulioCacko/RE15pc",
+  "name": "RE15pc",
+  "game": "Biohazard 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native Windows x64 preservation port of the Biohazard 2 (Nov 6, 1996) prototype — Resident Evil 1.5 — built by statically recompiling the disc's MIPS executable and its seven overlays. Requires your own disc image.",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.4.0",
+    "released": "2026-09-29",
+    "files": {
+      "windows": "RE15pc-0.4.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

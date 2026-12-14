@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "FantaTanked/sloperinaRecompInstaller",
+  "name": "sloperinaRecompInstaller",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Mod manager that runs stock Switch exefs mods (sloperinaGZ) in the Ocarina of Time PC recomps: Hookshot, Longshot, Triforce",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "sloperinaRecompInstaller-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale",
+      "only installers"
+    ]
+  },
+  "reason": "It's a mod tool, not a recomp of a game."
+}

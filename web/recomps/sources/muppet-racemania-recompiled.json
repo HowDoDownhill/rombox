@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "TekRantGaming/muppet-racemania-recompiled",
+  "name": "psxrecomp.ico",
+  "game": "Muppet RaceMania",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Muppet RaceMania (PlayStation) via static recompilation: 16:9, 60 FPS, Windows and Linux",
+    "license": "GPL-3.0",
+    "stars": 16,
+    "release": "v1.0.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "MuppetRaceManiaRecompiled-v1.0.0-windows-x64.zip",
+      "linux": "MuppetRaceManiaRecompiled-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

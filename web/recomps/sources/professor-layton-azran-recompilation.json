@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Mujaca/Professor-Layton-Azran-Recompilation",
+  "name": "Professor-Layton-Azran-Recompilation",
+  "game": "Professor Layton and the Azran Legacy",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Professor Layton and the Azran Legacy (3DS) to native PC. Bring your own dump.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.3.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "LaytonBuilder-b062a20ea2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

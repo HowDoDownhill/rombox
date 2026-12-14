@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "couchk1ng/GoldenEye-Recomp-SteamDeck",
+  "name": "GoldenEye-Recomp-SteamDeck",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 6,
+    "release": "V1.0",
+    "released": "2026-06-25",
+    "files": {
+      "linux": "goldeneye-steamdeck-v1.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "darkuni/afterburner-climax-recomp",
+  "name": "afterburner-climax-recomp",
+  "game": "After Burner Climax",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of an Xbox 360 game",
+    "license": "MIT",
+    "stars": 41,
+    "release": "v1.1.0",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "AfterBurnerClimax-v1.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

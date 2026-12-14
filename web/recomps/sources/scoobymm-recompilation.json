@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "timftw21/scoobymm-recompilation",
+  "name": "scoobymm-recompilation",
+  "game": "Scooby-Doo! Mystery Mayhem",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation of Scooby-Doo! Mystery Mayhem for the original Xbox.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.5.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "scoobymm-0.5.0-windows-x64-setup.exe",
+      "linux": "scoobymm-0.5.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

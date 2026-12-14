@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/AngryBirdsRecomp",
+  "name": "AngryBirdsRecomp",
+  "game": "Angry Birds Trilogy",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recomp of Angry Birds Trilogy for 3DS, modified Zakuro",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v1.0.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "angry-birds-trilogy-windows-x86_64.zip",
+      "linux": "angry-birds-trilogy-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of fearkov/zakuro"
+    ]
+  }
+}

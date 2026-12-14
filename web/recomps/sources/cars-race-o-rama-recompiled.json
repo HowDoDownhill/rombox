@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "m1ndcrap/Cars-Race-O-Rama-Recompiled",
+  "name": "Cars-Race-O-Rama-Recompiled",
+  "game": "Cars Race-O-Rama",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of the Xbox 360 version of Cars Race O Rama with ReXGlue",
+    "license": null,
+    "stars": 15,
+    "release": "v0.1",
+    "released": "2026-03-13",
+    "files": {
+      "windows": "carsror.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

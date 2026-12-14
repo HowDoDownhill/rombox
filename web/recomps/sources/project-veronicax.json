@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "camybiohazard/Project-VeronicaX",
+  "name": "Project-VeronicaX",
+  "game": "Resident Evil Code: Veronica X",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Resident Evil Code: Veronica X (Xbox 360) with ReXGlue. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v0.4.0",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "VeronicaX-0.4.0-c806328-windows-x86_64.zip",
+      "linux": "VeronicaX-0.4.0-c806328-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

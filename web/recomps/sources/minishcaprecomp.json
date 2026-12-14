@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/MinishCapRecomp",
+  "name": "MinishCapRecomp",
+  "game": "The Legend of Zelda: The Minish Cap",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "The Legend of Zelda: The Minish Cap recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 48,
+    "release": "v0.0.13",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "MinishCapRecomp-usa-windows-x64-v0.0.13.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

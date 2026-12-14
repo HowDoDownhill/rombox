@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "2ndstatus/JProjectRePlus",
+  "name": "JProjectRePlus",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "J-Project Re:+ - Fan-Made Mod that changes & enhances the core gameplay of \"J-Stars Victory Vs.\"",
+    "license": "GPL-2.0",
+    "stars": 27,
+    "release": "v0.9.2-offline",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "J-Project-REplus-.v0.9.2-OFFLINE-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dougieprishpreed/skate3recomp-plus",
+  "name": "skate3recomp-plus",
+  "game": "Skate 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An enhanced native recompilation of Skate 3 for Windows, with extra features.",
+    "license": "BSD-3-Clause",
+    "stars": 51,
+    "release": "v0.8a",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Skate3Recomp-Plus-v0.8.1-Windows-x64.zip",
+      "linux": "Skate3Recomp-Plus-v0.8.1-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of mchughalex/skate3recomp"
+    ]
+  }
+}

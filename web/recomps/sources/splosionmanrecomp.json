@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "thefixinhixon/SplosionManRecomp",
+  "name": "'Splosion Man Recomp",
+  "game": "'Splosion Man",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Linux & Windows ports of 'Splosion Man (Xbox 360 XBLA): a ReXGlue recompilation with its own launcher. Bring your own game data.",
+    "license": "MIT",
+    "stars": 18,
+    "release": "v2.3.5",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "SplosionMan-Windows-v2.3.5.zip",
+      "linux": "SplosionMan-x86_64-v2.3.5.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

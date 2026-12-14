@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "panedivitasei/AvatarEditorRecomp",
+  "name": "AvatarEditorRecomp",
+  "game": "Avatar Editor",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the Xbox 360 Avatar Editor for PC.",
+    "license": null,
+    "stars": 9,
+    "release": "v0.1.2",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "AEinstaller.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "reason": "It's the Xbox 360 Avatar Editor, not a game."
+}

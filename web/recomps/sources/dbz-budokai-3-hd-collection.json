@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "novapowers0/DBZ-Budokai-3-HD-Collection",
+  "name": "DBZ-Budokai-3-HD-Collection",
+  "game": "Dragon Ball Z: Budokai 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompilacion estatica (ReXGlue) de Dragon Ball Z: Budokai 3 HD Collection (Xbox 360) para Windows con launcher, sistema de mods y herramientas. No incluye datos del juego.",
+    "license": "MIT",
+    "stars": 262,
+    "release": "v1.5.7.2",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "DBZ-Budokai-3-HD-Collection-v1.5.7.2.zip",
+      "linux": "DBZ-Budokai-3-HD-Collection-v1.5.7.2-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "jbalcomb/ReMoM",
+  "name": "ReMoM",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Re-assembly of Master of Magic v1.31 - SimTex Universe (STU)",
+    "license": "GPL-3.0",
+    "stars": 45,
+    "release": "v0.99.2",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "ReMoM-0.99.2-Windows-AMD64.zip",
+      "linux": "ReMoM-0.99.2-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

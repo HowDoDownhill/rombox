@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "lovemakerz/Run-And-Gun-Recomp",
+  "name": "Run-And-Gun-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Konami Run And Gun Recomp",
+    "license": "MIT",
+    "stars": 0,
+    "release": "1.0.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "RunAndGun_Recomp_1.0.0_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

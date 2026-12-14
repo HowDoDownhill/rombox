@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "jaylikesbunda/CrashoftheTitans-Wiicomp",
+  "name": "CrashoftheTitans-Wiicomp",
+  "game": "Crash of the Titans",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Crash of the Titans (Wii) for Windows. ",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.1.9",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "CrashLauncher-0.1.9-windows-x64-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

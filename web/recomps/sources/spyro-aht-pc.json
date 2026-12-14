@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Starkka15/spyro-aht-pc",
+  "name": "spyro-aht-pc",
+  "game": "Spyro: A Hero's Tail",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Spyro: A Hero's Tail (original Xbox) native PC port via static recompilation - bring your own game",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "v1.1.1",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "SpyroAHT-PC-1.1.1-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

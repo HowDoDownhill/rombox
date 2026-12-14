@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ivosetyadi/gnutime",
+  "name": "gnutime",
+  "game": "GNU time",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Windows-native port of GNU time (64-bit, no WSL/MSYS2/Cygwin).",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2025-09-17",
+    "files": {
+      "windows": "gtime.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

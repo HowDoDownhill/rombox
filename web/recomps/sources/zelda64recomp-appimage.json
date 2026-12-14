@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "pkgforge-dev/Zelda64Recomp-AppImage",
+  "name": "Zelda64Recomp-AppImage",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial AppImage of Zelda 64 Recompiled [Maintainer=@Link4Electronics]",
+    "license": "MIT",
+    "stars": 4,
+    "release": "1.2.2@2026-12-02_1796196797",
+    "released": "2026-12-02",
+    "files": {
+      "linux": "Zelda64Recompiled-1.2.2-anylinux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

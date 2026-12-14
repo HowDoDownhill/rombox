@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "looking-glassinsects/MagicalPopnRecomp",
+  "name": "MagicalPopnRecomp",
+  "game": "Magical Pop'n",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of the SNES game Magical Pop'n into a native Windows game, built from your own ROM. Motion smoothing, native widescreen.",
+    "license": null,
+    "stars": 5,
+    "release": "v0.9.7",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "MagicalPopn-Builder.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

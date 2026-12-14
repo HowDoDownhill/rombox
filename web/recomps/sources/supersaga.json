@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sweatyeggs69/SuperSaga",
+  "name": "SuperSaga",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Play Mario & Luigi Superstar Saga natively on Windows, macOS and Linux",
+    "license": "NOASSERTION",
+    "stars": 16,
+    "release": "v1.8.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SuperSaga-1.8.1-Windows-x64.exe",
+      "linux": "SuperSaga-1.8.1-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "CorsixTH/CorsixTH",
+  "name": "CorsixTH",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open source clone of Theme Hospital",
+    "license": "NOASSERTION",
+    "stars": 4777,
+    "release": "v0.70.3",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "CorsixTH-v0.70.3-Windows-x64.zip",
+      "linux": "CorsixTH-v0.70.3-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Burrrrr1s/Roadkill-recomp",
+  "name": "Roadkill-recomp",
+  "game": "Roadkill",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows port of the PS2 game Roadkill (USA), made by static recompilation; no emulator. Adds HD resolutions, widescreen, 4-player split screen, LAN online play, keyboard and mouse, and French, Spanish and Italian. Requires your own disc image.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "Release-1.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Roadkill-recomp-v1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

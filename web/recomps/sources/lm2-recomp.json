@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "williamlavant7-dev/LM2-Recomp",
+  "name": "LM2-Recomp",
+  "game": "Luigi's Mansion 2 HD",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of Luigi's Mansion 2 HD, built from your own game files.",
+    "license": "NOASSERTION",
+    "stars": 119,
+    "release": "v0.1.5",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "LM2.Recomp-v0.1.5-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

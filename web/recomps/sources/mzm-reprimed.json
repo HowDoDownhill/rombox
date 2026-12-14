@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Nanikoss/MZM-Reprimed",
+  "name": "MZM-Reprimed",
+  "game": "Metroid: Zero Misson",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "MZM: Reprimed — A native PC port of Metroid: Zero Misson",
+    "license": null,
+    "stars": 5,
+    "release": "v.0.0.1-poc",
+    "released": "2026-09-17",
+    "files": {
+      "windows": "mzm_pc.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

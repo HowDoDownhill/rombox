@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "haha2345/dw8-recomp",
+  "name": "dw8-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Dynasty Warriors 8: Xtreme Legends Complete Edition x86-32 to ARM64 Static Recompilation for Linux & Android (Retroid Pocket 6)",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "dw8-rp6-deploy-tools-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CmdrFemShep/gravity-rush-maid-hd-mod",
+  "name": "gravity-rush-maid-hd-mod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Custom maid outfit, matching artwork and HD costume portraits for Gravity Rush Remastered native PC port, with a portable patcher.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "GravityRush-Maid-HD-Mod-v1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

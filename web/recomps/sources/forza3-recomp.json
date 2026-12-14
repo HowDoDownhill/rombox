@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "twilightysparkle/forza3-recomp",
+  "name": "forza3-recomp",
+  "game": "Forza Motorsport 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Forza Motorsport 3 (Xbox 360) static recompilation with the ReXGlue SDK. Bring your own game dump.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "Forza3-Native-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

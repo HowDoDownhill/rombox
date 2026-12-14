@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Erick194/DoomIIRPG-RE",
+  "name": "DoomIIRPG-RE",
+  "game": "Doom II RPG",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Doom II RPG Reverse Engineering By [GEC]",
+    "license": "GPL-3.0",
+    "stars": 105,
+    "release": "v.0.1",
+    "released": "2023-12-11",
+    "files": {
+      "windows": "DoomIIRPG.v0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Final-Fight-3-Recomp",
+  "name": "Final-Fight-3-Recomp",
+  "game": "Final Fight 3",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "An unofficial native Windows recompilation of Final Fight 3 (USA) for the SNES. Play the classic beat ’em up on modern PCs using your own legally obtained ROM. Features native gameplay, graphics, audio, and controls. No copyrighted game ROMs are included.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Final_Fight_3_V1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

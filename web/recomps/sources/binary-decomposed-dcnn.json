@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kryota226/Binary-decomposed_DCNN",
+  "name": "Binary-decomposed_DCNN",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2018-07-19",
+    "files": {
+      "windows": "AlexNet.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

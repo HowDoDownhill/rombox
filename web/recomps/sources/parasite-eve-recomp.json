@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/parasite-eve-recomp",
+  "name": "parasite-eve-recomp",
+  "game": "Parasite Eve",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Owned-input PSX recompilation project for Parasite Eve",
+    "license": "NOASSERTION",
+    "stars": 41,
+    "release": "v0.4.2",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Parasite-Eve-Recompiled-0.4.2-windows-x64.zip",
+      "linux": "Parasite-Eve-Recompiled-0.4.2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "blue-nebula/base",
+  "name": "base",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Main repository of Blue Nebula, a fast-paced shooter with a unique parkour system. It is a fork of Red Eclipse and is free software.",
+    "license": null,
+    "stars": 26,
+    "release": "v1.6.1",
+    "released": "2025-12-31",
+    "files": {
+      "windows": "blue-nebula-v1.6.1-win64.zip",
+      "linux": "Blue_Nebula-v1.6.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

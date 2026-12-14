@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "diegolix29/Advance-Shape-Mod-Gen1Recomp",
+  "name": "Advance-Shape-Mod-Gen1Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v0.0.5",
+    "released": "2026-08-17",
+    "files": {
+      "windows": "Advance-Shape-Mod-Gen1Recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

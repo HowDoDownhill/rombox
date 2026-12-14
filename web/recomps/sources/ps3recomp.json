@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/ps3recomp",
+  "name": "ps3recomp",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation runtime libraries for PlayStation 3 titles. ",
+    "license": "MIT",
+    "stars": 785,
+    "release": "v0.20.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "ps3recomp-v0.20.0-win-x64.zip",
+      "linux": "ps3recomp-v0.20.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

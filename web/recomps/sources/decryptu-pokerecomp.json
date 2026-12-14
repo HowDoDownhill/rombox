@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Decryptu/pokerecomp",
+  "name": "pokerecomp",
+  "game": null,
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "A native Godot 4 reimplementation of the Gen 1 and 2 Game Boy Color games. Not an emulator, bring your own ROM.",
+    "license": "MIT",
+    "stars": 49,
+    "release": "v0.1.88",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "pokerecomp-0.1.88-windows-x86_64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

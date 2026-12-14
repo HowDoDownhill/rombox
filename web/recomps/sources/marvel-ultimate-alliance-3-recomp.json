@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "VirtuaQuest/Marvel-Ultimate-Alliance-3-recomp",
+  "name": "Marvel-Ultimate-Alliance-3-recomp",
+  "game": "Marvel Ultimate Alliance 3: The Black Order",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "v0.1.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "MUA3-Recomp-v0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

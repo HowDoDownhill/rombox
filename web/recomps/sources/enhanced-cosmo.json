@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "GITitdoneboi/enhanced-cosmo",
+  "name": "enhanced-cosmo",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Cosmo Enhanced brings Cosmo’s Cosmic Adventure to Windows natively with a remixed chiptune soundtrack that captures the original’s magic, controller support and rumble, volume controls, pad-friendly menus and save slots, plus Widescreen and CRT Shader mods.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.5.3",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "cosmo-v0.5.3-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of digows/cosmo"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

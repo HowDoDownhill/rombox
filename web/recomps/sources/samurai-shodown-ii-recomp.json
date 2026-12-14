@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Samurai-Shodown-II-Recomp",
+  "name": "Samurai-Shodown-II-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Samurai Shodown II / Shin Samurai Spirits (SNK 1994, NGM-063) statically recompiled to native C with NeoGeoRecomp: native Windows x64 and Steam Deck/Linux AppImage builds, 100% measured 68000 coverage, 0 verification mismatches, SDL2 video/audio/gamepads and YM2610 sound. PolyForm Noncommercial 1.0.0; no ROMs or BIOS included. Source on GitHub.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "Samsho2-Windows-x64.zip",
+      "linux": "Samsho2-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "HassanB48/nsmb2-linux-recompiled",
+  "name": "nsmb2-linux-recompiled",
+  "game": "New Super Mario Bros. 2",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Linux build of the New Super Mario Bros. 2 recompiled port (European 3DS release): cross-compiles the Windows x64 game with LLVM-MinGW and plays it through Proton or Wine. Bring your own cartridge — no game files included.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-11-22",
+    "files": {
+      "linux": "NSMB2-Linux-x64-1.0.0.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

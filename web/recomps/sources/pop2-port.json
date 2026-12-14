@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "dmucli/pop2-port",
+  "name": "pop2-port",
+  "game": "1993 Macintosh Prince of Persia 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of the 1993 Macintosh Prince of Persia 2: macOS, Linux, Recalbox, retro handhelds (no game data included)",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.2",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "PoP2-Port-Recalbox-x86_64.zip",
+      "linux": "PoP2-Port-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

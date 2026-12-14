@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "tmcleroy/fighting-vipers-recomp",
+  "name": "fighting-vipers-recomp",
+  "game": "Fighting Vipers",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Fighting Vipers (Sega Saturn) native port by static recompilation, on satrecomp. No game is included.",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "release": "v0.3.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "FightingVipers-windows-x64.zip",
+      "linux": "FightingVipers-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

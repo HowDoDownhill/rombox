@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "meteo-dream/mf-community-edition",
+  "name": "mf-community-edition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mario Forever: Community Edition project home",
+    "license": "NOASSERTION",
+    "stars": 30,
+    "release": "v2.2.2",
+    "released": "2026-09-30",
+    "files": {
+      "windows": "Mario.Forever.Community.Edition.2.2.2.Windows.zip",
+      "linux": "Mario.Forever.Community.Edition.2.2.2.Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

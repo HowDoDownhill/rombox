@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "JuggyMcNutty/port-ex-machina",
+  "name": "port-ex-machina",
+  "game": "Deus Ex",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Deus Ex on Linux, Windows and game consoles, on our own engine and launcher.",
+    "license": "Zlib",
+    "stars": 24,
+    "release": "2026.12.11-952f8f71",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "DX-windows-x86_64.zip",
+      "linux": "DX-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "popzol/Heavenfall-Ports-recomp",
+  "name": "Heavenfall-Ports-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An android apk that generates a static recompilation and launches the game with 4U heavenfall mod",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v1.2.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "MH4UHeavenfallPC-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

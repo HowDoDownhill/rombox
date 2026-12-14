@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "new-coke/strikers",
+  "name": "strikers",
+  "game": "Super Mario Strikers",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Super Mario Strikers for PC, Mac, Linux & Nintendo Switch. Ported from decompiled code. Not a recompilation.",
+    "license": null,
+    "stars": 449,
+    "release": "v2.0.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "strikers-windows-x86_64.zip",
+      "linux": "strikers-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

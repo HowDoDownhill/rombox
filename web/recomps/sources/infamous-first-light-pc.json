@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "VantageEX/infamous-first-light-pc",
+  "name": "infamous-first-light-pc",
+  "game": "inFAMOUS First Light",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of inFAMOUS First Light (PS4). Bring your own game dump - no game files included.",
+    "license": "GPL-2.0",
+    "stars": 181,
+    "release": "v0.3.8",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "inFAMOUS-First-Light-PC-v0.3.8.zip",
+      "linux": "inFAMOUS-First-Light-PC-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

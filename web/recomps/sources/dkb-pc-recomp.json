@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Lucas-blip-png/dkb-pc-recomp",
   "name": "dkb-pc-recomp",
-  "game": null,
+  "game": "Donkey Kong Bananza",
   "origin": "switch2",
   "igdb": null,
   "found": {

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Ptraaah/godhand-recompiled-android",
+  "name": "godhand-recompiled-android",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Discontinued God Hand (PS2, SLUS-21503) Android recompilation project. Final public build v0.46-m45. Forks and continuation under GPL-3.0 are welcome.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.46-m45-bootmsg",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "godhand-0.46-m45-bootmsg.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

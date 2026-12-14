@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "whylurking/IsaacRecomp",
   "name": "IsaacRecomp",
-  "game": null,
+  "game": "The Binding of Isaac",
   "origin": "switch",
   "igdb": null,
   "found": {

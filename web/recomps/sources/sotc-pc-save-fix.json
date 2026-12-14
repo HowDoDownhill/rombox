@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LeonardoSiqueira01/sotc-pc-save-fix",
+  "name": "sotc-pc-save-fix",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Save fix for the Shadow of the Colossus native port (SotC-PC v1.1): 'not enough storage' error, manual save and Load",
+    "license": null,
+    "stars": 1,
+    "release": "v1.1",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "SotC-PC.save.fix.v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "lizhuo2k/mkw-recomp-stereo",
+  "name": "mkw-recomp-stereo",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fork of adriadam10/mkw-recomp that adds stereo 3D (left/right side by side) for SBS glasses.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.11-r1",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "mkw-stereo-0.1.11-r1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

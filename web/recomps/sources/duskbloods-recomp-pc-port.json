@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "duskbloods-recomp/duskbloods-recomp-pc-port",
   "name": "duskbloods-recomp-pc-port",
-  "game": null,
+  "game": "The Duskbloods",
   "origin": "switch",
   "igdb": null,
   "found": {

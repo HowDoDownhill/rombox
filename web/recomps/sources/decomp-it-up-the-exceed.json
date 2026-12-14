@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "bmbelo87/decomp-it-up-the-exceed",
+  "name": "ExceedReconstructed",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompilacao nao-matching do Pump It Up Exceed (Arcade, Windows), derivada do decomp da Prex3",
+    "license": null,
+    "stars": 9,
+    "release": "continuous",
+    "released": "2026-10-03",
+    "files": {
+      "windows": "Pumpy-Windows-x64.zip",
+      "linux": "Pumpy-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

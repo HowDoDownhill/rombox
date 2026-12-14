@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jorio/Nanosaur2",
+  "name": "Nanosaur2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Pangea Software’s Nanosaur II for modern systems",
+    "license": "NOASSERTION",
+    "stars": 109,
+    "release": "v2.1.0",
+    "released": "2022-12-17",
+    "files": {
+      "windows": "Nanosaur2-2.1.0-windows-x64.zip",
+      "linux": "Nanosaur2-2.1.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

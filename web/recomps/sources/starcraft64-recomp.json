@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "n0madic/StarCraft64-recomp",
+  "name": "StarCraft64-recomp",
+  "game": "StarCraft 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native port of StarCraft 64",
+    "license": "NOASSERTION",
+    "stars": 45,
+    "release": "v0.2.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "StarCraft64-0.2.0-launcher-windows-x86_64.zip",
+      "linux": "StarCraft64-0.2.0-launcher-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

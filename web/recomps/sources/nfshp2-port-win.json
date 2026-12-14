@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ZloiKILLER/nfshp2-port-win",
+  "name": "nfshp2-port-win",
+  "game": "Need for Speed: Hot Pursuit 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Need for Speed: Hot Pursuit 2 Blackbox PS2 version recompiled to Windows",
+    "license": "NOASSERTION",
+    "stars": 167,
+    "release": "0.17",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "speed.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

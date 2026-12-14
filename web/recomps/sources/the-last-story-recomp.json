@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mjuarbe23/The-Last-Story-Recomp",
+  "name": "The-Last-Story-Recomp",
+  "game": "Last Story",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Unofficial native PC recompilation of The Last Story (Wii), featuring OpenGL and Vulkan rendering, enhanced graphics, customizable settings, and offline installation using original NTSC-U game files.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "TLS_v0.1.0_Extracted_Folder_Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

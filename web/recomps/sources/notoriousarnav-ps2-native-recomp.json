@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "NotoriousArnav/ps2-native-recomp",
+  "name": "ps2-native-recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "PS2 native recompiler: turn a disc you own into a native PC program, with a cross-platform GUI launcher",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "ps2-native-recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

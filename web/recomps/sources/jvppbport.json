@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jonnisvibes/jvppbport",
+  "name": "jvppbport",
+  "game": "Pokémon Pinball: Ruby & Sapphire",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A static camera, full table view port of PPB Ruby and Sapphire for the GBA on PC and Android!",
+    "license": "NOASSERTION",
+    "stars": 32,
+    "release": "v0.4.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "JVPPBPort-0.4.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

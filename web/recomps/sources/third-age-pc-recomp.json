@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "brandongillespie17-jpg/third-age-pc-recomp",
+  "name": "third-age-pc-recomp",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental PC recompilation project for The Lord of the Rings: The Third Age (GBA). Requires user-supplied game data.",
+    "license": null,
+    "stars": 0,
+    "release": "windows-preview-hd-2026-10-26",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "third-age-pc-windows-x64-preview-4beaa8d235b3-ringbearer.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

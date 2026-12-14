@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "DuarttBR/RGARAGE-HUB-Releases",
+  "name": "RGARAGE-HUB-Releases",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp"
+    ],
+    "description": "RGARAGE HUB — todos os ports e recompilações de jogos num hub só, com cara de console · every game port and recompilation in one console-style hub (downloads)",
+    "license": null,
+    "stars": 0,
+    "release": "v1.4.2",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "RGARAGE-HUB-1.4.2-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

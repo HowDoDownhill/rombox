@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ArnautDaniel/OpenHuey",
+  "name": "OpenHuey",
+  "game": "Haunting Ground",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Haunting Ground (PS2) decompilation, PC port, and actor-based rewrite",
+    "license": "GPL-3.0",
+    "stars": 51,
+    "release": "openhuey-latest",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "openhuey-0.3.4-5ca33de-windows-x64.zip",
+      "linux": "openhuey-0.3.4-5ca33de-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

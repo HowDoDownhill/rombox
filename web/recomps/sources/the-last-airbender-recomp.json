@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "PedroVitor-Dev/The_Last_Airbender_Recomp",
+  "name": "The_Last_Airbender_Recomp",
+  "game": "Avatar: The Last Airbender",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Avatar - the Last Airbender - GBA - Recomp",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.0.3",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "AvatarRecomp-v0.0.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

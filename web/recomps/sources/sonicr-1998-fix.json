@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Carlmundo/SonicR-1998-Fix",
+  "name": "SonicR-1998-Fix",
+  "game": "Fixes the Sonic R 1998",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Fixes the Sonic R 1998 PC port",
+    "license": null,
+    "stars": 3,
+    "release": "1.0",
+    "released": "2025-06-19",
+    "files": {
+      "windows": "SonicR-1998-Fix.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

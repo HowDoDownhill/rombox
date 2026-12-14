@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "vibepollionkun/Natsuiro_recomp",
+  "name": "Natsuiro_recomp",
+  "game": "Natsuiro High School: Seishun Hakusho",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-03",
+    "files": {
+      "linux": "Natsuiro-v0.1.0-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

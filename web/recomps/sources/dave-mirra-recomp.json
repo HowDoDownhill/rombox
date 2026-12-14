@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ADHD-TISM/Dave-Mirra-Recomp",
+  "name": "Dave-Mirra-Recomp",
+  "game": "Dave Mirra Freestyle BMX",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Dave Mirra Freestyle BMX (PS1) for Windows. Bring your own disc image.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.2.13",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DaveMirraFreestyleBMX-v1.2.13-Windows-x64.zip",
+      "linux": "DaveMirraFreestyleBMX-v1.2.13-Linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

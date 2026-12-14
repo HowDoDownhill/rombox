@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Darhkfox/busters-hidden-treasure-pc",
+  "name": "busters-hidden-treasure-pc",
+  "game": "Tiny Toon Adventures: Buster's Hidden Treasure",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A native PC port of Tiny Toon Adventures: Buster's Hidden Treasure (Sega Mega Drive / Genesis). Widescreen, save states, filters, and an in-game menu. Bring your own US ROM.",
+    "license": null,
+    "stars": 22,
+    "release": "v1.2",
+    "released": "2026-09-23",
+    "files": {
+      "windows": "Busters-Hidden-Treasure-PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

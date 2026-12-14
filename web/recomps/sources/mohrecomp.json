@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Cr1TiKa7/MOHRecomp",
+  "name": "psxrecomp.ico",
+  "game": "Medal of Honor",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.2",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "moh-pal-0.1.2-windows-x64.zip",
+      "linux": "moh-pal-0.1.2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

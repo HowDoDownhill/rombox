@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "BatMahn/HeavyGear-Port",
+  "name": "Heavy Gear Native Port",
+  "game": "Heavy Gear",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Port of the 1997 Win9x version of Heavy Gear to modern OSes.",
+    "license": "GPL-2.0",
+    "stars": 3,
+    "release": "v1.4.8",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "hg-port-windows-x64.zip",
+      "linux": "hg-port-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "zer0ducksgiven/Forza-Motorsport-2-ReGPU",
+  "name": "Forza-Motorsport-2-ReGPU",
+  "game": "Forza Motorsport 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Forza Motorsport 2: static recompilation of the CPU code and a native D3D12 renderer",
+    "license": "MIT",
+    "stars": 94,
+    "release": "v0.15.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "FM2-Setup-0.15.1.exe",
+      "linux": "FM2-Linux-0.15.1.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

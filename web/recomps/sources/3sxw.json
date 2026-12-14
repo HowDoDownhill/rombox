@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "guimaraf/3sxw",
+  "name": "3sxw",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Hard Fork to 3sx",
+    "license": "AGPL-3.0",
+    "stars": 76,
+    "release": "v1.1.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "3SX-v1.1.2-x64-windows.zip",
+      "linux": "3SX-v1.1.2-x64-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

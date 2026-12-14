@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "nathanialf/ico-pc",
+  "name": "ico-pc",
+  "game": "ICO",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC, Android, iOS and macOS port of the ICO (PS2) decompilation (nathanialf/ico): Windows, Linux, Steam Deck, Android, iPhone via LiveContainer and Apple-silicon Mac (contributed). Contains no game data.",
+    "license": "NOASSERTION",
+    "stars": 644,
+    "release": "v0.12.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ico-pc-v0.12.4-win-portable.zip",
+      "linux": "ico-pc-v0.12.4-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

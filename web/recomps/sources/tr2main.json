@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Arsunt/TR2Main",
+  "name": "TR2Main",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tomb Raider II Injector Dynamic Library",
+    "license": "GPL-3.0",
+    "stars": 205,
+    "release": "v0.9.0",
+    "released": "2023-06-05",
+    "files": {
+      "windows": "TR2Main_v0.9.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

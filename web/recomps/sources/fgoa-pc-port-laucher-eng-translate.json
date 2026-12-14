@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "solyer1/FGOA-Pc-port-Laucher-Eng-Translate",
+  "name": "FGOA-Pc-port-Laucher-Eng-Translate",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v.1.0",
+    "released": "2026-09-14",
+    "files": {
+      "windows": "FGO_Launcher_English_Patch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

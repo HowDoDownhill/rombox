@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "dubrovskiy-yevhen-stakelogic/gt-2-pc",
+  "name": "gt-2-pc",
+  "game": "Gran Turismo 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "A native C++ port of Gran Turismo 2 for Web, Steam Deck, MacOS, Windows PC, PCVR and Quest 3 Standalone VR",
+    "license": "MIT",
+    "stars": 248,
+    "release": "v1.1.1",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "GT2-1.1.1-windows-x64.zip",
+      "linux": "GT2-1.1.1-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

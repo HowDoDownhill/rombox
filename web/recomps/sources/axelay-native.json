@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "joehonko/axelay-native",
+  "name": "axelay-native",
+  "game": "Axelay",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Unofficial native port of Axelay; builds its assets from your own ROM",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.1.2",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Axelay-Native-win-x64.zip",
+      "linux": "Axelay-Native-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

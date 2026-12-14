@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "SamSteProjects/legend-of-legaia-recomp",
+  "name": "legend-of-legaia-recomp",
+  "game": "Legend of Legaia",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 27,
+    "release": "v0.1.7-diagnostic-playtest",
+    "released": "2026-08-27",
+    "files": {
+      "windows": "LegaiaRecomp-windows-x64-v0.1.7-diagnostic-playtest.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

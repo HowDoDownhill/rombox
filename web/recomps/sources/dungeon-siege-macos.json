@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Joshspeakman/dungeon-siege-macos",
+  "name": "dungeon-siege-macos",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Dungeon Siege (GOG or Steam 1.11.1) natively on Apple Silicon Macs: download the app, drop in your own copy, and it builds the game on your Mac. Cross-play multiplayer, Legends of Aranna, EAX",
+    "license": "MIT",
+    "stars": 3,
+    "release": "beta-4",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Dungeon-Siege.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

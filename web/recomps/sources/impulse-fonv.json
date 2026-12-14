@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ImpulsiveFun/Impulse-FONV",
+  "name": "Impulse-FONV",
+  "game": "Fallout: New Vegas built through static",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An independent Android ARM64 port of Fallout: New Vegas built through static recompilation, with touch controls, Bluetooth controller support, official DLC, and basic mod support. Build locally on Windows using your own PC copy.",
+    "license": "MIT",
+    "stars": 12,
+    "release": "v0.2-soource-preview",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "Release-V0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

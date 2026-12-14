@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "itsbybanshee/wwe2k16-pc",
+  "name": "wwe2k16-pc",
+  "game": "WWE 2K16",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "WWE 2K16 on PC recomp!",
+    "license": null,
+    "stars": 24,
+    "release": "v1.1.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "WWE2K16-PC-v1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/resident-evil-directors-cut-recomp",
+  "name": "resident-evil-directors-cut-recomp",
+  "game": "Resident Evil: Director's Cut",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Resident Evil: Director's Cut (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "resident-evil-directors-cut-0.1.0-windows-x64.zip",
+      "linux": "resident-evil-directors-cut-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "gooner-team/kar-recomp",
   "host": "gitlab.com",
   "name": "kar-recomp",
-  "game": null,
+  "game": "Kirby Air Riders",
   "origin": "switch2",
   "igdb": null,
   "found": {

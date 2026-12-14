@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "ChronoRixun/show-pc-launcher",
+  "name": "show-pc-launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Launcher for PC ports of MLB The Show - 20, 23, 24, and 26.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v1.9.7",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "show-pc-1.9.7-win64-native-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

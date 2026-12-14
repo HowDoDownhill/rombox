@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "HighDrexler/Gen-3-inspired-UI-overhaul-for-Gen1Recomp",
+  "name": "Gen-3-inspired-UI-overhaul-for-Gen1Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gen 3 inspired UI overhaul for Gen1Recomp. Download .zip and install into gen1recomp launcher.",
+    "license": null,
+    "stars": 10,
+    "release": "v3.0.0",
+    "released": "2026-09-06",
+    "files": {
+      "windows": "Gen-3-inspired-UI-overhaul-v3.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

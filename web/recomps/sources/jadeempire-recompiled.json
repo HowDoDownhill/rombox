@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/JadeEmpire-Recompiled",
+  "name": "JadeEmpire-Recompiled",
+  "game": "Jade Empire",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Jade Empire (original Xbox) by static recompilation. Installer builds it from your own disc image; no game files included.",
+    "license": "NOASSERTION",
+    "stars": 16,
+    "release": "v0.6.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "JadeEmpire-Recompiled-v0.6.0-Windows-x64.zip",
+      "linux": "JadeEmpire-Recompiled-v0.6.0-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

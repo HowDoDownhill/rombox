@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "billtookahit420/Recomp-RA-Installer",
+  "name": "Recomp-RA-Installer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "RecompRAInstaller.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

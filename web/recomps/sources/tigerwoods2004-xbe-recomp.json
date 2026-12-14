@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "projectedan/TigerWoods2004-XBE-Recomp",
+  "name": "TigerWoods2004-XBE-Recomp",
+  "game": "Tiger Woods PGA Tour 2004",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Tiger Woods PGA Tour 2004 Xbox Native Port",
+    "license": "GPL-3.0",
+    "stars": 16,
+    "release": "v0.7.2-beta",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "TW2004.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

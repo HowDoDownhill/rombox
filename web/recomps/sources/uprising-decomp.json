@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "pdromnt/uprising_decomp",
+  "name": "uprising_decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "decomp in:name"
+    ],
+    "description": "A RE/Decomp of Uprising: Join or Die",
+    "license": null,
+    "stars": 3,
+    "release": "0.3",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "uprising-0.3-windows-x64.zip",
+      "linux": "uprising-0.3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

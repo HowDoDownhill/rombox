@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "SulphurS16/AC4-Port",
   "name": "AC4-Port",
-  "game": null,
+  "game": "Armored Core 4",
   "origin": "ps3",
   "igdb": null,
   "found": {

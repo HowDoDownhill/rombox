@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "IlluminaeX/Recompful-Joe-2",
+  "name": "Recompful-Joe-2",
+  "game": "Viewtiful Joe 2",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Recompful Joe 2: Viewtiful Joe 2 (GameCube) PC port by static recompilation. Bring your own disc.",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v1.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "RecompfulJoe2-1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

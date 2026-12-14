@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Flankrat/RecompArch",
+  "name": "RecompArch",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Static recompiler for multiple consoles with a friendly frontend",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "release": "v0.1.49",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "RecompArch-v0.1.49-windows-x64.zip",
+      "linux": "RecompArch-v0.1.49-linux-x86_64-update.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "reason": "It's a recompiler or toolchain, not a recomp of a game."
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "CaiusCodes/Hexic-HD-XBLA-PC-Recomp",
   "name": "Hexic-HD-XBLA-PC-Recomp",
-  "game": null,
+  "game": "Hexic HD",
   "origin": "x360",
   "igdb": null,
   "found": {

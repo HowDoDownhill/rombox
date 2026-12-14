@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Emill/ido-static-recomp",
+  "name": "ido-static-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "IDO static recomp",
+    "license": null,
+    "stars": 18,
+    "release": "per-function",
+    "released": "2021-09-21",
+    "files": {
+      "linux": "ido-5.3-recomp-ubuntu-latest.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

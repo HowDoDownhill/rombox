@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "rac08241988/IncredibleCrashDummies-Recomp",
+  "name": "IncredibleCrashDummies-Recomp",
+  "game": "The Incredible Crash Dummies",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows PC port of The Incredible Crash Dummies (SNES) via snesrecomp. Bring your own ROM; no game code included.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.2.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "IncredibleCrashDummies-SNESRecomp-windows-x64-v0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

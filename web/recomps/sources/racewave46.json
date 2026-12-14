@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "DomazinUS/RaceWave46",
+  "name": "RaceWave46",
+  "game": "Wave Race 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An AI-assisted Wave Race 64 recompilation for Windows, with modern graphics and expanded local multiplayer.",
+    "license": "NOASSERTION",
+    "stars": 150,
+    "release": "v1.0.0",
+    "released": "2026-09-16",
+    "files": {
+      "windows": "RaceWave46-Windows-x64-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

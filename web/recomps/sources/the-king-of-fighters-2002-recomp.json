@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/The-King-of-Fighters-2002-Recomp",
+  "name": "The-King-of-Fighters-2002-Recomp",
+  "game": "King of Fighters 2002",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of The King of Fighters 2002 for Windows x64 and Steam Deck/Linux using neogeorecomp. The 68000 program runs as generated C; Z80/YM2610 sound and MVS hardware are modelled. Includes the M1 bank-mapping audio repair and verified builds. ROMs/BIOS are not included",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "KOF.2002-Windows-x64.zip",
+      "linux": "KOF.2002-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

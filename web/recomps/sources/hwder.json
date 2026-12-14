@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "blocker-3/HWDER",
+  "name": "HWDER",
+  "game": "Hyrule Warriors: Definitive Edition",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Hyrule Warriors: Definitive Edition Recomp (HWDE) - static recompilation of the Switch game to a native Windows executable",
+    "license": "NOASSERTION",
+    "stars": 156,
+    "release": "v0.3.7-rc2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "HWDER-setup-v0.3.7-rc2.zip",
+      "linux": "HWDER-linux-x86_64-v0.3.7-rc2.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of PDEYVID/HWDER---mod-pt-br",
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true
+}

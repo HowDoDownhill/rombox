@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "sethlikepie/Gow2HD-Windows",
+  "name": "Gow2HD-Windows",
+  "game": "God of War II",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of God of War 2 HD from ps3 to windows",
+    "license": "MIT",
+    "stars": 50,
+    "release": "v0.1.0",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "Gow2HD-Windows.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

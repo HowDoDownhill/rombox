@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "danielgomesvieira2000/body-harvest-recomp",
+  "name": "body-harvest-recomp",
+  "game": "Body Harvest",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Body Harvest: Recompiled - a native PC port of Body Harvest (N64) built with N64Recomp, RT64 and RecompFrontend. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 34,
+    "release": "v0.1.0",
+    "released": "2026-09-17",
+    "files": {
+      "windows": "body-harvest-recomp-0.1.0-windows-x64.zip",
+      "linux": "body-harvest-recomp-0.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

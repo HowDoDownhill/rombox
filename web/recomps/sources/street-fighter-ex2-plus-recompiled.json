@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "strider973/Street-Fighter-EX2-Plus-Recompiled",
+  "name": "Street-Fighter-EX2-Plus-Recompiled",
+  "game": "Street Fighter EX2 Plus",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Street Fighter EX2 Plus (PS1, SLUS-01105) on psxrecomp",
+    "license": null,
+    "stars": 33,
+    "release": "v0.1.0",
+    "released": "2026-08-29",
+    "files": {
+      "windows": "sfex2p-0.1.0-windows-x64.zip",
+      "linux": "sfex2p-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "DenzoNL/open-freestyle-bmx",
+  "name": "open-freestyle-bmx",
+  "game": "Dave Mirra Freestyle BMX",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native, open-source port of the 2000 PC BMX classic: fully rewritten in C, verified against the original, 64-bit, SDL3. Windows and Android, any resolution and frame rate. Requires your own copy of the game.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "OpenFreestyleBMX-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

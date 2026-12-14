@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "dethrace-labs/dethrace",
+  "name": "dethrace",
+  "game": "Carmageddon",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Reverse engineering the 1997 game \"Carmageddon\"",
+    "license": "GPL-3.0",
+    "stars": 1267,
+    "release": "v0.11.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "dethrace-v0.11.0-windows-x64.zip",
+      "linux": "dethrace-v0.11.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

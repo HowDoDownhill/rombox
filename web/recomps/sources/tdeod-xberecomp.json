@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "CharlieSteal/TDEOD-XBERecomp",
+  "name": "TDEOD-XBERecomp",
+  "game": "Test Drive: Eve of Destruction",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "xberecomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "An XBERecomp-based native PC port of the Xbox version of Test Drive: Eve of Destruction",
+    "license": null,
+    "stars": 0,
+    "release": "0.8.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "TDEOD.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

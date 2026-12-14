@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "miroslavdanutalexandru-alt/shaderscan",
+  "name": "shaderscan",
+  "game": "Offline shader-cache seeder for",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Offline shader-cache seeder for statically recompiled PS3 games: finds the RSX shaders in your own game files and pre-fills the cache, so the Resistance 1/2/3 PC ports stutter less on first play (RPCS3 Vulkan + R1 D3D12)",
+    "license": "GPL-2.0",
+    "stars": 14,
+    "release": "v1.0.13",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "shaderscan.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

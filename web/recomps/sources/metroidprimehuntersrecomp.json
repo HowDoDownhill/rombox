@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "mstan/MetroidPrimeHuntersRecomp",
+  "name": "MetroidPrimeHuntersRecomp",
+  "game": "Metroid Prime Hunters",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 296,
+    "release": "v0.8.3",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "MetroidPrimeHuntersRecomp-windows-x64-v0.8.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "krixsan/Basara-4-Sumeragi-Native-PC",
+  "name": "Basara-4-Sumeragi-Native-PC",
+  "game": "Sengoku BASARA 4 Sumeragi",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Sengoku Basara 4 Sumeragi — Native x86_64 PC Execution & Vulkan 1.3 Presentation Engine",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "release": "v2.1.2",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Basara4_Sumeragi_PC_v2.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

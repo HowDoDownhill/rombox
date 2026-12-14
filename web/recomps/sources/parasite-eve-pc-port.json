@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "FeverDreams420/parasite-eve-pc-port",
+  "name": "parasite-eve-pc-port",
+  "game": "parasite eve 1",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "native pc port of parasite eve 1 for the ps1",
+    "license": null,
+    "stars": 3,
+    "release": "v0.5",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "parasite-eve-pc-port-v0.5-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

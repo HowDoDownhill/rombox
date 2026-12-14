@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "fungalspores/prototype-switch",
+  "name": "prototype-switch",
+  "game": "Prototype and Prototype 2 for Nintendo Switch",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Prototype and Prototype 2 (Xbox 360) for Nintendo Switch: static recompilation with ReXGlue, native Vulkan renderer. Free, not for sale. No game files.",
+    "license": "GPL-3.0",
+    "stars": 44,
+    "release": "v1.5.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "Prototype-Switch-1.5.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

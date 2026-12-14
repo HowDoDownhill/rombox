@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "KaikoClanworth1/buffy-tvs-xbox-pc",
+  "name": "buffy-tvs-xbox-pc",
+  "game": "Buffy the Vampire Slayer",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Buffy the Vampire Slayer (Xbox, 2002). Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.0.2",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Buffy-the-Vampire-Slayer-PC-v0.0.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

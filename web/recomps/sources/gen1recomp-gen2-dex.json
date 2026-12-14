@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "eduardocalafell/gen1recomp-gen2-dex",
+  "name": "gen1recomp-gen2-dex",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Complete Johto Pokedex (#152-251) for Gen1Recomp - real stats, Dark/Steel typing, Crystal sprites, thematic wild placement",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.2.2",
+    "released": "2026-08-09",
+    "files": {
+      "windows": "gen2_dex-1.2.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

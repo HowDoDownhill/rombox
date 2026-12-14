@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/YoNoidRecomp",
+  "name": "YoNoidRecomp",
+  "game": "Yo! Noid",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Yo! Noid (NES) recompiled for PC: 240 Hz smooth motion, no flicker. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "YoNoidRecomp-Windows-x64.zip",
+      "linux": "YoNoidRecomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

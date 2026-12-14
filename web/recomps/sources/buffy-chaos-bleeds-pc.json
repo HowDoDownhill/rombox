@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "KaikoClanworth1/buffy-chaos-bleeds-pc",
+  "name": "buffy-chaos-bleeds-pc",
+  "game": "Buffy the Vampire Slayer: Chaos Bleeds",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Buffy the Vampire Slayer: Chaos Bleeds (Xbox). Bring your own disc.",
+    "license": null,
+    "stars": 55,
+    "release": "v1.0.3",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "Buffy-Chaos-Bleeds-PC-v1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

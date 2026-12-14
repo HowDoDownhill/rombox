@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "owallzz/moonsprout",
+  "name": "moonsprout",
+  "game": "Pikmin 2",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of Pikmin 2 for Linux, Windows and macOS, built on the projectPiki decomp. Bring your own disc.",
+    "license": "CC0-1.0",
+    "stars": 2,
+    "release": "v0.1.0-rc.4",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "Moonsprout-0.1.0-rc.4-windows-x64-portable.zip",
+      "linux": "Moonsprout-0.1.0-rc.4-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

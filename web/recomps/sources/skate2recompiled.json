@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "cookingwithsimon/Skate2Recompiled",
+  "name": "Skate2Recompiled",
+  "game": "Skate 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 12,
+    "release": "v0.2.0",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "Skate2-PC-v0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

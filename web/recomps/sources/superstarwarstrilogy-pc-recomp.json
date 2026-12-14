@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "scandro1d/SuperStarWarsTrilogy-PC-recomp",
   "name": "SuperStarWarsTrilogy-PC-recomp",
-  "game": null,
+  "game": "Super Star Wars",
   "origin": "snes",
   "igdb": null,
   "found": {

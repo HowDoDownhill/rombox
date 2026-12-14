@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "cmyksoda/SMG-3DS",
+  "name": "SMG-3DS",
+  "game": "Super Mario Galaxy to the New 3DS",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Unfinished native port of Super Mario Galaxy to the New 3DS, made possible by the open-source project \"Petari\" by the SMGCommunity. Archived.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.1.0",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "SMG-3DS-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  }
+}

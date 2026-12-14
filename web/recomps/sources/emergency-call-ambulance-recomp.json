@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "thefixinhixon/emergency-call-ambulance-recomp",
+  "name": "Emergency Call Ambulance Recomp",
+  "game": "Emergency Call Ambulance",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Sega's Emergency Call Ambulance (Model 3, 1999) to native x86-64 for Linux and Windows, built on Supermodel",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "release": "v0.2.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "eca-v0.2.1-windows-x86_64.zip",
+      "linux": "eca-v0.2.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

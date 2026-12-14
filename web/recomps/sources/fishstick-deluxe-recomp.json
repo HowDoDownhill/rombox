@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lowttaperfade/Fishstick-Deluxe-ReComp",
+  "name": "Fishstick-Deluxe-ReComp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "The greatest recomp ever, it has custom mods, custom music, and it was originally a mobile game, this fully ports it to pc as a native javascript app.",
+    "license": null,
+    "stars": 0,
+    "release": "Greatest-ReComp-EVER",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "Fishstick.Deluxe.-.ReComp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

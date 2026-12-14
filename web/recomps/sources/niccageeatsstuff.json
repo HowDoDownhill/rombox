@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "jhonnystene/NicCageEatsStuff",
+  "name": "NicCageEatsStuff",
+  "game": "Nic Cage Eats Stuff",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of Nic Cage Eats Stuff. No longer under active development.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "1.3.2",
+    "released": "2023-09-30",
+    "files": {
+      "windows": "NicCageEatsStuff.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

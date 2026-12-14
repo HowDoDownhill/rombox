@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "andusro5-sketch/flimbos-quest-recomp",
+  "name": "flimbos-quest-recomp",
+  "game": "Flimbo's Quest",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Flimbo's Quest (C64, 1990): cycle-exact C64 core running your own original cassette, SDL2/reSID, widescreen, controller support. No game data included.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.4.7",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "FlimbosQuest-v0.4.7-Windows-x64.zip",
+      "linux": "FlimbosQuest-v0.4.7-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

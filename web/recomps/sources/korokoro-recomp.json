@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "elprogramadorloco-arch/korokoro-recomp",
+  "name": "korokoro-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.1",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "KoroKoroRecomp-v0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

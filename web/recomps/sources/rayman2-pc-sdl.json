@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Torisutan/rayman2-pc-sdl",
+  "name": "rayman2-pc-sdl",
+  "game": "Rayman 2: The Great Escape",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Portable engine fork of rayman2-pc-decomp for Windows, Linux and other systems (planned) (Rayman 2 PC decompilation)",
+    "license": null,
+    "stars": 22,
+    "release": "test-issue6-c61f704",
+    "released": "2026-12-13",
+    "files": {
+      "linux": "rayman2-pc-sdl-0.6.3+git41.gc61f704-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

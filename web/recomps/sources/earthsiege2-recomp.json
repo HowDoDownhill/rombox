@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/earthsiege2-recomp",
+  "name": "earthsiege2-recomp",
+  "game": "Earth Siege 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Earth Siege 2 (Dynamix, 1996) statically recompiled to native C on pcrecomp's native32. Bring your own CD.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "ES2-Recomp-Installer-windows-x64.exe",
+      "linux": "ES2-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

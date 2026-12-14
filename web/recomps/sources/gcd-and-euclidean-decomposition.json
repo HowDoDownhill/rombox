@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "huka173/gcd-and-euclidean-decomposition",
+  "name": "gcd-and-euclidean-decomposition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "GCD with linear Euclidean decomposition",
+    "license": null,
+    "stars": 0,
+    "release": "algo",
+    "released": "2025-10-06",
+    "files": {
+      "windows": "gcd-euclidean-decomposition.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

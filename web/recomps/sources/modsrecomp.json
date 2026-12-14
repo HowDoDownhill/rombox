@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "TheIntruder666/ModsRecomp",
+  "name": "ModsRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name"
+    ],
+    "description": "Mods for various video game recompilations",
+    "license": null,
+    "stars": 0,
+    "release": "Dusklight_Mod_Playable_True_Midna_V_1.5",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "True.Midna.V1_5.Multiplayer.Coop.Model.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

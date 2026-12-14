@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "centollOS/SwitchWakerHD",
+  "name": "SwitchWakerHD",
+  "game": "Wind Waker HD",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Wind Waker HD (Wii U) static recompilation for Nintendo Switch, deko3d renderer. Requires your own game dump.",
+    "license": "MPL-2.0",
+    "stars": 341,
+    "release": "v1.3.0",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "SwitchWakerHD-Installer.exe",
+      "linux": "SwitchWakerHD-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

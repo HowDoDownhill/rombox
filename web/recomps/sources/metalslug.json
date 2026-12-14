@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/metalslug",
+  "name": "metalslug",
+  "game": "Metal Slug (1996)",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Metal Slug (1996) statically recompiled to native C on the neogeorecomp Neo Geo toolkit. Bring your own ROMs.",
+    "license": "MIT",
+    "stars": 15,
+    "release": "v0.1.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "Metal-Slug-Installer-windows-x64.exe",
+      "linux": "Metal-Slug-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

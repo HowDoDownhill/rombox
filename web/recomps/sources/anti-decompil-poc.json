@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lityrgia/anti_decompil_poc",
+  "name": "anti_decompil_poc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 8,
+    "release": "v1.0",
+    "released": "2026-08-25",
+    "files": {
+      "windows": "anti_decompil_poc.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "PocketLucho/NBA-JAM---Recompiled",
+  "name": "NBA-JAM---Recompiled",
+  "game": "NBA Jam Tournament Edition",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "release": "v2026.12.04",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "NBAJamRecomp-windows-x64.zip",
+      "linux": "NBAJamRecomp-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

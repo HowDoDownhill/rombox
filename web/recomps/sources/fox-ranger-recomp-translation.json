@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "second-save/fox-ranger-recomp-translation",
+  "name": "fox-ranger-recomp-translation",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation + English translation of Fox Ranger (폭스레인저, Soft Action, 1992, DOS) to native C for macOS / Linux / Windows. Bring your own game files.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "FoxRanger-1.0.0-win64.zip",
+      "linux": "FoxRanger-1.0.0-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Rage-of-the-Dragons-Recomp",
+  "name": "Rage-of-the-Dragons-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static-recompilation project for SNK/Evoga's Rage of the Dragons, built on neogeorecomp. Source, ROM-preparation tooling and packaging for Windows x64 and Steam Deck; no ROMs, BIOS or CMake files included. Verified 13.2M native blocks with 0 mismatches; Steam Deck hardware validation pending. PolyForm Noncommercial 1.0.0.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "ROTD-Windows-x64.zip",
+      "linux": "ROTD-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

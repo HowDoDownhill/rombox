@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "eigeen/mhws-tex-decompressor",
+  "name": "mhws-tex-decompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A tool to make a pak with uncompressed textures for MHWilds.",
+    "license": "GPL-3.0",
+    "stars": 100,
+    "release": "v0.3.2",
+    "released": "2026-02-19",
+    "files": {
+      "windows": "mhws-tex-decompressor-0.3.2-x86_64-pc-windows-msvc.zip",
+      "linux": "mhws-tex-decompressor-0.3.2-x86_64-unknown-linux-gnu.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

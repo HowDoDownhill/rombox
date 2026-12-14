@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/broken-sword-the-shadow-of-the-templars-recomp",
+  "name": "broken-sword-the-shadow-of-the-templars-recomp",
+  "game": "Broken Sword: The Shadow of the Templars",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Broken Sword: The Shadow of the Templars (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "broken-sword-the-shadow-of-the-templars-0.1.0-windows-x64.zip",
+      "linux": "broken-sword-the-shadow-of-the-templars-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

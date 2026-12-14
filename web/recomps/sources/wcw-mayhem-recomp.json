@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dotGrx/WCW-Mayhem-RECOMP",
+  "name": "WCWMayhemRecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "release": "recomp",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "WCW-Mayhem-Recomp-v0.1.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "lvmaozilinke/MetalMax3-Recompiled",
+  "name": "MetalMax3-Recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.1.0-r2r",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "MetalMax3-Recompiled-R2R-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

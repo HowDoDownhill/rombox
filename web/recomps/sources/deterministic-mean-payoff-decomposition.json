@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "DannyExperiments/deterministic-mean-payoff-decomposition",
+  "name": "deterministic-mean-payoff-decomposition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A three-state counterexample to deterministic safety–liveness decomposition for lower and upper mean payoff.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "deterministic-mean-payoff-decomposition-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

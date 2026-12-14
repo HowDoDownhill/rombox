@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "golem-and-kiln/golem",
+  "name": "golem",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Golem - Controller-first handheld & desktop frontend launcher for Kiln PC ports (SteamOS / Linux / Windows).",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "golem-v0.1.0-beta",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Golem-v0.1.0-beta-win-x64.zip",
+      "linux": "Golem-v0.1.0-beta-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

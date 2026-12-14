@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "msantana-01/Metal-Gear-Ghost-Babel-Recomp",
+  "name": "Metal Gear Ghost Babel Recomp",
+  "game": "Metal Gear: Ghost Babel",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Run Metal Gear Solid: Ghost Babel (Game Boy Color) as a native PC program. You supply your own ROM; this ships tools only.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.10.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "ghost-babel-tools-windows-x86_64-0.10.0.zip",
+      "linux": "ghost-babel-tools-linux-x86_64-0.10.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "SlickAmogus/GTAAdvanceRecomp",
+  "name": "GTAAdvanceRecomp",
+  "game": "Grand Theft Auto Advance",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Grand Theft Auto Advance (GBA) static recompilation for PC using gbarecomp, with modern controls. Bring your own ROM and BIOS; no game data included.",
+    "license": null,
+    "stars": 8,
+    "release": "v0.1.2",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "GTAAdvance-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

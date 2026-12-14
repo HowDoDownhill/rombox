@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "VinceIP/fci-recomp",
+  "name": "fci-recomp",
+  "game": "Far Cry Instincts",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 97,
+    "release": "v0.4.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "fci-recomp-0.4.0.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

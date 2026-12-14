@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SpeedyJustice2/Ridge-Racer-PSP-Static-Recomp",
+  "name": "Ridge-Racer-PSP-Static-Recomp",
+  "game": "Ridge Racer",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "This is a fan made static recomp of Ridge Racer for the PSP!",
+    "license": "NOASSERTION",
+    "stars": 42,
+    "release": "beta1.4",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

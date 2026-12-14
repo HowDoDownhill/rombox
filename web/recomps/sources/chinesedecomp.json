@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "LeftistTachyon/ChineseDecomp",
+  "name": "ChineseDecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A collage of files I used to assist in my LLM exploration of decomposing Chinese characters",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1",
+    "released": "2023-11-26",
+    "files": {
+      "windows": "corpus.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

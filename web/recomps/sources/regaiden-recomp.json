@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "sergiomanzur/regaiden-recomp",
+  "name": "regaiden-recomp",
+  "game": "Resident Evil Gaiden",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native static C/C++ recompilation of Resident Evil Gaiden (GBC) for PC with True Widescreen, 2D Dynamic Lighting, Retro Horror Shaders, and HD Texture Pack support",
+    "license": "MIT",
+    "stars": 68,
+    "release": "v0.4.2",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "Resident_Evil_Gaiden_Recomp_v0.4.2_Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

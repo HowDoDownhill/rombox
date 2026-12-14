@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "brunosollar/decompiled-scripts",
+  "name": "decompiled-scripts",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompiled scripts from RDR2, RDO, GTAV and GTAO.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-01-06",
+    "files": {
+      "windows": "gta5_script_rel.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

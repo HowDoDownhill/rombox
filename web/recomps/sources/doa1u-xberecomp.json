@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "vini1264/DOA1U-XBERecomp",
+  "name": "DOA1U-XBERecomp",
+  "game": "Dead or Alive Ultimate",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "xberecomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial original Xbox version PC port of Dead or Alive 1 Ultimate via static recompilation.",
+    "license": "MIT",
+    "stars": 14,
+    "release": "DOA1U-XBERecomp-V3",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "DOA1U-XBERecomp.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

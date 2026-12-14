@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "cdleveille/thug-pc-port",
+  "name": "thug-pc-port",
+  "game": "Tony Hawk's Underground",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native Windows and Linux port of Tony Hawk's Underground (2003), built by statically recompiling the original Xbox executable into C with the xboxrecomp toolkit.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-13",
+    "files": {
+      "linux": "thug-pc-port-0.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

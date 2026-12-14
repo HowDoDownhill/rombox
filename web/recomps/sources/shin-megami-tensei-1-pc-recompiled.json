@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "StarHelel/Shin-Megami-Tensei-1-PC-Recompiled",
+  "name": "Shin-Megami-Tensei-1-PC-Recompiled",
+  "game": "Shin Megami Tensei",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "topic:pc-port",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PC port of Shin Megami Tensei (PS1) by static recompilation (PSXRecomp). No game files included.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0-teste",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "SMT1_pc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

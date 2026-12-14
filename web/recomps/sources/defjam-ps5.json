@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "elripalda/defjam-ps5",
+  "name": "Def Jam: Fight for NY — Recompiled",
+  "game": "Def Jam: Fight for NY",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Def Jam: Fight for NY REMASTERED for PS5, built on Vlad Yanhursky's DefJamFFNY-recomp",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "1.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "PPSA92046.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

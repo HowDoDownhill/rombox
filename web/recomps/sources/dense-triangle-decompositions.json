@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "jtraverso/dense-triangle-decompositions",
+  "name": "dense-triangle-decompositions",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Integral triangle decompositions and maximum-entropy enumeration in dense simplicial complexes. Bilingual preprints and shared Lean 4 companion.",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "release": "paper-c-v1.0-corrected",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "rigidity-preprint-1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "celophi/lom-native",
+  "name": "lom-native",
+  "game": "Legend of Mana",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Source port for the game Legend of Mana built using the lom-decomp project",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v1.8.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "lom-native-1.8.0-windows-x64.zip",
+      "linux": "lom-native-1.8.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

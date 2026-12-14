@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "chaotix359/Super-Hang-On-Ultimate",
+  "name": "Super-Hang-On-Ultimate",
+  "game": "Super Hang-On",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native recomp of the Arcade version of Super Hang-On with the Mega Drive 'Original' Mode modded in",
+    "license": "MIT",
+    "stars": 35,
+    "release": "v0.9.34",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "SuperHangOnUltimate-Windows-Installer-0.9.34.exe",
+      "linux": "SuperHangOnUltimate-Linux-Installer-0.9.34.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

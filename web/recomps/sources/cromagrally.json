@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jorio/CroMagRally",
+  "name": "CroMagRally",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The wildest racing game since man invented the wheel!",
+    "license": "NOASSERTION",
+    "stars": 179,
+    "release": "3.0.1",
+    "released": "2024-02-07",
+    "files": {
+      "windows": "CroMagRally-3.0.1-windows-x64.zip",
+      "linux": "CroMagRally-3.0.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

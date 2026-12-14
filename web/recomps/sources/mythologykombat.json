@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "PAumedes/MythologyKombat",
+  "name": "psxrecomp.ico",
+  "game": "Mortal Kombat Mythologies: Sub-Zero",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native Windows 11 port of Mortal Kombat Mythologies: Sub-Zero (PS1, NTSC-U), statically recompiled with PSXRecomp. Fan project; bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "MythologyKombat-0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "tools81/nfl-head-coach-09-static-recomp",
+  "name": "nfl-head-coach-09-static-recomp",
+  "game": "NFL Head Coach 09",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of NFL Head Coach 09 (Xbox 360) to native Windows. Bring your own disc image.",
+    "license": "NOASSERTION",
+    "stars": 26,
+    "release": "v1.12.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "HC09Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

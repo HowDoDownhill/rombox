@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "EAspotifi/Pkg-Editor-2026",
+  "name": "Pkg-Editor-2026",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Huge thanks to the original author of Pkg-Editor. Unable to reach them, this version was created independently solely to bring a native port to Linux. All credit for the original logic goes to the rightful creator.",
+    "license": "LGPL-3.0",
+    "stars": 0,
+    "release": "v2026.1.0",
+    "released": "2026-10-09",
+    "files": {
+      "windows": "PkgEditor-Windows-v2026.1.0.rar",
+      "linux": "PkgEditor-Linux-v2026.1.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

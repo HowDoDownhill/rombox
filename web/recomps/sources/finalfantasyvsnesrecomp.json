@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "brainWave4/FinalFantasyVSNESRecomp",
+  "name": "FinalFantasyVSNESRecomp",
+  "game": "Final Fantasy V",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.3.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "FFV-win-x86_64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

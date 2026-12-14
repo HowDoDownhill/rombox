@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kesss3/HARD-EDGE-COOP",
+  "name": "HARD-EDGE-COOP",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.9.23",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "HardEdge-Coop-v0.9.23.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

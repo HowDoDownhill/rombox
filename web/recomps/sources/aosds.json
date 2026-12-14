@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Sinon-Hecate-II/AOSDS",
+  "name": "Advanced Orbital Strike DS",
+  "game": "Advance Wars: Dual Strike",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"native port\" in:description"
+    ],
+    "description": "Advanced Orbital Strike DS is a native port of DS game known as Advance Wars Dual Strike or AWDS for short",
+    "license": "CC0-1.0",
+    "stars": 4,
+    "release": "v2.78.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "AOSDS-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

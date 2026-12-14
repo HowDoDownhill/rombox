@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "MaxDeadBear/Re-Cherry",
+  "name": "Re-Cherry",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 89,
+    "release": "beta",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "re-cherry.Beta.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

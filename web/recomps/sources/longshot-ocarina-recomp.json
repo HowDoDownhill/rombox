@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "longshot-hookshot/Longshot-Ocarina-Recomp",
+  "name": "Longshot-Ocarina-Recomp",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name"
+    ],
+    "description": "Longshot Ocarina Recomp statically translates Switch 2 Ocarina of Time ARM64 code into a native Vulkan PC binary via Team MagicBean's pipeline, supporting pre-bloom DLAA, FSR upscaling, modding hooks, and uncapped framerates.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v3.1.1",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "Longshot-Ocarina-v3.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

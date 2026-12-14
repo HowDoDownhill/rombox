@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Cracko298/Ice-Station-Z-Decompiled",
+  "name": "Ice-Station-Z-Decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Extracted ROMFS for ISZ.",
+    "license": null,
+    "stars": 9,
+    "release": "v2.0.0.1",
+    "released": "2022-06-17",
+    "files": {
+      "windows": "stream_bcstm_converted.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

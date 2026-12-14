@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/sq1-recomp",
+  "name": "sq1-recomp",
+  "game": "Space Quest I VGA",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Space Quest I VGA (Sierra, 1991): Sierra's SCI1.0 interpreter lifted to C on pcrecomp's 16-bit path",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SQ1-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

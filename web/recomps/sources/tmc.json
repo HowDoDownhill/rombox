@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "999sian/tmc",
+  "name": "tmc",
+  "game": "The Legend of Zelda: The Minish Cap",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Project Picori — a native PC port of The Legend of Zelda: The Minish Cap (Linux/Windows/macOS), built on the zeldaret/tmc decompilation.",
+    "license": "NOASSERTION",
+    "stars": 582,
+    "release": "v0.9.6",
+    "released": "2026-10-20",
+    "files": {
+      "linux": "tmc-multi-linux-x86_64-v0.9.6.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of MatheoVignaud/tmc"
+    ]
+  }
+}

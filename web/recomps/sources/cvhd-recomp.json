@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "rashevskyv/cvhd-recomp",
+  "name": "Castlevania: Harmony of Despair Recompiled",
+  "game": "Castlevania: Harmony of Despair",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Castlevania: Harmony of Despair (Xbox 360) on Nintendo Switch: static recompilation (ReXGlue) + deko3d renderer. Experimental, ~40 fps, no multiplayer. No game data included.",
+    "license": null,
+    "stars": 10,
+    "release": "v0.316.7794b47",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "cvhd-0.316.7794b47-windows-x86_64.zip",
+      "linux": "cvhd-0.316.7794b47-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/NG2Recomp",
+  "name": "NG2Recomp",
+  "game": "Ninja Gaiden II",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of Ninja Gaiden II (NES) with 240 Hz smooth motion. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.1.0",
+    "released": "2026-12-13",
+    "files": {
+      "linux": "NinjaGaiden2Recomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "aphixe/SilentHill-BookOfMemories-PC",
+  "name": "SilentHill-BookOfMemories-PC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 21,
+    "release": "v0.3.2",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SilentHillBoM-PC-Setup-v0.3.2.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

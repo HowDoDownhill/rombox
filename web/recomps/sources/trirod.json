@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Azrapha3l/trirod",
   "name": "trirod",
-  "game": null,
-  "origin": null,
+  "game": "The Legend of Zelda: Echoes of Wisdom",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [

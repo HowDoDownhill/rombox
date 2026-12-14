@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Jicehel-Aka/gb-recompiled-aka",
+  "name": "gb-recompiled-aka",
+  "game": null,
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Emulateur Gameboy pour Gamebuino AKA",
+    "license": "MIT",
+    "stars": 0,
+    "release": "1.0.1",
+    "released": "2026-09-30",
+    "files": {
+      "windows": "gb-recompiled-pc-windows-x64-1.0.1.zip",
+      "linux": "gb-recompiled-pc-linux-x86_64-1.0.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

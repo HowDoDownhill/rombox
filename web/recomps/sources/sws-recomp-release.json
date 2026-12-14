@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "DuckyNerdball/sws-recomp-release",
+  "name": "sws-recomp-release",
+  "game": "Shaun White Snowboarding",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Shaun White Snowboarding (Xbox 360) PC recompilation: build scripts and RecompLauncher setup. No game files.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "SWS-Recomp-v0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

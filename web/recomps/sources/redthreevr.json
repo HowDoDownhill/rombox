@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "lokus77/RedThreeVR",
+  "name": "RedThreeVR",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "PCVR Star Wars: Rogue Squadron III – Rebel Strike (GameCube) for PC.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "RedThreeVR-v0.1.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

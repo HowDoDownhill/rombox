@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "darkuni/Snatcher-sega-cd-recomp",
+  "name": "Snatcher-sega-cd-recomp",
+  "game": null,
+  "origin": "segacd",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of a SegaCD game.",
+    "license": "MIT",
+    "stars": 20,
+    "release": "v0.1.0",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "snatcher-v0.1.0-win64.zip",
+      "linux": "snatcher-v0.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

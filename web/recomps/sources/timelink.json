@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "HanYolo1/timeLink",
+  "name": "timeLink",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "timeLink: a static recompilation of a supported console game, running natively on Windows and Linux. Developed by HanYolo1; a hard fork of Longshot. GPL-3.0-or-later.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.6.0-rc.1",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "timeLinkBuilder-v0.6.0-rc.1-windows-x64.zip",
+      "linux": "timeLink-v0.6.0-rc.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

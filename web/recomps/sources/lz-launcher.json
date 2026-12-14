@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LagazYT/lz-launcher",
+  "name": "lz-launcher",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Biblioteca e launcher para jogos recompilados (ports de PS4, PS3 e Xbox) e jogos de PC, com capas automáticas, tempo de jogo e atualização automática - criado por Lagaz",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.8.1",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "LZ-Launcher-Setup-1.8.1.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

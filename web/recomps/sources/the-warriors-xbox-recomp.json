@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "OGmidway/The-Warriors-Xbox-Recomp",
+  "name": "The-Warriors-Xbox-Recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Warriors-Xbox-Recomp",
+    "license": null,
+    "stars": 4,
+    "release": "v0.2",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "Warriors-Xbox-Recomp-v0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "mobby45/sms-pc-randomizer",
+  "name": "sms-pc-randomizer",
+  "game": "Randomizer mod for the Super Mario Sunshine",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Randomizer mod for the Super Mario Sunshine PC port: 22 unlocks, entrance shuffle, plando, blue coin and Shine swaps, tracker",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "randomizer-0.2.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a mod for another port, not a recomp of a game."
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "moistman42069/HaloCE-DecompRemix-VR-PC-Android",
+  "name": "HaloCE-DecompRemix-VR-PC-Android",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Unofficial OpenCE-based Halo CE port for standalone Meta Quest VR/Steam Frame/Pico Headsets alongside PCVR/Flat PC and Android",
+    "license": "AGPL-3.0",
+    "stars": 78,
+    "release": "v1.0.41",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "HaloCE-Windows-1.0.41.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "BTr-RJ/RoadRashTrilogy_Recomp",
+  "name": "RoadRashTrilogy_Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 Road Rash trilogy launcher and ROM-free local-build installer. Original game files required; initial public test 0.50.",
+    "license": null,
+    "stars": 36,
+    "release": "v0.70",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "RoadRashTrilogyRecomp-0.70-Windows-x64-offline.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

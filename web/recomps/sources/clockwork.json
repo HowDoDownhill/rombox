@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "watchmakerers/clockwork",
+  "name": "clockwork",
+  "game": "Yo-kai Watch",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC versions of the Yo-kai Watch 3DS games by static recompilation",
+    "license": "MIT",
+    "stars": 40,
+    "release": "v1.0.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "clockwork-windows-x86_64.zip",
+      "linux": "clockwork-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Unkn0wnAli4n/TOoT-R",
+  "name": "TOoT-R",
+  "game": "The Legend of Zelda: Ocarina of Time",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Ocarina of Time (Switch 2) by static recompilation, built from your own copy of the game",
+    "license": "GPL-3.0",
+    "stars": 20,
+    "release": "v0.3.7",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "TOoT-R-Installer.exe",
+      "linux": "TOoT-R-Installer-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale",
+      "only installers"
+    ]
+  }
+}

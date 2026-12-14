@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "madelrandel-blip/NFSMW-Recompiled",
+  "name": "NFSMW-Recompiled",
+  "game": "Need for Speed: Most Wanted",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "A static native recompilation of Need for Speed: Most Wanted (2005) Xbox 360",
+    "license": "GPL-3.0",
+    "stars": 269,
+    "release": "v1.0.2",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "NFSMW-Recomp-1.0.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

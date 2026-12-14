@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "novapowers0/DB-Final-Bout-Recomp",
+  "name": "DB-Final-Bout-Recomp",
+  "game": "Dragon Ball GT: Final Bout",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Dragon Ball GT: Final Bout (SLUS-00493) for Windows. Bring your own disc. Playable v0.1.0 with stretch-only widescreen, Vulkan and LAN/direct-IP netplay.",
+    "license": "MIT",
+    "stars": 36,
+    "release": "v0.2.1",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "dbfb-0.2.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

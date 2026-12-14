@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/JerseyDevilRecomp",
+  "name": "JerseyDevilRecomp",
+  "game": "Jersey Devil",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Jersey Devil (PS1, SCUS-94907) recompiled to native code with psxrecomp. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "v0.3.3",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "JerseyDevilRecomp-v0.3.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "extremecoders-re/python-snippet-decompiler",
+  "name": "python-snippet-decompiler",
+  "game": "Python bytecode",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Tool to assist during manual decompilation of Python bytecode",
+    "license": "MIT",
+    "stars": 58,
+    "release": "v3",
+    "released": "2024-01-20",
+    "files": {
+      "windows": "python-snippet-decompiler.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

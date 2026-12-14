@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kurzemnieks/Recomp-releases",
+  "name": "Recomp-releases",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "ffmpeg-9.1-lgpl",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "ffmpeg-n9.1-34-g0cad0744d7-win64-lgpl-shared-9.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

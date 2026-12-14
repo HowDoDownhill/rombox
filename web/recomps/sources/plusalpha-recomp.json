@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "guimaraf/plusalpha-recomp",
+  "name": "plusalpha-recomp",
+  "game": "Street Fighter EX Plus Alpha",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 55,
+    "release": "v0.2.53",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "exPlusAlpha-v0.2.53-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

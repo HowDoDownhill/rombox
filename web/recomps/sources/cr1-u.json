@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "DuIslingr/CR1-U",
+  "name": "CR1-U",
+  "game": "Chaos Rings",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "CR1:U - a from-scratch reimplementation of Chaos Rings (iPad HD 1.0.1, iPhone 2.2.0, PS Vita). Bring your own copy; no game data included.",
+    "license": "GPL-2.0",
+    "stars": 21,
+    "release": "v0.7.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "CR1-U-windows-x64.zip",
+      "linux": "CR1-U-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

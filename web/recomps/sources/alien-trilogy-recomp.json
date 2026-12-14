@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/alien-trilogy-recomp",
+  "name": "alien-trilogy-recomp",
+  "game": "Alien Trilogy",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Alien Trilogy (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "alien-trilogy-0.1.1-windows-x64.zip",
+      "linux": "alien-trilogy-0.1.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

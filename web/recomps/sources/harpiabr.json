@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "leandromedeirosfelix/HarpiaBr",
+  "name": "HarpiaBr",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Harpia: recompilação estática nativa para Windows (Vulkan), a partir do seu próprio arquivo do jogo. Baseado no Hookshot (GPL-3.0). / Native static recompilation for Windows, from your own game file.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "HarpiaSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

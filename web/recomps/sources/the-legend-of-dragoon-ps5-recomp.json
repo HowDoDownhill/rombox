@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "codemasterv/The_Legend_of_Dragoon_PS5_Recomp",
+  "name": "The_Legend_of_Dragoon_PS5_Recomp",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "This is The Legend of Dragoon PS5 Recomp running as a native PS5 application. It sits on the home screen with its own icon and backdrop and launches like any other game. No emulator app.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "Legend_Of_Dragoon_Recomp_PS5_Port_V1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

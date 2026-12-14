@@ -26,5 +26,6 @@
       "console still on sale"
     ]
   },
-  "prerelease": true
+  "prerelease": true,
+  "waiting": "game unknown"
 }

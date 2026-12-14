@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ashtonkstehenson-ui/totk-recomp-challenge-multiplayer",
+  "name": "totk-recomp-challenge-multiplayer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Windows setup for TotK Recomp multiplayer and Challenge Mode on game version 1.2.1",
+    "license": "MIT",
+    "stars": 0,
+    "release": "native-preview-a9977944",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "TotK-Native-Coop-a9977944-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

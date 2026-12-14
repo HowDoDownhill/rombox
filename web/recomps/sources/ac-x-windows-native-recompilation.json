@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "uzir1127/AC-X-Windows-Native-Recompilation",
+  "name": "AC-X-Windows-Native-Recompilation",
+  "game": "Ace Combat X: Skies of Deception",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "Based on sal063's AC X Recomp, this is a version of my own based on his work, with 60fps that doesnt speed the game engine up, HD textures, upscaled texts and cutscenes. Modern input support with keybinds changing in the f4 menu with a lot of settings and f5 toggles a performance overlay.  Drop iso into folder and no need for extra setups(LLVM/pyt)",
+    "license": "GPL-2.0",
+    "stars": 10,
+    "release": "v0.1.0-rc2",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "Ace.Combat.X.-.Recompilation.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

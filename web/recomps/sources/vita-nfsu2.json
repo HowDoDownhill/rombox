@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "elmnt22/vita-nfsu2",
+  "name": "vita-nfsu2",
+  "game": "Need for Speed Underground 2",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of Need for Speed Underground 2 for the PlayStation Vita.",
+    "license": "NOASSERTION",
+    "stars": 31,
+    "release": "v0.3.1-alpha",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "NFSU2VitaPrep.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

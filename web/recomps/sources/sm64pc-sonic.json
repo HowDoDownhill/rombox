@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Mario9501/SM64PC_SONIC",
+  "name": "SM64PC_SONIC",
+  "game": "Super Mario 64",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Super Mario 64 Pc port with Sonic ",
+    "license": null,
+    "stars": 0,
+    "release": "0.1",
+    "released": "2020-06-08",
+    "files": {
+      "windows": "Tails_DX.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

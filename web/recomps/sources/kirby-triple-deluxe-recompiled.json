@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Okxmir/kirby-triple-deluxe-recompiled",
+  "name": "kirby-triple-deluxe-recompiled",
+  "game": "Kirby: Triple Deluxe",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Kirby: Triple Deluxe Recompiled. Native Windows and linux x64 port built from a local European Nintendo 3DS cartridge image.",
+    "license": "MIT",
+    "stars": 12,
+    "release": "v1.0.3",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "Kirby-Triple-Deluxe-Windows-x64-v1.0.3.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

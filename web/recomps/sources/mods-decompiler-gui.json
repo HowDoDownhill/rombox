@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "KostromDan/Mods-Decompiler-GUI",
+  "name": "Mods-Decompiler-GUI",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Deobuscating and Decompiling all mods from mods folder.",
+    "license": "MIT",
+    "stars": 33,
+    "release": "2.3.2",
+    "released": "2024-04-24",
+    "files": {
+      "windows": "mods_decompiler_GUI_2.3.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

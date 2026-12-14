@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "enryutddxd/Tenkaichi3Decomp-TrimUI-R36S",
+  "name": "Tenkaichi3Decomp-TrimUI-R36S",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of Dragon Ball Z: Budokai Tenkaichi 3 for the TrimUI Smart Pro and the R36S (64-bit, PortMaster). Not an emulator.",
+    "license": "AGPL-3.0",
+    "stars": 1,
+    "release": "v1.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "Tenkaichi3Decomp-R36S-64bit-v1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

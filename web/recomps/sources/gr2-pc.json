@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "HayatoG/gr2_pc",
+  "name": "gr2_pc",
+  "game": "Gravity Rush 2",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port (Linux/Windows) of Gravity Rush 2 (PS4, CUSA03694) — runs your own game dump; no game or firmware files included. Bilingual launcher (English/Portuguese). | Port nativo para PC de Gravity Rush 2 — usa o seu próprio dump.",
+    "license": null,
+    "stars": 199,
+    "release": "v2026.10.24-a2e69a1",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "gr2-windows-x86_64.zip",
+      "linux": "gr2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

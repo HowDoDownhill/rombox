@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Cybattler-Recomp",
+  "name": "Cybattler-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Cybattler Native Recomp brings Jaleco's 1993 arcade mecha shoot-'em-up to Windows, Linux, and Steam Deck. The project focuses on native execution, arcade-accurate gameplay, graphics and audio preservation, controller support, save states, and modern display enhancements without conventional full-system emulation.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v.1.0.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "Cybattler-Windows-x64.zip",
+      "linux": "Cybattler-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

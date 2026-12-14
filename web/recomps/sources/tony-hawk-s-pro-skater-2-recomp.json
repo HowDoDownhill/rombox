@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/tony-hawk-s-pro-skater-2-recomp",
+  "name": "tony-hawk-s-pro-skater-2-recomp",
+  "game": "Tony Hawk's Pro Skater 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Tony Hawk's Pro Skater 2 static recompilation setup project",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.1.5",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "tony-hawk-s-pro-skater-2-recomp-0.1.5-windows-x64.zip",
+      "linux": "tony-hawk-s-pro-skater-2-recomp-0.1.5-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

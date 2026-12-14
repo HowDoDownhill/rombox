@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Juansolo457/graw360-recomp",
+  "name": "GRAW 360 Recompiled",
+  "game": "Tom Clancy's Ghost Recon Advanced Warfighter",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Ghost Recon Advanced Warfighter (Xbox 360) statically recompiled to run natively on PC. Reaches the start screen. No game data included; bring your own disc.",
+    "license": "MIT",
+    "stars": 22,
+    "release": "v0.6",
+    "released": "2026-11-03",
+    "files": {
+      "linux": "GRAW360-Recompiled-0.6-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

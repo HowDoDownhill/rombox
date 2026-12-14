@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Nekuzaky/mortis-flash-decompiler",
+  "name": "mortis-flash-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Flash (SWF) decompiler, editor and ActionScript 2/3 compiler for Windows — browse, mod and recompile Flash games, then play them instantly with built-in Ruffle.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.0.1",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "mflash-1.0.1-win-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

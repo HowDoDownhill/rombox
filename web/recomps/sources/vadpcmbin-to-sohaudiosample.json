@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Captainkittyca2/vadpcmbin-To-SoHAudioSample",
+  "name": "vadpcmbin-To-SoHAudioSample",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A WIP tool to convert the vadpcm.bin files, created by z64audio.exe/z64rom, to the audio sample format that SoH, the Ocarina of Time PC Port , utilizes.",
+    "license": null,
+    "stars": 3,
+    "release": "v0.3",
+    "released": "2023-11-25",
+    "files": {
+      "windows": "SoHSampleConverter.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

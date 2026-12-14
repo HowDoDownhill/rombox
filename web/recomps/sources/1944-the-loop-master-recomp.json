@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/1944-The-Loop-Master-Recomp",
+  "name": "1944-The-Loop-Master-Recomp",
+  "game": "1944: The Loop Master",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of 1944: The Loop Master (Capcom/Raizing, 2000, CPS-2 arcade), built by static recompilation with cps2recomp. Work in progress. Bring your own ROM set; not affiliated with Capcom.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "1944-The-Loop-Master-windows-x64.zip",
+      "linux": "1944-The-Loop-Master-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

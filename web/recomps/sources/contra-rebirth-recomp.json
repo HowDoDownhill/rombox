@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "darkuni/contra-rebirth-recomp",
+  "name": "contra-rebirth-recomp",
+  "game": "Contra ReBirth",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A recompile of the WiiWare game.",
+    "license": "MIT",
+    "stars": 21,
+    "release": "v0.5",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "ContraReBirth-v0.5-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

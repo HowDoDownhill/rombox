@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Alarez777/Ouch-Decompress-Gui",
+  "name": "Ouch-Decompress-Gui",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A lightweight Rust tool focused exclusively on making file extraction as simple and effortless as possible, minimizing the interaction needed to extract archives.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.4.4",
+    "released": "2026-11-22",
+    "files": {
+      "linux": "Ouch-Decompress-Gui-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

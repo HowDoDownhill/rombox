@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TGP482/007FRWL-XBERecomp",
+  "name": "007FRWL-XBERecomp",
+  "game": "007: From Russia with Love",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "xberecomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial original Xbox version PC port of 007: From Russia With Love via static recompilation.",
+    "license": "MIT",
+    "stars": 211,
+    "release": "V2",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "007FRWL-XBERecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

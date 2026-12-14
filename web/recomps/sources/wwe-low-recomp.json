@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "NikmanTheEvil/WWE-LoW-Recomp",
+  "name": "WWE-LoW-Recomp",
+  "game": "WWE Legends of WrestleMania",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "WWE Legends of WrestleMania (Xbox 360) as a native Windows program via static recompilation (ReXGlue). Bring your own game - no game files included.",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "release": "v1.0.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "LoWRecomp-v1.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

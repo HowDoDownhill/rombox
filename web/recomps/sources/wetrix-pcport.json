@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ThreeToucansInATrenchcoat/Wetrix-PCPort",
+  "name": "Wetrix-PCPort",
+  "game": "Wetrix",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Wetrix N64 static recompilation with native controls, high frame-rate rendering and optional HD artwork.",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.1.1",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "WetrixRecompiled-0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "SulphurS16/TLG-Port",
+  "name": "TLG-Port",
+  "game": "The Last Guardian",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial PC port of The Last Guardian for Windows.",
+    "license": "GPL-3.0",
+    "stars": 242,
+    "release": "v0.8.3",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "TLG-Port-0.8.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

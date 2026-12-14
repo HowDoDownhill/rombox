@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mchughalex/skate3recomp",
   "name": "skate3recomp",
-  "game": null,
-  "origin": null,
+  "game": "Skate 3",
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [

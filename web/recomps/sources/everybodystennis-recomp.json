@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "simonizer2409/EverybodysTennis-Recomp",
+  "name": "EverybodysTennis-Recomp",
+  "game": "Everybody's Tennis",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation of the PSP game Everybody's Tennis (European version, UCES01420) for Windows and Android.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.6",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "EverybodysTennisRecomp-Setup-0.6.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

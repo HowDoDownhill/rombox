@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "thefixinhixon/RageRecomp",
+  "name": "RageRecomp",
+  "game": "Primal Rage",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows/Linux static-recompilation port of arcade Primal Rage (Atari GT). Bring-your-own MAME ROMs.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.1.2",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "RageRecomp-v1.1.2-Windows-x64.zip",
+      "linux": "RageRecomp-v1.1.2-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

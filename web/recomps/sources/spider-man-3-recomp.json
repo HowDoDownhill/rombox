@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "b4ttycre4se/Spider-Man-3-Recomp",
+  "name": "Spider-Man-3-Recomp",
+  "game": "Spider-Man 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows x64 recompilation of Spider-Man 3 (USA) (Xbox 360), built with ReXGlue and a custom Vulkan renderer. 1440p internal resolution, 60 FPS cap, FXAA, MSAA, corrected road markings, interiors map filter, character switching, and TOML options for 30 FPS and island exploration. Missions and cutscenes have worked well in testing.",
+    "license": null,
+    "stars": 63,
+    "release": "v1.1.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Spider-Man.3.Xbox.360.Recomp.1.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

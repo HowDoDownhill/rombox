@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "maluramichael/re-nfsu",
+  "name": "re-nfsu",
+  "game": "Need for Speed: Underground",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "A from-scratch C++ engine for Need for Speed Underground (PC, 2003) that runs on Windows XP SP3 or newer and reads the original game data.",
+    "license": "Apache-2.0",
+    "stars": 2,
+    "release": "v0.4.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "re-nfsu-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

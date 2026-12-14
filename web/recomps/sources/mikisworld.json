@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "yanm1103/mikisworld",
+  "name": "mikisworld",
+  "game": "Miki's World: The Lost Tiara",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Decomp and PC port of J2ME games \"Miki's World 1\" and \"Miki's World 2\"",
+    "license": null,
+    "stars": 7,
+    "release": "v1.3.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "MikisWorldCollection.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

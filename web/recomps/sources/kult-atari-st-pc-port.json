@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "hunkstalker/kult-atari-st-pc-port",
+  "name": "kult-atari-st-pc-port",
+  "game": "Kult: The Temple of Flying Saucers",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native Windows/Linux port of Kult: The Temple of Flying Saucers (Atari ST), powered by the verified C reconstruction and an SDL3 backend. Includes Spanish/Catalan packs, savestates, fullscreen scaling, and automated releases. Game data is not included.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.2.1",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "kult-1.2.1-win64.zip",
+      "linux": "kult-1.2.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

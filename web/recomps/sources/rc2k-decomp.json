@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Diatosta/rc2k_decomp",
+  "name": "rc2k_decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "stable-20261130-ccd5449",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "rc2k-windows-x64.zip",
+      "linux": "rc2k-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

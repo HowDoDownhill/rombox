@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "iamchuck504/SOTC-Recomps2",
+  "name": "SOTC-Recomps2",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Unofficial PC and Steam Deck port system for a classic PS2 game. Builds the game on your machine from your own disc; no game data included.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v2026.12.12",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SOTC-Recomps2-win-update-tcb75247dc3aa6.zip",
+      "linux": "SOTC-Recomps2-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

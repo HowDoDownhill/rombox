@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Mknoops/qord",
+  "name": "qord",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native Discord client (Acheron fork, C++/Qt) with native ports of Equicord plugins",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Qord-0.2.0-windows-x64.zip",
+      "linux": "Qord-0.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "cocoaprime/Undead-Knights-Recomp",
+  "name": "Undead-Knights-Recomp",
+  "game": "Undead Knights PSP game",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native Recompilation of Undead Knights PSP game for Windows",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.2",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "UndeadKnightsSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

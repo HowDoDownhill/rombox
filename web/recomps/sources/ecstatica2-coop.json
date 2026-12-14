@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "nasserlk99-hue/ecstatica2-coop",
+  "name": "ecstatica2-coop",
+  "game": "Ecstatica II",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Two-player co-op port of Ecstatica II (1997) and Ecstatica (1994), based on the xesf/ecstatica decompilation",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.9.7-coop-beta1",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "Ecstatica-II-Co-op-v0.9.7-coop-beta1-win64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "rac08241988/MagicalBlocks",
+  "name": "MagicalBlocks",
+  "game": "Magical Tetris Challenge",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Windows PC port of Magical Tetris Challenge (Nintendo 64), made with N64Recomp. Bring your own ROM. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.4",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "MagicalBlocks-0.1.4-win64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

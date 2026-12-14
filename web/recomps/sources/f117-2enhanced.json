@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kylofon/F117-2Enhanced",
+  "name": "F117-2Enhanced",
+  "game": "NightHawk F-117A Stealth Fighter 2.0",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Enhanced native SDL3 port of MicroProse F-117A Nighthawk Stealth Fighter 2.0: higher resolution, wider view, true night (original game files not included)",
+    "license": "NOASSERTION",
+    "stars": 56,
+    "release": "v0.4.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "F117-Enhanced-v0.4.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

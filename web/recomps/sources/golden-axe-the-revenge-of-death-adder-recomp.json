@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/golden-axe-the-revenge-of-death-adder-Recomp",
+  "name": "golden-axe-the-revenge-of-death-adder-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native Windows x64 and Steam Deck AppImage recompilation of Sega's 1992 arcade Golden Axe: The Revenge of Death Adder (System 32). V60 and Z80 programs are translated to C; System 32 video, 4-player input and sound run natively with no emulator. 3,000-frame MAME-verified picture. PolyForm Noncommercial 1.0.0. ROM required; no ROM or BIOS included.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "GoldenAxe2-Windows-x64.zip",
+      "linux": "GoldenAxe2-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

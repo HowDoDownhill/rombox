@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "GustavoCaruzoGoncalves/sonic-4-episode-1-definitive-edition-recompiled",
+  "name": "sonic-4-episode-1-definitive-edition-recompiled",
+  "game": "Sonic the Hedgehog 4: Episode I",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial static recompilation of Sonic the Hedgehog 4: Episode I (PS3, EU) for Windows x64 and Android ARM64. No game files or keys included.",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v0.1.0-alpha.5",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Sonic4RecompLauncher_Windows_x64_v0.1.0-alpha.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

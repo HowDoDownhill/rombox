@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "adhdandy/gen1recomp-no-bike-music",
+  "name": "gen1recomp-no-bike-music",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Disables the bike music and keeps the regular overworld music playing [GEN 1 ONLY]",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.3",
+    "released": "2026-08-15",
+    "files": {
+      "windows": "no_bike_music.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

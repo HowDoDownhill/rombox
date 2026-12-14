@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "goodjoeth/gj-materia",
+  "name": "gj-materia",
+  "game": "FF7Recomp",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "FINAL FANTASY VII (Steam) as a native Mac app, with a 7th Heaven-style mod manager. Bring your own game. The macOS port of FF7Recomp.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v1.4",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "GJ-Materia-Installer.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

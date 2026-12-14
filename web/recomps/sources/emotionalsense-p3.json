@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "burnermanx/emotionalsense-p3",
+  "name": "emotionalsense-p3",
+  "game": "DJMAX Portable 3",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "DJMax Portable recomp",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.4.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "EmotionalSense-P3-0.4.1-windows-x86_64.zip",
+      "linux": "EmotionalSense-P3-0.4.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

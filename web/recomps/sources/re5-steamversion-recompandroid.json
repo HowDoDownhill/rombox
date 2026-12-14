@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PedroCavalcanti-coder/RE5-SteamVersion-RecompAndroid",
+  "name": "RE5-SteamVersion-RecompAndroid",
+  "game": "Resident Evil 5: Gold Edition",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 62,
+    "release": "v0.2.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "RE5Builder_0.2.1_windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

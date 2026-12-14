@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "FoxWorkshop/ShadowRecomp",
+  "name": "ShadowRecomp",
+  "game": "Shadow the Hedgehog",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial PC port of the Xbox version of Shadow the Hedgehog, created through the process of static recompilation. ",
+    "license": "GPL-3.0",
+    "stars": 486,
+    "release": "v1.0.1",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "ShadowRecomp-Windows-x64-v1.0.1-PDB.zip",
+      "linux": "ShadowRecomp-Linux-x86_64-v1.0.1.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

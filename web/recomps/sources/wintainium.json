@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Ay1man2/Wintainium",
+  "name": "Wintainium",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Obtainium-style app manager for Windows: track, install and update emulators, PC ports, mods and tools straight from their release pages.",
+    "license": "GPL-3.0",
+    "stars": 18,
+    "release": "v0.4.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Wintainium-0.4.1-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

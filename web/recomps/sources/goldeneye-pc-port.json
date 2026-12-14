@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "jkdansereau/goldeneye-pc-port",
+  "name": "goldeneye-pc-port",
+  "game": "GoldenEye 007",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "GoldenEye 007 (N64, 1997) as a native PC game for Windows, Linux, Steam Deck and macOS. Built from the open decompilation, with widescreen, mouse and keyboard or controller, and split-screen. Not an emulator.",
+    "license": "MIT",
+    "stars": 359,
+    "release": "v0.7.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "goldeneye-pc-port-0.7.0-win64.zip",
+      "linux": "goldeneye-pc-port-0.7.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

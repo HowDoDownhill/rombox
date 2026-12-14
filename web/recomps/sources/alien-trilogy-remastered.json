@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Atlantean98/Alien-Trilogy-Remastered",
+  "name": "Alien-Trilogy-Remastered",
+  "game": "Alien Trilogy",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Alien Trilogy: Remastered - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
+    "license": "MIT",
+    "stars": 66,
+    "release": "v0.9.7.1-beta",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Alien_Trilogy_Remastered_v0.9.7.1-beta.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

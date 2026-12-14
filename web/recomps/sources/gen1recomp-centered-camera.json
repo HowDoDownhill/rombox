@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Nezara/gen1recomp-centered-camera",
+  "name": "gen1recomp-centered-camera",
+  "game": null,
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Centered Camera for gen1recomp: puts the player on the true horizontal centre of the screen (the GB's 10-tile-wide screen has no middle column, so the ROM sits 8px left).",
+    "license": null,
+    "stars": 1,
+    "release": "v1.1.0",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "centered_camera-1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

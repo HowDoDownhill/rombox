@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Night-Slashers-Recomp",
+  "name": "Night-Slashers-Recomp",
+  "game": "Data East's 1994 arcade beat-'em-up",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Night Slashers Recomp is a native recompilation of Data East's 1994 arcade beat-'em-up for Windows, Linux, and Steam Deck. Features include a DECO32 runtime, enhanced arcade audio, SDL2 frontend, save states, rewind, controller support, customizable graphics, and modern quality-of-life improvements. Requires a user-supplied ROM.",
+    "license": "GPL-2.0",
+    "stars": 3,
+    "release": "v0.2.0",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "NightSlashers-0.2.0-Windows-x64.zip",
+      "linux": "NightSlashers-0.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

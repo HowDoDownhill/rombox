@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jaypolanco96/HOPE",
+  "name": "HOPE",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "HOPE — Hills, Ollies, Pavement, Expression. PC-focused Skate3Recomp update and Windows launcher, based on mchughalex/skate3recomp.",
+    "license": null,
+    "stars": 1,
+    "release": "hope-v0.6.5-preview.1",
+    "released": "2026-10-06",
+    "files": {
+      "windows": "HOPE-0.6.5-windows-x64-preview.zip",
+      "linux": "HOPE-0.6.5-linux-x64-experimental.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

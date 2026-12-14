@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "kingzmanh/mortal-kombat-trilogy-n64-pc-native",
+  "name": "mortal-kombat-trilogy-n64-pc-native",
+  "game": "Mortal Kombat Trilogy",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Mortal Kombat Trilogy (N64) as a native Windows program: static recompilation (N64Recomp) with online versus. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "MKT-PC-Native-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "littleHatter/NanoJava-3D",
+  "name": "NanoJava-3D",
+  "game": null,
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "3DS native port of mostazaniikkkk's DS J2ME runtime with basic support for 3D modules such as Mascot Capsule and M3G",
+    "license": "CC0-1.0",
+    "stars": 0,
+    "release": "v1.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "NanoJava3Dv1-1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

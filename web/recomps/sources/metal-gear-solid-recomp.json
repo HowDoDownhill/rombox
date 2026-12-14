@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "aitorcachero/metal-gear-solid-recomp",
+  "name": "metal-gear-solid-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Metal Gear Solid (PlayStation 1, SLES-01734 / SLES-11734 España) — PC Native Static Recompilation (4K 60FPS, 16:9/21:9 Widescreen, PGXP Subpixel, Doblaje Castellano Alfonso Vallés, Texturas HD)",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.1.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Metal_Gear_Solid_Recompiled_v1.1_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

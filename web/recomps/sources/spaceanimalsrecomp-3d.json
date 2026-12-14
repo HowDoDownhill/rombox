@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "agrofubris/SpaceAnimalsRecomp-3D",
+  "name": "SpaceAnimalsRecomp-3D",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Star Fox (Nintendo Switch 2) on PC in native stereoscopic 3D: per-eye cameras, with interlaced, SBS, TaB, cross-view and Leia SR output. 3D edition of SerenityG4K's SpaceAnimalsRecomp recompilation; no game files included.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v1.1.2",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "SpaceAnimalsRecomp-3D-1.1.2-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

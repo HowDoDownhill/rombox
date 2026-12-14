@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "Nhebachi57/pokerace",
+  "name": "ssrecomp",
+  "game": "Pokémon SoulSilver",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "PokéRace : une course Pokémon en ligne entre amis, sur les jeux DS en grand écran (PC)",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "pokerace-v1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "pokemon-ds-wide-pc-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

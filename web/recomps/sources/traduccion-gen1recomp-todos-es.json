@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "arcadematicas/traduccion-gen1recomp-todos-es",
+  "name": "traduccion-gen1recomp-todos-es",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "🇪🇸 Traducción al español de TODOS los juegos de gen1recomp (Rojo/Azul/Amarillo, Oro/Plata/Cristal, FireRed/LeafGreen) en un solo mod.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.4",
+    "released": "2026-09-28",
+    "files": {
+      "windows": "translation-es-all-1.0.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Vnnc1/MK8-online",
   "name": "MK8-online",
-  "game": null,
+  "game": "Mario Kart 8 Deluxe",
   "origin": "switch",
   "igdb": null,
   "found": {

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mstan/XboxDashboardRecomp",
+  "name": "XboxDashboardRecomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Original Xbox Dashboard native player and xboxllr consumer",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "XboxDashboardRecomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

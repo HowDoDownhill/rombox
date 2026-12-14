@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "HelloClyde/BBK9588-SpaceCadetPinball",
+  "name": "BBK9588-SpaceCadetPinball",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Space Cadet Pinball native port for BBK 9588, with portrait table and popup scoreboard",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.3",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "SpaceCadet9588-0.1.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

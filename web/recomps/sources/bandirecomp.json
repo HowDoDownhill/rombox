@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "NyperYuhgard/BandiRecomp",
+  "name": "BandiRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A Static Recomp for Crash Bandicoot",
+    "license": null,
+    "stars": 2,
+    "release": "1.0.0-GithubLauncher",
+    "released": "2026-08-06",
+    "files": {
+      "windows": "Windows_Build.zip",
+      "linux": "Linux_Build.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

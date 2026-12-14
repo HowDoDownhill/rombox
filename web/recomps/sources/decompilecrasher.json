@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "anatawa12/DecompileCrasher",
+  "name": "DecompileCrasher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 16,
+    "release": "v1.2.0",
+    "released": "2019-08-17",
+    "files": {
+      "windows": "DecompileCrasher-1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

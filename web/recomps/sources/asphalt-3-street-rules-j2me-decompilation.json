@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "denisfox3554/asphalt-3-street-rules---j2me-decompilation",
+  "name": "asphalt-3-street-rules---j2me-decompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "asphalt 3 street rules - j2me decompilation, game published in october 2006 year",
+    "license": null,
+    "stars": 1,
+    "release": "j2me",
+    "released": "2026-03-20",
+    "files": {
+      "windows": "Asphalt3.decomp.j2me.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Eladerino/cttr-nx",
+  "name": "cttr-nx",
+  "game": "Crash Tag Team Racing",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial Nintendo Switch port of Crash Tag Team Racing (PS2), built on NyxBorn's PC port and ps2-native-recomp. No game data.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "cttr-nx-0.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

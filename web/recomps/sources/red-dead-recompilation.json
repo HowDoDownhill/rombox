@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "DallasXC/red-dead-recompilation",
+  "name": "red-dead-recompilation",
+  "game": "Red Dead Revolver",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recompilation in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Red Dead Revolver (Xbox, USA) recompiled to run natively on PC with extra features",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v1.2.1",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Red-Dead-Recompilation-1.2.1-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

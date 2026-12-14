@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "lagando/MKSM",
   "name": "MKSM",
-  "game": null,
+  "game": "Mortal Kombat",
   "origin": "ps2",
   "igdb": null,
   "found": {

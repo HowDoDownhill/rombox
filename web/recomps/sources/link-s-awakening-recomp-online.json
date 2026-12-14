@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LegendarySavageGamer/Link-s-Awakening-Recomp-Online",
+  "name": "Link-s-Awakening-Recomp-Online",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Link's Awakening Recomp Online is a fan-made multiplayer project inspired by my dream of playing The Legend of Zelda with my son and kids. My goal is to bring families and friends together to explore Koholint Island, conquer dungeons, and experience the adventure together through online co-op multiplayer!",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v16.0",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "LA-Online-BETA-V16.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

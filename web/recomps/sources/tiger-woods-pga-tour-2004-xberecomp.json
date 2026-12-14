@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "maddog847/Tiger-Woods-PGA-Tour-2004-XBERecomp",
+  "name": "Tiger-Woods-PGA-Tour-2004-XBERecomp",
+  "game": "Tiger Woods PGA Tour 2004",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "xberecomp in:name"
+    ],
+    "description": "Unofficial Windows recompilation of Tiger Woods PGA Tour 2004 for Xbox. Public beta; original game files required.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.2.0-beta",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "TW2004-Public-Beta-2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

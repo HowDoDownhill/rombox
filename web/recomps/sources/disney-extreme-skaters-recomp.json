@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "FrosttysBots/Disney-Extreme-Skaters-Recomp",
+  "name": "Disney-Extreme-Skaters-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.17",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "DESA-Launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

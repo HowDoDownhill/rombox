@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ctrlb-hq/ctrlb-decompose",
+  "name": "ctrlb-decompose",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "LLM-ready reasoning surface over logs",
+    "license": "MIT",
+    "stars": 307,
+    "release": "v0.1.0",
+    "released": "2026-04-07",
+    "files": {
+      "windows": "ctrlb-decompose-x86_64-pc-windows-msvc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "henricj/dunelegacy",
+  "name": "dunelegacy",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 43,
+    "release": "latest-windows",
+    "released": "2026-05-30",
+    "files": {
+      "windows": "dunelegacy-x64-avx2-v0.96.4-0.1.4-732-g9007ee68.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

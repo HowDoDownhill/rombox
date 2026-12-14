@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "DCurrent/openbor",
+  "name": "openbor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenBOR is the ultimate 2D side scrolling engine for beat em' ups, shooters, and more! ",
+    "license": "BSD-3-Clause",
+    "stars": 1307,
+    "release": "v7533",
+    "released": "2024-01-01",
+    "files": {
+      "windows": "OpenBOR.v4.0.Build.7533.rar",
+      "linux": "OpenBOR-Linux-x64-v4.0.Build.7533.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

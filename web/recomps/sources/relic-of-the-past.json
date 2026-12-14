@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "drizztdourden08/relic-of-the-past",
+  "name": "relic-of-the-past",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A modern, cross-platform desktop launcher for the open-source A Link to the Past PC port — polished UI, controller support, save profiles, MSU-1 audio, and randomizer tooling.",
+    "license": "MIT",
+    "stars": 66,
+    "release": "v0.22.4",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "rotp-windows-setup.exe",
+      "linux": "rotp-linux.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

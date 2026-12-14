@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "FlaxyDitto-dev/DecompX",
+  "name": "DecompX",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Free offline reverse engineering, binary patching and local-AI decompilation workbench (Windows/Linux, CLI + GUI)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "decompx-gui-windows-x64.zip",
+      "linux": "decompx-gui-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

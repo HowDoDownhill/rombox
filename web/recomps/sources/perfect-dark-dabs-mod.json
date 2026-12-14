@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "DabDavis/perfect-dark-dabs-mod",
+  "name": "perfect-dark-dabs-mod",
+  "game": "Perfect Dark",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Perfect Dark PC port fork: jump, combat roll, melee combos, third person, 80 simulants, spectator camera, screenshots and video recording. Bring your own ROM.",
+    "license": "MIT",
+    "stars": 245,
+    "release": "v3.15.1",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "pd-dabs-mod-x86_64-windows.zip",
+      "linux": "pd-dabs-mod-x86_64-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "gminustwo/3dnew-world",
+  "name": "3dnew-world",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 128,
+    "release": "v1.3.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "3DNewWorld-v1.3.5-windows.zip",
+      "linux": "3DNewWorld-v1.3.5-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

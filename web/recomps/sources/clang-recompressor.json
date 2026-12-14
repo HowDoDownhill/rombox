@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "colatkinson/clang-recompressor",
+  "name": "clang-recompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.0.1",
+    "released": "2022-04-23",
+    "files": {
+      "linux": "clang+llvm-13.0.0-x86_64-linux-gnu-ubuntu-16.04.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "magatsu64/Gen1RecompMegaEvolution",
+  "name": "Gen1RecompMegaEvolution",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Adds to mega evolution to Gen1Recomp",
+    "license": null,
+    "stars": 5,
+    "release": "1.2.0",
+    "released": "2026-08-04",
+    "files": {
+      "windows": "fairy_dark_steel_types.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

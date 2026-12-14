@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/simcity4",
+  "name": "simcity4",
+  "game": "SimCity 4 Deluxe",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of SimCity 4 Deluxe (PC) to native C on pcrecomp's native32 host. Bring your own copy.",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v0.1.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "SimCity4-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

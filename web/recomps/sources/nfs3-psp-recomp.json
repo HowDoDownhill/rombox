@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "gutster95/nfs3-psp-recomp",
+  "name": "nfs3-psp-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Need for Speed III: Hot Pursuit (PS1) -> PSP static recompilation (WIP, no game data)",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.1",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "nfs3-psp-converter-0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

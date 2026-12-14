@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sloppy-seconds/destroy-all-humans-xbox-recompile",
+  "name": "destroy-all-humans-xbox-recompile",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A recompile of the original Destroy All Human by Pandemic Studios",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "dah-recomp-v0.1.0-windows.zip",
+      "linux": "dah-recomp-v0.1.0-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

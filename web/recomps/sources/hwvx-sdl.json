@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Alaxend0l/HWVX-SDL",
+  "name": "HWVX-SDL",
+  "game": "Hot Wheels: Velocity X",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Turning the GC Decompilation of HWVX into a portable codebase for modding and porting!",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.5",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "hwvx-0.5-windows-x86_64.zip",
+      "linux": "hwvx-0.5-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

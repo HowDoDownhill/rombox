@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "garrettjwilke/mpc-gen1recomp",
+  "name": "mpc-gen1recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "gen1recomp on the MPC Sample",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.1",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "mpc-gen1recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Faderz48/40-Winks-PC-Port",
+  "name": "40-Winks-PC-Port",
+  "game": "40 Winks",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Experimental native Linux port of 40 Winks using N64Recomp; users supply their own ROM",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.7-alpha",
+    "released": "2026-08-15",
+    "files": {
+      "windows": "40-Winks-PC-Port-Windows-x64.exe",
+      "linux": "40-Winks-PC-Port-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

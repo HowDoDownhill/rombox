@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "salmon85/James-Pond-3-Recomp",
+  "name": "James-Pond-3-Recomp",
+  "game": "James Pond 3",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recomp of the Megadrive / Genesis game James Pond 3",
+    "license": null,
+    "stars": 5,
+    "release": "continuous",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "JP3-windows-x86_64.zip",
+      "linux": "JP3-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

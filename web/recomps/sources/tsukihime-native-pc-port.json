@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Take00C/Tsukihime-Native-PC-Port",
+  "name": "Tsukihime-Native-PC-Port",
+  "game": "Tsukihime -A piece of blue glass moon-",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MPL-2.0",
+    "stars": 99,
+    "release": "v0.1.12",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "Tsukihime-v0.1.12-win-x64.zip",
+      "linux": "Tsukihime-v0.1.12-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

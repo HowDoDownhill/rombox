@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Zexyen/Moon-River",
+  "name": "Moon-River",
+  "game": "Bayonetta 2",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "  Unofficial static recompilation of Bayonetta 2. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included. ",
+    "license": "GPL-3.0",
+    "stars": 58,
+    "release": "v0.13.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MoonRiver-v0.13.0-windows-x86_64.zip",
+      "linux": "MoonRiver-v0.13.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

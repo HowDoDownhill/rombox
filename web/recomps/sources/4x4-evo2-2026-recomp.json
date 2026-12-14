@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "antonflor/4x4-Evo2-2026-Recomp",
+  "name": "4x4-Evo2-2026-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "4x4 Evolution 2 (Terminal Reality, 2001) on modern Windows: native HD, true widescreen, AI-upscaled textures, XInput controller support, and an all-in-one installer.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "4x4Evo2-2026-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

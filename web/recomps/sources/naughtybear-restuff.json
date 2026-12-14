@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "MaxDeadBear/NaughtyBear_ReStuff",
+  "name": "NaughtyBear_ReStuff",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 72,
+    "release": "release_v1.5.1",
+    "released": "2026-09-10",
+    "files": {
+      "windows": "restuff-win-x64.zip",
+      "linux": "ReStuff-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

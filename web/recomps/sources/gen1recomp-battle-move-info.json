@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "masterwebx/gen1recomp-battle-move-info",
+  "name": "gen1recomp-battle-move-info",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "gen1recomp mod: type matchup markers on battle move select",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v1.0.7",
+    "released": "2026-08-02",
+    "files": {
+      "windows": "MOVE_MATCHUP-1.0.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

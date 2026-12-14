@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "huokunlongCHAIN/ng3-recomp",
+  "name": "ng3-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Experimental Xbox 360 static recompilation launcher and Windows build profile for Ninja Gaiden 3",
+    "license": "BSD-3-Clause",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "NG3-Recomp-v0.1.1-Windows-x64-Portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

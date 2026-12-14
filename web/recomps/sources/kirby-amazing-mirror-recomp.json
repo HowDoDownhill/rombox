@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Felipe-Gomes-Amorim/kirby-amazing-mirror-recomp",
   "name": "kirby-amazing-mirror-recomp",
-  "game": null,
+  "game": "Kirby & The Amazing Mirror",
   "origin": "gba",
   "igdb": null,
   "found": {

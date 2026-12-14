@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "dalves408/nhlhitzpro-recomp",
   "name": "nhlhitzpro-recomp",
-  "game": null,
+  "game": "NHL Hitz Pro",
   "origin": "xbox",
   "igdb": null,
   "found": {

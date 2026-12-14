@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/kiss-recomp",
+  "name": "kiss-recomp",
+  "game": "KISS Psycho Circus: The Nightmare Child",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of KISS Psycho Circus: The Nightmare Child (LithTech 2, 2000) to native C on pcrecomp's native32 runtime. Bring your own game.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "KISS-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

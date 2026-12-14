@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sonicfreak1337/SARecomp",
+  "name": "SARecomp",
+  "game": "Sonic Adventure",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomplauncher list"
+    ],
+    "description": "A fully playable, work-in-progress native Sonic Adventure port for Windows, Linux and Steam Deck. Powered by KatanaRecomp.",
+    "license": null,
+    "stars": 139,
+    "release": "v0.52.1",
+    "released": "2026-10-18",
+    "files": {
+      "linux": "SonicAdventureRecompiled-0.52.1-Linux.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

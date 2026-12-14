@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "grantdick/ECJ-Reproducibility-ErrorDecomp",
+  "name": "ECJ-Reproducibility-ErrorDecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Code required for paper submitted to special issue of ECJ on reproducibility in evolutionary computation. Provides a demonstration of how error decomposition can lead to better understanding of algorithm behaviour (and therefore better reproduction and interpretation of results).",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2023-02-28",
+    "files": {
+      "windows": "decomp.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

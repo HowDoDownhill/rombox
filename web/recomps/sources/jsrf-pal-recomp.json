@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "yacineolivier-maker/JSRF-PAL-Recomp",
   "name": "JSRF-PAL-Recomp",
-  "game": null,
+  "game": "Jet Set Radio Future",
   "origin": "xbox",
   "igdb": null,
   "found": {

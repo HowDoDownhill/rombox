@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "bobshark2/gen1recomp-kanto-challenge",
+  "name": "gen1recomp-kanto-challenge",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A collection of mods that will make gen1 kanto a little more challenging.",
+    "license": null,
+    "stars": 0,
+    "release": "1.0",
+    "released": "2026-10-03",
+    "files": {
+      "windows": "rr_boss_teams.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

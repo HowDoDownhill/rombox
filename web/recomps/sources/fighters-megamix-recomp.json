@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "tmcleroy/fighters-megamix-recomp",
+  "name": "fighters-megamix-recomp",
+  "game": "Fighters Megamix",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Fighters Megamix (Sega Saturn) native port by static recompilation, on satrecomp. No game is included.",
+    "license": "GPL-3.0",
+    "stars": 62,
+    "release": "v0.3.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "FightersMegamix-windows-x64.zip",
+      "linux": "FightersMegamix-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

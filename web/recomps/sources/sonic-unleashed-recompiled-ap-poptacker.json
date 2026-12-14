@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "SomeLazyGamer/Sonic-Unleashed-Recompiled-AP-Poptacker",
+  "name": "Sonic-Unleashed-Recompiled-AP-Poptacker",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Sonic Unleashed Recomplied AP Item/Location Tracker for Poptracker ",
+    "license": null,
+    "stars": 0,
+    "release": "1.0.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "SonicUnleashed_Tracker_SLG_1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

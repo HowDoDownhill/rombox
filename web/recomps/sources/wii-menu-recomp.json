@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "mstan/wii-menu-recomp",
+  "name": "wii-menu-recomp",
+  "game": "Wii System Menu",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Wii Menu consumer with adaptive layout; wiillr engine submodule",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.1.4-unify.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "WiiMenuRecomp-windows-x86_64-v0.1.4-unify.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

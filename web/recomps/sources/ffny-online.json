@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "sweeax-exe/ffny-online",
+  "name": "Def Jam: Fight for NY — Recompiled",
+  "game": "Def Jam: Fight for NY",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "FFNY Online: Def Jam: Fight for NY on PC with online multiplayer (unofficial fan project, bring your own Xbox disc). Built on Vlad Yanhursky's DefJamFFNY-recomp.",
+    "license": "NOASSERTION",
+    "stars": 40,
+    "release": "v0.13.0-remaster.114",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "DefJamSetup-0.13.0-remaster.114-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

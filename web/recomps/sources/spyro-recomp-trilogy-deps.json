@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "leoncon99/Spyro-Recomp-Trilogy-Deps",
+  "name": "Spyro-Recomp-Trilogy-Deps",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Mirror of the build dependencies for Spyro Recomp Trilogy – used automatically if an original download source is unavailable.",
+    "license": null,
+    "stars": 2,
+    "release": "deps",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "cmake-clang-v1-windows-x64-v1.0.14.zip",
+      "linux": "cpython-3.13.1-20250115-x86_64-linux-install_only_stripped.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "HalkazeMUGEN/WinMugen_Eval_Decompiled",
+  "name": "WinMugen_Eval_Decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "WinMUGEN の eval 系関数をリバエンしたもの ",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "WinMugen_Eval_Decompiled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

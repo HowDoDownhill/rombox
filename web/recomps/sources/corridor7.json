@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/corridor7",
+  "name": "corridor7",
+  "game": "Corridor 7: Alien Invasion",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Corridor 7: Alien Invasion (DOS CD, 1994) to native C for Windows: no DOSBox, no emulator. Built on pcrecomp.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Corridor7-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

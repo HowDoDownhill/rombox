@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "sargeeva/rumble-recomp",
+  "name": "rumble-recomp",
+  "game": "Pokémon Rumble",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Pokémon Rumble (WiiWare) PC port in Rust: builds from your own WAD, with Rumble Weekend support",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.2.1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "Rumble-Recomp-v0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

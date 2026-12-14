@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/bloody-roar-ii-recomp",
+  "name": "bloody-roar-ii-recomp",
+  "game": "Bloody Roar II",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Bloody Roar II static recompilation setup project",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "bloody-roar-ii-recomp-0.1.4-windows-x64.zip",
+      "linux": "bloody-roar-ii-recomp-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

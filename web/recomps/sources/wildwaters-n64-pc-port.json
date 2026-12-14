@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "kingzmanh/wildwaters-n64-pc-port",
+  "name": "wildwaters-n64-pc-port",
+  "game": "WildWaters",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of the unreleased N64 WildWaters (Looking Glass Studios, June 1999 prototype)",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "WildWaters-PC-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

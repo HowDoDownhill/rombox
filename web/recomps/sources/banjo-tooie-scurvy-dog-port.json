@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "some-scurvy-dog/banjo-tooie-scurvy-dog-port",
   "name": "banjo-tooie-scurvy-dog-port",
-  "game": null,
+  "game": "Banjo-Tooie",
   "origin": "n64",
   "igdb": null,
   "found": {

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "538Michael/recvx-subtitles",
+  "name": "recvx-subtitles",
+  "game": "Subtitles for recvx-enhanced-port (Resident Evil Code: Veronica X",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Subtitles for recvx-enhanced-port (Resident Evil Code: Veronica X PC port): movies and cutscene dialogue in 13 languages, plus a PS3 HD subtitle-font tool",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "make-ps3-font.exe",
+      "linux": "make-ps3-font-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

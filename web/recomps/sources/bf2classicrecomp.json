@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sageajnz-create/BF2classicRecomp",
+  "name": "BF2classicRecomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Star Wars: Battlefront II (2005) Xbox recompilation for Windows and native Linux x86-64.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.0-preview.7",
+    "released": "2026-11-29",
+    "files": {
+      "linux": "BF2classicRecomp-v0.1.0-preview.7-Linux-x64-OpenGL.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

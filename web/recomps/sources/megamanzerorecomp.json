@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/MegaManZeroRecomp",
+  "name": "MegaManZeroRecomp",
+  "game": "Mega Man Zero",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Mega Man Zero recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 29,
+    "release": "v0.0.14",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "MegaManZeroRecomp-usa-windows-x64-v0.0.14.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

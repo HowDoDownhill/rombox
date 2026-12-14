@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "alexroses47/renpy-uwp",
+  "name": "renpy-uwp",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "IsroTaxo — experimental native port of Ren'Py 8 for Xbox Series X|S (Developer Mode). Play Ren'Py 8 visual novels from a USB drive. / Port experimental de Ren'Py 8 para Xbox.",
+    "license": "MPL-2.0",
+    "stars": 2,
+    "release": "v0.1.57",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "IsroTaxo-licenses.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

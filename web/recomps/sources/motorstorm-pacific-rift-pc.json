@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "millennium-h4x0r/motorstorm-pacific-rift-pc",
+  "name": "motorstorm-pacific-rift-pc",
+  "game": "MotorStorm: Pacific Rift",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "MotorStorm: Pacific Rift (PS3) native Linux/Vulkan port via static recompilation — bring your own game dump",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "release": "v0.3.1",
+    "released": "2026-11-29",
+    "files": {
+      "linux": "motorstorm-pacific-rift-pc-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

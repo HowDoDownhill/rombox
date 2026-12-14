@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "vfjoo888/SuperWonders",
+  "name": "SuperWonders",
+  "game": "Super Mario Bros. Wonder",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Super Mario Wonders for switch 1 ",
+    "license": "NOASSERTION",
+    "stars": 364,
+    "release": "v1.2.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "SuperWonders-v1.2.0-Windows-x64.zip",
+      "linux": "SuperWonders-v1.2.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

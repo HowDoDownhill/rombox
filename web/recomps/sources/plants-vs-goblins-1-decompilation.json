@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "CyberillcButSmarter/Plants-vs.-Goblins-1-Decompilation",
+  "name": "Plants-vs.-Goblins-1-Decompilation",
+  "game": "Plants vs",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decompilation in:name"
+    ],
+    "description": "A decompilation of Plants vs. Goblins, a ripoff of plants vs. zombies.",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "release": "6.1(Android)",
+    "released": "2025-10-16",
+    "files": {
+      "windows": "Plants.vs.Goblins.1.Decompilations.Unofficial.Installer.exe",
+      "linux": "Plants.vs.Goblins.1.Linux.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

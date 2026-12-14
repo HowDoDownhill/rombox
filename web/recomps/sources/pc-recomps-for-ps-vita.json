@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "CHUTA7X/-PC-Recomps-for-PS-VITA-",
+  "name": "-PC-Recomps-for-PS-VITA-",
+  "game": null,
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A few games recompiled for PS Vita",
+    "license": null,
+    "stars": 3,
+    "release": "PC_RecompMX",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "MXvsATV.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

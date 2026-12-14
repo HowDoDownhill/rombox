@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "gusdslara/memorycardcloud-launcher",
+  "name": "memorycardcloud-launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Cross-platform launcher for PC ports, recompilations, decompilations and emulators, with automatic save backups and cloud sync.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.8",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "memorycard-0.1.8-windows-x64-setup.exe",
+      "linux": "memorycard-0.1.8-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "carl0srmz/arwing",
+  "name": "arwing",
+  "game": "Star Fox",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Star Fox recompilation / PC port with quality of life improvements",
+    "license": "NOASSERTION",
+    "stars": 27,
+    "release": "1.0",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "arwing.exe",
+      "linux": "arwing-linux.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

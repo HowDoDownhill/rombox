@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "eduardocalafell/gen1recomp-damage-numbers",
+  "name": "gen1recomp-damage-numbers",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "RPG-style floating damage numbers for Pokemon Gen1Recomp — shows the HP removed by each move, over the Pokemon that got hit.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.4.0",
+    "released": "2026-08-06",
+    "files": {
+      "windows": "damage_numbers-0.4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

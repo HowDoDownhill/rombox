@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "MaximLopez/HeartOfDarkness-SDL",
+  "name": "HeartOfDarkness-SDL",
+  "game": "Heart of Darkness",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Game port of \"Heart of Darkness\" using SDL2",
+    "license": null,
+    "stars": 67,
+    "release": "0.2.9",
+    "released": "2020-08-03",
+    "files": {
+      "windows": "HeartOfDarkness_SDL-Windows-0.2.9.zip",
+      "linux": "HeartOfDarkness_SDL-Linux-0.2.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

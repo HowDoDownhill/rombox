@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Gabriel-TwoBits/crash2-pc",
+  "name": "crash2-pc",
+  "game": "Crash Bandicoot 2: Cortex Strikes Back",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "native pc port of crash bandicoot 2, built from the crash2-decomp C; bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.5.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "crash2-pc-0.5.0-windows-x86_64.zip",
+      "linux": "crash2-pc-0.5.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

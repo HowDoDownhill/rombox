@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "BrenninhoTools/Super-Mario-Bros",
+  "name": "Super-Mario-Bros",
+  "game": "Super Mario Bros",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of Super Mario Bros.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "SuperMarioBros-v0.1.0-Windows.zip",
+      "linux": "SuperMarioBros-v0.1.0-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

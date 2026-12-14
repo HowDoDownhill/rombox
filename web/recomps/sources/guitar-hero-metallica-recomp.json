@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BR1ANELSNOW/Guitar-Hero-Metallica-Recomp",
+  "name": "Guitar-Hero-Metallica-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "Alpha-2",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Guitar-Hero-Metallica-Alpha-2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

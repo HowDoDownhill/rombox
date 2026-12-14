@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jangviktor-web/FreeHand-Windows",
+  "name": "FreeHand-Windows",
+  "game": "microsoft/FreeHand AI agent. freehand.exe CLI + Electron desktop app",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "FreeHand for Windows x64 — unofficial native port of microsoft/FreeHand AI agent. freehand.exe CLI + Electron desktop app, bash tool, MCP, DeepSeek/Claude/OpenAI, 简体中文界面. 非官方 Windows 原生移植：原生命令行与桌面客户端。",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.5",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Freehand-0.1.5-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

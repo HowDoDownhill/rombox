@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "musicman3569/pharaohs-tomb-sdl",
+  "name": "pharaohs-tomb-sdl",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native port to C of the original Pharaoh's Tomb DOS game series, using SDL",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "ptomb-v1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

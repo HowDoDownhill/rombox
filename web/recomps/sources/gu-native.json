@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "khorne-hub/gu-native",
+  "name": "gu-native",
+  "game": "Monster Hunter Generations Ultimate",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Android port with touch controls. Bring your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 364,
+    "release": "v1.2.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MHGU-PC-1.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

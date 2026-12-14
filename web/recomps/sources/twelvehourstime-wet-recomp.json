@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "twelvehourstime/wet-recomp",
+  "name": "wet-recomp",
+  "game": "Wet",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial native Windows port of Wet (Xbox 360) via static recompilation with ReXGlue. Bring your own copy of the game.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "wet-recomp-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/-Pinball-Revenge-of-the-Gator-Recomp",
+  "name": "-Pinball-Revenge-of-the-Gator-Recomp",
+  "game": "Pinball: Revenge of the 'Gator",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made recompilation of Pinball: Revenge of the 'Gator for modern systems. Supports USA and Europe versions. Requires the user's own legally obtained ROM. No copyrighted ROM or game assets are included. Supports fullscreen with Alt+Enter. Switch 2 support may be considered where possible.",
+    "license": null,
+    "stars": 2,
+    "release": "recomp",
+    "released": "2026-08-26",
+    "files": {
+      "windows": "Pinball.Revenge.of.the.Gator.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

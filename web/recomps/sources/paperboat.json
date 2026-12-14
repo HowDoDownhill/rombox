@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "HarbourMasters/PaperBoat",
+  "name": "PaperBoat",
+  "game": "Paper Mario",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Paper Mario 64 port based on the Paper Mario DX decompilation",
+    "license": "CC0-1.0",
+    "stars": 596,
+    "release": "1.0.3",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "Paperboat-Mulberry-Delta-Win64.zip",
+      "linux": "Paperboat-Mulberry-Delta-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

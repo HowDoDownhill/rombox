@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "gameflorist/dunedynasty",
+  "name": "dunedynasty",
+  "game": "Dune II",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dune Dynasty is a remaster / enhancement of the classic real-time strategy game Dune II by Westwood Studios. It builds upon the original reverse-engineered game engine and adds many enhancements, modernizations and new features. Windows, macOS and Linux are supported. (This is a continuation of the abandoned sourceforge project.)",
+    "license": "GPL-2.0",
+    "stars": 174,
+    "release": "v1.6.4",
+    "released": "2025-05-31",
+    "files": {
+      "windows": "dunedynasty-v1.6.4-windows-x64.zip",
+      "linux": "dunedynasty-v1.6.4-linux-x86-64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

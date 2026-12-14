@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ajcohn716/mp2Recomp",
+  "name": "mp2Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Source-only native Mario Party 2 recompilation proof of concept. Requires a user-supplied ROM; no assets or generated game code included.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.3.3",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "mp2recomp-game-windows-x86_64.zip",
+      "linux": "mp2recomp-game-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

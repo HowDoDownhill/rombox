@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "darkuni/martian-panic-recomp",
+  "name": "martian-panic-recomp",
+  "game": "Martian Panic",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of a Wii game.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "MartianPanic-v0.1-win64.zip",
+      "linux": "MartianPanic-v0.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

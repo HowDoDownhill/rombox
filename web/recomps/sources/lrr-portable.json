@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "robbert229/lrr-portable",
+  "name": "lrr-portable",
+  "game": "LEGO Rock Raiders",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "A port of Lego Rock Raiders (1999) for modern systems. Currently supports Mac, Linux, and Windows",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.0.0-beta3",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "lrr-portable-1.0.0-beta3-Darwin-x86_64.zip",
+      "linux": "lrr-portable-1.0.0-beta3-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

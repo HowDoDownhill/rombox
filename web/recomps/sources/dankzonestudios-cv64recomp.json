@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "DankZoneStudios/CV64Recomp",
+  "name": "CV64Recomp",
+  "game": "Castlevania 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native Castlevania 64 PC recompilation port featuring unlocked high-framerate performance, stable widescreen support, and custom texture pack modding.",
+    "license": "GPL-3.0",
+    "stars": 39,
+    "release": "0.8.1",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "CV64-Ray-Tracing-1329-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of RevoSucks/CV64Recomp"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "NatanAnile/metroid-dread-randomizer-recomp",
+  "name": "metroid-dread-randomizer-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.2",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "DreadRecompRando.v1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

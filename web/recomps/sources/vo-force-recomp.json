@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kitaaaaaa/VO-Force-recomp",
+  "name": "VO-Force-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recompilation project for Cybertroopers Virtual-On Force M.S.B.S. ver. 7.7",
+    "license": null,
+    "stars": 5,
+    "release": "0.1.0",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "VO-Force-recomp-0.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

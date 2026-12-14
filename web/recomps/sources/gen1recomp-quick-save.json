@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ddagent/gen1recomp-quick-save",
+  "name": "gen1recomp-quick-save",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Save from the field with one button instead of the START menu, for gen1recomp.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.2",
+    "released": "2026-08-07",
+    "files": {
+      "windows": "quick_save-1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

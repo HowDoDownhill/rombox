@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "afonsocarolas/fifa08-recomp",
+  "name": "fifa08-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "0.5.8",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "FIFA08-Recomp-Setup-0.5.8.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

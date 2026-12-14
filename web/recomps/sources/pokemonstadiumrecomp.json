@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/PokemonStadiumRecomp",
+  "name": "PokemonStadiumRecomp",
+  "game": "Pokémon Stadium",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Pokémon Stadium (US v1.0) recompiled for the Nintendo 64 using a fork of N64Recomp · Part of the R.A.I.D. community",
+    "license": "GPL-3.0",
+    "stars": 118,
+    "release": "v0.4.7-beta",
+    "released": "2026-08-15",
+    "files": {
+      "windows": "PokemonStadiumRecomp-v0.4.7-beta-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  }
+}

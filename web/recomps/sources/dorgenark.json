@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "DahSidiAbdallah/dorgenark",
+  "name": "dorgenark",
+  "game": "Rogue Galaxy",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial PC port of Rogue Galaxy (PS2), built from your own disc. Beta.",
+    "license": "GPL-3.0",
+    "stars": 33,
+    "release": "v0.5.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Dorgenark-0.5.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

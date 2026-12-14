@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Zaxaerith/SuperMarioWorld2YoshisIslandRecomp",
+  "name": "Super Mario World 2: Yoshi's Island Recomp",
+  "game": "Super Mario World 2: Yoshi's Island",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Super Mario World 2 Yoshi's Island for the Super Nintendo using snesrecomp",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "v0.1.0-preview",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "YoshisIslandRecomp-windows-x64-v0.1.0-preview.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

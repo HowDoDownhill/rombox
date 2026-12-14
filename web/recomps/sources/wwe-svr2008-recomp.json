@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "nefariousjosiah/WWE-SVR2008-RECOMP",
+  "name": "WWE-SVR2008-RECOMP",
+  "game": "WWE SmackDown vs. Raw 2008",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of WWE SmackDown vs. Raw 2008, working on Windows & Linux.",
+    "license": "GPL-3.0",
+    "stars": 46,
+    "release": "v3.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SVR2008-NATIVE.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

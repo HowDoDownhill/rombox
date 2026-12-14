@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nynjardin/OpenRedRacing",
+  "name": "OpenRedRacing",
+  "game": "Big Red Racing",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "A reimplementation of Big Red Racing, with quality-of-life improvements.",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "release": "v0.8",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "OpenRedRacing-Portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

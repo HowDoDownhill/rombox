@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omagodev/forbidden-memories-journey-mode",
+  "name": "forbidden-memories-journey-mode",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Journey Mode: a story-driven RPG mode for Yu-Gi-Oh! Forbidden Memories. Painted maps, NPCs linked to the game's duelists, quests and real duels. Built on FM Recompiled.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.6.24-alpha",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "JourneyMode_v0.6.24-alpha_Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

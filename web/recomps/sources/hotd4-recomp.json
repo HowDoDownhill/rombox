@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "davidptrssvea/HOTD4-recomp",
+  "name": "HOTD4-recomp",
+  "game": "The House of the Dead 4",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recomp of The House of The Dead 4 Arcade version with thropies, Chapter selection, Sinden and mouse support, 4k and more.",
+    "license": null,
+    "stars": 80,
+    "release": "v1.3.29",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "HOTD4-Local-Builder-v1.3.29.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

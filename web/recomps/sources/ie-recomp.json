@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "NassCT/ie-recomp",
   "name": "ie-recomp",
-  "game": null,
+  "game": "Inazuma Eleven",
   "origin": "ds",
   "igdb": null,
   "found": {

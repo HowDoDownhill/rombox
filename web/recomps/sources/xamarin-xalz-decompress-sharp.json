@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Mr-Precise/Xamarin-XALZ-decompress-sharp",
+  "name": "Xamarin-XALZ-decompress-sharp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Xamarin XALZ .dll decompressor written in Mono / .Net",
+    "license": "MPL-2.0",
+    "stars": 0,
+    "release": "v2024.9.10",
+    "released": "2024-09-10",
+    "files": {
+      "windows": "Xamarin-XALZ-decompress-sharp.zip",
+      "linux": "Xamarin_XALZ_decompress_sharp_bundle_mono_linux_amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

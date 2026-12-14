@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Fire-Head/MHP",
+  "name": "MHP",
+  "game": "Manhunt",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "An extension that brings PS2 graphics and features, as well as fixes and improvements to the PC port of Manhunt",
+    "license": null,
+    "stars": 69,
+    "release": "1.3",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "MHP.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

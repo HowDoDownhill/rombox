@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "MarkPremier/EvolutionRecomp",
+  "name": "EvolutionRecomp",
+  "game": "Turok: Evolution",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A PC port of the Xbox version of Turok Evolution, requires your own copy of the game.",
+    "license": null,
+    "stars": 30,
+    "release": "v0.7.50-beta",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "EvolutionRecomp-Beta-v0.7.50.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "RebelPatLive/Legaia_Recomp",
+  "name": "psxrecomp.ico",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Recompiling Legend of Legaia Project",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.2.1",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "legaiarecomp-v0.2.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

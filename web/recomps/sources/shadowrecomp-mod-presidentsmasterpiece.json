@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AmkiTakk/ShadowRecomp-Mod-PresidentsMasterpiece",
+  "name": "ShadowRecomp-Mod-PresidentsMasterpiece",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Changes the picture the President has on his desk with a masterpiece of my own making.",
+    "license": null,
+    "stars": 0,
+    "release": "1.0.2",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "ShadowRecomp-Mod-PresidentsMasterpiece.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

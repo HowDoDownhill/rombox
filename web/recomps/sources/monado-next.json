@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "danekon1/monado-next",
+  "name": "monado-next",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Windows launcher and recompiler for Xenoblade Chronicles: Definitive Edition – Switch 2 Edition. Guided setup from your own 2.0.0 NUP, graphics presets, controller prompts, mods and save backups.",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.1.6",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Monado-Next-0.1.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

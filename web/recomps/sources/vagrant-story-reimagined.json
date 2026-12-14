@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "HDRcade-TylerFreeman/vagrant-story-reimagined",
+  "name": "vagrant-story-reimagined",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Unofficial fan remaster of Vagrant Story for PC: a native port with path-traced lighting, 4K reimagined textures with tessellation, full voice acting, Merlose as a companion, modern menus and many crash fixes. Built on rood-boi. Not affiliated with Square Enix. Requires your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 75,
+    "release": "v1.0.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "vs-reimagined-1.0.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

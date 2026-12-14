@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "fte-team/fteqw",
+  "name": "fteqw",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "This is the official GitHub mirror for the FTEQW project.",
+    "license": "GPL-2.0",
+    "stars": 372,
+    "release": "2025-09-27",
+    "released": "2025-09-27",
+    "files": {
+      "windows": "fteqw-win64-c781d13.zip",
+      "linux": "fteqw-linux64-c781d13.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

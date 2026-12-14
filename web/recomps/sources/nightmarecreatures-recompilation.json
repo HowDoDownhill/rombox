@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Heromachine/NightmareCreatures-Recompilation",
+  "name": "NightmareCreatures-Recompilation",
+  "game": "Nightmare Creatures",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Nightmare Creatures (PS1, 1997) to a native Linux build. Ships the tool, not the game: you supply your own disc.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.1.0",
+    "released": "2026-10-20",
+    "files": {
+      "linux": "NightmareCreaturesRecompilation-v0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

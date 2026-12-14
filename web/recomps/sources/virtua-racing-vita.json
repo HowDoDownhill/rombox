@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "caderbyshire/virtua-racing-vita",
+  "name": "virtua-racing-vita",
+  "game": null,
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Virtua Racing Linked for PS Vita. Build the Model 1 port from your own arcade dumps and race with up to eight cabinets.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "linked-cross-platform-2026-12-07-credits",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "VR-Linked-Windows-x86_64.zip",
+      "linux": "VR-Linked-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

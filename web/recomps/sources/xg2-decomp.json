@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jrnelluc/xg2-decomp",
+  "name": "xg2-decomp",
+  "game": "Extreme-G: XG2",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Extreme-G 2, rebuilt from the ground up: a byte-matching N64 decompilation and a native PC port with widescreen, high resolution and unlocked fps. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v1.0.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SkylineDrop-v1.0.1-Windows-x64.zip",
+      "linux": "SkylineDrop-v1.0.1-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

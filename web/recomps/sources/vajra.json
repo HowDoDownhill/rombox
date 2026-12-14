@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Redgrave961/Vajra",
+  "name": "Vajra",
+  "game": "Asura's Wrath",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Asura's Wrath PS3 static recompilation",
+    "license": "MIT",
+    "stars": 80,
+    "release": "v1.0.7",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Vajra-v1.0.7-Windows-x64.zip",
+      "linux": "Vajra-v1.0.7-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

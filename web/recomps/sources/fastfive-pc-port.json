@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Adriansyah101/FastFive-PC-Port",
+  "name": "FastFive-PC-Port",
+  "game": "Fast Five",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial PC port of Fast Five (Mac version) for x86 PCs, with fixes and optional enhancements. Requires your own copy of the game.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "V1.0.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "FastFive-PC-Port-V1.0.0-Windows-x86.zip",
+      "linux": "FastFive-PC-Port-V1.0.0-Linux-x86.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

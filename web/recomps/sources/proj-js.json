@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mmomtchev/proj.js",
+  "name": "proj.js",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "`PROJ` bindings for JavaScript with a native port for Node.js and WASM port for the browser using SWIG JSE",
+    "license": null,
+    "stars": 2,
+    "release": "v0.9.2",
+    "released": "2026-01-25",
+    "files": {
+      "linux": "linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "batinium/gta-sa-ps2-recompiled",
   "name": "gta-sa-ps2-recompiled",
-  "game": null,
+  "game": "Grand Theft Auto: San Andreas",
   "origin": "ps2",
   "igdb": null,
   "found": {

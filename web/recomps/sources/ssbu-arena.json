@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SSBUArena/ssbu-arena",
+  "name": "SSBU Arena (based on OpenSmash-Ultimate / ssbu-recomp)",
+  "game": "Super Smash Bros. Ultimate",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Super Smash Bros. Ultimate on PC for competitive online play: rollback netcode through a relay server, a competitive 1v1 mode and a launcher that sets it all up. Bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 16,
+    "release": "v0.2.88",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SSBU-Arena.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

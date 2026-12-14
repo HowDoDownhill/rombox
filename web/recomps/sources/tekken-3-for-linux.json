@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Mabec-games/Tekken-3-for-Linux",
+  "name": "Tekken 3 for Linux",
+  "game": "Tekken 3",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recompilation",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Tekken 3 for Linux - Native x86_64 Static Recompilation with True 16:9 Widescreen at 60 FPS, Built-In Mod Manager, and P2P Rollback Netplay",
+    "license": "NOASSERTION",
+    "stars": 22,
+    "release": "v1.0.2",
+    "released": "2026-12-05",
+    "files": {
+      "linux": "Tekken_3_for_Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

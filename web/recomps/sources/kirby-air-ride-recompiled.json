@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "sonsegajp/Kirby-Air-Ride-Recompiled",
+  "name": "Kirby-Air-Ride-Recompiled",
+  "game": "Kirby Air Ride",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Kirby Air Ride (GameCube) natively on PC by static recompilation: widescreen, high refresh rate, online play with dedicated servers, 8 riders (WIP). Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 36,
+    "release": "v1.3.1",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "KarMapEditor-1.3.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

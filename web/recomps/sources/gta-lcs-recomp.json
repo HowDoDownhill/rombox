@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "emptystill/gta-lcs-recomp",
+  "name": "gta-lcs-recomp",
+  "game": "Grand Theft Auto: Liberty City Stories",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native Windows, Linux and macOS port of Grand Theft Auto: Liberty City Stories (PS2, USA), made by recompiling the game's PS2 executable into C++. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 30,
+    "release": "v0.1.7",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "LCS-Recomp-0.1.7-windows.zip",
+      "linux": "LCS-Recomp-0.1.7-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/VayRecomp-EasyOnTheEyes",
+  "name": "VayRecomp-EasyOnTheEyes",
+  "game": "Vay",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Vay (Sega CD) native Linux recomp: 240 Hz smooth scrolling, a 60 Hz plasma/CRT TV mode, PS3 controller support, Easy on the Eyes options. AppImage. Bring your own disc + BIOS.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-12-07",
+    "files": {
+      "linux": "Vay-EasyOnTheEyes-0.3.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

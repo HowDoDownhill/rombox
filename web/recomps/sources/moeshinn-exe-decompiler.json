@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MoeShinn/Exe-Decompiler",
+  "name": "Exe-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Dịch ngược file .exe tự động bằng GitHub Actions (chỉ phân tích tĩnh, không chạy file): nhận diện loại file và protector, xuất mã nguồn + báo cáo, có trang web liệt kê kết quả.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "exe-input",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "TIENNVO-GI.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

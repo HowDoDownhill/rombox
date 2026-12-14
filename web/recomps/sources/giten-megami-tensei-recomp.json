@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "asbou45115/Giten-Megami-Tensei-Recomp",
+  "name": "Giten-Megami-Tensei-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "giten-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

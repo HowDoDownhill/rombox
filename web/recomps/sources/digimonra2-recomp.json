@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "gabrielmedeiros1337/digimonra2-recomp",
+  "name": "digimonra2-recomp",
+  "game": "Digimon Rumble Arena 2",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port (Windows & Linux) of Digimon Rumble Arena 2 (GameCube USA) built via static recompilation to C, OpenGL 3.3, and SDL2.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "1.0.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "DigimonRA2_PC_Windows_x64.zip",
+      "linux": "DigimonRA2_PC_Linux_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

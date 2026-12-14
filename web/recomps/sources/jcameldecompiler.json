@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "nmhillusion/jCamelDecompiler",
+  "name": "jCamelDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A GUI application to decode java classes",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v2026.2.0",
+    "released": "2026-06-14",
+    "files": {
+      "windows": "jCamelDecompilerApp-2026.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

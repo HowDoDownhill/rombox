@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "JACoders/OpenJK",
+  "name": "OpenJK",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Community effort to maintain and improve Jedi Academy (SP & MP) + Jedi Outcast (SP only) released by Raven Software",
+    "license": "GPL-2.0",
+    "stars": 2360,
+    "release": "latest",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "OpenJK-windows-x86_64.zip",
+      "linux": "OpenJK-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

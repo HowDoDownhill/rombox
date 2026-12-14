@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "NanoBunTV/Wii-U-SCPCB",
+  "name": "Wii-U-SCPCB",
+  "game": null,
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of SCP - Containment Breach (v1.3.11) to the Wii U, for the Aroma homebrew environment.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "Wii-U-SCPCB-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

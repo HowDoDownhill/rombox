@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "mashed-reverse-engineering/MFL-recomp",
+  "name": "MFL-recomp",
+  "game": "Mashed: Fully Loaded",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Mashed Fully Loaded Recompilation Project - Telegram group: @mashed_game",
+    "license": null,
+    "stars": 17,
+    "release": "r20261130-0428-624e525",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "MFLng-r20261130-0428-624e525-maps.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

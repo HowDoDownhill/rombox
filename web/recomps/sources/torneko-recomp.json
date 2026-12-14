@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "darkuni/Torneko-recomp",
+  "name": "Torneko-recomp",
+  "game": "World of Dragon Warrior: Torneko - The Last Hope",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of a PS1 game.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "Torneko-v0.1-win64.zip",
+      "linux": "torneko-v0.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

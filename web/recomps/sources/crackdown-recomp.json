@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "pacific-city-recompiled/crackdown-recomp",
+  "name": "Crackdown Recomp",
+  "game": "Crackdown",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": "BSD-3-Clause",
+    "stars": 4,
+    "release": "v1.3.2",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "Crackdown-Windows-1.3.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

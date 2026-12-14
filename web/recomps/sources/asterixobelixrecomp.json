@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "GameRecomp/AsterixObelixRecomp",
+  "name": "AsterixObelixRecomp",
+  "game": "Asterix & Obelix",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Asterix & Obelix (2001-rerelease)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "AsterixObelixRecomp-converter-windows.zip",
+      "linux": "AsterixObelixRecomp-converter-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

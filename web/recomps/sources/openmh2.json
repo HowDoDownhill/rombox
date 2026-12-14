@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Batenkaitos-dev/openmh2",
+  "name": "openmh2",
+  "game": "Monster Hunter 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A functionally identical port of Monster Hunter 2 (Dos) for the PS2, built off of mh2-decomp's open source C.",
+    "license": "CC0-1.0",
+    "stars": 7,
+    "release": "v1.1.3",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "openmh2-1.1.3-windows-x64.zip",
+      "linux": "openmh2-1.1.3-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

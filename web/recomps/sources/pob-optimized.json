@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "alexvikman/pob-optimized",
+  "name": "pob-optimized",
+  "game": "Path of Building to macOS and Windows",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of Path of Building to macOS and Windows, running the unmodified Path of Building Community code",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.4",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "PathOfBuilding-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

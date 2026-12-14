@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "aitorcachero/acecombat2-recomp",
+  "name": "acecombat2-recomp",
+  "game": "Ace Combat 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "Ace_Combat_2_Recompiled_v1.0_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

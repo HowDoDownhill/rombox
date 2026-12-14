@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "freeserf/freeserf",
+  "name": "freeserf",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Settlers 1 (Serf City) clone.",
+    "license": "GPL-3.0",
+    "stars": 350,
+    "release": "v0.5",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "FreeSerf-x64-Release.exe",
+      "linux": "FreeSerf-0.5.0-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

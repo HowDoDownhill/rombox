@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "abedegno/underworld-exhumed",
+  "name": "underworld-exhumed",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Underworld Exhumed: Ultima Underworld I and II as byte-matching source code and native ports for macOS, Windows and Linux",
+    "license": "MIT",
+    "stars": 121,
+    "release": "uw2-v1.2.5",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "UW2-v1.2.5-windows-x86_64.zip",
+      "linux": "UW2-v1.2.5-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

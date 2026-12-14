@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "crazyriddler/Conan2007Recomp",
+  "name": "Conan2007Recomp",
+  "game": "Conan",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Xbox 360 Conan recompilation with native directx12 rendering",
+    "license": null,
+    "stars": 23,
+    "release": "Release-FIXED",
+    "released": "2026-09-26",
+    "files": {
+      "windows": "Conan.Beta1.FIXED.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

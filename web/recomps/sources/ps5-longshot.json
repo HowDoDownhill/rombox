@@ -1,0 +1,31 @@
+{
+  "status": "rejected",
+  "repo": "heydemoura/PS5_Longshot",
+  "name": "PS5_Longshot",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Longshot for the PlayStation 5: a port of Longshot (static recompilation) to the PS5, with the Longshot PS5 Builder for Linux and Windows. No PC builds of the game.",
+    "license": "GPL-3.0",
+    "stars": 286,
+    "release": "v0.2.1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "LongshotPS5Builder-v0.2.1-windows-x64.zip",
+      "linux": "LongshotPS5Builder-v0.2.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true,
+  "reason": "It's built to run on a console, not on a PC."
+}

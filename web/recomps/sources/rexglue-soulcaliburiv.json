@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "FluffyQuack/rexglue-SoulCaliburIV",
+  "name": "rexglue-SoulCaliburIV",
+  "game": "SoulCalibur IV",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "SoulCalibur IV Statically Recompiled using ReXGlue SDK",
+    "license": "NOASSERTION",
+    "stars": 52,
+    "release": "v0.9.1",
+    "released": "2026-07-07",
+    "files": {
+      "windows": "rexglue-sdk-0.9.1-win-amd64.zip",
+      "linux": "rexglue-sdk-0.9.1-linux-amd64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

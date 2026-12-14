@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CapnJames95/gen1recomp-event-distributions",
+  "name": "gen1recomp-event-distributions",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recreate supported event Pokemon, eggs and ticket journeys.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.4.7",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "event-distributor-1.4.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

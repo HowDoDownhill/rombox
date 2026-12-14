@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "MrWifi1143/ZA-Recomp",
+  "name": "ZA-Recomp",
+  "game": "Pokémon Legends: Z-A",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "PL:Z-A Recomp releases (Pokémon Legends: Z-A for PC) - source: MrWifi1143/LZA-Recomp",
+    "license": null,
+    "stars": 4,
+    "release": "v1.3.1",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "LZA-Recomp-ZA-windows-x64-v1.3.1.zip",
+      "linux": "LZA-Recomp-ZA-linux-x86_64-v1.3.1.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

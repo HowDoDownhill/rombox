@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "arcadematicas/traduccion-gen1recomp-firered-es",
+  "name": "traduccion-gen1recomp-firered-es",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "🇪🇸 Traducción al español de Pokémon FireRed y LeafGreen para gen1recomp (Gen 3). Diálogos, menús, movimientos y objetos. Mod translation-es-firered.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.2.2",
+    "released": "2026-09-26",
+    "files": {
+      "windows": "translation-es-firered-0.2.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

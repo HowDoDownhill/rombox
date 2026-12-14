@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jeiang/cod4-decomp",
+  "name": "cod4-decomp",
+  "game": "CoD4",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Reimplementation of the CoD4 (IW3) multiplayer engine in Rust",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "windows-tester",
+    "released": "2026-10-07",
+    "files": {
+      "windows": "cod4e-windows-tester.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

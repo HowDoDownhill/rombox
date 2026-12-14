@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/DoDonPachi-DaiFukkatsu-Recomp-",
+  "name": "DoDonPachi-DaiFukkatsu-Recomp-",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "DoDonPachi Dai-Fukkatsu Recomp brings CAVE’s legendary bullet-hell shooter to Windows, Linux, and Steam Deck through native recompilation. Play Ver. 1.5, Ver. 1.0, or Black Label, with save states, rewind, controller support, and more. Requires your own compatible MAME ROM files.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "DFKRecomp-Windows-x86_64.zip",
+      "linux": "DFKRecomp-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "gnome41/WarioBlast-SGB",
+  "name": "WarioBlast-SGB",
+  "game": "Wario Blast Featuring Bomberman!",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial static recompilation of Wario Blast Featuring Bomberman! (Game Boy / Super Game Boy, 1994) - bring your own ROM",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.2.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "WarioBlast-Recomp-1.2.0-windows-x64.zip",
+      "linux": "WarioBlast-Recomp-1.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

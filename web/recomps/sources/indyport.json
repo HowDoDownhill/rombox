@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MertCNOZ/IndyPort",
   "name": "IndyPort",
-  "game": null,
+  "game": "Indiana Jones and the Emperor's Tomb",
   "origin": "xbox",
   "igdb": null,
   "found": {

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Diman3012/dll-decompiler",
+  "name": "dll-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "PY",
+    "released": "2026-06-07",
+    "files": {
+      "windows": "dll_decompiler.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

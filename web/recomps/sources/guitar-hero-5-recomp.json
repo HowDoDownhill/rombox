@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "BR1ANELSNOW/Guitar-Hero-5-Recomp",
+  "name": "Guitar-Hero-5-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Guitar Hero 5 para PC (recompilación con ReXGlue). Sin datos del juego.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0-alpha",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "Guitar-Hero-5-Recomp-Alpha.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

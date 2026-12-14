@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "BTr-RJ/SuperMonacoDuo-Remix_Recomp",
+  "name": "SuperMonacoDuo-Remix_Recomp",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 launcher and ROM-free local-build installer for Super Monaco GP and Ayrton Senna's Super Monaco GP II with continuous zoom, arcade version sound effects and art, team colours and analog control. Original game files required; initial public test 0.50.",
+    "license": null,
+    "stars": 10,
+    "release": "v0.60.1",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "SuperMonacoDuoRecomp-0.60.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

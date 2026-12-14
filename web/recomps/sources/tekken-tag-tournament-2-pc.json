@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "shihabal3amri/tekken-tag-tournament-2-pc",
+  "name": "tekken-tag-tournament-2-pc",
+  "game": "Tekken Tag Tournament 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Tekken Tag Tournament 2 (Xbox 360) by static recompilation. Not an emulator. Ships no game data - the installer builds the game from your own disc image and Title Update 3.",
+    "license": null,
+    "stars": 319,
+    "release": "v0.2.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "ttt2-server-0.2.0-windows-amd64.zip",
+      "linux": "ttt2-server-0.2.0-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

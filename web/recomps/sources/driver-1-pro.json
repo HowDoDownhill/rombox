@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Metalproz/Driver-1-pro",
+  "name": "Driver-1-pro",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Driver 1 Pro: Driver 1 for PC with the cities of Driver 1 and Driver 2, plus Driver 2's story, in recompiled Driver 1. Built from your own discs; no game data included.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.5.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Driver-1-Pro-0.5.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

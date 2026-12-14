@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "elprogramadorloco-arch/agvg2-recomp",
+  "name": "agvg2-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.1",
+    "released": "2026-10-02",
+    "files": {
+      "windows": "AdvancedVG2Recomp-v0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

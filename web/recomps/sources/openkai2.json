@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "7v0biscuit/OpenKai2",
   "name": "OpenKai2",
-  "game": null,
-  "origin": null,
+  "game": "Dragon Ball Z: Budokai 2",
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [

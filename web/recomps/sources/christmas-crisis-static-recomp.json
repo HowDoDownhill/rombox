@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "tools81/christmas-crisis-static-recomp",
+  "name": "christmas-crisis-static-recomp",
+  "game": "Christmas Crisis",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Christmas Crisis (Philips CD-i, PAL) static recompilation for Windows",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "ChristmasCrisis-1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

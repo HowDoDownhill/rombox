@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "fugaztweaks/fm5-port",
+  "name": "fm5-port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A public build for preservation purposes: Race One Hub natively ports Forza Motorsport 5 to PC, as an unofficial fork of the Azimuth Project.",
+    "license": null,
+    "stars": 3,
+    "release": "0.1.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "fm5-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

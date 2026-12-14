@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Ch-Kumar-Kartik/P.T.-PC-Port",
+  "name": "P.T.-PC-Port",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of P.T. by Lorean [runs from your own PS4 game files or yk the workaround for that ;) ]",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.8-backup",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "P.T.PC.Port.Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

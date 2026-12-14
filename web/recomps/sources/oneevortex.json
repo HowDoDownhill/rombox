@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "d4rksp4rt4n/OneeVorteX",
+  "name": "OneeVorteX",
+  "game": "Onechanbara: Bikini Samurai Squad",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation port of Onechanbara: Bikini Samurai Squad (Xbox 360) built on ReXGlue",
+    "license": "MIT",
+    "stars": 0,
+    "release": "setup-v1.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "OneeVorteXSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

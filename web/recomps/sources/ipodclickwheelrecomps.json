@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "DogParty/iPodClickWheelRecomps",
+  "name": "iPodClickWheelRecomps",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "An assortment of iPod Classic games that have been recompiled to run on modern systems",
+    "license": "GPL-3.0",
+    "stars": 64,
+    "release": "v1.0.1",
+    "released": "2026-09-06",
+    "files": {
+      "windows": "bowling-1.0.1-windows-x64.zip",
+      "linux": "bowling-1.0.1-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

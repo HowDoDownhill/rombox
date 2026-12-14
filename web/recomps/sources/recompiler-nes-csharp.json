@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "asm-jaime/recompiler-nes-csharp",
+  "name": "recompiler-nes-csharp",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "nes-recompiler-win-x64.zip",
+      "linux": "nes-recompiler-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

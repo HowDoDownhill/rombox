@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "mrnecromancer247/ghostbusters-reconnected",
+  "name": "ghostbusters-reconnected",
+  "game": "Xbox 360 multiplayer",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Ghostbusters: The Video Game multiplayer on PC — static recompilation of the Xbox 360 multiplayer (ReXGlue), original netcode, no server needed.",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "release": "v1.1.7",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "GBReconnected_1.1.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

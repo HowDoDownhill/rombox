@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Dungeons-and-Dragons-Tower-of-Doom-Recomp",
+  "name": "Dungeons & Dragons: Tower of Doom Recomp",
+  "game": "Dungeons & Dragons: Tower of Doom",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A native PC port of Dungeons & Dragons: Tower of Doom (Capcom, 1994, CPS-2), made with cps2recomp. Requires your own ROM set; no game data is included.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0-beta.1",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "Dungeons-and-Dragons-Tower-of-Doom-windows-x64.zip",
+      "linux": "Dungeons-and-Dragons-Tower-of-Doom-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "k4zmu2a/SpaceCadetPinball",
+  "name": "SpaceCadetPinball",
+  "game": "3D Pinball: Space Cadet",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Decompilation of 3D Pinball for Windows – Space Cadet",
+    "license": "MIT",
+    "stars": 4834,
+    "release": "Release_2.1.0",
+    "released": "2023-10-16",
+    "files": {
+      "windows": "SpaceCadetPinballx64Win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

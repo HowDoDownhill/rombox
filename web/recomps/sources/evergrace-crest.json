@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Kasszs/Evergrace-Crest",
+  "name": "Evergrace-Crest",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port & launcher for Evergrace (PS2 PAL SLES-500.50)",
+    "license": null,
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Evergrace-Crest-v1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

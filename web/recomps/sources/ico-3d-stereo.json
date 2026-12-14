@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "agrofubris/ico-3d-stereo",
+  "name": "ico-3d-stereo",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "ICO (2001) on PC in stereoscopic 3D: side-by-side, top-and-bottom, cross-view, interlaced and Leia SR lenticular panels. Community build of the ico-pc port; no game data. Docs and development live upstream.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.2.0-stereo",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "ico-3d-stereo-v0.2.0-win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

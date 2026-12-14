@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "jcarr710/OG-Xbox-pc-ports-",
+  "name": "OG-Xbox-pc-ports-",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "mc3-v0.1.0",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "mc3-pc-0.1.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

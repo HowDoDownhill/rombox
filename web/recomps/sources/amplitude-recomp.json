@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "TheBozos/Amplitude_Recomp",
+  "name": "Amplitude_Recomp",
+  "game": "Amplitude",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native PC port of Amplitude (PS2, SCUS-97258), statically recompiled on BozoEngine (no game data)",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Amplitude_Recomp-0.3.0-bozo.zip",
+      "linux": "Amplitude_Recomp-0.3.0-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

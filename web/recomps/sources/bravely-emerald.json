@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "marcoscodas/bravely-emerald",
+  "name": "bravely-emerald",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Pokémon Emerald, reimagined as a Square Enix HD-2D game",
+    "license": "NOASSERTION",
+    "stars": 173,
+    "release": "v1.0.3",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "BravelyEmeraldBuilder-win.zip",
+      "linux": "BravelyEmeraldBuilder-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

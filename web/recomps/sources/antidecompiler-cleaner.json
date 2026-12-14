@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "NotPrab/AntiDecompiler-Cleaner",
+  "name": "AntiDecompiler-Cleaner",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "An exception occurred when decompiling this method ",
+    "license": null,
+    "stars": 94,
+    "release": "1.4",
+    "released": "2020-11-12",
+    "files": {
+      "windows": "AnyCPU.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

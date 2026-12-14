@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Taktloss/MicroManRecomp",
+  "name": "Micro Maniacs Recomp",
+  "game": "Micro Maniacs",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC-Port von Micro Maniacs (PS1) per statischer Recompilation (psxrecomp) – Netplay bis 5 Spieler, Widescreen, FSR 1. Ohne Spieldaten.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MicroManiacsRecomp-0.1.4-windows-x64.zip",
+      "linux": "MicroManiacsRecomp-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

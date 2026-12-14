@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "M2lk3r/PizzaTower_January2019-Decomp_GMS1.4",
+  "name": "PizzaTower_January2019-Decomp_GMS1.4",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decomp Monthly Build 1 (January 2019 Patreon Demo)",
+    "license": null,
+    "stars": 1,
+    "release": "V1",
+    "released": "2025-01-12",
+    "files": {
+      "windows": "Pizza_Tower.gmx.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

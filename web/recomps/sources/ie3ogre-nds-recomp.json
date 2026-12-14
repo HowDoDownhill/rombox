@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "matheus2x/ie3ogre-nds-recomp",
+  "name": "ie3ogre-nds-recomp",
+  "game": "Inazuma Eleven 3: Sekai heno Chousen!! The Ogre",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Port nativo para Windows de Inazuma Eleven 3: Sekai heno Chousen!! The Ogre",
+    "license": "MIT",
+    "stars": 16,
+    "release": "v0.1.42",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "ie3ogre-recomp-0.1.42-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "goblinbutler-was-taken/recompendium-releases",
+  "name": "recompendium-releases",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Moved to trevynmace/recompendium (archived).",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Recompendium-0.2.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

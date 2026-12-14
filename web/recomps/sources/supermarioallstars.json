@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Darhkfox/SuperMarioAllStars",
+  "name": "SuperMarioAllStars",
+  "game": "Super Mario All-Stars",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Windows PC & Android port of Super Mario All-Stars (SNES) with true widescreen up to 21:9, simultaneous two-player co-op, 82 achievements, CRT filters and slang shaders, save states, rewind, cheats, level select and music player. Requires your own USA ROM.",
+    "license": "NOASSERTION",
+    "stars": 411,
+    "release": "v1.1.1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "SuperMarioAllStars-PC-v1.1.1.zip",
+      "linux": "SuperMarioAllStars-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

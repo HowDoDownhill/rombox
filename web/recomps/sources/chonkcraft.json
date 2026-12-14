@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "chriskearney/chonkcraft",
+  "name": "chonkcraft",
+  "game": "Warcraft II: Battle.net Edition",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A Java port of Warcraft II: Battle.net Edition",
+    "license": "GPL-2.0",
+    "stars": 37,
+    "release": "v0.1.1-beta22",
+    "released": "2026-08-17",
+    "files": {
+      "linux": "ChonkCraft-0.1.1-beta22-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

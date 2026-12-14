@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "SakuraiTsubaki/PocketMonsters-Moon-Decompilation",
+  "name": "PocketMonsters-Moon-Decompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "toolcache-2026-09-16",
+    "released": "2026-09-16",
+    "files": {
+      "linux": "gen7-3ds-toolcache-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

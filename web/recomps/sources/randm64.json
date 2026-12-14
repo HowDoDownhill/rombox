@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "denukernel/Randm64",
+  "name": "Randm64",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp"
+    ],
+    "description": "Advanced 3D Level Editor, C-Code Behavior Builder, Sound Replacer, and Chaos Engine for SM64 Decompilation Projects. (note: Almost Finished, expect new features and fixes sooner)",
+    "license": "MIT",
+    "stars": 5,
+    "release": "1.4",
+    "released": "2026-07-13",
+    "files": {
+      "windows": "Randm64.1.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

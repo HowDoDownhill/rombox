@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Icedomega13/StrikeHDCollection",
+  "name": "StrikeHDCollection",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 74,
+    "release": "v1.0.0",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "StrikeCollectionHD-1.0.0-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

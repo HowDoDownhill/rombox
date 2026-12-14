@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ThreeToucansInATrenchcoat/SpaceStationSiliconValley-PCPort",
+  "name": "SpaceStationSiliconValley-PCPort",
+  "game": "Space Station Silicon Valley",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Widescreen scaling, intro fixes, HD text and HUD improvements for Space Station Silicon Valley: Recompiled. Based on Cellenseres/SSSV_Recomp.",
+    "license": null,
+    "stars": 8,
+    "release": "v2026.11.26-build7.2",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "SSSVRecompiled-Windows-x64.zip",
+      "linux": "SSSVRecompiled-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

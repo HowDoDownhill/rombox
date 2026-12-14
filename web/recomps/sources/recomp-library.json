@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Liezy/recomp-library",
+  "name": "recomp-library",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Biblioteca pessoal de jogos para Windows, feita com Python e PySide6.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "Recomp.Library.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "FWGS/tf15-client",
+  "name": "tf15-client",
+  "game": "Team Fortress Classic",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Team Fortress Classic reverse-engineered.",
+    "license": "NOASSERTION",
+    "stars": 106,
+    "release": "continuous",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "TF15Client-Windows-x64.zip",
+      "linux": "TF15Client-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

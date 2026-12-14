@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Albeoris/Memoria.FF8",
+  "name": "Memoria.FF8",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Open source Final Fantasy VII / VIII engine implementation",
+    "license": "MIT",
+    "stars": 27,
+    "release": "v1.0.18",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Memoria-FF8-windows-x64.zip",
+      "linux": "Memoria-FF8-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

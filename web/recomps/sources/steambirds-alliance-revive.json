@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Vithor14/Steambirds-Alliance-Revive",
+  "name": "Steambirds-Alliance-Revive",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Community revival of Steambirds Alliance: a rebuilt game server, launcher, dungeon map editor and enemy AI editor for the Steam flight-combat game whose official servers shut down in 2021. Host or join over LAN, VPN or the internet. Unofficial; game files not included.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "0.16.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SteambirdsLauncher-0.16.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

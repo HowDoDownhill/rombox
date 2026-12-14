@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "designgears/xsg-i-decomp",
+  "name": "xsg-i-decomp",
+  "game": "Xenosaga Episode I",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Matching decompilation of Xenosaga Episode I (PS2)",
+    "license": null,
+    "stars": 11,
+    "release": "v0.1.48",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Xenosaga_Episode_I-windows.zip",
+      "linux": "Xenosaga_Episode_I-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

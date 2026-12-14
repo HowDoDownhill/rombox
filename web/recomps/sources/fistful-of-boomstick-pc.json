@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "killersheaven/fistful-of-boomstick-pc",
+  "name": "Evil Dead: A Fistful of Boomstick, native PC port",
+  "game": "Evil Dead: A Fistful of Boomstick",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of Evil Dead: A Fistful of Boomstick (Xbox, 2003) via static recompilation. Direct3D 11 renderer at 60 fps, launcher with resolution and control rebinding. A Killers' Heaven project. Bring your own disc; no game data included.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.4.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "fistful-of-boomstick-pc-v0.4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

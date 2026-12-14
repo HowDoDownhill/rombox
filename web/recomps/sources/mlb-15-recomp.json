@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "kelvin-quida/mlb-15-recomp",
+  "name": "mlb-15-recomp",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An project focused on bringing MLB 15 The Show (PS3) to native PC through static recompilation using ps3recomp.",
+    "license": "BSD-3-Clause",
+    "stars": 0,
+    "release": "0.5.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "MLB15Recomp-0.5.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

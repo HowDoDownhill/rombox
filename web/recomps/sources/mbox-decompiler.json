@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Oil3/Mbox-Decompiler",
+  "name": "Mbox-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Native macOS .mbox  decompiler: extract everything. .eml also supported.",
+    "license": null,
+    "stars": 10,
+    "release": "mac-mbox-decompiler",
+    "released": "2024-04-08",
+    "files": {
+      "windows": "Mbox-Decompiler-2024APRIL08.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

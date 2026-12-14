@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/oddworld-abe-s-oddysee-recomp",
+  "name": "oddworld-abe-s-oddysee-recomp",
+  "game": "Oddworld: Abe's Oddysee",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Oddworld: Abe's Oddysee static recompilation setup project",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.5",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "oddworld-abe-s-oddysee-recomp-0.1.5-windows-x64.zip",
+      "linux": "oddworld-abe-s-oddysee-recomp-0.1.5-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

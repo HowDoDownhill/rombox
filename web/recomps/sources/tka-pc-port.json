@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "shadowartist201/TKA-PC-Port",
+  "name": "TKA-PC-Port",
+  "game": "Techno Kitten Adventure",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A Windows port of Techno Kitten Adventure.",
+    "license": null,
+    "stars": 68,
+    "release": "beta-v0.7",
+    "released": "2025-08-15",
+    "files": {
+      "windows": "betav0.7--windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

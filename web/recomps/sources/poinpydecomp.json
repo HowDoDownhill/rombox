@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "brilolo5/PoinpyDecomp",
+  "name": "PoinpyDecomp",
+  "game": "Android/iOS game \"POINPY",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A decompilation of the Android/iOS game \"POINPY\".",
+    "license": null,
+    "stars": 6,
+    "release": "v1.0.0",
+    "released": "2026-08-09",
+    "files": {
+      "windows": "Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

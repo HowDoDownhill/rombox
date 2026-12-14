@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "andrewnakas/gtav-recomp",
+  "name": "gtav-recomp",
+  "game": "Grand Theft Auto V",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "GTA V (Xbox 360, TU27) static recompilation with ReXGlue",
+    "license": "GPL-3.0",
+    "stars": 448,
+    "release": "v0.5.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "gtav-recomp-windows-x64.zip",
+      "linux": "gtav-recomp-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

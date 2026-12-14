@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "BountyHunterKanden/SecondHunt",
+  "name": "SecondHunt",
+  "game": "Metroid Prime Hunters",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Metroid Prime Hunters rebuilt as a native Windows and Android app. Does not include any game data. Fork of MphRead.",
+    "license": "NOASSERTION",
+    "stars": 72,
+    "release": "v0.6.2-beta",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "SecondHunt-0.6.2-beta-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of NoneGiven/MphRead"
+    ]
+  }
+}

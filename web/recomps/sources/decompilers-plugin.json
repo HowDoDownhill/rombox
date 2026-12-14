@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "kmravunac/Decompilers-plugin",
+  "name": "Decompilers-plugin",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Plugin for Android Studio which integrates some of the java decompilers.",
+    "license": "GPL-2.0",
+    "stars": 4,
+    "release": "v0.2",
+    "released": "2018-06-01",
+    "files": {
+      "windows": "decompiler.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

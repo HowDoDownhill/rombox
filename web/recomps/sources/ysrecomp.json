@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Fabiano-Gelain/YsRecomp",
+  "name": "YsRecomp",
+  "game": "Ys Book I & II",
+  "origin": "pce",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "YsRecomp: enhanced PC port of Ys Book I & II",
+    "license": "MIT",
+    "stars": 17,
+    "release": "v1.2",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "YsRecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

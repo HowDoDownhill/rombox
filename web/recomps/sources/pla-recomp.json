@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "linuxopt/pla-recomp",
+  "name": "pla-recomp",
+  "game": "Pokemon Legends: Arceus",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Pokémon Legends: Arceus (1.1.1) for Linux as a self-contained AppImage — LZ&A Recomp's static recompilation, built from your own game files. No game files included.",
+    "license": null,
+    "stars": 33,
+    "release": "v1.2.0-rc1-appimage.5",
+    "released": "2026-11-17",
+    "files": {
+      "linux": "PLA-Recomp-1.2.0-rc1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mrglaster/Source-models-decompiler-cmd",
+  "name": "Source-models-decompiler-cmd",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Crowbar-based command-line utility for Source game engine models decompilation",
+    "license": null,
+    "stars": 8,
+    "release": "Update",
+    "released": "2022-02-16",
+    "files": {
+      "windows": "CrowbarDecompiler.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "TheRealAfsan/Shinobi-PS2-Recomp",
+  "name": "Shinobi-PS2-Recomp",
+  "game": "Shinobi",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Shinobi (PS2, USA). Bring your own disc image. Launcher included.",
+    "license": "GPL-3.0",
+    "stars": 83,
+    "release": "v0.8.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Shinobi-PS2-Recomp-v0.8.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

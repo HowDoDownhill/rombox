@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "AteasVictor/VICE-Launcher",
+  "name": "VICE-Launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A modern, customizable Windows game launcher for PC ports, featuring launch profiles, environment variable management, live diagnostics, and automatic DualSense controller translation, all wrapped in a sleek, Miami-inspired interface.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v2.4.2",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "VICE-2.4.2-Portable.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

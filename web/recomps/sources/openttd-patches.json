@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "JGRennison/OpenTTD-patches",
+  "name": "OpenTTD-patches",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenTTD - http://www.openttd.org/ - with additional patches",
+    "license": "NOASSERTION",
+    "stars": 822,
+    "release": "jgrpp-0.74.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "openttd-jgrpp-0.74.0-windows-win64.zip",
+      "linux": "openttd-jgrpp-0.74.0-linux-dedicated-amd64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "neutronattorneygraph/gta6-pc-gta-6-updated",
+  "name": "gta6-pc-gta-6-updated",
+  "game": "GTA VI",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GTA VI PC Port standalone layout for GTA 6 and GTA6 — input presets and performance profiles. GTA 6, GTA6, GTA VI. Updated package.",
+    "license": "MIT",
+    "stars": 61,
+    "release": "latest",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Installer-x64-v1.3.8.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

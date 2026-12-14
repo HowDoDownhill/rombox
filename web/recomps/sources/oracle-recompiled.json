@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "johnnieb333/Oracle-Recompiled",
+  "name": "Oracle-Recompiled",
+  "game": "Oracle of Ages / Oracle of Seasons",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "v0.2.0-beta",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "Oracle-Portable-v0.2.0-beta.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

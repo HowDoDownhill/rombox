@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "shaneomac1337/Top-Spin-4-Recomp",
+  "name": "Top-Spin-4-Recomp",
+  "game": "Top Spin 4",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of Top Spin 4 (Xbox 360), statically recompiled to native x86-64 with a Vulkan renderer. Bring your own disc.",
+    "license": null,
+    "stars": 58,
+    "release": "v1.0.1",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "TopSpin4Recomp-1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

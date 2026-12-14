@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "facundosterzerforino/legoland-port",
+  "name": "legoland-port",
+  "game": "Legoland",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows 11 port of LEGOLAND (1999), built from the legoland matching decompilation",
+    "license": null,
+    "stars": 9,
+    "release": "2026-10-23-9d9230c2",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "LEGOLAND-port-windows-2026-10-23-9d9230c2.zip",
+      "linux": "LEGOLAND-port-linux-x86_64-2026-10-23-9d9230c2.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

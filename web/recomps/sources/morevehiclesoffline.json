@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "MyNameIsBorat/MoreVehiclesOffline",
+  "name": "MoreVehiclesOffline",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "More vehicles mod for cities skylines. this is the offline version. recompiled from original with workshop checks removed.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "2.0",
+    "released": "2022-07-25",
+    "files": {
+      "windows": "MoreVehicles.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

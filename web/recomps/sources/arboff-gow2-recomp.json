@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Arboff/GoW2-Recomp",
+  "name": "GoW2-Recomp",
+  "game": "God of War II",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "God of War II (PS2) PC static recompilation with ps2recomp. Work in progress, bring your own ISO.",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.1.1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "GoW2Recomp-v0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

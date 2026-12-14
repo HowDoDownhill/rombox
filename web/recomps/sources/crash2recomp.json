@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Zumbo06/Crash2Recomp",
+  "name": "Crash2Recomp",
+  "game": "Crash Bandicoot 2: Cortex Strikes Back",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 110,
+    "release": "v0.9.6",
+    "released": "2026-10-08",
+    "files": {
+      "windows": "Crash2Recompiled-0.9.6-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

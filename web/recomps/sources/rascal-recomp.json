@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "StevenH34/rascal-recomp",
+  "name": "psxrecomp.ico",
+  "game": "Rascal",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Rascal (PS1, USA) using psxrecomp",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "RascalRecomp-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AkazaPorts/DownpourRecomp-Android-",
+  "name": "DownpourRecomp-Android-",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "BSD-3-Clause",
+    "stars": 1,
+    "release": "Xbox",
+    "released": "2026-07-12",
+    "files": {
+      "windows": "Xex.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

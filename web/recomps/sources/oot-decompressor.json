@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "CMuncey/OoT_Decompressor",
+  "name": "OoT_Decompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompresses ROMs of OoT",
+    "license": "MIT",
+    "stars": 7,
+    "release": "1.0",
+    "released": "2018-05-02",
+    "files": {
+      "windows": "Decompress.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

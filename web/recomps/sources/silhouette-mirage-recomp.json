@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ijezabella/silhouette-mirage-recomp",
+  "name": "psxrecomp.ico",
+  "game": "Silhouette Mirage",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A PlayStation 1 recompilation of Silhouette Mirage, built with PSXRecomp, with optional cheat support",
+    "license": null,
+    "stars": 5,
+    "release": "launcher-v2.0.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Silhouette-Mirage-Launcher.exe",
+      "linux": "Silhouette-Mirage-Launcher-2.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

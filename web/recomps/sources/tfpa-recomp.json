@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "NoobKillU/TFPA-Recomp",
+  "name": "TFPA-Recomp",
+  "game": "game \"The Fancy Pants Adventures",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of the game \"The Fancy Pants Adventures\" using ReXGlue and XenonRecomp",
+    "license": null,
+    "stars": 1,
+    "release": "release",
+    "released": "2026-09-26",
+    "files": {
+      "windows": "tfpa.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

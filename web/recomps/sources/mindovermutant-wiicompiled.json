@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jaylikesbunda/MindOverMutant-Wiicompiled",
+  "name": "MindOverMutant-Wiicompiled",
+  "game": "Crash: Mind over Mutant",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Crash: Mind over Mutant (Wii) for Windows.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.1.2",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "MoMLauncher-0.1.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

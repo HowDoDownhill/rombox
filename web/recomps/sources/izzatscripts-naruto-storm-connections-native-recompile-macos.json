@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mahmoudizzat18-IS/IZZATscripts-NARUTO-STORM-Connections-NATIVE-Recompile-macOS",
+  "name": "IZZATscripts-NARUTO-STORM-Connections-NATIVE-Recompile-macOS",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Naruto x Boruto: Ultimate Ninja Storm Connections as a native Apple silicon Mac app",
+    "license": null,
+    "stars": 0,
+    "release": "v1.3",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "STORM-Connections-Builder.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

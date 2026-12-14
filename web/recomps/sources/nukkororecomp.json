@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "ZenKazeX/NukkoroRecomp",
+  "name": "NukkoroRecomp",
+  "game": "Shadow the Hedgehog",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Shadow the Hedgehog (GameCube, PAL) for PC, made with GekkoForge. Still under development.",
+    "license": null,
+    "stars": 3,
+    "release": "v0.0.6",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "NukkoroRecomp-0.0.6-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MadeinTaly/gen1recomp-running-shoes",
+  "name": "gen1recomp-running-shoes",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Hold B to walk faster in Gen1Recomp — choose x1.5, x2, x3 or x4 speed, with optional boosts for bicycle and surfing.",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v1.11.1",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "running_shoes-1.11.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

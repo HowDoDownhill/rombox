@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "umagamer83182/Shinobido-Way-of-the-Ninja-Native-PC-Port",
+  "name": "Shinobido-Way-of-the-Ninja-Native-PC-Port",
+  "game": "Shinobido: Way of the Ninja",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows port of Shinobido: Way of the Ninja (PS2, PAL SCES-53931) built with static recompilation (PS2Recomp). Not an emulator. 60 fps, up to 4K, 21:9, HD texture pack support, F9 settings menu, cheats, skins, mods and controller support. No game data included: bring your own ISO.",
+    "license": null,
+    "stars": 13,
+    "release": "1.6.29",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "Shinobido.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

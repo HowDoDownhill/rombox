@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "shipa-2/Xerenge",
+  "name": "Xerenge",
+  "game": "Burnout Revenge",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomplauncher list"
+    ],
+    "description": "Burnout Revenge recompilation based on RexGlue + standalone Plume render",
+    "license": "GPL-3.0",
+    "stars": 397,
+    "release": "v0.4.19",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "Burnout_Revenge_Installer-win-amd64.exe",
+      "linux": "Burnout_Revenge_Installer-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

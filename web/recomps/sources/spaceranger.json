@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "woodys-workshop/SpaceRanger",
+  "name": "SpaceRanger",
+  "game": "Toy Story 2: Buzz Lightyear to the Rescue!",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "SpaceRanger - a native PC port of Toy Story 2: Buzz Lightyear to the Rescue (N64) via static recompilation. Requires your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 28,
+    "release": "v0.1.0",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "SpaceRanger-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

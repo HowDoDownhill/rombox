@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "MikeTheSavage/chili-con-carnage-pc",
+  "name": "chili-con-carnage-pc",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Chili Con Carnage (PSP, USA) as a native Windows program: static recompilation, installer, HD loading pictures",
+    "license": "MIT",
+    "stars": 15,
+    "release": "v0.9.2",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "ChiliConCarnagePC-Setup-0.9.2.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

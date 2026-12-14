@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "theweathervane/a3mx",
+  "name": "A3MX",
+  "game": "Street Fighter Alpha 3 MAX",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Third of the first greek alphabet, maximised",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "nightly",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "a3mx-0.339.4-nightly.20261213.e9ee64e7-windows-x64.zip",
+      "linux": "a3mx-0.339.4-nightly.20261213.e9ee64e7-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "moesuito/gt4-staticrecomp",
+  "name": "gt4-staticrecomp",
+  "game": "Gran Turismo 4",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 723,
+    "release": "v1.3.0-rc16",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "GT4Recomp-Setup-1.3.0-rc16.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

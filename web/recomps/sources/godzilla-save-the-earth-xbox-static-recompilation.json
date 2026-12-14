@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "JLAgamer/Godzilla-Save-the-Earth-Xbox-static-recompilation",
+  "name": "Godzilla-Save-the-Earth-Xbox-static-recompilation",
+  "game": "Godzilla: Save the Earth",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recompilation in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native Windows port of the Xbox version of Godzilla: Save the Earth (2004), made by statically recompiling the game's default.xbe into C with the xboxrecomp toolkit and running it on a Direct3D 11 renderer.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.3.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "GodzillaSTE-Recomp-v0.3.1-Windows-x64.zip",
+      "linux": "GodzillaSTE-Recomp-v0.3.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

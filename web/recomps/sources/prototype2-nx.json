@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "penettrator/prototype2-nx",
+  "name": "prototype2-nx",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Prototype 2 native port for Nintendo Switch (homebrew NRO + NSP forwarder), static recompilation of the Xbox 360 version. Нативный порт Prototype 2 на Nintendo Switch. Telegram: https://t.me/naigrovomdvije · Boosty: https://boosty.to/itgenius",
+    "license": "GPL-3.0",
+    "stars": 22,
+    "release": "v1.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Prototype2-NX.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

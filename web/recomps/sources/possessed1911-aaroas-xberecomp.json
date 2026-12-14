@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "possessed1911/AAROAS-XBERecomp",
+  "name": "AAROAS-XBERecomp",
+  "game": "America's Army: Rise of a Soldier",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "xberecomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of America's Army: Rise of a Soldier, an original Xbox game",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v1.0.0.3",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "aa_roas.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

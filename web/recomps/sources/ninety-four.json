@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "1nputs/ninety-four",
+  "name": "ninety-four",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v0.3.6",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "ninety-four-0.3.6-windows-x86_64.zip",
+      "linux": "ninety-four-0.3.6-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

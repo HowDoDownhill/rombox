@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ModdyCraft/Java-Decompiler-by-Moddy",
+  "name": "Java-Decompiler-by-Moddy",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Java decompiler created by me and open source.",
+    "license": null,
+    "stars": 2,
+    "release": "release1.1",
+    "released": "2022-10-15",
+    "files": {
+      "windows": "Java.Decompiler.Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

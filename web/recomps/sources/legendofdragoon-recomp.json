@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Benexdrake/LegendOfDragoon-Recomp",
+  "name": "psxrecomp.ico",
+  "game": "Legend of Dragoon",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PSX static recompilation of Legend of Dragoon (DE) with 16:9 battles. No game data included.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "lod-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

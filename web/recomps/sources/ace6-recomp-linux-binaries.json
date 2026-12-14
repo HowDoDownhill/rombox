@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "DogeXH/ACE6-Recomp-Linux-Binaries",
+  "name": "ACE6-Recomp-Linux-Binaries",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Precompiled Linux x86-64 AC6Recomp candidate for Steam Deck, with setup tools, runtime support, source and relinking materials. Requires your own game ISO.",
+    "license": "BSD-3-Clause",
+    "stars": 6,
+    "release": "linux-x86_64-2026-10-04",
+    "released": "2026-10-04",
+    "files": {
+      "linux": "ac6-linux-x86_64-20261004.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

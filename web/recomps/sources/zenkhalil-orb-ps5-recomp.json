@@ -1,0 +1,31 @@
+{
+  "status": "rejected",
+  "repo": "ZenKhalil/orb-ps5-recomp",
+  "name": "orb-ps5-recomp",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PS5 static recompilation port (no game files, keys, or firmware included)",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.3.29-desktop-preview.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "PS5OrbitalsBuilder-v0.3.29-desktop-preview.1-windows-x64-offline.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

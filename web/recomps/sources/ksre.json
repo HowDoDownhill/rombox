@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "fleetingheart/ksre",
+  "name": "ksre",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mirror of the KSRE repo. Note that this is just a *mirror* - we don't work with pull requests on github. To contribute, please visit repo's website",
+    "license": "MPL-2.0",
+    "stars": 129,
+    "release": "v2.0.5",
+    "released": "2026-09-26",
+    "files": {
+      "windows": "KSRE-win.zip",
+      "linux": "sh.fhs.ksre-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "TheOmega-hash/Golden-Axe_Recomp_HD",
+  "name": "Golden-Axe_Recomp_HD",
+  "game": "Golden Axe natively",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Golden Axe (Mega Drive/Genesis) natively recompiled for Windows and Android, with an optional HD remaster. Work in progress. ROM not included.",
+    "license": "Zlib",
+    "stars": 11,
+    "release": "v0.9.1-test",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Golden-Axe-Recomp-HD-Windows-0.9.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "moshferatu/zombies-ate-my-neighbors-pc-port",
+  "name": "zombies-ate-my-neighbors-pc-port",
+  "game": "Zombies Ate My Neighbors",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 34,
+    "release": "20261028",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "zamn-windows-x86_64.zip",
+      "linux": "zamn-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

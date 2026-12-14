@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "saftle/Crystalis-Recomp",
+  "name": "Crystalis-Recomp",
+  "game": "Crystalis",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Crystalis (NES) static recompilation via NESRecomp — bring your own ROM",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "crystalis-recomp-1.0.0-windows-x64.zip",
+      "linux": "crystalis-recomp-1.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

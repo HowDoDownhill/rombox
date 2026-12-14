@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "LostArtefacts/TRX",
+  "name": "TRX",
+  "game": "Tomb Raider",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open source re-implementation of Tomb Raider I, Tomb Raider II and Tomb Raider III, along with additional enhancements and bugfixes",
+    "license": "GPL-3.0",
+    "stars": 1057,
+    "release": "latest",
+    "released": "2024-03-26",
+    "files": {
+      "windows": "TRX-1.12-257-g4c5ed80-Windows.zip",
+      "linux": "TRX-1.12-257-g4c5ed80-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

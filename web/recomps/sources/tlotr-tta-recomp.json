@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "TheBozos/TLOTR_TTA_Recomp",
   "name": "TLOTR_TTA_Recomp",
-  "game": null,
+  "game": "The Lord of the Rings: The Third Age",
   "origin": "ps2",
   "igdb": null,
   "found": {

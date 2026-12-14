@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "CGray1234/ScoreToggler-PC",
+  "name": "ScoreToggler-PC",
+  "game": "my Quest mod SqoreToggler",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "The PC port of my Quest mod SqoreToggler",
+    "license": null,
+    "stars": 0,
+    "release": "v0.0.1",
+    "released": "2023-01-15",
+    "files": {
+      "windows": "ScoreToggler-0.0.1-bs1.27.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

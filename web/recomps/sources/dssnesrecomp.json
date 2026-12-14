@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/DSSNESRecomp",
+  "name": "Desert Strike Recomp",
+  "game": "Desert Strike: Return to the Gulf",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Desert Strike SNES Recomp",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.9",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "desertstrike-0.1.9-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

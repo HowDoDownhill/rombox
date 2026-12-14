@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "AsobiCodes/rac-rs-launcher",
+  "name": "rac-rs-launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "RAC-RS Launcher: install, play, configure and update the Ratchet & Clank PC port (bring your own disc)",
+    "license": "GPL-3.0",
+    "stars": 55,
+    "release": "v0.1.12",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "rac-rs-launcher-windows-x64.exe",
+      "linux": "rac-rs-launcher-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

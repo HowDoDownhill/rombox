@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "mogelpeter/Dragon-Ball-Z-Attack-of-the-Saiyans-Enhanced",
+  "name": "Dragon-Ball-Z-Attack-of-the-Saiyans-Enhanced",
+  "game": "Dragon Ball Z: Attack of the Saiyans",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native PC version of Dragon Ball Z: Attack of the Saiyans (Nintendo DS), recompiled on your own PC from your own ROM. Source only, no game data.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.6.4",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "release-0.6.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

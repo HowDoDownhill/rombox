@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "mstan/BlinxRecomp",
+  "name": "BlinxRecomp",
+  "game": "Blinx: The Time Sweeper",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Blinx: The Time Sweeper native Windows public alpha. Tested through World 2; end-to-end play is not guaranteed.",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "v0.5.9",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "BlinxRecomp-windows-x64-0.5.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

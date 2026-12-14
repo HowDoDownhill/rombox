@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "PaulCombal/mw2-recompiled",
   "name": "mw2-recompiled",
-  "game": null,
+  "game": "Call of Duty: Modern Warfare 2",
   "origin": "x360",
   "igdb": null,
   "found": {

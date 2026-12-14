@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "mourix/VCThunder",
+  "name": "VCThunder",
+  "game": "Hydro Thunder; Offroad Thunder",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows host for Midway Hydro Thunder, Offroad Thunder and (Ultimate) Arctic Thunder.",
+    "license": "MIT",
+    "stars": 80,
+    "release": "v0.5",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "VCThunder-0.5-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "L2CCCP/modulus-mod-decompile",
+  "name": "modulus-mod-decompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Модуль «Декомпилятор» для Modulus: поставка и релизы",
+    "license": null,
+    "stars": 0,
+    "release": "decompile-v1.3.7",
+    "released": "2026-09-19",
+    "files": {
+      "windows": "decompile-1.3.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

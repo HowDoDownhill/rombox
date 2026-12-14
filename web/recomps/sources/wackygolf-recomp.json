@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "tools81/wackygolf-recomp",
+  "name": "wackygolf-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the CD-i game The Wacky World of Miniature Golf with Eugene Levy for Windows (bring your own disc image)",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "wackygolf-recomp-1.0.0-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

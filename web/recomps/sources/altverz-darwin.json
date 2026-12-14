@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "oenderg/AltverZ-Darwin",
+  "name": "AltverZ-Darwin",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "\"native port\" in:description"
+    ],
+    "description": "PvZ2: Alternative UniverZ native port for iPhone, iPad, Mac and Windows",
+    "license": "GPL-2.0",
+    "stars": 10,
+    "release": "v1.0.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "PvZ2-AltVerZ-1.8.4b-Darwin-1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

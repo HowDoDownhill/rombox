@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ant9012/Sonic-Mania-Decompilation-wasm",
+  "name": "Sonic-Mania-Decompilation-wasm",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "wasm specific changes to Sonic-Mania-Decompilation from RSDKModding: https://github.com/RSDKModding)",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.1.1-nostarpostfix",
+    "released": "2026-05-15",
+    "files": {
+      "windows": "mania-wasm.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

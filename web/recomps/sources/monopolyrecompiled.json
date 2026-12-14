@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "josiahg2502-glitch/MonopolyRecompiled",
+  "name": "MonopolyRecompiled",
+  "game": "Monopoly",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Statically recompiled PC port of Monopoly (Xbox 360): online play for up to 4 with lobbies, chat and join codes, and a launcher that installs from your own disc. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 18,
+    "release": "v1.0.0",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "MonopolyRecompiled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

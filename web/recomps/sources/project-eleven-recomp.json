@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ThePlayer14/project-eleven-recomp",
+  "name": "project-eleven-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name"
+    ],
+    "description": "11eyes CrossOver PC recompilation using ReXGlue",
+    "license": "Unlicense",
+    "stars": 1,
+    "release": "linux-rex-0.12",
+    "released": "2026-12-01",
+    "files": {
+      "linux": "project_eleven-v0.12-linux-amd64.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "archaic-toolchains/decompme-compilers",
+  "name": "decompme-compilers",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "decomp.me compiler release assets",
+    "license": null,
+    "stars": 1,
+    "release": "2026-11-10",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "armcc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

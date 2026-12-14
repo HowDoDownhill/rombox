@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "legoandmars/UnityShaderRecompilationTools",
+  "name": "UnityShaderRecompilationTools",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A framework for recompiling shaders in Unity Assetbundles",
+    "license": "GPL-3.0",
+    "stars": 17,
+    "release": "1.0.0",
+    "released": "2023-03-26",
+    "files": {
+      "windows": "UnityShaderRecompilationTools.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "DevOldSchool/conkers-bfd-recomp-ps",
+  "name": "conkers-bfd-recomp-ps",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native recompilation of Conker’s Bad Fur Day for PS5, with widescreen, online multiplayer, and more. Requires your own ROM.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "00.001.002",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "PPSA92064.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "reason": "It's built to run on a console, not on a PC."
+}

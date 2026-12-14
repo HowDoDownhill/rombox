@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "felixjablonka/flx-film-lab",
+  "name": "flx-film-lab",
+  "game": "spektrafilm",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A Mac/Windows app for shooting digital as if it were film. Its film stocks are physical models, not presets. Expose RAW photos onto virtual negatives, print in a darkroom workflow, and grade log video through the same film engine, or bake your looks directly into LUTs. The film model is a native port of spektrafilm.",
+    "license": "GPL-3.0",
+    "stars": 57,
+    "release": "v2.4.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "FLX.Film.Lab.2.4.0.Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

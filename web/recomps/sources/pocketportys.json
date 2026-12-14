@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "insomniacbutyeahitsgettingworse/PocketPortys",
+  "name": "PocketPortys",
+  "game": "original Pocket Mortys mobile game",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Pocket Portys is a standalone PC port of the original Pocket Mortys mobile game, focused on bringing the game to modern desktop systems while keeping the original look, feel, assets, and gameplay intact.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-09-28",
+    "files": {
+      "windows": "Pocket.Mortys.PC.V1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

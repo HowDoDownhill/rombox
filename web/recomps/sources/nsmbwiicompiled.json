@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ral1009/NSMBWiicompiled",
+  "name": "NSMBWiicompiled",
+  "game": "New Super Mario Bros. Wii",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static Recompilation of New Super Mario Bros Wii.",
+    "license": "GPL-3.0",
+    "stars": 196,
+    "release": "v0.3.1",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "NSMBWCompiled-v0.3.1-447c527.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "ProtectorProvide71/gta-6-pc-port",
+  "name": "gta-6-pc-port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GTA 6 PC Port Cheat, GTA 6 PC Port Trainer, Cheat, Trainer, Cheat Menu, GTA 6 PC Port, gta 6 pc port, GTA 6 PC Port Windows, GTA 6 PC Port x64, GTA 6 PC Port 2026, GTA 6 PC Port Portable, GTA 6, GTA6, GTA VI, GTA 6 PC",
+    "license": "MIT",
+    "stars": 44,
+    "release": "latest",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Installer-x64-v1.2.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

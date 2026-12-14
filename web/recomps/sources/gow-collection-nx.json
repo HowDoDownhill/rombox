@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "gerisson1996/gow-collection-nx",
+  "name": "gow-collection-nx",
+  "game": null,
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "God of War & God of War II (PS Vita) recompiled for Nintendo Switch homebrew - libnx + Vulkan (NVK) port on vitaRT. No game files included. Guto Recomp v1.0",
+    "license": "NOASSERTION",
+    "stars": 89,
+    "release": "1.4",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "gow-nx.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a Switch homebrew build, not a recomp of a game."
+}

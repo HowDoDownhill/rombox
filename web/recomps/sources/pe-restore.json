@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "FeverDreams420/pe-restore",
+  "name": "pe-restore",
+  "game": "Turns a Parasite Eve",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Turns a Parasite Eve PC port crash report into a save on memory card 1",
+    "license": null,
+    "stars": 2,
+    "release": "v0.4.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "pe-restore.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

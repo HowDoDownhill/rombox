@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "595554963github/lzs_decompress",
+  "name": "lzs_decompress",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Based on sosfomt_lzs.bms and quickbms source code modifications, tested with PSV game UPPERS, can decompress normally.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "release",
+    "released": "2026-03-10",
+    "files": {
+      "windows": "lzs.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

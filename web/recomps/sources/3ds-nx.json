@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Olmectron/3ds-nx",
+  "name": "3ds-nx",
+  "game": "3DS games you own,",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "3DS games you own, recompiled for Nintendo Switch (private while testing)",
+    "license": "EUPL-1.2",
+    "stars": 70,
+    "release": "v0.8.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "3ds-nx-0.8.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

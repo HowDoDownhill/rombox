@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "AquariaOSE/Aquaria",
+  "name": "Aquaria",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Aquaria open source, forked from icculus.org due to inactivity. Has many enhancements compared to the original version.",
+    "license": "GPL-2.0",
+    "stars": 333,
+    "release": "OSE-v1.002",
+    "released": "2022-03-30",
+    "files": {
+      "windows": "Aquaria_update_win32.zip",
+      "linux": "Aquaria_update_linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

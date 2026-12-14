@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "AlfonsPistoletti/gen1recomp-mod-second-screen-companion",
+  "name": "gen1recomp-mod-second-screen-companion",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Second Screen Companion mod for the gen1recomp project.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.1.0",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "second_screen_companion-1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

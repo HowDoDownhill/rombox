@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "hcc35980-ai/FASTFusion-Recomp",
   "name": "FASTFusion-Recomp",
-  "game": null,
+  "game": "Fast Fusion",
   "origin": "switch2",
   "igdb": null,
   "found": {

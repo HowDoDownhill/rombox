@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Revgith/swbes-recomp",
+  "name": "swbes-recomp",
+  "game": "Star Wars Battlefront: Elite Squadron",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "topic:pc-port",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC recompilation of Star Wars Battlefront: Elite Squadron (PSP). Bring your own ISO.",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "v0.1.10",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "swbes-0.1.10.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

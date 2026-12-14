@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Dungeons-and-Dragons-Shadow-over-Mystara-Recomp",
+  "name": "Dungeons & Dragons: Shadow over Mystara Recomp",
+  "game": "Dungeons and Dragons: Shadow over Mystara",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of Dungeons and Dragons: Shadow over Mystara (Capcom, 1996, CPS-2), built with cps2recomp by static recompilation. Bring your own ddsom ROM set; no game data included.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.0-beta.1",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "Dungeons-and-Dragons-Shadow-over-Mystara-windows-x64.zip",
+      "linux": "Dungeons-and-Dragons-Shadow-over-Mystara-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

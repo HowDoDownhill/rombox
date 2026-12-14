@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "macprotips/peggle2-mac",
+  "name": "peggle2-mac",
+  "game": "Peggle 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native macOS port of Peggle 2 (Xbox 360), via static recompilation",
+    "license": "MIT",
+    "stars": 13,
+    "release": "v0.4.3-beta",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Peggle-2-Installer.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

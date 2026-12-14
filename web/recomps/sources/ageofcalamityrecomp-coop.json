@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "Furancio/AgeOfCalamityRecomp-Coop",
+  "name": "AgeOfCalamityRecomp-Coop",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "An experimental online co-op mod for AgeOfCalamityRecomp, allowing two players to explore and fight together on separate PCs.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.35",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "AoC-Coop-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

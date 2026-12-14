@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "samioan/pop-sot-j2me-remastered",
+  "name": "pop-sot-j2me-remastered",
+  "game": "2003 J2ME phone game with widescreen",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Prince of Persia: The Sands of Time, remastered for Windows. A native PC port of the 2003 J2ME phone game with widescreen, high frame rates and gamepad support. Bring your own .jar.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "PrinceOfPersiaSoTRemastered-v1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

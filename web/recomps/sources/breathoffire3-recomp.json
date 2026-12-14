@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Benexdrake/BreathOfFire3-Recomp",
+  "name": "psxrecomp.ico",
+  "game": "Breath of Fire III",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "PSX static recompilation of Breath of Fire III (EU) with 16:9 widescreen. No game data included.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "bof3-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

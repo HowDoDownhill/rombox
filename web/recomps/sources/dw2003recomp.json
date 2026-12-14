@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gascarcella/dw2003recomp",
+  "name": "dw2003recomp",
+  "game": "Digimon World 3",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "PC Port of Digimon World 2003 (PS1, EU) ",
+    "license": "MIT",
+    "stars": 33,
+    "release": "v0.6.1",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "dw2003-0.6.1-windows-x86_64.zip",
+      "linux": "dw2003-0.6.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

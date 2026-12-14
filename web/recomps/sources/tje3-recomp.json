@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "orkosoftware/tje3-recomp",
+  "name": "tje3-recomp",
+  "game": "ToeJam & Earl III: Mission to Earth",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC recompilation of an original Xbox game. Contains no game code or data; you need your own disc.",
+    "license": null,
+    "stars": 10,
+    "release": "v2.0.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "TJE3-Recomp-Windows-x64-v2.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

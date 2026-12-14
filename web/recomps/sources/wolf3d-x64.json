@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "mkalkhoven-po/wolf3d-x64",
+  "name": "wolf3d-x64",
+  "game": "Wolfenstein 3D",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A faithful x64 port of the 1992 Wolfenstein 3-D engine from id's original source: fixed point, 70 Hz, original AI, renderer and screens. Bring your own game files: the shareware or the full version.",
+    "license": "GPL-2.0",
+    "stars": 8,
+    "release": "v0.9.0",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "wolf3d-x64-0.9.0-windows-x64.zip",
+      "linux": "wolf3d-x64-0.9.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

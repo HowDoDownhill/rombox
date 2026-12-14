@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "maluramichael/re-gruntz",
+  "name": "re-gruntz",
+  "game": "Gruntz",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "A from-scratch C++ engine for Gruntz (Monolith, 1999) that runs on Windows XP and reads the original game data.",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "release": "v0.6.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "re-gruntz-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Nazar-Okruzhko/ID-Tech-5-Source-Code-Decompile",
+  "name": "ID-Tech-5-Source-Code-Decompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "Release_v1.0",
+    "released": "2026-09-21",
+    "files": {
+      "windows": "WolfNewOrder_x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

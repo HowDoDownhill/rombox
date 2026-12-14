@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Vnnc1/gow-native-pc",
   "name": "gow-native-pc",
-  "game": null,
+  "game": "God of War",
   "origin": "ps2",
   "igdb": null,
   "found": {

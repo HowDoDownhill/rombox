@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Katzert/Neverdeth",
+  "name": "Neverdeth",
+  "game": "NeverDead",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "NeverDead static recompilation for Windows x64 / DirectX 12",
+    "license": "MIT",
+    "stars": 27,
+    "release": "v0.1.1-alpha",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "Neverdeth-v0.1.1-alpha-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

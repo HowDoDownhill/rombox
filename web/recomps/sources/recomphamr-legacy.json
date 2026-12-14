@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "DohmBoy64Bit/RecompHamr-Legacy",
+  "name": "RecompHamr-Legacy",
+  "game": "Local-first terminal coding agent for reverse engineering,",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Local-first terminal coding agent for reverse engineering, decompilation, and static recompilation support.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "2026-06-18",
+    "released": "2026-06-18",
+    "files": {
+      "windows": "recomphamr-windows-amd64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "waiting": "console unknown"
+}

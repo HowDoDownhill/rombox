@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TGP482/SCDA-XBERecomp",
+  "name": "SCDA-XBERecomp",
+  "game": "Tom Clancy's Splinter Cell: Double Agent",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "xberecomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial original Xbox version PC port of Splinter Cell: Double Agent via static recompilation.",
+    "license": "MIT",
+    "stars": 549,
+    "release": "V4",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "SCDA-XBERecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

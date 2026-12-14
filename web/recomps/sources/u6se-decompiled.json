@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "KarlClinckspoor/u6se-decompiled",
+  "name": "u6se-decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Worlds of Ultima: Savage Empire decompiled",
+    "license": null,
+    "stars": 1,
+    "release": "port-v1.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "seport-windows-x64.zip",
+      "linux": "seport-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "JaBoyAlex/mojo-ps2-recomp",
+  "name": "mojo-ps2-recomp",
+  "game": "MOJO!",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Build MOJO! USA PS2 from your own verified disc: stable Windows, experimental native Linux/macOS, standalone setup and optional RecompLauncher Level 3 integration.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.2.0-alpha.2",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "MOJO-Recomp-v1.2.0-alpha.2-Windows-x64.zip",
+      "linux": "MOJO-Recomp-v1.2.0-alpha.2-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

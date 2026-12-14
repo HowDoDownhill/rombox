@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "OMKR/DuckTales-The-Quest-for-Gold-Dos-Recompilation",
+  "name": "DuckTales-The-Quest-for-Gold-Dos-Recompilation",
+  "game": "DuckTales: The Quest for Gold",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "Small recompilation project for Ducktales Dos using Cloud",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v.0.9.6",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "DuckTalesDOS.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

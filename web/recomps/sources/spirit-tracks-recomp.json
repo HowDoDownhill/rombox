@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "dguillot-gh/spirit-tracks-recomp",
+  "name": "spirit-tracks-recomp",
+  "game": "Zelda: Spirit Tracks",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC and Android port of Zelda: Spirit Tracks (DS) by static recompilation. No game data: build from your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 117,
+    "release": "v0.5.7",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "SpiritTracks.exe",
+      "linux": "SpiritTracks-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  }
+}

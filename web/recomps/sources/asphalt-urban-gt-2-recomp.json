@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "samsixx6/Asphalt-Urban-GT-2-Recomp",
+  "name": "Asphalt-Urban-GT-2-Recomp",
+  "game": "Asphalt: Urban GT 2",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation of Asphalt: Urban GT 2 for Windows and Android.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "1.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Asphalt-Urban-GT-2-v1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

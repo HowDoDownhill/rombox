@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jaigner-hub/metroid-prime-4-recomp",
+  "name": "metroid-prime-4-recomp",
+  "game": "Metroid Prime 4: Beyond",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 70,
+    "release": "v0.4.23",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "MP4-Setup-0.4.23-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

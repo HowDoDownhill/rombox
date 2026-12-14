@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Mega-Man-8-Recomp",
+  "name": "Mega-Man-8-Recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A PSX recompilation project for Mega Man 8. Built using mstan's PSXRecomp tool. The project does not include the original game ROM, BIN, CUE, disc image, or copyrighted game assets. Original game and Mega Man IP belong to their respective copyright holders.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "Mega_Man_8_Recomp_Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "itzzace/gta4-web",
+  "name": "gta4-web",
+  "game": "Grand Theft Auto IV",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "\"recompiled\" in:description"
+    ],
+    "description": "GTA IV (Xbox 360) in the browser: recompiled to WebAssembly, drawn with WebGPU. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 110,
+    "release": "v0.1.9",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "gta4-web-v0.1.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

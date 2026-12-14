@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ZakyPew/ReCompLauncher",
+  "name": "ReCompLauncher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A clean, modern launcher for Nintendo recompiled & decomp-ported games — box art, auto-identify, one-click downloads, update checks, playtime tracking.",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "release": "v0.3.0",
+    "released": "2026-07-06",
+    "files": {
+      "windows": "ReCompLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "eliads144hz/TheTeenyRecomp",
+  "name": "TheTeenyRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Introducing the first recomp of the Teeny Titans game! Builds a PC version of Teeny Titans from your own game copy. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "1.5.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "TheTeenyRecomp-v1.5.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

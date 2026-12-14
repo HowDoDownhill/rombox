@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "adil192/super_nonogram",
+  "name": "super_nonogram",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "AGPL-3.0",
+    "stars": 19,
+    "release": "v0.13.0",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "SuperNonogramInstaller_v0.13.0.exe",
+      "linux": "SuperNonogram_v0.13.0_Linux_x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

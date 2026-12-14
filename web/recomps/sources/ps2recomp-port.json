@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "BxiiDN/PS2Recomp-Port",
+  "name": "PS2Recomp-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0-phase0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "PS2Recomp-Port-windows-x64.zip",
+      "linux": "PS2Recomp-tools-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

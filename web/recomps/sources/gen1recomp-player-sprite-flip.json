@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "eduardocalafell/gen1recomp-player-sprite-flip",
+  "name": "gen1recomp-player-sprite-flip",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Flips your active Pokemon's sprite in the Dramatic Shape voxel battle so it faces the right way — a companion mod for Pokemon Gen1Recomp.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-08-06",
+    "files": {
+      "windows": "player_sprite_flip-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

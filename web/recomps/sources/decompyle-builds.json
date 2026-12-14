@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "b01lers/decompyle-builds",
+  "name": "decompyle-builds",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "build-13-Sep-2026-b428976",
+    "released": "2026-09-13",
+    "files": {
+      "windows": "pycdas-windows-x86_64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

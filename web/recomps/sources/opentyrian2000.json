@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "andyvand/opentyrian2000",
+  "name": "opentyrian2000",
+  "game": "Tyrian 2000",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open-source port of the DOS shoot-em-up Tyrian. Also for the ESP32(-S3)",
+    "license": "GPL-2.0",
+    "stars": 58,
+    "release": "3.0.0-SDL3",
+    "released": "2025-01-28",
+    "files": {
+      "windows": "opentyrian2000-MinGW-X86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of KScl/opentyrian2000"
+    ]
+  }
+}

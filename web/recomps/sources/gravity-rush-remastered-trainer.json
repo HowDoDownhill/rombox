@@ -1,0 +1,25 @@
+{
+  "status": "rejected",
+  "repo": "CmdrFemShep/gravity-rush-remastered-trainer",
+  "name": "gravity-rush-remastered-trainer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Portable Windows trainer and complete C# source for the Gravity Rush Remastered native PC port.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v5.0.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "GravityRushTrainer-v5.0.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

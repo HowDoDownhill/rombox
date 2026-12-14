@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "imRohan/wordle-psp",
+  "name": "wordle-psp",
+  "game": "popular daily word game Wordle",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of the popular daily word game Wordle for the Sony PlayStation Portable (PSP).",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.0.2",
+    "released": "2026-07-29",
+    "files": {
+      "windows": "WordlePSP_v0.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

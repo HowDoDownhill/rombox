@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "OpokXeno/xenogears-recomp",
+  "name": "xenogears-recomp",
+  "game": "Xenogears",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Xenogears for PC ",
+    "license": "NOASSERTION",
+    "stars": 88,
+    "release": "v0.11.3",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "XenogearsRecomp-windows-x86_64.zip",
+      "linux": "XenogearsRecomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

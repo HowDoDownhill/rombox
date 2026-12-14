@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "mechakotik/tails-adventure",
+  "name": "tails-adventure",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tails Adventure remade from the ground up for PC and Android",
+    "license": "GPL-3.0",
+    "stars": 168,
+    "release": "v0.3.2-1",
+    "released": "2026-04-22",
+    "files": {
+      "windows": "tails-adventure-v0.3.2-1-windows.zip",
+      "linux": "tails-adventure-v0.3.2-1-linux-amd64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

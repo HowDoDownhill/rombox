@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Yaz-Myst/ZOE-Recompiled",
+  "name": "ZOE-Recompiled",
+  "game": "Zone of the Enders",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Zone of the Enders - Static Recompilation Project for PC",
+    "license": "GPL-3.0",
+    "stars": 84,
+    "release": "v1.1.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "ZOE-Recompiled-v1.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Arcadia64/sotn-recomp-archipelago",
+  "name": "sotn-recomp-archipelago",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Castlevania: Symphony of the Night for Archipelago, on SymphonyRecomp (native PC): no emulator, no disc patching",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "0.6.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "sotn-archipelago-mod.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

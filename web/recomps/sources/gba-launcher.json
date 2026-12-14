@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "HunterOn20/GBA-Launcher",
+  "name": "GBA-Launcher",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "Launcher",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "GBA.Launcher.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "OddTrie/MotorstormPCificRift",
+  "name": "MotorStorm: PCific Rift",
+  "game": "MotorStorm: Pacific Rift",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of MotorStorm: Pacific Rift (PS3) for PC. No game files included.",
+    "license": null,
+    "stars": 86,
+    "release": "v0.1.11",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "MotorStormPR-0.1.11-windows-x64.zip",
+      "linux": "MotorStormPR-0.1.11-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "saxons-kicks/theorder1886-port",
+  "name": "theorder1886-port",
+  "game": "The Order: 1886",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 423,
+    "release": "windows-v0.9.1",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "theorder1886-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

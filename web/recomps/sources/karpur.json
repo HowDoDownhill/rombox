@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Grunttanamo/KarPur",
+  "name": "KarPur",
+  "game": "Pokemon Scarlet and Violet",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Pokémon Scarlet/Violet (Switch), static recompilation, built on LAS Recomp and TotK Recomp. No game files included.",
+    "license": "MIT",
+    "stars": 121,
+    "release": "v0.4.6.10",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "KarPur-Launcher.exe",
+      "linux": "KarPur-Linux-Launcher.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

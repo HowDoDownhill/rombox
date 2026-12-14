@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "IamMrUnemployed/sonic-the-hedgehog-didj-recomp",
+  "name": "sonic-the-hedgehog-didj-recomp",
+  "game": "Sonic the Hedgehog",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Sonic the Hedgehog Didj recompilation for Windows x64. RecompStore edition; requires your own game data.",
+    "license": null,
+    "stars": 2,
+    "release": "windows",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "Sonic-The-Hedgehog-Didj-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

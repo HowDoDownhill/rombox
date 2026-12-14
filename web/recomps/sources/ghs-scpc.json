@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Linkyoshi90/GHS-SCPC",
+  "name": "GHS-SCPC",
+  "game": "GHS-SC",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GHS-SC: PC port",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "GHS-SCPC-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "PrimeTimerer/Make-Soccer-Club-Game-Project",
+  "name": "Make-Soccer-Club-Game-Project",
+  "game": "Saka Tsuku: Pro Soccer Club o Tsukurou!",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Saka Tsuku: Pro Soccer Club o Tsukurou! (PS3, BLJM61064) by static recompilation. No game data included: bring your own disc.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v2026.11.16.2",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "Sakatsuku_PC_20261116-2306.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Delthin/moon-repomix",
+  "name": "moon-repomix",
+  "game": "Repomix's local repository context packaging",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "MoonBit native port of Repomix's local repository context packaging",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.7.0",
+    "released": "2026-11-12",
+    "files": {
+      "linux": "moon-repomix-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

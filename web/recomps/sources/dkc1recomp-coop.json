@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "gumilastik/DKC1Recomp-Coop",
+  "name": "DKC1Recomp-Coop",
+  "game": "Donkey Kong Country",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Donkey Kong Country (SNES USA v1.0) with native widescreen presentation and deterministic debugging tools",
+    "license": "MIT",
+    "stars": 35,
+    "release": "v0.1.0",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "DKC1Recomp-Coop-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of elliotttate/DKC1Recomp"
+    ]
+  }
+}

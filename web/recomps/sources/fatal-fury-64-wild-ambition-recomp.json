@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "nnnns75/Fatal-fury-64-wild-ambition-recomp",
+  "name": "Fatal-fury-64-wild-ambition-recomp",
+  "game": "Fatal Fury: Wild Ambition",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Unofficial native port of Fatal Fury: Wild Ambition (SNK, Hyper Neo Geo 64, 1998). The arcade MIPS code is statically recompiled to C with N64Recomp and runs on a hand-written hardware model. Based on ReBuriki. Bring your own ROMs. Tested on Steam Deck.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "V1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "FatalFuryRecomp-repo.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

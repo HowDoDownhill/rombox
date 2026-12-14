@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "DrEvil-TitaniumHelix/silver-machine",
+  "name": "silver-machine",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SilverMachine: plays the SSI Gold Box games from your own copy. Alpha. Fan project, not affiliated with Wizards of the Coast or SSI.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.12",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "SilverMachine-0.1.12-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

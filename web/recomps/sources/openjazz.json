@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "AlisterT/openjazz",
+  "name": "openjazz",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenJazz",
+    "license": "GPL-2.0",
+    "stars": 434,
+    "release": "continuous",
+    "released": "2026-09-01",
+    "files": {
+      "windows": "openjazz-windows-mingw-x86_64.zip",
+      "linux": "openjazz-linux-glibc2.35-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Vyzroh/parappa2-recomp",
+  "name": "parappa2-recomp",
+  "game": "PaRappa the Rapper 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation PC port of PaRappa the Rapper 2 (USA / SCUS-97167) using ps-recomp (Odin + Vulkan + SDL2). Bring your own dump.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.5",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "PaRappa2Recomp-v0.1.5-Windows-x64.zip",
+      "linux": "PaRappa2Recomp-v0.1.5-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

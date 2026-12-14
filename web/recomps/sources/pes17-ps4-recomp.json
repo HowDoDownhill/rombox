@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "makkary-rov/pes17-ps4-recomp",
+  "name": "pes17-ps4-recomp",
+  "game": "PES 17 PS4 edition",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recomp of PES 17 PS4 edition for Windows PC derived from the bbport recomp for Windows.",
+    "license": "GPL-2.0",
+    "stars": 14,
+    "release": "0.2.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "2017RECOMP-0.2.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

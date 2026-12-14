@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "saphiron86/castle-of-illusion-port",
+  "name": "castle-of-illusion-port",
+  "game": "Castle of Illusion Starring Mickey Mouse",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A PC port of Castle of Illusion, originally released for the Sega Genesis (Mega Drive)",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.9.1-beta",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "coi-port-windows.zip",
+      "linux": "coi-port-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

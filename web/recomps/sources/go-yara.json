@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "cawalch/go-yara",
+  "name": "go-yara",
+  "game": "yara",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "go native port of yara",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.12.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "go-yara_v0.12.0_windows_amd64.zip",
+      "linux": "go-yara_v0.12.0_linux_amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

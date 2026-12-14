@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "CSY0N/GTA5_Decompiled-Scripts",
+  "name": "GTA5_Decompiled-Scripts",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "GTA V Decompiled Scripts",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "Legacy",
+    "released": "2025-06-21",
+    "files": {
+      "windows": "Legacy.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

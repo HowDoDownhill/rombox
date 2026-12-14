@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "poststructural/rocky-recompiled",
+  "name": "rocky-recompiled",
+  "game": "Rocky",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "RockyRecompiled-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

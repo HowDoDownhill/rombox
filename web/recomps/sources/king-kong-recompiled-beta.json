@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "TekRantGaming/king-kong-recompiled-beta",
+  "name": "king-kong-recompiled-beta",
+  "game": "Peter Jackson's King Kong",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Beta builds of the King Kong PC Port (releases only, no code). Switch to the beta from the launcher: About > Change version.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v2.0.0-beta.9",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "KingKong-v2.0.0-beta.9-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

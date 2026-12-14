@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "NineKain/soulblazerecomp",
+  "name": "soulblazerecomp",
+  "game": "Soul Blazer",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SoulBlazer-v1.0.0-win64.zip",
+      "linux": "SoulBlazer-v1.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "imasimpsonlol/Little-Panda-Run-PC-Port",
+  "name": "Little-Panda-Run-PC-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "This is a port for the BabyBus game Little Panda Run. DISCLAIMER: This game is NOT affiliated with Babybus. This is an entirely non-profit preservation project for the game.",
+    "license": null,
+    "stars": 0,
+    "release": "Publicbetas",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "Little.panda.run.PC.port.beta.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PromethenDev/wwe13-recomp",
+  "name": "wwe13-recomp",
+  "game": "WWE '13",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 141,
+    "release": "v1.7.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "WWE13-Recomp-v1.7.0-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

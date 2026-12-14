@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Fuuzetsu/tenchu-native",
+  "name": "tenchu-native",
+  "game": "Tenchu: Stealth Assassins",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Portable native Rust engine for Tenchu: Shinobi Gaisen and Tenchu 2, with faithful game logic and optional modern graphics.",
+    "license": "MIT",
+    "stars": 29,
+    "release": "v0.53.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "tenchu-windows-x86_64.zip",
+      "linux": "tenchu-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

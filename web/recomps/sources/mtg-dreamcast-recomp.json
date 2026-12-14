@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "matrixblad77/mtg-dreamcast-recomp",
+  "name": "mtg-dreamcast-recomp",
+  "game": null,
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Windows source Alpha for the Magic: The Gathering Dreamcast recompilation",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v0.9.5-beta",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Magic-The-Gathering-Recomp-v0.9.5-beta-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

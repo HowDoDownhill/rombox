@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "760hdz-creator/TCSCC-Recomp",
+  "name": "TCSCC-Recomp",
+  "game": "Tom Clancy's Splinter Cell: Conviction",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Tom Clancy's Splinter Cell: Conviction (Xbox 360) static recompilation: a native Windows x64 port. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.1.12",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "TCSCC-Recomp-0.1.12-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "rejected",
+  "repo": "Cloudiny/totk-ps5-recomp",
+  "name": "totk-ps5-recomp",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Native PlayStation 5 port & all-in-one Linux AppImage builder for Tears of the Kingdom (PPSA99199) — 1440p @ 120Hz, AMD FSR 3.1.5 Frame Gen, 38 PS5 Trophies, DualSense & GameBanana Mod Browser",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v0.1.12",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "PS5TotkBuilder-v0.1.12-windows-x64.zip",
+      "linux": "PS5TotkBuilder-v0.1.12-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

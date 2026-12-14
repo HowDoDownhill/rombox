@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "noalexan/PikminRecomp",
+  "name": "PikminRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v0.2.4",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "PikminRecompLauncher-0.2.4-windows.zip",
+      "linux": "PikminRecompLauncher-0.2.4-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

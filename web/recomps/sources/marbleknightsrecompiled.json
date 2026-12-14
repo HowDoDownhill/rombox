@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "YuutaTsubasa/MarbleKnightsRecompiled",
+  "name": "Marble Knights Recompiled",
+  "game": "Marble Knights",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial static recompilation of the Apple Arcade game Marble Knights (iOS, Unity IL2CPP, ARM64) into a native Windows build. Bring your own copy of the game; no game data included.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "MarbleKnightsRecompiled-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

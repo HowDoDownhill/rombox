@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "albatrossSKY/powergoo-recomp",
   "name": "powergoo-recomp",
-  "game": null,
+  "game": "Kai's Power GOO",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,5 +22,6 @@
     "flags": [
       "no license"
     ]
-  }
+  },
+  "waiting": "console unknown"
 }

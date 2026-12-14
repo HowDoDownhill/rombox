@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "AliGothenburg/VagrantStory-Port",
+  "name": "VagrantStory-Port",
+  "game": "Vagrant Story",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Native C++20 port and static recompiler for Vagrant Story (PS1) - Windows, Linux, Steam Deck and Android. English / Turkish.",
+    "license": null,
+    "stars": 6,
+    "release": "v0.5.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "VagrantStory-Port-v0.5.2-win64.zip",
+      "linux": "VagrantStory-Port-v0.5.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

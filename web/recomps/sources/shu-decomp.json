@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nanomoeamezao/shu-decomp",
+  "name": "shu-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "1.6a",
+    "released": "2025-05-17",
+    "files": {
+      "windows": "Special.Hullmod.Upgrades-1.6a.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AlfonsPistoletti/gen1recomp-mod-better-info",
+  "name": "gen1recomp-mod-better-info",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v0.7.0",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "better_info-0.7.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

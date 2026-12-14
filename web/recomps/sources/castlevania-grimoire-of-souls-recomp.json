@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "BLSNCVS/Castlevania-Grimoire-of-Souls-Recomp",
+  "name": "Castlevania-Grimoire-of-Souls-Recomp",
+  "game": "Castlevania: Grimoire of Souls",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Castlevania: Grimoire of Souls (Apple Arcade, macOS) running natively on Windows.",
+    "license": "MIT",
+    "stars": 250,
+    "release": "1.1.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "GoSRecomp-1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

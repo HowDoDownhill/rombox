@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "cwbffm/gt-recomp",
+  "name": "GTStaticRecomp",
+  "game": "Gran Turismo",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Gran Turismo - Recompiled ",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.2",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "GT-Recomp-Setup-1.0.2.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

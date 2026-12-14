@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "thypirate/syphon-filter-3-recomp",
+  "name": "SyphonFilter3Recomp",
+  "game": "Syphon Filter 3",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Syphon Filter 3 for Windows",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SyphonFilter3-v1.0.0-windows-x64-build-kit.zip",
+      "linux": "SyphonFilter3-v1.0.0-linux-x64-build-kit.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

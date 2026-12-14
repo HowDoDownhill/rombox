@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kastieloficial/RE-Code-Veronica-PS3-HD-Recomp-PC",
+  "name": "RE-Code-Veronica-PS3-HD-Recomp-PC",
+  "game": "Resident Evil Code: Veronica X",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Resident Evil Code: Veronica X HD - PS3 static recompilation port (hobby, no game data)",
+    "license": "MIT",
+    "stars": 253,
+    "release": "v2.4.31",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "CodeVeronica-PC-v2.4.31.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "96dot/Dragon-Age-Origins-Recomp",
+  "name": "Dragon-Age-Origins-Recomp",
+  "game": "Dragon Age: Origins",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Dragon Age: Origins (Xbox 360) static recompilation - bring your own disc image",
+    "license": "MIT",
+    "stars": 96,
+    "release": "v1.0.0-dev.6",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "DAORecomp.exe",
+      "linux": "DAORecomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

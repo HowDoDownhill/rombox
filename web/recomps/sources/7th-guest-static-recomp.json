@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tools81/7th-guest-static-recomp",
+  "name": "7th-guest-static-recomp",
+  "game": "7th Guest",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of The 7th Guest (Philips CD-i) for Windows. Bring your own disc image.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "T7G-Recomp-1.0.0-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

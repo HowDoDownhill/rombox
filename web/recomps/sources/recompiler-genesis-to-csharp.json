@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "asm-jaime/recompiler-genesis-to-csharp",
+  "name": "recompiler-genesis-to-csharp",
+  "game": "your lovely sega genesis rom game",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "To get csharp version of your lovely sega genesis rom game",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "genesis-recompiler-win-x64.zip",
+      "linux": "genesis-recompiler-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "darkuni/kicker-arcade-recomp",
+  "name": "kicker-arcade-recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of an arcade game",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "kicker.exe",
+      "linux": "Kicker-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "0xCydral/bloodborne_pc",
+  "name": "bloodborne_pc",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bloodborne running natively on Windows 10 and 11 from your own PS4 copy: a launcher, DLSS, FSR 4 and XeSS upscaling, frame generation, keyboard and mouse, and mods.",
+    "license": "GPL-2.0",
+    "stars": 44,
+    "release": "windows-v1.8.0-beta.7",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "bbport-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of deadinside28/bloodborne_pc",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

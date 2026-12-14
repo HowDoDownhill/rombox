@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "BartInTheField/gen1recomp-ds-mod",
+  "name": "gen1recomp-ds-mod",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Mod for adding dual-screen (DS-style) functionality to the native LOVE2D Gen 1 Pokemon recreation.",
+    "license": null,
+    "stars": 14,
+    "release": "2026.8.1+1",
+    "released": "2026-08-01",
+    "files": {
+      "windows": "gen1recomp_ds-2026.8.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

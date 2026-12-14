@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "davidkalil10/Heroes-Lore-Wind-Of-Soltia-Recomp",
+  "name": "Heroes-Lore-Wind-Of-Soltia-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 9,
+    "release": "v1.2.8",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "heroes_lore_windows_x64.zip",
+      "linux": "heroes_lore_linux_x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

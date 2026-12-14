@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "MaChInEgUn3/TopGear3000-Recompiled",
+  "name": "TopGear3000-Recompiled",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port (Linux and Windows) of the SNES game Top Gear 3000, built on the verified readable C of tg3000-decomp. No emulator. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.2.3-beta",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "tg3000-v0.2.3-beta-windows-x86_64.zip",
+      "linux": "tg3000-v0.2.3-beta-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

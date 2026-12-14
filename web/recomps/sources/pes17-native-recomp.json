@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "netherfiles/PES17_NATIVE_RECOMP",
+  "name": "PES17_NATIVE_RECOMP",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "pes17-exe",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "pes2013.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

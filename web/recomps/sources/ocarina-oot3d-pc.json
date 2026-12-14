@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "fabricioply/ocarina-oot3d-pc",
+  "name": "ocarina-oot3d-pc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Microphone ocarina mod for the Ocarina of Time 3D PC port (TriAevum): hum or whistle a song and the game plays it",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.6.0",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "Ocarina-Microfone-PC-v0.6.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

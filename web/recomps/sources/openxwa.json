@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "elyosh/OpenXWA",
+  "name": "OpenXWA",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 216,
+    "release": "development",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "openxwa-70a22b3-tools-windows-x86_64.zip",
+      "linux": "openxwa-70a22b3-linux-x86_64-release.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

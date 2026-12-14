@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "goddenator/RecompDeck-Toolkit",
+  "name": "RecompDeck-Toolkit",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.4",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "RecompDeck_Toolkit_Steam_Deck_v0.4_Smart_Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

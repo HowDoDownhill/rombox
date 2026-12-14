@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "afkarxyz/RamaPort",
+  "name": "RamaPort",
+  "game": "Cars: Race-O-Rama",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "An unofficial native Windows x64 port of Cars: Race-O-Rama (PS3).",
+    "license": null,
+    "stars": 4,
+    "release": "v1.0.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "RamaPort-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

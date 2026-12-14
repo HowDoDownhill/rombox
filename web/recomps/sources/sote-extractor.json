@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "GTTeancum/sote-extractor",
+  "name": "sote-extractor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Asset extractor for Star Wars: Shadows of the Empire (1997 PC port). Exports characters, props, levels, and textures as glTF/PNG. Engine-truthful pipeline derived from disassembly.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.2",
+    "released": "2026-05-07",
+    "files": {
+      "windows": "SoteExtractor.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "krixsan/Sengoku-Basara-2-Heroes-Port-PC",
+  "name": "Sengoku-Basara-2-Heroes-Port-PC",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "v1.0.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Basara2_Heroes_NativePC_Portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

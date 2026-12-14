@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "mstan/SuperMarioBros2JapanFDSRecomp",
+  "name": "SuperMarioBros2JapanFDSRecomp",
+  "game": "Famicom Disk System",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Famicom Disk System static recompilation (nesrecomp cycle backend)",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.1.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "SuperMarioBros2JapanFDSRecomp-Japan-FDS-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

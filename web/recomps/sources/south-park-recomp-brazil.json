@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ADHD-TISM/South-Park-Recomp-Brazil",
+  "name": "South Park: Recompiled (Brazil)",
+  "game": "South Park",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PC static recompilation of South Park (Nintendo 64, Brazilian Portuguese). Releases only; source in ADHD-TISM/South-Park-Recomp. No game data included.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "SouthParkBrazilRecompiled-v0.3.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

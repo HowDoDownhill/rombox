@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "PeriBluGaming/SledStormPSXRecomp",
+  "name": "SledStormRecomp",
+  "game": "SledStorm",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "SledStormPSXRecomp is an unofficial, noncommercial static recompilation of the PlayStation game Sled Storm, built on psxrecomp and recomp-ui. It runs the game as a native executable. You need your own legally obtained copy of the game to play.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.2.0",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "sledstorm-0.2.0-windows-x64.zip",
+      "linux": "sledstorm-0.2.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

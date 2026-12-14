@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "GTTeancum/Vigilante-8-recomp",
+  "name": "Vigilante-8-recomp",
+  "game": "Vigilante 8 and Vigilante 8: 2nd Offense",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "SUPPORT ENDED - no further updates. v1.1 is the final release. Unofficial PC recompilation of Vigilante 8 and Vigilante 8: 2nd Offense (PlayStation).",
+    "license": null,
+    "stars": 31,
+    "release": "v1.1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "Vigilante8Classic-v1.1-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "CapsLock4284/DonPachi-Recomp",
+  "name": "DonPachi-Recomp",
+  "game": "DonPachi",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recomp of the original DonPachi",
+    "license": null,
+    "stars": 47,
+    "release": "v0.19.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "DonPachi-0.19.2-win64.zip",
+      "linux": "DonPachi-0.19.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

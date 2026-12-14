@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "sp00nznet/recomp-launcher",
+  "name": "recomp-launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "The installer for a sp00nznet recomp: here's my game, Build, here's my recomp. One per game, built from its launcher.json; Windows, Linux, macOS.",
+    "license": "MIT",
+    "stars": 217,
+    "release": "v0.8.4",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Recomp-Launcher-windows-x64.exe",
+      "linux": "Recomp-Launcher-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

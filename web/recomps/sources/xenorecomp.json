@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "defaultdotcfg/XenoRecomp",
+  "name": "XenoRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Xenowerk 2.0.7 static recompilation for Windows + launcher",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.3",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "XenoRecomp-v0.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

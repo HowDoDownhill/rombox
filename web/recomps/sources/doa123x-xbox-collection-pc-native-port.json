@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "akirahayabusa/DOA123x-xbox-collection-pc-native-port",
+  "name": "DOA123x-xbox-collection-pc-native-port",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 9,
+    "release": "doa-v1.1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "doa-pc-1.1.0-win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

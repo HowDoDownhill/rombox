@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "LaurentGarcia/sega-rally-recomp",
+  "name": "sega-rally-recomp",
+  "game": "Sega Rally Championship",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Sega Rally Championship static recompilation for macOS, Windows and Linux. Direct Metal and Vulkan renderers; experimental iPhone port.",
+    "license": "BSD-3-Clause",
+    "stars": 13,
+    "release": "v0.1.0-player.4",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Sega-Rally-Native-Windows-x86_64-import.zip",
+      "linux": "Sega-Rally-Native-Linux-x86_64-import.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

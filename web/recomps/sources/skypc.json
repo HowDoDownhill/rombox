@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "AiODillen/SkyPC",
+  "name": "SkyPC",
+  "game": "Pokémon Mystery Dungeon: Explorers of Sky",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Pokemon Mystery Dungeon: Explorers of Sky (recompilation + melonDS). Contains no game data.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.6.9-4-alpha",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SkyPC-0.6.9-4-alpha-Windows-x64.zip",
+      "linux": "SkyPC-0.6.9-4-alpha-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

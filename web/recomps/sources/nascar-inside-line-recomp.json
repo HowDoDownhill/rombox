@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ABadGame/nascar-inside-line-recomp",
   "name": "nascar-inside-line-recomp",
-  "game": null,
+  "game": "NASCAR The Game: Inside Line",
   "origin": "x360",
   "igdb": null,
   "found": {

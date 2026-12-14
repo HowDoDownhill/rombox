@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MaKiPL/JAP_JustDance_JDCZlib_Decompressor",
+  "name": "JAP_JustDance_JDCZlib_Decompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "JDCZlib based decompressor/compressor for 舞力全开：活力派 settings .z files",
+    "license": null,
+    "stars": 0,
+    "release": "1.1",
+    "released": "2017-04-16",
+    "files": {
+      "windows": "Binary.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

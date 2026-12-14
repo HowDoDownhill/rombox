@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Dantxxzz/Tag-Force-3-Recomp",
+  "name": "Tag-Force-3-Recomp",
+  "game": "Yu-Gi-Oh! GX Tag Force 3",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Yu-Gi-Oh! GX Tag Force 3 (PSP, ULES-01183) to native Windows. Fork of Tag Force Recomp by Artknighty. No game data included.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.8.12",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "TagForce3Recomp-0.8.12-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "infocodeknot/pc-doctor-portable",
+  "name": "pc-doctor-portable",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.2.0",
+    "released": "2026-08-24",
+    "files": {
+      "windows": "PCDoctorPortable-Setup-1.2.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

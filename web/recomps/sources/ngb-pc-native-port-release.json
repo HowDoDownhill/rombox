@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "akirahayabusa/ngb-pc-native-port-release",
+  "name": "ngb-pc-native-port-release",
+  "game": "Ninja Gaiden Black/2004",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Ninja Gaiden Black/2004(XBOX All in One) native PC port - releases only",
+    "license": "GPL-2.0",
+    "stars": 45,
+    "release": "v3.0.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ngb-hurricane-pc-3.0.0-win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

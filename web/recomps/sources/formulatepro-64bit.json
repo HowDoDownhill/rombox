@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "mdbaron42/formulatepro_64bit",
+  "name": "formulatepro_64bit",
+  "game": "Overlay text and graphics on PDF documents. Original",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Overlay text and graphics on PDF documents. Original recompiled for 64 bit MacOS",
+    "license": "LGPL-2.1",
+    "stars": 0,
+    "release": "ver0.0.6",
+    "released": "2024-01-28",
+    "files": {
+      "windows": "FormulatePro64bit.app.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

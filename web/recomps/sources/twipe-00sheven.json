@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "riseio/TWIPE_00Sheven",
+  "name": "TWIPE_00Sheven",
+  "game": "The World Is Not Enough",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation project of the N64 game The World Is Not Enough",
+    "license": null,
+    "stars": 104,
+    "release": "ICHGYTW_0.2.32-RC1",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "ICHGYTW-Portable.exe",
+      "linux": "ICHGYTW-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ExpansionPak/ModernGekko",
+  "name": "ModernGekko",
+  "game": "Kirby's Return to Dream Land",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Runtime for recompilations of GameCube games",
+    "license": "GPL-3.0",
+    "stars": 193,
+    "release": "kirby",
+    "released": "2026-07-22",
+    "files": {
+      "windows": "KirbyWiiRecomp-Windows-x86_64.zip",
+      "linux": "KirbyWiiRecomp-Linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

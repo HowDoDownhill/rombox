@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "My-Appimages/sonic-free-riders-recompiled-appimage",
+  "name": "sonic-free-riders-recompiled-appimage",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.10.42",
+    "released": "2026-11-02",
+    "files": {
+      "linux": "Sonic-Free-Riders-Recompiled-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

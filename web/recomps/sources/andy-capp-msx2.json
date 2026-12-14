@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nwlg/ANDY-CAPP-MSX2",
+  "name": "ANDY-CAPP-MSX2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Andy Capp, the 1987 Mirrorsoft game never had an MSX version. This is a native port to the MSX2 in SCREEN 5: colour graphics, a split palette for the game area and the status panel, and the original Spectrum 128 music on the PSG. Original game © Mirrorsoft 1987.  #MSX2",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "andycapp-msx2-1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

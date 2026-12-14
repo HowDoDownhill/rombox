@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "HernanOrtizMelivilu/bloodborne_pc-supermedo",
+  "name": "bloodborne_pc-supermedo",
+  "game": "Bloodborne",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Bloodborne PC port: optimized build with SuperMedo Server online play",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v0.7-supermedo",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "bbport-windows-supermedo-0.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

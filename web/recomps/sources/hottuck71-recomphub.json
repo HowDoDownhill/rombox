@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Hottuck71/RecompHub",
+  "name": "RecompHub",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "One launcher for the Wii Sports Resort, Wii Party and Mario Party 9 recomps: download, build from your disc, play, and host online.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.8.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "RecompHub.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

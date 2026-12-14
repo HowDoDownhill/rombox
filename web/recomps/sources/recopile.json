@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "MASELKO-95/REcopile",
+  "name": "REcopile",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "RE:COPILE — A game launcher for console games recompiled natively for PC, with game lists, easy setup and GitHub updates. EN / PL / HU.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.2.5",
+    "released": "2026-11-21",
+    "files": {
+      "linux": "Recopile-0.2.5-linux-x64.pkg.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "reason": "It's a launcher, not a recomp of a game."
+}

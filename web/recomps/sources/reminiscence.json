@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "chermenin/REminiscence",
+  "name": "REminiscence",
+  "game": "Flashback: The Quest for Identity",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "REminiscence is a re-implementation of the engine used in the game Flashback made by Delphine Software.",
+    "license": "GPL-3.0",
+    "stars": 62,
+    "release": "0.5.1",
+    "released": "2021-05-22",
+    "files": {
+      "windows": "fb-win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

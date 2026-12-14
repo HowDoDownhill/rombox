@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "davidkalil10/Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
+  "name": "Heroes-Lore-2-The-Knight-of-Frozen_Sea-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 9,
+    "release": "v0.2.18",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "heroes_lore_2_windows_x64.zip",
+      "linux": "heroes_lore_2_linux_x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

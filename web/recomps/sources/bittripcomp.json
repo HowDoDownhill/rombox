@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/BitTripComp",
+  "name": "BitTripComp",
+  "game": "Bit.Trip Saga",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Recomp of Bit.Trip Saga for 3DS (LONG LIVE COMMANDER VIDEO)",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "bit-trip-saga-windows-x86_64.zip",
+      "linux": "bit-trip-saga-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

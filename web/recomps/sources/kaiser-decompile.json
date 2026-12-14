@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "LarsGehrmann/Kaiser-decompile",
+  "name": "Kaiser-decompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.2",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "Kaiser-Classic-1.0.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

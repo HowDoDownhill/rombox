@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/sfex2p-xbox",
+  "name": "sfex2p-xbox",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Run the PSXRecomp static recompilation of Street Fighter EX2 Plus on an Xbox Series in Developer Mode: a UWP profile for a framework that has none, sixteen guarded patches and the packaging scripts. No game code, disc, BIOS or artwork.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.8",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "sfex2p-xbox-1.0.8.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Kerekkilb9/Rayman3HD-pl",
+  "name": "Rayman3HD-pl",
+  "game": "Spolszczenie Rayman 3 HD",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Spolszczenie Rayman 3 HD Recompiled: teksty z polskiej wersji PC, nowe tłumaczenia i polskie litery w czcionce · Polish translation mod for Rayman 3 HD Recompiled",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "release",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "rayman3-pl-0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

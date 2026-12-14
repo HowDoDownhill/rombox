@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "dalves408/automodellista-recomp",
+  "name": "automodellista-recomp",
+  "game": "Auto Modellista",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Auto Modellista (Xbox, 2003) recompiled to run natively on Windows: widescreen, up to 4x resolution, System Link LAN play, Xbox Live via Insignia, 7 languages, custom music. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 48,
+    "release": "test-wheel-2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "AutoModellista-Recomp-1.0.9-wheel-test2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

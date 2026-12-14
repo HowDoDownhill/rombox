@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "cnfree/Eclipse-Class-Decompiler",
+  "name": "Eclipse-Class-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Eclipse Class Decompiler integrates JD, Jad, FernFlower, CFR, Procyon seamlessly with Eclipse and allows Java developers to debug class files without source code directly",
+    "license": null,
+    "stars": 307,
+    "release": "v2.10.0",
+    "released": "2017-08-14",
+    "files": {
+      "windows": "eclipse-class-decompiler-update_v2.10.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

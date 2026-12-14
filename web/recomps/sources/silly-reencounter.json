@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "takoshero96/Silly-ReEncounter",
+  "name": "Silly-ReEncounter",
+  "game": "Serious Sam: The Next Encounter",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "This is an Unofficial PC port of Serious Sam: Next Encounter (GameCube, 2004), made by recompiling the game's code to native x64. Your own legally acquired Rev 1 US rom or PAL rom is required; the game is built on your PC and no game code is distributed.",
+    "license": null,
+    "stars": 33,
+    "release": "recomp",
+    "released": "2026-09-27",
+    "files": {
+      "windows": "SillyReEncounter-Public.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

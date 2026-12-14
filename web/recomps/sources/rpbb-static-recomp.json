@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Spaced1127/RPBB-Static-Recomp",
+  "name": "RPBB-Static-Recomp",
+  "game": "Rocket Power: Beach Bandits",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "RPBB Static Recomp: native Windows 60 FPS Rocket Power: Beach Bandits (GameCube) port. RecompLauncher-ready. No game data included.",
+    "license": null,
+    "stars": 4,
+    "release": "v0.2.2",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "RocketPower-Recomp-v0.2.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

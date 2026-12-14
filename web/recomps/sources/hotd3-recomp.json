@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Kerubu/hotd3-recomp",
+  "name": "hotd3-recomp",
+  "game": "House of the Dead III",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A Definitive Recompilation of The House of the Dead III for Sega Chihiro",
+    "license": "NOASSERTION",
+    "stars": 39,
+    "release": "v1.2.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "HouseOfTheDead3-recomp-v1.2.1-windows-x64.zip",
+      "linux": "HouseOfTheDead3-recomp-v1.2.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

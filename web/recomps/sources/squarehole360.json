@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "GloriousEggroll/squarehole360",
+  "name": "squarehole360",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomplauncher list"
+    ],
+    "description": "A framework for porting xbox 360 games to x86_64.",
+    "license": "BSD-3-Clause",
+    "stars": 28,
+    "release": "v0.1.1",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "gears3-v0.1.1-windows-x64.zip",
+      "linux": "gears3-v0.1.1-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

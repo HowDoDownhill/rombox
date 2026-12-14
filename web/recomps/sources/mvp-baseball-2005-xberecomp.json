@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "maddog847/MVP-Baseball-2005-XBERecomp",
+  "name": "MVP-Baseball-2005-XBERecomp",
+  "game": "MVP Baseball 2005",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "xberecomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows recompilation of MVP Baseball 2005 for Xbox, built with XboxXBERecomp. Public beta; original game files required.",
+    "license": null,
+    "stars": 9,
+    "release": "v0.3.0-beta",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "MVP05-Public-Beta-3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

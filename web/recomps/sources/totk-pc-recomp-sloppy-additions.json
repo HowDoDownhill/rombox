@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "EmperorRK/totk-pc-recomp-SLOPPY-ADDITIONS",
+  "name": "totk-pc-recomp-SLOPPY-ADDITIONS",
+  "game": "The Legend of Zelda: Tears of the Kingdom",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fork of TotK Recomp (native PC port of Zelda: Tears of the Kingdom) adding a graphics suite, free camera & photo mode, native cheats, durability numbers, and ZGW mod support. Bring your own game dump.",
+    "license": "MIT",
+    "stars": 33,
+    "release": "v1.4.7",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SLOPPY-ADDITIONS-1.4.7-windows.zip",
+      "linux": "SLOPPY-ADDITIONS-1.4.7-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of valentderah/totk-pc-recomp"
+    ]
+  }
+}

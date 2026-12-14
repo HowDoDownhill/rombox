@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "oric212/BT2-Recomp",
+  "name": "BT2-Recomp",
+  "game": "Dragon Ball Z: Budokai Tenkaichi 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "v0.5",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "BT2-Recomp-v0.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

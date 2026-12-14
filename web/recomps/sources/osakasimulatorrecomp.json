@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "carvalho-xx/OsakaSimulatorRecomp",
+  "name": "OsakaSimulatorRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 4,
+    "release": "v1.0.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "OsakaSimulatorRecomp-1.0.1-win64.zip",
+      "linux": "OsakaSimulatorRecomp-1.0.1-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

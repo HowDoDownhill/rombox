@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "sergiomanzur/issd-native",
+  "name": "issd-native",
+  "game": "International Superstar Soccer Deluxe",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "AI-driven native recompilation project for ISS Deluxe on SNES",
+    "license": "GPL-3.0",
+    "stars": 49,
+    "release": "v0.7.0-beta.1",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "ISSDModStudio-v0.7.0-beta.1-windows-x64.zip",
+      "linux": "ISSDNative-v0.7.0-beta.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

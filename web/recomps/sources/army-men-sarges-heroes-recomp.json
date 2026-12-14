@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "theurbanninja1993-sketch/army-men-sarges-heroes-recomp",
+  "name": "army-men-sarges-heroes-recomp",
+  "game": "Army Men: Sarge's Heroes",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Dreamcast Army Men: Sarge's Heroes native Linux port. Modern controls, mouse camera, and widescreen. Windows version coming soon.",
+    "license": "GPL-2.0",
+    "stars": 6,
+    "release": "v0.1.8-pal-preview.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "army-men-sarges-heroes-recomp-v0.1.8-pal-preview.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

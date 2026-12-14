@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "marikkaratist/SouthParkRecomp",
+  "name": "SouthParkRecomp",
+  "game": "South Park",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "South Park (N64) static recompilation for PC: N64Recomp + N64ModernRuntime + RT64",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.9.2",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "SouthParkRecompiled-v0.9.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

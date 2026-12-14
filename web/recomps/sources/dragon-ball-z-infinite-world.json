@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "aynthor-recomps/dragon-ball-z-infinite-world",
+  "name": "dragon-ball-z-infinite-world",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Dragon Ball Z: Infinite World and Budokai 4, native on macOS, Windows and the AYN Thor's two screens. A converter makes the game from your own .iso.",
+    "license": "AGPL-3.0",
+    "stars": 2,
+    "release": "v1.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "DBZ-Converter-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

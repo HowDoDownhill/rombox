@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Feiyang0102sso/alien-shooter-lgd-decompiler",
+  "name": "alien-shooter-lgd-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "a tool that aims to decompile the Alien Shooter Series lgd file into lgc file",
+    "license": null,
+    "stars": 3,
+    "release": "v0.8.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "LgdDecompiler.V.0.8.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

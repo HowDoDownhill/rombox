@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "BioTes/Star-Wars-Battlefront-2-Ultimate-Collection-PC-and-PS2-texture-port-for-PSP",
+  "name": "Star-Wars-Battlefront-2-Ultimate-Collection-PC-and-PS2-texture-port-for-PSP",
+  "game": "SWBF2 2005",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "As the name implies, this is a texture pack that ports textures from both the PC and PS2 version of SWBF2 2005. It´s still a WIP, but almost all maps have been covered, though it´s said to be used with the \"Ultimate Collection\" mod (which you can find on ModDB), it mostly works with the Vanilla version of the game.",
+    "license": null,
+    "stars": 0,
+    "release": "Another-Small-Update",
+    "released": "2026-09-04",
+    "files": {
+      "windows": "ULUS10053_FINAL.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

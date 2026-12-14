@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "behnaz-hosseini/constant-embayment-decompression",
+  "name": "constant-embayment-decompression",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A MATLAB code for modeling diffusion of H2O and CO2 through rhyolitic melt embayments during constant, continuous magma decompression.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2023-04-05",
+    "files": {
+      "windows": "constant-embayment-decompression.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

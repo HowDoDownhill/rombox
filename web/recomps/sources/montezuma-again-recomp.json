@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lucaspandur/Montezuma-Again-Recomp",
+  "name": "Montezuma-Again-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "Montezuma-switch",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "Montezuma_switch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

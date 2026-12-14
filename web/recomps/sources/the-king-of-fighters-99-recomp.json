@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/The-King-of-Fighters-99-Recomp",
+  "name": "The-King-of-Fighters-99-Recomp",
+  "game": "King of Fighters '99",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of The King of Fighters '99 (Neo Geo MVS) for Windows x64 and Steam Deck. 68000 code translated to C and executed on a real MVS BIOS model via neogeorecomp, not an emulator wrapper. Verified native coverage, continuous audio, 4:3 fullscreen and SDL2 controller support. PolyForm Noncommercial. No ROMs or BIOS included.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "KOF-99-Windows-x64.zip",
+      "linux": "KOF.99-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

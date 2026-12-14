@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "TideGear/ChuChu-Rocket-Re-Nyastered",
+  "name": "ChuChu Rocket! Re-Nyastered",
+  "game": "ChuChu Rocket!",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "ChuChu Rocket! Re-Nyastered: a source-only, best-of-all-versions reimplementation (bring your own game files). Not affiliated with SEGA.",
+    "license": null,
+    "stars": 6,
+    "release": "v2026.12.02",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "ChuChuRocketReNyastered-v2026.12.02-windows-x64.zip",
+      "linux": "ChuChuRocketReNyastered-v2026.12.02-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

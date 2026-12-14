@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "maledict741-source/DoveZ-The-Second-Wave-Recomp",
+  "name": "DoveZ-The-Second-Wave-Recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A sequência do shmup DOVE (1999), agora rodando no PC, Android e Nintendo Switch",
+    "license": null,
+    "stars": 0,
+    "release": "Recomp",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DoveZ-1.1-PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

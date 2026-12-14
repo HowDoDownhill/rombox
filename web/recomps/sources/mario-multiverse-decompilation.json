@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "TheScrunkliest82/Mario-Multiverse-Decompilation",
+  "name": "Mario-Multiverse-Decompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "Decomp of Mario Multiverse/SFMB (I'm not uploading allat, go to releases)",
+    "license": null,
+    "stars": 0,
+    "release": "DEMO2.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SFMB-DEMO2.1-Decomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

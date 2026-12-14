@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "moistman42069/SilentHill3-Quest-VR",
+  "name": "SilentHill3-Quest-VR",
+  "game": "Silent Hill 3",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial VR port of Silent Hill 3 (PC), standalone on Meta Quest, on cutarev's sh3-nx static recompilation with NotGodlikeUwU's PC VR mod findings. Releases on the Releases page, testers wanted. Bring your own copy of the PC game (any 2003 edition).",
+    "license": null,
+    "stars": 15,
+    "release": "v0.1.18",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "SH3QuestVR-0.1.18-PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "loteran/Triforce",
+  "name": "Triforce",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"native port\" in:description"
+    ],
+    "description": "Unofficial Linux builds of Triforce (Ocarina of Time Switch 2 native port), with Linux additions. Fork of git.triforceproject.com/triforce/source (GPL-3.0).",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v0.9.2-linux.1",
+    "released": "2026-12-05",
+    "files": {
+      "linux": "Triforce-v0.9.2-linux.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

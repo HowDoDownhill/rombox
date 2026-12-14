@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "CloudStrife29/EnterElectro-Recomp",
+  "name": "EnterElectro-Recomp",
+  "game": "Spider-Man 2: Enter Electro",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name"
+    ],
+    "description": "Native Windows recompilation of Spider-Man 2: Enter Electro (PS1), powered by psxrecomp. Multi-region support, modern rendering options, widescreen, performance optimizations and an original launcher. Requires your own game disc.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.13",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "EnterElectro-Recomp-0.13.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

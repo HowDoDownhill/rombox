@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "ojsaucer/gen1recomp-Menu-Hotkeys",
+  "name": "gen1recomp-Menu-Hotkeys",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Quick menu hotkeys for Party, Pokédex, Bag, Save, and Trainer Card in gen1recomp with rebind submenus.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.1",
+    "released": "2026-09-14",
+    "files": {
+      "windows": "menu_hotkeys_mod1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

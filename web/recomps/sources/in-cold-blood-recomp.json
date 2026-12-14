@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/in-cold-blood-recomp",
+  "name": "in-cold-blood-recomp",
+  "game": "In Cold Blood",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Source-only Windows setup host for In Cold Blood; Wave 2 release draft.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.3.8",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "In-Cold-Blood-Recomp-0.3.8-windows-x64.zip",
+      "linux": "In-Cold-Blood-Recomp-0.3.8-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

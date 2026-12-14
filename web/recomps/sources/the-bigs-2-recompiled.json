@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "mdomangue26/The-Bigs-2-Recompiled",
+  "name": "The-Bigs-2-Recompiled",
+  "game": "The Bigs 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "The Bigs 2 (Xbox 360) static recompilation with ReXGlue: native Linux, Steam Deck and Windows, with online play",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "v1.6",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "TheBigs2-windows-x64.zip",
+      "linux": "TheBigs2-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

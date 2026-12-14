@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "iva1nn/project-helix",
+  "name": "project-helix",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 60,
+    "release": "v1.3.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "FearEffect-v1.3.0-Windows-x64.zip",
+      "linux": "FearEffect-v1.3.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

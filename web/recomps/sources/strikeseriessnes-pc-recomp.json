@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "scandro1d/StrikeSeriesSNES-PC-recomp",
+  "name": "StrikeSeriesSNES-PC-recomp",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PC static recompilation of the SNES Strike games (Desert, Jungle, Urban Strike): widescreen, 4K, CRT shaders, 60-240 Hz. Bring your own ROMs.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "StrikeSeriesSNESCollection-v1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

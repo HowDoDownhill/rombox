@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ScikuVRC/DefJamFFNY-Remastered-Online",
+  "name": "Def Jam Remastered",
+  "game": "original Xbox game",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Def Jam: Fight for NY PC port — static recompilation of the original Xbox game for native Windows and macOS (Direct3D 11 / Vulkan). Bring your own game dump.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.16.0",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "DefJamSetup-0.16.0-windows-x64.exe",
+      "linux": "DefJamSetup-0.16.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

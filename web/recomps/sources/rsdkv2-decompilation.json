@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "RSDKModding/RSDKv2-Decompilation",
+  "name": "RSDKv2-Decompilation",
+  "game": "2008 Retro-Sonic Engine Demo of Sonic Nexus",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "a Decompilation of the 2008 Retro-Sonic Engine Demo of Sonic Nexus",
+    "license": "NOASSERTION",
+    "stars": 59,
+    "release": "v1.0.2",
+    "released": "2021-05-12",
+    "files": {
+      "windows": "win_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

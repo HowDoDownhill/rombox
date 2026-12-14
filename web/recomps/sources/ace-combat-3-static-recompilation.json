@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "sal063/Ace-Combat-3-static-recompilation",
+  "name": "Ace-Combat-3-static-recompilation",
+  "game": "Ace Combat 3: Electrosphere",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Ace Combat 3, with native rendering and enhanced rendering",
+    "license": null,
+    "stars": 58,
+    "release": "V0.5-BETA",
+    "released": "2026-10-02",
+    "files": {
+      "windows": "release.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Llamapixels/TenchuZRecomp",
   "name": "TenchuZRecomp",
-  "game": null,
+  "game": "Tenchu Z",
   "origin": "x360",
   "igdb": null,
   "found": {

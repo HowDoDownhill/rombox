@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "jmingardi/REcomp",
+  "name": "Resident Evil Recompiled",
+  "game": "Resident Evil",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental native Windows x64 recompilation of Resident Evil (PS1, USA SLUS-00170), powered by PSXRecomp. Build locally from your own disc.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.0.4",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "Resident-Evil-Recompiled-0.0.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Genesis5500/ArmyOfTwo-Recomp",
+  "name": "ArmyOfTwo-Recomp",
+  "game": "Army of Two",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Experimental native PC port of Army of Two (Xbox 360) via static recompilation on the ReXGlue SDK. Host/glue only - bring your own legally-dumped game files.",
+    "license": "GPL-3.0",
+    "stars": 22,
+    "release": "v0.1.0",
+    "released": "2026-09-10",
+    "files": {
+      "windows": "ArmyOfTwo-Recomp-v0.1.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

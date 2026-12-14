@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Cr1TiKa7/MotorToonGrandPrixRecomp",
+  "name": "psxrecomp.ico",
+  "game": "Motor Toon Grand Prix",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "mtgp-0.1.0-windows-x64.zip",
+      "linux": "mtgp-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

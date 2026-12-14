@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Jlobblet/Barotrauma-Save-Decompressor",
+  "name": "Barotrauma-Save-Decompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompress and compress Barotrauma save files",
+    "license": null,
+    "stars": 54,
+    "release": "v1.5.0.0",
+    "released": "2022-04-22",
+    "files": {
+      "windows": "Barotrauma-Save-Decompressor-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

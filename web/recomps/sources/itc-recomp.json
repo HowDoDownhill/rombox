@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Spooky098529/ITC-Recomp",
+  "name": "ITC-Recomp",
+  "game": "Import Tuner Challenge",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 29,
+    "release": "v0.9.7",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "itc-v0.9.7-win-amd64-compat.zip",
+      "linux": "itc-v0.9.7-linux-amd64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

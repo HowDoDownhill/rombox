@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/simthemepark-recomp",
+  "name": "simthemepark-recomp",
+  "game": "Sim Theme Park / Theme Park World",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Sim Theme Park / Theme Park World (Bullfrog, 1999) to native C on pcrecomp native32. No game files or generated code included.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "SimThemePark-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -30,11 +30,12 @@ from recomps_lib import BUILD, FINAL_SCANS, SYSTEMS, VirusTotal, cleared_hashes,
 from build_index import write_index  # noqa: E402
 
 
-def files_to_check(index, hour):
-    """(stars, file) pairs that want a lookup this hour, in the order to look them up."""
+def files_to_check(index, hour, first=()):
+    """(stars, file) pairs that want a lookup this hour, in the order to look them up. Recomps named
+    in first go ahead of the rest."""
     never, retry = [], []
     for app in index.get("apps", []):
-        stars = app.get("stars") or 0
+        stars = (app.get("stars") or 0) + (10**9 if app.get("id") in first else 0)
         releases = [app] + ([app["next"]] if app.get("next") else [])
         for release in releases:
             for system, file in release.get("files", {}).items():
@@ -55,6 +56,7 @@ def main():
     parser.add_argument("--index", default=str(BUILD / "index.json"), help="the list to update in place")
     parser.add_argument("--from", dest="source_url", help="download the list from here first (the published copy)")
     parser.add_argument("--max", type=int, default=20)
+    parser.add_argument("--first", nargs="*", default=[], help="recomp ids whose files are looked up first")
     args = parser.parse_args()
 
     key = os.environ.get("VT_API_KEY")
@@ -83,7 +85,7 @@ def main():
     checked = 0
     results = {}
 
-    for _, file in files_to_check(index, hour)[:args.max]:
+    for _, file in files_to_check(index, hour, set(args.first))[:args.max]:
         result = virustotal.scan(file["sha256"])
         if result is None:
             continue
@@ -91,7 +93,10 @@ def main():
         file["scan"] = "unknown" if result == "pending" else result
         results[file["scan"]] = results.get(file["scan"], 0) + 1
         if result in ("yellow", "red"):
-            print(f"needs a person: {file['name']} is {result} on VirusTotal")
+            file["flagged_by"] = virustotal.flagged_by
+            print(f"needs a person: {file['name']} is {result} on VirusTotal ({', '.join(virustotal.flagged_by)})")
+        else:
+            file.pop("flagged_by", None)
 
     sources = read_sources()
     promoted = [app["id"] for app in index.get("apps", []) if promote(app, cleared_hashes(sources.get(app["id"])))]

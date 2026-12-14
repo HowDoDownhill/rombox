@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "DonSlopenberg/VF2reKOmped",
+  "name": "VF2reKOmped",
+  "game": "VF2's 2012 edition for Xbox360 Arcade",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Recomp of VF2's 2012 edition for Xbox360 Arcade. Lots of extras including widescreen support, custom fights, randomized Arcade mode, upscaled backgrounds.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.3.4",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "VF2reKOmped-1.3.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

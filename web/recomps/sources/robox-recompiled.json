@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Eggscantfly/robox-recompiled",
+  "name": "robox-recompiled",
+  "game": "WiiWare title Robox",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the WiiWare title Robox to a native PC executable. Requires a user-supplied copy of the game.",
+    "license": "GPL-2.0",
+    "stars": 3,
+    "release": "v0.1.8",
+    "released": "2026-07-30",
+    "files": {
+      "windows": "ROBOX-Recompiled-win64-avx2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "wigwoo1/Crazy-Taxi-Catch-A-Ride-PC-Port",
+  "name": "Crazy-Taxi-Catch-A-Ride-PC-Port",
+  "game": "GBA Crazy Taxi game with enhanced resolution",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A Full Decompile Recomp PC port of the GBA Crazy Taxi game with enhanced resolution, framerate, music, and overall presentation",
+    "license": null,
+    "stars": 1,
+    "release": "prototype-1edc1f7a9f7e",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "Crazy-Taxi-Native-Windows-x64-2026-10-18-Asset-Free.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

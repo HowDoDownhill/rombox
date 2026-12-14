@@ -1,6 +1,6 @@
 """Builds RomBox's recomp list, index.json, from the listed sources in web/recomps/sources/.
 
-    python tools/recomps/build_index.py [--previous URL_OR_PATH] [--only ID ...]
+    python tools/recomps/build_index.py [--previous URL_OR_PATH] [--only ID ...] [--max-checks N]
 
 For each recomp marked "listed" it reads, straight from GitHub or GitLab (a listing's "host", for
 example "gitlab.com"; GitHub when it has none): the newest release, the Windows and Linux file and
@@ -15,6 +15,11 @@ away with its files "pending", which RomBox won't install until they are checked
 The output keeps the field names RomBox already reads (apps, files, assets, about.igdb, launcher),
 plus the recipes (families, recomps), so one download gives RomBox everything. A report of what
 needs a person goes to build/recomps/build-report.md.
+
+With --max-checks, only that many recomps are asked about on this run: new ones first, then the
+ones asked about longest ago (each entry's "checked" date). The rest keep their last entry. The
+nightly build uses it to stay inside the Actions token's 1,000 requests an hour; every recomp is
+still asked about every few days.
 
 Needs GITHUB_TOKEN (or a signed-in gh). GITLAB_TOKEN is optional.
 """
@@ -194,6 +199,7 @@ def main():
     parser.add_argument("--previous", default=PUBLISHED_INDEX, help="the last index, as a URL or a path")
     parser.add_argument("--out", default=str(BUILD / "index.json"))
     parser.add_argument("--only", nargs="*", help="build only these ids (for testing)")
+    parser.add_argument("--max-checks", type=int, help="ask GitHub or GitLab about at most this many recomps")
     args = parser.parse_args()
 
     errors = []
@@ -218,10 +224,30 @@ def main():
     if args.only:
         listed = [(recomp_id, source) for recomp_id, source in listed if recomp_id in args.only]
 
+    # New recomps first, then the ones asked about longest ago.
+    def same_repo(recomp_id, source):
+        app = previous_apps.get(recomp_id)
+        return app is not None and app.get("repo") == source["repo"] and app.get("host") == source.get("host")
+    by_age = sorted(listed, key=lambda item: (same_repo(*item), (previous_apps.get(item[0]) or {}).get("checked", "")))
+    to_check = {recomp_id for recomp_id, _ in (by_age if args.max_checks is None else by_age[:args.max_checks])}
+    today = datetime.date.today().isoformat()
+
     for recomp_id, source in listed:
+        if recomp_id not in to_check:
+            # Not asked about this run: the last entry stands, with the listing's own details. A new
+            # recomp past the limit waits for the next run.
+            if not same_repo(recomp_id, source):
+                continue
+            entry = json.loads(json.dumps(previous_apps[recomp_id]))
+            describe(entry, recomp_id, source, {})
+            promote(entry, cleared_hashes(source))
+            apps.append(entry)
+            continue
         print(f"{recomp_id}: {source['repo']}")
         try:
             entry = build_entry(recomp_id, source, previous_apps.get(recomp_id), problems)
+            if entry:
+                entry["checked"] = today
         except Exception as error:  # one broken repo never stops the list
             problems.append(f"{recomp_id}: {error}")
             entry = None

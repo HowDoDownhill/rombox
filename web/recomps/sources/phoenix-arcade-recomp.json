@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "darkuni/phoenix-arcade-recomp",
+  "name": "phoenix-arcade-recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "phoenix.exe",
+      "linux": "Phoenix-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

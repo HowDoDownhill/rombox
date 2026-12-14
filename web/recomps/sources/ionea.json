@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "Kininn/ionea",
+  "name": "ionea",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A full-screen game launcher for Windows, for controller, keyboard and mouse: emulated games, native ports, Steam and PC games on one home screen.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.8.80",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "Ionea-1.0.8.80-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

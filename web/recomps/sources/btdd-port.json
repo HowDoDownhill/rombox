@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ablindingnight/btdd-port",
+  "name": "Pond to Pavement",
+  "game": "Battletoads / Double Dragon",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Battletoads & Double Dragon (NES) that builds the game from your own ROM. Contains no Nintendo/Rare code or data.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "PondToPavement-setup-20261201b.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

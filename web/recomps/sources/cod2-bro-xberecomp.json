@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jbond2003/COD2-BRO-XBERecomp",
+  "name": "Call of Duty 2: Big Red One - XBE Recomp",
+  "game": "Call of Duty 2: Big Red One",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "xberecomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PC Port of Call of Duty 2: Big Red One using static recompilation. Built with TGP482's XBE Recomp tool (not affiliated with TGP482).",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "0.2.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "CoD2BRO.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

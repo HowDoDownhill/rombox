@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Erluinzo/ctrnf-time-trial-replay",
+  "name": "ctrnf-time-trial-replay",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Watch Time Trial ghosts as a replay (CTR Nitro-Fueled, OCTR PC port)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.9.7",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "time-trial-replay-0.9.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

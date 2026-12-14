@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "abilliontokens/sims1-recomp",
+  "name": "The Sims Recompiled",
+  "game": "The Sims",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "The Sims (original Xbox) statically recompiled for Linux and Windows — native Vulkan/SDL3 and D3D12/XAudio2, XDK 5233",
+    "license": null,
+    "stars": 22,
+    "release": "v0.2.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "Sims1-win64.zip",
+      "linux": "Sims1-linux-x64.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

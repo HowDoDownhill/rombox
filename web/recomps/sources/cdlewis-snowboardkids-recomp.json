@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "cdlewis/snowboardkids-recomp",
+  "name": "snowboardkids-recomp",
+  "game": "Snowboard Kids",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Snowboard Kids for PC (Windows/Linux/MacOS)",
+    "license": "GPL-3.0",
+    "stars": 40,
+    "release": "v1.0.10",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "SnowboardKidsRecompiled-Windows.zip",
+      "linux": "SnowboardKidsRecompiled-Linux-X64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

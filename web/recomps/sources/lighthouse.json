@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "HarbourMasters/Lighthouse",
+  "name": "Lighthouse",
+  "game": "Banjo-Kazooie",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A Banjo-Kazooie PC port with Anchor multiplayer, romhack and multi-language support, and a built-in randomizer.",
+    "license": "CC0-1.0",
+    "stars": 578,
+    "release": "1.2.2",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "Lighthouse-Montauk-Charlie-Win64.zip",
+      "linux": "lighthouse.appimage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

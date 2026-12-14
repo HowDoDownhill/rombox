@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Kelebek1/Eushully-Decompiler",
+  "name": "Eushully-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A decompiler and recompiler for scripts from Eushully's AGE engine.",
+    "license": null,
+    "stars": 24,
+    "release": "1.6.0",
+    "released": "2024-08-30",
+    "files": {
+      "windows": "Decompiler.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "mscrnt/Sightline",
+  "name": "Sightline",
+  "game": "GoldenEye 007",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Modernized, natively compiled engine fork of the GoldenEye 007 N64 decompilation: the full game as a native Windows build with an OpenGL renderer. No ROM included; you supply your own dump.",
+    "license": null,
+    "stars": 6,
+    "release": "v0.6.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Sightline-v0.6.0-win64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Mushihimesama-Recomp",
+  "name": "Mushihimesama-Recomp",
+  "game": "CAVE's Mushihimesama and its sequel",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made recompilation of CAVE's Mushihimesama and its sequel, bringing two beloved bullet-hell shooters into a community-driven preservation project. Requires users to provide their own compatible ROM files.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "MushiRecomp-Windows-x86_64.zip",
+      "linux": "MushiRecomp-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "michidk/cyrus",
+  "name": "cyrus",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The Elder Scrolls Adventures: Redguard (1998), rebuilt in Rust and Bevy.",
+    "license": "MIT",
+    "stars": 21,
+    "release": "v1.12.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "cyrus-raytracing-x86_64-pc-windows-msvc.zip",
+      "linux": "cyrus-raytracing-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

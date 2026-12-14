@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Nezara/OpenCrown-PC",
+  "name": "OpenCrown-PC",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Dragon's Crown Pro natively on Windows from your own PS4 dump: launcher, PC renderer, KB/M, PS4-compatible saves and peer-to-peer online co-op.",
+    "license": null,
+    "stars": 164,
+    "release": "v1.3",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "OpenCrownPC-v1.3-win64.zip",
+      "linux": "OpenCrown-1.3-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

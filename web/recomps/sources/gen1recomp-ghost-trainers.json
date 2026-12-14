@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "bobshark2/gen1recomp-ghost-trainers",
+  "name": "gen1recomp-ghost-trainers",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Ghost trainers for gen1recomp — fight snapshot teams from other playthroughs",
+    "license": "MIT",
+    "stars": 0,
+    "release": "0.2.11",
+    "released": "2026-09-07",
+    "files": {
+      "windows": "ghost_trainers-0.2.11.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

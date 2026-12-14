@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "JKUL-png/decomposing-the-gain",
+  "name": "decomposing-the-gain",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Turning thinking off matches an LLM-written weight edit on Qwen3.5-0.8B. A replication and decomposition of \"Sparks of Weight-Space Programming\": placebo edits, a 2×2, and a temperature twist. One home GPU, every number from a CSV.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "full_responses.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

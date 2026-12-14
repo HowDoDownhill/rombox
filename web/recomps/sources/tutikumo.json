@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Aoyagi01/Tutikumo",
+  "name": "Tutikumo",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Monster Hunter Portable 2nd G (ULJM-05500) native Windows port by static recompilation, based on Yakumo. No game data included.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.1",
+    "released": "2026-10-07",
+    "files": {
+      "windows": "tutikumo-1.0.1-windows-x86_64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

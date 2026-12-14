@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Aleph-One-Marathon/alephone",
+  "name": "alephone",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Aleph One is the open source continuation of Bungie’s Marathon 2 game engine.",
+    "license": "GPL-3.0",
+    "stars": 835,
+    "release": "release-20261114",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "AlephOne-20261114-Win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

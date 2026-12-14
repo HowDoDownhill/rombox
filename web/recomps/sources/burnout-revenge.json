@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "secretpray/burnout-revenge",
   "name": "burnout-revenge",
-  "game": null,
+  "game": "Burnout Revenge",
   "origin": "x360",
   "igdb": null,
   "found": {

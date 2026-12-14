@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "BoyClinton/Cha-Cha",
+  "name": "Cha-Cha",
+  "game": "Monster Hunter 3 Ultimate",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Cha-Cha: A MH3U Recomp. Monster Hunter 3 Ultimate running natively on Windows and Linux. Bring your own dump.",
+    "license": "GPL-3.0",
+    "stars": 94,
+    "release": "v0.2.1",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "Cha-Cha-0.2.1-windows-x64.zip",
+      "linux": "Cha-Cha-0.2.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

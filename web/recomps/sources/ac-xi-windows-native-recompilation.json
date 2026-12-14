@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "uzir1127/AC-Xi-Windows-Native-Recompilation",
+  "name": "AC-Xi-Windows-Native-Recompilation",
+  "game": "Ace Combat Xi: Skies of Incursion",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "Windows x64 native recompilation project for Ace Combat Xi: Skies of Incursion 1.1.3, using adapted touchHLE services and ANGLE/Vulkan. Build from your own matching IPA; no game files included.",
+    "license": "MPL-2.0",
+    "stars": 19,
+    "release": "v0.1.0-preview",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "ACXi-Windows-Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

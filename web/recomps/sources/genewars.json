@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Polocop/genewars",
+  "name": "genewars",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "GWRecomp v1.2: Gene Wars (Bullfrog, 1996) as a native Win32/SDL2 program, statically recompiled from your own GW.EXE (1.1 patch). English/Spanish launcher, six game languages, widescreen, Zoom Out, 120 FPS, CD music. No game files included.",
+    "license": null,
+    "stars": 8,
+    "release": "v1.2.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "GWRecomp-v1.2-win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

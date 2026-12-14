@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "alaa200384/Lingo-Decompiler",
+  "name": "Lingo-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "This tool allows you to open shockwave movies (compressed, protected, projectors). You can inspect source code, bitmaps and every other cast member. You can also export/convert Shockwave 3D Worlds to a FBX Format.",
+    "license": null,
+    "stars": 1,
+    "release": "releases",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "Lingo.Decompiler.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

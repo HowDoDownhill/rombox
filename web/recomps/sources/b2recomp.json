@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "K0NL/B2recomp",
+  "name": "B2recomp",
+  "game": "Bayonetta 2",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial static recompilation of Bayonetta 2 (Switch) for Windows. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "license": "GPL-3.0",
+    "stars": 675,
+    "release": "v0.3.5",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "B2recomp-builder-0987da0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

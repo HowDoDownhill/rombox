@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Decomp-And-Recomp/Star-Warfare",
+  "name": "Star-Warfare",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 15,
+    "release": "1.0.2",
+    "released": "2024-12-01",
+    "files": {
+      "windows": "Star.Warfare.PC.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

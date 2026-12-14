@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "EXOK/Celeste64",
+  "name": "Celeste64",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A game made by the Celeste developers in a week(ish, closer to 2)",
+    "license": null,
+    "stars": 2072,
+    "release": "v1.1.1",
+    "released": "2024-02-06",
+    "files": {
+      "windows": "Celeste64-v1.1.1-Windows-x64.zip",
+      "linux": "Celeste64-v1.1.1-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

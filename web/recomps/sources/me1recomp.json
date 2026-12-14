@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "udarmolota/ME1Recomp",
+  "name": "ME1Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Static recompilation runtime for Mass Effect (Xbox 360) on Android (XDroid360) and PC. No game code or data: the player's own copy is recompiled.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "profile-me1-12",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "xdroid360-profile-me1-12.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

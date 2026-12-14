@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/legacy-of-kain-soul-reaver-recomp",
+  "name": "legacy-of-kain-soul-reaver-recomp",
+  "game": "Legacy of Kain: Soul Reaver",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Legacy of Kain: Soul Reaver static recompilation setup project",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.1.6",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "legacy-of-kain-soul-reaver-recomp-0.1.6-windows-x64.zip",
+      "linux": "legacy-of-kain-soul-reaver-recomp-0.1.6-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

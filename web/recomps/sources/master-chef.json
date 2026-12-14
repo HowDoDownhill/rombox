@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "mitchaiet/master-chef",
+  "name": "master-chef",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Unofficial native Halo: Combat Evolved for Apple Vision Pro. Immersive panorama, controller support, and visual mods. Experimental; requires Halo PC registration and Apple signing.",
+    "license": "MIT",
+    "stars": 27,
+    "release": "v1.0.3",
+    "released": "2026-09-30",
+    "files": {
+      "windows": "MasterChef-v1.0.3-Complete.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "HAB3X/Crash-Twinsanity-Mac",
+  "name": "Crash-Twinsanity-Mac",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Crash Twinsanity running natively on Mac (Apple Silicon and Intel), built from the PS2 game's decompilation. Not emulated. Bring your own copy of the game.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "Crash-Twinsanity-macOS.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

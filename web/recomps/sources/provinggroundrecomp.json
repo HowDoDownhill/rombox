@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Newbie1337x/ProvingGroundRecomp",
+  "name": "ProvingGroundRecomp",
+  "game": "Tony Hawk's Proving Ground",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Tony Hawk's Proving Ground, statically recompiled from the Xbox 360 version (bring your own game)",
+    "license": "NOASSERTION",
+    "stars": 32,
+    "release": "v1.1.2",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "ProvingGroundRecomp-1.1.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

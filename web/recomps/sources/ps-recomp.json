@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "plaught-armor/ps-recomp",
+  "name": "ps-recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Play PS1 and PS2 discs as native programs or in a browser tab, by static recompilation. No BIOS needed.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "linux-7dbff20",
+    "released": "2026-12-04",
+    "files": {
+      "linux": "ps-recomp-7dbff20-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

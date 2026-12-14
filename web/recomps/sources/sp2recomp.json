@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "bangmcpe3321/sp2recomp",
   "name": "sp2recomp",
-  "game": null,
-  "origin": null,
+  "game": "Splatoon 2",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "MadeinTaly/gen1recomp-groovy-palette-frames",
+  "name": "gen1recomp-groovy-palette-frames",
+  "game": null,
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Thirty more COLORS palettes and eight text-box borders for Gen1Recomp, previewed live on the running game.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.8.0-beta.2",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "groovy_palette-0.8.0-beta.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

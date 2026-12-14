@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Exoplanetarium/Decompute",
+  "name": "Decompute",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.13",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "decompute-helper-windows-amd64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

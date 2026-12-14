@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "brendonbusker/Monado-II",
+  "name": "Monado-II",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Monado II: a Monado fork for Linux. Requires your own legally dumped Xenoblade Chronicles: Definitive Edition 2.0.0 files.",
+    "license": "NOASSERTION",
+    "stars": 78,
+    "release": "v0.1.30",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "monado-ii-windows-0.1.0-setup.zip",
+      "linux": "monado-ii-0.1.30-linux-builder-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Sonic1908/NewAdventuresOfSonic-Recompiled",
+  "name": "NewAdventuresOfSonic-Recompiled",
+  "game": null,
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Windows static recompilation of \"The New Adventures of Sonic the Hedgehog\" GB Studio fangame using GB Recompiled.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-09-30",
+    "files": {
+      "windows": "NewAdventuresofSonic.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

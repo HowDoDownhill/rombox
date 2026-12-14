@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/g-police-recomp",
+  "name": "g-police-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "G-Police: source for the standalone setup release candidate",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "g-police-0.1.4-windows-x64.zip",
+      "linux": "g-police-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

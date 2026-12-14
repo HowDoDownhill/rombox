@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "soyjxck/dod3-recomp",
+  "name": "dod3-recomp",
+  "game": "Drakengard 3",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Drakengard 3 (PS3) static recompilation using ps3recomp",
+    "license": "NOASSERTION",
+    "stars": 416,
+    "release": "v0.8.6-alpha",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "dod3-recomp-v0.8.6-alpha-win64-NoAVX2.zip",
+      "linux": "dod3-recomp-v0.8.6-alpha-linux-x86_64-NoAVX2.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

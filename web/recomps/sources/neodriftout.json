@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/neodriftout",
+  "name": "neodriftout",
+  "game": "Neo Drift Out",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A native PC port of Neo Drift Out (1996) via static recompilation of the original Neo Geo 68000 code.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.2.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "Neo-Drift-Out-Installer-windows-x64.exe",
+      "linux": "Neo-Drift-Out-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

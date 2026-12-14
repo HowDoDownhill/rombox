@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Ken5998/mm3-recomp-arm64",
+  "name": "mm3-recomp-arm64",
+  "game": "Midtown Madness 3 (original Xbox",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Midtown Madness 3 (original Xbox static recompilation) running natively on ARM64 handhelds like the Retroid Pocket 6 with ArmadaOS, Direct3D via DXVK: patches and launcher",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.2.4",
+    "released": "2026-11-10",
+    "files": {
+      "linux": "MidtownMadness3-Launcher-linux-arm64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

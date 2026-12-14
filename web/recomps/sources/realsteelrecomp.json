@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "thefixinhixon/RealSteelRecomp",
+  "name": "Real Steel Recomp",
+  "game": "Real Steel",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Linux (and Windows-in-progress) recompilation of Real Steel (Yuke's, Xbox 360 XBLA, 584111E0) with the ReXGlue SDK. Home of the Factual Metal Launcher.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v1.2.1",
+    "released": "2026-11-08",
+    "files": {
+      "linux": "RealSteel-x86_64-v1.2.1.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

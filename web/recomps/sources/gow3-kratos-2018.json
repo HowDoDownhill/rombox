@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ErdemYaziciOfficial/gow3-kratos-2018",
+  "name": "gow3-kratos-2018",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "God of War (2018) Kratos visual replacement for the unofficial God of War III Remastered PC port. V40 preview: facial animation updates, launcher package, installation and known limitations.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v40-preview",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "Kratos-2018-V40-Launcher.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

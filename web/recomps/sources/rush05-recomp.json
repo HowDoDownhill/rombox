@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Fantasy003/rush05-recomp",
+  "name": "rush05-recomp",
+  "game": "Sonic Rush",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial static recompilation of Sonic Rush (2005) for Windows x64 and experimental Linux x64. Requires your own unmodified Sonic Rush USA ROM dump.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0+",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SonicRushV1+_Windows_x64.zip",
+      "linux": "SonicRushV1+_Linux_x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

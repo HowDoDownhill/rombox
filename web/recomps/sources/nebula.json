@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "keepvaibin/nebula",
+  "name": "nebula",
+  "game": "Super Mario Galaxy",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A decompiled PC Port of Super Mario Galaxy, intended to work on Windows, Linux, MacOS, Android, and iOS/iPadOS.",
+    "license": "GPL-3.0",
+    "stars": 726,
+    "release": "v2.0.0-beta.1",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "Nebula-Beta-Setup.exe",
+      "linux": "Nebula-Beta-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

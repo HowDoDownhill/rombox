@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Coaltergeist/Brothership-Recomp",
+  "name": "Brothership-Recomp",
+  "game": "Mario & Luigi: Brothership",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A native recompilation of Mario & Luigi: Brothership",
+    "license": "GPL-3.0",
+    "stars": 108,
+    "release": "Release1.0.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "BrothershipRecomp-Windows.zip",
+      "linux": "BrothershipRecomp-Linux.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "mstan/MegamanX3SNESRecomp",
+  "name": "MegamanX3SNESRecomp",
+  "game": "Mega Man X3",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Mega Man X3 (SNES) via snesrecomp",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "release": "snes-unify-20261205",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "x3-0.2.2-snes-unify-windows-x86_64-complete-notices.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

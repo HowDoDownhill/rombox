@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MadeinTaly/gen1recomp-modern-kanto",
+  "name": "gen1recomp-modern-kanto",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "BETA: Gen 4 physical/special split, corrected Gen 2 type chart, fixed dual-type AI, and an Atlas screen for encounter locations — each piece switchable.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.3.1",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "modern_kanto-0.3.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

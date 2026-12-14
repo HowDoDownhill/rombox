@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mario-recomp/mario-kart-world-emulator",
+  "name": "mario-kart-world-emulator",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Eglantine-MKW 1.8.1 compatibility profile on Takoroka's eden-nx2 branch for Mario Kart World with automatic BC3 ASTC VRAM caps, atomic shader caches, and AMD exit fixes.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "1.8.1",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "mario-kart-world-emulator.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

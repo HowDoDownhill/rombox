@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Armandpro12/chibi-robo-pc",
+  "name": "chibi-robo-pc",
+  "game": "Chibi-Robo! as a",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Chibi-Robo! (GameCube) as a native PC game: static recompilation with no emulated hardware. Decompilation, multiplayer, remaster and mods planned.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.1.1",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "chibi-robo-pc-setup-0.1.1.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

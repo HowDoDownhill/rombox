@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "cuellius/decomp",
+  "name": "decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Mount & Blade: Warband Decompiler",
+    "license": "GPL-3.0",
+    "stars": 35,
+    "release": "v2.4.0",
+    "released": "2020-03-26",
+    "files": {
+      "windows": "Decomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

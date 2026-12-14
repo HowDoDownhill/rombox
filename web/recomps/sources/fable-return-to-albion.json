@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Fable2Recomp/Fable-Return-to-Albion",
+  "name": "Fable-Return-to-Albion",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules"
+    ],
+    "description": "A Fable 2 & 3 Remake",
+    "license": "NOASSERTION",
+    "stars": 720,
+    "release": "nightly",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "Fable.Return.to.Albion-windows-x86_64.zip",
+      "linux": "Fable.Return.to.Albion-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

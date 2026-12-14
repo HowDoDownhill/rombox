@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dhverso/lost-odyssey-ptbr",
+  "name": "lost-odyssey-ptbr",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Tradução PT-BR de fã do Lost Odyssey (LostOdysseyRecomp no PC e Xbox 360 EUA/Europa). Pacote de idioma do Recomp e patch xdelta para os discos.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.5.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "LostOdyssey_PTBR_Discos_v1.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

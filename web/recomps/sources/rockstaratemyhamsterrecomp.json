@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "SirL0LL0/RockStarAteMyHamsterRecomp",
+  "name": "RockStarAteMyHamsterRecomp",
+  "game": "Rock Star Ate My Hamster",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows port of Rock Star Ate My Hamster (Amiga, Codemasters 1989) by static recompilation, with a full Italian translation, plus translated Amiga ADF and WHDLoad versions.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.4.4",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "RockStarAteMyHamster_ITA_v1.4.4_Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

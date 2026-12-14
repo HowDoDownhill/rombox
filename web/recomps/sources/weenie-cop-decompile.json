@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Artsmen/Weenie-Cop-Decompile",
+  "name": "Weenie-Cop-Decompile",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "So basically I made a GMS1.4 decompile for weenie cop that I simply imported into GMS2.3. The zip contains the import for the GMS2.3 version. I might make the gms1.4 version public if enough people want it",
+    "license": null,
+    "stars": 1,
+    "release": "release",
+    "released": "2021-10-13",
+    "files": {
+      "windows": "Weenie.Cop.Decomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

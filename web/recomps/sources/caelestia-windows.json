@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "KldsSeeGhosts/caelestia-windows",
+  "name": "caelestia-windows",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Caelestia's Qt/QML desktop shell, natively ported to Windows 11",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.10.22-development",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "caelestia-windows-0.10.22-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

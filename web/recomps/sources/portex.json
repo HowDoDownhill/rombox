@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "m4rvxpn/portex",
+  "name": "portex",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "PORTEX - The AI-native port scanner that thinks before it knocks, mutates every probe on the fly, and hunts through firewalls like a predator - invisibly, relentlessly, always.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-04-13",
+    "files": {
+      "linux": "portex-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

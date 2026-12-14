@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gorigamia/dungeon-explorer-pc",
+  "name": "dungeon-explorer-pc",
+  "game": "Dungeon Explorer",
+  "origin": "pce",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native preservation of Dungeon Explorer I and II for PC Engine, is an action role-playing video game developed by Atlus for the TurboGrafx-16 and originally published by Hudson Soft ",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "DungeonExplorer-1.0.0-win-x64.zip",
+      "linux": "DungeonExplorer-1.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

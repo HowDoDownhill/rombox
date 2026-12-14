@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Endprodukt/cannonball-dx",
+  "name": "cannonball-dx",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "CannonBall DX – OutRun fork focused on modern racing wheels, multi-device input, expanded FFB, 21:9 ultrawide and arcade cabinets.",
+    "license": null,
+    "stars": 134,
+    "release": "1.04",
+    "released": "2026-09-29",
+    "files": {
+      "windows": "CannonballDX_1.04.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of J1mbo/cannonball-se"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

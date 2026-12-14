@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MountCloud/JavaDecompileTool-GUI",
+  "name": "JavaDecompileTool-GUI",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Java Decompile Tool GUI-JAVA反编译工具（界面版）",
+    "license": null,
+    "stars": 127,
+    "release": "V1.2",
+    "released": "2021-04-14",
+    "files": {
+      "windows": "JavaDecompileToolV1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

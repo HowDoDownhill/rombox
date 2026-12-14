@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "meathax/smashport",
+  "name": "smashport",
+  "game": "Smash T.V.",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Smash TV for the retail L8 ROM set | Discord: https://discord.gg/aeMXqasU5",
+    "license": null,
+    "stars": 61,
+    "release": "v1.0.28",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SmashTV-1.0.28-Windows-x64.zip",
+      "linux": "SmashTV-1.0.28-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

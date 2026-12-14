@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "fabiotc/darkwing-duck-recomp",
+  "name": "darkwing-duck-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Darkwing Duck Recompilation",
+    "license": null,
+    "stars": 2,
+    "release": "v0.2.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "DarkwingDuckRecomp-0.2.0-windows-x64.zip",
+      "linux": "DarkwingDuckRecomp-0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "efm-games/scarface-recomp",
+  "name": "scarface-recomp",
+  "game": "Scarface: The World Is Yours",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 54,
+    "release": "v1.3.2",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Scarface-v1.3.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

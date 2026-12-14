@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "azmawee/EmperorReborn",
+  "name": "EmperorReborn",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Emperor: Battle for Dune on Windows 10 and 11 with real 16:9 widescreen, fullscreen and working multiplayer. Free, open-source launcher and patcher for the Westwood Dune RTS.",
+    "license": "MIT-0",
+    "stars": 60,
+    "release": "v2.5",
+    "released": "2026-06-17",
+    "files": {
+      "windows": "EmperorReborn-v2.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

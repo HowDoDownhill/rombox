@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "victor-takai/dragon-valor-recomp",
+  "name": "Dragon Valor Recomp",
+  "game": "Dragon Valor",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial fan project: Dragon Valor (PS1, USA) statically recompiled to run natively on PC. Not affiliated with or endorsed by Bandai Namco or Sony. Contains no game assets; requires your own discs.",
+    "license": "MIT",
+    "stars": 17,
+    "release": "v0.8.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "DragonValorRecompiled-0.8.0-windows-x64.zip",
+      "linux": "DragonValorRecompiled-0.8.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

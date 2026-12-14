@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "HerbFargus/galaga94-port",
+  "name": "galaga94-port",
+  "game": "Galaga '94",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native Windows/Linux port of Galaga '94 (APSS Austria, 1994): GALAGA.EXE statically recompiled to C on SDL2",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "galaga94-v1.0-windows.zip",
+      "linux": "galaga94-v1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

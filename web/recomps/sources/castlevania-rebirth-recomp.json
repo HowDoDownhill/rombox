@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "darkuni/castlevania-rebirth-recomp",
+  "name": "castlevania-rebirth-recomp",
+  "game": "Castlevania: The Adventure ReBirth",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A recompile of a WiiWare game.",
+    "license": "MIT",
+    "stars": 35,
+    "release": "v0.4",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "CastlevaniaReBirth-v0.4-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

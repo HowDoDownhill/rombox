@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Jous99/simpsons-recomp",
+  "name": "simpsons-recomp",
+  "game": "Simpsons Game",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of The Simpsons Game (PS3) into a native Windows program, with Android planned.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v0.3.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "simpsons-recomp-v0.3.1-windows-x64-tools.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

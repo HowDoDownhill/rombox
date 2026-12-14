@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AAL-TNRP-TRIBA/SABA",
+  "name": "SABA",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native ports of Sonic Advance 1, 2 and 3 for Linux, Windows and Android, with online rollback crossplay.",
+    "license": null,
+    "stars": 1,
+    "release": "alpha-1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "SABA-Alpha-1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Bootstrings/decomp-dashboard",
+  "name": "decomp-dashboard",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 2,
+    "release": "1.0.0",
+    "released": "2025-08-04",
+    "files": {
+      "windows": "Decomp.Dashboard.Setup.1.0.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

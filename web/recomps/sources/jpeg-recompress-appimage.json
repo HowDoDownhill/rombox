@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "13pgeiser/jpeg-recompress-appimage",
+  "name": "jpeg-recompress-appimage",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "AppImage for https://github.com/danielgtaylor/jpeg-archive",
+    "license": "MIT",
+    "stars": 0,
+    "release": "2023_04_21",
+    "released": "2023-04-21",
+    "files": {
+      "linux": "jpeg-recompress-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

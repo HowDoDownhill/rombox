@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "pixelnorth/DreamstarRecomp",
+  "name": "DreamstarRecomp",
+  "game": "Kirby Star Allies",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC (Vulkan) static recompilation of Kirby Star Allies. Bring your own game files. Fork of LAS Recomp.",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "v1.0.4",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "DreamstarRecomp-1.0.4-windows-x64.zip",
+      "linux": "DreamstarRecomp-1.0.4-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "KaikoClanworth1/wwe-crush-hour-pc",
+  "name": "wwe-crush-hour-pc",
+  "game": "WWE Crush Hour",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of WWE Crush Hour (PS2) by static recompilation. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.0.1-alpha",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "WWE-Crush-Hour-PC-alpha-0.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

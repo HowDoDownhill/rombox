@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "kanapitsas/source-recomp",
+  "name": "source-recomp",
+  "game": "Portal 2 and Half-Life 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list",
+      "recomplauncher list"
+    ],
+    "description": "Portal 1 & 2 and Half-Life 2 statically recompiled from their Linux x86 binaries to native ARM64: playable on macOS and iPhone. Bring your own copy of the games.",
+    "license": "GPL-3.0",
+    "stars": 172,
+    "release": "v0.5.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Natif-Installer-v0.5.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

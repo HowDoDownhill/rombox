@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "NickPlexus/ratchet-gladiator-native",
+  "name": "ratchet-gladiator-native",
+  "game": "Ratchet: Gladiator / Deadlocked",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of Ratchet: Gladiator / Deadlocked (PAL): static recompilation + own GPU renderer. 60 FPS, saves, Russian translation. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v2026.12.13.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "GladiatorPC-2026.12.13.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

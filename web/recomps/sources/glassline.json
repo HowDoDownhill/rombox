@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "MoonCellar-Team/Glassline",
+  "name": "Glassline",
+  "game": "Mirror's Edge",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial port of Mirror's Edge (iPad, 2010) to Linux, Windows, Steam Deck and Android",
+    "license": "NOASSERTION",
+    "stars": 74,
+    "release": "v1.6.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "glassline-windows-x64-1.6.2.zip",
+      "linux": "glassline-linux-x64-1.6.2.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

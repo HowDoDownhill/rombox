@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Trooper-code/Troopers-Skate-3-Recomp-Launcher",
+  "name": "Troopers-Skate-3-Recomp-Launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Portable launcher, settings editor and toolbox for the Skate 3 Recomp PC port. Presets, conflict warnings, GPU picker, profiles, automatic save backups, log viewer with crash reports, controller tester and more. Single .exe for Windows 10/11.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v3.1.2",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "TroopersSkate3Launcher-v3.1.2-win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

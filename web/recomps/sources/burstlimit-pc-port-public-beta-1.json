@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "madkils/BurstLimit-PC-Port-Public-Beta-1",
+  "name": "BurstLimit-PC-Port-Public-Beta-1",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Dragon ball burst limit recom pc",
+    "license": null,
+    "stars": 4,
+    "release": "v1.0-beta.1",
+    "released": "2026-09-23",
+    "files": {
+      "windows": "BurstLimit-PC-Port-Public-Beta-1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

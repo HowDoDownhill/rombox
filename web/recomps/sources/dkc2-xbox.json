@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/dkc2-xbox",
+  "name": "dkc2-xbox",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Run the DKC2Recomp static recompilation of Donkey Kong Country 2 on an Xbox Series in Developer Mode: the UWP port, as a recipe you apply to your own checkout. The OpenGL host is replaced by a Direct3D 11 one. No ROM, no game code, no binaries.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.2",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "dkc2-xbox-1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

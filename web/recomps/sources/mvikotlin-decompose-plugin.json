@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "makeevrserg/MVIKotlin-Decompose-Plugin",
+  "name": "MVIKotlin-Decompose-Plugin",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Plugin for easy component creation",
+    "license": "Apache-2.0",
+    "stars": 17,
+    "release": "0.5.4",
+    "released": "2025-08-02",
+    "files": {
+      "windows": "MVIKotlin-IntelliJ-Plugin-0.5.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

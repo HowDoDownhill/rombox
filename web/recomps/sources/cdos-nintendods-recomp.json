@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Neguchads/cdos-nintendods-recomp",
+  "name": "cdos-nintendods-recomp",
+  "game": "Castlevania: Dawn of Sorrow",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Static AOT recompilation of Castlevania: Dawn of Sorrow (Nintendo DS / ACVE) with Direct3D 12 & Vulkan GPU shaders, Dear ImGui menu, in-memory PT-BR patch, and RecompLauncher support.",
+    "license": null,
+    "stars": 50,
+    "release": "v1.4.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "CastlevaniaDawnOfSorrowRecomp-v1.4.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

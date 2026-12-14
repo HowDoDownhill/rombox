@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Matt-code-d/Saw2Recomp",
+  "name": "Saw2Recomp",
+  "game": "Saw II: Flesh & Blood",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC recompilation of Saw II: Flesh & Blood (Xbox 360) using ReXGlue — BYO ISO.",
+    "license": "NOASSERTION",
+    "stars": 22,
+    "release": "v0.1.10",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "Saw2Recomp-0.1.10-win-amd64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

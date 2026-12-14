@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElKiro1311/smrpg-recompiled",
   "name": "smrpg-recompiled",
-  "game": null,
+  "game": "Super Mario RPG",
   "origin": "switch",
   "igdb": null,
   "found": {

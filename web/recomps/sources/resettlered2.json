@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "fthomys/ReSettlered2",
+  "name": "ReSettlered2",
+  "game": "The Settlers II: Gold Edition",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "ReSettlered II: static recompilation of The Settlers II Gold Edition (Die Siedler II Gold Edition) to native C with SDL3",
+    "license": "GPL-3.0",
+    "stars": 56,
+    "release": "v1.3.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ReSettlered2-v1.3.0-windows-x86_64.zip",
+      "linux": "ReSettlered2-v1.3.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

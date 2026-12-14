@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Decomp-And-Recomp/ULegacy-Ripper",
+  "name": "ULegacy-Ripper",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "decomp in:name"
+    ],
+    "description": "a modded variant of AssetRipper 0.3.4.0 targetting versions before unity 2017",
+    "license": "MIT",
+    "stars": 15,
+    "release": "0.0.6",
+    "released": "2026-03-10",
+    "files": {
+      "windows": "Release.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

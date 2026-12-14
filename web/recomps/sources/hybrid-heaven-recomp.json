@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "hunkstalker/hybrid-heaven-recomp",
   "name": "hybrid-heaven-recomp",
-  "game": null,
+  "game": "Hybrid Heaven",
   "origin": "n64",
   "igdb": null,
   "found": {

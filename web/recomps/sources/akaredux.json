@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "elpideus/AkaRedux",
+  "name": "AkaRedux",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Pocket Monsters Aka (English) for RecompLauncher",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.3",
+    "released": "2026-12-06",
+    "files": {
+      "linux": "AkaRedux-v1.0.3-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

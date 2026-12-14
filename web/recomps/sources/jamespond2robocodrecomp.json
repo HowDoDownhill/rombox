@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "griches/JamesPond2RobocodRecomp",
   "name": "JamesPond2RobocodRecomp",
-  "game": null,
+  "game": "James Pond 2: Codename RoboCod",
   "origin": "ps5",
   "igdb": null,
   "found": {

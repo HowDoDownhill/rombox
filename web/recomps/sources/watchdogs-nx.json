@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "BanhMi93P/watchdogs-nx",
+  "name": "watchdogs-nx",
+  "game": "Watch Dogs",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Watch Dogs (Xbox 360, TU1) running natively on Nintendo Switch via ReXGlue and reNut's deko3d backend.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "watchdogs-nx-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

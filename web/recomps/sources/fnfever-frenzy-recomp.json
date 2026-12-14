@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MadiX3/FNFever-Frenzy-Recomp",
+  "name": "FNFever-Frenzy-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Allows for compiling Friday Night Fever: FRENZY easily.",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "release": "Compiled",
+    "released": "2026-01-25",
+    "files": {
+      "windows": "shadow.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

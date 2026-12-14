@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tmcleroy/sf3comp",
+  "name": "sf3comp",
+  "game": "Street Fighter III: 3rd Strike",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Street Fighter III on the CPS-3, native: static recompilation",
+    "license": "GPL-3.0",
+    "stars": 116,
+    "release": "v0.4.0-beta.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SF3comp-windows-x64.zip",
+      "linux": "SF3comp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

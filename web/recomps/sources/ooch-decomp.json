@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nfsman34/ooch_decomp",
+  "name": "ooch_decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A program to decompress files using CRIware's OOCH compression scheme.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2022-02-12",
+    "files": {
+      "windows": "ooch_decomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Damprelli/Fabula-III",
+  "name": "Fabula-III",
+  "game": "Fable III",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Fable III (Xbox 360)",
+    "license": null,
+    "stars": 7,
+    "release": "v0.6.3",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Fable3Recompiled-v0.6.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

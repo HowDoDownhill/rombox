@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ikhsaiint/FUN-TRACKS-RECOMP-AArch64",
+  "name": "FUN-TRACKS-RECOMP-AArch64",
+  "game": "Fun Tracks",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Classic arcade racing, rebuilt for modern Linux handhelds! Native AArch64 PortMaster port of Fun Tracks (1997). Features a recompiled engine, CFW-agnostic design, software rendering, CD image support, automatic game data extraction, and handheld-friendly controls for Linux-based retro handhelds.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "AArch64",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "funtracks.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

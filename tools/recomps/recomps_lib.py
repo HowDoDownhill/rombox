@@ -102,7 +102,7 @@ class GitHub:
 
     def file_at(self, repo, ref, path):
         """A file's bytes from the repository at a tag or branch, or None."""
-        return self.raw(f"https://raw.githubusercontent.com/{repo}/{ref}/{path}")
+        return self.raw(f"https://raw.githubusercontent.com/{repo}/{urllib.parse.quote(ref, safe='/')}/{urllib.parse.quote(path, safe='/')}")
 
     def get(self, path, **params):
         query = ("?" + urllib.parse.urlencode(params)) if params else ""
@@ -352,9 +352,9 @@ SKIP_FILE = re.compile(
     re.IGNORECASE)
 
 OS_WORDS = {
-    "windows": re.compile(r"(win(dows)?|msvc|mingw|\.exe$)", re.IGNORECASE),
+    "windows": re.compile(r"(?<![a-z])(win(dows)?(32|64)?|msvc|mingw)(?![a-z])|\.exe$", re.IGNORECASE),
     "linux": re.compile(r"(linux|appimage|ubuntu|steamdeck|steam-deck)", re.IGNORECASE),
-    "macos": re.compile(r"(mac|osx|darwin|apple)", re.IGNORECASE),
+    "macos": re.compile(r"(?<![a-z])(mac(os)?|osx|darwin|apple)(?![a-z])", re.IGNORECASE),
 }
 
 ARCHIVE = {
@@ -432,6 +432,7 @@ class VirusTotal:
     def __init__(self, key):
         self.key = key
         self.last = 0.0
+        self.flagged_by = []  # the engines that flagged the last file looked up
 
     def scan(self, sha256):
         """green, yellow, red, pending (VirusTotal hasn't seen the file) or None (no answer)."""
@@ -441,10 +442,12 @@ class VirusTotal:
         if wait > 0:
             time.sleep(wait)
         self.last = time.time()
+        self.flagged_by = []
         request = urllib.request.Request(f"https://www.virustotal.com/api/v3/files/{sha256}", headers={"x-apikey": self.key, "User-Agent": USER_AGENT})
         try:
             with urllib.request.urlopen(request, timeout=60) as response:
-                stats = json.load(response)["data"]["attributes"]["last_analysis_stats"]
+                attributes = json.load(response)["data"]["attributes"]
+                stats = attributes["last_analysis_stats"]
         except urllib.error.HTTPError as error:
             if error.code == 404:
                 return "pending"
@@ -453,6 +456,10 @@ class VirusTotal:
         except (urllib.error.URLError, ValueError, KeyError) as error:
             print(f"  VirusTotal: {error} for {sha256}", file=sys.stderr)
             return None
+        self.flagged_by = sorted(
+            f"{engine} ({result.get('result') or result.get('category')})"
+            for engine, result in attributes.get("last_analysis_results", {}).items()
+            if result.get("category") in ("malicious", "suspicious"))
         malicious = stats.get("malicious", 0)
         if malicious >= 3:
             return "red"

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "puckhead73/nhl-legacy-recomp",
+  "name": "nhl-legacy-recomp",
+  "game": "NHL Legacy",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 76,
+    "release": "v0.6.0",
+    "released": "2026-07-22",
+    "files": {
+      "windows": "nhl-legacy-recomp-0.6.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

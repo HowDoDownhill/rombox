@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ktodorow/sh3-r36s",
+  "name": "sh3-r36s",
+  "game": "Silent Hill 3",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Silent Hill 3 PC statically recompiled for the R36S",
+    "license": null,
+    "stars": 4,
+    "release": "v0.1.4-r36s-30fps",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "sh3-r36s-30fps.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

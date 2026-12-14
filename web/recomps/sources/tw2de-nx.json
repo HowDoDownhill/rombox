@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "recomp-nx/tw2de_nx",
+  "name": "tw2de_nx",
+  "game": "Witcher 2: Definitive Edition 0.0.1.2",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static Recompilation of The Witcher 2: Definitive Edition 0.0.1.2 for Nintendo Switch",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "release": "0.2.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "tw2de_nx.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

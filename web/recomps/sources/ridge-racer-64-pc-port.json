@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "RAZIELGOD777/ridge-racer-64-pc-port",
+  "name": "ridge-racer-64-pc-port",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "ridge race n64 port to pc ",
+    "license": null,
+    "stars": 1,
+    "release": "n64pcport",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "native_pc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

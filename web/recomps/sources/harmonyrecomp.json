@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Wrexxial/HarmonyRecomp",
+  "name": "HarmonyRecomp",
+  "game": "Castlevania: Harmony of Despair",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 136,
+    "release": "v0.6.0",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "HarmonyRecomp-Setup.exe",
+      "linux": "harmonyrecomp-linux-package.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "hdbreaker/gen1recomp-mod-intro_bypass",
+  "name": "gen1recomp-mod-intro_bypass",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gen1Recomp mod: skip Oak's intro and jump straight into the overworld",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-08-09",
+    "files": {
+      "windows": "intro_bypass-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

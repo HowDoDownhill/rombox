@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Wakiry/BilboRecomp",
+  "name": "BilboRecomp",
+  "game": "The Hobbit",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "The Hobbit (original Xbox, PAL and NTSC) - native PC port by static recompilation. No game files included.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.2.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "BilboRecomp.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

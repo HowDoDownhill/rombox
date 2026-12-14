@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "j4ckson4800/android-decompiler",
+  "name": "android-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Basic android decompiler and apk protobuf definitions extractor written on Golang. ",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v0.0.1",
+    "released": "2025-05-09",
+    "files": {
+      "windows": "proto-gen.darwin.amd64.7z",
+      "linux": "proto-gen.linux.amd64.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "wootbeer/dinotale",
+  "name": "dinotale",
+  "game": "Yoshi's Story",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomplauncher list"
+    ],
+    "description": "Yoshi's Story Recomp",
+    "license": "GPL-3.0",
+    "stars": 61,
+    "release": "0.1.10",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "DinoTale-0.1.10-windows.zip",
+      "linux": "DinoTale-0.1.10-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

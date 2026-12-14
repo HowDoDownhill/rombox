@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "xtamqispeak/KirbyRecomp",
+  "name": "KirbyRecomp",
+  "game": "Super Kirby Clash",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Experimental Super Kirby Clash static recompilation for Windows. Build locally from your own dumped ExeFS and RomFS.",
+    "license": "NOASSERTION",
+    "stars": 23,
+    "release": "v0.3.0-alpha",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "KirbyRecompSetup-v0.3.0-alpha.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

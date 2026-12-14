@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BanhMi93P/sleeping-dogs-nx",
   "name": "sleeping-dogs-nx",
-  "game": null,
+  "game": "Sleeping Dogs",
   "origin": "x360",
   "igdb": null,
   "found": {

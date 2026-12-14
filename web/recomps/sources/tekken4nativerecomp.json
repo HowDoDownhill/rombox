@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Isaaki87/Tekken4NativeRecomp",
+  "name": "Tekken4NativeRecomp",
+  "game": "Tekken 4",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native static recompilation of Tekken 4 PAL (SCES-50878), powered by IronGS and Vulkan.",
+    "license": "Apache-2.0",
+    "stars": 5,
+    "release": "v0.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Tekken4NativeRecomp-v0.2.0-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

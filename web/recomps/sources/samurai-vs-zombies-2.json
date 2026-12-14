@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Decomp-And-Recomp/Samurai-Vs-Zombies-2",
+  "name": "Samurai-Vs-Zombies-2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 29,
+    "release": "R-1.1",
+    "released": "2026-03-02",
+    "files": {
+      "windows": "SvZ2.Recomp.1.1.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "decompals/binutils-mips-ps2-decompals",
+  "name": "binutils-mips-ps2-decompals",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 6,
+    "release": "v0.10",
+    "released": "2026-06-04",
+    "files": {
+      "windows": "binutils-mips-ps2-decompals-windows-x86-64.zip",
+      "linux": "binutils-mips-ps2-decompals-linux-x86-64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

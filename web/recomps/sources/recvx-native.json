@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Patt92/recvx-native",
+  "name": "recvx-native",
+  "game": "Resident Evil Code: Veronica X",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "native port of Resident Evil Code Veronica X decompilation",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "release": "release",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "recvx-windows-x64.zip",
+      "linux": "recvx-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

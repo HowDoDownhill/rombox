@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Pokemon-Pinball-Recomp",
+  "name": "Pokemon-Pinball-Recomp",
+  "game": "Pokémon Pinball for Game Boy Color",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made recompilation of Pokémon Pinball for Game Boy Color. Work in progress. Requires the user's own legally obtained ROM. No copyrighted ROM or Pokémon assets are included. Supports fullscreen with Alt+Enter, keyboard controls, community contributions, and GitHub forking.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "recomp",
+    "released": "2026-08-28",
+    "files": {
+      "windows": "Pokemon.Pinball.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

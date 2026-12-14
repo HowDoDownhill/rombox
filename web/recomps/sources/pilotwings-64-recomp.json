@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "danielgomesvieira2000/pilotwings-64-recomp",
+  "name": "pilotwings-64-recomp",
+  "game": "Pilotwings 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An AI-coded PC port of the Nintendo 64 game 'Pilotwings 64', statically recompiled with N64Recomp. Widescreen and high frame rate.",
+    "license": "NOASSERTION",
+    "stars": 84,
+    "release": "v0.1.1",
+    "released": "2026-09-17",
+    "files": {
+      "windows": "Pilotwings64Recomp-0.1.1-windows-x64.zip",
+      "linux": "Pilotwings64Recomp-0.1.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

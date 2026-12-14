@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "celeron633/kirby-epic-yarn-recomp",
+  "name": "kirby-epic-yarn-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "new-ui-test3",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Kirby-Setup-new-ui-test3-windows-x86_64.zip",
+      "linux": "Kirby-Setup-new-ui-test3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

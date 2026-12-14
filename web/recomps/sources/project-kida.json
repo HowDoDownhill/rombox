@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Hotwire114/project-kida",
+  "name": "project-kida",
+  "game": "Disney's Atlantis: The Lost Empire",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Disney's Atlantis: The Lost Empire (PS1, Europe) by static recompilation. Bring your own disc image.",
+    "license": "LGPL-2.1",
+    "stars": 1,
+    "release": "v0.9.2",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "ProjectKida_0.9.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

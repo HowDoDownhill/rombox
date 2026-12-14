@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "guillaumemonet/breathless-java",
+  "name": "breathless-java",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Portage en Java / jMonkeyEngine de Breathless (Fields of Vision, 1995), FPS Amiga AGA : raycaster, IA, effets, son et menus reecrits depuis l'assembleur 68k, et verifies contre les donnees d'origine.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.2",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "breathless-0.2.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

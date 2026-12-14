@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MertCNOZ/ScarPort",
   "name": "ScarPort",
-  "game": null,
+  "game": "SCAR - Squadra Corse Alfa Romeo",
   "origin": "xbox",
   "igdb": null,
   "found": {

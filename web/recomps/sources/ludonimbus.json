@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Shupian0510/Ludonimbus",
+  "name": "Ludonimbus",
+  "game": "Open-source Steam Cloud alternative for non-Steam games, emulators, and",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Open-source Steam Cloud alternative for non-Steam games, emulators, and recompiled games. Automatic game save sync, version history, and Steam integration using your own cloud storage.",
+    "license": "MIT",
+    "stars": 32,
+    "release": "v1.1.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Ludonimbus_1.1.1_x64-setup.exe",
+      "linux": "Ludonimbus-1.1.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

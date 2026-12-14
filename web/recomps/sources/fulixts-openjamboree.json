@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Fulixts/OpenJamboree",
+  "name": "OpenJamboree",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A static reconciliation of Super Mario Party Jamboree from the Switch. A dumped version of your game is needed for this to work, as the project does not include any assets or trademarked content from Nintendo. ",
+    "license": "AGPL-3.0",
+    "stars": 10,
+    "release": "v0.4.18",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "OpenJamboree-v0.4.18-Windows-x64.zip",
+      "linux": "OpenJamboree-v0.4.18-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of ZabianGaming/OpenJamboree",
+      "console still on sale"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

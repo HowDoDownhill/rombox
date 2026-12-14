@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/The-King-of-Fighters-98-Recomp",
+  "name": "The-King-of-Fighters-98-Recomp",
+  "game": "King of Fighters '98",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name"
+    ],
+    "description": "Native Windows x64 and Steam Deck recompilation of The King of Fighters '98 (Neo Geo MVS) using neogeorecomp. The 68000 program is statically translated to C; no emulator is shipped. Boots and plays a match at 100% native coverage, 0 verification mismatches. Supply your kof98.zip and neogeo.zip. PolyForm Noncommercial 1.0.0; upstream toolkit MIT.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "KOF98-Windows-x64.zip",
+      "linux": "KOF98-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

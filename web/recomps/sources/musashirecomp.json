@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "saironbusatto/MusashiRecomp",
+  "name": "MusashiRecomp",
+  "game": "Brave Fencer Musashi",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation project for Brave Fencer Musashi (PS1) - making the 1998 Square classic playable on modern PC via PSXRecomp framework",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.2.0-alpha-windows",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "MusashiRecomp-v0.2.0-alpha-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElGuslml/RB2Recomp",
   "name": "RB2Recomp",
-  "game": null,
+  "game": "Rock Band 2",
   "origin": "x360",
   "igdb": null,
   "found": {

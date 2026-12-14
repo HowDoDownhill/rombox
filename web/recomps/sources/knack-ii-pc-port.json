@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "Hyant4/Knack-II-pc-port",
+  "name": "Knack-II-pc-port",
+  "game": "Knack II",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Knack II (Knack 2) PC port for Windows. Experimental Vulkan alpha, launcher and local co-op; requires your own PS4 game dump.",
+    "license": null,
+    "stars": 83,
+    "release": "knack2-Version-0.18.8.1",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "Knack-II-Windows-x64-V0.18.8.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

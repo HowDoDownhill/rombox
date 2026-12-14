@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "foxtail-kei/MangaZipRecomposer",
+  "name": "MangaZipRecomposer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "ver1.1",
+    "released": "2023-06-04",
+    "files": {
+      "windows": "MangaZipRecomposer.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

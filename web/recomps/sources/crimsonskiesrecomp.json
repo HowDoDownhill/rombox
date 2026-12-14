@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "saironbusatto/CrimsonSkiesRecomp",
+  "name": "CrimsonSkiesRecomp",
+  "game": "Crimson Skies: High Road to Revenge",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Crimson Skies: High Road to Revenge (Original Xbox) for modern PC (Linux ELF & Windows PE 64-bit)",
+    "license": "MIT",
+    "stars": 34,
+    "release": "v1.1.0",
+    "released": "2026-11-06",
+    "files": {
+      "linux": "crimsonskies-v1.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

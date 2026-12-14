@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PromethenDev/wwe2k14-recomp",
+  "name": "wwe2k14-recomp",
+  "game": "WWE 2K14",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 122,
+    "release": "v1.7.3",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "WWE2K14-Recomp-v1.7.3-x64.zip",
+      "linux": "Linux-WWE2K14-Recomp-v1.7.3-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

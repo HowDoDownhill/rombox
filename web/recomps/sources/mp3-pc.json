@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "iHaiDeeZ/MP3-PC",
+  "name": "MP3-PC",
+  "game": "Max Payne 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Max Payne 3 for Windows: the Xbox 360 game recompiled with ReXGlue and built from your own copy, at up to 240 fps, with the PC settings in the game's own menus",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v1.00",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "MP3-PC-Builder-v1.00.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

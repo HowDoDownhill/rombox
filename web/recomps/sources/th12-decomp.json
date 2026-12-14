@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "11NU0/th12-decomp",
+  "name": "th12-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Reconstructing `th12.exe` (Touhou 12 / Undefined Fantastic Object (Seirensen), retail) from Ghidra delink output plus a hand-corrected C corpus, using the original MSVC 2008 SP1 toolchain.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "artifacts",
+    "released": "2026-10-02",
+    "files": {
+      "windows": "th12_final.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

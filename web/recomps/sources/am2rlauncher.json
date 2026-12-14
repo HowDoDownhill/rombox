@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AM2R-Community-Developers/AM2RLauncher",
+  "name": "AM2RLauncher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Host respository for the AM2RLauncher.",
+    "license": "GPL-3.0",
+    "stars": 554,
+    "release": "2.3.0",
+    "released": "2022-11-01",
+    "files": {
+      "windows": "AM2RLauncher_2.3.0_win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

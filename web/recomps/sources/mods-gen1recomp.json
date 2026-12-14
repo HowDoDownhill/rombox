@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "audris42/Mods-Gen1Recomp",
+  "name": "Mods-Gen1Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Mods pour Gen1Recomp",
+    "license": null,
+    "stars": 3,
+    "release": "pokemon-trad-fr-v1.0.0",
+    "released": "2026-08-16",
+    "files": {
+      "windows": "Pokemon-Trad-Fr-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

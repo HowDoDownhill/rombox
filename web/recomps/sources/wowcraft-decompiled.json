@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "madkort/wowcraft_decompiled",
+  "name": "wowcraft_decompiled",
+  "game": "wowcraft mod",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "decompiled version of wowcraft mod",
+    "license": null,
+    "stars": 0,
+    "release": "release",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "release_012.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

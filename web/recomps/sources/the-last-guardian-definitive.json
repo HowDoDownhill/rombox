@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "tabnul/the-last-guardian-definitive",
+  "name": "the-last-guardian-definitive",
+  "game": "The Last Guardian",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "The Last Guardian (PS4) PC port for Windows/Linux, with features the original never had: Photomode, Free camera, Trico tricks, ICO horns, level select, AI-upscaled texture packs. Quality of life improvements, Xbox controller integration. 60/unlocked FPS, any resolution, ultrawide, HDR, DLSS/FSR, DLAA, frame generation, mouse & keyboard.",
+    "license": null,
+    "stars": 122,
+    "release": "v0.21.0-release",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "tlg-windows-x86_64.zip",
+      "linux": "tlg-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

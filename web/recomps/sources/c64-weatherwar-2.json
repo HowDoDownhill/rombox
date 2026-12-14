@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Haehnchen/c64-weatherwar-2",
+  "name": "c64-weatherwar-2",
+  "game": "Weatherwar II the C64 game",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "A desktop port of Weatherwar II the C64 game",
+    "license": null,
+    "stars": 0,
+    "release": "nightly",
+    "released": "2026-09-19",
+    "files": {
+      "windows": "weatherwar-Windows-x86_64-bundled.zip",
+      "linux": "weatherwar-Linux-x86_64-bundled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

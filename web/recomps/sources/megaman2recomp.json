@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/MegaMan2Recomp",
+  "name": "MegaMan2Recomp",
+  "game": "Mega Man 2",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Mega Man 2 (NES) recompiled to native Linux: a steady 240 Hz picture drawn by the graphics card, no flicker, gentle flashes, calm waterfalls. Needs your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v2.1.2",
+    "released": "2026-12-03",
+    "files": {
+      "linux": "Megaman2EasyOnEyes.appimage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

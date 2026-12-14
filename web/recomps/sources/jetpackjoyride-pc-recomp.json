@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "scandro1d/JetpackJoyride-PC-recomp",
+  "name": "JetpackJoyride-PC-recomp",
+  "game": "Jetpack Joyride Deluxe",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "One-click Windows builder for a native PC port of Jetpack Joyride Deluxe (US, v1.02) for PS3, made from your own game files with ps3recomp.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "JetpackJoyride-PC-recomp-v1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

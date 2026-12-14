@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "bbelgg/rs-rearmed",
   "name": "RS Re-ARMed",
   "game": "Rocksmith 2014 Edition - Remastered",
-  "origin": null,
+  "origin": "ps3",
   "igdb": null,
   "found": {
     "where": [

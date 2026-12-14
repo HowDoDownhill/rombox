@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "gminustwo/msr2ds",
+  "name": "msr2ds",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 333,
+    "release": "v2.5.8",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "msr2ds-2.5.8-windows-x64.zip",
+      "linux": "msr2ds-2.5.8-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

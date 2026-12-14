@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "hunimuki2-blip/gta-6-pc-port",
+  "name": "gta-6-pc-port",
+  "game": "gta 6",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "gta 6 pc port made by nxrt",
+    "license": null,
+    "stars": 0,
+    "release": "Gta",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "gta.six.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

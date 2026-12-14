@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "F1NATIK/GT4-Recomp",
+  "name": "GT4-Recomp",
+  "game": "Gran Turismo 4",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.2-wip",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "GT4-Recomp-v0.2-wip.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

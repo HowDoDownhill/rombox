@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "LogCreative/GraphGenDecomp",
+  "name": "GraphGenDecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "问题求解与实践课程大作业",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "3.2",
+    "released": "2021-04-23",
+    "files": {
+      "windows": "GraphGenDecomp302.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "hhsbjbsj/PCHM30-ColorOS17-Port",
+  "name": "PCHM30-ColorOS17-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "ColorOS 17 (Android 17, SDK 37) single-partition EROFS port for OPPO A11x (PCHM30 / SM6125)",
+    "license": null,
+    "stars": 1,
+    "release": "cos17-v6-modules",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "ColorOS17-Breeno-AskScreen-KSU.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

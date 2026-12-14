@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "iliketurtles14/The-Escapists-Ultimate-Decompiler",
+  "name": "The-Escapists-Ultimate-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "This is a program that decrypts and encrypts files from The Escapists.",
+    "license": null,
+    "stars": 2,
+    "release": "v2.1.0",
+    "released": "2024-01-21",
+    "files": {
+      "windows": "TEUD_GUI_Version.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

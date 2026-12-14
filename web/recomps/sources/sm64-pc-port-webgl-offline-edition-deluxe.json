@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "jamesisapro/SM64-PC-Port-WebGL-Offline-Edition-Deluxe",
+  "name": "SM64-PC-Port-WebGL-Offline-Edition-Deluxe",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Based on https://github.com/NotAn127/SM64-PC-Port-WebGL/ but changed to enable offline gameplay. The only requirement is a web browser.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "V2.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "SM64.Offline.V2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

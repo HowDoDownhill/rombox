@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Razoc/DemonsSoulsPC",
+  "name": "DemonsSoulsPC",
+  "game": "Demon's Souls",
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Portage PC natif de Demon's Souls (PS5) depuis ton propre dump : lanceur compatible RecompLauncher",
+    "license": null,
+    "stars": 76,
+    "release": "v0.2.7",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "DemonsSoulsPC-v0.2.7-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

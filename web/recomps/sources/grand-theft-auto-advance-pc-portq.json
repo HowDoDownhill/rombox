@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "wigwoo1/Grand-Theft-Auto-Advance-PC-Portq",
+  "name": "Grand-Theft-Auto-Advance-PC-Portq",
+  "game": "GTA Advance with enhanced FOV",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A Native Recompiled PC port of GTA Advance with enhanced FOV, Resolution, framerate, and overall visual presentation",
+    "license": null,
+    "stars": 4,
+    "release": "preview-2026-10-18",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "GTA-Advance-Native-Windows-2026-10-18-preview.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

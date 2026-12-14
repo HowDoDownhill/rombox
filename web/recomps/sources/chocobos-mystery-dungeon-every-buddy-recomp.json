@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "darkuni/Chocobos-Mystery-Dungeon-Every-Buddy-recomp",
+  "name": "Chocobos-Mystery-Dungeon-Every-Buddy-recomp",
+  "game": "Chocobo's Mystery Dungeon Every Buddy!",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "release": "v0.1.0",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "chocobo-win64.zip",
+      "linux": "chocobo-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

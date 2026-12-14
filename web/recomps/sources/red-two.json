@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "gminustwo/red_two",
+  "name": "red_two",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 337,
+    "release": "v1.5.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "RedTwo-v1.5.4-windows-x64-compat.zip",
+      "linux": "RedTwo-v1.5.4-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lordon1a/rampa-surumler",
+  "name": "rampa-surumler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Rampa: launcher for larp and other GTA VI PC ports. Signed releases only; no game files.",
+    "license": null,
+    "stars": 14,
+    "release": "v0.6.97",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "rampa.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "darkuni/alien-crush-returns-recomp",
+  "name": "alien-crush-returns-recomp",
+  "game": "Alien Crush Returns",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A recompiled version of a WiiWare game.",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.4",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "AlienCrushReturns-v0.4-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

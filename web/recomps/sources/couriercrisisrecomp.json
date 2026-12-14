@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "cesarboss2022/CourierCrisisRecomp",
+  "name": "assets/courier.ico",
+  "game": "Courier Crisis",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Courier Crisis (PlayStation, 1997) recompiled for Windows: widescreen, 60 FPS, increased resolution and gamepad support",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.2.1",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "CourierCrisisRecomp-win-Portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

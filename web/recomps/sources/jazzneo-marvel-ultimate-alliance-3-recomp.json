@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Jazzneo/Marvel-Ultimate-Alliance-3-recomp",
+  "name": "Marvel-Ultimate-Alliance-3-recomp",
+  "game": "Marvel Ultimate Alliance 3: The Black Order",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "I made MUA3 Recomp Linux build  From VirtuaQuest  Marvel-Ultimate-Alliance-3-recomp Window verison ",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v8.4",
+    "released": "2026-11-25",
+    "files": {
+      "linux": "MUA3-Recomp-v8.4-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of VirtuaQuest/Marvel-Ultimate-Alliance-3-recomp"
+    ]
+  }
+}

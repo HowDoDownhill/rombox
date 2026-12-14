@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "mstan/MegaMan2NESRecomp",
+  "name": "MegaMan2NESRecomp",
+  "game": "Mega Man 2",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Mega Man 2 (NES) static recompilation on NESRecomp",
+    "license": "NOASSERTION",
+    "stars": 27,
+    "release": "v1.0.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "MegaMan2Recomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

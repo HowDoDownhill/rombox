@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Huboui/JoJo-EoH-pc-port",
+  "name": "JoJo-EoH-pc-port",
+  "game": "JoJo's Bizarre Adventure: Eyes of Heaven",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A high-performance, standalone PC Port of JoJo's Bizarre Adventure: Eyes of Heaven (CUSA04909) built on an optimized shadPS4 runtime, engineered from the ground up for steady 60 FPS gameplay, low-end PC accessibility, and seamless online multiplayer over Steam.",
+    "license": "GPL-2.0",
+    "stars": 7,
+    "release": "Launcher",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "JoJo_EoH_PC_Release_Portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

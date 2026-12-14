@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "astromen2009/Syphon-Filter-3-pc-port",
+  "name": "Syphon-Filter-3-pc-port",
+  "game": "Syphon Filter 3",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Playstation (PS1) Syphon Filter PC port for Windows",
+    "license": "MIT",
+    "stars": 29,
+    "release": "v0.9.1",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "Release.0.9.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

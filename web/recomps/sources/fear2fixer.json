@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BostiogIanisAndrei/Fear2Fixer",
+  "name": "Fear2Fixer",
+  "game": "Fix Fear 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Fix Fear 2 PC port",
+    "license": null,
+    "stars": 1,
+    "release": "Fear_2_Fixer_V9",
+    "released": "2023-09-08",
+    "files": {
+      "windows": "Fear2Pc.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

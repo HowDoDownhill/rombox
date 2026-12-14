@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ExtremestoneGG/Cosmic-Recompi",
+  "name": "Cosmic-Recompi",
+  "game": "Ben 10 Cosmic Destruction",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Cosmic Recomp: experimental native Windows port of Ben 10 Cosmic Destruction using ReXGlue. Bring your own supported Xbox 360 copy.",
+    "license": "BSD-3-Clause",
+    "stars": 29,
+    "release": "v0.4.0-alpha.4-gpu-test.5",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "CosmicRecomp-v0.4.0-alpha.4-gpu-test.5-win64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

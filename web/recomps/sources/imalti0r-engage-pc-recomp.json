@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "imalti0r/engage-pc-recomp",
+  "name": "engage-pc-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Fire Emblem Engage 2.0.0 on Windows: TotK Recomp port with NVIDIA DLSS (DLAA/Quality/Performance/Ultra), 4K, Simplified Chinese UI",
+    "license": "MIT",
+    "stars": 15,
+    "release": "engage-v0.1.0-alpha.16",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Engage-Setup-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/The-Last-Blade-recomp",
+  "name": "The-Last-Blade-recomp",
+  "game": "SNK's The Last Blade",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of SNK's The Last Blade (Neo Geo MVS, 1997) built on NeoGeoRecomp. Its 68000 program is translated to C and runs natively on a modeled MVS board - not an emulator wrapper. Playable Windows x64 and Steam Deck/Linux AppImage builds; 100% native coverage measured. ROMs and BIOS not included. PolyForm Noncommercial 1.0.0.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "TheLastBlade-Windows-x64.zip",
+      "linux": "The.Last.Blade-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

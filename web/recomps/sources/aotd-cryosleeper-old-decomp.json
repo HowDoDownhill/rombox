@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nanomoeamezao/aotd-cryosleeper-old-decomp",
+  "name": "aotd-cryosleeper-old-decomp",
+  "game": "Ashes of The Domain - Cryosleeper Module old version",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Ashes of The Domain - Cryosleeper Module old version decomp",
+    "license": null,
+    "stars": 0,
+    "release": "2.0.3",
+    "released": "2025-04-20",
+    "files": {
+      "windows": "Ashes.of.The.Domain.-.Cryosleeper.Module.-.2.0.3.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

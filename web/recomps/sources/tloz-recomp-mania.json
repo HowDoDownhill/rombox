@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "castdrian/tloz-recomp-mania",
+  "name": "tloz-recomp-mania",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "TLoZ: Recomp Mania mod for gen1recomp",
+    "license": null,
+    "stars": 5,
+    "release": "v0.5.0",
+    "released": "2026-08-15",
+    "files": {
+      "windows": "tloz-recomp-mania-0.5.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

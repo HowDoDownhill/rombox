@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "i-war2-community/pog-pkg-decompiler",
+  "name": "pog-pkg-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 7,
+    "release": "v1.0.0",
+    "released": "2022-09-16",
+    "files": {
+      "windows": "pog-pkg-decompiler.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

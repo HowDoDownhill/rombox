@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "bmbelo87/decomp-it-up-the-prexurrection-3",
+  "name": "PumpyReconstructed",
+  "game": "Pump It Up: The PREX 3",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "decomp in:name"
+    ],
+    "description": "DECOMP IT UP - THE PREXURRECTION 3 The first decompile project floor. (Prex 3 Decompile)",
+    "license": null,
+    "stars": 13,
+    "release": "v1.1.0",
+    "released": "2026-09-26",
+    "files": {
+      "windows": "PumpyReconstructed-v1.1.0-win32.zip",
+      "linux": "PumpyReconstructed-v1.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

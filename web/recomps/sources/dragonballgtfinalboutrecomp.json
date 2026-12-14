@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mstan/DragonBallGTFinalBoutRecomp",
+  "name": "DragonBallGTFinalBoutRecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Dragon Ball GT: Final Bout (SLUS-00493) recompilation project, validation, and local media tooling",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.0.3",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "DragonBallGTFinalBoutRecompiled-v1.0.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "SunJaycy/GoldenEye-Recomp",
+  "name": "GoldenEye-Recomp",
+  "game": "GoldenEye 007 (XBLA)",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "Unlicense",
+    "stars": 945,
+    "release": "Goldeneye1.2.4",
+    "released": "2026-06-18",
+    "files": {
+      "windows": "GoldenEye-Recomp-Win.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

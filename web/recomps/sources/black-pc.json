@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "zetacean/BLACK-PC",
+  "name": "BLACK-PC",
+  "game": "BLACK",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "BLACK PC: native PC port of BLACK (Xbox, 2006) by static recompilation. Installer included; the game is not.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.1.1",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "BLACK-PC-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

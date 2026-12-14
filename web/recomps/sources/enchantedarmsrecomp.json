@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "IAndrewJJ/EnchantedArmsRecomp",
+  "name": "EnchantedArmsRecomp",
+  "game": "Enchanted Arms",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC recompilation of Enchanted Arms for Xbox 360. Build locally from your own ISO, with a simple Windows launcher and graphics settings.",
+    "license": "NOASSERTION",
+    "stars": 39,
+    "release": "v0.5.8",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "EnchantedArmsPC-0.5.8-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

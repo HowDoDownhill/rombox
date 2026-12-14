@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "alondero/kirbysdreamcourse-recomp",
+  "name": "kirbysdreamcourse-recomp",
+  "game": "Kirby's Dream Course",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Feature-enhanced static Recompilation of Kirby's Dream Course, made with SNESRecomp",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.5.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "kirbysdreamcourse-recomp-v0.5.0-windows-x64.zip",
+      "linux": "kirbysdreamcourse-recomp-v0.5.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

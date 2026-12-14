@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jajdp/animal-crossing-xbox",
+  "name": "animal-crossing-xbox",
+  "game": "Run the Animal Crossing",
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Run the Animal Crossing PC port on an Xbox Series in Developer Mode: the UWP port, as a recipe you apply to your own checkout. It translates the desktop build instead of maintaining a second project. No disc, no game data, no binaries.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.3",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "animal-crossing-xbox-1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

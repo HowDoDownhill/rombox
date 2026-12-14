@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Lofitron/Sacktap",
+  "name": "Sacktap",
+  "game": "Tony Hawk's Pro Skater 4",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Tony Hawk's Pro Skater 4 (GBA) to native C with an SDL2 runtime",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-06",
+    "files": {
+      "linux": "Sacktap-v0.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

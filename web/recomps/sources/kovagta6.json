@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "mthblnnn/KovaGTA6",
+  "name": "KovaGTA6",
+  "game": "KovaGTA6 - Grand Theft Auto VI",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "KovaGTA6 - Grand Theft Auto VI Native PC Port (D3D12) | Xbox Unified Memory, 1440p (2K) Series X Quality, Zero Black Textures, Zero-Flicker, PGO+LTO+AVX-512 | Made by Mth (Discord: mth.blnn) & Gemini Neon",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v1.0.2",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "KovaGTA6-v1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

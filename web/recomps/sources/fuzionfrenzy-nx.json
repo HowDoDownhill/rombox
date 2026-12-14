@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "brendongl/fuzionfrenzy-nx",
+  "name": "fuzionfrenzy-nx",
+  "game": "Fuzion Frenzy",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Nintendo Switch port of Fuzion Frenzy (original Xbox) by static recompilation. Source only: build it from your own disc.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.4",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "fuzionfrenzy-nx-builder-0.1.4-windows.zip",
+      "linux": "fuzionfrenzy-nx-builder-0.1.4-linux.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "keyletsebas-collab/reciminsa-app-pc-port",
+  "name": "reciminsa-app-pc-port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1.17.0",
+    "released": "2026-08-20",
+    "files": {
+      "windows": "Instalar_Reciminsa_Windows.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Mazillion/MechAssault2-PC-Recomp",
+  "name": "MechAssault2-PC-Recomp",
+  "game": "MechAssault 2: Lone Wolf",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of MechAssault 2: Lone Wolf (Xbox, 2004), built from your own disc. Bot matches and a scenario editor included. No game files.",
+    "license": "NOASSERTION",
+    "stars": 25,
+    "release": "v1.2.6",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "MechAssault2-PC-Recomp-v1.2.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

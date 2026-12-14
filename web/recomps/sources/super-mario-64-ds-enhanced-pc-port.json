@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "wigwoo1/Super-Mario-64-DS-Enhanced-PC-Port",
+  "name": "Super-Mario-64-DS-Enhanced-PC-Port",
+  "game": "Super Mario 64 DS",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A full PC port of Super Mario 64 DS with DS Download play styled multiplayer in a browser, and enhanced features like a Radar system, higher frame rates, Resolution, and overall presentation",
+    "license": "MIT",
+    "stars": 7,
+    "release": "dev-2026-12-12-toxbox-verified",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "sm64ds-native-build-kit-2026-12-12-187838d.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

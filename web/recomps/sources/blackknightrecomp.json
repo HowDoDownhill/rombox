@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "yunophilia/BlackKnightRecomp",
+  "name": "BlackKnightRecomp",
+  "game": "Sonic and the Black Knight",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Sonic and the Black Knight (Wii) to native Windows, with controller support",
+    "license": "GPL-2.0",
+    "stars": 53,
+    "release": "v1.0.1",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "BlackKnightRecomp-v1.0.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

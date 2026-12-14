@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "BidiZar/NieR-Reincarnation-German-Translation-Patch",
+  "name": "NieR-Reincarnation-German-Translation-Patch",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Deutsche Fan-Übersetzung (Menüs + komplette Story) für den inoffiziellen PC-Port von NieR Re[in]carnation – mit Installer",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "NieR-Deutsch-Patch-Setup-v1.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

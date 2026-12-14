@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tools81/flintstones-jetsons-timewarp-static-recomp",
+  "name": "flintstones-jetsons-timewarp-static-recomp",
+  "game": "The Flintstones/The Jetsons: TimeWarp",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Flintstones/Jetsons Timewarp (Philips CD-i) statically recompiled to a native Windows program, with an HD edition (Cartoon HD upscaling, run-ahead, sprite interpolation, quicksave). Bring your own disc image.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "Timewarp-1.0.0-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

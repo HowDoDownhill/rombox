@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Rio77/fe3h-deck-recomp",
+  "name": "fe3h-deck-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name"
+    ],
+    "description": "FE3H Deck Recomp: native Linux / Steam Deck adaptation of FE3H Recomp, based on LASRecomp. Requires your own game files.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.3.1",
+    "released": "2026-11-27",
+    "files": {
+      "linux": "FE3H-Deck-Recomp-0.3.1-steamdeck.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Just-Intent/mercenaries-foundry",
+  "name": "mercenaries-foundry",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Modding toolkit for Mercenaries: Playground of Destruction on the Mercenaries Recompiled PC port: a 3D map editor, new contracts and maps, models, textures, sounds, Lua scripting, plugins and an in-game console.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.446.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Mercenaries-Foundry-0.446.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

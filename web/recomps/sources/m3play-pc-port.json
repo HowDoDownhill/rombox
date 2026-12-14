@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sacalu2202-a11y/m3play_pc_port",
+  "name": "m3play_pc_port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A experimental port for personal testing",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.2.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "M3Play-Windows-portabil.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

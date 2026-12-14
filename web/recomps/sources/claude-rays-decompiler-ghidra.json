@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Claude-Rays/claude-rays-decompiler-ghidra",
+  "name": "claude-rays-decompiler-ghidra",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompile, analyze and patch functions with Claude from both the disassembly and Ghidra's decompiler output, in Ghidra 12.1.4+. Validated C with address annotations, security findings with levels, side-by-side fixes; any processor Ghidra disassembles.",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "release": "v0.1.0-beta-ghidra-12.2",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "ghidra_12.2_PUBLIC_20261027_clauderays-ghidra.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

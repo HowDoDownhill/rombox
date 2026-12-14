@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/civ3",
+  "name": "civ3",
+  "game": "Sid Meier's Civilization III: Conquests",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Sid Meier's Civilization III: Conquests (Steam) into native C. Boots and plays. No emulation.",
+    "license": "NOASSERTION",
+    "stars": 16,
+    "release": "v0.1.0",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "Civ3-Recomp-Installer-windows-x64.exe",
+      "linux": "Civ3-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

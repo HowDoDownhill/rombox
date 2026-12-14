@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "sostenesfreitas/miojo-recomp",
+  "name": "miojo-recomp",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Miojo Recomp: a fork of Hookshot (Ocarina of Time Switch 2 static recompilation) with an experimental ray tracing implementation",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "nightly",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Hookshot-v0.0.0-0-gf4ba5ce7-Windows-x64.zip",
+      "linux": "Hookshot-d31e3d9a-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

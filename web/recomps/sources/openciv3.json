@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "C7-Game/OpenCiv3",
+  "name": "OpenCiv3",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenCiv3 is an open-source, cross-platform, mod-oriented, modernized remake of Civilization III by the fan community built with the Godot Engine and C#, with capabilities inspired by the best of the 4X genre and lessons learned from modding Civ3.",
+    "license": "MIT",
+    "stars": 716,
+    "release": "v0.3-dutch-2",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "OpenCiv3_v0.3-Dutch-2-Windows.zip",
+      "linux": "OpenCiv3_v0.3-Dutch-2-Linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

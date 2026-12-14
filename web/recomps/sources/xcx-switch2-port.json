@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "leitoga/xcx-switch2-port",
+  "name": "xcx-switch2-port",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Linux & Windows x86_64 static recompilation port & dump-based installer for Xenoblade Chronicles X: Definitive Edition (Switch 2 Edition)",
+    "license": null,
+    "stars": 6,
+    "release": "v1.0.1",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "XenobladeX-Switch2-Port-Windows.zip",
+      "linux": "XenobladeX-Switch2-Port-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "andusro5-sketch/creatures-recomp",
+  "name": "creatures-recomp",
+  "game": "Creatures",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Creatures-v0.1.3-Windows-x64.zip",
+      "linux": "Creatures-v0.1.3-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

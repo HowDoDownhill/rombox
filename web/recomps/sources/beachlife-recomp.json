@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "yannicksuter/beachlife-recomp",
+  "name": "beachlife-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native Windows, Linux and macOS build of Beach Life / Virtual Resort: Spring Break, recompiled from the reconstructed source of beachlife-decomp. No emulator, no wrapper. No game assets included; an original copy of the game is required.",
+    "license": null,
+    "stars": 7,
+    "release": "v0.0.13",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "beachlife-0.0.13+gccbfc5542dbc-windows-x86_64.zip",
+      "linux": "beachlife-0.0.13+gccbfc5542dbc-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BrewSparrow/ArmyOfTwoTDC-Recomp",
   "name": "ArmyOfTwoTDC-Recomp",
-  "game": null,
+  "game": "Army of Two: The Devil's Cartel",
   "origin": "x360",
   "igdb": null,
   "found": {

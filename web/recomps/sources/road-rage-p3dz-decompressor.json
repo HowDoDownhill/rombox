@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "BaseCrunch/Road-Rage-P3DZ-Decompressor",
+  "name": "Road-Rage-P3DZ-Decompressor",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Standalone Python decompressor for The Simpsons: Road Rage Xbox P3DZ-compressed Pure3D files, with CLI, drag-and-drop Windows support, format documentation, validation, and tests.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "1",
+    "released": "2026-08-30",
+    "files": {
+      "windows": "P3DZ-Decompressor-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

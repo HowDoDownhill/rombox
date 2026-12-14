@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "guimaraf/newM-DS-recomp",
+  "name": "New Super Mario Bros. DS Recomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Project New Super Mario Bros DS Recomp",
+    "license": null,
+    "stars": 5,
+    "release": "v0.1.0-preview",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "New-Super-Mario-Bros-DS-Decomp-Windows-x64-no-ROM.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

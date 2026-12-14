@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "emanuelcnjunior/Mighty-Morphin-Power-Rangers---The-Movie-Recomp",
+  "name": "Mighty-Morphin-Power-Rangers---The-Movie-Recomp",
+  "game": "Mighty Morphin Power Rangers: The Movie",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC recompilation project of Mighty Morphin Power Rangers: The Movie (SNES), bringing the classic game to Windows with modern enhancements, controller support, and improved graphics. Original ROM required.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.2.2-dev.1",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "Power-Rangers-The-Movie-PC-v0.2.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

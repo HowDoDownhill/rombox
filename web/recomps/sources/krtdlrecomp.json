@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "star-recomp-switch/KRTDLRecomp",
+  "name": "KRTDLRecomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "An attempt to recompile the Nintendo Switch game, Kirby's Return to Dream Land Deluxe, for native PC gameplay on Windows (Linux soon). Support for 4K, 120 FPS and more coming soon!",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "krdtlrecomp-windows-v0.1.0-full.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

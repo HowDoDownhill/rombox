@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "eldandelion/arkos-sms",
+  "name": "arkos-sms",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Super Mario Sunshine Linux ARM64 + GLES 3.1+ port & PortMaster package for Anbernic RG351P (ArkOS / RK3326), adapted from chasem-dev/sms-pc-port",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0-rg351p",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "sms-rg351p-portmaster.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

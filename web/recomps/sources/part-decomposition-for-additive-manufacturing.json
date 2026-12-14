@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "hi2010/Part-decomposition-for-additive-manufacturing",
+  "name": "Part-decomposition-for-additive-manufacturing",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Automatically decompose (split) objects for 3d printers with smaller than needed print dimensions",
+    "license": null,
+    "stars": 0,
+    "release": "v0.0.0",
+    "released": "2022-11-14",
+    "files": {
+      "windows": "WindowsRelease.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

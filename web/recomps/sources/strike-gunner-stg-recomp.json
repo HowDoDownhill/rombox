@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SlippyGetBackHere/Strike-Gunner-STG-Recomp",
+  "name": "Strike-Gunner-STG-Recomp",
+  "game": "Strike Gunner S.T.G",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A native PC recompilation of the SNES shmup, Strike Gunner STG.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v0.3.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "strikegunnerstg-0.3.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

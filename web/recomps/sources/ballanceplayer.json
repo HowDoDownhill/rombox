@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "doyaGu/BallancePlayer",
+  "name": "BallancePlayer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The brand-new player for Ballance.",
+    "license": "MIT",
+    "stars": 70,
+    "release": "v0.3.9",
+    "released": "2026-09-24",
+    "files": {
+      "windows": "BallancePlayer-0.3.9.0-msvc2022-x86.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

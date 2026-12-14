@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Necrosiak/SkullKey",
+  "name": "SkullKey",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Epic, GOG, Amazon & miHoYo games, Classics Reborn (open-source native ports) and media apps — 100% in Steam Game Mode. Multi-account, daily auto-updates, 9 languages. Decky Loader plugin.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.21.11",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "SkullKey.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

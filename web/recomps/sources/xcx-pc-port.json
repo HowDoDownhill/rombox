@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "leitoga/XCX-PC-PORT",
+  "name": "XCX-PC-PORT",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native Linux port tools for Xenoblade Chronicles X: Definitive Edition (Switch 2 Edition). Bring your own game dump.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.7",
+    "released": "2026-12-12",
+    "files": {
+      "linux": "XenobladeX-Switch2-Port-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

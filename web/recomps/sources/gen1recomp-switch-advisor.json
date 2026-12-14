@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "allanrmartins/gen1recomp-switch-advisor",
+  "name": "gen1recomp-switch-advisor",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Grades every party mon against the foe on the battle switch screen, and skips the nickname prompt on capture. A mod for the Gen1Recomp engine.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-08-05",
+    "files": {
+      "windows": "SWITCH_ADVISOR-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

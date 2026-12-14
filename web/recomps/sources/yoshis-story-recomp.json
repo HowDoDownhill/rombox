@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "damobeanrod/yoshis-story-recomp",
+  "name": "yoshis-story-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.1",
+    "released": "2026-12-13",
+    "files": {
+      "linux": "yoshis-story-recomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

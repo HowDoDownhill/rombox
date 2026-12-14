@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "Astryxx/MyRecomp-Agents",
+  "name": "MyRecomp-Agents",
+  "game": "popular Nintendo Wii game: MySims Agents!",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A native PC recompilation of the popular Nintendo Wii game: MySims Agents!",
+    "license": "GPL-2.0",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "MyRecompAgents-v1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

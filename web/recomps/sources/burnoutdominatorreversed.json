@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "literalynn/BurnoutDominatorReversed",
+  "name": "BurnoutDominatorReversed",
+  "game": "Burnout Dominator",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Burnout Dominator (PS2) recompiled into a native PC game. fully playable, WIP",
+    "license": "GPL-3.0",
+    "stars": 36,
+    "release": "v1.6.1",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "BurnoutDominator.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

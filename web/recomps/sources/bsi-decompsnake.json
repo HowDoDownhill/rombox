@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "candestan/BSI-DecompSnake",
+  "name": "BSI-DecompSnake",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Binary Sector Inspector Plugin to dump scripts from binaries",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "DEBUG",
+    "released": "2026-08-17",
+    "files": {
+      "windows": "decompsnake.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

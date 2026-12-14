@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mr-finster/akmw40",
+  "name": "akmw40",
+  "game": "Alex Kidd in Miracle World",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Alex Kidd in Miracle World (Sega Master System, 1986) for Mac, Windows, Linux and Steam Deck: recompiled to native code, with redrawn 16-bit art, widescreen, FM music, rewind and Miracle Run. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 51,
+    "release": "v1.2.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "AlexKidd-windows.zip",
+      "linux": "AlexKidd-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

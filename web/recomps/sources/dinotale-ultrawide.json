@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Bentley734/DinoTale-Ultrawide",
+  "name": "DinoTale-Ultrawide",
+  "game": "Yoshi's Story",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Yoshi's Story Recomp",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.2.4",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "DinoTale-32x9-v0.2.4-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of wootbeer/dinotale"
+    ]
+  }
+}

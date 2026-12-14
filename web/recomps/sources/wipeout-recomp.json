@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/wipeout-recomp",
+  "name": "wipeout-recomp",
+  "game": "WipEout",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "WipEout static recompilation setup project",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.1.6",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "wipeout-recomp-0.1.6-windows-x64.zip",
+      "linux": "wipeout-recomp-0.1.6-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

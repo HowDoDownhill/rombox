@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElGuslml/GHWoRRecomp",
   "name": "GHWoRRecomp",
-  "game": null,
+  "game": "Guitar Hero: Warriors of Rock",
   "origin": "x360",
   "igdb": null,
   "found": {

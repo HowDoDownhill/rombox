@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "blitzrecomp/newblitz",
+  "name": "newblitz",
+  "game": "NFL Blitz 2000",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "New Blitz 2027: NFL Blitz 2000 rebuilt to run natively (N64Recomp). Bring your own cartridge.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v1.1.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "NewBlitz-v1.1.0-Windows-x64.zip",
+      "linux": "NewBlitz-v1.1.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

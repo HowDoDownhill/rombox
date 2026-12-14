@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "RussoPhone/tomodachi-ltd-recomp",
   "name": "tomodachi-ltd-recomp",
-  "game": null,
+  "game": "Tomodachi Life: Living the Dream",
   "origin": "switch",
   "igdb": null,
   "found": {

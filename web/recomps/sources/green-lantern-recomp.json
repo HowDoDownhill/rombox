@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "KhakiHorizonBr/green-lantern-recomp",
+  "name": "green-lantern-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Launcher portátil para executar Green Lantern recompilado no Windows a partir da ISO do usuário.",
+    "license": null,
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "green-lantern-recomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

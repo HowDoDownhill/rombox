@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "matpdev/SaintSeiyaRecomp",
+  "name": "SaintSeiyaRecomp",
+  "game": "Saint Seiya: The Hades",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Linux port of Saint Seiya: The Hades (PS2) by static recompilation: Vulkan, 16:9, 60 Hz. Bring your own disc.",
+    "license": "MIT",
+    "stars": 39,
+    "release": "v0.2.12",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "SaintSeiyaDecomp-windows-x64.zip",
+      "linux": "SaintSeiyaDecomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

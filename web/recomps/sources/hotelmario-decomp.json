@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "antonretro/HotelMario-Decomp",
+  "name": "HotelMario-Decomp",
+  "game": "Hotel Mario",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Hotel Mario (Philips CD-i, 1994): a static recompilation port, playable start to finish on PC and 3DS without a CD-i BIOS, plus a decompilation in progress. Bring your own disc.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "HotelMario-0.1.1-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

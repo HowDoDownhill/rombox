@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "AliEnes2/nfsuc-recomp",
+  "name": "nfsuc-recomp",
+  "game": "Need for Speed: Undercover",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows port of Need for Speed: Undercover (Xbox 360) via ReXGlue static recompilation. No game data included.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "nfsuc-v0.2.0-windows-x64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "schans-arg/NHL24-PC-Port",
+  "name": "NHL24-PC-Port",
+  "game": "NHL 24",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Experimental PS4-to-PC port of NHL 24. Community source project; game files are not included.",
+    "license": "GPL-2.0",
+    "stars": 6,
+    "release": "nhl24-v0.1.0-preview.1",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "NHL24Native-nhl24-v0.1.0-preview.1-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

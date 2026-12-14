@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "JRickey/gba-recomp",
+  "name": "gba-recomp",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation tool and runtime for the GBA",
+    "license": "Apache-2.0",
+    "stars": 61,
+    "release": "v0.4",
+    "released": "2026-06-18",
+    "files": {
+      "windows": "gba-recomp-cli-0.4-x86_64-pc-windows-msvc.zip",
+      "linux": "gba-recomp-cli-0.4-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

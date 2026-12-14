@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mstan/DKC2Recomp",
+  "name": "DKC2Recomp",
+  "game": "Donkey Kong Country 2",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Superseded by elliotttate/DKC2Recomp — static recompilation of Donkey Kong Country 2 (SNES) via snesrecomp",
+    "license": "MIT",
+    "stars": 11,
+    "release": "v0.0.2",
+    "released": "2026-08-23",
+    "files": {
+      "windows": "DKC2Recomp-windows-x64-v0.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  }
+}

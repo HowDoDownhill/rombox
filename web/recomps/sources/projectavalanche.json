@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "MnkyArts/ProjectAvalanche",
+  "name": "ProjectAvalanche",
+  "game": "SSX",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of SSX (2012), decoded from the Xbox 360 disc and rebuilt in Rust on Bevy.",
+    "license": "MIT",
+    "stars": 135,
+    "release": "v0.4.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ProjectAvalanche-server-windows-x64.zip",
+      "linux": "ProjectAvalanche-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

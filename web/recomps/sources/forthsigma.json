@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "fukuyori/ForthSigma",
+  "name": "ForthSigma",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "This project implements the language core of FORTH/Σ (FORTH/Sigma) as a native port that runs on Zig.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.15.2",
+    "released": "2026-12-12",
+    "files": {
+      "linux": "sigma-0.15.2-linux-x86_64-forth2012.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

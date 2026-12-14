@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kensaiken/Racingclub",
+  "name": "Racingclub",
+  "game": "GTI Club+: Rally Côte d'Azur",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native PC recompilation project of GTI Club+ (PS3), originally developed and published by Konami. Bringing the classic arcade racing experience to modern Windows PCs.",
+    "license": null,
+    "stars": 9,
+    "release": "v2.11",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "RacingClubPlus-Update-v2.11.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

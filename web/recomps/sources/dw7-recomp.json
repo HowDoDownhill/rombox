@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "danyboy666/DW7-recomp",
+  "name": "DW7Recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Dragon Warrior Vii (PSX) recompilation project",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.3.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "dw7-0.3.1-windows-x64.zip",
+      "linux": "dw7-0.3.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

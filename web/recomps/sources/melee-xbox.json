@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/melee-xbox",
+  "name": "melee-xbox",
+  "game": "Run the Melee",
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Run the Melee PC port on an Xbox Series in Developer Mode: the UWP port, as a recipe you apply to your own checkout. Two compilers at once, because the C of the game needs a GCC-only extension. No disc, no game data, no binaries.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.3",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "melee-xbox-1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It runs on an Xbox in Developer Mode, not on a PC."
+}

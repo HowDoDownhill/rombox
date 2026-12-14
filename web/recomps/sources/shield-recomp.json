@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "creamyisatranny-cpu/shield-recomp",
+  "name": "shield-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "launcher-latest",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "ShieldLauncher-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

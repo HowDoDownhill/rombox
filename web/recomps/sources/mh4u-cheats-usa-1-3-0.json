@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "jvrs-0/MH4U-CHEATS-USA-1.3.0",
+  "name": "MH4U-CHEATS-USA-1.3.0",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Gateway/Azahar cheat codes for Monster Hunter 4 Ultimate USA v1.3.0, made for the 4u-native port.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v.1.3.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "mh4u_cheat_submissions.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

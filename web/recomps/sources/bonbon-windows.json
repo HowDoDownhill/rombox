@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Latz/BonBon-Windows",
+  "name": "BonBon-Windows",
+  "game": "Dave Winer's Markdown browser",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "BonBon for Windows: native port of Dave Winer's Markdown browser, written in Nim",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.4",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "BonBon-1.0.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

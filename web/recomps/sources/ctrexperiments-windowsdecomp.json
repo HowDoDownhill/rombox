@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "CtRHome/CtRExperiments-WindowsDecomp",
+  "name": "CtRExperiments-WindowsDecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Cut the Rope Experiments Decompilation/port by gzhybfhhj",
+    "license": null,
+    "stars": 6,
+    "release": "release",
+    "released": "2025-09-20",
+    "files": {
+      "windows": "CtRExperimentsPC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

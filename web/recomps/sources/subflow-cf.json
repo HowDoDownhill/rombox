@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "gm0682020-hue/subflow-cf",
+  "name": "subflow-cf",
+  "game": "SubFlow — Telegram Bot",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Cloudflare Workers, Durable Objects SQLite & Pages native port of SubFlow — Telegram Bot, Zero-Leak Mini App & Bilingual (FA/EN) Web Admin Panel for 3x-ui, PasarGuard, SolidLayer & Custom HTTP APIs.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.1.1-cf.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "subflow-cf-installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

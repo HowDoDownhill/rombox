@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Junior-Jones/Mega-Man-6-NES-Static-Recomp",
+  "name": "Mega Man 6 (NES) Static Recomp",
+  "game": "Mega Man 6",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Mega Man 6 (NES) for Windows 10 and 11. ROM not included.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.2.0",
+    "released": "2026-08-29",
+    "files": {
+      "windows": "Mega-Man-6-NES-Static-Recomp-1.2.0-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

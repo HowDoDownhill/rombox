@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "rogeriojunior31/CerberusLauncher",
   "name": "CerberusLauncher",
   "game": null,
@@ -24,5 +24,6 @@
     "flags": [
       "only installers"
     ]
-  }
+  },
+  "reason": "It's a launcher, not a recomp of a game."
 }

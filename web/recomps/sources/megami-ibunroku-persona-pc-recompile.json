@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ztz909/megami-ibunroku-persona-pc-recompile",
+  "name": "megami-ibunroku-persona-pc-recompile",
+  "game": "Megami Ibunroku Persona",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Megami Ibunroku Persona (PS1, 1996) recompiled as a native Windows program with psxrecomp, in English with Redeted’s fan translation. No game data included – bring your own disc.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "Persona-PC-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

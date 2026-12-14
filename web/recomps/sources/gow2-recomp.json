@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "cischi/gow2-recomp",
+  "name": "gow2-recomp",
+  "game": "Gears of War 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial PC port of Gears of War 2 (Xbox 360) via static recompilation",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.2.0",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "gow2-recomp-v0.2.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/vigilante-8-recomp",
+  "name": "vigilante-8-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Source-only Windows setup host for Vigilante 8; Wave 2 release draft.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.3.8",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Vigilante-8-Recomp-0.3.8-windows-x64.zip",
+      "linux": "Vigilante-8-Recomp-0.3.8-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

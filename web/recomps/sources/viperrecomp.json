@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "kiiro94/ViperRecomp",
+  "name": "ViperRecomp",
+  "game": "Viper Racing",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Viper Racing (1998) for Linux and Windows",
+    "license": null,
+    "stars": 2,
+    "release": "v0.2.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ViperRecomp-win64.zip",
+      "linux": "ViperRecomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

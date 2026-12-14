@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "joemirf/CountryStar",
+  "name": "CountryStar",
+  "game": "Repo from my 2014 Android game, CountryStar (and the",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Repo from my 2014 Android game, CountryStar (and the PC port)",
+    "license": null,
+    "stars": 0,
+    "release": "v1.1a",
+    "released": "2026-03-18",
+    "files": {
+      "windows": "CStarPC.2022.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Miggas/JSRF-Recomp",
+  "name": "JSRF-Recomp",
+  "game": "Jet Set Radio Future",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Jet Set Radio Future (Xbox) to Windows — bring your own game files",
+    "license": "NOASSERTION",
+    "stars": 102,
+    "release": "launcher-v3k",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "jsrf_launcher-windows.zip",
+      "linux": "jsrf_launcher-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

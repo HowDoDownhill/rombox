@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "nautilusbits/mdk-sdl",
+  "name": "mdk-sdl",
+  "game": "MDK",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Port of MDK (Shiny Entertainment, 1997) to C# and SDL3, based on reverse engineering: stereo 3D, VR viewer (Cardboard) on Android and desktop, gamepads - work in progress",
+    "license": "GPL-3.0",
+    "stars": 126,
+    "release": "v2.0.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "mdk-win-x64.zip",
+      "linux": "mdk-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

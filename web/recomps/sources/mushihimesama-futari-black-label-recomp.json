@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Gandalf4212/mushihimesama-futari-black-label-recomp",
+  "name": "mushihimesama-futari-black-label-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v0.8.0",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "futaribl-v0.8.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "datibrr/ae3-pc",
   "name": "ae3-pc",
-  "game": null,
+  "game": "Ape Escape 3",
   "origin": "ps2",
   "igdb": null,
   "found": {

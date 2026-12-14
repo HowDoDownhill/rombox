@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jackpoison-prog/RingOut",
+  "name": "RingOut",
+  "game": "Soulcalibur II",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of a GameCube fighting game via static recompilation - PowerPC translated to C, run as native x86-64 on a Dolphin-derived runtime",
+    "license": "GPL-2.0",
+    "stars": 201,
+    "release": "v2.0.3",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "RingOut-2.0.3-windows-x64.zip",
+      "linux": "RingOut-2.0.3-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

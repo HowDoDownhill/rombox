@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "brendongl/decompquest",
+  "name": "decompquest",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "DecompQuest — turn leftover AI usage into verified classic-game decompilation. Formerly Spare Cycles.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0-preview.6",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "DecompQuest-windows-x64-experimental.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/civnet-recomp",
+  "name": "civnet-recomp",
+  "game": "Sid Meier's CivNet",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Sid Meier's CivNet (Win16, 1995) statically recompiled to native C with pcrecomp. Bring your own copy.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "CivNet-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

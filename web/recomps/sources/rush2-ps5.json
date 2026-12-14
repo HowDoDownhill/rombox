@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Marice/rush2-ps5",
+  "name": "rush2-ps5",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Rush 2 Recompiled as a native PS5 title (RT64 on Vulkan via RADV)",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v00.003.000",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "Rush2Recompiled-PS5-00.003.000.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true,
+  "reason": "It's built to run on a console, not on a PC."
+}

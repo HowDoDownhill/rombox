@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "biocpkgcontainers/decompTumor2Sig",
+  "name": "decompTumor2Sig",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Mirror of bioc/decompTumor2Sig with its biocpkgcontainers images and conda package. Independent project, not maintained by Bioconductor.",
+    "license": null,
+    "stars": 0,
+    "release": "v3.0.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "decompTumor2Sig_3.0.0_R4.6_windows.zip",
+      "linux": "decompTumor2Sig_3.0.0_R4.6_linux-ubuntu-26.04.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

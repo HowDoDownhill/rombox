@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/ETcomp",
+  "name": "ETcomp",
+  "game": "E.T. the Extra-Terrestrial",
+  "origin": "atari2600",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Recomp of ET: The Extra Terrestrial for the Atari 2600",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.7",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "E-T---The-Extra-Terrestrial-Recomp-v1.7-windows-x64.zip",
+      "linux": "E-T---The-Extra-Terrestrial-Recomp-v1.7-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

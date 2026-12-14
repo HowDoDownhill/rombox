@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "salman95/BattleHunterRecomp",
+  "name": "BattleHunterRecomp",
+  "game": "BattleHunter",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of an underrated game for the PS1. Recompiles from MIPS to C using psxrecomp. ",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.2.2",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "bh-0.2.2-windows-x64.zip",
+      "linux": "bh-0.2.2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "bthuner/gase-recomp",
+  "name": "gase-recomp",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "your Genesis / Megadrive  games portable on Desktop ! Rust flavoured",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.2",
+    "released": "2026-10-11",
+    "files": {
+      "linux": "gase-recomp-0.2.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

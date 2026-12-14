@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElGuslml/GHVanHRecomp",
   "name": "GHVanHRecomp",
-  "game": null,
+  "game": "Guitar Hero: Van Halen",
   "origin": "x360",
   "igdb": null,
   "found": {

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "robertoqimin/battride-war-recomp",
+  "name": "battride-war-recomp",
+  "game": "Kamen Rider: Battride War",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Experimental native Linux and Windows port of Kamen Rider: Battride War (PS3, Japan, BLJS10220), recompiled from your own disc with PS3Recomp and Vulkan.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.6.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "BattrideWarRecomp-v0.6.0-windows.zip",
+      "linux": "BattrideWarRecomp-v0.6.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

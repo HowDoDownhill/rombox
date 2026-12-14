@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "aleksost/MemoryDecompression",
+  "name": "MemoryDecompression",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Tool to decompress data from Windows 10 page files and memory dumps, that has been compressed by the Windows 10 memory manager.",
+    "license": "GPL-3.0",
+    "stars": 49,
+    "release": "v1.0",
+    "released": "2019-04-05",
+    "files": {
+      "windows": "MemoryDecompression-v1.0-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

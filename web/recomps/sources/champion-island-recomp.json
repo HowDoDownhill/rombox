@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "NFSGOD/Champion-Island-recomp",
+  "name": "Champion-Island-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Thanks to potherca-blog (https://blog.pother.ca/Google-Doodle-Champion-Island/) This version of open sourced google Doodle is able to run locally on your machine's web - browser without an internet connection",
+    "license": null,
+    "stars": 1,
+    "release": "GDCI_recomp",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "Google-Champion-Island-Local-Version-main.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

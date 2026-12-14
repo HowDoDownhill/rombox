@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jmafort/CastlevaniaCOD-PC",
+  "name": "CastlevaniaCOD-PC",
+  "game": "Castlevania: Curse of Darkness",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Castlevania: Curse of Darkness XBE recomp project",
+    "license": "GPL-2.0",
+    "stars": 97,
+    "release": "v1.17.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "CastlevaniaCOD-PC-1.17.0.zip",
+      "linux": "CastlevaniaCOD-PC-1.17.0-linux.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of Pazzi7054/CastlevaniaCOD-PC"
+    ]
+  }
+}

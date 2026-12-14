@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MrGeeH/Traducao-e-Dublagem-I.A-para-BLACK-Porte-PC",
+  "name": "Traducao-e-Dublagem-I.A-para-BLACK-Porte-PC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "Tradução + Dublagem I.A para o jogo Black portado para PC",
+    "license": null,
+    "stars": 6,
+    "release": "1.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Black-PTBR-MrGeH.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

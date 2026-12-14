@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "eandis/SDOJ-Recomp",
+  "name": "SDOJ-Recomp",
+  "game": "DoDonPachi SaiDaiOuJou",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 200,
+    "release": "v1.51.4",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "sdoj.recomp.1.51.4.win-amd64.vulkan.zip",
+      "linux": "sdoj.recomp.1.51.4.linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

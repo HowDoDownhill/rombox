@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "Syncr0ndi/HippoHop-Recomp",
+  "name": "HippoHop-Recomp",
+  "game": "Timon & Pumbaa's Hippo Hop",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Timon & Pumbaa's Hippo Hop (Disney, 1996) statically recompiled to run natively on Windows 10/11. Bring your own CD image - no game data included.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.2-beta",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "hippohop-v0.1.2-beta-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

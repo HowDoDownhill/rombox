@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "ArisSwift/SonicDreamEditor",
+  "name": "SonicDreamEditor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A save editor for Sonic Dream Team, made for the Project Dream PC port. Built with Raven.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.1",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "SonicDreamEditor-windows-x64.zip",
+      "linux": "SonicDreamEditor-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

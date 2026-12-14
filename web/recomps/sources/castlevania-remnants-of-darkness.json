@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "GianImpr/Castlevania-Remnants-of-Darkness",
+  "name": "Castlevania-Remnants-of-Darkness",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Source code for the work in progress fangame Castlevania: Remnants of Darkness.",
+    "license": null,
+    "stars": 299,
+    "release": "v0.1.1-demo",
+    "released": "2025-04-21",
+    "files": {
+      "windows": "Castlevania.Remnants.of.Darkness.Demo.Compatibility.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

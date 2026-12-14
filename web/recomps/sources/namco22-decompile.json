@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "spacestate1/namco22-decompile",
+  "name": "namco22-decompile",
+  "game": "Namco 2x Systems",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A  decompilation of Namco system 22",
+    "license": "MIT",
+    "stars": 334,
+    "release": "0.11.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "windows-release-0.11.1.zip",
+      "linux": "AceDriver-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

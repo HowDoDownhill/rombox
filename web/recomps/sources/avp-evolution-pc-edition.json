@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "TekRantGaming/avp-evolution-pc-edition",
+  "name": "avp-evolution-pc-edition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "AVP Evolution (Android, 2013) on PC: a Unity rebuild with DLSS, FSR and XeSS, modern graphics, controller rumble and a launcher. Source only, bring your own copy. No game files.",
+    "license": "GPL-3.0",
+    "stars": 13,
+    "release": "v0.1.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "AVPEvolutionPC-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

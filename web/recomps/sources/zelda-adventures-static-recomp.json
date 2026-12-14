@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "tools81/zelda-adventures-static-recomp",
+  "name": "zelda-adventures-static-recomp",
+  "game": "Zelda's Adventure",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of the Philips CD-i game Zelda's Adventure (PAL) to native Windows",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "zelda-1.0.0-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

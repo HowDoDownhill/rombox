@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LFR-SnowBall/zelda-notes",
+  "name": "zelda-notes",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Live companion and interactive multi-level map for The Legend of Zelda: Ocarina of Time PC port (NX2navi)",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "ZeldaNotes-v1.0.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

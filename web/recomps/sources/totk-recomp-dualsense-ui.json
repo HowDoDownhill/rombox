@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "eriiksa/totk-recomp-dualsense-ui",
+  "name": "totk-recomp-dualsense-ui",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "DualSense (PS5) button prompts and UI for The Legend of Zelda: Tears of the Kingdom on TotK Recomp. Drop-in mod, no dependencies.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "Simple-PS5-UI-DualSense-Prompts-v1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

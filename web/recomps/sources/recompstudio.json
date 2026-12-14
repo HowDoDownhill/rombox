@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "nvd123-YT/RecompStudio",
+  "name": "RecompStudio",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "bundling all of mstan recomp frameworks into one app to make recompilation EASY",
+    "license": "MIT",
+    "stars": 1,
+    "release": "Nightly",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "RecompStudio-windows-x64.zip",
+      "linux": "RecompStudio-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

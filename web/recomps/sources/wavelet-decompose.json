@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "anthonyreimche/Wavelet-Decompose",
+  "name": "Wavelet-Decompose",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "The photo split into up to seven wavelet detail scales and a residual, each scale with its own opacity: lower a scale to soften skin or blemishes at that size, raise one to bring out texture. Show any scale on its own as a grey detail layer, and use it inside masks.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.2.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Wavelet-Decompose-1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

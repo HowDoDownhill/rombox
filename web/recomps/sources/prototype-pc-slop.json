@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "petrishevgeorgii-debug/prototype-pc-slop",
+  "name": "prototype-pc-slop",
+  "game": "Prototype",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "PROJECT ZEUS: the native PC port of PROTOTYPE (and PROTOTYPE 2, experimental) from the PS4 PROTOTYPE BIOHAZARD BUNDLE. Keyboard and mouse, FSR 3.1/4, up to 4K and 240 FPS, DualSense haptics, Beta 2008 and Alpha mods. No game files included.",
+    "license": "GPL-2.0",
+    "stars": 48,
+    "release": "v2.1.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "PROJECT-ZEUS-v2.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

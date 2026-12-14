@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "samioan/shadowkey-remastered",
+  "name": "shadowkey-remastered",
+  "game": "2004 N-Gage RPG",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "The Elder Scrolls Travels: Shadowkey, remastered for Windows. A native PC port of the 2004 N-Gage RPG, rebuilt from the original binary, with widescreen, high frame rates, mouse look, gamepad support and LAN co-op. Bring your own game files.",
+    "license": null,
+    "stars": 11,
+    "release": "v1.0.3",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "ShadowkeyRemastered-v1.0.3-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

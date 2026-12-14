@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "StreamItAllGit/reSlate",
+  "name": "reSlate",
+  "game": "Clean-room SlateOne",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Clean-room SlateOne (MIPS32 R3000A) static recompilation engine, .decomp lifter, local AOT compiler, and modular runtime for reEngine",
+    "license": "MPL-2.0",
+    "stars": 0,
+    "release": "v0.4.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "reSlate-v0.4.0-win-x64-Portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Anyelou/ShiningForceNeo-Recomp",
+  "name": "ShiningForceNeo-Recomp",
+  "game": "Shining Force Neo",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of Shining Force Neo (PS2) built with PS2Recomp: up to 3x resolution, 16:9 and 21:9 ultrawide, 60 fps. No game files included: bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 15,
+    "release": "v1.01",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "ShiningForceNeo-PC-v1.01.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

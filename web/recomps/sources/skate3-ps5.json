@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "elripalda/skate3-ps5",
+  "name": "skate3-ps5",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules"
+    ],
+    "description": "Skate 3 (Xbox 360) running natively on a jailbroken PS5. Built on mchughalex's Skate 3 Recomp. Get it on Recomp Store.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "PPSA93003.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

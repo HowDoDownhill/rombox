@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "freeqaz/c2-rs",
+  "name": "c2-rs",
+  "game": "MSVC Xbox 360 PPC compiler backend",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Clean-room, I/O-behavioral native port of the MSVC Xbox 360 PPC compiler backend (c2.dll), plus the differential harness that grades it byte-exact against real c2 under wibo. ~230x faster per obj; scales across cores.",
+    "license": null,
+    "stars": 5,
+    "release": "v0.1.0",
+    "released": "2026-07-19",
+    "files": {
+      "windows": "c2rs-v0.1.0-x86_64-windows.zip",
+      "linux": "c2rs-v0.1.0-x86_64-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a compiler part, not a game."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "GTTeancum/StarWars-CloneWars-PC",
+  "name": "StarWars-CloneWars-PC",
+  "game": "Star Wars: The Clone Wars",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "[Support has ended] Native Windows port of Star Wars: The Clone Wars (Xbox) via static recompilation. Bring your own game.",
+    "license": null,
+    "stars": 20,
+    "release": "v0.9.2b",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "CloneWars-PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

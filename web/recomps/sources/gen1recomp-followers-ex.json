@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "masterwebx/gen1recomp-followers-ex",
+  "name": "gen1recomp-followers-ex",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Followers EX for gen1recomp",
+    "license": "MIT",
+    "stars": 18,
+    "release": "v1.0.19",
+    "released": "2026-08-03",
+    "files": {
+      "windows": "FOLLOWERS_EX-1.0.19.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

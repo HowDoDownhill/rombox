@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "FelizNavidad-D/Gen-2-Recomp-Mods",
+  "name": "Gen-2-Recomp-Mods",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Collection of my Gen 2 recompilation mods",
+    "license": null,
+    "stars": 1,
+    "release": "TrainerRematch1.0.1",
+    "released": "2026-08-31",
+    "files": {
+      "windows": "Trainer.Rematch.Gen2.1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

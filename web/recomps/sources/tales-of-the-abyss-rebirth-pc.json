@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LostTheCodeInside/tales-of-the-abyss-rebirth-pc",
+  "name": "tales-of-the-abyss-rebirth-pc",
+  "game": "Tales of the Abyss",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native PC port of Tales of the Abyss (PlayStation 2), statically recompiled. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v0.4.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "TalesOfTheAbyss-0.4.0-win.zip",
+      "linux": "TalesOfTheAbyss-0.4.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

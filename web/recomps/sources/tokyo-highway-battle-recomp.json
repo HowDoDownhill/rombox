@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/tokyo-highway-battle-recomp",
+  "name": "tokyo-highway-battle-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "tokyo-highway-battle: source for the standalone setup release candidate",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.1.4",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "tokyo-highway-battle-0.1.4-windows-x64.zip",
+      "linux": "tokyo-highway-battle-0.1.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

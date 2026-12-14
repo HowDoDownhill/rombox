@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ErasedSin/WARRIORS-OF-ROCK-Erased-Reboot-Version",
+  "name": "WARRIORS-OF-ROCK-Erased-Reboot-Version",
+  "game": "Guitar Hero: Warriors of Rock",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation of Guitar Hero: Warriors of Rock (Xbox 360) for PC",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v3.1",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Erased-Reboot-Version-v3.1-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of ronniecloud/re-wor"
+    ]
+  }
+}

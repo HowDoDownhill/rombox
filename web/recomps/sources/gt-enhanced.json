@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Stormy1701/GT-Enhanced",
+  "name": "GT-Enhanced",
+  "game": "Gran Turismo",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Gran Turismo (PS1) statically recompiled for Windows: 1440p widescreen, HD menus and HUD, modern controllers and wheels. Bring your own disc.",
+    "license": null,
+    "stars": 48,
+    "release": "v0.9.41",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "gtrecomp-0.9.41-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "braaap-stututu/FM3-ReGPU",
   "name": "FM3-ReGPU",
-  "game": null,
+  "game": "Forza Motorsport 3",
   "origin": "x360",
   "igdb": null,
   "found": {

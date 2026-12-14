@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "cherryduck/PS5_EccoDefender",
   "name": "PS5_EccoDefender",
   "game": null,
@@ -24,5 +24,7 @@
     "flags": [
       "console still on sale"
     ]
-  }
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
 }

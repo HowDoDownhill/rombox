@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "drogoganor/OpenDR",
+  "name": "OpenDR",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A work-in-progress recreation of the Auran RTS classic for the OpenRA strategy game engine.",
+    "license": "GPL-3.0",
+    "stars": 79,
+    "release": "devtest-20221110",
+    "released": "2022-11-10",
+    "files": {
+      "windows": "OpenDR-devtest-20221110-x64-winportable.zip",
+      "linux": "OpenDR-devtest-20221110-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

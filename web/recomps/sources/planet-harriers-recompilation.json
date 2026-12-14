@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PocketLucho/Planet-Harriers---Recompilation",
+  "name": "Planet-Harriers---Recompilation",
+  "game": "Planet Harriers",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 50,
+    "release": "0.3",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "PlanetHarriers-Recomp-0.3-win64.zip",
+      "linux": "PlanetHarriers-Recomp-0.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

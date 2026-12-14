@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "scandro1d/Alien3-PC-recomp",
+  "name": "Alien3-PC-recomp",
+  "game": "Alien 3",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of Alien 3 (SNES) by static recompilation: widescreen, 60-240 Hz, CRT shaders. Bring your own ROM.",
+    "license": null,
+    "stars": 7,
+    "release": "v1.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Alien3-Recomp-v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

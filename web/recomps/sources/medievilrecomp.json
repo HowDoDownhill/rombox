@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BlackLabelHQ/MediEvilRecomp",
   "name": "MediEvilRecomp",
-  "game": null,
+  "game": "MediEvil",
   "origin": "ps1",
   "igdb": null,
   "found": {

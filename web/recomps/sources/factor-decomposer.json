@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ChineseWangWei/Factor_decomposer",
+  "name": "Factor_decomposer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "Math",
+    "released": "2024-06-09",
+    "files": {
+      "windows": "v0.1.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

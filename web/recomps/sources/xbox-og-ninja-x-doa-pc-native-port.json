@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "akirahayabusa/xbox-og-ninja-x-doa-pc-native-port",
+  "name": "xbox-og-ninja-x-doa-pc-native-port",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "XBOX OG NINJA×DOA: Ninja Gaiden + Dead or Alive (original Xbox) native PC loader: Xbox D3D8 HLE on D3D9",
+    "license": "GPL-2.0",
+    "stars": 3,
+    "release": "v3.0.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ngb-hurricane-pc-3.0.0-win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

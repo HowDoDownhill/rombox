@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MaouAnimus/p3d-pc",
+  "name": "p3d-pc",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Experimental Windows x64 compatibility runtime for Persona 3: Dancing in Moonlight (CUSA12636), with PS4 code execution, host-side system service implementations and GNM-to-Vulkan graphics translation. Requires user-provided game files.",
+    "license": "GPL-2.0",
+    "stars": 6,
+    "release": "v1.0.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "Persona3Dancing-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

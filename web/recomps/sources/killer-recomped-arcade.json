@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "MatiasSeb/Killer-Recomped-Arcade",
+  "name": "Killer-Recomped-Arcade",
+  "game": "Killer Instinct",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Killer Instinct (arcade, 1994) for Windows. Keyboard & gamepad, rollback netplay. Bring your own dumps.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "KI1Recomp-0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

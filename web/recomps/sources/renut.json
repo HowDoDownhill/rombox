@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "masterspike52/reNut",
+  "name": "reNut",
+  "game": "Banjo-Kazooie: Nuts & Bolts",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Banjo-Kazooie: Nuts and Bolts Recompilation with Rexglue",
+    "license": null,
+    "stars": 264,
+    "release": "gonnatakeasmallbreak",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "renut.zip",
+      "linux": "renut-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

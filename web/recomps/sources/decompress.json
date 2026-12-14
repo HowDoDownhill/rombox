@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lx0758/Decompress",
+  "name": "Decompress",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v2026.11.1",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "decompress-v2026.11.1-windows-amd64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

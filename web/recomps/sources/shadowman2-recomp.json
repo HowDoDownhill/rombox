@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "dreamsofdecay/shadowman2-recomp",
+  "name": "shadowman2-recomp",
+  "game": "Shadow Man: 2econd Coming",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PC static recompilation of Shadow Man: 2econd Coming (PS2). Bring your own disc - no game assets included.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "SM2Installer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

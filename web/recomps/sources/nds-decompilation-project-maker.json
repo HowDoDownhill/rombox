@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Ed-1T/NDS-Decompilation-Project-Maker",
+  "name": "NDS-Decompilation-Project-Maker",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "A tool to create an XML decompilation project from a Nintendo DS ROM",
+    "license": null,
+    "stars": 12,
+    "release": "v1.2",
+    "released": "2021-03-13",
+    "files": {
+      "windows": "NDSDecompilationProjectMaker_v1_2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

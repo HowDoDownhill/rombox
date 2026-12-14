@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "edremix/Metropolis-Street-Racer-HD-PC-Port-by-edremix",
+  "name": "Metropolis-Street-Racer-HD-PC-Port-by-edremix",
+  "game": "Metropolis Street Racer",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial MSR HD Windows PC port by edremix. ROM-free setup, HD vehicle/menu textures, ultrawide support and native Vulkan rendering. Requires your own supported PAL V1.009 CHD.",
+    "license": "GPL-2.0",
+    "stars": 16,
+    "release": "v1.4.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MSR-HD-1.4.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

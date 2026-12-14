@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/driver-recomp",
+  "name": "driver-recomp",
+  "game": "Driver: You Are the Wheelman",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Source-only Windows setup host for Driver; Wave 2 release draft.",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "v0.3.8",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Driver-Recomp-0.3.8-windows-x64.zip",
+      "linux": "Driver-Recomp-0.3.8-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

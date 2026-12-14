@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "OpenSmash-Ultimate/ssbu-recomp",
+  "name": "OpenSmash-Ultimate (ssbu-recomp)",
+  "game": "Super Smash Bros. Ultimate",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Super Smash Bros. Ultimate 13.0.4 to a native Windows program: tools and runtime only, bring your own dump",
+    "license": "GPL-3.0",
+    "stars": 645,
+    "release": "runtime-daa0938",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "ssbu-runtime-daa0938053.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true
+}

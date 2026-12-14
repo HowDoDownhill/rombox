@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "santiagovalencia109/Wario-Land-Shake-It-Native-PC",
+  "name": "Wario-Land-Shake-It-Native-PC",
+  "game": "Wario Land: Shake It!",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Wario Land: Shake It! (Wii), statically recompiled with WiiCompiled. Testing build.",
+    "license": "GPL-3.0",
+    "stars": 111,
+    "release": "v0.3.1",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "WarioLauncher.exe",
+      "linux": "WarioRecomp-0.3.1-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

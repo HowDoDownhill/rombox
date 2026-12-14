@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "DockingOnly/nbajam-ofe-plus",
   "name": "nbajam-ofe-plus",
-  "game": null,
+  "game": "NBA Jam: On Fire Edition",
   "origin": "x360",
   "igdb": null,
   "found": {

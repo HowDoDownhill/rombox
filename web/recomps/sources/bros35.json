@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "gminustwo/bros35",
+  "name": "bros35",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 92,
+    "release": "v1.0.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "bros35-v1.0.4-windows.zip",
+      "linux": "bros35-v1.0.4-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

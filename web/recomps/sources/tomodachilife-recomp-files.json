@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "josiahg2502-glitch/TomodachiLife-recomp-files",
+  "name": "TomodachiLife-recomp-files",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Files for TomodachiLife-recomp: third-party tools its installer downloads, and screenshots",
+    "license": null,
+    "stars": 2,
+    "release": "installer-tools",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "llvm-9.0.0-win64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

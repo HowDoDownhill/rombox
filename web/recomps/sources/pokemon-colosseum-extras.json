@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "chasem-dev/pokemon-colosseum-extras",
+  "name": "pokemon-colosseum-extras",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "HD textures and other downloads for the Pokémon Colosseum PC port and Colosseum Launcher",
+    "license": null,
+    "stars": 1,
+    "release": "usum-texture-pack-2026.12.08",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "usum-texture-pack-2026-12-08.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

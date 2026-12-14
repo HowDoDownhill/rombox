@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "RSDKModding/RSonic3D-Decompilation",
+  "name": "RSonic3D-Decompilation",
+  "game": "Retro-Sonic 3D: Sky Worlds",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "A complete decompilation of Retro-Sonic 3D: Sky Worlds (2005)",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "1.0.0",
+    "released": "2026-09-05",
+    "files": {
+      "windows": "rs-windows.zip",
+      "linux": "rs-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

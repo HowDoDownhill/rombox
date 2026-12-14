@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/lf2-port",
+  "name": "lf2-port",
+  "game": "Little Fighter 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Linux/macOS port of Little Fighter 2 v2.0a by static recompilation. Plays the game: menus, character select, VS matches, sound and music. Controller hotswap and borderless windowed. No game content redistributed.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.2.0",
+    "released": "2026-12-10",
+    "files": {
+      "linux": "LF2-Port-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

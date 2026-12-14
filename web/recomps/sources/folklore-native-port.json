@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dawoodtogoo2020-code/folklore-native-port",
+  "name": "Folklore Native Port",
+  "game": "Folklore",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Experimental Folklore native port. Renderer, motion-control and owner-local texture source preview. Playable installer still in development.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "owner-build-preview-2026.10.20",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "Folklore-CACAO-Shaders-2026.10.20.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

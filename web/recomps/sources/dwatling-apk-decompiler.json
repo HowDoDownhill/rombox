@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "dwatling/apk-decompiler",
+  "name": "apk-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Android APK Decompiler",
+    "license": "GPL-2.0",
+    "stars": 47,
+    "release": "v1.1.0",
+    "released": "2017-03-10",
+    "files": {
+      "windows": "apk-decompiler-1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

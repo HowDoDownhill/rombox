@@ -1,0 +1,30 @@
+{
+  "status": "rejected",
+  "repo": "JihadJackass/SSSV_Recomp-Freecam",
+  "name": "SSSV_Recomp-Freecam",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Free mouse-orbit camera mod for Space Station Silicon Valley: Recompiled allows you to hold middle mouse to rotate freely, with configurable recenter delay and sensitivity. Hold MMB to freely orbit the camera in SSSV: Recompiled. In-game configurable, vanilla-friendly.",
+    "license": null,
+    "stars": 0,
+    "release": "1.0.7",
+    "released": "2026-08-22",
+    "files": {
+      "windows": "Windows-64bit.zip",
+      "linux": "Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

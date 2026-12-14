@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "IVicktor1/V8-Challenge-Recomp",
+  "name": "V8-Challenge-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "I am uncertain whether this is strictly considered a recompilation; however, I created an executable via Claude that removes the requirement to mount the .ISO and run standard installation.",
+    "license": null,
+    "stars": 0,
+    "release": "V0.1",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "V8.Challenge.Recomp.V.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

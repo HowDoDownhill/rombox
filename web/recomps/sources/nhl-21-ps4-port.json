@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "thegh0sts/NHL-21-PS4-PORT",
+  "name": "NHL-21-PS4-PORT",
+  "game": "NHL 21",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "EA SPORTS NHL 21 (PS4) native port for Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer",
+    "license": "GPL-2.0",
+    "stars": 28,
+    "release": "v0.1.3",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "NHL21Native-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

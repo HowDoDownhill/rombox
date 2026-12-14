@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "eros71-dev/sm64-coop-mods",
+  "name": "sm64-coop-mods",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Lua mods for the coop version of the Super Mario 64 PC Port. Keep in mind that they might be unfinished.",
+    "license": "CC0-1.0",
+    "stars": 2,
+    "release": "mod",
+    "released": "2022-08-26",
+    "files": {
+      "windows": "balloon-mod.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

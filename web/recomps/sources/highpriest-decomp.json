@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "malvarezcastillo/highpriest-decomp",
+  "name": "highpriest-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Byte-identical C++ reconstruction of the Ragnarok Online HighPriest client (kRO, 2008-11-05)",
+    "license": null,
+    "stars": 13,
+    "release": "english-2026-11-23",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "HighPriest-English-patch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

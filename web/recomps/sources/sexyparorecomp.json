@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "NJH-1001/SexyParoRecomp",
+  "name": "SexyParoRecomp",
+  "game": "Sexy Parodius",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Owned-input Windows x86-64 PSXRecomp project for Sexy Parodius (Japan, SLPM-86009)",
+    "license": null,
+    "stars": 11,
+    "release": "v0.2.0",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "sexyparo-0.2.0-windows-x64.zip",
+      "linux": "sexyparo-0.2.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

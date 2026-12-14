@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "florinp93/xmd-recompiled",
+  "name": "xmd-recompiled",
+  "game": "X-Men: Destiny",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "XMD Recompiled (X-Men Destiny Native PC Port)",
+    "license": null,
+    "stars": 39,
+    "release": "v0.1.0-alpha.4",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "xmd_installer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

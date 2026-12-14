@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "sometimes-steve/smm2-dx",
+  "name": "smm2-dx",
+  "game": "Super Mario Maker 2",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "SMM2 DX - the Super Mario Maker 2 recomp",
+    "license": "GPL-3.0",
+    "stars": 22,
+    "release": "v0.7.17",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "smm2-dx-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

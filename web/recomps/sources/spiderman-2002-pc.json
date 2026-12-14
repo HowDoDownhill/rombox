@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "xdivorex-gif/spiderman-2002-pc",
+  "name": "spiderman-2002-pc",
+  "game": "Spider-Man",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Spider-Man (2002, Xbox) by static recompilation. Bring your own copy of the game; no game content included.",
+    "license": "NOASSERTION",
+    "stars": 39,
+    "release": "v0.1.2",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "SpiderManSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

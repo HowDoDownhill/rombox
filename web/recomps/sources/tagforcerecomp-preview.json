@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Artknighty/tagforcerecomp-preview",
+  "name": "tagforcerecomp-preview",
+  "game": "Yu-Gi-Oh! GX Tag Force",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Yu-Gi-Oh! GX Tag Force (PSP) to native Windows - early preview",
+    "license": "MIT",
+    "stars": 39,
+    "release": "v0.6.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "TagForceRecomp-0.6.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

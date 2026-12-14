@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Nakamizake/Def-Jam-Fight-for-NY-Recomp",
+  "name": "Def-Jam-Fight-for-NY-Recomp",
+  "game": "Def Jam from Gamecube with some new features",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Recompiled version of Def Jam from Gamecube with some new features (Like online multiplayer)",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.3.11",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "DefJamFFNY-Setup-0.3.11.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

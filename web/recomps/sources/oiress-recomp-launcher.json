@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Oiress/recomp-launcher",
+  "name": "recomp-launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Launcher personal de recompilaciones: instala desde GitHub y guarda tus partidas en privado.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.5.3",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "RecompLauncher-0.5.3-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

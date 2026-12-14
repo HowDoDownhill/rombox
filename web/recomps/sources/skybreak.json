@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Kyra422/skybreak",
+  "name": "skybreak",
+  "game": "The Legend of Zelda: Skyward Sword",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "An experimental native PC port project for The Legend of Zelda: Skyward Sword (Wii). No game assets included; your own game copy is required.",
+    "license": null,
+    "stars": 12,
+    "release": "v0.23.0-alpha.3",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "SkyBreak-0.23.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

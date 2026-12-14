@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Leproide/MediEvilRecomp-ESP",
+  "name": "MediEvilRecomp-ESP",
+  "game": "MediEvil",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilación estática de MediEvil (PS1) versión PAL española SCES-01495 para PC: nativo en Windows/Linux/macOS, panorámico y renderizado mejorado. Basado en MediEvilRecomp (BlackLabelHQ) y en el port PAL italiano. Requiere tu propio disco original.",
+    "license": null,
+    "stars": 8,
+    "release": "v1.1.17",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "MediEvilRecomp-ESP-v1.1.17-windows-x64.zip",
+      "linux": "MediEvilRecomp-ESP-v1.1.17-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

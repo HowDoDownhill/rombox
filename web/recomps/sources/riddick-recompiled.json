@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/Riddick-Recompiled",
+  "name": "Riddick-Recompiled",
+  "game": "The Chronicles of Riddick: Escape from Butcher Bay",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port (static recompilation) of the Xbox version of The Chronicles of Riddick: Escape from Butcher Bay. No game files included.",
+    "license": null,
+    "stars": 20,
+    "release": "v1.3.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Riddick-v1.3.0-Windows-x64.zip",
+      "linux": "Riddick-v1.3.0-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

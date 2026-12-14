@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Niecks90/medabots-nx",
+  "name": "medabots-nx",
+  "game": "Medabots RPG",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation port of Medabots RPG for Nintendo Switch",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.3.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "medabots-nx-v0.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

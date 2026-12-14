@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "keyilongduan/Automatic-decompression-",
+  "name": "Automatic-decompression-",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "天才的ai帮我设计了自动解压 让你解放烦躁改后缀，嵌套包流程A brilliant AI helped me design an automatic decompression function, freeing you from the hassle of changing file extensions and handling nested package processes.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "1.0",
+    "released": "2026-07-24",
+    "files": {
+      "windows": "1.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

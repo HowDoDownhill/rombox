@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "afritz1/OpenTESArena",
+  "name": "OpenTESArena",
+  "game": "The Elder Scrolls: Arena",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source re-implementation of The Elder Scrolls: Arena.",
+    "license": "MIT",
+    "stars": 1473,
+    "release": "opentesarena-0.18.0",
+    "released": "2026-08-13",
+    "files": {
+      "windows": "opentesarena-0.18.0-windows_x86-64.zip",
+      "linux": "opentesarena-0.18.0-linux_x86-64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

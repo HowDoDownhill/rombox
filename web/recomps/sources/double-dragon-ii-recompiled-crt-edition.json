@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "nagualjo/Double-Dragon-II-Recompiled-CRT-Edition",
+  "name": "Double-Dragon-II-Recompiled-CRT-Edition",
+  "game": "Double Dragon II: The Revenge",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modern NES recompilation of Double Dragon II featuring CRT display shaders, enhanced presentation and up to 240 Hz rendering.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v2.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Double.Dragon.II.CRT-Windows-x64.v2.1.zip",
+      "linux": "Double.Dragon.II.CRT-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of gabbycat4/DD2Recomp"
+    ]
+  }
+}

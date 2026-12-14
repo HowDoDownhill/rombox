@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ByteDecompiler/zelda-wand-of-gamelon-pc",
+  "name": "zelda-wand-of-gamelon-pc",
+  "game": "Zelda: The Wand of Gamelon",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "PC port of Zelda: The Wand of Gamelon (Philips CD-i), built from the decompilation",
+    "license": null,
+    "stars": 0,
+    "release": "1.0",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "zelda-wand-of-gamelon-pc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

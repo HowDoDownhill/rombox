@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "STS78721/MKW-THWOMP",
+  "name": "MKW-THWOMP",
+  "game": "Mario Kart World",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Mario Kart World (Switch 2) running natively on Windows PC: a static recompilation, not an emulator. Races at 60 fps, a Switch-2-style settings menu and a one-step Setup. Built on mkw-recomp. No game files included.",
+    "license": "MIT",
+    "stars": 162,
+    "release": "0.3.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SteelTemple-MKW-THWOMP-0.3.5-Full-Setup-Wizard.exe",
+      "linux": "SteelTemple-MKW-THWOMP-0.3.5-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

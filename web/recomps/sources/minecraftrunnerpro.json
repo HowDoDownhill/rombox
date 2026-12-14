@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CuriousDs29/MinecraftRunnerPro",
+  "name": "MinecraftRunnerPro",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "The anroid game for the pc port ",
+    "license": "BSL-1.0",
+    "stars": 0,
+    "release": "full_release",
+    "released": "2026-07-12",
+    "files": {
+      "windows": "MinecraftRunnerPro.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

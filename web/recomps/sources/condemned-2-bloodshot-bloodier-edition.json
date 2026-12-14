@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "linkssy2/Condemned-2-Bloodshot-Bloodier-Edition",
+  "name": "Condemned-2-Bloodshot-Bloodier-Edition",
+  "game": "Condemned 2: Bloodshot",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Condemned 2 Bloodshot: Bloodier Edition — native PC recompilation, version 0.2. Windows and experimental Linux.",
+    "license": "MIT",
+    "stars": 63,
+    "release": "v0.4.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Condemned2-BloodierEdition-0.4.2-Windows.zip",
+      "linux": "Condemned2-BloodierEdition-0.4.2-Linux-experimental.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ayozetr/bloodborne_linux",
+  "name": "bloodborne_linux",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bloodborne running natively on Linux and the Steam Deck, built on bbport: online play and Seamless Co-op, unlocked FPS, ultrawide, FSR and DLSS, any controller, trophies, Add to Steam and a self-updating AppImage. Requires your own legally dumped copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 215,
+    "release": "0.70-linux.12",
+    "released": "2026-12-12",
+    "files": {
+      "linux": "Bloodborne-bbport-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of deadinside28/bloodborne_pc"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

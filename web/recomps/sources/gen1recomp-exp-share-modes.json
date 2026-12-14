@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Bookfan97/gen1recomp_exp_share_modes",
+  "name": "gen1recomp_exp_share_modes",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "release": "1.3.0",
+    "released": "2026-10-07",
+    "files": {
+      "windows": "EXPANDED_EXP_SHARE_MODES-1.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

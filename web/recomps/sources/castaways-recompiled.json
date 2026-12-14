@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "notsagxyz/Castaways-Recompiled",
+  "name": "Castaways-Recompiled",
+  "game": "Sims 2: Castaway",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A native PC port of The Sims 2: Castaway (Wii, PAL), made with static recompilation.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.2.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "CastawaysLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

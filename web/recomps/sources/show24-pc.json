@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ChronoRixun/show24-pc",
+  "name": "show24-pc",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "MLB The Show 24 on PC, with a local stand-in for the online card mode. Bring your own game. ",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "release": "set-v0.1.8-beta.5",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "show24-emulator-0.1.7-beta.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

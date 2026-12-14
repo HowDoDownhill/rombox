@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "TheBozos/JC2_Recomp",
   "name": "JC2_Recomp",
-  "game": null,
+  "game": "Jade Cocoon 2",
   "origin": "ps2",
   "igdb": null,
   "found": {

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Korvonordico/hollywood-monsters-enhanced",
+  "name": "hollywood-monsters-enhanced",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Hollywood Monsters (Pendulo, 1997; Italian FX 2004 edition) on Windows 10/11, and on Linux and Steam Deck through Wine/Proton: setup from your own disc, a launcher with the original start screen, 14 graphics filters and working sound sliders. No game files included.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "HollywoodMonstersEnhanced.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

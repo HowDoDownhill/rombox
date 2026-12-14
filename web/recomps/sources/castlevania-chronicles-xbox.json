@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "jajdp/castlevania-chronicles-xbox",
+  "name": "castlevania-chronicles-xbox",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Run the RecompOne static recompilation of Castlevania Chronicles on an Xbox Series in Developer Mode: the first RecompOne game on a console. A .NET game compiled with NativeAOT for UWP, over SDL2 and Mesa. The recipe only: no disc, no BIOS, no binaries.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.3",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "castlevania-chronicles-xbox-1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

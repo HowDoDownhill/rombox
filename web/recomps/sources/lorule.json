@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "Azrapha3l/lorule",
+  "name": "lorule",
+  "game": "The Legend of Zelda: A Link Between Worlds",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompilation Project of A Link Between Worlds - Fork from albw-native to bring tested windows.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.3.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Lorule-v0.3.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

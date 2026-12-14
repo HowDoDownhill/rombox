@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "aitorcachero/ark-Recomp",
+  "name": "ark-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.1.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Terranigma_Recompiled_v1.1_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

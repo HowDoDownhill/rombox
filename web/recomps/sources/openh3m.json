@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "GTTeancum/OpenH3M",
+  "name": "OpenH3M",
+  "game": "Halo 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Spartan (formerly OpenH3M) - native Windows x64 static recompilation of Halo 3 Mythic multiplayer, powered by ReXGlue. Bring your own legally obtained disc files.",
+    "license": null,
+    "stars": 32,
+    "release": "beta-0.8",
+    "released": "2026-08-17",
+    "files": {
+      "windows": "OpenH3M-beta-0.8-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

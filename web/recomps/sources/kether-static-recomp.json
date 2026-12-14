@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "tools81/kether-static-recomp",
+  "name": "kether-static-recomp",
+  "game": "Kether",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Kether (Philips CD-i) for Windows - tools and runtime only, build from your own disc",
+    "license": null,
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "Kether-1.0.0-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

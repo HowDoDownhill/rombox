@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Jazzneo/Hulk2008-Recompiler",
+  "name": "Hulk2008-Recompiler",
+  "game": "The Incredible Hulk",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A self-contained recompiler for The Incredible Hulk (2008) on Xbox 360",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-12-08",
+    "files": {
+      "linux": "hulk2008-recompiler-1.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

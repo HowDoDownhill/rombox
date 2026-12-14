@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Jo5-K/GiveNationaldex---Gen1recomp-mod",
+  "name": "GiveNationaldex---Gen1recomp-mod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental Gen1Recomp mod expanding Pokémon Crystal with a modern National Dex, new Pokémon, types, moves, items, evolutions, abilities, stats, encounters and more. Actively developed and still subject to bugs and changes.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-09-06",
+    "files": {
+      "windows": "givenationaldex-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

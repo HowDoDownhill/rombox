@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "adosudo/nxnative-win",
+  "name": "nxnative-win",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Play your own Nintendo Switch games natively on Windows PCs. Bring your game (NSP files) and your prod.keys; one script turns them into a Windows build (.exe). Not an emulator: the game’s code is recompiled to native x64/ARM64, with graphics rebuilt on Vulkan. No game data included; not affiliated with Nintendo.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "Initial-Release",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "NXNativeWindows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

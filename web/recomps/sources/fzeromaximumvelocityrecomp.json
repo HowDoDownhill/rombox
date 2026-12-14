@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Zaxaerith/FZeroMaximumVelocityRecomp",
+  "name": "FZeroMaximumVelocityRecomp",
+  "game": "F-Zero: Maximum Velocity",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Native Windows x64 recompilation of F-Zero: Maximum Velocity using GBARecomp, featuring recomp-ui.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0-preview",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "FZeroMaximumVelocityRecomp-windows-x64-v0.1.0-preview.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

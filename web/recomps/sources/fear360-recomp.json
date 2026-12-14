@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Juansolo457/fear360-recomp",
+  "name": "F.E.A.R. 360 Recompiled",
+  "game": "F.E.A.R.",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "F.E.A.R. and F.E.A.R. Files (Xbox 360) statically recompiled to run natively on PC: 4K, 120 fps, Linux at 60fps+ Xbox 360 native resolution, controller-first. No game data included; bring your own discs.",
+    "license": "MIT",
+    "stars": 66,
+    "release": "v1.7.0",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "FEAR360-Recompiled-1.7.0-Windows.zip",
+      "linux": "FEAR360-Recompiled-1.7.0-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

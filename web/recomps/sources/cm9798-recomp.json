@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "autopilotxo/CM9798-Recomp",
+  "name": "CM9798-Recomp",
+  "game": "CM9798 as a multiplatform 64-bit game",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of CM9798 as a multiplatform 64-bit game.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "1.10",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "CM9798-Recomp-v110-Windows_x64.zip",
+      "linux": "CM9798-Recomp-v110-Linux_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

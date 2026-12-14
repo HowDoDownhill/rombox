@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "jessicanataliagta/BackStabRecomp",
+  "name": "BackStabRecomp",
+  "game": "BackStab HD",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A Windows x64 port of the Android ARMv7 version of BackStab HD, powered by AndroidRecomp.",
+    "license": "MIT",
+    "stars": 15,
+    "release": "0.1",
+    "released": "2026-07-31",
+    "files": {
+      "windows": "BackstabRecomp.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

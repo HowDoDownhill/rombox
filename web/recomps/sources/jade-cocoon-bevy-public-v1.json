@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ufodriverr/jade-cocoon-bevy-public-v1",
+  "name": "Jade Cocoon on Bevy",
+  "game": "Jade Cocoon: Story of the Tamamayu",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 13,
+    "release": "v1.1.2",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "jade-cocoon-bevy-v1.1.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "itskenny0/titanic-godot",
+  "name": "titanic-godot",
+  "game": "Titanic: Adventure out of Time",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Godot engine for Titanic: Adventure Out of Time, port of dreamREfactory. Bring your own game files.",
+    "license": "GPL-3.0",
+    "stars": 15,
+    "release": "v0.8.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "titanic-windows-x86_64-portable.zip",
+      "linux": "titanic-linux-x86_64-static.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

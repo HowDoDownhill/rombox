@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "masterwebx/gen1recomp-hunt-mode",
+  "name": "gen1recomp-hunt-mode",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "HUNT Mode POC for gen1recomp — play as a Pokemon, hunt Pallet humans. Requires Followers EX. Proof of concept; no guarantee of continued development.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-08-03",
+    "files": {
+      "windows": "HUNT_MODE-0.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-recomp",
+  "name": "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Zen Nihon Joshi Pro Wrestling - Joou Densetsu - Yume no Taikousen (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-0.1.1-windows-x64.zip",
+      "linux": "zen-nihon-joshi-pro-wrestling-joou-densetsu-yume-no-taikousen-0.1.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

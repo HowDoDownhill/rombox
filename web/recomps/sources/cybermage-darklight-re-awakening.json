@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lodilorenzo/cybermage-darklight-re-awakening",
+  "name": "cybermage-darklight-re-awakening",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial CyberMage: Darklight Re-Awakening game-mod — Rust engine, version 1.0.0. Bring your own v1.01F game files.",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "v1.3.0",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "cybermage-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

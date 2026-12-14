@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "loremipsum1077/NSD3Recomp",
+  "name": "NSD3Recomp",
+  "game": "Diablo III: Reaper of Souls - Ultimate Evil Edition",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Diablo III: Eternal Collection rebuilt from its decompiled source code",
+    "license": "GPL-3.0",
+    "stars": 105,
+    "release": "v0.4.60",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "NSD3Recomp-v0.4.60-windows-x64.zip",
+      "linux": "NSD3Recomp-v0.4.60-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

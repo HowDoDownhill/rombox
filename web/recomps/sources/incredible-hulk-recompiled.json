@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "TekRantGaming/incredible-hulk-recompiled",
+  "name": "incredible-hulk-recompiled",
+  "game": "The Incredible Hulk",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Community head start: a ReXGlue PC recompilation base for The Incredible Hulk (Xbox 360). Not a release, untested, the game cannot be finished with it. Fork it, credit TekRantGaming.",
+    "license": "MIT",
+    "stars": 22,
+    "release": "v0.0.1",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "IncredibleHulk-v0.0.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

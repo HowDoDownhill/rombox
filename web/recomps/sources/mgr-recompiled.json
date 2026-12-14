@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ginnfx/MGR-Recompiled",
+  "name": "MGR-Recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.1.7",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "MGR-Recompiled-0.1.7-modtools.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

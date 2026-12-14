@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aoxzh/bayo3-recomp",
   "name": "bayo3-recomp",
-  "game": null,
+  "game": "Bayonetta 3",
   "origin": "switch",
   "igdb": null,
   "found": {

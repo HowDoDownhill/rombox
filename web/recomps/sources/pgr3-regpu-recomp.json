@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "braaap-stututu/PGR3-ReGPU-recomp",
+  "name": "PGR3-ReGPU-recomp",
+  "game": "Project Gotham Racing 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "W.I.P. static recomp of Project Gotham Racing 3 using ReGPU and ReXenon, based off of the PGR4 and FM3 projects",
+    "license": "MIT",
+    "stars": 17,
+    "release": "v0.5.2-beta",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "PGR3-ReGPU-0.5.2-beta-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

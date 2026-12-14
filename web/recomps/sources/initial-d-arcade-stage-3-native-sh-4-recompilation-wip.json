@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "distilledorion-sketch/Initial-D-Arcade-Stage-3-Native-SH-4-Recompilation-WIP-",
+  "name": "Initial-D-Arcade-Stage-3-Native-SH-4-Recompilation-WIP-",
+  "game": "Initial D Arcade Stage 3",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native SH-4 AOT recompilation of Initial D Arcade Stage 3 (NAOMI 2) — BIOS-free Vulkan public early demo (WIP).",
+    "license": null,
+    "stars": 179,
+    "release": "v2489-verified-vulkan-checkpoint",
+    "released": "2026-09-03",
+    "files": {
+      "windows": "Initial.D.Arcade.Stage.3.Recompiled.v2489.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

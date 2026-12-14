@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "josiahg2502-glitch/Smash4PC",
+  "name": "Smash4PC",
+  "game": "Super Smash Bros. for Wii U",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Super Smash Bros. for Wii U, natively on Windows: a static recompilation (bring your own game)",
+    "license": "MIT",
+    "stars": 148,
+    "release": "v0.1.2",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "Smash4PC-v0.1.2-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

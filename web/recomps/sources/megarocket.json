@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "CrossplayGaming/megarocket",
+  "name": "megarocket",
+  "game": "Commander Keen: Invasion of the Vorticons",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "All seven Commander Keen games in one app for Windows and Android - a native port checked against the DOS originals, with widescreen, smooth motion, quicksave, Keen Maker level builder, Keen's Closet and asset packs. Plays YOUR game files; ships none.",
+    "license": "GPL-2.0",
+    "stars": 9,
+    "release": "v2.0.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "Megarocket-2.0.0-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

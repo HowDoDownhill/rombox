@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "tmcleroy/neogecomp",
+  "name": "neogecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial native PC ports of Neo Geo MVS games (static recompilation), with online rollback play, training mode and replays",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.1.0-beta.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Neogecomp-windows-x64.zip",
+      "linux": "Neogecomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

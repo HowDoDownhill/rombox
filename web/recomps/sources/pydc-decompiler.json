@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "jemus17/pydc-decompiler",
+  "name": "pydc-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v1.2.0",
+    "released": "2026-01-27",
+    "files": {
+      "windows": "pydc-decompiler-v1.2.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

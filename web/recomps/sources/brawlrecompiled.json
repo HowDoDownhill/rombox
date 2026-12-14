@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "josiahg2502-glitch/BrawlRecompiled",
+  "name": "BrawlRecompiled",
+  "game": "Super Smash Bros. Brawl",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Super Smash Bros. Brawl (static recompilation): 4K, widescreen, gamepads, and Wii SD mods (Project+, Project+Ex, REX, Brawl Minus, Legacy XP). Bring your own disc.",
+    "license": null,
+    "stars": 257,
+    "release": "v0.5.3",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "BrawlRecompiled-v0.5.3-Windows.zip",
+      "linux": "BrawlRecompiled-v0.5.3-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

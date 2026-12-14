@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "CrownParkComputing/Chihiro-XBERecomp",
+  "name": "Chihiro-XBERecomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "xberecomp in:name"
+    ],
+    "description": "Six experimental Chihiro standalone ports for Linux and Android, with source, APKs, releases and screenshots.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.1.0-preview.1",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "Chihiro-Screenshots.zip",
+      "linux": "GhostSquad-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

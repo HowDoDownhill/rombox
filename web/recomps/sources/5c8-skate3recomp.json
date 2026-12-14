@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "5C8/skate3recomp",
   "name": "skate3recomp",
-  "game": null,
+  "game": "Skate 3",
   "origin": "x360",
   "igdb": null,
   "found": {

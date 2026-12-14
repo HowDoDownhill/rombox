@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Vyzroh/smg2-recomp",
+  "name": "smg2-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation project for Super Mario Galaxy 2 (USA SB4E01, Europe SB4P01, and Japan SB4J01) using DolRecomp and ModernGekko (zero game files)",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SMG2Recomp-v0.1.1-Windows-x64.zip",
+      "linux": "SMG2Recomp-v0.1.1-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

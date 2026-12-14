@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Nostalgia_Realm/Alex-Builds-His-Farm",
+  "host": "gitlab.com",
+  "name": "Alex-Builds-His-Farm",
+  "game": "Playmobil Alex Builds His Farm",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab search:recompiled"
+    ],
+    "description": "Multilingual WebAssembly browser port of Playmobil Alex Builds His Farm, with the original Windows engine and sound DLLs recompiled from x86. Six playable languages. Play: https://games.nostalgiarealm.com/playmobil_alex",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.15",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Alex-Builds-His-Farm-v1.0.15-interface-update.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

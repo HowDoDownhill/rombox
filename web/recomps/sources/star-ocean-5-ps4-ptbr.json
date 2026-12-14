@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "dhverso/star-ocean-5-ps4-ptbr",
+  "name": "star-ocean-5-ps4-ptbr",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Tradução PT-BR de fã do Star Ocean: Integrity and Faithlessness (recompilação PS4RT no PC, e PS4/PS5 versão europeia CUSA03219). Patch xdelta com instalador para Windows e Linux.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.9.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "SO5_PTBR_v1.9.1_Windows.zip",
+      "linux": "SO5_PTBR_v1.9.1_Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

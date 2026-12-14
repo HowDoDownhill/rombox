@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "git-mrjoufflu/pokemon-gen1-recomp-mod-FRQC",
+  "name": "pokemon-gen1-recomp-mod-FRQC",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Language pack Français Québécois pour Pokémon 1ère énération, à utiliser avec Gen1Recomp.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.16",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "translation-qc-1.0.16.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

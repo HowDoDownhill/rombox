@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Adeelshah001/DWG2Recomp",
+  "name": "DWG2Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Dynasty Warriors: Gundam 2 & Gundam Musou 2 Recomp",
+    "license": "GPL-3.0",
+    "stars": 47,
+    "release": "v0.9.6",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "DWG2Recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "mflr0/Arkeyan-Launcher",
+  "name": "Arkeyan-Launcher",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules",
+      "topic:static-recompilation",
+      "\"native port\" in:description"
+    ],
+    "description": "Play Skylanders natively on Windows PC, macOS and Linux: native ports of the Xbox 360 games, built from your own disc. No emulator.",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.10.0b6",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "skylanders-kit-windows-x64.zip",
+      "linux": "skylanders-kit-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

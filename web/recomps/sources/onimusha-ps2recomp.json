@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "FaresAl-jaar/onimusha-ps2recomp",
+  "name": "onimusha-ps2recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Ps2 recompile",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "latest",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "OnimushaPC-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "razzconnect/basara4-native-pc",
+  "name": "basara4-native-pc",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Sengoku Basara 4 Sumeragi Native PC Port & Launcher. Direct x86-64 CPU Execution, Re-implemented PS4 System Contracts & Vulkan Translation by Razz",
+    "license": "GPL-2.0",
+    "stars": 100,
+    "release": "v1.0.9",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "basara4-windows-v1.0.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

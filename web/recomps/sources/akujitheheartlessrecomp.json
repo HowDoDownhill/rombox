@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "fuzzybark/AkujiTheHeartlessRecomp",
+  "name": "AkujiTheHeartlessRecomp",
+  "game": "Akuji the Heartless",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "An open-source native PC recompilation of Akuji: The Heartless, bringing the classic PlayStation game to Windows.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "akuji-recomp-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

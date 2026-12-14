@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "OTPR26/Ocarina-ReTuned",
+  "name": "Ocarina-ReTuned",
+  "game": "The Legend of Zelda: Ocarina of Time 3D",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "OOT3D, recompiled for Windows, Mac, Linux, Android, iOS and Apple TV. A substantially modified TriAevum fork with the Ocarina ReFramed single-screen HUD, and HD dialogue fonts.",
+    "license": null,
+    "stars": 178,
+    "release": "v0.9.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Ocarina-ReTuned-0.9.0-Windows-x64.zip",
+      "linux": "Ocarina-ReTuned-0.9.0-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

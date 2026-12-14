@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "liolu/lego-star-wars-ii-the-original-trilogy-decomp",
+  "name": "lego-star-wars-ii-the-original-trilogy-decomp",
+  "game": "LEGO Star Wars II",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Matching decompilation of LEGO Star Wars II (Nintendo DS, AL7E). No game assets included.",
+    "license": "CC0-1.0",
+    "stars": 6,
+    "release": "runtime-v3",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "native-runtime-3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

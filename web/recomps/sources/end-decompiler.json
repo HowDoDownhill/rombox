@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "JusticeClient/End-Decompiler",
+  "name": "End-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Rat Detector / File Analysis, For minecraft mods, .dll And PE/EXE.  Best for minecraft mod's.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "Decompile",
+    "released": "2026-06-05",
+    "files": {
+      "windows": "EndDecompiler-1.0.0-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

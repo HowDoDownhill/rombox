@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Piggl3s/Thrasher-Recomp",
+  "name": "psxrecomp.ico",
+  "game": "Thrasher Presents: Skate and Destroy",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "PS1 Thrasher Skate and Destroy recomp using psxrecomp",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "thrasher-v0.1.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

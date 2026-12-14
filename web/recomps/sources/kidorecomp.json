@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Lorentz114514/KidoRecomp",
+  "name": "KidoRecomp",
+  "game": "Kido: Ride on Time",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A samlple recomp for PS4 game KIDO:RIDE ON TIME,powered by google antigravity",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.2.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "KidoRecomp-v1.2.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

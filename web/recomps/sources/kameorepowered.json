@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "MaxDeadBear/KameoRePowered",
+  "name": "KameoRePowered",
+  "game": "Kameo: Elements of Power",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Kameo: Elements of Power (Xbox 360) for Windows and Linux, built on the ReXGlue SDK.",
+    "license": null,
+    "stars": 103,
+    "release": "v0.3.4",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "kameorepowered-v0.3.4-windows-x64.zip",
+      "linux": "kameorepowered-v0.3.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

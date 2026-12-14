@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "masterwebx/gen1recomp-access-pc-anywhere",
+  "name": "gen1recomp-access-pc-anywhere",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Access PC Anywhere for gen1recomp",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v1.0.1",
+    "released": "2026-08-02",
+    "files": {
+      "windows": "ACCESS_PC_ANYWHERE-1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

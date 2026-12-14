@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "morerokk/MHGURecomp",
+  "name": "MHGURecomp",
+  "game": "Monster Hunter Generations Ultimate",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of Monster Hunter Generations Ultimate. Requires the game's files to play or build.",
+    "license": "MIT",
+    "stars": 921,
+    "release": "0.22.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Windows-MHGURecomp.0.22.3.zip",
+      "linux": "Linux-MHGURecomp.0.22.3.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "IraFunesto/ToyStoryRacerRecomp",
+  "name": "ToyStoryRacerRecomp",
+  "game": "Toy Story Racer",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 8,
+    "release": "v0.4.3",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "tsr-0.4.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

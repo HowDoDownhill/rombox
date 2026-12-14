@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Armored-Warriors-Recomp-",
+  "name": "Armored Warriors Recomp",
+  "game": "Armored Warriors",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of Armored Warriors (Capcom, 1994, CPS-2 arcade beat 'em up), made by static recompilation with cps2recomp. Bring your own ROM set; not affiliated with Capcom.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "Armored-Warriors-windows-x64.zip",
+      "linux": "Armored-Warriors-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

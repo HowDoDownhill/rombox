@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gusdslara/supermonkeyballjr-recomp",
+  "name": "supermonkeyballjr-recomp",
+  "game": "Super Monkey Ball Jr.",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Super Monkey Ball Jr. (GBA) static recompilation for Wear OS, Android, desktop, iOS and web. Gyro tilt controls. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.4",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "smbjr-v1.0.4-windows-x86_64.zip",
+      "linux": "smbjr-v1.0.4-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "MatyMeatBoy/ReKHCoM",
+  "name": "ReKHCoM",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Kingdom Hearts: Chain of Memories for PC and browser (Web Alpha). Widescreen and ultrawide, EU/US/JP cartridges, HD text and optional touch controls.",
+    "license": "NOASSERTION",
+    "stars": 100,
+    "release": "v2.17",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "ReKHCoM-v2.17-windows-x86-x64.zip",
+      "linux": "ReKHCoM-v2.17-linux-x86-x64-desktop-steamdeck.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

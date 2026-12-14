@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "andrei-drexler/ironwail",
+  "name": "ironwail",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "High-performance QuakeSpasm fork",
+    "license": "GPL-2.0",
+    "stars": 1173,
+    "release": "v0.8.2",
+    "released": "2026-08-11",
+    "files": {
+      "windows": "ironwail-0.8.2-win64.zip",
+      "linux": "ironwail-0.8.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of sezero/quakespasm"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

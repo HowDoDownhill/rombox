@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "ps4star/AlbaRecomp",
+  "name": "AlbaRecomp",
+  "game": "Final Fantasy XIII-2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "AlbaRecomp: builds FINAL FANTASY XIII-2 from your Steam copy. Compiles for native Windows, macOS, or Linux (ARM64 Supported).",
+    "license": "NOASSERTION",
+    "stars": 95,
+    "release": "v19",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "AlbaRecomp-v19-windows-x64.zip",
+      "linux": "AlbaRecomp-v19-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

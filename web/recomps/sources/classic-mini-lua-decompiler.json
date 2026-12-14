@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "DefKorns/classic-mini-lua-decompiler",
+  "name": "classic-mini-lua-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1",
+    "released": "2019-09-21",
+    "files": {
+      "windows": "lua-decrypter.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

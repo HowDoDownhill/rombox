@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mstan/EmeraldRecomp",
+  "name": "EmeraldRecomp",
+  "game": "Pokemon Emerald",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Pokémon Emerald recompiled for the Game Boy Advance using gbarecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 69,
+    "release": "v0.1.9",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "EmeraldRecomp-emerald-windows-x64-v0.1.9.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

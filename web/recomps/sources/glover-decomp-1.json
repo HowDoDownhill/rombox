@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "djsaunde/glover-decomp-1",
+  "name": "glover-decomp-1",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "toolchain",
+    "released": "2026-03-21",
+    "files": {
+      "linux": "kmc-gcc-2.7.2-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

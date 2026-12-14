@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "dalves408/mvsc2-recomp",
+  "name": "mvsc2-recomp",
+  "game": "Marvel vs. Capcom 2: New Age of Heroes",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Marvel vs Capcom 2 OG Xbox Recomp to Windows PC",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v1.0.9",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "MvC2-v1.0.9-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

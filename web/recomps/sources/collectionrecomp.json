@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "SatellaGuyAlt/CollectionRecomp",
+  "name": "CollectionRecomp",
+  "game": "Super Mario All-Stars",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation of the Japanese version of Super Mario All-Stars, made with SNESRecomp",
+    "license": null,
+    "stars": 1,
+    "release": "0.3",
+    "released": "2026-10-06",
+    "files": {
+      "windows": "CollectionRecomp-0.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

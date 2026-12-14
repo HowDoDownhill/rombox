@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ArtanVergil/RivalsRecomp.github.io",
+  "name": "RivalsRecomp.github.io",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "realease",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "RivalsRecomp.part.1.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

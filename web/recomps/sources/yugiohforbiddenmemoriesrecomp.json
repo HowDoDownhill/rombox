@@ -1,0 +1,31 @@
+{
+  "status": "rejected",
+  "repo": "Unchiga/YuGiOhForbiddenMemoriesRecomp",
+  "name": "YuGiOhForbiddenMemoriesRecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Yu-Gi-Oh! Forbidden Memories (PS1) into a native executable - with a live duel-rank meter, a fusion assistant, adjustable card drops and a cheat menu. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 152,
+    "release": "v0.6.2",
+    "released": "2026-09-20",
+    "files": {
+      "windows": "ygofm-0.6.2-win-x64.zip",
+      "linux": "ygofm-0.6.2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

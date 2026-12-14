@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mikeflare007/wwe2k14-recomp",
   "name": "wwe2k14-recomp",
-  "game": null,
+  "game": "WWE 2K14",
   "origin": "x360",
   "igdb": null,
   "found": {

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/tenchu-2-birth-of-the-stealth-assassins-recomp",
+  "name": "tenchu-2-birth-of-the-stealth-assassins-recomp",
+  "game": "Tenchu 2: Birth of the Stealth Assassins",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Tenchu 2: Birth of the Stealth Assassins (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "tenchu-2-birth-of-the-stealth-assassins-0.1.0-windows-x64.zip",
+      "linux": "tenchu-2-birth-of-the-stealth-assassins-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

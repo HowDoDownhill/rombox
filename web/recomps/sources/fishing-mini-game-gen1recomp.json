@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "harryw4444/fishing_mini_game_gen1recomp",
+  "name": "fishing_mini_game_gen1recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Fishing Mini Game for bryanthaboi's Gen1Recomp Project",
+    "license": null,
+    "stars": 3,
+    "release": "v1.1.0",
+    "released": "2026-08-11",
+    "files": {
+      "windows": "Fishing_Mini_Game_v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

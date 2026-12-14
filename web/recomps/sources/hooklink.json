@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dsi-hub/HookLink",
+  "name": "HookLink",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "The Legend of Zelda: Ocarina of Time (Switch 2 Edition) on iPhone, built on your Mac from your own copy of the game",
+    "license": "MIT",
+    "stars": 171,
+    "release": "v6.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "HookLink.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

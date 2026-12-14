@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "hitagila/MarathonRecomp-PS5",
+  "name": "MarathonRecomp-PS5",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native PS5 port of MarathonRecomp (Sonic the Hedgehog 2006). Bring your own game files.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "PPSA90606.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

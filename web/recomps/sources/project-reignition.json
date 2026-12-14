@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "kumapauz/project-reignition",
+  "name": "project-reignition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The Sonic and the Secret Rings fan-remake.",
+    "license": "NOASSERTION",
+    "stars": 322,
+    "release": "v0.4.2",
+    "released": "2025-09-20",
+    "files": {
+      "windows": "Project.Reignition.Windows.v0.4.2.zip",
+      "linux": "Project.Reignition.Linux.v0.4.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

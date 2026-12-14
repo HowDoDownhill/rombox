@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Blizz127/Brave-Fencer-Musashi-decomp-port",
+  "name": "Brave-Fencer-Musashi-decomp-port",
+  "game": "Brave Fencer Musashi",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "release": "bfm-desktop-f477c4d1d",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "bfm-f477c4d1d-windows-x64.zip",
+      "linux": "bfm-f477c4d1d-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

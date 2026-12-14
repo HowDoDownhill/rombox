@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "dr-pepper-408/ff1-recomp",
+  "name": "ff1-recomp",
+  "game": "Final Fantasy",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A native C99 port of Final Fantasy (NES), routine by routine from the disassembly, with a LÖVE front end and an HD-2D-style 3D view. Needs your own ROM.",
+    "license": "MIT",
+    "stars": 11,
+    "release": "0.1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "FF1-recomp-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

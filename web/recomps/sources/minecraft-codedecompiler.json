@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "NovaStepStudio/Minecraft-CodeDecompiler",
+  "name": "Minecraft-CodeDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Un programa que descompila y recupera el codigo \"original\" de minecraft 1.0 asta la 1.21.11",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "minecraftdecompiler-windows-amd64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

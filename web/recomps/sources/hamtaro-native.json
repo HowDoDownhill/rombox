@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "josealmon/hamtaro-native",
+  "name": "hamtaro-native",
+  "game": "Hamtaro: Ham-Ham Heartbreak",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Hamtaro: Ham-Ham Heartbreak for Game Boy Advance. Requires a player-supplied European ROM.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "Hamtaro-Ham-Ham-Heartbreak-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

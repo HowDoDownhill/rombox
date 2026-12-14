@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/DK2SNSRecomp",
+  "name": "Donkey Kong Country 2 Recomp",
+  "game": "Donkey Kong Country 2: Diddy's Kong Quest",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Donkey Kong Country 2 PC Recomp",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v0.2.2",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "donkeykongcountry2-0.2.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "captaineos/jill-of-the-jungle-recomp",
+  "name": "jill-of-the-jungle-recomp",
+  "game": "Jill of the Jungle: The Complete Trilogy",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Jill of the Jungle (1992) trilogy, recompiled from the DOS executables to run natively on Windows: 120 FPS, integer scaling, widescreen, 75% view zoom, controllers.",
+    "license": "MPL-2.0",
+    "stars": 3,
+    "release": "v1.0.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Jill-of-the-Jungle-Recomp-v1.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

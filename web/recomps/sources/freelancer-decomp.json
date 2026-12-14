@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "FreelancerDecomp/Freelancer-Decomp",
+  "name": "Freelancer-Decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Source code of Freelancer (2003) restored from original binaries",
+    "license": "Unlicense",
+    "stars": 74,
+    "release": "1.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Freelancer.Decomp.1.0.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

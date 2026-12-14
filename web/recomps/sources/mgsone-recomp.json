@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "coccofresco/mgsone-recomp",
+  "name": "mgsone-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Midnight Ghost Stone: a native Metal Gear Solid PS1 recompilation with original-asset Vulkan presentation. Experimental alpha.",
+    "license": "NOASSERTION",
+    "stars": 31,
+    "release": "alpha.1",
+    "released": "2026-10-10",
+    "files": {
+      "windows": "mgsone-recomp-alpha.1-windows-x86_64.zip",
+      "linux": "mgsone-recomp-alpha.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

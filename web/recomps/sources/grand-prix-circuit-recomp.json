@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "UgaTEC/grand-prix-circuit-recomp",
+  "name": "grand-prix-circuit-recomp",
+  "game": "Grand Prix Circuit",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Grand Prix Circuit (1988) native 64-bit recompilation in Rust with 60 FPS spatial interpolation and Commodore 64 mode.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "GrandPrixCircuit_Windows_x64.zip",
+      "linux": "GrandPrixCircuit_Linux_x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

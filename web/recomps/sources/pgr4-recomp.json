@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "beatrixzy/PGR4-Recomp",
+  "name": "PGR4-Recomp",
+  "game": "Project Gotham Racing 4",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A Recompilation of Project Gotham Racing 4",
+    "license": "MIT",
+    "stars": 298,
+    "release": "v2.0.2",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "PGR4-Recomp-v2.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

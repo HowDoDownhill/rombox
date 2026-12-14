@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SCOPIC64/sm64ds-coop-port",
+  "name": "sm64ds-coop-port",
+  "game": "Super Mario 64 DS",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "SM64DS co-op PC port (mods, Lua, cameras, lobby)",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.5.7-menu-preview.6",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "SM64DS-Coop-0.5.7-menu-preview.6-Windows-x86.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

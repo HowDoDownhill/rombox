@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "elipp/ctr-rs",
   "name": "ctr-rs",
-  "game": null,
+  "game": "Crash Team Racing",
   "origin": "ps1",
   "igdb": null,
   "found": {

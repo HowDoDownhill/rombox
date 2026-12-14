@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "maluramichael/re-stta",
+  "name": "re-stta",
+  "game": "Starship Troopers: Terran Ascendancy",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Full reverse engineering of Starship Troopers: Terran Ascendancy (2000), rebuilding the game function by function into a native executable",
+    "license": "Apache-2.0",
+    "stars": 8,
+    "release": "v0.3.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "restta-setup-0.3.2.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

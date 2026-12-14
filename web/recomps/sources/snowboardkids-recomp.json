@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "HikariLucy/SnowboardKids-Recomp",
   "name": "SnowboardKids-Recomp",
-  "game": null,
+  "game": "Snowboard Kids",
   "origin": "n64",
   "igdb": null,
   "found": {

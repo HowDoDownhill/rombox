@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "coop-deluxe/sm64coopdx",
+  "name": "sm64coopdx",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An official continuation of https://github.com/djoslin0/sm64ex-coop on sm64coopdx for the enhancements and progress it already has.",
+    "license": null,
+    "stars": 1597,
+    "release": "v1.5.1",
+    "released": "2026-06-01",
+    "files": {
+      "windows": "sm64coopdx_Windows.zip",
+      "linux": "sm64coopdx_Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "leonidagta6/leonida-pcgta6",
+  "name": "leonida-pcgta6",
+  "game": "leonida-gta6 documents the Project Leonida",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "leonida-gta6 documents the Project Leonida static recompilation and Vulkan translation architecture for native x86-64 desktop execution, shader-cache profiling, and hardware readiness checks.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "leonida-r1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "leonida-gta6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

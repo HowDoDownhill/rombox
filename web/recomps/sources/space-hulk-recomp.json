@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ONLYUSEmeFEET/space-hulk-recomp",
+  "name": "space-hulk-recomp",
+  "game": "Space Hulk: Vengeance of the Blood Angels",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Accurate native Windows 11 x64 recompilation of Space Hulk: Vengeance of the Blood Angels (1996 PC)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v3.0.0-enhanced",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "space-hulk-votba-recomp-v3.0.0-enhanced-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "760hdz-creator/Project-Underground",
+  "name": "Project-Underground",
+  "game": "Tony Hawk's Underground",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Project Underground: native PC port by static recompilation. Bring your own game disc.",
+    "license": null,
+    "stars": 6,
+    "release": "v0.1.9",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "ProjectUnderground-0.1.9-Windows-x64.zip",
+      "linux": "ProjectUnderground-Linux-x64-0.1.9.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

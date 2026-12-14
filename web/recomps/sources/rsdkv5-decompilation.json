@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "RSDKModding/RSDKv5-Decompilation",
+  "name": "RSDKv5-Decompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "A complete decompilation of Retro Engine (v5)",
+    "license": "NOASSERTION",
+    "stars": 593,
+    "release": "v1.1.1",
+    "released": "2025-11-01",
+    "files": {
+      "windows": "v5-windows-x64.zip",
+      "linux": "v5-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

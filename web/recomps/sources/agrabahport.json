@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "testsenvergonha-sys/AgrabahPort",
+  "name": "AgrabahPort",
+  "game": "Disney's Aladdin",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Disney's Aladdin (SNES, 1993) built with SNESRecomp — No ROM or copyrighted assets included.",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "release": "v1.0.1",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "agrabahport-1.0.1-windows-x64.zip",
+      "linux": "agrabahport-1.0.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

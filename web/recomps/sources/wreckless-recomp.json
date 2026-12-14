@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "AntAir267/wreckless-recomp",
+  "name": "wreckless-recomp",
+  "game": "Wreckless: The Yakuza Missions",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Wreckless: The Yakuza Missions (Xbox, 2002) statically recompiled for Linux. Bring your own copy of the game.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.0-alpha",
+    "released": "2026-11-01",
+    "files": {
+      "linux": "Wreckless_Recompiled-0.1.0-alpha-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

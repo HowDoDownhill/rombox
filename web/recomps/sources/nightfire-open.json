@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "noodlecollie/nightfire-open",
+  "name": "nightfire-open",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open source Goldsrc-based mod replicating 007 Nightfire.",
+    "license": "NOASSERTION",
+    "stars": 44,
+    "release": "v7",
+    "released": "2025-10-21",
+    "files": {
+      "windows": "nightfire-open_v7_dedicated_server_windows.zip",
+      "linux": "nightfire-open_v7_dedicated_server_linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "musicman3569/monuments-of-mars-sdl",
+  "name": "monuments-of-mars-sdl",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native port to C of the original Monuments of Mars DOS game series, using SDL",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "MonumentsOfMars-win64.zip",
+      "linux": "MonumentsOfMars-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

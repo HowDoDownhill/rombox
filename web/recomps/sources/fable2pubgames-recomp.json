@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MGRayd/Fable2PubGames-Recomp",
+  "name": "Fable2PubGames-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Fable II Pub Games for Windows using ReXGlue",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "Fable2PubGames-Recomp-v0.1.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

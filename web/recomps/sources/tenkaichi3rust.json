@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "JulioHeroZ/Tenkaichi3Rust",
+  "name": "Tenkaichi3Rust",
+  "game": "Dragon Ball Z: Budokai Tenkaichi 3",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Dragon Ball Z Budokai Tenkaichi 3 de PC em Rust, a partir da sua própria imagem do disco (instalador jogador/desenvolvedor, formatos abertos)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.2",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "Instalar.Tenkaichi.3.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

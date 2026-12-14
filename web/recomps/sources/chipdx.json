@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "CasualX/chipdx",
+  "name": "chipdx",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Modern browser-playable Chip’s Challenge remaster with touch, gamepad and mobile support.",
+    "license": "NOASSERTION",
+    "stars": 17,
+    "release": "v2026-11",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "chipdx-windows.zip",
+      "linux": "ChipDX-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

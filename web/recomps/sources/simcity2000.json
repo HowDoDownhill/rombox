@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/simcity2000",
+  "name": "simcity2000",
+  "game": "SimCity 2000",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of SimCity 2000 (Maxis, Windows 95 edition) into native C. Part of the pcrecomp family.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.4.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "SimCity2000-Recomp-Installer-windows-x64.exe",
+      "linux": "SimCity2000-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

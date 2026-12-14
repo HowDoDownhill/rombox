@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "mscproductions23/conker-recomp-netplay",
+  "name": "conker-recomp-netplay",
+  "game": "Conker's Bad Fur Day",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Conker's Bad Fur Day: Recompiled fork, adding online multiplayer (WIP, private)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "netplay-0.1.6-7",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "ConkerRecompiled-netplay-0.1.6-7-Windows.zip",
+      "linux": "ConkerRecompiled-netplay-0.1.6-7-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

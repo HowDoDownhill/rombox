@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/GBTGhoulies--QilinRecomp",
+  "name": "GBTGhoulies--QilinRecomp",
+  "game": "Grabbed by the Ghoulies",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of Grabbed by the Ghoulies (Xbox) by static recompilation: ultrawide, high frame rates, SMAA, FSR 1, texture packs.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.52.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "GBTGhoulies--QilinRecomp-0.52.1-windows-x64.zip",
+      "linux": "GBTGhoulies--QilinRecomp-0.52.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

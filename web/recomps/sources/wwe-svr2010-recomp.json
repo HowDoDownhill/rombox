@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "nefariousjosiah/WWE-SVR2010-RECOMP",
+  "name": "WWE-SVR2010-RECOMP",
+  "game": "WWE SmackDown vs. Raw 2010",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of WWE SmackDown vs. Raw 2010, working on Windows & Linux.",
+    "license": "GPL-3.0",
+    "stars": 50,
+    "release": "v3.0.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SVR2010-NATIVE.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

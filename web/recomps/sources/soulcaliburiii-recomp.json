@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "TheBozos/SoulCaliburIII_Recomp",
+  "name": "SoulCaliburIII_Recomp",
+  "game": "SoulCalibur III",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Soulcalibur III (USA) static recompilation with PS2Recomp - configs, overrides, notes (no game data)",
+    "license": "NOASSERTION",
+    "stars": 44,
+    "release": "v0.4.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SoulCaliburIII_Recomp-0.4.2.zip",
+      "linux": "SoulCaliburIII_Recomp-0.4.2-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

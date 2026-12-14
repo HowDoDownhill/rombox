@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "masterwebx/gen1recomp-multi-save-slots",
+  "name": "gen1recomp-multi-save-slots",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Multiple Save Slots for gen1recomp",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v1.0.0",
+    "released": "2026-08-02",
+    "files": {
+      "windows": "MULTI_SAVE_SLOTS-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

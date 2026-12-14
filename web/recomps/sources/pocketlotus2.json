@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Buyukcaglar/PocketLotus2",
+  "name": "PocketLotus2",
+  "game": "Lotus Turbo Challenge 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Lotus Turbo Challenge 2 (Acorn Archimedes) statically recompiled for the Analogue Pocket on openfpgaOS, with two-Pocket link cable play. Bring your own disks.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v1.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "PocketLotus2-1.0-core-without-game.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

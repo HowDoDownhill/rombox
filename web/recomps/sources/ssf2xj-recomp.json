@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "andreoka-debug/ssf2xj-recomp",
+  "name": "ssf2xj-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental Windows recompilation of Super Street Fighter II X with widescreen fight stages and training tools. Bring your own ROMs.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v0.1.1-preview",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "SSF2X-Recomp-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "hk21x/pgr2-recomp",
+  "name": "Project Gotham Racing 2 recomp",
+  "game": "Project Gotham Racing 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Project Gotham Racing 2 recompilation for a native PC port.",
+    "license": null,
+    "stars": 144,
+    "release": "v1.6.4",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "PGR2Launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

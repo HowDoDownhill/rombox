@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "sabishii-bit/Gauntlet-Dark-Legacy-PC-Port",
+  "name": "Gauntlet-Dark-Legacy-PC-Port",
+  "game": "Gauntlet Dark Legacy",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Fan-made unofficial PC port of Gauntlet: Dark Legacy",
+    "license": "NOASSERTION",
+    "stars": 44,
+    "release": "v4.0.0-alpha.3",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "GauntletDarkLegacy-4.0.0-alpha.3-windows-x64-runtime.zip",
+      "linux": "GauntletDarkLegacy-4.0.0-alpha.3-linux-x64-runtime.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

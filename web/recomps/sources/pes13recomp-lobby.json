@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "drackotacoz-spec/PES13Recomp-Lobby",
+  "name": "PES13Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Vista previa para Windows del lobby y chat de PES13Recomp.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.5.10-red",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "PES13-Preview-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

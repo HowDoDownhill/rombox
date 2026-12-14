@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "cheviman/segasonic-port",
+  "name": "segasonic-port",
+  "game": "SegaSonic the Hedgehog",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native port of SegaSonic The Hedgehog (Sega arcade, 1993) for PC and consoles, built on the verified C decompilation cheviman/segasonic-decomp. Bring your own ROM.",
+    "license": "BSD-3-Clause",
+    "stars": 64,
+    "release": "v1.5.0",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "segasonic-windows-x64.zip",
+      "linux": "segasonic-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

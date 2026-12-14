@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "IgnacioLeivaP/m12-nx",
+  "name": "m12-nx",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Magic: The Gathering - Duels of the Planeswalkers 2012 for Nintendo Switch. ReXGlue static recompilation; source and installer only.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.1.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "mtg12-nx-v1.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

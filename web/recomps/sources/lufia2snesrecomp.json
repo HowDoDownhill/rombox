@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Cellenseres/Lufia2SNESRecomp",
+  "name": "Lufia II Recompiled",
+  "game": "Lufia II: Rise of the Sinistrals",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 20,
+    "release": "v0.9.2",
+    "released": "2026-09-17",
+    "files": {
+      "windows": "Lufia2Recomp-windows-x64.zip",
+      "linux": "Lufia2Recomp-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

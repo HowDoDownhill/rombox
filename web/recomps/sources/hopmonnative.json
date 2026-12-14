@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Exo-MDR-CD2000/HopmonNative",
+  "name": "HopmonNative",
+  "game": "Hopmon",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Unofficial native port of Hopmon (2001) using SDL3 + OpenGL. Requires your own copy of the original game.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.3.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "HopmonNative-1.3.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omarma/tekken3-expanded",
+  "name": "tekken3-expanded",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Tekken 3 with Tekken Tag Tournament and beyond: the 18 TTT characters playable in every mode, TTT movesets and models for Tekken 3's cast, TTT and arcade stages with their music, TTT endings, and the first Tekken 5 DR content. Windows, macOS, Linux, Android. Built from your own discs and ROMs.",
+    "license": "NOASSERTION",
+    "stars": 179,
+    "release": "v1.6.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Tekken3Expanded-1.6.0-Windows.zip",
+      "linux": "Tekken3Expanded-1.6.0-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

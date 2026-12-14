@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "rafael-fj/mtf-recompiled",
+  "name": "mtf-recompiled",
+  "game": "Mario Tennis Fever",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 49,
+    "release": "v1.0.2",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "internal-updater-v1.0.2-win64.zip",
+      "linux": "MTF-Recomp-v1.0.2-Linux-x64-Experimental.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

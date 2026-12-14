@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Grissyelda/dx-rust",
+  "name": "dx-rust",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "A ground-up rewrite of the original Deux Ex in Rust for Bevy",
+    "license": "GPL-3.0",
+    "stars": 105,
+    "release": "v0.14.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "dxrust-14-windows.zip",
+      "linux": "dxrust-14-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

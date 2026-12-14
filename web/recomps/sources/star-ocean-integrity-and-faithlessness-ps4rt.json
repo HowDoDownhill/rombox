@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "HekamiAeon/Star-Ocean-Integrity-and-Faithlessness-PS4RT",
+  "name": "Star-Ocean-Integrity-and-Faithlessness-PS4RT",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Star Ocean 5 Compatibility Runtime for PC (Linux) through PS4RT",
+    "license": "GPL-2.0",
+    "stars": 34,
+    "release": "v1.3",
+    "released": "2026-11-27",
+    "files": {
+      "linux": "star-ocean-5-ps4rt-linux-x86_64-e66d654.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

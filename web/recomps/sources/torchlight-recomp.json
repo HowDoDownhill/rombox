@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "YaPeL/torchlight-recomp",
+  "name": "Torchlight Recomp",
+  "game": "Torchlight",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of torchlight360 using rexglue",
+    "license": "GPL-3.0",
+    "stars": 20,
+    "release": "v1.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Torchlight-Recomp-v1.1.0-x86_64.zip",
+      "linux": "Torchlight-Recomp-v1.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

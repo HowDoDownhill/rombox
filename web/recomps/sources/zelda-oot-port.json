@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ZuanCrisp/Zelda-OOT-Port",
+  "name": "Zelda-OOT-Port",
+  "game": "Legend of Zelda: Ocarina of Time",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of The Legend of Zelda: Ocarina of Time to native Windows x86-64, with a Vulkan renderer. Dump your own Switch Game.",
+    "license": "GPL-3.0",
+    "stars": 47,
+    "release": "v3.0.2",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "Hookshot-v3.0.2-Windows-x64.zip",
+      "linux": "Hookshot-v3.0.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

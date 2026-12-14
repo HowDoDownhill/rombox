@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Arkana-Mechanika-Studios/wizards-and-warriors-enhanced",
+  "name": "wizards-and-warriors-enhanced",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An enhanced rewrite of Wizards & Warriors (2000) in C# — needs your own copy of the game",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.1.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "WizardsAndWarriorsEnhanced-1.1.2-win-x64.zip",
+      "linux": "WizardsAndWarriorsEnhanced-1.1.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

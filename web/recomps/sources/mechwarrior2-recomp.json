@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/mechwarrior2-recomp",
+  "name": "mechwarrior2-recomp",
+  "game": "MechWarrior 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of MechWarrior 2 (Titanium Trilogy: MW2, Ghost Bear's Legacy, Mercenaries) to native C on pcrecomp. Bring your own discs.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "MW2-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/F-Zero-Recomp",
+  "name": "F-Zero-Recomp",
+  "game": "Nintendo’s classic SNES racer F-Zero",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made recompilation of Nintendo’s classic SNES racer F-Zero. Race futuristic tracks at high speeds while mastering turns and managing your machine’s power. Requires your own legally obtained ROM. Windows supported; Steam Deck/Linux may work through Wine or Proton.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "Recomp",
+    "released": "2026-08-27",
+    "files": {
+      "windows": "F-ZeroRecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

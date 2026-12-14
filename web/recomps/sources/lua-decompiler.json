@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "jte/lua-decompiler",
+  "name": "lua-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Lua decompiler and deobfuscator for Lua 5.1-5.5 (.luac), LuaJIT and Luau (Roblox) bytecode, written in Rust. Try it online in your browser - runs locally via WebAssembly.",
+    "license": "Apache-2.0",
+    "stars": 5,
+    "release": "v0.6.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "lua-decompiler-v0.6.0-windows-x64.zip",
+      "linux": "lua-decompiler-v0.6.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

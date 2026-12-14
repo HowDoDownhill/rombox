@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mr.wifi1143/LZA-Recomp",
+  "host": "gitlab.com",
+  "name": "LZA-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab search:recomp"
+    ],
+    "description": "Static recompilations of Pokémon Legends: Z-A and Legends: Arceus for PC. No game files included: bring your own dump.",
+    "license": "MIT",
+    "stars": 19,
+    "release": "LegendsZA-v1.3.1",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "LZA-Recomp-ZA-windows-x64-v1.3.1.zip",
+      "linux": "LZA-Recomp-ZA-linux-x86_64-v1.3.1.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

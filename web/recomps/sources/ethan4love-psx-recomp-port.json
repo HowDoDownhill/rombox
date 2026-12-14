@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ethan4love/psx-recomp-port",
+  "host": "gitlab.com",
+  "name": "psx-recomp-port",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab search:recomp"
+    ],
+    "description": "Native PC port of a PlayStation game via static recompilation. Ships no game content; you supply your own disc.",
+    "license": null,
+    "stars": 5,
+    "release": "v0.3.5",
+    "released": "2026-09-04",
+    "files": {
+      "windows": "digimon-world-0.3.5-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

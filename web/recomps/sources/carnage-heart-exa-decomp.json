@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ComfyShorts/Carnage-Heart-EXA-Decomp",
+  "name": "Carnage-Heart-EXA-Decomp",
+  "game": "Carnage Heart EXA",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "decomp in:name"
+    ],
+    "description": "Non-matching decompilation of Carnage Heart EXA (PSP) and a native Windows/Linux port on SDL3. Bring your own legally dumped copy; no game files included.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.2.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "CarnageHeartEXA-v0.2.0-windows-x86.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

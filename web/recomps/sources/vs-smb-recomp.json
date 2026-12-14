@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "jsp244/vs-smb-recomp",
   "name": "vs-smb-recomp",
-  "game": null,
+  "game": "VS. Super Mario Bros.",
   "origin": "nes",
   "igdb": null,
   "found": {

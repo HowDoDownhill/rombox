@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "timftw21/smbd-recompilation",
+  "name": "smbd-recompilation",
+  "game": "Super Monkey Ball Deluxe",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Super Monkey Ball Deluxe for the original Xbox.",
+    "license": "GPL-3.0",
+    "stars": 22,
+    "release": "v1.1.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "smbd-1.1.0-windows-x64-setup.exe",
+      "linux": "smbd-1.1.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

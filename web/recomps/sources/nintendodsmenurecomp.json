@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mstan/NintendoDSMenuRecomp",
+  "name": "NintendoDSMenuRecomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Nintendo DS firmware menu consumer of ndsrecomp",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "NintendoDSMenuRecomp-windows-x64-v0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

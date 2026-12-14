@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Dragon-Warrior-I-II-Recomp",
+  "name": "Dragon-Warrior-I-II-Recomp",
+  "game": "Dragon Warrior I & II for Game Boy Color",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made recompilation of Dragon Warrior I & II for Game Boy Color. Requires the user's own legally obtained ROM. No copyrighted ROM or Enix/Square Enix assets are included. Supports fullscreen with Alt+Enter, keyboard controls, and community contributions. Switch 2 support may be considered.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "recomp",
+    "released": "2026-08-28",
+    "files": {
+      "windows": "Dragon.Warrior.I.II.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

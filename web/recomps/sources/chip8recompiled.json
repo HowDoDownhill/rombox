@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "arcanite24/chip8recompiled",
+  "name": "chip8recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation toolchain for CHIP-8 ROMs that transforms bytecode into native executables.",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v0.8.0",
+    "released": "2026-01-03",
+    "files": {
+      "windows": "chip8recomp-v0.8.0-windows-x64.zip",
+      "linux": "chip8recomp-v0.8.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a recompiler or toolchain, not a recomp of a game."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ADHD-TISM/Dave-Mirra-Maximum-Remix-Recomp",
+  "name": "Dave-Mirra-Maximum-Remix-Recomp",
+  "game": "Dave Mirra Freestyle BMX: Maximum Remix",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Dave Mirra Freestyle BMX: Maximum Remix (PS1) for Windows and Linux: its own launcher releases and RecompLauncher entry. Source: ADHD-TISM/Dave-Mirra-Recomp. Bring your own disc image.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.2.13",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DaveMirraMaximumRemix-v1.2.13-Windows-x64.zip",
+      "linux": "DaveMirraMaximumRemix-v1.2.13-Linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

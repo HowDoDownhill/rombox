@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/racer",
+  "name": "racer",
+  "game": "Star Wars: Episode I - Racer",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Star Wars Episode I: Racer - N64 Static Recompilation",
+    "license": "NOASSERTION",
+    "stars": 32,
+    "release": "v0.4.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "Racer-Builds-Installer-windows-x64.exe",
+      "linux": "Racer-Builds-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

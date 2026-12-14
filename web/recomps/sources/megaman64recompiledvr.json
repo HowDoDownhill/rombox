@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "randygil/MegaMan64RecompiledVR",
+  "name": "MegaMan64RecompiledVR",
+  "game": "Mega Man 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Mega Man 64 Recompiled with a first person VR mode for Meta Quest and PC VR (OpenXR)",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.9.1-vr1",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "MegaMan64RecompiledVR-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

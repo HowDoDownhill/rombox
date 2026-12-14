@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mstan/PokemonRedAndBlueRecomp",
+  "name": "PokemonRedAndBlueRecomp",
+  "game": "Pokémon Red & Blue",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Pokémon Red & Blue recompiled for the Game Boy using a fork of gb-recompiled · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v0.2.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "pokemon-red-blue.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

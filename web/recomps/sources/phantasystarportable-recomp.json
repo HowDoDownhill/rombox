@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Vorlain/PhantasyStarPortable-Recomp",
+  "name": "PhantasyStarPortable-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Combined native PC static recompilation and WPF launcher for Phantasy Star Portable (ULUS-10410) and Phantasy Star Portable 2 (ULUS-10529). Features 1-click ISO-to-EXE auto-building, HD rendering, 60 FPS interpolation, right-stick camera, mods, and single-port TCP multiplayer with ZeroTier and UPnP port forwarding.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.1.3",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "PhantasyStarPortable1+2_Online_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

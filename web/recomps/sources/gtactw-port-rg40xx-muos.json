@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Mysterious-Still-787/-GTACTW-Port-RG40XX-MuOS",
+  "name": "-GTACTW-Port-RG40XX-MuOS",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Public release of the GTA: Chinatown Wars port for MuOS on H700 Devices. Original port made for the R36S by Mafradon, all credits go to him, i only recompiled it to run on H700 and MuOS.",
+    "license": null,
+    "stars": 1,
+    "release": "1.2",
+    "released": "2026-06-13",
+    "files": {
+      "windows": "GTA.Chinatown.Wars.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

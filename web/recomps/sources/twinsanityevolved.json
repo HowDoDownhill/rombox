@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "menaman123/TwinsanityEvolved",
+  "name": "TwinsanityEvolved",
+  "game": "Crash Twinsanity",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "PC Port of Crash Twinsanity ",
+    "license": "NOASSERTION",
+    "stars": 59,
+    "release": "v0.9.3",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "twinsanityevolved-launcher-windows-x64.zip",
+      "linux": "twinsanityevolved-v0.9.3-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

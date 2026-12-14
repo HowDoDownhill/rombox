@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "GameRecomp/WarioLand3Recomp",
   "name": "WarioLand3Recomp",
-  "game": null,
+  "game": "Wario Land 3",
   "origin": "gb",
   "igdb": null,
   "found": {

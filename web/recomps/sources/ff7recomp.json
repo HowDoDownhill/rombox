@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jcoker85/FF7Recomp",
+  "name": "FF7Recomp",
+  "game": "Final Fantasy VII",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Final Fantasy 7 recomp using psxrecomp",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "FF7Recomp-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

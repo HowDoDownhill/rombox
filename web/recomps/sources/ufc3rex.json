@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "360recomper/UFC3ReX",
+  "name": "UFC3ReX",
+  "game": "UFC Undisputed 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Ultimate Dream Battle: native PC recomp (ReXGlue) of a 2012 Xbox 360 MMA game. No game files.",
+    "license": "GPL-3.0",
+    "stars": 46,
+    "release": "v1.3.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "UFC3-Recomp-v1.3.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

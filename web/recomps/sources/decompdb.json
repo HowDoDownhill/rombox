@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Msaturno64/DecompDB",
+  "name": "DecompDB",
+  "game": null,
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.1",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "Tenkaichi3Decomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

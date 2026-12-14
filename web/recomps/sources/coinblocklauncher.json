@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "martinnicev/CoinBlockLauncher",
+  "name": "CoinBlockLauncher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A Windows launcher for your own Mario game dumps: one-click emulators and native PC ports, controller setup, box art. Ships no games, ROMs or keys.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v2026.12.13",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "CoinBlockLauncher-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

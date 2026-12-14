@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Junior-Jones/Uncharted-Waters-New-Horizons-SNES-Static-Recomp",
+  "name": "Uncharted Waters: New Horizons (SNES) Static Recompilation",
+  "game": "Uncharted Waters: New Horizons",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Uncharted Waters: New Horizons (SNES) for Windows 10 and 11. ROM not included.",
+    "license": "Zlib",
+    "stars": 2,
+    "release": "v1.0.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Uncharted-Waters-New-Horizons-1.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

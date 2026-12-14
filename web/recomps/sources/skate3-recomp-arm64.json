@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Ken5998/skate3-recomp-arm64",
+  "name": "skate3-recomp-arm64",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-10",
+    "files": {
+      "linux": "Skate3Recomp-Launcher-linux-arm64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

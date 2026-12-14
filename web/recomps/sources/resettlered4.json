@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "fthomys/ReSettlered4",
   "name": "ReSettlered4",
-  "game": null,
-  "origin": null,
+  "game": "The Settlers IV: Gold Edition",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [

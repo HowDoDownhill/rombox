@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "PaJson/8-bit-pc-recompiler",
+  "name": "8-bit-pc-recompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of 8-bit console games to native PC builds, with optional quality-of-life features",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.6.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "8-bit-PC-Recompiler-v0.6.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

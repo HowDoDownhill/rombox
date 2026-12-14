@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Decomp-And-Recomp/Call-of-Mini-Zombies",
+  "name": "Call-of-Mini-Zombies",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "decomp in:name"
+    ],
+    "description": "The client for Call of Mini Zombies v4.3.4 (latest) with QOL changes and PC support.",
+    "license": null,
+    "stars": 10,
+    "release": "1.0.0",
+    "released": "2026-01-19",
+    "files": {
+      "windows": "CoMZombies.Windows.v1.0.0.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

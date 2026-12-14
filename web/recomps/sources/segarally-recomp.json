@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "johannruiz/segarally-recomp",
+  "name": "segarally-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "release": "v0.9.0-beta.1",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "Sega.Rally.Recomp.v0.9.0-beta.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

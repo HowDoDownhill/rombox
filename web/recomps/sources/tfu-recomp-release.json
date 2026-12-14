@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "DuckyNerdball/tfu-recomp-release",
+  "name": "tfu-recomp-release",
+  "game": "Star Wars: The Force Unleashed - Ultimate Sith Edition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.2.6",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "TFU-Recomp-v0.2.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

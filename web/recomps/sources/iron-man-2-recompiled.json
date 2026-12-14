@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "saulob/iron-man-2-recompiled",
+  "name": "Iron Man 2 Recompiled",
+  "game": "Iron Man 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 18,
+    "release": "v0.1.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "IronMan2Recompiled-v0.1.0-windows-x64.zip",
+      "linux": "IronMan2Recompiled-v0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

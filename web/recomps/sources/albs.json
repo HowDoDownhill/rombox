@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gminustwo/albs",
+  "name": "albs",
+  "game": "The Legend of Zelda: A Link Between Worlds",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A Link Between Screens: A Link Between Worlds as a native single-screen PC port. Bring your own copy of the game.",
+    "license": "GPL-2.0",
+    "stars": 128,
+    "release": "v0.0.6",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "alinkbetweenscreens-0.0.6-windows-x64.zip",
+      "linux": "alinkbetweenscreens-0.0.6-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

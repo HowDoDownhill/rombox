@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "fabiangreffrath/taradino",
+  "name": "taradino",
+  "game": "Rise of the Triad",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SDL2-Port of Rise of the Triad",
+    "license": "GPL-2.0",
+    "stars": 62,
+    "release": "20261129",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "taradino-2026.11.29-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

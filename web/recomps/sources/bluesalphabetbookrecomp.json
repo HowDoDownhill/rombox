@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "lububgames/BluesAlphabetBookRecomp",
+  "name": "BluesAlphabetBookRecomp",
+  "game": "Blue's Clues: Blue's Alphabet Book",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation project for Blues Clues: Blues Alphabet Book (Game Boy Color) for native PC. ",
+    "license": null,
+    "stars": 1,
+    "release": "1.0.1",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "BluesAlphabetBookRecomp.1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

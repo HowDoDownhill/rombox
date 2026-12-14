@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Fatal-Fury-3-Recomp",
+  "name": "Fatal-Fury-3-Recomp",
+  "game": "Fatal Fury 3: Road to the Final Victory",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of Fatal Fury 3: Road to the Final Victory for Windows x64 and Steam Deck/Linux. The 68000 code is translated to C and runs on the neogeorecomp MVS board model with the real BIOS; Musashi covers remaining paths. SDL2 video/audio, YM2610 sound, 99.6% measured native coverage. No ROMs or BIOS. PolyForm Noncommercial 1.0.0.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "Fatal.Fury.3-Windows-x64.zip",
+      "linux": "Fatal.Fury.3-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

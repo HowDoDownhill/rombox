@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Lillypad-14/rotk-recompiled",
+  "name": "rotk-recompiled",
+  "game": "The Lord of the Rings: The Return of the King",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native PC recompilation of LOTR: Return of the King (GBA) with the ROTK Expanded mod built in: GBA limits removed, HD audio and icons, 60 fps, widescreen, split-screen co-op, Two Towers hero import",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.3.3",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "ROTK-Recompiled-v0.3.3-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

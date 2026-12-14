@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "kion-dgl/psz-decomp",
+  "name": "psz-decomp",
+  "game": "Phantasy Star 0",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v0.9.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "psz-decomp-v0.9.2-windows-x64.zip",
+      "linux": "psz-decomp-v0.9.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

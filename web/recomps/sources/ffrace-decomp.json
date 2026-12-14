@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Katamaran21/ffrace-decomp",
+  "name": "ffrace-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Порт игры Fast Future Race (Windows Mobile / Pocket PC, 240x320) на C89 + SDL2",
+    "license": null,
+    "stars": 3,
+    "release": "v1.1",
+    "released": "2026-09-11",
+    "files": {
+      "windows": "ffrace-1.1-windows-native-x86_64.zip",
+      "linux": "ffrace-1.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

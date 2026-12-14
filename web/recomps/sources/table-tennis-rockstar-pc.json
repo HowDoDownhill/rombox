@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "davidptrssvea/Table-Tennis-Rockstar-PC",
+  "name": "Table-Tennis-Rockstar-PC",
+  "game": "Rockstar Games presents Table Tennis",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Windows x64 recompilation with up to 4K output, graphics filters, gamepad intro skip and offline menu fixes. Builds locally from your own Xbox 360 ISO. 60 FPS recommended; higher-FPS motion is not unlocked.",
+    "license": "MIT",
+    "stars": 90,
+    "release": "v1.6.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "Table-Tennis-Engine-Windows-v1.6.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

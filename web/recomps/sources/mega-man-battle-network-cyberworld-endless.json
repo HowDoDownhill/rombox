@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
+  "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "A Battle Network roguelike: a new net every run, with viruses and Navis from BN4, BN5 and BN6 and their chips in one folder. NetBattle, trade and dive together in the online Net Square. It plays the original games from your own ROMs, on PC, phones, handhelds, consoles and the browser.",
+    "license": "MIT",
+    "stars": 59,
+    "release": "nightly",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "cyberworld-endless-nightly-windows-x64.zip",
+      "linux": "cyberworld-endless-nightly-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

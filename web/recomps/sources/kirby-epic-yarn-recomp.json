@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "RivierGrullon/kirby-epic-yarn-recomp",
+  "name": "kirby-epic-yarn-recomp",
+  "game": "Kirby's Epic Yarn",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation for Kirby's Epic Yarn (RK5E01). Requires your own game dump.",
+    "license": "GPL-3.0",
+    "stars": 82,
+    "release": "v0.2.8",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "Kirby-Setup-0.2.8-windows-x86_64.zip",
+      "linux": "Kirby-Setup-0.2.8-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

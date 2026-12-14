@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Junior-Jones/Double-Dragon-III-NES-Static-Recomp",
+  "name": "Double Dragon III (NES) Static Recomp",
+  "game": "Double Dragon III: The Sacred Stones",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Double Dragon III - The Sacred Stones (NES) for Windows 10 and 11. ROM not included.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "Double-Dragon-III-NES-Static-Recomp-1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

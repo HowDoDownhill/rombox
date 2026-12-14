@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tmcleroy/cps2recomp",
   "name": "cps2recomp",
-  "game": null,
+  "game": "Super Street Fighter II Turbo; Street Fighter Alpha; Street Fighter Alpha 2; Street Fighter Zero 2 Alpha; Street Fighter",
   "origin": "arcade",
   "igdb": null,
   "found": {

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "roz1077/true-crime-new-york-city-recomp",
+  "name": "true-crime-new-york-city-recomp",
+  "game": "True Crime: New York City",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Beta Windows/Linux recompilation port of True Crime: New York City (Xbox US & PAL)",
+    "license": "NOASSERTION",
+    "stars": 103,
+    "release": "v1.0.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "TrueCrimeNYC.zip",
+      "linux": "TrueCrimeNYC-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mstan/ApeEscapeRecomp",
+  "name": "ApeEscapeRecomp",
+  "game": "Ape Escape",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Ape Escape (USA) recompiled for the Sony PlayStation using psxrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 113,
+    "release": "v0.5.11",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "ApeEscapeRecomp-v0.5.11-playtest-windows-x64.zip",
+      "linux": "ApeEscapeRecomp-v0.5.11-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

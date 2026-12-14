@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "metrist38/fefw-recomp",
+  "name": "fefw-recomp",
+  "game": "Fire Emblem: Fortune's Weave",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows PC port of Fire Emblem: Fortune's Weave by static recompilation. Bring your own dump; no game files included.",
+    "license": "GPL-3.0",
+    "stars": 691,
+    "release": "v0.7.0-beta.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "fefw-recomp-0.7.0-beta.1-win64.zip",
+      "linux": "fefw-recomp-0.7.0-beta.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

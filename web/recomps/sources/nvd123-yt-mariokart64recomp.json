@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/MarioKart64Recomp",
+  "name": "MarioKart64Recomp",
+  "game": "Mario Kart 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mario Kart 64 for PC (Windows/Linux/MacOS)",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v1.2",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "MarioKart64Recompiled-v1.2-Windows-x64.zip",
+      "linux": "MarioKart64Recompiled-v1.2-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of sonicdcer/MarioKart64Recomp"
+    ]
+  }
+}

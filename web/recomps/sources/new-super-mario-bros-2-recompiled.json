@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Okxmir/new-super-mario-bros-2-recompiled",
+  "name": "new-super-mario-bros-2-recompiled",
+  "game": "New Super Mario Bros. 2",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 recompilation of New Super Mario Bros. 2 from a local European 3DS cartridge image.",
+    "license": "MIT",
+    "stars": 23,
+    "release": "v1.1.4",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "New-Super-Mario-Bros-2-Windows-x64-v1.1.4.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

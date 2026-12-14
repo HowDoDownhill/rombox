@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "JoZeph30/SCP-Unity-Decompiled",
+  "name": "SCP-Unity-Decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "SCPCB: Unity Remake Decompiled",
+    "license": "CC0-1.0",
+    "stars": 1,
+    "release": "SCP",
+    "released": "2024-07-08",
+    "files": {
+      "windows": "Unity.SCP.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

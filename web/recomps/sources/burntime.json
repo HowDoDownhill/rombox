@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "jakobharder/burntime",
+  "name": "burntime",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Remaster and expansion of Max Design's 1993 strategy game 'Burntime'",
+    "license": "NOASSERTION",
+    "stars": 36,
+    "release": "v1.3.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "burntime-v1.3.4.zip",
+      "linux": "burntime-v1.3.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

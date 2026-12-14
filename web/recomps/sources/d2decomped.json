@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "psi29a/d2decomped",
+  "name": "d2decomped",
+  "game": "Diablo II",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Diablo 2: Decomped",
+    "license": "GPL-3.0",
+    "stars": 111,
+    "release": "v0.17.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "d2d-0.17.0-Windows-AMD64.zip",
+      "linux": "d2d-0.17.0-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

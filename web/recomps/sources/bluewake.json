@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "chrissotraidis/bluewake",
   "name": "bluewake",
-  "game": null,
+  "game": "The Legend of Zelda: The Wind Waker",
   "origin": "gc",
   "igdb": null,
   "found": {

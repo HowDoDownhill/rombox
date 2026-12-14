@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ImraneSAHAB/SoHDiscordPresence",
+  "name": "SoHDiscordPresence",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Automatic Discord Rich Presence status detector for Ship of Harkinian (The Legend of Zelda: Ocarina of Time PC Port)",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-09-14",
+    "files": {
+      "windows": "SoHDiscordPresence.v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

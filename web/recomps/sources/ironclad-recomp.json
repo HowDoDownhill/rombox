@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Ironclad-Recomp",
+  "name": "Ironclad-Recomp",
+  "game": "Choutetsu Brikin'ger / Iron Clad",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of Choutetsu Brikin'ger / Iron Clad (Neo Geo, 1996) for Windows and Steam Deck, built on neogeorecomp. 100% native 68000-to-C code, 0 verify mismatches, byte-identical frames. Game ROMs and Neo Geo BIOS are NOT included - supply your own legally obtained dumps.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "Ironclad-Recomp-Windows-x64.zip",
+      "linux": "IronClad-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

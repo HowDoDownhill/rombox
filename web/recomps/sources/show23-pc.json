@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ChronoRixun/show23-pc",
+  "name": "show23-pc",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomplauncher list"
+    ],
+    "description": "MLB The Show 23 on PC, with a local stand-in for the online card mode. PVP is enabled on the Beta Channel in the launcher. Bring your own game.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "set-v0.3.0-beta.7",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "show23-emulator-0.3.0-beta.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "nevat/abbayedesmorts-gpl",
+  "name": "abbayedesmorts-gpl",
+  "game": "L'Abbaye des Morts",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "l'Abbaye des Morts - ported to Linux, Pandora, GCW0, Wii and PSP",
+    "license": "GPL-3.0",
+    "stars": 110,
+    "release": "v2.0.4",
+    "released": "2024-09-23",
+    "files": {
+      "linux": "abbaye-v2.0.4-linux-glibc2.35-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

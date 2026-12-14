@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "cymacuac/Unity-Decompiler",
+  "name": "Unity-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.6",
+    "released": "2026-09-11",
+    "files": {
+      "windows": "UnityDecompiler-win32-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

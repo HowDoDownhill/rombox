@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MrNoobNub/Shadow-Recompiled-Save-Converter",
+  "name": "Shadow-Recompiled-Save-Converter",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Program that converts Shadow the Hedgehog (Xbox) save files to Shadow the Hedgehog Recompiled save files.",
+    "license": "CC0-1.0",
+    "stars": 0,
+    "release": "Releases",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "ShadowRecompiledSaveConverter.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

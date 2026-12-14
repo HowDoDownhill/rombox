@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "SlickAmogus/DukeAdvance-OnlineRecomp",
+  "name": "DukeAdvance-OnlineRecomp",
+  "game": "Duke Nukem Advance",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Duke Nukem Advance (GBA) static recompilation for PC with modern options; online play planned",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "DukeAdvance-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

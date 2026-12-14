@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "jbcgames/mp6-rk3326",
+  "name": "mp6-rk3326",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Mario Party 6 native port (Starlit Party) adaptado y optimizado para RK3326 / Mali-G31 / PortMaster (ES) con los 81 minijuegos",
+    "license": null,
+    "stars": 2,
+    "release": "v0.6.3-rk3326",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "mp6-rk3326-v0.6.3-portmaster.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

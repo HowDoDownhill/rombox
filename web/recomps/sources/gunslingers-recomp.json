@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "darkuni/gunslingers-recomp",
+  "name": "gunslingers-recomp",
+  "game": "Gunslingers",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Gunslingers-v0.1.0-win64.zip",
+      "linux": "Gunslingers-v0.1.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

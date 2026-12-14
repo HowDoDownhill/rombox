@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "BanhMi93P/mw3-nx",
+  "name": "mw3-nx",
+  "game": "Call of Duty: Modern Warfare 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Call of Duty: Modern Warfare 3 (Xbox 360, TU24) static recompilation for Nintendo Switch via ReXGlue & deko3d (Singleplayer, Spec Ops & Offline Multiplayer Bot Warfare)",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v1.0.1",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "mw3-nx-v1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "HighDrexler/Colosseum-Overhaul-V1.0-For-Gen1Recomp-",
+  "name": "Colosseum-Overhaul-V1.0-For-Gen1Recomp-",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "This is the official release of colosseum overhaul for Gen1Recomp. This is a merge of two existing mods, colosseum UI overhaul and Colosseum Battle Environments. Both updates will continue to receive updates as separate mods, but this is meant to be an easier experience for the user, along with a long list of changes present since the last update.",
+    "license": null,
+    "stars": 3,
+    "release": "V3.3.11",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "ColosseumOverhaul_3.3.11.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

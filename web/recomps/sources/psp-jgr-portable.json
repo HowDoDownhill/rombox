@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "beckerd/psp_jgr_portable",
+  "name": "psp_jgr_portable",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Jet Grind Radio for the PSP, native port with no original game assets included",
+    "license": "NOASSERTION",
+    "stars": 40,
+    "release": "1.1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "JGR_PORTABLE-1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TechnicallyComputers/Metal-Slug-X-Recomp",
+  "name": "Metal-Slug-X-Recomp",
+  "game": "Metal Slug X",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Made with PSXrecomp, a Sony PlayStation game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": null,
+    "stars": 17,
+    "release": "v0.1.21",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "msx-0.1.21-windows-x64.zip",
+      "linux": "msx-0.1.21-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

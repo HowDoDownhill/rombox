@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "JAEnhanced/JAEnhanced",
+  "name": "JAEnhanced",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Jedi Academy: Enhanced - Based on OpenJK",
+    "license": "GPL-2.0",
+    "stars": 26,
+    "release": "v1.3",
+    "released": "2024-12-09",
+    "files": {
+      "windows": "JAEnhanced_v1.3-Windows-x86_64.zip",
+      "linux": "JAEnhanced_v1.3-Linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of JKEnhanced/OpenJK"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

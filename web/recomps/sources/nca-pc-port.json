@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "shadowartist201/NCA-PC-Port",
+  "name": "NCA-PC-Port",
+  "game": "Nyan Cat Adventure",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A Windows port of Nyan Cat Adventure.",
+    "license": null,
+    "stars": 3,
+    "release": "v2",
+    "released": "2026-07-01",
+    "files": {
+      "windows": "NCA.v2.-.Windows.x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

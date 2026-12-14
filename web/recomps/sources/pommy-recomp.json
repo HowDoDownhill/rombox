@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "bdragoncore/pommy-recomp",
   "name": "pommy-recomp",
-  "game": null,
+  "game": "Bomberman 64: The Second Attack!",
   "origin": "n64",
   "igdb": null,
   "found": {

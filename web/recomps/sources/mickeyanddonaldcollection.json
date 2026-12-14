@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Darhkfox/MickeyAndDonaldCollection",
+  "name": "MickeyAndDonaldCollection",
+  "game": "Castle of Illusion / QuackShot / World of Illusion",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Windows PC port of Castle of Illusion, QuackShot and World of Illusion (Sega Mega Drive / Genesis) with a launcher, true widescreen up to 21:9, HUD re-anchoring, display options, cheats, level select, save states, rewind and music player. Requires your own USA ROMs.",
+    "license": "NOASSERTION",
+    "stars": 98,
+    "release": "v1.3.1",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "Mickey-and-Donald-Collection-v1.3.1-win64.zip",
+      "linux": "Mickey-and-Donald-Collection-v1.3.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

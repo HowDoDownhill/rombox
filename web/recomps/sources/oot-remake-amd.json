@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "gokmenceylann/OOT-REMAKE-AMD",
   "name": "OOT-REMAKE-AMD",
-  "game": null,
+  "game": "Open-source Zelda: Ocarina of Time",
   "origin": null,
   "igdb": null,
   "found": {
@@ -26,5 +26,6 @@
       "only installers"
     ]
   },
-  "prerelease": true
+  "prerelease": true,
+  "waiting": "console unknown"
 }

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Hotwire114/jailbreak-recomp",
+  "name": "jailbreak-recomp",
+  "game": "Road Rash: Jailbreak",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Road Rash: Jailbreak (PS1) by static recompilation. Bring your own disc image.",
+    "license": "LGPL-2.1",
+    "stars": 27,
+    "release": "v1.2.9",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "JailbreakRecomp_1.2.9.zip",
+      "linux": "JailbreakRecomp_1.2.9_Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

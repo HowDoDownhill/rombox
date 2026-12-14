@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Midwestraxx/ACZ-Recomp-of-the-Roundtable",
+  "name": "ACZ-Recomp-of-the-Roundtable",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "Apache-2.0",
+    "stars": 1,
+    "release": "v1.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ACZ-Recomp-of-the-Roundtable-V1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

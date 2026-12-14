@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "nanodevmc/NanoDecompiler",
+  "name": "NanoDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "⚡ Сверхбыстрый и точный Java-декомпилятор и деобфускатор Bukkit/Paper плагинов, ресурс-паков и модов (C++20, Electron/Liquid Glass, Android)",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v2.0.8",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "NanoDecompiler-Tauri-Windows-x64-v2.0.8-Portable.exe",
+      "linux": "NanoDecompiler-Electron-Linux-x64-v2.0.8.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

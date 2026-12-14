@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "M-Abdul-Kareem/GenesisRecomp",
+  "name": "GenesisRecomp",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Mega Drive game player that translates the game’s CPU code to native code. Bring your own games.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "GenesisRecomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kelvynzucco/majistic-recomp",
   "name": "majistic-recomp",
-  "game": null,
+  "game": "Majin and the Forsaken Kingdom",
   "origin": "x360",
   "igdb": null,
   "found": {

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/WarioWareGoldRecomp",
+  "name": "WarioWareGoldRecomp",
+  "game": "WarioWare Gold",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recomp of WarioWare Gold",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "warioware-gold-recomp-windows-x86_64.zip",
+      "linux": "warioware-gold-recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

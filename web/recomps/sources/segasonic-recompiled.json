@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "UnseenSonic/segasonic-recompiled",
+  "name": "segasonic-recompiled",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Sega Sonic the Hedgehog native AI assisted build on switch Oled (confirmed)",
+    "license": null,
+    "stars": 1,
+    "release": "v21",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "segasonic-native-single21.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

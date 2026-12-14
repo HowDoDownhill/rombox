@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "spita90/konami-viper-recomp",
+  "name": "konami-viper-recomp",
+  "game": "Thrill Drive 2 and GTI Club: Corso Italiano",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Konami Viper arcade games (Thrill Drive 2, GTI Club 2, Xtrial Racing, Code One Dispatch) to native code - no game data included",
+    "license": "NOASSERTION",
+    "stars": 90,
+    "release": "v0.24.7",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "konami-viper-0.24.7-windows-x86_64.zip",
+      "linux": "konami-viper-0.24.7-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

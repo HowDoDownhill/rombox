@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "madcatse/Mech1989-Recoded",
+  "name": "Mech1989-Recoded",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recoded executable for Mechwarrior 1989 for PC.",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v7",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Mech1989-Recoded-0.7.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ShadowLuigi/TimberlineRecompiled",
+  "name": "TimberlineRecompiled",
+  "game": "Open Season",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Static Recomp of the Xbox 360 version of Open Season (WIP/Experimental)",
+    "license": null,
+    "stars": 1,
+    "release": "WIP",
+    "released": "2026-09-29",
+    "files": {
+      "windows": "win-amd64-release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

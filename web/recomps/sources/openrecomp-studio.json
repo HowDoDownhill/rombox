@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Misterobots/openrecomp-studio",
+  "name": "openrecomp-studio",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Standalone GPU launcher compositor, no-code theme & menu packager, and Vulkan post-present overlay SDK for static recompilations",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0-alpha",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "openrecomp-studio-v0.1.0-alpha-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "might be a launcher"
+}

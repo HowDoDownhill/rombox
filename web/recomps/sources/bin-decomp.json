@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "nohuto/bin-decomp",
+  "name": "bin-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Mass download Windows binaries, exports pseudocode, globals, types",
+    "license": "AGPL-3.0",
+    "stars": 1,
+    "release": "V0.1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "bin-decomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

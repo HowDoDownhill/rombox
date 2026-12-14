@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "josuloku-new/Fenix-Reborn",
+  "name": "Fenix-Reborn",
+  "game": "Gears of War 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Gears of War 2 PC recompilation (XenonRecomp) with HD texture pack support. WIP",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "V0.1",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "Fenix-Reborn-Setup-0.1.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

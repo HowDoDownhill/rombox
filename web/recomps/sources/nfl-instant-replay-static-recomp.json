@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tools81/nfl-instant-replay-static-recomp",
+  "name": "nfl-instant-replay-static-recomp",
+  "game": "NFL Instant Replay",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "NFL Instant Replay (Philips CD-i) static recompilation for Windows: native PC port with FMV cartridge emulation",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "NFLInstantReplay-1.0.0-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

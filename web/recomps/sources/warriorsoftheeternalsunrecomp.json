@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/WarriorsOfTheEternalSunRecomp",
+  "name": "WarriorsOfTheEternalSunRecomp",
+  "game": "Dungeons & Dragons: Warriors of the Eternal Sun",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Warriors of the Eternal Sun (Genesis) for Linux: 240 Hz smooth motion, a 60 Hz plasma/CRT TV mode, PS3 controller support. Easy on the eyes. AppImage. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "linux": "WarriorsOfTheEternalSun-EasyOnTheEyes-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

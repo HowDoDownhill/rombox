@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "TGP482/RDR-XBERecomp",
+  "name": "RDR-XBERecomp",
+  "game": "Red Dead Revolver",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "xberecomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial original Xbox version PC port of Red Dead Revolver via static recompilation.",
+    "license": null,
+    "stars": 221,
+    "release": "V2",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "RDR-XBERecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

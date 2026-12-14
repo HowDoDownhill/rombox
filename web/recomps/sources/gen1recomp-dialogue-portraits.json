@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Nezara/gen1recomp-dialogue-portraits",
+  "name": "gen1recomp-dialogue-portraits",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Shows a portrait of whoever is talking next to the Gen 1 dialogue box, for the gen1recomp engine.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.2",
+    "released": "2026-08-15",
+    "files": {
+      "windows": "dialogue_portraits-1.0.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Imadynamo/RogueSquadronRecomp",
+  "name": "RogueSquadronRecomp",
+  "game": "Star Wars: Rogue Squadron",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Star Wars: Rogue Squadron (N64) static recompilation port (no game assets included)",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v1.0.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "RogueSquadronRecompiled-v1.0.2-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

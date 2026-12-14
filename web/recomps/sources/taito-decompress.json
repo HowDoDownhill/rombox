@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Dom-aka-Doke/Taito-DeCompress",
+  "name": "Taito-DeCompress",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "1.0.0",
+    "released": "2025-02-20",
+    "files": {
+      "windows": "Taito_DeCompress_v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

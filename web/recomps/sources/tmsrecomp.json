@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "godofknife/TMSRecomp",
   "name": "TMSRecomp",
-  "game": null,
+  "game": "Tokyo Mirage Sessions #FE Encore",
   "origin": "switch",
   "igdb": null,
   "found": {

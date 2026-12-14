@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "cdlewis/snowboardkids2-recomp",
   "name": "snowboardkids2-recomp",
-  "game": null,
+  "game": "Snowboard Kids 2",
   "origin": "n64",
   "igdb": null,
   "found": {

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "dawn0x36/bloodborne-save-surgery",
+  "name": "bloodborne-save-surgery",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Agent skill + toolchain for editing Bloodborne (shadPS4 / PC ports) v1.09 plaintext saves: event flags, boss resurrection, position transplant, softlock rescue. 血源诅咒存档手术工具链",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "bloodborne-save-surgery-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

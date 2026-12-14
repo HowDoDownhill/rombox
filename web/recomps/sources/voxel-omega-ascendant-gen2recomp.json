@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Ascedent-Omega/Voxel-Omega-Ascendant-----Gen2Recomp",
+  "name": "Voxel-Omega-Ascendant-----Gen2Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Voxel Omega Ascendant (VASC) on Gen2Recomp: 3D voxel Kanto for Pokémon Red, Blue and Yellow. By Team Omega Ascendant (Roxas2712 & OmegaDias).",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v3.0.65-rc.5",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "Voxel-Ascendant-3.0.65-rc.5-Universal.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

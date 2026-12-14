@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ShawnGengar/arms-vr",
+  "name": "arms-vr",
+  "game": "Arms",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "ARMS (Nintendo Switch) static recompilation for PC with Desktop 16:9 and OpenXR 6DOF VR support",
+    "license": null,
+    "stars": 2,
+    "release": "v1.1.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "arms-vr-v1.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

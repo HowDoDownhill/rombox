@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/The-Last-Blade-2-Recomp",
+  "name": "The-Last-Blade-2-Recomp",
+  "game": "Last Blade 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native static recompilation of The Last Blade 2 (SNK, 1998) for Windows x64 and Steam Deck/Linux x86_64, built with neogeorecomp. Its 68000 program is recompiled to C, with Musashi fallback, native SDL2 video/audio/gamepad, and aspect-correct fullscreen. No ROMs or BIOS included; bring your own legally obtained dumps. PolyForm Noncommercial 1.0.0.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "Last-Blade-2-Windows-x64.zip",
+      "linux": "Last-Blade-2-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

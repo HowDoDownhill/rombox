@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "idumych/besame",
+  "name": "besame",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "BeSame: a ball-removing puzzle, natively ported from BeOS to Haiku and Renku OS",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.1.1",
+    "released": "2026-11-01",
+    "files": {
+      "linux": "BeSame-1.1.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

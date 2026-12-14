@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "HopeAero/MLBPR2008-NX",
+  "name": "MLBPR2008-NX",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "⚾ MLB Power Pros 2008 on Nintendo Switch — native homebrew port at 60 fps. Bring your own game.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "MLBPR2008-NX-v0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

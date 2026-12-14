@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "r44x/penguin-explosion",
+  "name": "penguin-explosion",
+  "game": "Prinny 1 & 2: Exploded and Reloaded",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of Prinny 1•2: Exploded and Reloaded (Nintendo Switch), built from your own game dump.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.2.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "penguin-explosion-0.2.1-windows-x64-portable.zip",
+      "linux": "penguin-explosion-0.2.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

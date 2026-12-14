@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "bryanthaboi/gen1recomp",
+  "name": "gen1recomp",
+  "game": "Pokemon Red",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Gen1Recomp - A native Lua / LÖVE2D recreation of Gen 1, 2, and 3 Poke",
+    "license": "NOASSERTION",
+    "stars": 4270,
+    "release": "v0.4.12",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "gen1recomp-0.4.12-windows.zip",
+      "linux": "gen1recomp-0.4.12-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

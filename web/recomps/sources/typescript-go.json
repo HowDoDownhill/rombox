@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "microsoft/typescript-go",
+  "name": "typescript-go",
+  "game": "TypeScript",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Staging repo for development of native port of TypeScript",
+    "license": "Apache-2.0",
+    "stars": 26024,
+    "release": "typescript/v7.0.2",
+    "released": "2026-07-08",
+    "files": {
+      "linux": "typescript-linux-loong64.tgz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "waiting": "console unknown"
+}

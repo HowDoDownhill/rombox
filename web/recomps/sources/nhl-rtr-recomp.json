@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Samska/nhl-rtr-recomp",
+  "name": "nhl-rtr-recomp",
+  "game": "NHL Rock the Rink",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "NHL Rock the Rink (PS1) static recompilation for PC via PSXRecomp. Build from your own disc; no game data included.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "NHL-Rock-the-Rink-Recomp-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

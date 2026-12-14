@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Locme/Banjo-ReTooie",
+  "name": "Banjo-ReTooie",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 50,
+    "release": "0.9",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "BanjoReTooie-353319ed-Windows-x64-AnyPC-2008.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

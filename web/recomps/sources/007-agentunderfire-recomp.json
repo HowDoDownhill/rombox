@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "hk21x/007-agentunderfire-recomp",
+  "name": "007-agentunderfire-recomp",
+  "game": "007: Agent Under Fire",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "007 Agent Under Fire recomp from Xbox to PC Port.",
+    "license": "MIT",
+    "stars": 93,
+    "release": "v1.0.3",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "AgentUnderFireLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

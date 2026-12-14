@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "bloodbornepcport/BloodBorne-PC",
+  "name": "BloodBorne-PC",
+  "game": "BloodBorne",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "BloodBorne PC port runs native CUSA03173 x86-64 code on desktop via Vulkan translation without CPU emulation. Unlock 90-150fps in Yharnam with FSR 4.1.1 upscaling, motion vectors, and fixed smeared frames.  port",
+    "license": "MIT",
+    "stars": 1,
+    "release": "1.9.8.6",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "Bloodborne-PC-v1.9.8.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

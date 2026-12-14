@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Michele-M-Media/PS3-TO-PS5-RECOMPILER-RELEASES",
+  "name": "PS3-TO-PS5-RECOMPILER-RELEASES",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Official downloads and release archives for PS3 to PS5 Recompiler Studio and the LLVM RPCS3 Recompiler core by Michele Media.",
+    "license": null,
+    "stars": 31,
+    "release": "v1.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Recompiler-Studio.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "last-swagger/gen1recomp-voxel-characters",
+  "name": "gen1recomp-voxel-characters",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Extrudes gen1recomp overworld character sprites into voxel slabs. Companion mod for the Dramatic Shape Voxel Mod.",
+    "license": null,
+    "stars": 10,
+    "release": "v1.8.3",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "voxel_characters-1.8.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "bvschaik/julius",
+  "name": "julius",
+  "game": "Caesar III",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open source re-implementation of Caesar III",
+    "license": "AGPL-3.0",
+    "stars": 3468,
+    "release": "v1.8.0",
+    "released": "2025-07-31",
+    "files": {
+      "windows": "julius-1.8.0-windows.zip",
+      "linux": "julius-1.8.0-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

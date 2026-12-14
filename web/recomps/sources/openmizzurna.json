@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ArnautDaniel/OpenMizzurna",
+  "name": "OpenMizzurna",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mizzurna Falls rebuilt: a C engine (SDL3, OpenGL 4.6) with the game in Forth as actors. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "latest",
+    "released": "2026-11-16",
+    "files": {
+      "linux": "openmizzurna-0.0.3-20261116-474e239-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

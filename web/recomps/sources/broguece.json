@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "BrogueCE/BrogueCE",
+  "name": "BrogueCE",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Brogue: Community Edition - a community-led fork of the much-loved minimalist roguelike game",
+    "license": "AGPL-3.0",
+    "stars": 1556,
+    "release": "v1.16",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "BrogueCE-v1.16-windows-x86_64.zip",
+      "linux": "BrogueCE-v1.16-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

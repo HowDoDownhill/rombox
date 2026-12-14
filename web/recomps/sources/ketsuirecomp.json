@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sdiraimondo/KetsuiRecomp",
+  "name": "KetsuiRecomp",
+  "game": "Ketsui: Kizuna Jigoku Tachi Extra",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Ketsui (Xbox 360) recompiled for Linux with the ReXGlue SDK. Bring your own game files.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v1.1.1",
+    "released": "2026-10-30",
+    "files": {
+      "linux": "ketsui-1.1.1-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

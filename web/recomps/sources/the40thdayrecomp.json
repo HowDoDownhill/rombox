@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OpenPortroid/The40thDayRecomp",
+  "name": "The40thDayRecomp",
+  "game": "Army of Two: The 40th Day",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial PC port of the Xbox 360 version of Army of Two: The 40th Day (2010). Online co-op supported.",
+    "license": null,
+    "stars": 16,
+    "release": "1.0.5-beta",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ArmyOfTwo40thDayLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

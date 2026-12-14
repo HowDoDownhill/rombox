@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ElijaOwO/Layton-Miracle-Mask-recomp",
+  "name": "Layton-Miracle-Mask-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Layton.Miracle.Mask.Recomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

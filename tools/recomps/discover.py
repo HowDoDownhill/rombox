@@ -324,8 +324,8 @@ def main():
         try:
             recomp_json = read_recomp_json(client, repo, repository.get("default_branch", "main")) or {}
             manifest = read_manifest(client, repo, release)
-        except urllib.error.HTTPError as error:
-            print(f"  {repo}: its files were refused ({error.code}); skipped", file=sys.stderr)
+        except (OSError, UnicodeError, ValueError) as error:
+            print(f"  {repo}: its files couldn't be read ({getattr(error, 'code', error)}); skipped", file=sys.stderr)
             skipped["refused"] += 1
             continue
         origin = guess_origin(str(recomp_json.get("system", "")), " ".join(repository.get("topics", [])), repo, description)

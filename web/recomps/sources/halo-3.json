@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "summers-aaron/halo-3",
+  "name": "halo-3",
+  "game": "Halo 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Halo 3 PC Port",
+    "license": "NOASSERTION",
+    "stars": 268,
+    "release": "v0.11.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Halo3-Windows-Portable.zip",
+      "linux": "Halo3-v0.11.4-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

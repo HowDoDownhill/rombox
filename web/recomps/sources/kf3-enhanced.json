@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Acranon/kf3-enhanced",
+  "name": "kf3-enhanced",
+  "game": "King's Field III",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "PC port of King's Field III (NA: King's Field II, SLUS-00255) with modern enhancements. Bring your own disc; the game is built from it on first run.",
+    "license": "CC0-1.0",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "KF3Enhanced-0.1.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

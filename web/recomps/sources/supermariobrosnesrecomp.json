@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mstan/SuperMarioBrosNESRecomp",
+  "name": "SuperMarioBrosNESRecomp",
+  "game": "Super Mario Bros.",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Super Mario Bros. recompiled for the NES using nesrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 68,
+    "release": "v1.12.15",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "SuperMarioBrosRecomp-windows-x64.zip",
+      "linux": "SuperMarioBrosRecomp-linux-1.12.15-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

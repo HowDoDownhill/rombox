@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/shogo-recomp",
+  "name": "shogo-recomp",
+  "game": "Shogo: Mobile Armor Division 2.2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Shogo: Mobile Armor Division 2.2 (LithTech 1.0) statically recompiled to native Win32 with pcrecomp (pcrecomp-lithtech branch). Plays into the first mission.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Shogo-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

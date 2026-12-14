@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "scandro1d/ShootManyRobots-PC-recomp",
   "name": "ShootManyRobots-PC-recomp",
-  "game": null,
+  "game": "Shoot Many Robots",
   "origin": "x360",
   "igdb": null,
   "found": {

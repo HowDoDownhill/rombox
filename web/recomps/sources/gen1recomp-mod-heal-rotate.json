@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Elrcx/gen1recomp-mod-heal-rotate",
+  "name": "gen1recomp-mod-heal-rotate",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "1.0.0",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "gen1recomp-mod-heal-rotate-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

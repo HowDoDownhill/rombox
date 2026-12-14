@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "xyvenqorix/GoWRoyPC_Port",
+  "name": "GoWRoyPC_Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "GoWRoyPC",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "GoWGame00B_PC_Port.part1.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Burg-Media/gb2swf",
+  "name": "gb2swf",
+  "game": null,
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Convert Game Boy and Game Boy Color ROMs into Flash (SWF) files with an offline HTML player. Static recompiler, plays in Ruffle.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v1.0.0",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "gb2swf-1.0.0-windows-x64.zip",
+      "linux": "gb2swf-1.0.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

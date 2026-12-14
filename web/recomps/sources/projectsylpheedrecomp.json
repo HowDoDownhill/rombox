@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "icey9527/ProjectSylpheedRecomp",
+  "name": "ProjectSylpheedRecomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Project Sylpheed recompilation project using ReXGlue v0.10.0",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "1",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "ProjectSylpheedRecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

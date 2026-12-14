@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mstan/CDiMenuRecomp",
+  "name": "CDiMenuRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "CD-i Menu Recomp standalone system-menu consumer",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.1",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "CDiMenuRecomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

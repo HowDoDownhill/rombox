@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "N64Recomp/N64Recomp",
+  "name": "N64Recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Tool to statically recompile N64 games into native executables",
+    "license": "MIT",
+    "stars": 8478,
+    "release": "mod-tool-release",
+    "released": "2025-05-04",
+    "files": {
+      "windows": "RecompModTool.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

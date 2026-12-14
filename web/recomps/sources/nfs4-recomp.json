@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mayhemdotcpp/nfs4-recomp",
+  "name": "Need for Speed: High Stakes Recompiled",
+  "game": "Need for Speed: High Stakes",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation of the PlayStation version of Need for Speed: High Stakes (PSX, 1999)",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.1.4",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "nfs4-win-x64.zip",
+      "linux": "nfs4-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

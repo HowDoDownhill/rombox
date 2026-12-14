@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "meandmydawgcoco-collab/sticker-star-pc",
+  "name": "sticker-star-pc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Paper Mario: Sticker Star natively on Windows with an optional Remaster. Bring your own game.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.1.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Play-Sticker-Star-windows-x86_64.zip",
+      "linux": "Play-Sticker-Star-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jmars125/xc3-recomp",
+  "name": "xc3-recomp",
+  "game": "Xenoblade Chronicles 3",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Xenoblade Chronicles 3 to PC",
+    "license": "MIT",
+    "stars": 307,
+    "release": "v0.2.22",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "XC3-Setup-0.2.22-windows.zip",
+      "linux": "XC3-Setup-0.2.22-linux.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

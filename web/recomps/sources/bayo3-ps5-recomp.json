@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Cloudiny/bayo3-ps5-recomp",
+  "name": "bayo3-ps5-recomp",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PlayStation 5 (1440p-4K 60 FPS, no FrameGen) static recompilation port & Desktop Builder for Bayonetta 3",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "PS5Bayo3Builder-v0.1.1-windows-x64.zip",
+      "linux": "PS5Bayo3Builder-v0.1.1-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

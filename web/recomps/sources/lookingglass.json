@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "looking-glass-project/LookingGlass",
+  "name": "LookingGlass",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial American McGee's Alice re-remaster. Play the full 39-visit campaign on Windows in a new Rust engine, with controller support, guided setup and modern display options. Experimental preview; requires separate 2011 game data.",
+    "license": "NOASSERTION",
+    "stars": 56,
+    "release": "v0.33.0-preview.1",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "LookingGlass-Windows-x64-v0.33.0-preview.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

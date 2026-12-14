@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "PlaneShieldRivet/gta-6-pc-port",
+  "name": "gta-6-pc-port",
+  "game": "GTA 6 Vice City",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GTA 6 Vice City PC Port explores Windows porting concepts, graphics, performance, input and runtime compatibility for GTA VI. Provided as a portable x64 package.",
+    "license": "MIT",
+    "stars": 26,
+    "release": "latest",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Installer-x64-v1.3.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

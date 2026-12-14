@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "danielalves96/gow-pc-port",
+  "name": "gow-pc-port",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of God of War (2005, PS2) for Windows, with experimental Linux support. Statically recompiled to C++, not an emulator. OpenGL renderer, launcher, cheat menu, widescreen, 60 FPS. Bring your own game dump: no game files included.",
+    "license": "GPL-3.0",
+    "stars": 243,
+    "release": "launcher-v0.4.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "God.Of.War.-.PC.Launcher_0.4.0_x64-setup.exe",
+      "linux": "God.Of.War.-.PC.Launcher_0.4.0_amd64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

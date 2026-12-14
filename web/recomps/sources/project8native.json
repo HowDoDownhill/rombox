@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "theokyr/Project8Native",
   "name": "Project8Native",
-  "game": null,
+  "game": "Tony Hawk's Project 8",
   "origin": "x360",
   "igdb": null,
   "found": {

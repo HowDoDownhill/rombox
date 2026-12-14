@@ -1,10 +1,10 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "engage-pc-recomp/engage-pc-recomp",
   "host": "gitlab.com",
   "name": "engage-pc-recomp",
-  "game": null,
-  "origin": null,
+  "game": "Fire Emblem Engage",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "sergiomanzur/ariaOfSorrow-recomp",
+  "name": "ariaOfSorrow-recomp",
+  "game": "Castlevania: Aria of Sorrow",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "AI-driven static recompilation of Castlevania: Aria of Sorrow (USA) into a native PC executable",
+    "license": null,
+    "stars": 14,
+    "release": "v0.9.3",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "AriaRecomp-v0.9.3-windows-x64.zip",
+      "linux": "AriaRecomp-v0.9.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

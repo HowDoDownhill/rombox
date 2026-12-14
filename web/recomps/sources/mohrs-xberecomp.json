@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "neonoxd/MOHRS-XBERecomp",
+  "name": "MOHRS-XBERecomp",
+  "game": "Medal of Honor: Rising Sun",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "xberecomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native PC port of the original Xbox version of Medal of Honor: Rising Sun",
+    "license": "MIT",
+    "stars": 38,
+    "release": "v.0.9.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "MOHRS-XBERecomp-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

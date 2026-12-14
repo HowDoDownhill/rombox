@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "second-save/icarus-recomp",
+  "name": "icarus-recomp",
+  "game": "Icarus: Sanctuary of the Gods",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of the 1998 RPG Icarus: Sanctuary of the Gods (Droiyan) to native macOS / Linux / Windows via SDL3. Bring your own discs.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "Icarus-Windows.zip",
+      "linux": "Icarus-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

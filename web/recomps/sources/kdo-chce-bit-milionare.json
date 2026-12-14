@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "007hacky007/kdo-chce-bit-milionare",
+  "name": "kdo-chce-bit-milionare",
+  "game": "Czech game Kdo chce bít milionáře",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of the Czech game Kdo chce bít milionáře (2000) for Windows x64 and macOS arm64, with optional AI-upscaled art. Requires your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "Milionar-0.1.0-windows-x64-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

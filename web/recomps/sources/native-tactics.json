@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nativetactics/native-tactics",
+  "name": "native-tactics",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Native Mac ports · Нативные порты на Mac — Apple Silicon launcher that builds standalone Mac apps from your own Switch dumps",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.4.31",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Native-Tactics-v0.4.31.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

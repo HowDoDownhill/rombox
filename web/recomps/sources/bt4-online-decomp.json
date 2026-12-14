@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "j-maestre/BT4_Online_decomp",
+  "name": "BT4_Online_decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": "AGPL-3.0",
+    "stars": 0,
+    "release": "v1.0.15",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "BT4decomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

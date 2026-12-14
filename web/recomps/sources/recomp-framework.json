@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "NightSightProductions/Recomp-Framework",
+  "name": "Recomp-Framework",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "NightSightProductions' static recompiler and SDK: 64-bit and 32-bit Windows games and 32-bit Intel Mac games as native Apple Silicon apps, with Recomp Studio (MIT)",
+    "license": "NOASSERTION",
+    "stars": 92,
+    "release": "v1.0.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "RecompStudio-windows-x64.zip",
+      "linux": "RecompStudio-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

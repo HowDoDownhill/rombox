@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Espgaluda-II-and-Ibara-Recomp-",
+  "name": "Espgaluda-II-and-Ibara-Recomp-",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A fan-made recompilation project featuring three playable CAVE arcade shooters: ESPGALUDA II, IBARA, and PINK SWEETS. Bringing together three iconic bullet-hell experiences in one community-driven project, celebrating classic arcade action and preserving these titles through recompilation please bring your own roms.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "EspIbaraRecomp-Windows-x86_64.zip",
+      "linux": "EspIbaraRecomp-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

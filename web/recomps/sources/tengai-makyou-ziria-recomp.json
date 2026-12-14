@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "second-save/tengai-makyou-ziria-recomp",
+  "name": "tengai-makyou-ziria-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation + English translation of Tengai Makyou Ziria: Haruka naru Jipang (Hudson, 2006, Xbox 360) for macOS. No game data included.",
+    "license": null,
+    "stars": 3,
+    "release": "beta2",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "ziria-en-beta2-patch.zip",
+      "linux": "ziria-en-beta2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

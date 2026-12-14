@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Heromachine/Tenchu-SA-Recomp",
+  "name": "Tenchu-SA-Recomp",
+  "game": "Tenchu: Stealth Assassins",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Tenchu: Stealth Assassins (PS1) to C#. Ships the tool, not the game -- bring your own disc.",
+    "license": null,
+    "stars": 38,
+    "release": "v0.1.0",
+    "released": "2026-08-24",
+    "files": {
+      "linux": "TenchuSARecomp-v0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

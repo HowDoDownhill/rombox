@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Decomp-And-Recomp/Call-Of-Mini-Squad",
+  "name": "Call-Of-Mini-Squad",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "decomp in:name"
+    ],
+    "description": "pain",
+    "license": "MIT",
+    "stars": 14,
+    "release": "publicbeta2",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "Windows.CoM.Squad.by.Zweronz.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

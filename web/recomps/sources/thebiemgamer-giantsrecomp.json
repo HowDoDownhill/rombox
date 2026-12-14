@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "TheBiemGamer/GiantsRecomp",
+  "name": "GiantsRecomp",
+  "game": "Skylanders: Giants",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of Skylanders Giants (Xbox 360), statically recompiled with ReXGlue. Virtual and real USB Portal of Power support, ultrawide, and more.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "0.1",
+    "released": "2026-09-29",
+    "files": {
+      "windows": "GiantsRecompSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "occupysaas/zeroauthy",
+  "name": "zeroauthy",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "A clean room recreation of Auth0 with 1:1 drop in replacement feature parity.",
+    "license": "Apache-2.0",
+    "stars": 739,
+    "release": "v1.0.0-rc.3.2",
+    "released": "2026-12-07",
+    "files": {
+      "linux": "zeroauthy_1.0.0-rc.3.2_linux_amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

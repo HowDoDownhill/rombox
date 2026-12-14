@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mathisto/rogue-galaxy-hd",
+  "name": "rogue-galaxy-hd",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Rogue Galaxy (PS2) as a native Windows game: 60 fps, ultrawide to 32:9, HD textures and cutscenes, built from your own disc. GPL-3.0.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "RogueGalaxy-Setup-0.1.0-c5c7089-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

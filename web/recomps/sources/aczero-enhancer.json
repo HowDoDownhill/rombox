@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MrHammerhed/ACZero_Enhancer",
+  "name": "ACZero_Enhancer",
+  "game": "Ace Combat Zero",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Modular HD texture replacement and game improvement framework for the PC port of Ace Combat Zero",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.24.1",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "ACZero_Enhancer_v0.24.1_Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

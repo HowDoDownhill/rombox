@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/SMKSNESRecomp",
+  "name": "Super Mario Kart Recomp",
+  "game": "Super Mario Kart",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Run SMK natively on Windows",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.2.1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "supermariokart-0.2.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

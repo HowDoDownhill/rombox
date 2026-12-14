@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ciddmandude/PokemonRecompRandomizer",
+  "name": "PokemonRecompRandomizer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 8,
+    "release": "v0.46.4",
+    "released": "2026-08-07",
+    "files": {
+      "windows": "pokemon_randomizer-0.46.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

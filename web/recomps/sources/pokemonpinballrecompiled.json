@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/PokemonPinballRecompiled",
+  "name": "PokemonPinballRecompiled",
+  "game": "Pokémon Pinball",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "test to see just how fast a fully playable recomp can be created! game boy color game POKEMON PINBALL",
+    "license": null,
+    "stars": 5,
+    "release": "build-48",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "PokemonPinballRecompiled.exe",
+      "linux": "PokemonPinballRecompiled-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

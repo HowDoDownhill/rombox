@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ShawnGengar/islands-of-wakfu-recomp",
+  "name": "islands-of-wakfu-recomp",
+  "game": "Islands of Wakfu",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Static PC (Windows x64 / Vulkan 1.3) recompilation of Islands of Wakfu (Xbox 360 XBLA)",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "IslandsOfWakfu-Recomp-v1.0.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "EECREME97/SAS3-Recompiled",
+  "name": "SAS3-Recompiled",
+  "game": "Swords and Sandals III for retro handhelds",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Native ARM64 recompilation of Swords and Sandals III for retro handhelds",
+    "license": null,
+    "stars": 0,
+    "release": "SW3",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "SAS3_Brick_Phase25_Clean.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

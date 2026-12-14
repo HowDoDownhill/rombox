@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "paralhama/crash-nitro-kart-pc",
+  "name": "crash-nitro-kart-pc",
+  "game": "Crash Nitro Kart",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Experimental native PC port of Crash Nitro Kart (PS2), built with ps2-native-recomp. No game files included. Reference implementation for a planned second port focused on performance, mods and online play.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.6",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "CrashNitroKart-PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

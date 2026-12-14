@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "JeanSansTerre/Hunters-Practice-Tool",
+  "name": "Hunters-Practice-Tool",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Practice tool for Bloodborne PC ports (LanternEngine / bbport family): no-hit run practice",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.392",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "HuntersPracticeTool.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

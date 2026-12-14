@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mstan/JSRFRecomp",
+  "name": "JSRFRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Jet Set Radio Future native recompile development preview using xboxllr",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.5.5-rc.1",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "JSRFRecomp-windows-x64-0.5.5-rc.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

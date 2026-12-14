@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "eliasm4r/totk-recomp-mod-manager",
+  "name": "totk-recomp-mod-manager",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Mod manager for totk-pc-recomp: add, enable and apply TOTK mods in one click",
+    "license": "MIT",
+    "stars": 18,
+    "release": "v1.0.2",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "TOTKRecompModManager.exe",
+      "linux": "TOTKRecompModManager.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a mod tool, not a recomp of a game."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nanomoeamezao/dpl-decomp",
+  "name": "dpl-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "dpl decompiled",
+    "license": null,
+    "stars": 0,
+    "release": "1.6.8",
+    "released": "2025-04-24",
+    "files": {
+      "windows": "Domain.Phase.Lab.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

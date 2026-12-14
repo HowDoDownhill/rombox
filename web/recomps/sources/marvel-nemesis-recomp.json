@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "15Cyber/marvel-nemesis-recomp",
+  "name": "marvel-nemesis-recomp",
+  "game": "Marvel Nemesis: Rise of the Imperfects",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "My unofficial Windows port of Marvel Nemesis: Rise of the Imperfects: Survival, 21:9, PC Settings and local Versus. Prebuilt EXE; bring your own game. Built on XboxXBERecomp with OpenAI Codex and Anthropic Claude AI assistance.",
+    "license": "MIT",
+    "stars": 38,
+    "release": "v0.1.0-alpha.4",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "MarvelNemesis-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

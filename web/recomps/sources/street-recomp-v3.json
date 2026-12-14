@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "recomp-code/street-recomp-v3",
+  "name": "street-recomp-v3",
+  "game": "NBA Street V3",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 41,
+    "release": "v2.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "NBAStreetV3_Windows_Recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/TSBNSNESRecomp",
+  "name": "The Simpsons: Bart's Nightmare Recomp",
+  "game": "The Simpsons: Bart's Nightmare",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The Simpsons - Bart's Nightmare",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.8",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "bartsnightmare-0.1.8-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

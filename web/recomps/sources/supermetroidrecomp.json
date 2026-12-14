@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "mstan/SuperMetroidRecomp",
+  "name": "SuperMetroidRecomp",
+  "game": "Super Metroid",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Super Metroid recompiled for the Super Nintendo using snesrecomp · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 181,
+    "release": "v0.4.19-rc.3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "supermetroid-0.4.19-rc.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

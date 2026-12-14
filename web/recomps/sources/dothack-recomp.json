@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Ayrtoo/dothack-recomp",
+  "name": "dothack-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.2.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "dothack-infection-recomp-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "team-hippodrome/plethron",
+  "name": "plethron",
+  "game": "Pocket Monsters Stadium",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "PC port of an obscure Japan-only game of a beloved franchise, translated into English with transfer pak support and enhancements.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "plethron-windows-x64-v1.0.0.zip",
+      "linux": "plethron-linux-x86_64-v1.0.0.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

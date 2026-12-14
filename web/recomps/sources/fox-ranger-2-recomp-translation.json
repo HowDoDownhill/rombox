@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "second-save/fox-ranger-2-recomp-translation",
+  "name": "fox-ranger-2-recomp-translation",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation + English translation of Fox Ranger II: Second Mission (폭스레인저 2, Soft Action, 1993, DOS) to native C for macOS / Linux / Windows. Bring your own game files.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "FoxRanger2-1.0.0-windows-x64.zip",
+      "linux": "FoxRanger2-1.0.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

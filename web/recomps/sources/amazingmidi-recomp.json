@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/amazingmidi-recomp",
+  "name": "amazingmidi-recomp",
+  "game": "AmazingMIDI 1.70",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "AmazingMIDI 1.70 (WAV-to-MIDI) statically recompiled to native Win32 with pcrecomp. Ran unmodified; output MIDI is byte-identical to the original.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "AmazingMIDI-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

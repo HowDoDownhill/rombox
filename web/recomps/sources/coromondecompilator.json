@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "offthew/CoromonDecompilator",
+  "name": "CoromonDecompilator",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Tool to decompilate Coromon",
+    "license": null,
+    "stars": 0,
+    "release": "v1",
+    "released": "2023-05-08",
+    "files": {
+      "windows": "CoromonDecompilator.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

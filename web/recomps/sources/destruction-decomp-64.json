@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "murkantor/Destruction-Decomp-64",
+  "name": "Destruction-Decomp-64",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A Claude Opus 5.5 100% Hands Off \"Decompile This Rom\" experiment.",
+    "license": null,
+    "stars": 28,
+    "release": "0.0.2",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "DestructionDecomp64_Windows.7z",
+      "linux": "DestructionDecomp64_Linux.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

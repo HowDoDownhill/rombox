@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "allisonpelton/byo-pop-rocketmania",
+  "name": "byo-pop-rocketmania",
+  "game": "Rocket Mania Deluxe",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Rocket Mania Deluxe decompilation and port. Generated from byo-pop; read-only.",
+    "license": null,
+    "stars": 0,
+    "release": "2026-11-15",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "byo-pop-rocketmania-2026-11-15.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

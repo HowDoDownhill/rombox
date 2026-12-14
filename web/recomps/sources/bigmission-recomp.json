@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "jackgllghr/bigmission-recomp",
+  "name": "SaruSaru Recomp",
+  "game": "Saru Get You: Saru Saru Daisakusen",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Saru Get You: Saru Saru Daisakusen (PSP) — bring your own disc",
+    "license": "MIT",
+    "stars": 15,
+    "release": "v0.3.1",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "SaruSaruRecomp-v0.3.1-windows-x64.zip",
+      "linux": "SaruSaruRecomp-v0.3.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

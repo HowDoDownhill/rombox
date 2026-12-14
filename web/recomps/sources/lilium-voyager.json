@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "clover-moe/lilium-voyager",
+  "name": "lilium-voyager",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An engine replacement for Star Trek Voyager: Elite Force Holomatch (multiplayer).",
+    "license": "GPL-2.0",
+    "stars": 63,
+    "release": "v1.40",
+    "released": "2019-11-02",
+    "files": {
+      "windows": "liliumvoyager-1.40-windows.zip",
+      "linux": "liliumvoyager-1.40-linux.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "dunsinthengine/WuCru-Recompiled",
+  "name": "WuCru-Recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Decompiled and restored LEGO Ninjago: Wu Cru Unity project with modern fixes",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "WuCru-Recompiled-v1.0.0-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

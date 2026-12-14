@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Buloque/vanilla-mouse-keyboard",
+  "name": "vanilla-mouse-keyboard",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Hyrule, point and click: mouse and keyboard support for Ocarina of Time on Ship of Harkinian, clickable menus included",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.5.2",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "VanillaMouseKeyboard-0.5.2-CoOp-1.0.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

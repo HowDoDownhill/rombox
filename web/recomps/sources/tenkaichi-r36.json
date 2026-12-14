@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "impressivestay6355-cmyk/tenkaichi-r36",
+  "name": "tenkaichi-r36",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Native ports of DBZ Budokai Tenkaichi 3 & 4  for R36S and Portmaster handhelds (aarch64, OpenGL ES 3). No game data included.",
+    "license": "AGPL-3.0",
+    "stars": 10,
+    "release": "1.10",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "dbzbt3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

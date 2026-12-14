@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "kaelixssmodz/Rayman-3-Recompiled",
+  "name": "Rayman-3-Recompiled",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An unofficial static recompilation project aiming to bring Rayman 3: Hoodlum Havoc (GameCube) natively to PC, without emulation, while preserving the original game's identity and introducing modern enhancements.",
+    "license": null,
+    "stars": 1,
+    "release": "0.1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Rayman.3.Recompiled.Setup.0.1.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

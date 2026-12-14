@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "gorigamia/mushroomrecompiled",
+  "name": "mushroomrecompiled",
+  "game": "Super Mario Bros. 3",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native port of Super Mario Bros. 3 (USA) via cycle-accurate NES recompilation",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "release": "v1.6.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "MushroomRecompiled-v1.6.0-Windows-x64.zip",
+      "linux": "MushroomRecompiled-v1.6.0-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

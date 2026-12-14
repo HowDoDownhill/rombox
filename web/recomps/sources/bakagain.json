@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "stellargames/bakagain",
+  "name": "BaK-Again",
+  "game": "Betrayal at Krondor",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "A modern, moddable remake of the 1993 role-playing game Betrayal at Krondor, built in Unity. It runs the original game's story, world, rules and art from your own copy of the game, and plays on Windows, Linux and Android.",
+    "license": "MIT",
+    "stars": 21,
+    "release": "v0.10.0-beta",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "BaK-Again-v0.10.0-beta-windows-x64.zip",
+      "linux": "BaK-Again-v0.10.0-beta-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

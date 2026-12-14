@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "darkuni/resident-evil-umbrella-chronicles-recomp",
+  "name": "resident-evil-umbrella-chronicles-recomp",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of a Wii game.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "1.0",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "UmbrellaChronicles-1.0-win64.zip",
+      "linux": "UmbrellaChronicles-1.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

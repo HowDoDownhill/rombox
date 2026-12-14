@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Interrupt/systemshock",
+  "name": "systemshock",
+  "game": "System Shock",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Shockolate - A minimalist and cross platform System Shock source port.",
+    "license": "GPL-3.0",
+    "stars": 918,
+    "release": "v0.8.2",
+    "released": "2020-01-18",
+    "files": {
+      "windows": "systemshock-x64.zip",
+      "linux": "shockolate-linux-64bit.tgz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

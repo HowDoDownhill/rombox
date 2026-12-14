@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "EINDEX/Decompression",
+  "name": "Decompression",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "递归解压并分类 支持 Zip Rar 7z Tar TarGZ",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1",
+    "released": "2019-01-10",
+    "files": {
+      "windows": "Decomperssion-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

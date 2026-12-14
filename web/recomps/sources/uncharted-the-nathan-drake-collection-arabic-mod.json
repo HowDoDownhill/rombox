@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Mohamed-Moslem-Allouch/Uncharted-The-Nathan-Drake-Collection-Arabic-Mod",
+  "name": "Uncharted-The-Nathan-Drake-Collection-Arabic-Mod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Complete Pure Native Arabic Localization Mod for UNCHARTED: The Nathan Drake Collection (PC Port - Trilogy: UC1, UC2, UC3) | تعريب ثلاثية أنشارتد الكاملة للكمبيوتر",
+    "license": null,
+    "stars": 1,
+    "release": "2.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "Uncharted_The_Nathan_Drake_Collection_Arabic_Mod.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

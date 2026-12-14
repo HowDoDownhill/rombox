@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kinogossa/Source-Code-Decompiler",
+  "name": "Source-Code-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "download",
+    "released": "2024-04-27",
+    "files": {
+      "windows": "Software.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

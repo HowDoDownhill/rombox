@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "alariq/mc2",
+  "name": "mc2",
+  "game": "MechCommander 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mech Commander 2 open source engine + OpenGL Linux port",
+    "license": "GPL-3.0",
+    "stars": 168,
+    "release": "v0.1.3",
+    "released": "2026-05-04",
+    "files": {
+      "windows": "mc2-win64-v0.1.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

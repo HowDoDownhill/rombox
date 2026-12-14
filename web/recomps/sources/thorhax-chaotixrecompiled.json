@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Thorhax/ChaotixRecompiled",
+  "name": "Knuckles' Chaotix Recompiled",
+  "game": "Sega 32X game Knuckles' Chaotix",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation of the Sega 32X game Knuckles' Chaotix into native C++. This is not an emulator: the 68000 and both SH-2 CPUs' game code is translated ahead of time into C++ that is compiled for the host. A small hardware compatibility layer (32X and Mega Drive registers)",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.4",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "ChaotixRecompiled-v1.0.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

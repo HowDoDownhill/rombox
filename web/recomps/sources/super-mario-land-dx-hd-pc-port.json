@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "edremix/Super-Mario-Land-DX-HD-PC-Port",
+  "name": "Super-Mario-Land-DX-HD-PC-Port",
+  "game": "Super Mario Land DX",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Super Mario Land DX GBC PC-Port by edremix. Sharp pixel scaling, display formats, cheats, rewind and fast-forward. Windows x64 release 2.2; your own matching DX ROM is required.",
+    "license": null,
+    "stars": 1,
+    "release": "v2.4.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Super-Mario-Land-DX-HD-PC-Port-2.4.0-Windows-x64-Portable.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

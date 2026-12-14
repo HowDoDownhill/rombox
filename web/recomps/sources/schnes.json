@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "juliobbv-p/SchNES",
+  "name": "SchNES",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Screamingly-fast, decently-accurate NES emulator with a JIT compiler, multi-tier interpreter and a region-based renderer",
+    "license": null,
+    "stars": 1,
+    "release": "v1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "SchNES_Windows_x86-64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

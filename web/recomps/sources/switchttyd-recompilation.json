@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "timftw21/switchTTYD-recompilation",
+  "name": "switchTTYD-recompilation",
+  "game": "Paper Mario: The Thousand-Year Door",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Paper Mache is a static recompilation of Paper Mario: The Thousand-Year Door for the Nintendo Switch.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "PaperMacheSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale",
+      "only installers"
+    ]
+  }
+}

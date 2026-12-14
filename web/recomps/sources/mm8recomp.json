@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "desmou/MM8Recomp",
+  "name": "MM8Recomp",
+  "game": "Mega Man 8: Anniversary Collector's Edition",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 15,
+    "release": "v0.1.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Mega-Man-8-Recomp-v0.1.5-Windows-x64.zip",
+      "linux": "Mega-Man-8-Recomp-v0.1.5-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "leechristensen/starsiege-decompilation",
+  "name": "starsiege-decompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v1.003",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Starsiege-1.003-dynamix.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

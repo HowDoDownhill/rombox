@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "boodyandmustafa-create/MOH-EuropeanAssault-PC-Port",
+  "name": "MOH-EuropeanAssault-PC-Port",
+  "game": "Medal of Honor: European Assault",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "An experimental PC port / recompilation project for Medal of Honor: European Assault Xbox",
+    "license": "NOASSERTION",
+    "stars": 32,
+    "release": "v0.9.3-beta",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "MOH-EuropeanAssault-PC-Port-0.9.3-beta.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

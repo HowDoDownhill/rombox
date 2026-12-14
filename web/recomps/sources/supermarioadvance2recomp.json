@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "mstan/SuperMarioAdvance2Recomp",
+  "name": "SuperMarioAdvance2Recomp",
+  "game": "Super Mario World: Super Mario Advance 2",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Super Mario Advance 2: Super Mario World · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 34,
+    "release": "v0.0.9",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SuperMarioWorldRecomp-usa-windows-x64-v0.0.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

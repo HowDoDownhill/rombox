@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "MorsGames/MoonChildFE",
+  "name": "MoonChildFE",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "You've got the power to be his friend!",
+    "license": "NOASSERTION",
+    "stars": 85,
+    "release": "v1.1.1",
+    "released": "2026-06-05",
+    "files": {
+      "windows": "MoonChildFE-WindowsX64.zip",
+      "linux": "MoonChildFE-LinuxX64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

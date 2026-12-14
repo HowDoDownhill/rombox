@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Wndwsqrrl/ProBaseballSpirits3-Recomp",
+  "name": "ProBaseballSpirits3-Recomp",
+  "game": "Pro Yakyuu Spirits 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Windows recompilation of Pro Yakyuu Spirits 3 (Xbox 360) with English and original Japanese modes, powered by ReXGlue.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.0-preview.3",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "ProSpi3-Recomp-v0.1.0-preview.3-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

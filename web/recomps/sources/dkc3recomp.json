@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "elliotttate/DKC3Recomp",
+  "name": "DKC3Recomp",
+  "game": "Donkey Kong Country 3: Dixie Kong's Double Trouble!",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation of Donkey Kong Country 3 (SNES), built the DKC2Recomp way on snesrecomp",
+    "license": "MIT",
+    "stars": 167,
+    "release": "v0.0.6",
+    "released": "2026-09-13",
+    "files": {
+      "windows": "DKC3Recomp-v0.0.6-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

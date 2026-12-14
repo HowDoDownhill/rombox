@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "john-videojockey/240-MP-Win",
+  "name": "240-MP-Win",
+  "game": "240-MP with per-title playback settings",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A retro VCR-style media frontend for Windows — a native port of 240-MP with per-title playback settings, upscalers, and a Plex Home dashboard.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.10.2",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "240-MP-Win-v0.10.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

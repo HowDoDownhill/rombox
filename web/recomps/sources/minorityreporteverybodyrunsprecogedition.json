@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "linkssy2/MinorityReportEverybodyRunsPrecogEdition",
+  "name": "MinorityReportEverybodyRunsPrecogEdition",
+  "game": "Minority Report: Everybody Runs",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Minority Report Everybody Runs: Precog Edition — Xbox recompilation for PC, powered by XboxXBERecomp by TGP482.",
+    "license": null,
+    "stars": 6,
+    "release": "v0.1.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Minority-Report-Everybody-Runs-Precog-Edition-0.1.2-Windows-x64.zip",
+      "linux": "Minority-Report-Everybody-Runs-Precog-Edition-0.1.2-Linux-Proton.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

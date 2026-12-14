@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "JeevesGB/OTCBRecomp",
+  "name": "psxrecomp.ico",
+  "game": "OTCB",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Recomp of Option Tuning Car Battle Spec-R done via https://github.com/RetroPortingToolKit/psxrecomp",
+    "license": "MIT",
+    "stars": 1,
+    "release": "OTCB-Recompiled-V0.0.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "OTCB.Recompiled.V0.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

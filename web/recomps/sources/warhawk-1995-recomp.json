@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "dirtyjobs/warhawk-1995-recomp",
+  "name": "warhawk-1995-recomp",
+  "game": "Warhawk",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Linux port of the 1995 PS1 game Warhawk: The Red Mercury Missions, by static recompilation (psxrecomp + OpenBIOS).",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.2",
+    "released": "2026-12-10",
+    "files": {
+      "linux": "Warhawk_-_The_Red_Mercury_Missions-v0.1.2-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "fungalspores/silent-hill-downpour-switch",
+  "name": "silent-hill-downpour-switch",
+  "game": "Silent Hill: Downpour",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Nintendo Switch port of Silent Hill: Downpour (Xbox 360), static recompilation + Vulkan. 30 fps.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.3.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "Silent-Hill-Downpour-Switch-0.3.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

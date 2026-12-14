@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "shad0w77-code/MC_LA_Recompiled",
+  "name": "MC_LA_Recompiled",
+  "game": "Midnight Club: Los Angeles",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recompilation",
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Midnight Club: Los Angeles para PC — PT-BR, ultrawide automático, AMD FSR e instalador/configurador. Base mcla-recomp/ReXGlue.",
+    "license": "GPL-3.0",
+    "stars": 42,
+    "release": "v1.0.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "Midnight-Club-LA-Recompiled-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

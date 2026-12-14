@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ClassicUO/ClassicUO",
+  "name": "ClassicUO",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ClassicUO - an open source implementation of the Ultima Online Classic Client.",
+    "license": "BSD-2-Clause",
+    "stars": 752,
+    "release": "ClassicUO-main-release",
+    "released": "2025-11-04",
+    "files": {
+      "windows": "ClassicUO-win-x64-release.zip",
+      "linux": "ClassicUO-linux-x64-release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

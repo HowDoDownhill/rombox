@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AndrewSav/r2recompress",
+  "name": "r2recompress",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v0.0.3",
+    "released": "2023-08-20",
+    "files": {
+      "windows": "r2recompress-v0.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

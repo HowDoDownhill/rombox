@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Ketsui-Recomp",
+  "name": "Ketsui-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "An open-source native recompilation project for Ketsui: Kizuna Jigoku Tachi, CAVE's legendary arcade bullet-hell shooter. Aims to bring the original arcade experience to modern PC platforms, with future Windows, Linux, and Steam Deck support.",
+    "license": "GPL-2.0",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "KetsuiRecomp-Windows-x86_64.zip",
+      "linux": "KetsuiRecomp-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

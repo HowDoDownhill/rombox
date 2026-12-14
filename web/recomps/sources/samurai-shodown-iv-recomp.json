@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Samurai-Shodown-IV-Recomp",
+  "name": "Samurai-Shodown-IV-Recomp",
+  "game": "Samurai Shodown IV",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PolyForm Noncommercial 1.0.0. Native static recompilation of Samurai Shodown IV (Neo Geo MVS) for Windows x64 and Steam Deck/Linux. 68000 code becomes C running on a modeled MVS board: BIOS boot, LSPC video, Z80/YM2610 audio. Not an emulator. 100% native, 0 verify mismatches, Windows and Steam Deck AppImage builds. No ROMs/BIOS: bring your own.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "Samsho4-Windows-x64.zip",
+      "linux": "Samsho4-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

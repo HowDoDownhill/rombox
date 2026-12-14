@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/RhythmHeavenFever--QilinRecomp",
+  "name": "RhythmHeavenFever--QilinRecomp",
+  "game": "Rhythm Heaven Fever",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of Beat the Beat: Rhythm Paradise / Rhythm Heaven Fever (Wii) by static recompilation: up to 8x resolution, low-latency sound, texture packs.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.21.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "RhythmHeavenFever--QilinRecomp-0.21.1-windows-x64.zip",
+      "linux": "RhythmHeavenFever--QilinRecomp-0.21.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

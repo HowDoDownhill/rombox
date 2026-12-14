@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "fjqisba/E-Decompiler",
+  "name": "E-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "用来辅助分析易语言程序的IDA插件",
+    "license": null,
+    "stars": 546,
+    "release": "0.3",
+    "released": "2022-08-31",
+    "files": {
+      "windows": "plugins0.3.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

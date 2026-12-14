@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "ant0-blase/GekkoAOT",
+  "name": "GekkoAOT",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "GekkoAOT is a standalone GameCube static-recompilation frontend and native PC runtime.",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "release": "v0.0.9",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "GekkoAOT-v0.0.9-Windows-x86_64.zip",
+      "linux": "GekkoAOT-v0.0.9-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

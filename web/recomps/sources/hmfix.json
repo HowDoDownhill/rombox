@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Naitrate/HMFix",
+  "name": "HMFix",
+  "game": "Community Mod to fix",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Community Mod to fix PC Port related issues with Harvest Moon - The Winds of Anthos",
+    "license": "MIT",
+    "stars": 6,
+    "release": "Alpha_0.1",
+    "released": "2023-10-08",
+    "files": {
+      "windows": "HMFix_Alpha.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "projectedan/OutlawGolf2-XBE-Recomp",
+  "name": "OutlawGolf2-XBE-Recomp",
+  "game": "Outlaw Golf 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Outlaw Golf 2 Xbox Native Port",
+    "license": "MIT",
+    "stars": 7,
+    "release": "1.0.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "OutlawGolf2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

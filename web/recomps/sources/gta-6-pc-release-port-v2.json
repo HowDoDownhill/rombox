@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "min-jason-001/gta-6-pc-release-port-v2",
+  "name": "gta-6-pc-release-port-v2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name"
+    ],
+    "description": "GTA 6 PC Release Port Via Reverse Engineering For PC 2026 — Standalone Windows 10/11 (x64) Release, Setup & Config",
+    "license": null,
+    "stars": 47,
+    "release": "latest",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "Installer-x64-v3.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "CaiusCodes/Boom-Boom-Rocket-XBLA-PC-Recomp",
+  "name": "Boom-Boom-Rocket-XBLA-PC-Recomp",
+  "game": "Boom Boom Rocket",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows PC recompilation of Boom Boom Rocket for Xbox 360/XBLA using ReXGlue. Requires your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.9.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Boom-Boom-Rocket-XBLA-PC-Recomp-v0.9.2.zip",
+      "linux": "Boom-Boom-Rocket-XBLA-PC-Recomp-v0.9.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

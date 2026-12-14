@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mi16jamie-cmyk/Mc-kids-Native-pc-port",
+  "name": "Mc-kids-Native-pc-port",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Mc kids from the nes ported to windows",
+    "license": null,
+    "stars": 1,
+    "release": "mckids",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "mckidsv1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

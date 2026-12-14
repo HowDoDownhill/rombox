@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "DavyBirth/godzilla-pc",
+  "name": "godzilla-pc",
+  "game": "Godzilla",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial PC port of Godzilla (2014), focused on native Windows compatibility and game preservation.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v1.0.4",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Godzilla-Windows-1.0.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

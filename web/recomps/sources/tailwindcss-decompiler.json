@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Ev357/tailwindcss-decompiler",
+  "name": "tailwindcss-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Tailwind Decompiler",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.1.0",
+    "released": "2024-12-29",
+    "files": {
+      "windows": "tailwindcss-decompiler.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

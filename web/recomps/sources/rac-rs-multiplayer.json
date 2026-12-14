@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "adamlbunch/rac-rs-multiplayer",
+  "name": "rac-rs-multiplayer",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Online multiplayer for rac-rs, the Rust PC port of Ratchet & Clank (PS2). Based on AsobiCodes/rac-rs.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.5.1.2",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "rac-rs-multiplayer-0.5.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

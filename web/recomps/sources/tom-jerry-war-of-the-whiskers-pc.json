@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "osamalvzx/tom-jerry-war-of-the-whiskers-pc",
+  "name": "tom-jerry-war-of-the-whiskers-pc",
+  "game": "Modern",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Modern PC port enhancement suite, stability fixes, 60FPS uncapper, widescreen patch, and mod loader for Tom & Jerry in War of the Whiskers.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-08-25",
+    "files": {
+      "windows": "setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

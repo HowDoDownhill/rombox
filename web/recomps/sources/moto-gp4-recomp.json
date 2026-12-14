@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "TheBozos/Moto_GP4_Recomp",
+  "name": "Moto_GP4_Recomp",
+  "game": "MotoGP4",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "topic:pc-port",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of MotoGP 4 (PS2, SLUS-21159) on BozoEngine. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Moto_GP4_Recomp-0.1.3-bozo.zip",
+      "linux": "Moto_GP4_Recomp-0.1.3-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

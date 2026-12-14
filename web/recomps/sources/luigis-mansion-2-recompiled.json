@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Okxmir/luigis-mansion-2-recompiled",
+  "name": "luigis-mansion-2-recompiled",
+  "game": "Luigi's Mansion: Dark Moon",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "recomplauncher list"
+    ],
+    "description": "Experimental native Windows and Linux x64 recompilation of Luigi's Mansion 2 3DS using your own European Rom",
+    "license": "MIT",
+    "stars": 21,
+    "release": "v1.0.6",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Luigis-Mansion-2-Windows-x64-v1.0.6.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

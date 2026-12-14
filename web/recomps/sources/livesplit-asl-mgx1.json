@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "hau5test/livesplit_asl_mgx1",
+  "name": "livesplit_asl_mgx1",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A set of Livesplit autosplitters for Metal Gear (MSX) from 1987, the PCXS2 1.6.0 Emulator and PC ports.",
+    "license": "Unlicense",
+    "stars": 3,
+    "release": "v1.4",
+    "released": "2022-09-06",
+    "files": {
+      "windows": "livesplit_asl_mgx1-v1.0-MSX.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

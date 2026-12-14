@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "DragonautMk/FFTA-DE-ReBuild",
+  "name": "FFTA-DE-ReBuild",
+  "game": "Final Fantasy Tactics Advance",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a portable mode.",
+    "license": null,
+    "stars": 4,
+    "release": "v1.2.2",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "FFTARecomp-windows-portable.zip",
+      "linux": "FFTARecomp-linux-portable.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of Jorge262007/FFTARecomp"
+    ]
+  }
+}

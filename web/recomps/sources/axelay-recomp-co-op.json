@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Rayko556/Axelay-RECOMP_CO-OP",
+  "name": "Axelay-RECOMP_CO-OP",
+  "game": "Axelay",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 2,
+    "release": "Axelay",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "AxelayCoop.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

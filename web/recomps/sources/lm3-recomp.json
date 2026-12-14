@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "thebigredder/lm3-recomp",
+  "name": "lm3-recomp",
+  "game": "Independent research into",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Independent research into static recompilation: Luigi's Mansion 3 running natively on Linux with Vulkan. Requires your own legally obtained copy. No game files included. Not affiliated with Nintendo.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-09",
+    "files": {
+      "linux": "LM3-Recomp-0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "fthdgn-gh/Engstrom",
+  "name": "Engstrom",
+  "game": "2005 street-racing game Juiced",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "An open, readable reimplementation of the 2005 street-racing game Juiced (PC), aiming at a native port for Windows, Linux and macOS. Bring your own copy, because no game data is included.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "engstrom-0.2.0-windows-x64.zip",
+      "linux": "engstrom-0.2.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

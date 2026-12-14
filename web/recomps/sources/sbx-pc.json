@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ludusregard/SBX-PC",
+  "name": "SBX-PC",
+  "game": "Import Tuner Challenge",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A PC port of Shutokō Battle X (Xbox 360, 2006) for Windows and Linux.",
+    "license": null,
+    "stars": 11,
+    "release": "v0.6.1",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "sbx-v0.6.1-win-amd64-vulkan.zip",
+      "linux": "sbx-v0.6.1-linux-amd64-vulkan.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

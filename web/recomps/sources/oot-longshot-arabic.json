@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MrCaRaS/oot-longshot-arabic",
+  "name": "oot-longshot-arabic",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Hesham Arabic Translation Fix & Native RTL Installer for The Legend of Zelda: Ocarina of Time (Longshot PC Recomp)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "OOT-Longshot-Arabic-v1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

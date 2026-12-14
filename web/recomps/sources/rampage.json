@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sp00nznet/Rampage",
   "name": "Rampage",
-  "game": null,
+  "game": "Rampage: World Tour",
   "origin": "n64",
   "igdb": null,
   "found": {

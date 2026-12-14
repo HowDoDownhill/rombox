@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "crazyriddler/FinestHourRemastered",
+  "name": "FinestHourRemastered",
+  "game": "Call of Duty: Finest Hour",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of Call of Duty: Finest Hour (original Xbox) with a remastered renderer",
+    "license": null,
+    "stars": 211,
+    "release": "update",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "FinestHourRemasteredUpdate.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

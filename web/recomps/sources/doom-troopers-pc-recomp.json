@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "emanuelcnjunior/Doom-Troopers-PC-Recomp",
+  "name": "Doom-Troopers-PC-Recomp",
+  "game": "Mutant Chronicles: Doom Troopers",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "release": "v0.1.12-dev.1",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "Doom-Troopers-PC-Recomp-Proton-Test.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

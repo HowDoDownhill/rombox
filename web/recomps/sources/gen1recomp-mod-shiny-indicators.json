@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Deftones565/gen1recomp-mod-shiny-indicators",
+  "name": "gen1recomp-mod-shiny-indicators",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 4,
+    "release": "v1.5.2",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "shiny_indicators-1.5.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

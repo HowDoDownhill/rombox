@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "FallenAzazel/BtVS_recomp",
+  "name": "BtVS_recomp",
+  "game": "Buffy the Vampire Slayer",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 25,
+    "release": "v1.0.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "BtVS_recomp_v1.0.0_win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

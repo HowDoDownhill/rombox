@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "MatyMeatBoy/NewSnapRecomp",
+  "name": "NewSnapRecomp",
+  "game": "New Pokémon Snap",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "New Pokémon Snap native recompilation work in progress, based on Astral Chain Recomp and TotK Recomp. Bring your own dump.",
+    "license": "MIT",
+    "stars": 23,
+    "release": "v0.9.35",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "NewSnapRecomp-0.9.35-windows-x64-962ed263.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

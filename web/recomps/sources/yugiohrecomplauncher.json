@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "eduardocalafell/YuGiOhRecompLauncher",
+  "name": "YuGiOhRecompLauncher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "LÖVE2D launcher for YuGiOhForbiddenMemoriesRecomp: renderer picker, disc setup wizard, save backups",
+    "license": null,
+    "stars": 1,
+    "release": "v0.3.1",
+    "released": "2026-08-10",
+    "files": {
+      "windows": "YuGiOhRecompLauncher-v0.3.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

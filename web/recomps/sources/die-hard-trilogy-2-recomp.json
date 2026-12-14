@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "alexbeavs-ps1-ports/die-hard-trilogy-2-recomp",
+  "name": "die-hard-trilogy-2-recomp",
+  "game": "Die Hard Trilogy 2: Viva Las Vegas",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Die Hard Trilogy 2: Viva Las Vegas (PlayStation). Owned-input kit: you supply your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "die-hard-trilogy-2-0.1.0-windows-x64.zip",
+      "linux": "die-hard-trilogy-2-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

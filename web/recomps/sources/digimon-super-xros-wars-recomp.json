@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aoxzh/digimon-super-xros-wars-recomp",
   "name": "digimon-super-xros-wars-recomp",
-  "game": null,
+  "game": "Digimon Story: Super Xros Wars Red",
   "origin": "ds",
   "igdb": null,
   "found": {

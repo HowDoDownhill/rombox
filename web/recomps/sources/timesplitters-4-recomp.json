@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "JaviRomero115/TimeSplitters-4-Recomp",
+  "name": "TimeSplitters-4-Recomp",
+  "game": "TimeSplitters 4 prototype",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation of the TimeSplitters 4 prototype (PS3Recomp)",
+    "license": "MIT",
+    "stars": 3,
+    "release": "test-2026.12.12.215913-cc03e282-e0c5f125",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "TS4Launcher-GitHub.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

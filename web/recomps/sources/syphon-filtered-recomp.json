@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MatiasSeb/Syphon-Filtered-Recomp",
   "name": "Syphon-Filtered-Recomp",
-  "game": null,
+  "game": "Syphon Filter 1-3 with mouse aim and widescreen",
   "origin": "ps1",
   "igdb": null,
   "found": {

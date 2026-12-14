@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "heryandp/leonida-id-recomp-public",
+  "name": "leonida-id-recomp-public",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "LeonidaID — GTA VI Xbox Series X|S Recomp (1.0.2.1) Localization Patch (ID / JV / SU / MIN / BTW)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "LeonidaID-Xbox-Recomp-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

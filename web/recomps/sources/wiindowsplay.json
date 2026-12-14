@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "SNO2207/WiindowsPlay",
+  "name": "WiindowsPlay",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Experimental Wii Play native port for Windows x64. PowerPC static recompilation, Direct3D 11, XAudio2, and mouse/keyboard Wii Remote input.",
+    "license": null,
+    "stars": 8,
+    "release": "v0.1.0-alpha.1",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "WiindowsPlay-Windows-x64-runtime.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

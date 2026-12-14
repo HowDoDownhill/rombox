@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "freegish/freegish",
+  "name": "freegish",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A free version of the game Gish",
+    "license": "NOASSERTION",
+    "stars": 93,
+    "release": "v2.0.0",
+    "released": "2026-08-13",
+    "files": {
+      "windows": "v2.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

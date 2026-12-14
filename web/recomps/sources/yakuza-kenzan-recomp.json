@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "IvanBarbosaFilho/Yakuza-Kenzan-Recomp",
+  "name": "Yakuza-Kenzan-Recomp",
+  "game": "Ryuu ga Gotoku Kenzan!",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Ryu ga Gotoku Kenzan! (PS3, BLJM60064) for Linux and Windows. Statically recompiled with ps3recomp and rendered with Vulkan, with the English fan translation, 30/60/120 FPS options and a launcher that installs from your own copy of the game. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 97,
+    "release": "v1.2.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Kenzan-Windows-Japanese.zip",
+      "linux": "Kenzan-Japanese-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

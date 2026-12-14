@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "CmdrLucid/Project-Friday",
+  "name": "Project-Friday",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 29,
+    "release": "v2.2.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Project-Friday-windows-x64.zip",
+      "linux": "Project-Friday-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

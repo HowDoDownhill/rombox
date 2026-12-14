@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "leanndroguedes/re3-19feb21",
+  "name": "re3-19feb21",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "GTA III, Vice City",
+    "license": null,
+    "stars": 206,
+    "release": "reVC_1.0",
+    "released": "2021-04-16",
+    "files": {
+      "windows": "reVC-win-amd64-librw_d3d9-oal-1_0.zip",
+      "linux": "reVC-linux-gl3-1_0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

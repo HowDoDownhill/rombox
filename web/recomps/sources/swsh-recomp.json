@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "raulzrrs/swsh-recomp",
+  "name": "swsh-recomp",
+  "game": "Pokemon Sword and Shield",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Pokémon Sword / Shield (Switch, 1.3.2) by static recompilation, built on Let's Go Recomp and LAS Recomp. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 89,
+    "release": "v0.3.3",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "SwShRecomp-0.3.3-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

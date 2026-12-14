@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CapnJames95/gen1recomp-shiny-hunter",
+  "name": "gen1recomp-shiny-hunter",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Automate encounters and stop for shinies or chosen targets.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.3.7",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "shiny-hunter-0.3.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

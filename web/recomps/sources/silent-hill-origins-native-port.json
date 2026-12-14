@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "JawsoTW/Silent-Hill-Origins-Native-Port",
+  "name": "Silent-Hill-Origins-Native-Port",
+  "game": "Silent Hill Origins from PS2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A native port of Silent Hill Origins from PS2 to PC and possibly more",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.88",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "SHO_Native_Port_Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

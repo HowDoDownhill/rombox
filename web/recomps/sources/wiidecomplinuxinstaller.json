@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "FlaipyTheHost/WiiDecompLinuxInstaller",
+  "name": "WiiDecompLinuxInstaller",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A graphical installer (GTK3) for [patchzyy/Wiicompiled], packaged as an AppImage.",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v3.0.1",
+    "released": "2026-09-07",
+    "files": {
+      "linux": "setup-3.0.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

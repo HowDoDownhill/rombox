@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ReRevvedRecomp/rerevved",
+  "name": "rerevved",
+  "game": "Sid Meier's Civilization Revolution",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "A static recomp of Civilization Revolution.",
+    "license": "GPL-3.0",
+    "stars": 46,
+    "release": "v0.8.3",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "rerevved-v0.8.3-windows-x64.zip",
+      "linux": "rerevved-v0.8.3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

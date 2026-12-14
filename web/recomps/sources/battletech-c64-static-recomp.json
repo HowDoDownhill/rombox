@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Junior-Jones/BattleTech-C64-Static-Recomp",
+  "name": "BattleTech C64 Static Recomp",
+  "game": "BattleTech: The Crescent Hawk's Inception",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of BattleTech: The Crescent Hawk's Inception (C64) for Windows 10 and 11. Game disk images not included.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-08-25",
+    "files": {
+      "windows": "BattleTech-C64-Static-Recomp-1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

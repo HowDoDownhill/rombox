@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "masterwebx/gen1recomp-music-player",
+  "name": "gen1recomp-music-player",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Music Player mod for gen1recomp",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.2.5",
+    "released": "2026-08-02",
+    "files": {
+      "windows": "MUSIC_PLAYER-1.2.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

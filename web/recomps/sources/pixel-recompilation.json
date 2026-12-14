@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "gabrielofavero/pixel-recompilation",
+  "name": "pixel-recompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "PIXEL-1.0.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

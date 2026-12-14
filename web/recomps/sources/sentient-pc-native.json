@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "kingzmanh/sentient-pc-native",
+  "name": "sentient-pc-native",
+  "game": "Sentient",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC port of Sentient (Psygnosis, 1997): static recompilation, 3D rendered at up to 4x, widescreen. No game files included.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Sentient-PC-Native-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mzIngDev/mzing-bloodborne",
+  "name": "mzing-bloodborne",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "0.1.7-windows.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "mzing-bloodborne-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

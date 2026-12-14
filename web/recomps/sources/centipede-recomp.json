@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/Centipede-Recomp",
+  "name": "Centipede-Recomp",
+  "game": "Centipede",
+  "origin": "atari2600",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "2600 Centipede Recomp!",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Centipede-Recomp-v1.0-windows-x64.zip",
+      "linux": "Centipede-Recomp-v1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

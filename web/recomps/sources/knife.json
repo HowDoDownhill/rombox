@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "AuroraWright/knife",
+  "name": "knife",
+  "game": "Tsukihime: A Piece of Blue Glass Moon",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A Rust reimplementation of the engine of Tsukihime -A piece of blue glass moon- for Nintendo Switch",
+    "license": "MPL-2.0",
+    "stars": 82,
+    "release": "0.9.10",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "knife-x86_64-pc-windows-msvc.zip",
+      "linux": "knife-x86_64-unknown-linux-gnu.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

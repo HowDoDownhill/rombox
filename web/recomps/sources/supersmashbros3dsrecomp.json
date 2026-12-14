@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/SuperSmashBros3DSRECOMP",
+  "name": "SuperSmashBros3DSRECOMP",
+  "game": "Super Smash Bros. for Nintendo 3DS",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "not smash for wii u recomp",
+    "license": "GPL-3.0",
+    "stars": 28,
+    "release": "v1.0.2",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "smash-3ds-windows-x86_64.zip",
+      "linux": "smash-3ds-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

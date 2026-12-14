@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "apexJCL/automodellista-recomp",
+  "name": "automodellista-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Auto Modellista — xbox recomp",
+    "license": "NOASSERTION",
+    "stars": 71,
+    "release": "v2026.12.3",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "automodellista-wizard-v2026.12.3-windows-x64.zip",
+      "linux": "automodellista-wizard-v2026.12.3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

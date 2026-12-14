@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Diegots123/GH80sRecomp-GHDS",
+  "name": "GH80sRecomp-GHDS",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "Official_Release1.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "GH80sRecomp-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

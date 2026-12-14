@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "dimovitus/SF-pc-port-linux",
+  "name": "SF-pc-port-linux",
+  "game": "Syphon Filter",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Linux port of Syphon Filter PC (based on Madxbio97/SF-pc-port). Unofficial; you need a legal USA v1.1 BIN/CUE.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0-public-test.31",
+    "released": "2026-08-22",
+    "files": {
+      "linux": "SyphonFilterPC-0.1.0-public-test.31-linux64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Bentley734/zombies-ate-my-neighbors-ultrawide",
+  "name": "zombies-ate-my-neighbors-ultrawide",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "32:9 Support",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.4",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "ZAMNUltrawide-v1.0.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of moshferatu/zombies-ate-my-neighbors-pc-port"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

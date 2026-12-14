@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Jazzneo/Iron-man-Recompiler",
+  "name": "Iron-man-Recompiler",
+  "game": "Iron Man",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Iron man  Recompiler for  Iron man xbox 360 game  turn into Native linux/steam deck ",
+    "license": "MIT",
+    "stars": 8,
+    "release": "V1.1.0",
+    "released": "2026-12-04",
+    "files": {
+      "linux": "IronMan-Recompiler-v1.1.0-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "12feihu/BodyHarvest-PC-Port",
+  "name": "BodyHarvest-PC-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.01",
+    "released": "2026-05-19",
+    "files": {
+      "windows": "BodyHarvest.Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

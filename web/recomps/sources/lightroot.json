@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "el1sc/lightroot",
+  "name": "lightroot",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A launcher for TotK Recomp, the native PC port of The Legend of Zelda: Tears of the Kingdom.",
+    "license": null,
+    "stars": 2,
+    "release": "1.21",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "TotK-Launcher-1.2.1-portable.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

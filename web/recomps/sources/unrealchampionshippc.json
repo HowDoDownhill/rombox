@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Grabisoft/UnrealChampionshipPC",
+  "name": "UnrealChampionshipPC",
+  "game": "Unreal Championship running natively",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unreal Championship (Xbox, 2002) running natively on Windows by static recompilation. Bring your own disc image: the setup builds the game on your PC.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "UnrealChampionshipPC-1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

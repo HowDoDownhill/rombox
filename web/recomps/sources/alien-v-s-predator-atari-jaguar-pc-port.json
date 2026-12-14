@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Joshua-1248/Alien-V.S.-Predator-Atari-Jaguar-PC-Port",
+  "name": "Alien-V.S.-Predator-Atari-Jaguar-PC-Port",
+  "game": "Alien V.S",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "\"native port\" in:description"
+    ],
+    "description": "Native port of Alien V.S. Predator (Atari Jaguar) to PC.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v1.0.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "AVP-Windows-and-Linux.zip",
+      "linux": "avp-linux-clang.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

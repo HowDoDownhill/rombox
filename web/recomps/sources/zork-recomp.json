@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/zork-recomp",
+  "name": "zork-recomp",
+  "game": "Zork I",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Zork I recompiled to C twice: its Z-code story lifted by zrecomp, and Infocom's own IBM PC interpreter lifted with pcrecomp",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "Zork-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

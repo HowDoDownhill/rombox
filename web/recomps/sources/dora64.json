@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "citrongames/Dora64",
+  "name": "Dora64",
+  "game": "Doraemon: Nobita to Mittsu no Seireiseki",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dora64 native PC recompilation with ROM-based source generation",
+    "license": null,
+    "stars": 12,
+    "release": "v1.0.4",
+    "released": "2026-09-25",
+    "files": {
+      "windows": "Dora64-1.0.5-Windows-x64.zip",
+      "linux": "Dora64-1.0.5-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

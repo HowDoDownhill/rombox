@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "mleo2003/gen1recomp-celio",
+  "name": "gen1recomp-celio",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "gen1recomp mod: FireRed/LeafGreen Cable Club trades online with real GBAs and mGBA, in celio.gblink.io rooms",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "gblink_celio-0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "maxgraf96/ee-macos",
+  "name": "ee-macos",
+  "game": "your own GOG copy",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Empire Earth (2001) natively on Apple Silicon Macs: static recompilation of your own GOG copy, LAN play with Windows players",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.8.2",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "EmpireEarth-0.8.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

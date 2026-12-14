@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Interrupt/ultima-underworld",
+  "name": "ultima-underworld",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "An Ultima Underworld 1 recompilation project based on the Pocket PC port",
+    "license": null,
+    "stars": 12,
+    "release": "v0.5.1",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "uw1-pocketpc-decomp-v0.5.1-windows-x86_64.zip",
+      "linux": "uw1-pocketpc-decomp-v0.5.1-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "2002-source/InazumaElevenRecomp",
+  "name": "InazumaElevenRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v2.0.1-alpha",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Inazuma.Eleven.Recomp.v2.0.1-alpha.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

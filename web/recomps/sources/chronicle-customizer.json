@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "depressionkiller2003/Chronicle-Customizer",
+  "name": "Chronicle-Customizer",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "An in-game customisation mod for the Chronicle Windows PC port of Dark Cloud 1. as a ready to play package which comes with a pre setup mod manager using the chronicle framework github.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "Chronicle-Customizer-v0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

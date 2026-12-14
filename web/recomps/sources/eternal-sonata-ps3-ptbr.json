@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dhverso/eternal-sonata-ps3-ptbr",
+  "name": "eternal-sonata-ps3-ptbr",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Tradução PT-BR de fã do Eternal Sonata (recompilação para PC, base PS3 USA/EUR). Mod para o recomp.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "EternalSonata_PTBR_v1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

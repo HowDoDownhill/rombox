@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "FranTriems/VKRT-NES-Remaster",
+  "name": "VKRT-NES-Remaster",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "VKRT NES Remaster - Emulator independent C++20 source and observation-driven visual remastering",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.1.0-rc.1",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "VKRT-NES-v0.1.0-windows-x64-R12_1-AUDITED-CANDIDATE.zip",
+      "linux": "VKRT-NES-v0.1.0-linux-x86_64-EXPERIMENTAL.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

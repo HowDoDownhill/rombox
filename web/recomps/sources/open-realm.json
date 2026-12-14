@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "corepunch/open-realm",
+  "name": "open-realm",
+  "game": "Warcraft III: Reign of Chaos",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source reimplementation of the Warcraft III (as well as World of Warcraft and Starcraft II) game engine, written in C. Loads and renders original game assets directly from MPQ files, targeting Linux and macOS.",
+    "license": "MIT",
+    "stars": 429,
+    "release": "v0.0.12-alpha",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "openwarcraft3-windows-x64.zip",
+      "linux": "openwarcraft3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

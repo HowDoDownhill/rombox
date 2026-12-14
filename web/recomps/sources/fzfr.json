@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Mcm190/FZFr",
+  "name": "FZFr",
+  "game": "FAST Fusion",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of FAST Fusion for Windows and Linux. Requires your own legally dumped copy. Contains no game code or assets.",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "FZFr-Setup-1.0.0-windows.exe",
+      "linux": "FZFr-Setup-1.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale",
+      "only installers"
+    ]
+  }
+}

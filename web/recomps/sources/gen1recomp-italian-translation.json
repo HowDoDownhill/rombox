@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Berniuz/Gen1Recomp-Italian-Translation",
+  "name": "Gen1Recomp-Italian-Translation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0beta",
+    "released": "2026-08-11",
+    "files": {
+      "windows": "Gen1Recomp-Italian-Translation.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "NauTaro/DBZ-BT4-Tag-Team-Decomp",
+  "name": "DBZ-BT4-Tag-Team-Decomp",
+  "game": "Dragon Ball Z: Budokai Tenkaichi 3",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Dragon Ball Z: Budokai Tenkaichi 4 Decomp for Windows, Linux and macOS. Based on Tenkaichi3Decomp!",
+    "license": "AGPL-3.0",
+    "stars": 151,
+    "release": "v0.1.40.0-R4.7",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "BT4decomp-windows-x64.zip",
+      "linux": "BT4decomp-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

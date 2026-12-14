@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "daid/EmptyEpsilon",
+  "name": "EmptyEpsilon",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open source bridge simulator. Build with the SeriousProton engine.",
+    "license": "GPL-2.0",
+    "stars": 874,
+    "release": "EE-2026.09.22PR",
+    "released": "2026-09-22",
+    "files": {
+      "windows": "Win32_EmptyEpsilon_EE-2026.09.22PR.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

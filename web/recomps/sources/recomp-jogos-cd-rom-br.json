@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "guilhermehanti/recomp-jogos-cd-rom-br",
+  "name": "recomp-jogos-cd-rom-br",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Clássicos de CD-ROM lançados no Brasil adaptados e recompilados para rodar nativamente no Windows 10/11 (inclui 101 Dálmatas, O Corcunda de Notre Dame, A Casa de Franklin, Oficina de Invenções, Orly e Big Job).",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "101-Dalmatas-PTBR-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

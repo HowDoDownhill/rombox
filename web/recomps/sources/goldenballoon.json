@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "akratch/goldenballoon",
+  "name": "goldenballoon",
+  "game": "Diddy Kong Racing",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Golden Balloon — a native + browser port of the 1997 Nintendo 64 kart racer, built from the decompilation. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 199,
+    "release": "v1.8.0",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "Golden-Balloon-1.8.0-windows-x64.zip",
+      "linux": "Golden-Balloon-1.8.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "phobos665/turok-evolution-recomp",
+  "name": "turok-evolution-recomp",
+  "game": "Turok: Evolution",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static Recompilation of Turok Evolution from Original Xbox",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.3.1",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "turok-v0.3.1-windows-x86_64.zip",
+      "linux": "turok-v0.3.1-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

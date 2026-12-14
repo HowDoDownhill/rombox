@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "keikaruu/mw12-nx",
+  "name": "mw12-nx",
+  "game": "Need for Speed: Most Wanted",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Unofficial Nintendo Switch port of Need for Speed: Most Wanted (2012).",
+    "license": null,
+    "stars": 13,
+    "release": "v0.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "mw12-nx-switch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

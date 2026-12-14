@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "ArtfulRascal8/rage-wars-recompiled",
+  "name": "rage-wars-recompiled",
+  "game": "Rage Wars",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Rage Wars Recompiled by XR64 Studios. Windows PC, local multiplayer and experimental OpenXR PCVR.",
+    "license": "GPL-3.0",
+    "stars": 17,
+    "release": "v0.5.0-beta.1",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "RageWarsRecompiled-v0.5.0-beta.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "cheviman/simpsons-port",
+  "name": "simpsons-port",
+  "game": "The Simpsons",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "The port: both games from the player's ROM set on Windows, Linux, macOS, the Switch, Android, iOS and the Anbernic, and The Simpsons' console: the Konami presentation, the menu on the TV, the character choice, WIDE, the Konami code, STEREO and Bart's orange shirt",
+    "license": "BSD-3-Clause",
+    "stars": 178,
+    "release": "testing-build",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "simpsons-windows-x64.zip",
+      "linux": "simpsons-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true
+}

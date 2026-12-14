@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "goodshepherd23/Virus-SaturnRecomp",
+  "name": "Virus in English on SaturnRecomp",
+  "game": "Virus",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Play Hudson's Virus (Sega Saturn, 1997) in English on SaturnRecomp, all three discs. Kit: builds the runtime and makes the English discs from your own discs.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.3",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "Virus-SaturnRecomp-v0.1.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

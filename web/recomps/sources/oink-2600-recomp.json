@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/Oink-2600-Recomp",
+  "name": "Oink-2600-Recomp",
+  "game": "Oink!",
+  "origin": "atari2600",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "First ever 2600 Recomp. Finally, I am the first for something!",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.16",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Oink-2600-Recomp-v1.16-windows-x64.zip",
+      "linux": "Oink-2600-Recomp-v1.16-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

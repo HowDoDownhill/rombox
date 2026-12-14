@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "arsdaemonia-design/Gen1Recomp-VanillaPlus",
+  "name": "Gen1Recomp-VanillaPlus",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "2.0",
+    "released": "2026-08-20",
+    "files": {
+      "windows": "Gen1Recomp-vanilla-plus.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

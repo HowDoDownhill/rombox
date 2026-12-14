@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "SideKickSpam/devils-third-recomp",
+  "name": "devils-third-recomp",
+  "game": "Devil's Third",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Devil's Third (Wii U) by static recompilation. Requires your own legally obtained copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "v0.2.4",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "dt-port-v0.2.4-windows-x64.zip",
+      "linux": "dt-port-v0.2.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

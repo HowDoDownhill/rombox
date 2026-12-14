@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "fran-cap/OpenBA",
+  "name": "OpenBA",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open engine city building simulator",
+    "license": "GPL-3.0",
+    "stars": 38,
+    "release": "v1.0.4",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "OpenBA-v1.0.4-win-x64.zip",
+      "linux": "OpenBA-v1.0.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

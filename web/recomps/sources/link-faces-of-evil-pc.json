@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ByteDecompiler/link-faces-of-evil-pc",
+  "name": "link-faces-of-evil-pc",
+  "game": "Link: The Faces of Evil",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "PC port of Link: The Faces of Evil (Philips CD-i), built from the decompilation",
+    "license": null,
+    "stars": 0,
+    "release": "1.0",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "link-faces-of-evil-pc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

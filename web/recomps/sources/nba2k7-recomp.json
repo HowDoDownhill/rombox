@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "justakidman99-glitch/nba2k7-recomp-",
+  "name": "nba2k7-recomp-",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "i made this recomp with ai its a ps2 game for nba2k7 with the 2026 roster ",
+    "license": null,
+    "stars": 0,
+    "release": "2k",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "NBA.2K7.Launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

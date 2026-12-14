@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mrbaazzman/FastFiveHD-Native",
+  "name": "FastFiveHD-Native",
+  "game": "Fast Five: The Movie HD",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows x86-64 static recompilation port of Fast Five: The Movie HD (v1.0.9 PowerVR) — no emulator, no JIT, no Android runtime.",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.0.2",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "FastFive_Installer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

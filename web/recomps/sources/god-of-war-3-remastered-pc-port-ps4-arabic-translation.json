@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Mohamed-Moslem-Allouch/God-of-War-3-Remastered-Pc-Port-PS4-Arabic-Translation",
+  "name": "God-of-War-3-Remastered-Pc-Port-PS4-Arabic-Translation",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "تعريب كامل للعبة god of war 3 ps4",
+    "license": null,
+    "stars": 32,
+    "release": "1.0",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "God_of_War_III_Remastered_Arabic_Mod.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

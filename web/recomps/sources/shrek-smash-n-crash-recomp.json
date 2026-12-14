@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "steezyscout/Shrek-Smash-n-crash-Recomp",
+  "name": "Shrek-Smash-n-crash-Recomp",
+  "game": "Shrek Smash n' Crash Racing",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial PC port of Shrek Smash n' Crash Racing (GameCube, PAL)",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "v1.4.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ShrekSnC_Patcher.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

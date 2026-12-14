@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "CapTiveEel20/civrev-port",
+  "name": "civrev-port",
+  "game": "Sid Meier's Civilization Revolution",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Sid Meier's Civilization Revolution (PS3) on Windows as a native PC game, not an emulator. A small build kit turns your own copy of the game (European disc BLES00238) into a PC program on your computer, using ps3recomp. Contains no game files, code or keys. Fan project, not affiliated with Firaxis, 2K, Take-Two or Sony.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.2",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "CivRevPC-1.2-game1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

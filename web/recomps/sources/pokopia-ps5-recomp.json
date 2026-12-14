@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "CallMeBrado/Pokopia-PS5-Recomp",
+  "name": "Pokopia-PS5-Recomp",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "release": "v1.3.15",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "PokopiaPS5Builder-1.3.15.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's built to run on a console, not on a PC."
+}

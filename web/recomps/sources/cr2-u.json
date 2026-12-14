@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "DuIslingr/CR2-U",
+  "name": "CR2-U",
+  "game": "Chaos Rings II",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "CR2-U - a from-scratch reimplementation of Chaos Rings II (iPad 2.1.0, Android 2.1.2, PS Vita). Bring your own copy; no game data included.",
+    "license": "GPL-2.0",
+    "stars": 7,
+    "release": "v0.7.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "CR2-U-windows-x64.zip",
+      "linux": "CR2-U-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

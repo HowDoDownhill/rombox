@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "IvanBarbosaFilho/Yakuza-2---PC-Port",
+  "name": "Yakuza-2---PC-Port",
+  "game": "Yakuza 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 16,
+    "release": "V1.0.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Yakuza2-win64.zip",
+      "linux": "Yakuza2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

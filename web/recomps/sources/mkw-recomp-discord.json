@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Meti0X7CB/mkw-recomp-discord",
+  "name": "mkw-recomp-discord",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Discord Rich Presence for MKW Recomp, the Mario Kart World PC port",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "mkw-recomp-discord.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "paviv14/TraumaTeam-Resuscitated",
+  "name": "TraumaTeam-Resuscitated",
+  "game": "Trauma Team",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial native PC port of Trauma Team (Wii, 2010) via static recompilation. No game data included: requires your own copy.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v0.2.5-beta",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "TraumaTeamResuscitated-v0.2.5-beta.zip",
+      "linux": "TraumaTeamResuscitated-v0.2.5-beta-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

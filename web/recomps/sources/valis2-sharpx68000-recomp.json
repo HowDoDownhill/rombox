@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "stanton0arch/valis2_sharpx68000_recomp",
+  "name": "valis2_sharpx68000_recomp",
+  "game": "Valis II",
+  "origin": "pce",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A native recompilation of  Mugen Senshi Valis II for the Sharp X68000, targeting Windows",
+    "license": null,
+    "stars": 4,
+    "release": "v1.2.1",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Valis2-windows-x64-1.2.1.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

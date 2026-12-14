@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "NyperYuhgard/BashRecomp",
+  "name": "BashRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A Static Recomp For Crash Bash",
+    "license": null,
+    "stars": 4,
+    "release": "1.1.0",
+    "released": "2026-09-04",
+    "files": {
+      "windows": "Windows.zip",
+      "linux": "Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

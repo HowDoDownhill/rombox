@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Erluinzo/ctrnf-input-display",
+  "name": "ctrnf-input-display",
+  "game": "Input Display for CTR Nitro-Fueled on the OCTR",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Input Display for CTR Nitro-Fueled on the OCTR PC port: shows the buttons you press on screen, in every race.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "input-display-1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

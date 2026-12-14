@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/BombermanOnlineRecomp",
+  "name": "BombermanOnlineRecomp",
+  "game": "Bomberman Online",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recomp of Bomberman Online for the Dreamcast with full online support via DCNet",
+    "license": "GPL-2.0",
+    "stars": 20,
+    "release": "prebuilt-43759525406",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Bomberman.Online.Launcher-2.0.0-win-x64.zip",
+      "linux": "Bomberman.Online.Launcher-2.0.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

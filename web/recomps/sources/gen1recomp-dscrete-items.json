@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dscrete/gen1recomp_dscrete-items",
+  "name": "gen1recomp_dscrete-items",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.9.3",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "gen1recomp_dscrete_items-0.9.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

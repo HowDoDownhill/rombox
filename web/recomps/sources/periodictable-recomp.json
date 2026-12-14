@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/periodictable-recomp",
+  "name": "periodictable-recomp",
+  "game": "Periodic Table 2002",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Periodic Table 2002 (Visual Basic 6) to native C on pcrecomp; bring your own copy",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "PeriodicTable2002-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "cheviman/tmnt-port",
+  "name": "tmnt-port",
+  "game": "Teenage Mutant Ninja Turtles",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native port of Konami's Teenage Mutant Ninja Turtles (1989 arcade), built on the verified decompilation tmntarcade-decomp: TMNT Arcade, the arcade game 1:1, and Splinter Way, made for home. Windows, Linux, macOS, Android, Nintendo Switch and Anbernic. Bring your own ROM set.",
+    "license": "BSD-3-Clause",
+    "stars": 151,
+    "release": "v1.1.3",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "tmnt-windows-x64.zip",
+      "linux": "tmnt-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

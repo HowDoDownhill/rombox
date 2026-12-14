@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "DanimanX/Symphony68k",
+  "name": "Symphony68k",
+  "game": "Bubble Bobble II / Bubble Symphony",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Native recompilation of Bubble Bobble II / Bubble Symphony (Taito F3, 1994) on the Taitof3Decomp C decompilation",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.0.3",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Symphony68k-0.0.3-windows-x64.zip",
+      "linux": "Symphony68k-0.0.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

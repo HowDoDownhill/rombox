@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "gascarcella/ddcb-pc_port",
+  "name": "Digimon Digital Card Battle decompilation",
+  "game": "Digimon Digital Card Battle",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Fork of Digimon Digital Card Battle Decomp by ReGame-Labs to build a PC Port",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.2.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "dcb-0.2.0-windows-x86_64.zip",
+      "linux": "dcb-0.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

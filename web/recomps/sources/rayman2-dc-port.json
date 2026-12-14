@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LoptrGit/rayman2-dc-port",
+  "name": "rayman2-dc-port",
+  "game": "Rayman 2: The Great Escape",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Rayman 2: The Great Escape (Dreamcast) — native Windows port via static recompilation. No game data included; you must own the disc.",
+    "license": "GPL-2.0",
+    "stars": 7,
+    "release": "v0.26",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Rayman2-DC-Port-v0.26.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kirby-letsgo/oracles-decomp",
+  "name": "oracles-decomp",
+  "game": "The Legend of Zelda: Oracle of Ages; The Legend of Zelda: Oracle of Seasons",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native app for the GBC zelda oracle games",
+    "license": "GPL-3.0",
+    "stars": 146,
+    "release": "v1.0.15",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Oracles-v1.0.15-windows-x64.zip",
+      "linux": "Oracles-v1.0.15-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

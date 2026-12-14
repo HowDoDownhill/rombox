@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Moosieus/bzip2_decomp",
+  "name": "bzip2_decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "An Elixir NIF for bzip2-rs",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2023-12-29",
+    "files": {
+      "linux": "libbzip2_decomp-v0.1.0-nif-2.15-riscv64gc-unknown-linux-gnu.so.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

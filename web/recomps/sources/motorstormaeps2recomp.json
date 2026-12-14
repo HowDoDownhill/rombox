@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "KushagraSingh78/MotorStormAEPS2Recomp",
+  "name": "MotorStormAEPS2Recomp",
+  "game": "MotorStorm: Arctic Edge",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "MotorStorm: Arctic Edge (PS2) static recompilation built on a custom PS2Recomp runtime (OpenGL 3.3 GS, VU0/VU1 JIT + HLE, 60/120 FPS, 16:9, SPU2 audio, universal controller)",
+    "license": "GPL-3.0",
+    "stars": 27,
+    "release": "v0.6.0HF",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "MSAE_Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

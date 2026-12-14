@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "inevitableworry/Gen1recomp-Mod-Database",
+  "name": "Gen1recomp-Mod-Database",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "previous-versions",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "fulldex--v1.8.0--pokemon-ds-wide-pc-windows-x86_64.zip",
+      "linux": "fulldex--v1.8.0--pokemon-ds-wide-pc-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "madkils/FIFA-World-Cup-2010-PC-Port",
+  "name": "FIFA-World-Cup-2010-PC-Port",
+  "game": "FIFA World Cup 2010 —",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "FIFA World Cup 2010 — PC Port",
+    "license": null,
+    "stars": 3,
+    "release": "v2.0beta",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "FIFA-Copa-2010-Beta2-Portugues-20261109.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

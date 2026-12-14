@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "bstoney-yt/Mercenaries-2-Decompilation",
+  "name": "Mercenaries-2-Decompilation",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "An educational reverse-engineering project for Mercenaries 2. Strictly disavows software piracy. Contains no copyrighted assets, key material, or game code. Intended solely for individuals who legally own a licensed copy of the original game for personal interoperability.",
+    "license": "Apache-2.0",
+    "stars": 11,
+    "release": "build-20261213-bd1279a",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "m2-alpha.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

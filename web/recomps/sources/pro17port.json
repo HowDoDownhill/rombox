@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "MADPRM/PRO17PORT",
+  "name": "PRO17PORT",
+  "game": "Pro Evolution Soccer 2017",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Pro Evolution Soccer 2017 PC native port (x86-64 / Vulkan 1.3) with TAA, AMD FSR, and live DataPack patch support.",
+    "license": "GPL-2.0",
+    "stars": 19,
+    "release": "v0.5.3-beta",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "PRO17PORT-v0.5.3-beta-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "MaurycyLiebner/eZeus",
+  "name": "eZeus",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source implementation of Zeus: Master of Olympus.",
+    "license": "GPL-3.0",
+    "stars": 207,
+    "release": "0.8.2-beta.5",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "eZeus-0.8.2-beta.5.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

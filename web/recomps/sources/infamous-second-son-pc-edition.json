@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kam0n4ik/inFAMOUS-Second-Son-PC-Edition",
+  "name": "inFAMOUS-Second-Son-PC-Edition",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "inFAMOUS: Second Son on Windows: the PS4 game's own x86-64 code runs natively on the PC CPU (AVX), on our runtime, PM4 command processor, Vulkan 1.3 backend and GCN shader translator. DLSS / FSR 3.1, PC settings, keyboard and mouse.",
+    "license": null,
+    "stars": 14,
+    "release": "v2026.10.28.3",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "SecondSonPC-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

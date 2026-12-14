@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "danpowell88/rvs-decomp-toolchain",
+  "name": "rvs-decomp-toolchain",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "toolchain-1",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "msvc71-3077.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

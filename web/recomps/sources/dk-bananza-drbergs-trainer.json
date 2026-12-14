@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "martinberg94/dk-bananza-drbergs-trainer",
+  "host": "gitlab.com",
+  "name": "DK Bananza Trainer by DrBerg",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab topic:recomp",
+      "gitlab search:recomp"
+    ],
+    "description": "Live memory trainer for Donkey Kong Bananza (PC Recomp) — made by DrBerg",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DK-Bananza-Trainer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

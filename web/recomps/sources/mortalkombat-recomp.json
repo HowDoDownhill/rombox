@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PocketLucho/MORTALKOMBAT-RECOMP",
+  "name": "MORTALKOMBAT-RECOMP",
+  "game": "Mortal Kombat, Mortal Kombat II, Mortal Kombat 3 and Ultimate Mortal Kombat 3 (arcade)",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 27,
+    "release": "v2026.12.04",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "MKRecomp-windows-x64.zip",
+      "linux": "MKRecomp-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

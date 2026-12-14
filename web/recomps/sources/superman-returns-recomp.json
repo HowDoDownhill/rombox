@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "MrPowerUp82/superman_returns_recomp",
+  "name": "superman_returns_recomp",
+  "game": "Superman Returns",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Projeto experimental de recompilação estática da versão Xbox 360 de Superman Returns para PC com ReXGlue",
+    "license": null,
+    "stars": 37,
+    "release": "v2026.11.28-e0994a34",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "superman_returns_win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

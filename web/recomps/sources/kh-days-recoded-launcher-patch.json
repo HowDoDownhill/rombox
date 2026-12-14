@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Alriightyman/KH-Days-Recoded-Launcher-Patch",
+  "name": "KH-Days-Recoded-Launcher-Patch",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "This is an app that patches the KH 1.5 + 2.5 Launcher and has it call a proxy application that launches the 358/2 Days native pc port (with support for Recoded, when its released).",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.0.2-beta",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "kh-days-recoded-launcher-win-x64.zip",
+      "linux": "kh-days-recoded-launcher-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

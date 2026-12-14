@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "kcin1107/bioforge-reforged",
+  "name": "bioforge-reforged",
+  "game": "BioForge",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "A faithful native port of BioForge (Origin, 1995) for macOS, with previews for Windows, Linux and the Steam Deck. Bring your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "BioForge-windows-x64.zip",
+      "linux": "BioForge-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

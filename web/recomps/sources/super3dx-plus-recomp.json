@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "dev1ce369/super3dx-plus-recomp",
+  "name": "super3dx-plus-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Standalone SUPER3DX+ RECOMP Windows launcher for PC and Android builds. No game content.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.0-recomp",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "SUPER3DX+.RECOMP.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a launcher, not a recomp of a game."
+}

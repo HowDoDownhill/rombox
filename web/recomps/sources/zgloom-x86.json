@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Andiweli/ZGloom-x86",
+  "name": "ZGloom-x86",
+  "game": "Gloom",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ZGloom is a modern Windows (x86) source port of the Amiga FPS Gloom. This fork focuses on an improved renderer, extended in-game options and subtle post-processing effects while staying faithful to the original look and gameplay.",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "v08.2026",
+    "released": "2026-07-22",
+    "files": {
+      "windows": "ZGloom.Collection_08.2026.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of Swizpig/ZGloom"
+    ]
+  },
+  "waiting": "console unknown"
+}

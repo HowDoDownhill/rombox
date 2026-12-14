@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "doggywatty/FMOD-Decompiler",
+  "name": "FMOD-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Attempts to decompile FMOD bank files into a single FSPRO project.",
+    "license": "GPL-3.0",
+    "stars": 16,
+    "release": "v1.2.0",
+    "released": "2025-08-30",
+    "files": {
+      "windows": "FMOD-Decompiler-v1.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/ToyCommander--QilinRecomp",
+  "name": "ToyCommander--QilinRecomp",
+  "game": "Toy Commander",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC, Mac, Linux and iPad/iPhone ports of Toy Commander and Toy Racer (Dreamcast) by static recompilation: widescreen, up to 8x resolution, MSAA, texture packs, four players.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "toyracer-v0.11.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ToyRacer--QilinRecomp-0.11.1-windows-x64.zip",
+      "linux": "ToyRacer--QilinRecomp-0.11.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

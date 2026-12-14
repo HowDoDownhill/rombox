@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "UltraHarbor12-bit/JumpFeverRecomp",
+  "name": "JumpFeverRecomp",
+  "game": "Sonic Jump Fever",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "PC Port of Sonic Jump Fever ",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "Release",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "JumpFeverRecompRelease.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

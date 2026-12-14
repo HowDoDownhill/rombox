@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "aurelioochoa/re4mepc",
+  "name": "re4mepc",
+  "game": "Android game",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Play and preserve Resident Evil 4 Mobile with an experimental Linux PC port of the Android game, featuring keyboard and mouse controls and a desktop launcher. Bring your own APK; no game files included.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.2.0-experimental.20261106",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "re4mepc-v0.2.0-experimental.20261106-windows-x64.zip",
+      "linux": "re4mepc-v0.2.0-experimental.20261106-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

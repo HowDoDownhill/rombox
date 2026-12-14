@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "maddog847/MVP-06-NCAA-Baseball-XBERecomp",
+  "name": "MVP-06-NCAA-Baseball-XBERecomp",
+  "game": "MVP 06: NCAA Baseball",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "xberecomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows recompilation of MVP 06 NCAA Baseball for Xbox, built with XboxXBERecomp. Public beta; original game files required.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0-beta",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "MVP06_Public-Beta-1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

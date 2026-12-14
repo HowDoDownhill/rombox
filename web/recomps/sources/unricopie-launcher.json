@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Nio03/unricopie-launcher",
+  "name": "unricopie-launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unricopie: the launcher for the Recompendium catalog. It installs native PC ports and recompilations from their official releases, with your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.2.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Unricopie-0.2.0-windows-x64.zip",
+      "linux": "Unricopie-0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

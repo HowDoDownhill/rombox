@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "cpressland/tpw-recomp",
+  "name": "tpw-recomp",
+  "game": "Theme Park World",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recomp of Theme Park World from Bullfrog",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v1.5.7",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Theme-Park-World-1.5.7.zip",
+      "linux": "Theme-Park-World-1.5.7-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "PC-PORTERS/SplatPC-Splatoon-Native-PC-Port",
   "name": "SplatPC-Splatoon-Native-PC-Port",
-  "game": null,
+  "game": "Splatoon",
   "origin": "wiiu",
   "igdb": null,
   "found": {

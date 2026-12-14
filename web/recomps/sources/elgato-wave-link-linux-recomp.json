@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "brandonkthomas/elgato-wave-link-linux-recomp",
+  "name": "elgato-wave-link-linux-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Elgato Wave Link REA-assisted recomp for Linux",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0-alpha",
+    "released": "2026-10-28",
+    "files": {
+      "linux": "wavelink-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

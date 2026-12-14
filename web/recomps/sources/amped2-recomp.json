@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "bertibertig/Amped2-Recomp",
+  "name": "Amped2-Recomp",
+  "game": "Amped 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Amped 2 (original Xbox) to a native PC port with xboxrecomp",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v0.2.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "Amped2-Recomp-v0.2.0-windows-x86_64.zip",
+      "linux": "Amped2-Recomp-v0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

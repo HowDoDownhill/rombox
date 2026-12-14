@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Vyzroh/mp7-recomp",
+  "name": "mp7-recomp",
+  "game": "Mario Party 7",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation project for Mario Party 7 (USA / GP7E01) using DolRecomp and ModernGekko. Bring your own dump.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.3.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MP7Recomp-v0.3.4-Windows-x64.zip",
+      "linux": "MP7Recomp-v0.3.4-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

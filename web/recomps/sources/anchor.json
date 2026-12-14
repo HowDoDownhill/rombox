@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "garrettjoecox/anchor",
+  "name": "anchor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Anchor is a mod+server that enables co-op on Ship of Harkinian, the Ocarina of Time PC Port",
+    "license": null,
+    "stars": 104,
+    "release": "nightly",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "anchor-windows-x64.exe",
+      "linux": "anchor-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

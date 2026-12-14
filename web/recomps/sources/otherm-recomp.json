@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gminustwo/otherm-recomp",
+  "name": "otherm-recomp",
+  "game": "Metroid: Other M",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 139,
+    "release": "v1.0.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "OtherMRecompiled-v1.0.5-windows-x64.zip",
+      "linux": "OtherMRecompiled-v1.0.5-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

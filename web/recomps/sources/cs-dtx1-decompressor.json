@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Dimiqhz/CS-DTX1-Decompressor",
+  "name": "CS-DTX1-Decompressor",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "C# tool to extract and decompress DXT1 textures from LRF files into BMP images. Offers a colorful console UI with emoji support and command-line arguments.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "Beta-0.2",
+    "released": "2025-01-26",
+    "files": {
+      "windows": "CS-DTX-Decompressor.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

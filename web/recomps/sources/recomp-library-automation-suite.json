@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "axxx503/Recomp-Library-Automation-Suite",
+  "name": "Recomp-Library-Automation-Suite",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recomp-Library-Automation-Suite",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v0.6",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "Recomp_Library_Automation_Suite_v0.6_All-In-One.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "cuesta4/GOW3rehooked",
+  "name": "GOW3rehooked",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "GOW3rehooked - the definitive GOW3 Remastered experience on PC. ",
+    "license": null,
+    "stars": 505,
+    "release": "v0.4.0-beta",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "GOW3rehooked-Windows-x86_64-AVX1.zip",
+      "linux": "GOW3rehooked-Linux-x86_64-AVX1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

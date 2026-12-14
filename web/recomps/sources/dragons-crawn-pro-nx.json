@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "hyunwoo597-boop/Dragons-crawn-Pro-NX-",
+  "name": "Dragon's Crown Pro PC Port",
+  "game": "Dragon's Crown Pro",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "스위치용 드래곤즈 크라운프로 포팅 버전",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "ps4nx-315",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "DQP-NX_15.4_main.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

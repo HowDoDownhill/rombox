@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "JYRS20/foxhollow-uwp",
+  "name": "foxhollow-uwp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Foxhollow: a native port of Star Fox Adventures built on the SFA decompilation and Aurora. UWP.",
+    "license": "CC0-1.0",
+    "stars": 3,
+    "release": "v0.5.8.18",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "foxhollow-uwp-0.5.8.18.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

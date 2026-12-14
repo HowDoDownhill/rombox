@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "makkaX2/DroneFlames-PC-Port",
+  "name": "DroneFlames-PC-Port",
+  "game": "🚁 DroneFlames",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "🚁 DroneFlames PC Port (Windows x64) — native PC controls, WASD camera, smooth zoom, multiplayer & automated CI/CD builds by @good_boy_irl.",
+    "license": null,
+    "stars": 38,
+    "release": "v0.33.5.55-test",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "DroneFlames_PC_Setup_v0.33.5.55-test_droneflamesmod.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

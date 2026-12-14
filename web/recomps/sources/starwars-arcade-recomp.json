@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "darkuni/starwars-arcade-recomp",
+  "name": "starwars-arcade-recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of an arcade game.",
+    "license": null,
+    "stars": 5,
+    "release": "v1.2.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "starwars.exe",
+      "linux": "StarWars-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

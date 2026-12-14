@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ADHD-TISM/Mat-Hoffman-2-Recomp",
+  "name": "Mat-Hoffman-2-Recomp",
+  "game": "Mat Hoffman's Pro BMX 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Early work in progress: PC static recompilation of Mat Hoffman's Pro BMX 2 (PS2). No game data included; bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "MatHoffmanProBMX2-v0.1.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

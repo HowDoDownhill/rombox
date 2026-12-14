@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "raulzrrs/letsgo-recomp",
   "name": "letsgo-recomp",
-  "game": null,
+  "game": "Pokémon: Let's Go, Pikachu!",
   "origin": "switch",
   "igdb": null,
   "found": {

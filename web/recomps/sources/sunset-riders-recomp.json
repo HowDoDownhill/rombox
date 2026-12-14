@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "diogozarpelo/sunset-riders-recomp",
+  "name": "sunset-riders-recomp",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Experimental Sunset Riders SNES PC port using SNESRecomp. Full campaign tested on Windows. ROM not included.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.1.0-alpha",
+    "released": "2026-10-02",
+    "files": {
+      "windows": "sunsetriders-0.1.0-alpha-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

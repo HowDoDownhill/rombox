@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sweatyeggs69/CircleMoon",
+  "name": "CircleMoon",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Play Castlevania: Circle of the Moon natively on Windows, macOS and Linux",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.4.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "CircleMoon-1.4.1-Windows-x64.exe",
+      "linux": "CircleMoon-1.4.1-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

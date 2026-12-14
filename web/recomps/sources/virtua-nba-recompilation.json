@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PocketLucho/Virtua-NBA---Recompilation",
+  "name": "Virtua-NBA---Recompilation",
+  "game": "Virtua NBA",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 6,
+    "release": "v20261128",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "VirtuaNBA-Recomp-win64.zip",
+      "linux": "VirtuaNBA-Recomp-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "DiegoDeDios/AlienReRecomp",
+  "name": "AlienReRecomp",
+  "game": "Alien Resurrection",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Alien Resurrection for PlayStation: a native port with modern rendering and gameplay improvements. Requires your own copy of the game.",
+    "license": "MIT",
+    "stars": 105,
+    "release": "v0.2.2",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "AlienResurrection-0.2.2-windows-x64.zip",
+      "linux": "AlienResurrection-0.2.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

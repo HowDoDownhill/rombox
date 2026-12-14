@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Samclay8/CBFD-Recompiled-PS5",
+  "name": "CBFD-Recompiled-PS5",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Conker’s Bad Fur Day: Recompiled as a native PS5 homebrew title: 4K, 60 fps, texture packs",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "01.000.000",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "PPSA64065.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Damprelli/Blasto-Recomp",
+  "name": "Blasto-Recomp",
+  "game": "Blasto",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "BlastoRecompiled-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

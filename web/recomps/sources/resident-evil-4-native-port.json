@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "st4rwhx/Resident-Evil-4-Native-Port",
+  "name": "Resident-Evil-4-Native-Port",
+  "game": "Resident Evil 4",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"native port\" in:description"
+    ],
+    "description": "Android · iOS · Windows · Linux — Nightjar, a native port of Resident Evil 4 (GameCube) built from the game's decompilation. No emulator. Touch, controller, keyboard and mouse. Bring your own disc. Linux build in progress.",
+    "license": "CC0-1.0",
+    "stars": 118,
+    "release": "nightly-20261204-2",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "Nightjar-Native-Nightly-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

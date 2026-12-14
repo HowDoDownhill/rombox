@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "schans-arg/UFC4-PC-Port",
+  "name": "UFC4-PC-Port",
+  "game": "EA SPORTS UFC 4",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Experimental PS4-to-PC port of EA SPORTS UFC 4. Community source project; game files are not included.",
+    "license": "GPL-2.0",
+    "stars": 37,
+    "release": "ufc4-v0.0.11-preview.1",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "UFC4Native-ufc4-v0.0.11-preview.1-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

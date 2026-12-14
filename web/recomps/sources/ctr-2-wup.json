@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Jdiller-86/CTR-2-WUP",
+  "name": "CTR-2-WUP",
+  "game": null,
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Experimental 3DS-to-Wii U static translation and Windows WUP injector project. Original homebrew diagnostics; commercial gameplay is not supported yet.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "wiiu-mcp-v0.1.0-alpha.5",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "CTR2WUP-WiiU-MCP-0.1.0-alpha.5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "mstan/WarioWareTwistedRecomp",
+  "name": "WarioWareTwistedRecomp",
+  "game": "WarioWare: Twisted!",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of WarioWare: Twisted! with Windows and Android gyro support · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 31,
+    "release": "v0.0.3",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "WarioWareTwistedRecomp-usa-windows-x64-v0.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

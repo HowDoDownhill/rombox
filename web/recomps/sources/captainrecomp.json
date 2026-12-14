@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "CitrineEchoes/CaptainRecomp",
+  "name": "CaptainRecomp",
+  "game": "Captain Toad: Treasure Tracker",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial Captain Toad: Treasure Tracker native recompilation for Linux and Windows.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v1.0.0",
+    "released": "2026-12-12",
+    "files": {
+      "linux": "CaptainRecomp-1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

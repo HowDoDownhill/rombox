@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jsp244/dw4-recomp",
+  "name": "dw4-recomp",
+  "game": "Dragon Warrior IV",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Dragon Quest IV (Dragon Warrior IV, NES) as a native program for Windows, Linux, Steam Deck and Android: static recompilation, widescreen, ROM hacks, Pixel Remaster textures. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.3.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "dw4-win64.zip",
+      "linux": "dw4-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

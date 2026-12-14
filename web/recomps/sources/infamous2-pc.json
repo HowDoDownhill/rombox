@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ThiagoFraga761/infamous2-pc",
   "name": "infamous2-pc",
-  "game": null,
+  "game": "Infamous 2",
   "origin": "ps3",
   "igdb": null,
   "found": {

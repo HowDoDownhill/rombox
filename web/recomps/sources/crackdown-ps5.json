@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "ChaosTheory1075/crackdown-ps5",
+  "name": "crackdown-ps5",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Crackdown (Xbox 360) recompiled to run natively on the PS5: 60 FPS, DLC, saves and trophies. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v2.0.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Crackdown-ReActivated-2.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

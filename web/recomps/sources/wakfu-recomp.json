@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Omeynu/wakfu-recomp",
+  "name": "wakfu-recomp",
+  "game": "Islands of Wakfu",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Islands of Wakfu (Xbox 360 XBLA) by static recompilation. A fan of the Wakfu series since childhood, I wanted to play it natively on my PC instead of through an emulator. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.6",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "wakfu-recomp-0.1.6-windows-x64.zip",
+      "linux": "wakfu-recomp-0.1.6-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

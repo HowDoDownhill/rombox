@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "shaneomac1337/WWE-AllStars-Recomp",
   "name": "WWE-AllStars-Recomp",
-  "game": null,
+  "game": "WWE All Stars",
   "origin": "x360",
   "igdb": null,
   "found": {

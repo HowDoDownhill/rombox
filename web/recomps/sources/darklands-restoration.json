@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Arkana-Mechanika-Studios/darklands-restoration",
+  "name": "darklands-restoration",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Darklands (MicroProse, 1992) rebuilt in C#: every rule checked against the original, for today's Windows, Linux and the Steam Deck. Requires your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 18,
+    "release": "v1.2.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "DarklandsRP-1.2.0-win-x64.zip",
+      "linux": "DarklandsRP-1.2.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

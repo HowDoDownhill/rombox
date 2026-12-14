@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "AsobiCodes/rac-rs2",
+  "name": "rac-rs2",
+  "game": "Ratchet & Clank 2: Going Commando",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "RAC-RS 2: unofficial PC port of Ratchet & Clank 2 (Going Commando), built from your own disc",
+    "license": "GPL-3.0",
+    "stars": 53,
+    "release": "v0.4.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "rac-rs2-0.4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

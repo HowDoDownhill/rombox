@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/enter-the-matrix-recomp",
+  "name": "enter-the-matrix-recomp",
+  "game": "Enter the Matrix",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Enter the Matrix (Xbox) static recompilation port for Windows, built on xboxrecomp. No game content included.",
+    "license": null,
+    "stars": 5,
+    "release": "v0.6.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "EnterTheMatrixRecomp-v0.6.0-Windows-x64.zip",
+      "linux": "EnterTheMatrixRecomp-v0.6.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

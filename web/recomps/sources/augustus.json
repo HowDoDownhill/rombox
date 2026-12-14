@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Keriew/augustus",
+  "name": "augustus",
+  "game": "Caesar III",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open source re-implementation of Caesar III",
+    "license": "AGPL-3.0",
+    "stars": 2170,
+    "release": "v4.0.0",
+    "released": "2023-12-28",
+    "files": {
+      "windows": "augustus-4.0.0-windows.zip",
+      "linux": "augustus-4.0.0-linux.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of bvschaik/julius"
+    ]
+  }
+}

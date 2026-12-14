@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "itsbybanshee/wwe12-pc",
+  "name": "wwe12-pc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "WWE '12 PC - DLC Support Added",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.4.0-beta",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "WWE.12.v0.4.0.Beta.By.Banshee.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of iMrBurn/wwe12-pc"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

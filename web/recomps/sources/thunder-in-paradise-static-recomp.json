@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tools81/thunder-in-paradise-static-recomp",
+  "name": "thunder-in-paradise-static-recomp",
+  "game": "Thunder in Paradise",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Thunder in Paradise (Philips CD-i) static recompilation for Windows",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.1",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "ThunderInParadise-1.0.1-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

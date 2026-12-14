@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Claude-Rays/agy-rays-decompiler-ghidra",
+  "name": "agy-rays-decompiler-ghidra",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Decompile functions with the models of the Antigravity CLI (Gemini, Claude) from both the disassembly and Ghidra's decompiler output, in Ghidra 12.2+. Validated C with address annotations, and a service for pseudo-code diffs in Diaphora-ng.",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "release": "v0.1.0-beta-ghidra-12.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ghidra_12.2_PUBLIC_20261213_agyrays-ghidra.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

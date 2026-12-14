@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "d1dac0/biscotti-win",
+  "name": "biscotti-win",
+  "game": "Biscotti",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Free private meeting transcription for Windows - PC port of Biscotti. Local Whisper + Ollama, no cloud, no bot.",
+    "license": null,
+    "stars": 1,
+    "release": "desktop-v0.1.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Biscotti-0.1.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

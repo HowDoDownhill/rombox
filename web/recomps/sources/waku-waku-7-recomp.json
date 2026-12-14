@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Waku-Waku-7-Recomp",
+  "name": "Waku-Waku-7-Recomp",
+  "game": "Waku Waku 7",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native static recompilation of Waku Waku 7 (Neo Geo MVS/AES) built on NeoGeoRecomp. The 68000 program is translated to C and runs against a modeled MVS board with LSPC video, palettes, raster effects, Z80/YM2610 audio, real MVS BIOS boot and SDL2 controllers. Windows x64 and Steam Deck AppImage builds; no ROMs or BIOS included.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "Waku-Waku-7-Fixed-Windows-x64.zip",
+      "linux": "Waku-Waku-7-Fixed-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

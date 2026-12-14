@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "DaBlackDeath/Blood_Brothers_Recomp",
+  "name": "Blood_Brothers_Recomp",
+  "game": "Blood Brother Arcade Game",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Blood Brother Arcade Game Static Recompilation",
+    "license": null,
+    "stars": 1,
+    "release": "_",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "BloodBros_Recompiled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

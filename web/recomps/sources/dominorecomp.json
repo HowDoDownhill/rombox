@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "nikeymikey/DominoRecomp",
+  "name": "DominoRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 5,
+    "release": "v0.1.0",
+    "released": "2026-08-26",
+    "files": {
+      "windows": "domino-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "nautymac/burnout3-pc-3d",
+  "name": "burnout3-pc-3d",
+  "game": "Burnout 3: Takedown",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Burnout 3: Takedown PC port (danielgomesvieira2000/burnout3-pc) with stereo 3D: side by side and Leia SR weaving - private build",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.8.0-alpha-3d.4",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Burnout3-PC-3D-0.8.0-alpha-3d.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

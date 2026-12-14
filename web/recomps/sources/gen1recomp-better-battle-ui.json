@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "eduardocalafell/gen1recomp-better-battle-ui",
+  "name": "gen1recomp-better-battle-ui",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A battle-UI revamp for Pokemon Gen1Recomp: enemy HP/type, move effectiveness, stat changes, catch chance and an XP bar, in a framed HUD that also looks right in the Dramatic Shape voxel battle.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.2.1",
+    "released": "2026-08-08",
+    "files": {
+      "windows": "better_battle_ui-0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Linox-IDK/LNX-xsp",
+  "name": "LNX-xsp",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Xbox Series X|S compatibility layer for Windows PCs, tuned for 8 GB NVIDIA cards. No game files.",
+    "license": "GPL-3.0",
+    "stars": 28,
+    "release": "v1.0.5",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "LNX-xsp-1.0.5-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

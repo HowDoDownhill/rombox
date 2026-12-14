@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Tacitts/Peggle2Recomp",
+  "name": "Peggle2Recomp",
+  "game": "Peggle 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Peggle 2 (Xbox 360). Playable: 30/60 fps, any resolution, mouse, controller and keyboard, launcher with auto-updates. No game files included: you need your own copy.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.3.4",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Peggle2-v0.3.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

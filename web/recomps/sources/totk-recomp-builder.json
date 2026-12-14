@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "DogFoxX/totk-recomp-builder",
+  "name": "totk-recomp-builder",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Automated cross-platform build and setup tool for valentderah/totk-pc-recomp.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.1",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "totk-auto-build-1.0.1-windows.zip",
+      "linux": "totk-auto-build-1.0.1-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

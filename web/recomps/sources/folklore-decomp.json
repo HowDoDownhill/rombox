@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Mava-b/folklore-decomp",
+  "name": "folklore-decomp",
+  "game": "Folklore",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Folklore PS3 Decomp with AI",
+    "license": "NOASSERTION",
+    "stars": 107,
+    "release": "v0.65",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "Folklore-20261130-1821.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

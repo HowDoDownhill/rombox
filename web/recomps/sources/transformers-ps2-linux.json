@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "kadraa-png/transformers-ps2-linux",
+  "name": "transformers-ps2-linux",
+  "game": "Transformers",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Linux port of Transformers (PS2, 2004) by static recompilation — bring your own US disc",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-14",
+    "files": {
+      "linux": "Transformers-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

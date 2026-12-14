@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "danielgomesvieira2000/burnout3-pc",
+  "name": "burnout3-pc",
+  "game": "Burnout 3: Takedown",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Burnout 3: Takedown as a native Windows port, through a PS2 decompilation toolchain. Unofficial; bring your own disc. No game content included.",
+    "license": "NOASSERTION",
+    "stars": 235,
+    "release": "v0.9.0-alpha",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Burnout3-PC-0.9.0-alpha-windows-x64.zip",
+      "linux": "Burnout3-PC-0.9.0-alpha-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Oficina-do-Berg/little-big-city-port-",
+  "name": "little-big-city-port-",
+  "game": "Little Big City",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows, Linux & macOS port + remaster layer for Little Big City (v4.0.8). Powered by Java 21 + LWJGL 3 (zero emulator) with GPU xBR HD upscaling, true widescreen, up to 240 FPS, smart multi-move & 1-click BYO-APK setup.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v1.0.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "LittleBigCity-PC-v1.0.0-Windows-x64.zip",
+      "linux": "LittleBigCity-PC-v1.0.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

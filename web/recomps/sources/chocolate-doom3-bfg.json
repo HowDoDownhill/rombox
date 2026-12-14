@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "klaussilveira/chocolate-doom3-bfg",
+  "name": "chocolate-doom3-bfg",
+  "game": "Doom 3: BFG Edition",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Doom 3 BFG source port focused on preserving the original BFG experience",
+    "license": "GPL-3.0",
+    "stars": 28,
+    "release": "1.0.0",
+    "released": "2026-02-21",
+    "files": {
+      "windows": "ChocDoom3BFG-windows-1.0.0.zip",
+      "linux": "ChocDoom3BFG-1.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

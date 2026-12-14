@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "dvilelaf/gradius",
+  "name": "Gradius for PC",
+  "game": "Gradius",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC version (Windows, Linux) of Gradius for the NES. No game data included: bring your own copy.",
+    "license": "Apache-2.0",
+    "stars": 8,
+    "release": "v0.1.0",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Gradius-0.1.0-windows-x86_64.zip",
+      "linux": "Gradius-0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

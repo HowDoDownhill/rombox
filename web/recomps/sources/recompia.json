@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Dittobyte/Recompia",
   "name": "Recompia",
-  "game": null,
+  "game": "Pokemon Pokopia",
   "origin": "switch2",
   "igdb": null,
   "found": {

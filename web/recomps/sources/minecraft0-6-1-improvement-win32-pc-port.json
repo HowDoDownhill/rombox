@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "guifeilun/Minecraft0.6.1-improvement-win32-pc-port",
+  "name": "Minecraft0.6.1-improvement-win32-pc-port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A Windows-side fork of the Minecraft Pocket Edition 0.6.1 alpha source. The upstream codebase (based on JackTulli‘s port) builds a desktop GLFW client; this tree keeps that working and layers on bug fixes, gameplay features, and compatibility work for older Windows.",
+    "license": null,
+    "stars": 7,
+    "release": "多平台项目完善并合并主分支",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "minecraftpe-cf4aa31-windows.zip",
+      "linux": "minecraftpe-cf4aa31-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

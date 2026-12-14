@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/KSSSNESRecomp",
+  "name": "Kirby Super Star Recomp",
+  "game": "Kirby Super Star",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Kirby Super Star Snes Recomp",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.1.7",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "kirbysuperstar-0.1.7-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

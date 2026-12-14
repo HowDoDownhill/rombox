@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "eduardocalafell/gen1recomp-auto-battle",
+  "name": "gen1recomp-auto-battle",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Auto Battle mod for Gen1Recomp: auto-picks the most type-effective move each turn, optional dialog skip, on-screen AUTO/SKIP badges.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.9",
+    "released": "2026-08-07",
+    "files": {
+      "windows": "auto_battle-0.1.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

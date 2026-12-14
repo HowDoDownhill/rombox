@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "999sian/melee-pc",
+  "name": "melee-pc",
+  "game": "Super Smash Bros. Melee",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Super Smash Bros. Melee (NTSC-U 1.02), built from doldecomp/melee on aurora. No game data; bring your own disc.",
+    "license": null,
+    "stars": 629,
+    "release": "v0.4.2",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "Melee-Windows-x86_64.zip",
+      "linux": "melee-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

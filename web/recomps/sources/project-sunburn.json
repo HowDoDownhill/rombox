@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Emil007/Project-Sunburn",
+  "name": "Project-Sunburn",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Project Sunburn – Holiday Island (1996) for modern systems: Windows, macOS, Linux, Steam Deck and the browser. Bring your own CD. Moddable",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.9.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "ProjectSunburn-1.9.0-Windows-x64.zip",
+      "linux": "ProjectSunburn-1.9.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

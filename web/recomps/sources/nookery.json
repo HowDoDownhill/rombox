@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "flyngmt/Nookery",
+  "name": "Nookery",
+  "game": "Animal Crossing",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows/Linux/macOS/Android/iOS Port of Animal Crossing Gamecube",
+    "license": "NOASSERTION",
+    "stars": 1637,
+    "release": "v1.0.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "Nookery-v1.0.0-windows-x86_64.zip",
+      "linux": "Nookery-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

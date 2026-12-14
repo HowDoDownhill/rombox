@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "luisxl15/Guitar-Hero-3-Recomp-",
+  "name": "Guitar-Hero-3-Recomp-",
+  "game": "Guitar Hero III: Legends of Rock",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 43,
+    "release": "1.0",
+    "released": "2026-08-31",
+    "files": {
+      "windows": "Guitar.Hero.3.Recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

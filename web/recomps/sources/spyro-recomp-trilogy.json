@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "leoncon99/Spyro-Recomp-Trilogy",
   "name": "Spyro-Recomp-Trilogy",
-  "game": null,
+  "game": "Spyro the Dragon",
   "origin": "ps1",
   "igdb": null,
   "found": {

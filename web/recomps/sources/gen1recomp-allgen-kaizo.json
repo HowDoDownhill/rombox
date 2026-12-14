@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "AyeBathingApe/gen1recomp-allgen-kaizo",
+  "name": "gen1recomp-allgen-kaizo",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gen1 Recomp Allgen Kaizo: every generation inside Gen 1 - 900+ species on the modern type chart, region-select starters, legendary dens, mega evolution, themed six-mon trainer parties, competitive movesets and AI",
+    "license": null,
+    "stars": 8,
+    "release": "v0.8.3",
+    "released": "2026-08-10",
+    "files": {
+      "windows": "gen1-recomp-allgen-kaizo-0.8.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Macross-VFX-2-Recomp",
+  "name": "Macross-VFX-2-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-09-04",
+    "files": {
+      "windows": "Macross_VF_X2_Recomp_Windows.zip",
+      "linux": "Macross_VF_X2_Recomp-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

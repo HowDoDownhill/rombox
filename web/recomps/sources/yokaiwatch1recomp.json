@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "WenVil/YokaiWatch1Recomp",
+  "name": "YokaiWatch1Recomp",
+  "game": "Yo-Kai Watch 1 for Nintendo Switch",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Yo-kai Watch 1 for Nintendo Switch to Windows PC",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v1.0.0-beta5",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "YokaiWatch1Recomp-v1.0.0-beta5-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true
+}

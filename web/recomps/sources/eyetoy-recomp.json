@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "TheBozos/EyeToy_Recomp",
+  "name": "EyeToy_Recomp",
+  "game": "EyeToy: Play",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native PC port of EyeToy: Play (PS2, SCUS-97319), statically recompiled on BozoEngine (no game data)",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "EyeToy_Recomp-0.1.0-bozo.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

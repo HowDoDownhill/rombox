@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "NostalgiaRealm/Bookworm-Dutch",
+  "name": "Bookworm-Dutch",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Dutch Bookworm Deluxe for the web, Windows and Linux: the original x86 gameplay code statically recompiled to WebAssembly, with the original Dutch dictionary, graphics, music and sound. Includes the full decompile.",
+    "license": null,
+    "stars": 0,
+    "release": "v2.0.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Bookworm-Dutch-2.0.1-win-x64.zip",
+      "linux": "Bookworm-Dutch-2.0.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

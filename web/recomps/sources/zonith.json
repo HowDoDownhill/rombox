@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Dittobyte/Zonith",
   "name": "Zonith",
-  "game": null,
-  "origin": null,
+  "game": "The Legend of Zelda: Tears of the Kingdom",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [

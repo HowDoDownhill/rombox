@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "bielsojo/red-ptbr-gen1recomp",
+  "name": "red-ptbr-gen1recomp",
+  "game": null,
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Tradução Completa em Português (Brasil) para Pokémon Red no Gen1Recomp (Windows e Android) com acentuação e suporte a mods 3D.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-08-03",
+    "files": {
+      "windows": "red_ptbr_golpes_ingles.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

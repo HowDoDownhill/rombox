@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Zexyen/Hotel-Luigi",
+  "name": "Hotel-Luigi",
+  "game": "Luigi's Mansion 3",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial static recompilation of Luigi's Mansion 3. Builds the game on your PC from your own legally dumped copy. No game files, keys or SDK code included.",
+    "license": "GPL-3.0",
+    "stars": 225,
+    "release": "v0.3.3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Hotel-Luigi-v0.3.3-windows-x86_64.zip",
+      "linux": "Hotel-Luigi-v0.3.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "status": "new",
+  "repo": "mr-finster/vf4-recomp",
+  "name": "vf4-recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Virtua Fighter 4 (SEGA NAOMI 2, 2001-2004) for Mac, Windows, Linux and Steam Deck: all five arcade versions, the SH-4 program recompiled to native code, up to 6x, widescreen, smooth 120 fps, Customize, VF.NET-style cards and ranks, rollback online. Bring your own sets.",
+    "license": "NOASSERTION",
+    "stars": 24,
+    "release": "v1.0.0-rc3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "VirtuaFighter4Recomp-windows.zip",
+      "linux": "VirtuaFighter4Recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

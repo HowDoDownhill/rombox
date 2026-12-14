@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "NoxiousGit/NitroKart2-Recomp",
+  "name": "NitroKart2-Recomp",
+  "game": "Android ARM64",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Android ARM64 static recompilation and portable Builder for Nitro Kart 2.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "2.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "NitroKart2-Recomp-Builder-1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

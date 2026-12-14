@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ECWolfEngine/ECWolf",
+  "name": "ECWolf",
+  "game": "Wolfenstein 3D",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Advanced port of Wolfenstein 3D based off of Wolf4SDL. Intends to back port some of the moding features of ZDoom to Wolfenstein 3D.",
+    "license": null,
+    "stars": 77,
+    "release": "1.4.2",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "ecwolf-1.4.2_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

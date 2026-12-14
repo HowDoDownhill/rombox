@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "afwbkbc/glsmac",
+  "name": "glsmac",
+  "game": "Sid Meier's Alpha Centauri",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial open-source OpenGL/SDL2 reimplementation of Sid Meier's Alpha Centauri ( + Alien Crossfire )",
+    "license": "AGPL-3.0",
+    "stars": 670,
+    "release": "development",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "glsmac-win64-v0.3-5d25a2f.zip",
+      "linux": "glsmac-ubuntu64-v0.3-5d25a2f.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

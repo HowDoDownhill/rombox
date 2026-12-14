@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "krixsan/J-Stars-Victory-VS-PC",
+  "name": "J-Stars-Victory-VS-PC",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:pc-port"
+    ],
+    "description": "J-Stars Victory VS+ PC — Standalone Windows x64 Vulkan Port, Launcher, FSR 3.1 FrameGen & Low-Latency Wrapper",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.5.0",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "J-Stars-Victory-VS-PC-portable-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

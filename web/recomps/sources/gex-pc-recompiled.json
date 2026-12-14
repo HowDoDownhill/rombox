@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "IceBaronTwinAcc/gex-pc-recompiled",
+  "name": "gex-pc-recompiled",
+  "game": "Gex",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of the Windows version of Gex (1995) for Windows, macOS, Linux, Android and Dreamcast.",
+    "license": null,
+    "stars": 9,
+    "release": "alpha-0.2",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "gex_recomp_windows_x64.zip",
+      "linux": "gex_recomp_linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  }
+}

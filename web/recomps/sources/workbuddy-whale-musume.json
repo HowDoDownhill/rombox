@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ClutchBear/workbuddy-whale-musume",
+  "name": "workbuddy-whale-musume",
+  "game": "dsh-whale-musume",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Unofficial Rust-native port of dsh-whale-musume (whale pet) for Windows — no WebView2. 非官方移植版：适用于workbuddy鲸鱼娘桌宠的 Rust 原生 Windows 桌面版，不依赖 WebView2。",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.3.1",
+    "released": "2026-09-22",
+    "files": {
+      "windows": "workbuddy-whale-musume-v0.3.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

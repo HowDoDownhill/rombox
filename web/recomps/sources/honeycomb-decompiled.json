@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "debugCrackingYourShittyApplication/Honeycomb-Decompiled",
+  "name": "Honeycomb-Decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Dump of Honeycombs source code.",
+    "license": null,
+    "stars": 0,
+    "release": "Honeycomb",
+    "released": "2021-12-20",
+    "files": {
+      "windows": "Honey.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

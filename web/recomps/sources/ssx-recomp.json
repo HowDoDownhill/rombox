@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "AmarilloNL/ssx-recomp",
   "name": "ssx-recomp",
-  "game": null,
+  "game": "SSX",
   "origin": "x360",
   "igdb": null,
   "found": {

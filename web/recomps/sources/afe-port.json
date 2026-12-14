@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "cailet0422/afe-port",
+  "name": "afe-port",
+  "game": "Dōbutsu no Mori e+",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows, Linux and Android port of Dōbutsu no Mori e+ (GameCube), built on the afe-decomp decompilation, with Korean fan-patch support. Bring your own disc (GAEJ01 Rev 1).",
+    "license": null,
+    "stars": 5,
+    "release": "v1.8.4",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "DobutsuNoMoriEPlus-v1.8.4-Windows-x64.zip",
+      "linux": "DobutsuNoMoriEPlus-v1.8.4-Linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

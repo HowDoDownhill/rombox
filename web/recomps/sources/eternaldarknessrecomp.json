@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "griches/EternalDarknessRecomp",
   "name": "EternalDarknessRecomp",
-  "game": null,
+  "game": "Eternal Darkness: Sanity's Requiem",
   "origin": "gc",
   "igdb": null,
   "found": {

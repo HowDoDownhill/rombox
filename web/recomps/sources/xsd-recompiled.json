@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Gh61/xsd-recompiled",
+  "name": "xsd-recompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v5.3.0.0",
+    "released": "2025-06-20",
+    "files": {
+      "windows": "xsd.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

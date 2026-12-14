@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/sambar-recomp",
+  "name": "sambar-recomp",
+  "game": "Sambar Server 6.4",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Sambar Server 6.4 (2006 Win32 web server) to native C on pcrecomp. Localhost-only: known historical vulnerabilities.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "Sambar-Recomp-Installer-windows-x64.exe",
+      "linux": "Sambar-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

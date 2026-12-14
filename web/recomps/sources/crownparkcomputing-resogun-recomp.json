@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "CrownParkComputing/resogun-recomp",
+  "name": "resogun-recomp",
+  "game": "Resogun",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Resogun (PS4) recompiled to PC - fork that installs straight from a .pkg and plays DLC-unlocker eboots",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v0.10-pkg-1",
+    "released": "2026-11-14",
+    "files": {
+      "linux": "resogun-pc-v0.10-3-ga5ea1c7-2026-11-14-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

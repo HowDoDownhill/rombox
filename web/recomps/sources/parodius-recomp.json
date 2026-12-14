@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "parodius-project/parodius-recomp",
+  "name": "JikkyouOshaberiParodiusSNESRecomp",
+  "game": "Jikkyou Oshaberi Parodius",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A native recompilation of Jikkyou Oshaberi Parodius for the SNES, built on snesrecomp.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v2.0.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "JikkyouOshaberiParodiusRecomp-v2.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

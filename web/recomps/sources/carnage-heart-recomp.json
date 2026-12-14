@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Hatdagger/Carnage-heart-recomp",
+  "name": "CarnageHeartRecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Let's play some Carnage Heart nerds",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.4",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "carnageheart-setup-0.1.4-windows-x64.zip",
+      "linux": "CarnageHeart_Recompiled-0.1.4-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

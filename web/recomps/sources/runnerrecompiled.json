@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "singlemate/RunnerRecompiled",
+  "name": "RunnerRecompiled",
+  "game": "Mirror's Edge",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial static recompilation of Mirror's Edge (GOG PC) to native Android ARM64. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "release": "builder-0.3.3",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "RunnerBuilder.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

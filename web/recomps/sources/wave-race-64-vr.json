@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Dooder64/wave-race-64-vr",
+  "name": "wave-race-64-vr",
+  "game": "Wave Race 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Wave Race 64: Recompiled in PC VR. Seated stereo VR through OpenXR, first person, Free Roam and course options.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.4.0-vr",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "WaveRace64Recomp-1.4.0-vr-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of elliotttate/wave-race-64-recomp"
+    ]
+  }
+}

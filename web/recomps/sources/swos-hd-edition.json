@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "edremix/SWOS-HD-Edition",
+  "name": "SWOS-HD-Edition",
+  "game": "Sensible World of Soccer",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Sensible World of Soccer HD Edition XBOX 360 PC-Port by edremix — ROM-free Windows release, HD presentation and practical 2026/27 data. Original Xbox 360 game required.",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.3",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SWOS-HD-1.0.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

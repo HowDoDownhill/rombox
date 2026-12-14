@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "NyperYuhgard/CTR-PC-Port",
+  "name": "CTR-PC-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A PC Port From Crash Team Racing",
+    "license": null,
+    "stars": 16,
+    "release": "Open-Beta-1.7",
+    "released": "2026-07-20",
+    "files": {
+      "windows": "Windows.zip",
+      "linux": "Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

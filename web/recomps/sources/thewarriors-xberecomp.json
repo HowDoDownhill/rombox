@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Antriksh1984/TheWarriors-XBERecomp",
+  "name": "TheWarriors-XBERecomp",
+  "game": "Warriors",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "xberecomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An unofficial original Xbox version PC port of The Warriors via static recompilation.",
+    "license": null,
+    "stars": 66,
+    "release": "v0.2.0-alpha",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "Warriors.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

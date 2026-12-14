@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dennisbohn/madtv-recompiled",
+  "name": "madtv-recompiled",
+  "game": "DOS game Mad TV",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "A native Windows and Linux port of the DOS game Mad TV (Rainbow Arts, 1991)",
+    "license": null,
+    "stars": 6,
+    "release": "v0.4.1",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "MadTV-Recompiled-0.4.1-windows.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

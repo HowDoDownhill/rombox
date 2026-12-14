@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mstan/ShrekGBAVideoRecomp",
+  "name": "ShrekGBAVideoRecomp",
+  "game": "Shrek GBA Video Movie Pak",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of the Shrek GBA Video Movie Pak using gbarecomp",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.0.3",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "ShrekMovieRecomp-usa-windows-x64-v0.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

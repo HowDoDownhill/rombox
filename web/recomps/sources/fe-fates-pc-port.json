@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "FT775/fe-fates-pc-port",
+  "name": "fe-fates-pc-port",
+  "game": "Fire Emblem Fates",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Fire Emblem Fates PC port: source, tools and Zakuro patches with an in-game randomizer. Bring your own game. No game files, no program.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "r86",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "FE-Fates-port-r86.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

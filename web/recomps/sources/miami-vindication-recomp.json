@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "aidencantcode/Miami-Vindication-RECOMP",
+  "name": "Miami-Vindication-RECOMP",
+  "game": "Gameloft's Gangstar: Miami Vindication",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native Windows x64 port of Gameloft's Gangstar: Miami Vindication (2011), statically recompiling its original ARMv5TE Thumb-1 code into native C/C++ with MSVC. No emulation at runtime. Featuring keyboard, mouse and controller support, enhanced graphics, modern rendering options, and uncapped high-FPS gameplay.",
+    "license": null,
+    "stars": 7,
+    "release": "Alpha",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "win-x64.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

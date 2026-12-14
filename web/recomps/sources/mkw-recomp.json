@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "adriadam10/mkw-recomp",
   "name": "mkw-recomp",
-  "game": null,
+  "game": "Mario Kart World",
   "origin": "switch2",
   "igdb": null,
   "found": {

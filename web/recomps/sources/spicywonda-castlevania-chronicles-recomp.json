@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Spicywonda/castlevania-chronicles-recomp",
+  "name": "castlevania-chronicles-recomp",
+  "game": "Castlevania Chronicles",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Experimental Castlevania Chronicles PS1 recompilation with RecompOne. macOS development, Windows build tooling, original disc required.",
+    "license": null,
+    "stars": 48,
+    "release": "v0.3.11",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "CastlevaniaChronicles-0.3.11-win-x64.zip",
+      "linux": "CastlevaniaChronicles-0.3.11-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

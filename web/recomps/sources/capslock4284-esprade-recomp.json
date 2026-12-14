@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "CapsLock4284/ESPRaDe-Recomp",
+  "name": "ESPRaDe-Recomp",
+  "game": "ESPRaDe from the Arcade",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Recomp of ESPRaDe from the Arcade to C",
+    "license": "BSD-3-Clause",
+    "stars": 6,
+    "release": "v0.3.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "ESPRaDe-0.3.1-win64.zip",
+      "linux": "ESPRaDe-0.3.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

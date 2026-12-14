@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "al4xdev/re_digitize_recomp",
+  "name": "re_digitize_recomp",
+  "game": "Digimon World Re:Digitize",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.2.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "redigitize-native-0.2.0-windows-x86_64.zip",
+      "linux": "redigitize-native-0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

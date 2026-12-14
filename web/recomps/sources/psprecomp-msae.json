@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "coole42-pixel/PSPRecomp-MSAE",
+  "name": "PSPRecomp-MSAE",
+  "game": "MotorStorm: Arctic Edge",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation framework for PSP software",
+    "license": "MIT",
+    "stars": 35,
+    "release": "v0.2.0",
+    "released": "2026-10-09",
+    "files": {
+      "windows": "MotorStorm-0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of jessicanataliagta/PSPRecomp"
+    ]
+  }
+}

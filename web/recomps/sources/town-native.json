@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "akronman1/town-native",
+  "name": "town-native",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "The Town With No Name — native port (Windows / Linux)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "release",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "townplay-win.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

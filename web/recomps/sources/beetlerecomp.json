@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "bryankruman/BeetleRecomp",
+  "name": "BeetleRecomp",
+  "game": "Beetle Adventure Racing!",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Beetle Adventure Racing (N64, USA) via static recompilation (N64Recomp + RT64). AGPL-3.0. Bring your own ROM.",
+    "license": "AGPL-3.0",
+    "stars": 11,
+    "release": "Continuous",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "BeetleRecomp-b2118ba-Windows-x64.zip",
+      "linux": "BeetleRecomp-b2118ba-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

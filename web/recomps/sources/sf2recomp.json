@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "bipinkrish/sf2recomp",
   "name": "sf2recomp",
-  "game": null,
+  "game": "Shadow Fight 2",
   "origin": "switch",
   "igdb": null,
   "found": {

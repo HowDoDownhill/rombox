@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "ArthurReboulSalze/RetroRecomp-bases",
+  "name": "RetroRecomp-bases",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Shared base of discovery paths for Retro-Recomp (no ROM, no game): fetched by the converter itself",
+    "license": null,
+    "stars": 0,
+    "release": "base-37",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "retro-recomp-base3-37.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "klokkett90/gen1recomp-italian",
+  "name": "gen1recomp-italian",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Traduzione italiana fan-made per Gen1Recomp — Red, Blue e Yellow. Feedback benvenuti!",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.6.0",
+    "released": "2026-08-12",
+    "files": {
+      "windows": "translation-it-0.6.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

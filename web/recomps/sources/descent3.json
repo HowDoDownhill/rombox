@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "DescentDevelopers/Descent3",
+  "name": "Descent3",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Descent 3 by Outrage Entertainment",
+    "license": "GPL-3.0",
+    "stars": 3027,
+    "release": "v1.5.0",
+    "released": "2024-08-16",
+    "files": {
+      "windows": "Descent3_Release_Windows-x64.zip",
+      "linux": "Descent3_Release_Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

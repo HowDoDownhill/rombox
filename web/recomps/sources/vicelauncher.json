@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "LuckyHead11/ViceLauncher",
+  "name": "ViceLauncher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Launcher for GTA VI PC port projects tracked at buildwatch.online. Installs, builds and runs them against your own game copy in a separate workspace, with presets, saves and run reports. Windows (WPF) and Linux (GTK 4 + Proton); contains no game files.",
+    "license": "Apache-2.0",
+    "stars": 324,
+    "release": "v2.4.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ViceLauncher-2.4.5-portable-win-x64.zip",
+      "linux": "ViceLauncher-2.4.5-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

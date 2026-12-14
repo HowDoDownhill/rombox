@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "darkuni/trag-recomp",
+  "name": "trag-recomp",
+  "game": "T.R.A.G.: Tactical Rescue Assault Group - Mission of Mercy",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Recompile of a Playstation 1 game.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "TRAG-v0.1-win64.zip",
+      "linux": "trag-v0.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

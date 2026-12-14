@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "cybervisi0n/pokeplatinum",
+  "name": "pokeplatinum",
+  "game": "Pokemon Platinum",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "64-bit PC Port of Pokemon Platinum based on the pret decomp and the libntr suite",
+    "license": null,
+    "stars": 172,
+    "release": "v0.2.8",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "release_win64.zip",
+      "linux": "release_linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of pret/pokeplatinum"
+    ]
+  }
+}

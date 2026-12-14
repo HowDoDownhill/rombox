@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "arcanite24/gb-recompiled",
+  "name": "gb-recompiled",
+  "game": null,
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Static recompiler for Game Boy and Game Boy Color ROMs that emits portable C projects with an SDL2 runtime.",
+    "license": "MIT",
+    "stars": 469,
+    "release": "v0.1.0",
+    "released": "2026-08-03",
+    "files": {
+      "windows": "gb-recompiled-windows-x64.zip",
+      "linux": "gb-recompiled-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

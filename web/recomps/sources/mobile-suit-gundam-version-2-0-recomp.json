@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Mobile-Suit-Gundam---Version-2.0-Recomp",
+  "name": "Mobile-Suit-Gundam---Version-2.0-Recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "This is a fan made port for the japanese only game Mobile Suit Gundam - Version 2.0  for the sony psx and users must supply with their own rom and iso.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-09-15",
+    "files": {
+      "windows": "Mobile.Suit.Gundam.Verison.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

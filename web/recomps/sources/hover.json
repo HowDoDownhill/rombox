@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/hover",
+  "name": "hover",
+  "game": "Microsoft Hover!",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Microsoft Hover! (1995) to native C, on the pcrecomp toolkit. Bring your own copy; no game files or generated source in the repo.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.0-alpha.2",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "Hover-Recomp-Installer-windows-x64.exe",
+      "linux": "Hover-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

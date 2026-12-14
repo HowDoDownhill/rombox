@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "Fraudware/FUA3",
+  "name": "FUA3",
+  "game": "Marvel Ultimate Alliance 3: The Black Order",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fraudware's Ultimate Alliance 3: a native Windows PC version of Marvel Ultimate Alliance 3 (bring your own game dump)",
+    "license": "Apache-2.0",
+    "stars": 5,
+    "release": "v1.1.4",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "FUA3-1.1.4.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

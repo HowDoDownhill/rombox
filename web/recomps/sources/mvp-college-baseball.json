@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "LtCheeseburger/MVP-College-Baseball",
+  "name": "MVP-College-Baseball",
+  "game": "MVP 06 NCAA Baseball",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "MVP College Baseball (Beta): unofficial native PC port of MVP 06 NCAA Baseball (Xbox). No game files included.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.2.7-beta",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "MVP06.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Joaovitor404silva/bloodborne-pc-path-tracing",
+  "name": "bloodborne-pc-path-tracing",
+  "game": "Closed: path tracing offered to SuperMedo's Bloodborne",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Closed: path tracing offered to SuperMedo's Bloodborne PC port (Supermedo/bloodborne_pc PR #173)",
+    "license": "GPL-2.0",
+    "stars": 28,
+    "release": "windows-v1.9.8.6-pt2.3",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Bloodborne-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "waiting": "console unknown"
+}

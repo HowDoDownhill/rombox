@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "GhostDucky13/Speed-Force-Justice-League-Heroes-Windows-Recompilation",
+  "name": "Speed-Force-Justice-League-Heroes-Windows-Recompilation",
+  "game": "Justice League Heroes",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native Windows version of Justice League Heroes (2006), built on your PC from your own Xbox and PSP discs.",
+    "license": "NOASSERTION",
+    "stars": 24,
+    "release": "v3.0.3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "SpeedForce-Setup-3.0.3.exe",
+      "linux": "SpeedForce-3.0.3-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

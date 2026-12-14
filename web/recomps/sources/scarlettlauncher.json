@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "JAlquezar/ScarlettLauncher",
+  "name": "ScarlettLauncher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Open-source Windows (.NET 8) launcher for GTA VI PC ports with SHA-256 mod management, INI/HDR editors, PortWatch radar, and an evolving co-op server browser (actively developed early release).",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.20.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ScarlettLauncher-v1.20.2-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

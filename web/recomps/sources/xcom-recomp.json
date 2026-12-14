@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sp00nznet/xcom-recomp",
+  "name": "xcom-recomp",
+  "game": "UFO: Enemy Unknown",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of UFO: Enemy Unknown / X-COM: UFO Defense (DOS, 1994): MicroProse's own Geoscape and Battlescape, lifted to native code with pcrecomp",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "XCOM-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

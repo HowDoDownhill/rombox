@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Jorge262007/FFTARecomp",
+  "name": "FFTARecomp",
+  "game": "Final Fantasy Tactics Advance",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Final Fantasy Tactics Advance with widescreen, video/audio options and a one-click installer.",
+    "license": null,
+    "stars": 245,
+    "release": "3.1",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "FFTARecomp-windows-x86_64.zip",
+      "linux": "FFTARecomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

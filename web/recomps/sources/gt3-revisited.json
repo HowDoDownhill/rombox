@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "matt-pulsipher/GT3-revisited",
+  "name": "GT3-revisited",
+  "game": "Gran Turismo 3: A-Spec",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Gran Turismo 3 A-Spec engine reimplementation for modern platforms (bring your own disc)",
+    "license": "MIT",
+    "stars": 466,
+    "release": "nightly",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "gt3r-windows-x64-vr.zip",
+      "linux": "gt3r-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

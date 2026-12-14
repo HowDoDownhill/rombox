@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "killersheaven/ds-ignition-recomp",
+  "name": "DSI Recomp",
+  "game": "Dead Space Ignition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Work-in-progress native PC port of Dead Space Ignition via static recompilation of the Xbox 360 executable (ReXGlue). Bring your own game files. Unofficial; not affiliated with EA.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.2.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "DSI-Recomp-v0.2.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

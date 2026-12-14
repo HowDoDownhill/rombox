@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jeffory/GoldenEye-Recomp",
+  "name": "GoldenEye-Recomp",
+  "game": "GoldenEye 007",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An Android/Linux fork of Goldeneye-Recomp, with very WIP Ayn Thor Dual Screen support",
+    "license": "Unlicense",
+    "stars": 70,
+    "release": "v1.7.1",
+    "released": "2026-08-28",
+    "files": {
+      "linux": "GoldenEye-Recomp-v1.7.1-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of SunJaycy/GoldenEye-Recomp"
+    ]
+  }
+}

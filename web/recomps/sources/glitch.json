@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Dreamwoven/Glitch",
+  "name": "Glitch",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "A binary injector for Rift Apart's PC port. Glitch supports patching functions with simple rvt manifests and large extensions for modifying game behavior at larger scales.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "release",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "Glitch-v1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Leoocast/cry-manager-gen1recomp-mod",
+  "name": "cry-manager-gen1recomp-mod",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "0.2.1",
+    "released": "2026-09-07",
+    "files": {
+      "windows": "cry_manager-0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

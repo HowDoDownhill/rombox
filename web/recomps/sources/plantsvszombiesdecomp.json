@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "JustYourAverageBurner/PlantsVSZombiesDecomp",
+  "name": "PlantsVSZombiesDecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "decomp",
+    "released": "2023-07-09",
+    "files": {
+      "windows": "PVZ.1.Decomp.Full.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

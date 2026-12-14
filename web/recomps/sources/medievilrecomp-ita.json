@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Leproide/MediEvilRecomp-ITA",
+  "name": "MediEvilRecomp-ITA",
+  "game": "MediEvil",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static Recomp per Medievil PSX ITA - Conversione da USA",
+    "license": null,
+    "stars": 4,
+    "release": "v1.1.17",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "MediEvilRecomp-ITA-v1.1.17-windows-x64.zip",
+      "linux": "MediEvilRecomp-ITA-v1.1.17-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of BlackLabelHQ/MediEvilRecomp"
+    ]
+  }
+}

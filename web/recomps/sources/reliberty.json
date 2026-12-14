@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "azhvibes/reliberty",
+  "name": "Reliberty",
+  "game": "Grand Theft Auto IV",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "XenonRecomp filename:.gitmodules",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port of Xbox 360 version of Grand Theft Autio IV",
+    "license": "GPL-3.0",
+    "stars": 50,
+    "release": "v0.9.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "reliberty-builder-v0.9.0-windows-x64.exe",
+      "linux": "reliberty-builder-v0.9.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

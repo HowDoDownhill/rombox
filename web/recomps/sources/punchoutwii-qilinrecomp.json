@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/PunchOutWii--QilinRecomp",
+  "name": "PunchOutWii--QilinRecomp",
+  "game": "Punch-Out!!",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of Punch-Out!! (Wii) by static recompilation: ultrawide, high frame rates, up to 8x resolution, texture packs.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.25.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "PunchOutWii--QilinRecomp-0.25.1-windows-x64.zip",
+      "linux": "PunchOutWii--QilinRecomp-0.25.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

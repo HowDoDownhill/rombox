@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "aitorcachero/silent-hill-recomp",
+  "name": "silent-hill-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v1.2",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "Silent_Hill_Recompiled_v1.2_Windows_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

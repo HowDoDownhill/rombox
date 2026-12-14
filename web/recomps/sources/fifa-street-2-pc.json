@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "otavix010/fifa-street-2-pc",
+  "name": "fifa-street-2-pc",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "FIFA Street 2 (Xbox) recompilado para rodar nativo no PC: 120 fps, widescreen, 4K, DLSS/FSR/XeSS e mods. Traga a sua cópia do jogo.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.0.19",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "FIFAStreet2.zip",
+      "linux": "FIFAStreet2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

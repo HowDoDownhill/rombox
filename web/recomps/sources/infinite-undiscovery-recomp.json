@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "doc-haz/infinite-undiscovery-recomp",
+  "name": "Infinite Undiscovery Recomp",
+  "game": "Infinite Undiscovery",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Infinite Undiscovery Recomp — native PC recompilation project.",
+    "license": "BSD-3-Clause",
+    "stars": 63,
+    "release": "v1.0.0-rc1",
+    "released": "2026-10-07",
+    "files": {
+      "windows": "InfiniteUndiscoveryRecomp-v1.0.0-rc1-LGPL-Compliance.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

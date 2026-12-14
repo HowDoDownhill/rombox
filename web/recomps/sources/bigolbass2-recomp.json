@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "fazrigading/bigolbass2-recomp",
+  "name": "bigolbass2-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Big Ol' Bass 2 PS1 (SLUS-01259) Recompilation Project for Windows and Linux",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "BigOlBass2-v0.1.0-windows-x64.zip",
+      "linux": "BigOlBass2-v0.1.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

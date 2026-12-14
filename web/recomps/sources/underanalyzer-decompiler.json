@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "burnedpopcorn/UnderAnalyzer-Decompiler",
+  "name": "UnderAnalyzer-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "This is a Fork of the UnderAnalyzer Branch of UnderTaleModTool, that aims to bring the absolute Best Decompiling Experience for GameMaker Studio Games",
+    "license": "GPL-3.0",
+    "stars": 47,
+    "release": "v6.3",
+    "released": "2026-05-17",
+    "files": {
+      "windows": "UnderAnalyzer_GUI-isSingleFile-v6.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

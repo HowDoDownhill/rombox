@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "jtfresh90/kantolife-gen2recomped",
+  "name": "kantolife-gen2recomped",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Kanto Life ambient-NPC mod ported for Gen2Recomped — Gens 1-4 (Red/Blue/Yellow, Gold/Silver/Crystal, FireRed/LeafGreen/Emerald, Platinum experimental), 5th-interaction events in every generation",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "kantolife-gen2recomped-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

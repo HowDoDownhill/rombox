@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "aoxzh/digimon-battle-spirit-recomp",
+  "name": "digimon-battle-spirit-recomp",
+  "game": "Digimon Tamers: Battle Spirit",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "DigimonBattleSpiritRecomp-win64-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

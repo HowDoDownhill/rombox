@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mapleleafjack/ClashOfNinja-recomp",
+  "name": "ClashOfNinja-recomp",
+  "game": "Naruto: Clash of Ninja",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of Naruto: Clash of Ninja (Gamecube)",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v1.7.2",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "NarutoLauncher-tools-windows-x64-v1.7.2.zip",
+      "linux": "NarutoLauncher-Linux-x64-v1.7.2.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

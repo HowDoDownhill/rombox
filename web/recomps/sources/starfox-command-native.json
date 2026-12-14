@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SerenityG4K/starfox-command-native",
+  "name": "starfox-command-native",
+  "game": "Star Fox Command",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Star Fox Command (Nintendo DS) by static recompilation — bring your own European ROM; the game is built on your PC.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.2.1",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "starfox-command-native-1.2.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

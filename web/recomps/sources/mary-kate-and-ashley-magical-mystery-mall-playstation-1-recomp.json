@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "conboiii/Mary-Kate-and-Ashley---Magical-Mystery-Mall---PlayStation-1-Recomp",
+  "name": "Mary-Kate-and-Ashley---Magical-Mystery-Mall---PlayStation-1-Recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "A recompilation of the first PS1 Mary-Kate and Ashley game for windows PCs (MAKE SURE YOU INCLUDE YOUR OWN COPY OF THIS GAME!, as it isnt included, Specifically the US version)",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "MagicalMysteryMall_Recompiled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

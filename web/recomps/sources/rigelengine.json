@@ -1,0 +1,24 @@
+{
+  "status": "listed",
+  "repo": "lethal-guitar/RigelEngine",
+  "name": "RigelEngine",
+  "game": "Duke Nukem II",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modern re-implementation of the classic DOS game Duke Nukem II",
+    "license": "GPL-2.0",
+    "stars": 1029,
+    "release": "v0.9.1",
+    "released": "2022-12-10",
+    "files": {
+      "windows": "rigelengine_win_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "neuromancer/wc1-re",
+  "name": "wc1-re",
+  "game": "Wing Commander",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Wing Commander 1 source reconstruction and SDL2 port",
+    "license": "GPL-3.0",
+    "stars": 87,
+    "release": "v1.0.0-mp-3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "wc1-re-v1.0.0-mp-3-windows-x86_64-sdl2.zip",
+      "linux": "wc1-re-v1.0.0-mp-3-linux-x86_64-sdl2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

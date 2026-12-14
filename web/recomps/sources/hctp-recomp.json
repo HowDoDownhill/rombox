@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "BigDaddyJRich/hctp-recomp",
+  "name": "hctp-recomp",
+  "game": "WWE SmackDown! Here Comes the Pain",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "WWE SmackDown! Here Comes the Pain (PS2) static recompilation for PC - work in progress. Bring your own disc; no game code or files included.",
+    "license": "GPL-3.0",
+    "stars": 85,
+    "release": "v0.3.7",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "HCTP-Recompiled-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

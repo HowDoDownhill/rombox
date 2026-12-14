@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SlippyGetBackHere/looney_tunes_b-ball_recomp",
+  "name": "looney_tunes_b-ball_recomp",
+  "game": "Looney Tunes B-Ball",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "A native PC recompilation of the Looney Tunes B-Ball for the SNES",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.2.0",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "looneytunesbball-0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

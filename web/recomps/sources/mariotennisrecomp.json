@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Ieatzcrayonz/MarioTennisRecomp",
+  "name": "MarioTennisRecomp",
+  "game": "Mario Tennis",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Mario Tennis (N64) using N64Recomp and RT64. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "v0.3.2",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "MarioTennisRecompiled-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

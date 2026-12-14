@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "piuzera/JUSDecomp",
+  "name": "JUSDecomp",
+  "game": "Jump Ultimate Stars",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static Recompilation Project of the NDS Game Jump Ultimate Stars",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v0.3.1",
+    "released": "2026-09-02",
+    "files": {
+      "windows": "JUSDecomp-0.3.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

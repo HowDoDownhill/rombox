@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "GTTeancum/OpenJam",
+  "name": "OpenJam",
+  "game": "NBA JAM: On Fire Edition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of NBA JAM: On Fire Edition (Xbox 360 XBLA) via ReXGlue static recompilation. OpenJam will not receive any further updates.",
+    "license": null,
+    "stars": 84,
+    "release": "v1.2.1",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "OpenJam-v1.2.1-win64.zip",
+      "linux": "OpenJam-v1.2.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

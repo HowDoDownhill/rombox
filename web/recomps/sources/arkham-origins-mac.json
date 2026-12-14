@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "L0nkC/arkham-origins-mac",
+  "name": "arkham-origins-mac",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Batman: Arkham Origins natively on Apple Silicon Macs — builds from your own GOG/Steam copy (static recompilation, D3D11/D3D9→Metal)",
+    "license": "GPL-3.0",
+    "stars": 54,
+    "release": "v2.1.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Arkham-Origins-Installer.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

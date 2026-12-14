@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "mehrqarox/Gun-Survivor-Classic-Rebirth-Release",
+  "name": "Gun-Survivor-Classic-Rebirth-Release",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Fixes and quality of life improvements for Biohazard Gun Survivor (Resident Evil: Survivor) Taiwanese/Chinese PC port (known as the worst PC port ever).",
+    "license": null,
+    "stars": 9,
+    "release": "v1.2-pre",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Gun-Survivor-Classic-Rebirth-v1.2-pre-English-Translation.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Street-Fighter-Alpha-3-Recomp",
+  "name": "Street Fighter Alpha 3 Recomp",
+  "game": "Street Fighter Alpha 3",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native PC port of Street Fighter Alpha 3 (Capcom 1998, CPS-2; MAME set sfa3, Europe 980904), made with cps2recomp: the board's 68000 and Z80 programs are statically recompiled to C++ and run with no emulator. No game data included - bring your own ROM set. GPL-3.0-only. Not affiliated with Capcom.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.0-beta.2",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "Street-Fighter-Alpha-3-windows-x64.zip",
+      "linux": "Street-Fighter-Alpha-3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "liwenwei/decompile-apk",
+  "name": "decompile-apk",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "1.0.0",
+    "released": "2018-05-10",
+    "files": {
+      "windows": "decompile-apk.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Gunlock-Rayforce-Recomp-",
+  "name": "Gunlock-Rayforce-Recomp-",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Gunlock / RayForce Native Recomp brings Taito's 1994 arcade shoot-'em-up to Windows, Linux, and Steam Deck. Focused on preserving the original arcade experience, including its iconic lock-on targeting system, layered visuals, and soundtrack, with native execution, save states, controller support, and modern display options.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "Gunlock-Recomp-Windows-x64.zip",
+      "linux": "Gunlock-Recomp-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

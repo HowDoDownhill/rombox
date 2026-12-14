@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "tylep99/Super-Mario-Bros.-2-Recomp",
+  "name": "Super-Mario-Bros.-2-Recomp",
+  "game": "Super Mario Bros. 2",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "v0.3.2",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Super.Mario.Bros.2.Recomp.v0.3.2.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

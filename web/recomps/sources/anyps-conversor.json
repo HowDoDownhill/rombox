@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LeoFeitosa/anyps-conversor",
+  "name": "anyps-conversor",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Convert PS5 homebrew games and apps into Windows .exe with one click: free, portable GUI for AnyPS5 (PS5 to PC). The program speaks English and Portuguese.",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "release": "v0.13.0",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "AnyPS-Conversor.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

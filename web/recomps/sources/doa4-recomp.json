@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "lmaogoodcodenotreally/DOA4-recomp",
+  "name": "DOA4-recomp",
+  "game": "Dead or Alive 4",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Dead Or Alive 4 (Xbox360) native recompilation for Win64 targets",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.3.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "DOA4-recomp-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

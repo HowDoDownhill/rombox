@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "freeze-man-1/SFC-Recomp",
   "name": "SFC-Recomp",
-  "game": null,
+  "game": "Spectral Force Chronicle",
   "origin": "ps2",
   "igdb": null,
   "found": {

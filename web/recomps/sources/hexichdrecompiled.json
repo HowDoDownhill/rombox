@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "josiahg2502-glitch/HexicHDRecompiled",
+  "name": "HexicHDRecompiled",
+  "game": "Hexic HD",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Statically recompiled PC port of Hexic HD (Xbox Live Arcade). Bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v0.1.0",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "HexicHD-v0.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

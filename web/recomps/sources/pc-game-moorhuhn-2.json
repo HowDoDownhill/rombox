@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Haehnchen/pc-game-moorhuhn-2",
+  "name": "pc-game-moorhuhn-2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "A remake of Moorhuhn 2, built with C++23 and SDL3",
+    "license": null,
+    "stars": 0,
+    "release": "nightly",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "moorhuhn2-Windows-x86_64-bundled.zip",
+      "linux": "moorhuhn2-Linux-x86_64-bundled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

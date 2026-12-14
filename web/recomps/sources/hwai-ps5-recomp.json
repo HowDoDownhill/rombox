@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Cloudiny/hwai-ps5-recomp",
+  "name": "hwai-ps5-recomp",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PlayStation 5 static recompilation port of Hyrule Warriors: Age of Imprisonment (PPSA99202 · RADV NAVI21 · 1080p @ 60 FPS)",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.3.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "PS5HwaiBuilder-v0.3.1-windows-x64.zip",
+      "linux": "PS5HwaiBuilder-v0.3.1-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}

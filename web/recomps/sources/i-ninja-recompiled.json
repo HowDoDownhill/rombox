@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/I-Ninja-Recompiled",
+  "name": "I-Ninja-Recompiled",
+  "game": "I-Ninja",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of I-Ninja (original Xbox) by static recompilation. Bring your own disc image.",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v1.3.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "I-Ninja-Recompiled-v1.3.0-Windows-x64.zip",
+      "linux": "I-Ninja-Recompiled-v1.3.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

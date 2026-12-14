@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Mortify7612/RallisportChallenge2-decomp",
+  "name": "RallisportChallenge2-decomp",
+  "game": "RalliSport Challenge 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of DICE's 2004 Rallisport Challenge 2 for Linux and Windows.",
+    "license": null,
+    "stars": 101,
+    "release": "v0.7.0",
+    "released": "2026-10-22",
+    "files": {
+      "linux": "rsc2-v0.7.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

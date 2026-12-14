@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "C-GBL/P3FES-Decompilation",
+  "name": "P3FES-Decompilation",
+  "game": "P3FES",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "A native Windows port of P3FES, rewritten from the source code.",
+    "license": null,
+    "stars": 38,
+    "release": "recompiled",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "p3fes.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

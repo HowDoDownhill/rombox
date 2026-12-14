@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "gamboozino/ngbrecomp",
   "name": "ngbrecomp",
-  "game": null,
+  "game": "Ninja Gaiden Black",
   "origin": "xbox",
   "igdb": null,
   "found": {

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "worrycloud23/dw8xl-pc-port",
+  "name": "dw8xl-pc-port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 17,
+    "release": "v0.2.6-test2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "DW8XL-PC-Port-v0.2.6-test2-launcher.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

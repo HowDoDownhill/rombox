@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "atsb/RL_M",
+  "name": "RL_M",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Larn - based on 12.0 and 12.3 maintained and developed, directly from the original source code",
+    "license": null,
+    "stars": 46,
+    "release": "26.40",
+    "released": "2026-05-30",
+    "files": {
+      "windows": "larn-26.40-windows-amd64.zip",
+      "linux": "larn-26.40-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

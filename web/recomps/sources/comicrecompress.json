@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "maxpiva/ComicRecompress",
+  "name": "ComicRecompress",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "ComicRecompress marries two state of the art technologies: neural network image processing and JPEG-XL",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.2",
+    "released": "2024-10-02",
+    "files": {
+      "windows": "ComicCompress-1.0.2-Win-X64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

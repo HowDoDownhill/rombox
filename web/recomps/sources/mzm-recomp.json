@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "HikariLucy/MZM-Recomp",
+  "name": "MZM-Recomp",
+  "game": "Metroid: Zero Mission",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Experimental native recompilation of Metroid: Zero Mission (GBA): strict-static Linux gameplay, SRAM save/load, beta testing; Windows unverified.",
+    "license": null,
+    "stars": 3,
+    "release": "beta-4",
+    "released": "2026-10-02",
+    "files": {
+      "windows": "MZMRecompiled-Beta-4-Windows-x64.zip",
+      "linux": "MZMRecompiled-Beta-4-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

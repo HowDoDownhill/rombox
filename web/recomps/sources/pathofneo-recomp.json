@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/PathOfNeo-Recomp",
+  "name": "PathOfNeo-Recomp",
+  "game": "The Matrix: Path of Neo",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "PC port of The Matrix: Path of Neo (Xbox) by static recompilation. Bring your own copy of the game.",
+    "license": null,
+    "stars": 13,
+    "release": "v0.1.11",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "PathOfNeo-v0.1.11-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

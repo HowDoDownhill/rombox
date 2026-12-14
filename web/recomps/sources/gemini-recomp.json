@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "omegakatana92/Gemini-Recomp",
+  "name": "Gemini-Recomp",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "GEMini Recomp is a native PC recompilation project for a Game Boy Advance title. This repository contains the recompilation tools, code, and supporting files needed to build and run the project. The original game ROM, GBA BIOS, and copyrighted game assets are not included. Users must provide their own legally obtained files.",
+    "license": null,
+    "stars": 0,
+    "release": "GBA,Recomp",
+    "released": "2026-08-25",
+    "files": {
+      "windows": "GEMini.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

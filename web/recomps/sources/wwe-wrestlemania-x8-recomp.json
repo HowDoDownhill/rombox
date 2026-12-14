@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Spaced1127/WWE-WrestleMania-X8-Recomp",
+  "name": "WWE-WrestleMania-X8-Recomp",
+  "game": "WWE WrestleMania X8",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of WWE WrestleMania X8 (GameCube, GW3E78) for Windows. DolRecomp + ModernGekko. No game data.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.1.4",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "WrestleManiaX8Recomp-v0.1.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

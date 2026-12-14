@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "vVKamiVv/persona-psp-recomp",
   "name": "persona-psp-recomp",
-  "game": null,
+  "game": "Shin Megami Tensei: Persona",
   "origin": "psp",
   "igdb": null,
   "found": {

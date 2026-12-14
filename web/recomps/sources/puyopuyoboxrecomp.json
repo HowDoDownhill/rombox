@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "kirby1237/PuyoPuyoBoxRecomp",
+  "name": "PuyoPuyoBoxRecomp",
+  "game": "Puyo Puyo Box made with PSXrecomp",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "a static recompilation of Puyo Puyo Box made with PSXrecomp",
+    "license": null,
+    "stars": 13,
+    "release": "v.0.1.1",
+    "released": "2026-09-07",
+    "files": {
+      "windows": "PuyoPuyoBoxRecomp_Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

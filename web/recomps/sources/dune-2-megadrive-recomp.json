@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Real-Gecko/dune-2-megadrive-recomp",
+  "name": "dune-2-megadrive-recomp",
+  "game": "Dune: The Battle for Arrakis",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "release": "1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "dune2-1.0-Windows-x64.zip",
+      "linux": "dune2-1.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "lewd-alt/SlaveMatrixDecomp",
+  "name": "SlaveMatrixDecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "decomp",
+    "released": "2025-09-18",
+    "files": {
+      "windows": "release.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

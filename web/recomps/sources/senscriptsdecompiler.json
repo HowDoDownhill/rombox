@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "TwnKey/SenScriptsDecompiler",
+  "name": "SenScriptsDecompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "This tool decompiles and recompiles the script files from CS1, CS2, CS3, CS4, Trails into Reverie and Tokyo Xanadu",
+    "license": "MIT",
+    "stars": 5,
+    "release": "1.6",
+    "released": "2021-10-24",
+    "files": {
+      "windows": "SSD1_6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

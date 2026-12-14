@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "projectedan/McRae05-XBE-Recomp",
+  "name": "McRae05-XBE-Recomp",
+  "game": "Colin McRae Rally 2005",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "Colin McRae Rally 2005 Native Port for Windows",
+    "license": "GPL-3.0",
+    "stars": 45,
+    "release": "v0.1.0-beta",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "CMR2005.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

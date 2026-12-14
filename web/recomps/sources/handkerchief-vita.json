@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "IvandersonBordin/handkerchief-vita",
+  "name": "handkerchief-vita",
+  "game": "Handkerchief",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial PS Vita port of the PC game Handkerchief (1999-2000) by full static recompilation. Bring your own game files.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0-beta1",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "HandkerchiefVitaBuilder-WINDOWS.zip",
+      "linux": "HandkerchiefVitaBuilder-LINUX.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

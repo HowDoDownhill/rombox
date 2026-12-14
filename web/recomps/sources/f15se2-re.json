@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "neuviemeporte/f15se2-re",
+  "name": "f15se2-re",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Reconstructed source code for the Microprose game F-15 Strike Eagle 2 for MS-DOS",
+    "license": "MIT",
+    "stars": 150,
+    "release": "v0.9.3",
+    "released": "2026-06-22",
+    "files": {
+      "windows": "f15_se2-v0.9.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

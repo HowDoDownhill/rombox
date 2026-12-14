@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Game-Decomp/GloomyEater_source",
+  "name": "GloomyEater_source",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Recovered source for **Gloomy Eater**, a Godot game originally distributed as a single Windows executable.",
+    "license": null,
+    "stars": 0,
+    "release": "build1",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "GloomyEater64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

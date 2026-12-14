@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "GregorioRuiz98/fefw-recomp",
+  "name": "fefw-recomp",
+  "game": "Fire Emblem: Fortune's Weave",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Experimental local recompilation tools; source, patches and configurator only. Game files not included.",
+    "license": "GPL-3.0",
+    "stars": 16,
+    "release": "v0.1.0-preview.16",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "FEFW-Recomp-Windows-x64-v0.1.0-preview.16.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

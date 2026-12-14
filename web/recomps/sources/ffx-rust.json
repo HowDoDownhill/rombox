@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "finalpantasy/ffx-rust",
   "name": "ffx-rust",
-  "game": null,
+  "game": "FFX HD Remaster rebuilt from the original game",
   "origin": null,
   "igdb": null,
   "found": {
@@ -24,5 +24,6 @@
       "newest release is a pre-release"
     ]
   },
-  "prerelease": true
+  "prerelease": true,
+  "waiting": "console unknown"
 }

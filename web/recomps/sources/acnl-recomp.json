@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Lucas4411/ACNL-Recomp",
+  "name": "ACNL-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": " Launcher e instalador para PC do ACNL-Recomp - recompilacão estatica de Animal Crossing: New Leaf. Sem ROM ou assets",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v3.0.2",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "3dsrecomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "might be a launcher"
+}

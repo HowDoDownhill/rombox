@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "TGP482/SaintsRow-XEXRecomp",
+  "name": "SaintsRow-XEXRecomp",
+  "game": "Saints Row",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial PC port of Saints Row (2006) via static recompilation.",
+    "license": "MIT",
+    "stars": 141,
+    "release": "V1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "SaintsRow-XEXRecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

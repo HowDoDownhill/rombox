@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Haehnchen/pc-game-moorhuhn",
+  "name": "pc-game-moorhuhn",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "A remake of \"Moorhuhn Jagd\", the 1999 Windows game by Witan",
+    "license": null,
+    "stars": 0,
+    "release": "nightly",
+    "released": "2026-10-09",
+    "files": {
+      "windows": "moorhuhn-Windows-x86_64-bundled.zip",
+      "linux": "moorhuhn-Linux-x86_64-bundled.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

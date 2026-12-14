@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "retro-meister/tgm-decomp",
+  "name": "tgm-decomp",
+  "game": "Tetris: The Grand Master",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Byte-matching decompilation & PC port of Tetris: The Grand Master",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "TGM-1.0-Windows-x64.zip",
+      "linux": "TGM-1.0-Linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

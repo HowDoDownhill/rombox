@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Maxilure/MindOver-Recomp",
+  "name": "MindOver-Recomp",
+  "game": "Crash: Mind over Mutant",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "An unofficial port of Crash Mind Over Mutant (Xbox 360) into a Native PC Game",
+    "license": "GPL-3.0",
+    "stars": 59,
+    "release": "test-issue42-1",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "MindOverRecomp-test-issue42-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

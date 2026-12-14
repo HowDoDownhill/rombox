@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Dzierzan/OpenSA",
+  "name": "OpenSA",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "This repository contains Swarm Assault remake project based on the OpenRA engine.",
+    "license": "GPL-3.0",
+    "stars": 127,
+    "release": "playtest-20261212",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "OpenSA-playtest-20261212-x64-winportable.zip",
+      "linux": "OpenSA-playtest-20261212-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "not clearly a recomp or port"
+}

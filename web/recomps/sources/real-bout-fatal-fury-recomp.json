@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Real-Bout-Fatal-Fury-Recomp",
+  "name": "Real-Bout-Fatal-Fury-Recomp",
+  "game": "Real Bout Fatal Fury",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Native Windows x64 and Steam Deck AppImage static recompilation of Real Bout Fatal Fury (Neo Geo MVS/AES). The game's 68000 code is recompiled to C and runs on a neogeorecomp MVS board model with the real BIOS, not an emulator frontend. No ROMs or BIOS included. 100% native on tested sessions; YM2610 audio matched against MAME 0.242.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "RBFF1-Windows-x64.zip",
+      "linux": "RBFF1-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

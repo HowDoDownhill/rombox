@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "demonlorddio/Asuras_wrath_recomp",
+  "name": "Asuras_wrath_recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name"
+    ],
+    "description": "Asura's Wrath (BLUS30721) for PC — bring-your-own-dump PPU recompiler launcher (RPCS3 fork). First run compiles your disc into a native module; later runs load it instantly. No game files included.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.9.0",
+    "released": "2026-11-10",
+    "files": {
+      "linux": "AsurasWrathRecomp-0.9.0-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

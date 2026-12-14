@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "acklavidian/decomp_wots2",
+  "name": "decomp_wots2",
+  "game": "Way of the Samurai 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Way of the Samurai 2 (PS2) — native Linux decompilation port",
+    "license": null,
+    "stars": 30,
+    "release": "v0.3.10",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "wots2-windows-x86_64.zip",
+      "linux": "wots2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

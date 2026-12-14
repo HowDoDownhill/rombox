@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "mt0dev/Brawlhalla-SWZ-Decompiler-and-Compiler",
+  "name": "Brawlhalla-SWZ-Decompiler-and-Compiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "Brawlhalla SWZ Decompiler and Compile - Compila e descompila swz sa bosta",
+    "license": null,
+    "stars": 2,
+    "release": "1.0",
+    "released": "2025-06-10",
+    "files": {
+      "windows": "Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

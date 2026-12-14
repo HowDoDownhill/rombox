@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "championofwar/gauntlet-legends-windows",
+  "name": "gauntlet-legends-windows",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows runtime for Gauntlet Legends on Nintendo 64. Requires your own ROM",
+    "license": null,
+    "stars": 1,
+    "release": "Playtest-0.19.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Gauntlet-Legends-Windows-Playtest-0.19.0x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "hillkahill/Source-Code-Decompiler",
+  "name": "Source-Code-Decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "Download",
+    "released": "2024-05-30",
+    "files": {
+      "windows": "latest-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CoderShah212/Crash-Bandicoot-Recomp",
+  "name": "psxrecomp.ico",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "Release",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "cbpal-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

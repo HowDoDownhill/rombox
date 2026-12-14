@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "zolaware/reblue",
+  "name": "reblue",
+  "game": "Blue Dragon",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of Blue Dragon",
+    "license": "BSD-3-Clause",
+    "stars": 962,
+    "release": "v1.5.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "reblue-1.5.0-win-amd64.zip",
+      "linux": "reblue-1.5.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

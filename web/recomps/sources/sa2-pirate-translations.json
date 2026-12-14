@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "angrysonicgamer/SA2-Pirate-Translations",
+  "name": "SA2-Pirate-Translations",
+  "game": "pirate Russian translations of SA2",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "PC port of pirate Russian translations of SA2 (DC) by Kudos and Vector",
+    "license": null,
+    "stars": 1,
+    "release": "v1.1",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "sa2-pirate.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

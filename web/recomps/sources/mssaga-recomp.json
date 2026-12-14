@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Lea23VC/mssaga-recomp",
+  "name": "mssaga-recomp",
+  "game": "MS Saga: A New Dawn",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 4,
+    "release": "v0.1.15",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "mssaga-recomp-v0.1.15-windows-x64.zip",
+      "linux": "mssaga-recomp-v0.1.15-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

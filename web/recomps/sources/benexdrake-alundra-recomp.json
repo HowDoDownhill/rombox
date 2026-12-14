@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Benexdrake/Alundra-Recomp",
+  "name": "psxrecomp.ico",
+  "game": "Alundra",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PSX static recompilation of Alundra (US) with 16:9 widescreen. No game data included.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v2026-11-26",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "alundra-v2026-11-26-windows-x64.zip",
+      "linux": "alundra-v2026-11-26-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "goodshepherd23/deSPIRIA-DreamRecomp",
+  "name": "deSPIRIA on dream-recomp",
+  "game": "deSPIRIA",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "Play deSPIRIA (Dreamcast, English fan translation) natively on Windows with dream-recomp. Build-from-source kit: bring your own patched disc.",
+    "license": "GPL-2.0",
+    "stars": 8,
+    "release": "v0.1.7",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "deSPIRIA-DreamRecomp-v0.1.7-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

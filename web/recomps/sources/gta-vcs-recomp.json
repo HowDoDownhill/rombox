@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gothamor/gta-vcs-recomp",
+  "name": "gta-vcs-recomp",
+  "game": "Grand Theft Auto: Vice City Stories",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A native Windows and Linux port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590), made by recompiling the game's PS2 executable into C++",
+    "license": "GPL-3.0",
+    "stars": 861,
+    "release": "v0.3.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "VCS-Recomp-0.3.0-windows.zip",
+      "linux": "VCS-Recomp-0.3.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

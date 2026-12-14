@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Eladerino/JetSetRadioFuture-Unleashed-NX",
+  "name": "JetSetRadioFuture-Unleashed-NX",
+  "game": "JSRF Unleashed: Jet Set Radio Future",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Nintendo Switch port of JSRF Unleashed: Jet Set Radio Future, statically recompiled to run natively on the Switch. Unofficial fan project, not affiliated with SEGA. Homebrew for Atmosphère, launched through title takeover. You need your own copy of the US disc.",
+    "license": "MIT",
+    "stars": 18,
+    "release": "v0.5.7-switch",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "jsrf-unleashed-v0.5.7-switch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

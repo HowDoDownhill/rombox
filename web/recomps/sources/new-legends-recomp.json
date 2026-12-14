@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "mkalkhoven-po/New-Legends-Recomp",
+  "name": "New-Legends-Recomp",
+  "game": "New Legends",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of New Legends (original Xbox) into a native Windows program. You need your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.9.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "NewLegendsRecomp-0.9.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

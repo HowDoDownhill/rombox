@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "scarxity/kirby-forgotten-land-recompiled",
+  "name": "kirby-forgotten-land-recompiled",
+  "game": "Kirby and the Forgotten Land",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Kirby and the Forgotten Land (Nintendo Switch) for Windows. Not an emulator. No game files included: you need your own copy.",
+    "license": "NOASSERTION",
+    "stars": 49,
+    "release": "v0.5.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "ForgottenLandRecomp-0.5.0-Windows-x64.zip",
+      "linux": "ForgottenLandRecomp-0.5.0-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

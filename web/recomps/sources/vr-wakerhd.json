@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "VR-WakerHD/VR-WakerHD",
+  "name": "VR-WakerHD",
+  "game": "The Legend of Zelda: The Wind Waker HD",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "recomplauncher list"
+    ],
+    "description": "VR-WakerHD: open-source VR port and mod of The Legend of Zelda: The Wind Waker HD. First person with head tracking, motion controls, physical sword. OpenXR PC VR (Windows/Linux) and standalone Quest 3/3S. Built on ZeldaWWHDRecomp; bring your own copy.",
+    "license": "MPL-2.0",
+    "stars": 12,
+    "release": "v0.9.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "VR-WakerHD-Windows-0.9.0-x86_64.zip",
+      "linux": "VR-WakerHD-Linux-0.9.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

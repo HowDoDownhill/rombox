@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "thebabyhippo303/nimbus-recompilation-project",
+  "name": "nimbus-recompilation-project",
+  "game": "Dragon Ball Z: Budokai",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "recompilation in:name",
+      "\"native port\" in:description",
+      "recomplauncher list"
+    ],
+    "description": "The Nimbus Recompilation Project (TNRP): 24 native ports, (16 TNRP, 8 TriBA,SaBA,KirBA) across GameCube, GBA, PSP and PS2, now including Yu Yu Hakusho Forever and another seperate app with 3 more GBA titles. Dragon Ball remains the heart of TNRP. Release distros only.",
+    "license": null,
+    "stars": 55,
+    "release": "alpha-2.4.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Nimbus-Alpha-2.4.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

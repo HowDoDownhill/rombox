@@ -1,0 +1,28 @@
+{
+  "status": "rejected",
+  "repo": "erezeth/Bloodborne-Bahasa-Indonesia",
+  "name": "Bloodborne-Bahasa-Indonesia",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "Unofficial Indonesian translation mod for Bloodborne PC Native Port, featuring localized UI, dialogue, item descriptions, and lore while preserving the game's original terminology and atmosphere.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "Bloodborne.Bahasa.Indonesia.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown",
+  "reason": "It's an add-on for another port, not a recomp of a game."
+}

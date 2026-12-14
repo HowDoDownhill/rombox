@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/templeos",
+  "name": "templeos",
+  "game": "TempleOS by Terry A. Davis,",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "TempleOS by Terry A. Davis, statically recompiled with pcrecomp: runs as a program on Windows and Linux, no emulator",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "TempleOS-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "console unknown"
+}

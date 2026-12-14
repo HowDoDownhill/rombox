@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "SlaveOfIDO/blastcorps-recomp",
+  "name": "blastcorps-recomp",
+  "game": "Blast Corps",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "BlastCorps for PC (Windows/Linux/MacOS)",
+    "license": "GPL-3.0",
+    "stars": 77,
+    "release": "1.1.1",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "BlastCorpsRecompiled-1.1.1-Windows-RelWithDebInfo.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

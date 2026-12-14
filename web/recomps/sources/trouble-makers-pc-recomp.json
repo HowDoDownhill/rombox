@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "ThiagoLira/trouble-makers-pc-recomp",
+  "name": "trouble-makers-pc-recomp",
+  "game": "Mischief Makers",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 111,
+    "release": "v0.8.4",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "TroubleMakers-Windows-X64.zip",
+      "linux": "TroubleMakers-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

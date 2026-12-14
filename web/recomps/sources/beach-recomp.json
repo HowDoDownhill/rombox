@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "kobayashi90/beach_recomp",
+  "name": "beach_recomp",
+  "game": "Beach Spikers: Virtua Beach Volleyball",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 12,
+    "release": "v1.0.8",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "BeachSpikers-Windows.zip",
+      "linux": "BeachSpikers-1.0.8-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

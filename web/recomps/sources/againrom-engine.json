@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "againrom/againrom-engine",
+  "name": "againrom-engine",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open source Rage of Mages engine implementation",
+    "license": "GPL-3.0",
+    "stars": 29,
+    "release": "v0.171.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "againrom-0.171.0-windows-amd64.zip",
+      "linux": "againrom-0.171.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "not clearly a recomp or port"
+}

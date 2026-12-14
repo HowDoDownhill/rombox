@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Feerdus95/dw3-field-editor",
+  "name": "dw3-field-editor",
+  "game": "Field editor for Digimon World 2003's",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Field (map) editor for Digimon World 2003's native PC port: tiles, logic layers, exits, characters and battles, read from your own copy of the game.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.3.0",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "dw3-field-editor-v0.3.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Westseax/Crash3-Warped-Recompiled",
+  "name": "Crash3-Warped-Recompiled",
+  "game": "Crash Bandicoot 3: Warped",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"pc port\" in:name,description",
+      "recomplauncher list"
+    ],
+    "description": "Crash Bandicoot 3: Warped native PC port (static recmpilation, bring your own disc)",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v1.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "Crash3-Warped-Recompiled-v1.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "MauricioSuporte/SuperBomberman5SNESRecomp",
+  "name": "SuperBomberman5SNESRecomp",
+  "game": "Super Bomberman 5",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Super Bomberman 5 Windows prototype using SNESRecomp. Partial recompilation, ROM-free setup releases, English and Portuguese docs.",
+    "license": "NOASSERTION",
+    "stars": 22,
+    "release": "v3.2.3",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "superbomberman5-3.2.3-windows-x64.zip",
+      "linux": "superbomberman5-3.2.3-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

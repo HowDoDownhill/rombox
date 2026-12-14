@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "oakosb/xc3-ns2-recomp",
+  "name": "xc3-ns2-recomp",
+  "game": "Xenoblade Chronicles 3 – Nintendo Switch 2 Edition",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Xenoblade Chronicles 3 – Nintendo Switch 2 Edition to native Linux & Windows + Vulkan",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v0.2.2",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "xc3-ns2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true
+}

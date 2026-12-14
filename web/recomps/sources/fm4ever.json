@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ExxistanceDC/FM4ever",
+  "name": "FM4ever",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Forza Motorsport 4, on your PC, with tons of added content.",
+    "license": "NOASSERTION",
+    "stars": 22,
+    "release": "v0.7.6",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "FM4ever-0.7.6.zip",
+      "linux": "FM4ever-0.7.6-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}
