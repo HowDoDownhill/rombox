@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "drakolordx7/nxrecomp",
+  "name": "nxrecomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Switch games recompiled to run natively on Windows: shared recompiler, runtime and tools, plus Metroid Prime Remastered",
+    "license": "GPL-3.0",
+    "stars": 30,
+    "release": "hwaoc-v0.1.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "hwaoc-0.1.0-windows-x64.zip",
+      "linux": "hwaoc-0.1.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true
+}

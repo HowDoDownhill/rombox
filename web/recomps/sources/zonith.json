@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Dittobyte/Zonith",
+  "name": "Zonith",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Zonith: a native Windows and Linux recompilation of Tears of the Kingdom, aiming for a stable 60 fps. No game files.",
+    "license": "MIT",
+    "stars": 27,
+    "release": "v0.7.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "TotK-Setup-0.7.0-windows.zip",
+      "linux": "TotK-Setup-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

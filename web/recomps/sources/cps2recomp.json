@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "tmcleroy/cps2recomp",
+  "name": "cps2recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "CPS-2 Recomp: unofficial native PC ports of Capcom CPS-2 arcade games (Street Fighter Alpha 2, Super Puzzle Fighter II Turbo, Vampire Savior) via static recompilation, with training modes, in one launcher: macOS, Linux, Steam Deck, Windows. Requires your own ROM sets. Beta.",
+    "license": "GPL-3.0",
+    "stars": 352,
+    "release": "v2.6.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "CPS2Recomp-windows-x64.zip",
+      "linux": "CPS2Recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

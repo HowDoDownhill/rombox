@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "petarov/saboteur2",
+  "name": "Saboteur II (x86-64 recomp)",
+  "game": "Saboteur II: Avenging Angel",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A recompilation of Saboteur II: Avenging Angel (1987) from its original DOS executable to x86_64 platforms",
+    "license": "Unlicense",
+    "stars": 8,
+    "release": "1.1",
+    "released": "2026-10-18",
+    "files": {
+      "windows": "saboteur2-1.1-windows-x86_64.zip",
+      "linux": "saboteur2-1.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

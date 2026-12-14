@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "CaiusCodes/Aegis-Wing-XBLA-PC-Recomp",
+  "name": "Aegis-Wing-XBLA-PC-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows PC recompilation of Aegis Wing for Xbox 360/XBLA using ReXGlue. Requires your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v0.9.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Aegis-Wing-XBLA-Recomp-v0.9.2-windows-x64.zip",
+      "linux": "Aegis-Wing-XBLA-Recomp-v0.9.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

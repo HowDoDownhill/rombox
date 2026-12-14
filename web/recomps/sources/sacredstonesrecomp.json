@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Lordingard/SacredStonesRecomp",
+  "name": "SacredStonesRecomp",
+  "game": "Fire Emblem: The Sacred Stones",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Playable Windows and Android ARM64 recompilation of Fire Emblem: The Sacred Stones (GBA).",
+    "license": null,
+    "stars": 34,
+    "release": "v0.1.20",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "SacredStonesRecomp-0.1.20-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

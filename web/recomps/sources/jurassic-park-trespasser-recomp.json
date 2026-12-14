@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "saulob/jurassic-park-trespasser-recomp",
+  "name": "Jurassic Park: Trespasser Recompiled",
+  "game": "Jurassic Park: Trespasser",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Jurassic Park: Trespasser (1998) native PC port via static recompilation, with 4K rendering, true ultrawide, gamepad support, minimap, compass, waypoints, TRG launcher, and experimental Linux/Steam Deck support",
+    "license": null,
+    "stars": 33,
+    "release": "v0.1.6",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "JurassicParkTrespasserRecompiled-v0.1.6-windows-x86.zip",
+      "linux": "JurassicParkTrespasserRecompiled-v0.1.6-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

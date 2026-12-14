@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "DevOldSchool/conkers-bfd-recomp",
+  "name": "conkers-bfd-recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native recompilation of Conker’s Bad Fur Day for macOS, Linux and Windows, with widescreen, online multiplayer, mod support and more. Requires your own ROM.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.2-beta.1",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "Conkers-Bad-Fur-Day-Recompiled-v0.1.2-beta.1-windows-x64.zip",
+      "linux": "Conkers-Bad-Fur-Day-Recompiled-v0.1.2-beta.1-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

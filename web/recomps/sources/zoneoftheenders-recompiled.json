@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "almost-drowned-rat/ZoneOfTheEnders-Recompiled",
+  "name": "Zone of the Enders Recompiled",
+  "game": "Zone of the Enders",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Static recompilation of Zone of the Enders (PS2, USA) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.8.9",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ZOE-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

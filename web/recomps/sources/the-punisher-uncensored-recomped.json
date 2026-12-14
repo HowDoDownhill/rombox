@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "8bitninja64/The-Punisher-Uncensored-Recomped",
+  "name": "The-Punisher-Uncensored-Recomped",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "The Punisher (2005) UNCENSORED: native Windows and Linux port of the Xbox game. Full-colour kills, kill camera on the victim, restored blood, locked 60 fps. Static recompilation; bring your own disc, no game data included.",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "release": "v0.3.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Punisher-windows-x64.zip",
+      "linux": "Punisher-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

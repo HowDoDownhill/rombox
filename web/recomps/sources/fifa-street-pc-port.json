@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "samuelit0davila/fifa-street-pc-port",
+  "name": "fifa-street-pc-port",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "ReStreet: FIFA Street (2012) recompiled for Windows PC, with online play, a launcher with friends, chat and rooms. Bring your own game.",
+    "license": "MIT",
+    "stars": 545,
+    "release": "v2.1.5-online-beta",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "ReStreet-2.1.5-Setup.exe",
+      "linux": "ReStreet-Linux-launcher.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

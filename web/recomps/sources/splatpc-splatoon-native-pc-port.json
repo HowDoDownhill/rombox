@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "PC-PORTERS/SplatPC-Splatoon-Native-PC-Port",
+  "name": "SplatPC-Splatoon-Native-PC-Port",
+  "game": null,
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation"
+    ],
+    "description": "SplatPC SPLATOON 1 PORT",
+    "license": "MPL-2.0",
+    "stars": 172,
+    "release": "v2.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SplatPC-Builder-Windows-x64.zip",
+      "linux": "SplatPC-Builder-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

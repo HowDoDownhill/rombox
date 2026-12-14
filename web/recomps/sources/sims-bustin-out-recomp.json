@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ArtemSupa/sims-bustin-out-recomp",
+  "name": "sims-bustin-out-recomp",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Recompilacion estatica de The Sims: Bustin' Out (Game Boy Advance) a un ejecutable nativo: el codigo ARM del juego se traduce a C y un runtime propio reimplementa el hardware de la GBA sobre SDL. Windows, Linux y Android. No es un emulador. Requiere tu propia copia de la ROM.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "sims_play.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

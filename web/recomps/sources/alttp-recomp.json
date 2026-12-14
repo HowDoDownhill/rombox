@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ArgoxDevs/alttp-recomp",
+  "name": "alttp-recomp",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "The Legend of Zelda: A Link to the Past (USA) recompiled to native code with snes-recomp: profile, improvements and packages. Bring your own ROM. Spanish translation included.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.17",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "alttp-recomp-0.17-win64.zip",
+      "linux": "alttp-recomp-0.17-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

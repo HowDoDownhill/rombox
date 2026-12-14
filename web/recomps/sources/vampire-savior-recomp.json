@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tmcleroy/vampire-savior-recomp",
+  "name": "Vampire Savior Recomp",
+  "game": "Vampire Savior: The Lord of Vampire",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Moved to tmcleroy/cps2recomp (CPS-2 Recomp). Unofficial native PC port of Vampire Savior (CPS-2 arcade) via static recompilation, with a training mode.",
+    "license": "GPL-3.0",
+    "stars": 31,
+    "release": "v0.1.0-beta.7",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "VampireSavior-windows-x64.zip",
+      "linux": "VampireSavior-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

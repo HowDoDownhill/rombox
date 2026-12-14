@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Mauryln/Bakugan-Battle-Brawlers-PS3-recomp",
+  "name": "Bakugan: Battle Brawlers Recompiled",
+  "game": "Bakugan: Battle Brawlers",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Native Windows x64 & Linux (AppImage/Proton) port of Bakugan: Battle Brawlers (PS3, BLES00758 PAL + BLUS30356 NTSC-U) built by static PPU+SPU recompilation — no emulator. Fully playable campaign, local multiplayer, FSR 3.1, SMAA, optional HD texture pack, keyboard/mouse, Sixaxis and per-device controller profiles.",
+    "license": "MIT",
+    "stars": 20,
+    "release": "v1.5.2.7",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Bakugan-Battle-Brawlers-Recomp-1.5.2.7-win64.zip",
+      "linux": "Bakugan-Battle-Brawlers-Recomp-1.5.2.7-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

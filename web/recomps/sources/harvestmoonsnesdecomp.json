@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "RodoLy/HarvestMoonSnesDecomp",
+  "name": "HarvestMoonSnesDecomp",
+  "game": "Harvest Moon",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte, and playable natively with your USA, Europe or Japan ROM: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
+    "license": "NOASSERTION",
+    "stars": 47,
+    "release": "v1.5.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "HarvestMoon-1.5.2-Windows.zip",
+      "linux": "HarvestMoon-1.5.2-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

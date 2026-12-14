@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "desmou/MMX8Recomp",
+  "name": "MMX8Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:pc-port"
+    ],
+    "description": "Mega Man X8 (PlayStation 2) running natively on PC, built from your own disc. Windows x64.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.4.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Mega-Man-X8-Recomp-v0.4.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

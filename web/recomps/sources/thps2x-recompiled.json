@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "almost-drowned-rat/THPS2X-Recompiled",
+  "name": "THPS 2X Recompiled",
+  "game": "Tony Hawk's Pro Skater 2x",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Static recompilation of Tony Hawk's Pro Skater 2X (Xbox, USA) to native PC code with a Vulkan renderer",
+    "license": "GPL-3.0",
+    "stars": 55,
+    "release": "v2.0.2",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "THPS2X-Recompiled-v2.0.2-win64.zip",
+      "linux": "THPS2X-Recompiled-v2.0.2-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

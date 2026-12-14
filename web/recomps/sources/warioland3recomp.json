@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "GameRecomp/WarioLand3Recomp",
+  "name": "WarioLand3Recomp",
+  "game": null,
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of Wario Land 3",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "WarioLand3Recomp-converter-windows.zip",
+      "linux": "WarioLand3Recomp-converter-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

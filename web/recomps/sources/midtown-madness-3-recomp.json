@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MattSG/midtown-madness-3-recomp",
+  "name": "midtown-madness-3-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Midtown Madness 3 (Xbox) via static recompilation. Windows x64 playable, Linux x64 in testing. Bring your own disc. Experimental, AI-assisted.",
+    "license": "GPL-3.0",
+    "stars": 36,
+    "release": "v2026.11.21.27.1",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "mm3-builder-windows.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

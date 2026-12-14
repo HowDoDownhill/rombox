@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "undecuple/project-helghast",
+  "name": "Project Helghast",
+  "game": "Killzone 3",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Killzone 3 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+    "license": "MIT",
+    "stars": 215,
+    "release": "v0.1.12",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Project-Helghast-0.1.12-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

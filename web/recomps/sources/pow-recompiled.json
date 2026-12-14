@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "fist-in/POW-Recompiled",
+  "host": "gitlab.com",
+  "name": "POW Recompiled",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab topic:static-recompilation",
+      "gitlab topic:pc-port",
+      "gitlab search:recomp",
+      "gitlab search:recompiled"
+    ],
+    "description": "POW: Recompiled!! - a fan-made PC recompilation of Punch-Out!! (Wii, 2009). Bring your own disc. Controller support, resolution multiplier, built-in Archipelago. Not affiliated with Nintendo.",
+    "license": null,
+    "stars": 5,
+    "release": "v0.3.1",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "POW-Recompiled-Launcher-Setup.exe",
+      "linux": "POW-Recompiled-Launcher.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

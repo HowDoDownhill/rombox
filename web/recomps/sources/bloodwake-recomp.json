@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "minimalice92/bloodwake-recomp",
+  "name": "bloodwake-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Blood Wake (Xbox, 2001) as a native Windows game: a static recompilation you build from your own disc. Original + Remastered (4K, ultrawide, high frame rate, 17 original bugs fixed).",
+    "license": "NOASSERTION",
+    "stars": 29,
+    "release": "v0.3.3",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "BloodWakeRecomp-Setup-0.3.3.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

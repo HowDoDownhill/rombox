@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "LunarLaurus/adams-ant-farm-recomp",
+  "name": "adams-ant-farm-recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Adam's Ant Farm (Body Harvest): a native PC port of Body Harvest (N64), built on the decompilation.",
+    "license": "Apache-2.0",
+    "stars": 9,
+    "release": "v0.11.148",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "adams-ant-farm-windows-x86_64-v0.11.148.zip",
+      "linux": "adams-ant-farm-linux-x86_64-v0.11.148.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

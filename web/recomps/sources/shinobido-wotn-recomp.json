@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "TheBozos/Shinobido_WOTN_Recomp",
+  "name": "Shinobido_WOTN_Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Shinobido: Way of the Ninja (PS2, SCES-53931): static recompilation on BozoEngine",
+    "license": "NOASSERTION",
+    "stars": 19,
+    "release": "v0.1.7",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Shinobido_WOTN_Recomp-0.1.7-bozo.zip",
+      "linux": "Shinobido_WOTN_Recomp-0.1.7-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

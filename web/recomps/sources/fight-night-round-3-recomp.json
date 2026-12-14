@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "djultra64/Fight-Night-Round-3-Recomp",
+  "name": "Fight Night Round 3 Recomp",
+  "game": "Fight Night Round 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Fight Night Round 3 Recomp by DJ Ultra 64. Linux beta with native graphics options and local ISO setup; Windows source support.",
+    "license": "NOASSERTION",
+    "stars": 25,
+    "release": "v1.0.8",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "fight-night-round-3-recomp-v1.0.8-win-amd64.zip",
+      "linux": "fight-night-round-3-recomp-v1.0.8-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

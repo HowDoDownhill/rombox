@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "griches/JamesPond2RobocodRecomp",
+  "name": "JamesPond2RobocodRecomp",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of James Pond 2: Codename RoboCod (Amiga) to C++ with SDL3: widescreen, smooth motion, Amiga 500 sound, pause menu. Bring your own disk image.",
+    "license": "GPL-3.0",
+    "stars": 30,
+    "release": "v1.0.4",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "JamesPond2-Windows-1.0.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

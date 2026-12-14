@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "teclilla18/sonic-riders-recomp",
+  "name": "Sonic Riders Recomp",
+  "game": "Sonic Riders",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native port of Sonic Riders (GameCube) for Windows, Linux / Steam Deck, Nintendo Switch, Switch 2 (experimental alpha), Android and iPhone / iPad. Built from your own disc image; no game data included.",
+    "license": "MPL-2.0",
+    "stars": 116,
+    "release": "v0.14.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "SonicRiders-PC-Setup-v0.14.4.zip",
+      "linux": "SonicRiders-Linux-Setup-v0.14.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

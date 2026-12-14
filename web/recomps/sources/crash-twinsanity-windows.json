@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "GioPixelGH/Crash-Twinsanity-Windows",
+  "name": "Crash Twinsanity for Windows",
+  "game": "Crash Twinsanity",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:pc-port"
+    ],
+    "description": "Crash Twinsanity (PS2, PAL and North American v2.00) running natively on Windows and Linux, played through to the credits: a port of HAB3X's Mac port of Smartkin's C++ decompilation. No game data included: bring your own disc image.",
+    "license": "NOASSERTION",
+    "stars": 152,
+    "release": "v1.4.1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "Crash-Twinsanity-Windows.zip",
+      "linux": "Crash-Twinsanity-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

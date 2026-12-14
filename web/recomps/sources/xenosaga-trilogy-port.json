@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "xenosagaport/xenosaga-trilogy-port",
+  "name": "xenosaga-trilogy-port",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:pc-port"
+    ],
+    "description": "Native Linux port of the Xenosaga trilogy (PS2), built from the OpokXeno decompilations with AI assistance (Claude). One launcher and AppImage; bring your own discs. No game data included.",
+    "license": "GPL-3.0",
+    "stars": 42,
+    "release": "v0.1.7",
+    "released": "2026-12-03",
+    "files": {
+      "linux": "Xenosaga-Trilogy-0.1.7-4c5ef0a-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

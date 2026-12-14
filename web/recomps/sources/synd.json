@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Buyukcaglar/synd",
+  "name": "Syndicate Plus 64bit",
+  "game": "Syndicate Plus",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Syndicate Plus (1993) recompiled from DOS to native 64-bit Windows and macOS. Needs your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 30,
+    "release": "v1.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Syndicate64-1.2-Windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

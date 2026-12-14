@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "vVKamiVv/persona-psp-recomp",
+  "name": "persona-psp-recomp",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Static recompilation of Shin Megami Tensei: Persona (PSP) to native Windows. No game data included.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.3.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Persona-0.3.2-windows-x64.zip",
+      "linux": "Persona-0.3.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

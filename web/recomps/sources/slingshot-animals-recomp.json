@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Berny23/slingshot-animals-recomp",
+  "name": "slingshot-animals-recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation"
+    ],
+    "description": "Unofficial static recompilation of Rovio's old Android Angry Birds games (+ mods) for Linux, Windows, macOS, 64-bit Android and Nintendo Switch (homebrew). Games: Classic, Seasons, Rio, Space, Star Wars, Star Wars 2, Stella.",
+    "license": "GPL-3.0",
+    "stars": 75,
+    "release": "v1.3.7",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "slingshot-builder-windows-x86_64.zip",
+      "linux": "slingshot-builder-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

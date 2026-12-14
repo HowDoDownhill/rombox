@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nikolaygorb/GoldenEye007ReloadedRecomp",
+  "name": "GoldenEye007ReloadedRecomp",
+  "game": "GoldenEye 007 Reloaded",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation"
+    ],
+    "description": "GoldenEye007: Reloaded 2011 [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "license": "MIT",
+    "stars": 84,
+    "release": "1.9",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "GER-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

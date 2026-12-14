@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "erreib/pure-recomp",
+  "name": "pure-recomp",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Wipeout Pure (PSP, 2005) as a native program for Apple Silicon Macs and Windows, by static recompilation. No game data included: you play it from your own disc image.",
+    "license": "GPL-2.0",
+    "stars": 30,
+    "release": "v0.3.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "pure-recomp-0.3.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

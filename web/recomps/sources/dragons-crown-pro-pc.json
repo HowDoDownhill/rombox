@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "saulob/dragons-crown-pro-pc",
+  "name": "Dragon's Crown Pro PC Port",
+  "game": "Dragon's Crown Pro",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:pc-port"
+    ],
+    "description": "Dragon's Crown Pro native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+    "license": "GPL-2.0",
+    "stars": 683,
+    "release": "v2.0.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DragonsCrownProPC-v2.0.0-windows-x64.zip",
+      "linux": "DragonsCrownProPC-v2.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

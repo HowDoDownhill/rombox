@@ -4,5 +4,8 @@
   "name": "Zelda 64: Recompiled",
   "game": "The Legend of Zelda: Majora's Mask",
   "origin": "n64",
-  "igdb": 1030
+  "igdb": 1030,
+  "cleared": [
+    "d02b95f1cf5e4d44d6587fa6136c6db521f61aa41ba8700c05f91bea8b0a26d0"
+  ]
 }

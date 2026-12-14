@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ElGuslml/GHSmashHRecomp",
+  "name": "GHSmashHRecomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Guitar Hero: Smash Hits (Xbox 360) recompiled to run natively on PC. 60+ FPS, widescreen and ultrawide, online play with your Steam friends, achievements, and a launcher that installs the game from your own ISO.",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "v1.0.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "GHSmashHRecomp-v1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

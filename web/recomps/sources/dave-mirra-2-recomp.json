@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ADHD-TISM/Dave-Mirra-2-Recomp",
+  "name": "Dave-Mirra-2-Recomp",
+  "game": "Dave Mirra Freestyle BMX 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Complete, with more features coming: PC static recompilation of Dave Mirra Freestyle BMX 2 (PS2). No game data included; bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.0.5",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DaveMirraFreestyleBMX2-v1.0.5-Windows-x64.zip",
+      "linux": "DaveMirraFreestyleBMX2-v1.0.5-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

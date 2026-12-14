@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "bassobr/Far-Cry-Instincts-Recomp",
+  "name": "Far Cry Instincts Recomp",
+  "game": "Far Cry Instincts",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Static recompilation of the original Xbox Far Cry Instincts into a native Windows x64 executable (Direct3D 11). Bring your own copy of the game; no game files included.",
+    "license": "MIT",
+    "stars": 66,
+    "release": "v0.9.1",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "FarCryInstincts-Recomp-v0.9.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

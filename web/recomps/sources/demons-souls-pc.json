@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Leonardorobertomotalvao/demons-souls-pc",
+  "name": "demons-souls-pc",
+  "game": "Demon's Souls",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native static recompilation of Demon's Souls (PS3) for Windows x64 + launcher. Unofficial fan port. No game code or data included.",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v0.2.1-alpha.1",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "DemonSoulsPC-Launcher-Windows-x64-v0.2.1-alpha.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

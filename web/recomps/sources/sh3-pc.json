@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "phoenixd123/sh3-pc",
+  "name": "sh3-pc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial, statically recompiled PC port of Silent Hill 3: Windows platform layer, mods and HD textures",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v1.15.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "sh3-pc-launcher-1.15.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

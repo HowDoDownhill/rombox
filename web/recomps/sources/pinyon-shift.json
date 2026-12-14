@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "arcanite24/pinyon-shift",
+  "name": "Pinyon Shift",
+  "game": "Forza Horizon",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation"
+    ],
+    "description": "A playable preview of Forza Horizon static recompilation",
+    "license": "BSD-3-Clause",
+    "stars": 1123,
+    "release": "v0.9.5",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "host-objects-0.9.5-windows-x64-base.zip",
+      "linux": "host-objects-0.9.5-linux-x86_64-base.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

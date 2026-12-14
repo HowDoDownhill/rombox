@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "JonathanDC64/Soulbrandt",
+  "name": "Soulbrandt",
+  "game": "Demon's Souls",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Soulbrandt: Demon's Souls, running natively on PC",
+    "license": "NOASSERTION",
+    "stars": 693,
+    "release": "v0.2.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Soulbrandt-0.2.2-windows.zip",
+      "linux": "Soulbrandt-0.2.2-linux.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

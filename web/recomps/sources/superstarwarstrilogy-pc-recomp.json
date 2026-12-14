@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "scandro1d/SuperStarWarsTrilogy-PC-recomp",
+  "name": "SuperStarWarsTrilogy-PC-recomp",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial PC port of Super Star Wars, The Empire Strikes Back and Return of the Jedi (SNES) by static recompilation: true widescreen, 4K, CRT shaders, run and shoot, instant jump, 3D box/cartridge/manual viewer. Bring your own ROMs.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SuperStarWarsTrilogy-v1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

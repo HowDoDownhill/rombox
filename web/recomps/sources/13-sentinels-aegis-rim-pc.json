@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "saulob/13-sentinels-aegis-rim-pc",
+  "name": "13 Sentinels: Aegis Rim PC Port",
+  "game": "13 Sentinels: Aegis Rim",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:pc-port"
+    ],
+    "description": "13 Sentinels: Aegis Rim native PC port for Windows and Linux, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+    "license": "GPL-2.0",
+    "stars": 178,
+    "release": "v0.1.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "13SentinelsAegisRimPC-v0.1.0-windows-x64.zip",
+      "linux": "13SentinelsAegisRimPC-v0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

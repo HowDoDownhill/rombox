@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "MikeSemicolonD/RogueSquadron64Recomp",
+  "name": "RogueSquadron64Recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:recomp",
+      "topic:n64recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "A fully playable (AI assisted) static recompilation of Star Wars: Rogue Squadron on N64 for Windows 10, Linux, MacOS & Android",
+    "license": "GPL-3.0",
+    "stars": 122,
+    "release": "v1.0.3",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "RecompModTool-windows-x64-v1.0.3.zip",
+      "linux": "RecompModTool-linux-x64-v1.0.3.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

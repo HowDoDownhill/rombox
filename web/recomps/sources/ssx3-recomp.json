@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AmarilloNL/ssx3-recomp",
+  "name": "ssx3-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Native PC port of SSX 3 via static recompilation (work in progress). Bring your own copy.",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "release": "v1.3.8",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ssx3-recomp-v1.3.8-Windows-x64.zip",
+      "linux": "ssx3-builder-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

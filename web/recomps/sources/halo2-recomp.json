@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "dalves408/halo2-recomp",
+  "name": "halo2-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Original Xbox Halo 2 (TU 1.5) statically recompiled to native Windows x64. D3D11, smooth 60 fps, SMAA, true widescreen, mouse and keyboard, learning multiplayer bots, dedicated System Link server (Windows + Linux) with web panel, System Link co-op, Xbox Live via Insignia, XLink Kai, hi-res textures. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 20,
+    "release": "v1.2.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Halo2-Recomp-v1.2.1-Windows-x64.zip",
+      "linux": "Halo2-Server-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

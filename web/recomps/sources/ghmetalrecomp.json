@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "ElGuslml/GHMetalRecomp",
+  "name": "GHMetalRecomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Guitar Hero: Metallica (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, singing with any PC microphone, up to 240 FPS, ultrawide, achievements, and a launcher that installs the game from your own ISO.",
+    "license": "NOASSERTION",
+    "stars": 32,
+    "release": "v1.0.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "GHMetalRecomp-v1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "5C8/skate3recomp",
+  "name": "skate3recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Retail Skate 3 recompilation with native graphics, profiles, online play, split screen and SteamVR integration.",
+    "license": null,
+    "stars": 28,
+    "release": "v1.1.1-skate3.20261202",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "OpenVR-Windows-x64.zip",
+      "linux": "skate3recomp-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

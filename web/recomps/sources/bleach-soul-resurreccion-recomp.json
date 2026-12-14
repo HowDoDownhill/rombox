@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "xPXavierx/bleach-soul-resurreccion-recomp",
+  "name": "bleach-soul-resurreccion-recomp",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "A static recompilation of Bleach: Soul Resurrección (PS3, BLUS30769) for Windows.",
+    "license": null,
+    "stars": 42,
+    "release": "v1.4.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Bleach.Soul.Resurreccion.-.Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

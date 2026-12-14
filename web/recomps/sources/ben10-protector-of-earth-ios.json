@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "rishwajeet/ben10-protector-of-earth-ios",
+  "name": "ben10-protector-of-earth-ios",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Ben 10: Protector of Earth (Wii) recompiled to run natively on iPhone, with restored 4K art and cutscenes. Build it from your own disc.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.1.0-preview",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "authored-inputs.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

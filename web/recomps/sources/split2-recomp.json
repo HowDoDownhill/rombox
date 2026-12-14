@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "phobos665/split2-recomp",
+  "name": "split2-recomp",
+  "game": "TimeSplitters 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recompilation"
+    ],
+    "description": "Recompilation Project for Timesplitters 2",
+    "license": "GPL-3.0",
+    "stars": 85,
+    "release": "v0.5.2",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "split2-v0.5.2-windows-x86_64.zip",
+      "linux": "split2-v0.5.2-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

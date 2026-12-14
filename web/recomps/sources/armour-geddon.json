@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Buyukcaglar/armour-geddon",
+  "name": "Armour-Geddon 64bit",
+  "game": "Armour-Geddon",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Armour-Geddon (Psygnosis, 1992) recompiled from DOS to a native 64-bit Windows program, with an enhanced 3D mode and live VGA/EGA switching. Needs your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "armour-geddon-Windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "datibrr/ae3-pc",
+  "name": "ae3-pc",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of Ape Escape 3 using static recompilation. Based on the European PS2 release, with plans for quality-of-life features, a randomizer, and local and online co-op.",
+    "license": null,
+    "stars": 8,
+    "release": "v0.2.0-beta.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ApeEscape3PC-v0.2.0-beta.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

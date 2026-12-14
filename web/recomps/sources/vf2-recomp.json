@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mr-finster/vf2-recomp",
+  "name": "vf2-recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Virtua Fighter 2 (Sega Model 2, 1994) for Mac, Windows and Steam Deck: the arcade's i960 program recompiled to native code, up to 6x, widescreen, smooth 120 fps. Bring your own vf2.zip.",
+    "license": "NOASSERTION",
+    "stars": 125,
+    "release": "v0.1.26",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "VirtuaFighter2Recomp-windows.zip",
+      "linux": "VirtuaFighter2Recomp-linux-arm64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

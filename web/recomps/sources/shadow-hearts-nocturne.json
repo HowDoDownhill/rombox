@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "NfgOdin/Shadow-Hearts-Nocturne",
+  "name": "Shadow-Hearts-Nocturne",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "The complete Émigré Collection reborn on Windows PC: Koudelka, Shadow Hearts, Covenant & From the New World. Native PS1/PS2 static recompilation with Co-op & Mod Engine. Runs from your legally owned disc.iso backups.",
+    "license": "NOASSERTION",
+    "stars": 50,
+    "release": "v1.1.0-B1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Nocturne-nightly-v1.1.0-B1-Win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Buyukcaglar/Civ64",
+  "name": "Sid Meier's Civilization 64bit (civ64)",
+  "game": "Sid Meier's Civilization",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Sid Meier's Civilization 64bit (civ64): the 1992 Windows Civilization as a native 64-bit program for Windows and macOS, with on-the-fly DOS graphics. Documentation, user guide and releases (needs your own copy of the game).",
+    "license": null,
+    "stars": 44,
+    "release": "v1.3.5",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "Civ64-1.3.5-Win7.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

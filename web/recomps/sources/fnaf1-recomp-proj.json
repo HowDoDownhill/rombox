@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Sergey004/FNAF1-Recomp-proj",
+  "name": "FNAF1-Recomp-proj",
+  "game": "Five Nights at Freddy's",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "A very experimental C++ port\\clean-room reconstruction and recompilation of FNAF 1,2,3,4 and SL for the Xbox 360 (No Assets Included) This project is NOT IN any way related to “FNAF X360 - IN DEV”",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v2.143",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "default.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

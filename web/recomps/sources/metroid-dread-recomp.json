@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "yozander2009-stack/Metroid-Dread-Recomp",
+  "name": "Metroid-Dread-Recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Static recompilation of Metroid Dread (Switch, 2.1.0) for Windows, Linux and Steam Deck. Bring your own dump: no game files, keys or dumping tools included.",
+    "license": "Apache-2.0",
+    "stars": 533,
+    "release": "v0.7.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MetroidDread-PC-v0.7.0-Windows-x64.zip",
+      "linux": "Metroid_Dread-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

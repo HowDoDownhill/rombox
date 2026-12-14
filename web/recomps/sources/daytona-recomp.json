@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "springah/daytona_recomp",
+  "name": "daytona_recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "rexglue filename:.gitmodules",
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Daytona USA (Xbox 360/XBLA) static recompilation for PC, Steam Deck & macOS -- native D3D12/Vulkan renderer, no emulation at runtime",
+    "license": "BSD-3-Clause",
+    "stars": 38,
+    "release": "v1.2.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Daytona-USA-PC-v1.2.5.zip",
+      "linux": "Daytona-USA-Deck-v1.2.5-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

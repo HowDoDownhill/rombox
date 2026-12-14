@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "YuutaTsubasa/Free-Riders-Recompiled",
+  "name": "Free Riders Recompiled",
+  "game": "Sonic Free Riders",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recompilation"
+    ],
+    "description": "Unofficial static recompilation of Sonic Free Riders for Windows, Linux and Android, with controller/keyboard support, custom VRM avatars, and Kinect v1, Kinect v2 (experimental) and webcam motion controls on Windows.",
+    "license": "GPL-3.0",
+    "stars": 139,
+    "release": "v0.10.79",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "FreeRidersRecompiled-0.10.79-windows-x64.zip",
+      "linux": "FreeRidersRecompiled-0.10.79-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

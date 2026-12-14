@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "MertCNOZ/IndyPort",
+  "name": "IndyPort",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native PC port of Indiana Jones and the Emperor's Tomb (Xbox, USA and Europe), with the IndyPort launcher. Bring your own copy of the game.",
+    "license": null,
+    "stars": 12,
+    "release": "v1.3.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "IndyPort.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

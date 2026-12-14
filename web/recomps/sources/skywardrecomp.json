@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "Ramasanjaya22/SkywardRecomp",
+  "name": "SkywardRecomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Static recompilation of Skyward Sword HD for Windows, Linux and macOS (Vulkan / Metal). Unofficial, not affiliated with Nintendo",
+    "license": "NOASSERTION",
+    "stars": 90,
+    "release": "v0.9.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "SkywardRecomp-v0.9.0-windows.zip",
+      "linux": "SkywardRecomp-v0.9.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

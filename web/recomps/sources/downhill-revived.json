@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "skuza-oss/downhill-revived",
+  "name": "downhill-revived",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:pc-port"
+    ],
+    "description": "A PC port of Downhill Domination (PS2), built on a matching decompilation. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 297,
+    "release": "v0.8.13",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "DownhillRevived-0.8.13-win.zip",
+      "linux": "DownhillRevived-0.8.13-linux-experimental.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

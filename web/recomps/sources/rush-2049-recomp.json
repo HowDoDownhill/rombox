@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "n64hub/rush-2049-recomp",
+  "name": "San Francisco Rush 2049: Recompiled",
+  "game": "San Francisco Rush 2049",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "AI-written static recompilation of San Francisco Rush 2049 for N64, for PC and the web. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "v0.1.82",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "Rush2049Recompiled-v0.1.82-windows-x64.zip",
+      "linux": "Rush2049Recompiled-v0.1.82-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

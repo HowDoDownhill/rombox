@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "rafarvns/Tiny-Toon-Acme-All-Stars---Native",
+  "name": "Tiny-Toon-Acme-All-Stars---Native",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Tiny Toon Adventures: ACME All-Stars (Mega Drive), statically recompiled and built from your own ROM. Two players, remappable controls, RecompLauncher support.",
+    "license": "Unlicense",
+    "stars": 5,
+    "release": "v1.1.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "TinyToon-v1.1.0-Windows-x64.zip",
+      "linux": "TinyToon-v1.1.0-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

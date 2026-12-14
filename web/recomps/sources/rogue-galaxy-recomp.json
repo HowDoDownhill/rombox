@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "victor-takai/rogue-galaxy-recomp",
+  "name": "rogue-galaxy-recomp",
+  "game": "Rogue Galaxy",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Rogue Galaxy (PS2) as a native Windows game: a static recompilation on PS2Recomp, built from your own disc.",
+    "license": "GPL-3.0",
+    "stars": 111,
+    "release": "v0.4.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "RogueGalaxy-0.4.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

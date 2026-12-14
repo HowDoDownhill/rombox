@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "freefrank/LostOdysseyRecomp",
+  "name": "LostOdysseyRecomp",
+  "game": "Lost Odyssey",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "XenonRecomp filename:.gitmodules"
+    ],
+    "description": "Experimental native PC port of Lost Odyssey using static recompilation. No game assets included.",
+    "license": "GPL-3.0",
+    "stars": 1101,
+    "release": "v1.2.0",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "LostOdysseyRecomp-windows-x64-v1.2.0.zip",
+      "linux": "LostOdysseyRecomp-linux-x64-v1.2.0.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

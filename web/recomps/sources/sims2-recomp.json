@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "abilliontokens/sims2-recomp",
+  "name": "The Sims 2 Recompiled",
+  "game": "The Sims 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "An unofficial native PC port of the original Xbox release of The Sims 2 (USA), produced by statically recompiling the game's x86 XBE with the XboxXBERecomp SDK. No game code or assets: bring your own disc.",
+    "license": null,
+    "stars": 51,
+    "release": "v0.2.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "Sims2-win64.zip",
+      "linux": "Sims2-linux-x64.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

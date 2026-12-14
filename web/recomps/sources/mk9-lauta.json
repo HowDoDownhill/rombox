@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "machinebreak/mk9-lauta",
+  "name": "mk9-lauta",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "MK9 by Lauta: Mortal Kombat Komplete Edition nativo en PC, con online y rollback. Gratis. No incluye archivos del juego.",
+    "license": "GPL-3.0",
+    "stars": 109,
+    "release": "v1.4.7",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "mk9-lauta-v1.4.7-windows-x64.zip",
+      "linux": "mk9-lauta-v1.4.7-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

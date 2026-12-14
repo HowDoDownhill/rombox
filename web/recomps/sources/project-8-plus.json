@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MaxLeiter/project-8-plus",
+  "name": "project-8-plus",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "A PC recomp of Tony Hawk's Project 8, with HD textures, 60+ fps and mods",
+    "license": "MIT",
+    "stars": 30,
+    "release": "v0.9.3",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Project8Plus-0.9.3-hd-pack-windows-x64.zip",
+      "linux": "Project8Plus-0.9.3-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

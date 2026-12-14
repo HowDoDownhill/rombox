@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sargon494/PersonaRM",
+  "name": "PersonaRM",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native PC ports of Atlus RPGs for Windows and Linux via static recompilation: Persona 2 (Eternal Punishment and Innocent Sin, PS1), with Shin Megami Tensei IV (3DS) in progress. No external emulator. Bring your own copy.",
+    "license": "NOASSERTION",
+    "stars": 28,
+    "release": "v0.3.7",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "PersonaRM-v0.3.7-windows-x64.zip",
+      "linux": "PersonaRM-v0.3.7-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "tsapZ/SSARecomp",
+  "name": "SSARecomp",
+  "game": "Skylanders: Spyro's Adventure",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native Windows port of Skylanders: Spyro's Adventure (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+    "license": "MIT",
+    "stars": 11,
+    "release": "v0.10.0-beta.7",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SSARecompSetup-0.10.0-beta.7.exe",
+      "linux": "SSARecomp-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "KaikoClanworth1/wwe-svr2011-pc",
+  "name": "wwe-svr2011-pc",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native PC port of WWE SmackDown vs. Raw 2011 (Xbox 360). Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 213,
+    "release": "v2.2.7.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "SvR2011-Mods-v2.2.7.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "BevelTipDrip/medievil-dans-revival",
+  "name": "medievil-dans-revival",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "This is a port for the 2019 MediEvil PS4 Remake for the PC & Steamdeck ( Linux / Windows ). The goal of this project is to optimize performance to the highest degree possible. The project can currently exceed 60 FPS on steam deck, and hold 60 in the heaviest areas. DLSS, custom Glyphs, Mouse input, HDR, native PC menus, and more.",
+    "license": "GPL-2.0",
+    "stars": 120,
+    "release": "v2.5.2",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "medievil-windows.zip",
+      "linux": "MediEvil-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

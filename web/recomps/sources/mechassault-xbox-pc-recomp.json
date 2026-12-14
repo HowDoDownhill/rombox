@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "CaiusCodes/MechAssault-Xbox-PC-Recomp",
+  "name": "MechAssault-Xbox-PC-Recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows PC recompilation of MechAssault (original Xbox, 2002) using XboxXBE-Recomp. Requires your own copy.",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "v0.8.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MechAssault.zip",
+      "linux": "MechAssault-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

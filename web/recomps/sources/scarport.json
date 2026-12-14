@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "MertCNOZ/ScarPort",
+  "name": "ScarPort",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native PC port of SCAR - Squadra Corse Alfa Romeo (Xbox), with the ScarPort launcher. Bring your own copy of the game.",
+    "license": null,
+    "stars": 8,
+    "release": "v1.0.1",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "ScarPort.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

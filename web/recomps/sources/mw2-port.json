@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "BatMahn/MW2-Port",
+  "name": "MW2-Port",
+  "game": "MechWarrior 2: 31st Century Combat",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Port of 1995 Mechwarrior 2 for Linux/Mac",
+    "license": "GPL-2.0",
+    "stars": 28,
+    "release": "v2.66",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MW2-Port-v2.66-windows-x64.zip",
+      "linux": "MW2-Port-v2.66-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

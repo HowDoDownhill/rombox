@@ -1,0 +1,24 @@
+{
+  "status": "new",
+  "repo": "agrofubris/conker-3d-stereo",
+  "name": "conker-3d-stereo",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp"
+    ],
+    "description": "Conker's Bad Fur Day (N64, 2001) on PC in stereoscopic 3D: side-by-side, top-and-bottom, cross-view, interlaced and Leia SR lenticular panels. Community build of the CBFD-Recompiled port; no game data.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.4-stereo",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "conker-3d-stereo-v0.1.4-win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

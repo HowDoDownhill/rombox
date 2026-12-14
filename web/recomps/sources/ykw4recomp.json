@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "hxgohxrr/ykw4recomp",
+  "name": "ykw4recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Experimental Windows launcher and runtime for Yo-kai Watch 4. Bring your own game files.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "0.1.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "Yo-kai-Watch-4-Recomp-v0.1-Early-Access-Windows-x64-No-HWID.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

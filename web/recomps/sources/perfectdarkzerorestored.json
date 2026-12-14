@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "PDZRestored/PerfectDarkZeroRestored",
+  "name": "PerfectDarkZeroRestored",
+  "game": "Perfect Dark Zero",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules"
+    ],
+    "description": "A native PC port of Perfect Dark Zero featuring a native Direct X 12 renderer, optional graphics improvements and restored gameplay features. ",
+    "license": "MIT",
+    "stars": 103,
+    "release": "v1.0.5",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "PDZRestored-1.0.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "NoRain211/ShizzoX",
+  "name": "ShizzoX",
+  "game": "Dead or Alive Xtreme Beach Volleyball",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 289,
+    "release": "v0.8.1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "DOAXBV-0.8.1.zip",
+      "linux": "DOAXBV-0.8.1-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

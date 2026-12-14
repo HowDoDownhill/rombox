@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "jessetbh/WCWnWoRevengeRecomp",
+  "name": "WCW/nWo Revenge: Recompiled",
+  "game": "WCW/nWo Revenge",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:n64recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Native PC port of WCW/nWo Revenge (N64) via static recompilation. No game assets included - bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 36,
+    "release": "v0.3.2",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "RevengeRecompiled-v0.3.2-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "apexJCL/blinx2-recomp",
+  "name": "blinx2-recomp",
+  "game": "BLiNX 2: Masters of Time & Space",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "BLiNX 2 recompilation effort using xbox’s recomp tools",
+    "license": "NOASSERTION",
+    "stars": 35,
+    "release": "v2026.12.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "blinx2-wizard-v2026.12.2-windows-x64.zip",
+      "linux": "blinx2-wizard-v2026.12.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

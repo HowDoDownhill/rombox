@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "SulphurS16/ACFA-Port",
+  "name": "ACFA-Port",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native Windows port of ARMORED CORE for Answer (PS3), built from your own copy of the game. Part of Project Glintburn.",
+    "license": "MIT",
+    "stars": 124,
+    "release": "v0.7.6",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "ACFA-Port-0.7.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

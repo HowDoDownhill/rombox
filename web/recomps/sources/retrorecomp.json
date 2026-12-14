@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ArthurReboulSalze/RetroRecomp",
+  "name": "RetroRecomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Static recompiler for 26 retro machines : your own dumps become standalone, native Windows & Linux executables, with a counted interpreter fallback. A gamepad-ready front-end for your collection, and online multiplayer for every game: rollback netplay, up to 4 players, handheld link cable.",
+    "license": "MIT",
+    "stars": 127,
+    "release": "v1.12.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Retro-Recomp.exe",
+      "linux": "Retro-Recomp-1.12.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

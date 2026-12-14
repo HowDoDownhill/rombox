@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ToShredsYouSay/RumbleRecomp",
+  "name": "RumbleRecomp",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A native Windows version of a 2009 WiiWare game, built on your own PC from your own copy.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.8.3-beta",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "RumbleRecomp-Beta0.8.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

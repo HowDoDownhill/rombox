@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "DCRecomp/HeadHunterRecomp",
+  "name": "HeadHunterRecomp",
+  "game": null,
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Open-source static recompilation of Head Hunter (Dreamcast, SH-4) into native Windows x64 C++20. No game data: builds from your own discs.",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v0.12.1",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "HeadHunter-Builder-v0.12.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

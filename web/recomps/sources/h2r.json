@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "0xdeafcafe/h2r",
+  "name": "h2r",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "h2recomp statically recompiles Halo 2 for the original Xbox from your own disc image. Run it natively on macOS and Linux with a Rust runtime, wgpu renderer and community multiplayer.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "editors-latest",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "h2-rules-zed.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "elipp/ctr-rs",
+  "name": "ctr-rs",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "An online-oriented Rust reimplementation of the CTR Native project (PS1, 1999)",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v0.3.8",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ctr-rs-x86_64-pc-windows-msvc.zip",
+      "linux": "ctr-rs-x86_64-unknown-linux-gnu.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

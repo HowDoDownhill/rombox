@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BlackLabelHQ/MediEvilRecomp",
+  "name": "MediEvilRecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Static Recomp of PSX USA MediEvil, By BlackLabelHQ",
+    "license": null,
+    "stars": 320,
+    "release": "v1.0.4",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "MediEvilRecomp-v1.0.4-windows-x64.zip",
+      "linux": "MediEvilRecomp-v1.0.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

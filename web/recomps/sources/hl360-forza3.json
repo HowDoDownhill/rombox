@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "0herculabs/hl360-forza3",
+  "name": "hl360-forza3",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules"
+    ],
+    "description": "Forza Motorsport 3 native on PC",
+    "license": null,
+    "stars": 123,
+    "release": "0.1.3",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "FM3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

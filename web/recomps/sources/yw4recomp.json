@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ILFforever/YW4Recomp",
+  "name": "YW4Recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Yo-kai Watch 4++ statically recompiled into native Windows and Linux builds. w/120++ fps, ultrawide support, DLSS FSR XeSS + Framegen, Keyboard and Mouse, Online and Mod support. Bring your own dump: no game files or keys included.",
+    "license": "NOASSERTION",
+    "stars": 58,
+    "release": "v2.5.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "yw4recomp-game-2.5.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "giangra/stuntdouble-reignition",
+  "name": "stuntdouble-reignition",
+  "game": "Stuntman: Ignition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Stuntman: Ignition (Xbox 360) static recompilation for PC, built with ReXGlue",
+    "license": "MIT",
+    "stars": 42,
+    "release": "v0.3.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "StuntmanSetup-0.3.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

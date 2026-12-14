@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Angle-Brackets/UprisingRecompiled",
+  "name": "UprisingRecompiled",
+  "game": null,
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Kid Icarus: Uprising Recompiled — Native self-bootstrapping AOT & Vulkan port for Windows, macOS (Apple Silicon), Linux/Steam Deck & Nintendo Switch. Compiles from your own decrypted USA/EU ROM.",
+    "license": "NOASSERTION",
+    "stars": 163,
+    "release": "v0.4.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "uprising-recompiled-windows-x64.zip",
+      "linux": "uprising-recompiled-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

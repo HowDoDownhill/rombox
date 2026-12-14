@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "griches/EternalDarknessRecomp",
+  "name": "EternalDarknessRecomp",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Eternal Darkness: Sanity's Requiem static recompilation (DolRecomp + GXRuntime) for Mac, Windows and Linux / Steam Deck. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 236,
+    "release": "v0.9.6",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "EternalDarkness-windows-x64-202610200024-1cb3fe6.zip",
+      "linux": "EternalDarkness-linux-x86_64-202610242126-e9ff8d6.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

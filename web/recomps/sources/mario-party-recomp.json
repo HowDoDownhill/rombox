@@ -1,0 +1,11 @@
+{
+  "status": "listed",
+  "repo": "n64hub/mario-party-recomp",
+  "name": "Mario Party Recomp",
+  "game": "Mario Party",
+  "origin": "n64",
+  "igdb": null,
+  "cleared": [
+    "ebfecfdf79bf1c553b3407106969140c0950636bddfc8f1358769de2a244f6bb"
+  ]
+}

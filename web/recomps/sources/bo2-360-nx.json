@@ -1,0 +1,24 @@
+{
+  "status": "new",
+  "repo": "AlvaroEPena/bo2-360-nx",
+  "name": "bo2-360-nx",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Black Ops II (Xbox 360) on Nintendo Switch and Windows by static recompilation: Zombies, Multiplayer and Campaign, built from your own game files",
+    "license": "GPL-3.0",
+    "stars": 48,
+    "release": "Release-1.1.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "bo2-360-nx-release-1.1.0-switch+windows-build-kit.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

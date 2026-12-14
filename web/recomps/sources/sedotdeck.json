@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "intermission88/SedotDeck",
+  "name": "SedotDeck",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Obtainium for Steam Deck: keep recomps, PC ports and emulators updated and in your Steam library",
+    "license": "MIT",
+    "stars": 83,
+    "release": "v0.1.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "SedotDeck-decky-0.1.0.zip",
+      "linux": "SedotDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

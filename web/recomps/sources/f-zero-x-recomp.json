@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "n64hub/f-zero-x-recomp",
+  "name": "F-Zero X: Recompiled",
+  "game": "F-Zero X",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "AI-written static recompilation of F-Zero X (N64, USA) for PC and the web. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 13,
+    "release": "v0.1.16",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "FZeroXRecompiled-v0.1.16-windows-x64.zip",
+      "linux": "FZeroXRecompiled-v0.1.16-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

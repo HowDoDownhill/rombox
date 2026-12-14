@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "bonemeld/El1xr",
+  "name": "El1xr",
+  "game": null,
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "El1xr: GTA VI (Xbox Series 1.0.2.1) running on a Windows PC. ~24 fps at 1440p in the open world (30 min, 0 crashes) on an RTX 5090. Fork of AnyXboxX, built on VIctory. GPL-3.0.",
+    "license": "GPL-3.0",
+    "stars": 42,
+    "release": "v0.1.2",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "El1xr-0.1.2-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

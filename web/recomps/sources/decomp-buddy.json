@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "TanookiStudios/decomp-buddy",
+  "name": "decomp-buddy",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Decomp Buddy: set up fan-made PC ports and decomps of your games from your own game files. Free, GPL-3.0. Downloads: https://decompbuddy.com",
+    "license": "GPL-3.0",
+    "stars": 365,
+    "release": "v0.38.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Decomp.Buddy.0.38.0.Portable.exe",
+      "linux": "Decomp.Buddy-0.38.0.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

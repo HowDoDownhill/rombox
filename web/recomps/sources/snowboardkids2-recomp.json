@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "cdlewis/snowboardkids2-recomp",
+  "name": "snowboardkids2-recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:recompilation"
+    ],
+    "description": "Snowboard Kids 2 for PC (Windows/Linux/MacOS)",
+    "license": "GPL-3.0",
+    "stars": 118,
+    "release": "v2.0.2",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "SnowboardKids2Recompiled-Windows.zip",
+      "linux": "SnowboardKids2Recompiled-Linux-X64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

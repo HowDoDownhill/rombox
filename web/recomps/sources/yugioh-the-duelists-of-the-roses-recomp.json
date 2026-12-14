@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "TheBozos/YuGiOh_The_Duelists_Of_The_Roses_Recomp",
+  "name": "YuGiOh_The_Duelists_Of_The_Roses_Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Yu-Gi-Oh! The Duelists of the Roses (PS2, SLUS-20515), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data)",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.2.2",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "YuGiOh_The_Duelists_Of_The_Roses_Recomp-0.2.2-bozo.zip",
+      "linux": "YuGiOh_The_Duelists_Of_The_Roses_Recomp-0.2.2-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

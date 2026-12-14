@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "hunkstalker/hybrid-heaven-recomp",
+  "name": "hybrid-heaven-recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:recomp",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial AI native PC port of Hybrid Heaven (N64) via static recompilation, featuring a purist UI preserving the original design. Multi-language: EN, ES, CA, FR, DE, JP <- In progress",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.7.3",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "HybridHeavenRecomp-Windows.zip",
+      "linux": "HybridHeavenRecomp-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

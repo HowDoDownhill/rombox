@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Cris9870/rush2049-recomp",
+  "name": "rush2049-recomp",
+  "game": null,
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "San Francisco Rush 2049 (Dreamcast) nativo para PC y Android por recompilación estática — usa tu propio disco / native PC & Android port via static recompilation, bring your own disc",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "release": "v1.0",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "Rush2049-Windows-1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

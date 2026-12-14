@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "formae-group/formae-ui",
+  "name": "formae-ui",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A Dear ImGui menu library for PC ports: themed settings menus, input rebinding, About pages and first-run screens.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.3.0",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "formae-ui-v0.3.0-windows-x64.zip",
+      "linux": "formae-ui-v0.3.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

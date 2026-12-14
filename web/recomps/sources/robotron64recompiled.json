@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "MGZeroes/Robotron64Recompiled",
+  "name": "Robotron64Recompiled",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:n64recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Native port of Robotron 64 (N64) for Windows, Linux and Android, built with N64: Recompiled. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v1.0-release",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "Robotron64Recompiled-1.0.0-windows-x64.zip",
+      "linux": "Robotron64Recompiled-1.0.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

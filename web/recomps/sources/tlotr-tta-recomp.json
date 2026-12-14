@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "TheBozos/TLOTR_TTA_Recomp",
+  "name": "TLOTR_TTA_Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of The Lord of the Rings: The Third Age (PS2, NTSC-U, SLUS-21027), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data)",
+    "license": "NOASSERTION",
+    "stars": 16,
+    "release": "v0.1.10",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "TLOTR_TTA_Recomp-0.1.10-bozo.zip",
+      "linux": "TLOTR_TTA_Recomp-0.1.10-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

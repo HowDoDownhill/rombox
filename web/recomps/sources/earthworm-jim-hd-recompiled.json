@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "TekRantGaming/earthworm-jim-hd-recompiled",
+  "name": "Earthworm Jim HD Recompiled",
+  "game": "Earthworm Jim HD",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Native PC port of Earthworm Jim HD (Xbox Live Arcade) via static recompilation, with the TRG launcher",
+    "license": "GPL-3.0",
+    "stars": 154,
+    "release": "v2.0.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "EarthwormJimHD-v2.0.0-windows-x64.zip",
+      "linux": "EarthwormJimHD-v2.0.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

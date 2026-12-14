@@ -1,0 +1,24 @@
+{
+  "status": "new",
+  "repo": "Alexbeav/fm4-recomp",
+  "name": "fm4-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Experimental static recompilation of Forza Motorsport 4 using ReXGlue. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 156,
+    "release": "v0.1.0-alpha.2",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "fm4-recomp-0.1.0-alpha.2-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

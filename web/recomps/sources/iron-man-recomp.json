@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "NitroGear504-1/Iron-Man-Recomp",
+  "name": "Iron-Man-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Unofficial static recompilation of Iron Man (2008) for Windows, built on a customized ReXGlue SDK with a custom native Direct3D 12 renderer, native keyboard and mouse input, and controller support. (WIP)",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0-alpha.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "IronManRecomp-v0.1.0-alpha.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

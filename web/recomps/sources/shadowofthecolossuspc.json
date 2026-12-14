@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "GenissonEmilio/ShadowOfTheColossusPC",
+  "name": "ShadowOfTheColossusPC",
+  "game": "Shadow of the Colossus",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Native Linux, Windows and Android port of Shadow of the Colossus (PS2 USA), based on Celosia/PS2Recomp; requires your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 110,
+    "release": "v1.2.33",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ShadowOfTheColossusPC-1.2.33-windows-x86_64.zip",
+      "linux": "ShadowOfTheColossusPC-1.2.33-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

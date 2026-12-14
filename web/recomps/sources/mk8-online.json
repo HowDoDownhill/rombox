@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Vnnc1/MK8-online",
+  "name": "MK8-online",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Experimental static recompilation of Mario Kart 8 Deluxe 4.0.1 for Windows x64 and Linux amd64. Native Vulkan runtime, Mii creator, online play via Nextendo and Steam rooms. Bring your own game files and keys: no ROMs, assets or keys included.",
+    "license": "GPL-3.0",
+    "stars": 386,
+    "release": "v0.7.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "MK8-online-0.7.1-windows-x64-portable.zip",
+      "linux": "MK8-online-0.7.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

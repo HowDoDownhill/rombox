@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "cherryduck/PS5_EccoDefender",
+  "name": "PS5_EccoDefender",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Ecco the Dolphin: Defender of the Future, natively on PS5: a static recompilation (dreamcomp) of the Dreamcast game. Bring your own disc.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-10-16",
+    "files": {
+      "windows": "PS5_EccoDefender-1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

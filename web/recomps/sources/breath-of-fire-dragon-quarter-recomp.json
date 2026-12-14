@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "TheBozos/Breath_Of_Fire_Dragon_Quarter_Recomp",
+  "name": "Breath_Of_Fire_Dragon_Quarter_Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Breath of Fire: Dragon Quarter (PS2, SLUS-20499), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data)",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.2.7",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Breath_Of_Fire_Dragon_Quarter_Recomp-0.2.7-bozo.zip",
+      "linux": "Breath_Of_Fire_Dragon_Quarter_Recomp-0.2.7-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

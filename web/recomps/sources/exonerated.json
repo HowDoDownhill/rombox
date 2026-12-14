@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AsukaNeo/Exonerated",
+  "name": "Exonerated",
+  "game": "Deathrow",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Deathrow for the original Xbox, recompiled to run natively on Windows. Bring your own copy of the game.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.2.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Exonerated-1.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MormonFTP-hub/gt5-recomp",
+  "name": "gt5-recomp",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Unofficial PC port of Gran Turismo 5 on ps3recomp. Needs your own GT5 disc, EBOOT v1.00, no update: Europe BCES00569 (tested) or US BCUS98114 (untested). Code and tools only: no game files, keys or firmware.",
+    "license": "MIT",
+    "stars": 162,
+    "release": "v0.1.232",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "GT5-Recomp-v0.1.232-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

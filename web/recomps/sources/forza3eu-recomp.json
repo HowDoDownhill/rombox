@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Coupe5E/Forza3EU-Recomp",
+  "name": "Forza3EU-Recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.3-preview.1",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "Forza3EU-Recomp-v0.1.3-preview.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

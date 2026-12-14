@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BigRedReport/bigredreport",
+  "name": "bigredreport",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Big Red Racing PC Port",
+    "license": null,
+    "stars": 14,
+    "release": "v1.2.14",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "BigRedReport-Windows.zip",
+      "linux": "BigRedReport-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

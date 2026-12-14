@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "abilliontokens/urbz-recomp",
+  "name": "The Urbz: Sims in the City Recompiled",
+  "game": "The Urbz: Sims in the City",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Static recompilation port scaffold for the original Xbox game The Urbz: Sims in the City (USA), built on XboxXBERecomp. No game data.",
+    "license": null,
+    "stars": 36,
+    "release": "v0.6.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "Urbz.zip",
+      "linux": "Urbz-linux-x64.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

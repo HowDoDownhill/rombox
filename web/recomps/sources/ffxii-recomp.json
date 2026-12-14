@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "finalpantasy/ffxii-recomp",
+  "name": "FFXII Recomp",
+  "game": "Final Fantasy XII: The Zodiac Age",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Final Fantasy XII: The Zodiac Age statically recompiled to native PC code. No emulator, 120+ fps at normal speed, and open modding with Luau, WebAssembly and C mods.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.2.0-dev.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "ffxii-recomp-v0.2.0-dev.1-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

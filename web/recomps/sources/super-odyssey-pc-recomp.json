@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Simon3Sarkis/super-odyssey-pc-recomp",
+  "name": "super-odyssey-pc-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp"
+    ],
+    "description": "A native Windows PC port of Super Mario Odyssey by static recompilation. Bring your own game: no game files included.",
+    "license": "NOASSERTION",
+    "stars": 902,
+    "release": "v1.4.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Super.Odyssey.PC.Recomp-1.4.5-windows.zip",
+      "linux": "Super.Odyssey.PC.Recomp-1.4.5-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

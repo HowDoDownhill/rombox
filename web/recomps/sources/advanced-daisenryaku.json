@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "hexporter/advanced-daisenryaku",
+  "name": "advanced-daisenryaku",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Advanced Daisenryaku (Mega Drive, 1991) as a native Mac and Windows game, translated into English, German, French and Spanish – static recompilation, bring your own ROM",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.2",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "AdvancedDaisenryaku-0.1.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

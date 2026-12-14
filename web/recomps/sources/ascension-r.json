@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "rigaz29/Ascension-R",
+  "name": "Ascension-R",
+  "game": "God of War: Ascension",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "God of War: Ascension PC port: an unofficial, native Windows port of the PS3 game by static recompilation, no emulator. No game files included: you build it from your own copy.",
+    "license": "NOASSERTION",
+    "stars": 243,
+    "release": "v0.4.4",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Ascension-R-0.4.4-kit-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

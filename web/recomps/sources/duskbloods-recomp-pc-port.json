@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "duskbloods-recomp/duskbloods-recomp-pc-port",
+  "name": "duskbloods-recomp-pc-port",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "duskbloods-recomp-pc-port provides C++20 static recompilation profile configs, Afterglow Vulkan shader caches, unlocked frame-pacing settings, and PC input layouts for The Duskbloods.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.2.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "duskbloods-recomp-pc-0.2.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

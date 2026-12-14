@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Ald3b4r4n/Maya",
+  "name": "Maya",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Septerra Core on Android and Windows, from your own copy of the game (x86 interpreter + SR-Septerra)",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.6.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Maya-0.6.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

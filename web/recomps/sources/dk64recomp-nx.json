@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Trinalord777/DK64Recomp-NX",
+  "name": "DK64Recomp-NX",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:n64recomp"
+    ],
+    "description": "Donkey Kong 64 (N64) static recompilation for Nintendo Switch, GLideN64 renderer. Requires your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v1.1.2",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "DK64Recomp-NX-v1.1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

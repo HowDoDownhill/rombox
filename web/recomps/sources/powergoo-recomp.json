@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "albatrossSKY/powergoo-recomp",
+  "name": "powergoo-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Clean-room 1:1 native Windows 11 HiDPI/4K recomp of Kai's Power GOO (1996, MetaTools) — C++20, SDL3, Direct3D 11 GPU liquid warp & Fusion shaders, native CCmF/ARLE/.AXI/.GOO support, ABC text engine, and H.264 MP4/GIF export.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "PowerGooRecomp-v1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

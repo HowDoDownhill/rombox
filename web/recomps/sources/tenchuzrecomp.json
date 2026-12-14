@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Llamapixels/TenchuZRecomp",
+  "name": "TenchuZRecomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Tenchu Z - HoloCatt Recomp Project: work-in-progress static recompilation of Tenchu Z (Xbox 360) for Windows. Bring your own disc image: no game files included.",
+    "license": "NOASSERTION",
+    "stars": 38,
+    "release": "v0.1.4-alpha",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "TenchuZ-HoloCattRecomp-0.1.4-alpha-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

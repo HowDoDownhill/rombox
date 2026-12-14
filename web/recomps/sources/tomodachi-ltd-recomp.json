@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "RussoPhone/tomodachi-ltd-recomp",
+  "name": "tomodachi-ltd-recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Unofficial native PC port (alpha) of Tomodachi Life: Living the Dream, built on your computer from your own copy. Linux first. NO game files, firmware or keys included.",
+    "license": "GPL-3.0",
+    "stars": 79,
+    "release": "v1.7.8",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "tomodachi-ltd-recomp-1.7.8.zip",
+      "linux": "Tomodachi-LTD-Recomp-1.7.8-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true
+}

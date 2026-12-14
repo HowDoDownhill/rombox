@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "HAB3X/OpenOutbreak",
+  "name": "OpenOutbreak",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Resident Evil Outbreak File 1 & File 2 (Biohazard Outbreak) native PC port for Windows, macOS (Apple Silicon and Intel) and Linux. Recompiled from PS2, not emulated, English, online play.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.2.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "OpenOutbreak-0.3.0-test1-Windows-x64.zip",
+      "linux": "OpenOutbreak-0.3.0-test1-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

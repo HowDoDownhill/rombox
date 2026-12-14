@@ -1,0 +1,24 @@
+{
+  "status": "new",
+  "repo": "Benexdrake/BreathOfFire4-Recomp",
+  "name": "psxrecomp.ico",
+  "game": "BreathOfFire4",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "PSX static recompilation of Breath of Fire IV (EU). No game data included.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "bof4-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

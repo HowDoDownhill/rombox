@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "birabittoh/NocturneRecomp",
+  "name": "NocturneRecomp",
+  "game": "Castlevania: Symphony of the Night",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Static recompilation of Castlevania: Symphony of the Night (XBLA) for Windows and Linux, built on the ReXGlue SDK.",
+    "license": "MIT",
+    "stars": 450,
+    "release": "v1.5.2",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "nocturnerecomp-v1.5.2-win-amd64.zip",
+      "linux": "nocturnerecomp-v1.5.2-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

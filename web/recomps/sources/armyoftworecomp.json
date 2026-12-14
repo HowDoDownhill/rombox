@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nikolaygorb/ArmyOfTwoRecomp",
+  "name": "ArmyOfTwoRecomp",
+  "game": "Army of Two",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation"
+    ],
+    "description": "Army of Two (Army of 2) 2008 [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "license": "MIT",
+    "stars": 116,
+    "release": "1.7",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Ao2-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

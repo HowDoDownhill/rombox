@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "AntAir267/test-drive-6-here-in-my-recomp",
+  "name": "Test Drive 6 - Here In My Recomp",
+  "game": "Test Drive 6",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Test Drive 6 - Here In My Recomp: an unofficial native Linux and Windows version of Test Drive 6 (1999), recompiled from your own CD. Widescreen, any resolution, controllers with rumble. Windows not yet tested on a real PC.",
+    "license": "Unlicense",
+    "stars": 4,
+    "release": "v0.2.0-alpha",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "Test_Drive_6-Here_In_My_Recomp-0.2.0-alpha-windows-x86_64.zip",
+      "linux": "Test_Drive_6-Here_In_My_Recomp-0.2.0-alpha-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "wk0t/pbr-pc-port",
+  "name": "pbr-pc-port",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows PC port of Pokémon Battle Revolution (Wii) via static recompilation — OpenGL 3.3, up to 8x, RecompLauncher 6/6. Bring your own disc.",
+    "license": null,
+    "stars": 4,
+    "release": "v1.6.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "pbr-pc-port-v1.6.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

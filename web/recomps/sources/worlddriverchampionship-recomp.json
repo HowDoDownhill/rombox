@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alondero/worlddriverchampionship-recomp",
+  "name": "worlddriverchampionship-recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:n64recomp",
+      "topic:recompilation"
+    ],
+    "description": "First playable World Driver Championship N64 recompilation using N64Recomp, N64ModernRuntime, and RT64",
+    "license": "GPL-3.0",
+    "stars": 17,
+    "release": "v0.3.4",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "worlddriverchampionship-recomp-windows-x64.zip",
+      "linux": "worlddriverchampionship-recomp-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ErKDev01/RecompHub",
+  "name": "RecompHub",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Launcher em português para jogos de console recompilados para rodar nativamente no PC: explorar, instalar, atualizar e jogar seus recomps.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.6",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "RecompHub.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

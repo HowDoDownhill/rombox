@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "james2doyle/ffta-recomp",
+  "name": "FFTA Recomp",
+  "game": "Final Fantasy Tactics Advance",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:recompilation"
+    ],
+    "description": "Native recompilation of Final Fantasy Tactics Advance with shaders, post-processing, haptics/rumble, and native Android support",
+    "license": "NOASSERTION",
+    "stars": 69,
+    "release": "v2.3",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "FFTARecomp-v2.3-windows-x64.zip",
+      "linux": "FFTARecomp-v2.3-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

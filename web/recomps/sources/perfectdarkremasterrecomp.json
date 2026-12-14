@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nikolaygorb/PerfectDarkRemasterRecomp",
+  "name": "PerfectDarkRemasterRecomp",
+  "game": "Perfect Dark Remaster",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation"
+    ],
+    "description": "Perfect Dark Remaster 2010 [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "license": "MIT",
+    "stars": 68,
+    "release": "1.8",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "PerfectDarkRemaster-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

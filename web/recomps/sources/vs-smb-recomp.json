@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "jsp244/vs-smb-recomp",
+  "name": "vs-smb-recomp",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "▶ Video: https://youtu.be/xrQsZQ4zaHs · VS. Super Mario Bros. (arcade) as a native Windows, macOS, Linux, Steam Deck and Android program by static recompilation; bring your own dump",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v1.3.9",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "vssmb-win64.zip",
+      "linux": "vssmb-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

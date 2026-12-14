@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "fabegalo/ps3-native",
+  "name": "ps3-native",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "An open-source PlayStation 3 recompilation project bringing original games and the authentic XMB to modern PCs. Experimental and actively developed.",
+    "license": "BSD-3-Clause",
+    "stars": 4,
+    "release": "v0.1.0-preview.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ps3-native-0.1.0-preview.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

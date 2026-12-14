@@ -1,0 +1,11 @@
+{
+  "status": "listed",
+  "repo": "WitherBlitz/NSMB-Wii-Recompilation",
+  "name": "NSMB Wii Recompilation",
+  "game": "New Super Mario Bros. Wii",
+  "origin": "wii",
+  "igdb": null,
+  "cleared": [
+    "671204f87cc4dd5a9d35e984bb11950610db65f362108fb6e78b2b3fe692f00d"
+  ]
+}

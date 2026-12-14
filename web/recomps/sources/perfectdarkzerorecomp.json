@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nikolaygorb/PerfectDarkZeroRecomp",
+  "name": "PerfectDarkZeroRecomp",
+  "game": "Perfect Dark Zero",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation"
+    ],
+    "description": "Perfect Dark Zero [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "license": "MIT",
+    "stars": 112,
+    "release": "2.5",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "PDZrecomp-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

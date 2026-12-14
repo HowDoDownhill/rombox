@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "BlashtedPC/Uno-2006-Xbox-360-Recompilation",
+  "name": "Uno-2006-Xbox-360-Recompilation",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation"
+    ],
+    "description": "Originally developed by Carbonated Games, the Xbox Live Arcade classic UNO (2006) returns as a native PC experience. Play online or locally and relive the Xbox 360 social experience with the RexLiveless Guide.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.2.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "UnoRecomp-v1.2.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

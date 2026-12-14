@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AmPulaMica/Beautiful-Katamari-PC",
+  "name": "Beautiful-Katamari-PC",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Unofficial Beautiful Katamari PC recompilation for Windows, powered by ReXGlue and Vulkan.",
+    "license": "BSD-3-Clause",
+    "stars": 2,
+    "release": "0.10.0-alpha",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Beautiful-Katamari-v0.1.0-alpha.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

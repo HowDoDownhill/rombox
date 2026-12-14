@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ADHD-TISM/South-Park-Recomp",
+  "name": "South Park: Recompiled",
+  "game": "South Park",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Early work in progress: PC static recompilation of South Park (Nintendo 64, USA). No game data included; bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.3.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "SouthParkRecompiled-v0.3.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

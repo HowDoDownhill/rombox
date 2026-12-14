@@ -1,0 +1,33 @@
+{
+  "status": "new",
+  "repo": "CaiusCodes/GoldenEye-007-XBLA-PC-Recomp",
+  "name": "GoldenEye 007 XBLA PC Recomp",
+  "game": "GoldenEye 007",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows PC recompilation of the unreleased GoldenEye 007 Xbox 360/XBLA remaster using ReXGlue. Requires your own copy.",
+    "license": "NOASSERTION",
+    "stars": 133,
+    "release": "v0.9.8d",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "GoldenEye-007-Windows-x64.zip",
+      "linux": "GoldenEye-007-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

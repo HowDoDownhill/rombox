@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "TheBozos/Steambot_Chronicles_Recomp",
+  "name": "Steambot_Chronicles_Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Steambot Chronicles (PS2, SLUS-21344), statically recompiled on BozoEngine: no PS2 emulation, built from your own disc (no game data)",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Steambot_Chronicles_Recomp-0.1.0-bozo.zip",
+      "linux": "Steambot_Chronicles_Recomp-0.1.0-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

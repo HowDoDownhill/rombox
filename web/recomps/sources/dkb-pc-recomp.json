@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Lucas-blip-png/dkb-pc-recomp",
+  "name": "dkb-pc-recomp",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of Donkey Kong Bananza (Switch 2) to native Windows and Linux with Vulkan. 0.7.0 out: ambient occlusion, FXAA, XeSS, high-res and far shadows, NVIDIA Reflex, DLSS model choice, DLSS and AMD FSR 4 frame generation on Linux, RomFS straight from .nup. Requirements: docs/requirements.md. Roadmap: #10. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 1736,
+    "release": "v0.7.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DKB-Launcher.exe",
+      "linux": "DKB-Setup-0.7.0+aa4b9bc4-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

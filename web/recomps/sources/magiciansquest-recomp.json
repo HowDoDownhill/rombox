@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "waifoof/MagiciansQuest-Recomp",
+  "name": "MagiciansQuest-Recomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Magician's Quest: Mysterious Times (Nintendo DS) by static recompilation. Widescreen, high resolution, 60 fps, and co-op between PCs from the first day of a new game.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "MagiciansQuest-Recomp-1.0-windows-x64.zip",
+      "linux": "MagiciansQuest-Recomp-1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

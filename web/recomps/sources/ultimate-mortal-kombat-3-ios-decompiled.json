@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "MaryNCRT/Ultimate-Mortal-Kombat-3-iOS-Decompiled",
+  "name": "Ultimate-Mortal-Kombat-3-iOS-Decompiled",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Decompiled Ultimate Mortal Kombat 3 (iOS v1.2.59) with a playable native PC port featuring DirectX, Vulkan, OpenGL, widescreen support, HD textures, and multiplayer. Original game assets required.",
+    "license": "NOASSERTION",
+    "stars": 86,
+    "release": "v0.8.1-beta",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "UMK3-PC-0.8.1.zip",
+      "linux": "UMK3-PC-0.8.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

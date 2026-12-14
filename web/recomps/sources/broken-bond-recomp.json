@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "jorjbarbosa/broken-bond-recomp",
+  "name": "Naruto: The Broken Bond — Recomp",
+  "game": "Naruto: The Broken Bond",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 95,
+    "release": "v0.2.0-beta",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "broken-bond-recomp-win-amd64.zip",
+      "linux": "broken-bond-recomp-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "ElGuslml/GH5Recomp",
+  "name": "GH5Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Guitar Hero 5 (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC, and a launcher that installs the game from your own ISO.",
+    "license": "NOASSERTION",
+    "stars": 27,
+    "release": "v0.2.1",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "GH5Recomp-v0.2.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

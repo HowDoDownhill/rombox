@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Buyukcaglar/NFSSE",
+  "name": "The Need for Speed: Special Edition 64bit (NFSSE)",
+  "game": "The Need for Speed: Special Edition",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation"
+    ],
+    "description": "Native ports of The Need for Speed: Special Edition for Windows (64-bit), macOS, PlayStation 3 and PlayStation Vita, made by static recompilation of the original game program. Bring your own game files.",
+    "license": "MIT",
+    "stars": 69,
+    "release": "v1.6.5",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "NFSSE-v1.6.5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

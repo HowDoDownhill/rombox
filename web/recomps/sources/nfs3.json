@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Buyukcaglar/NFS3",
+  "name": "Need for Speed III: Hot Pursuit native port (NFS3)",
+  "game": "Need for Speed III: Hot Pursuit",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Need for Speed III: Hot Pursuit native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+    "license": "MIT",
+    "stars": 85,
+    "release": "v1.3.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "NFS3-v1.3.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "NeverCookFirst/DimensionsRecomp",
+  "name": "DimensionsRecomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "LEGO Dimensions recompiled for PC. Final Native GPU 0.2.0 and original 0.1.38 downloads, source, and handoff.",
+    "license": "MIT",
+    "stars": 266,
+    "release": "v0.2.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "DimensionsRecompiled-NativeGPU-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived",
+      "only installers"
+    ]
+  }
+}

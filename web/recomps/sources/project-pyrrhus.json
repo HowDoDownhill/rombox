@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "undecuple/project-pyrrhus",
+  "name": "Project Pyrrhus",
+  "game": "Killzone 2",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Killzone 2 // Unofficial PC Port (static recompilation). Work in progress, partly playable. Builds on your PC from your own game.",
+    "license": "MIT",
+    "stars": 210,
+    "release": "v0.1.16",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Project-Pyrrhus-0.1.16-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

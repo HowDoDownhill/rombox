@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "BanjoRecomp/BanjoRecomp",
+  "name": "BanjoRecomp",
+  "game": "Banjo-Kazooie",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
+    "license": "GPL-3.0",
+    "stars": 2165,
+    "release": "v1.0.2",
+    "released": "2026-07-31",
+    "files": {
+      "windows": "BanjoRecompiled-v1.0.2-Windows.zip",
+      "linux": "BanjoRecompiled-v1.0.2-Linux-X64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

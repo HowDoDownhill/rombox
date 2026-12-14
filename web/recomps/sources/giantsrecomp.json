@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "tsapZ/GiantsRecomp",
+  "name": "GiantsRecomp",
+  "game": "Skylanders: Giants",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native Windows port of Skylanders: Giants (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.9.0-beta.9",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "GiantsRecompSetup-0.9.0-beta.9.exe",
+      "linux": "GiantsRecomp-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

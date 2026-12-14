@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "GamebreakerDev/Gamebreaker",
+  "name": "Gamebreaker",
+  "game": "NBA Street Vol. 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC (Windows) port of NBA Street Vol. 2 (Xbox, 2003) by static recompilation. Bring your own disc.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.2.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Gamebreaker-0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

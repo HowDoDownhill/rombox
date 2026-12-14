@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "fasipe/Castlevania-COD-QOL",
+  "name": "Castlevania-COD-QOL",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native PC port of Castlevania: Curse of Darkness (PS2) by static recompilation: up to 4x resolution, widescreen, texture filtering, minimap, sprint and more. Requires your own copy of the game.",
+    "license": "MIT",
+    "stars": 36,
+    "release": "v1.6.1",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "Castlevania-COD-QOL-v1.6.1-Windows.zip",
+      "linux": "Castlevania-COD-QOL-v1.6.1-Linux-SteamDeck.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

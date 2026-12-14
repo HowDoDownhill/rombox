@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "bakarserpil22/NHL24-PC",
+  "name": "NHL24-PC",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Native translation layer for running NHL 24 (PS4) on Windows PCs via Vulkan and DirectX 12. Bypasses emulation overhead for locked 60FPS gameplay with controller support. Status: Working 2026.",
+    "license": "NOASSERTION",
+    "stars": 17,
+    "release": "DOWNLOAD",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "NHL24_PC_Build.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

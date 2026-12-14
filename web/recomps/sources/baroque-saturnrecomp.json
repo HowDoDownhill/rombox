@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "goodshepherd23/Baroque-SaturnRecomp",
+  "name": "Baroque on SaturnRecomp",
+  "game": "Baroque",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Play Baroque (Sega Saturn, 1998) natively on Windows via the SaturnRecomp runtime. Build-from-source kit: bring your own disc and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "release": "v0.1.14",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Baroque-SaturnRecomp-v0.1.14-windows-x64.zip",
+      "linux": "Baroque-SaturnRecomp-v0.1.14-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

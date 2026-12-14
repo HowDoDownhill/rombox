@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "dalves408/nhlhitzpro-recomp",
+  "name": "nhlhitzpro-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "NHL Hitz Pro (Xbox, 2003) recompiled to run natively on Windows and Linux: widescreen, up to 5x resolution and 240 fps, 4-player controllers, 2-player online play (Windows and Linux together), optional hi-res textures and a one-step installer. Bring your own disc; no game content included.",
+    "license": null,
+    "stars": 10,
+    "release": "v1.1.6",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "NHLHitzPro-v1.1.6-Windows-x64.zip",
+      "linux": "NHLHitzPro-1.1.6-linux-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

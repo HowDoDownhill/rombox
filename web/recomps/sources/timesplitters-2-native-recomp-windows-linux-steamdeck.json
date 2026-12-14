@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Destinity13/TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
+  "name": "TimeSplitters-2-Native-Recomp-Windows-Linux-SteamDeck",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Crystal Cut: a native PC port of TimeSplitters 2 (PS2, USA and PAL) with cut content restored from your own disc. Windows, Linux and Steam Deck, 60 FPS, true 16:9, up to 8x resolution, online play. Statically recompiled and checked against PCSX2. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 109,
+    "release": "v1.5.5",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "TS2-Recomp-1.5.5-windows-x86_64.zip",
+      "linux": "TS2-Recomp-1.5.5-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

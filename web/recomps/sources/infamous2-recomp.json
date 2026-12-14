@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "erikomis/infamous2-recomp",
+  "name": "infamous2-recomp",
+  "game": "inFAMOUS 2",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:recompilation"
+    ],
+    "description": "Recompilação estática do inFAMOUS 2 (PS3) para macOS nativo com ps3recomp e o fork do inFAMOUS 1",
+    "license": "NOASSERTION",
+    "stars": 24,
+    "release": "v0.2.24",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "infamous2-recomp_0.2.24_aarch64.app.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

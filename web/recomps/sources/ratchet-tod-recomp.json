@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Re-TeRo17/ratchet-tod-recomp",
+  "name": "ratchet-tod-recomp",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Ratchet & Clank: Tools of Destruction native PC port (PS3 static recompilation) – 4K, 60 fps, DualSense, Windows",
+    "license": "NOASSERTION",
+    "stars": 194,
+    "release": "v1.3.0",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "tod-recomp-1.3.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

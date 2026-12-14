@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "alissonkn/opensimfarm",
+  "name": "opensimfarm",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Open SimFarm",
+    "license": null,
+    "stars": 25,
+    "release": "v0.8.3",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "OpenSimFarm-0.8.3-windows-x64.zip",
+      "linux": "OpenSimFarm-0.8.3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

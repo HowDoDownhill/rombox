@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "EtherAura/xenogears-pc",
+  "name": "Xenogears PC port",
+  "game": "Xenogears",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:pc-port"
+    ],
+    "description": "Native Xenogears port from matching C. Android, FreeBSD, Linux, and Windows releases.",
+    "license": "GPL-3.0",
+    "stars": 33,
+    "release": "v2026.12.11.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "xenogears-pc-2026.12.11.0-windows-x64.zip",
+      "linux": "xenogears-pc-2026.12.11.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

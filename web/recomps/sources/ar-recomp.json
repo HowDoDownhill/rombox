@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "DerrickGold/ar-recomp",
+  "name": "ActRaiser Recomp",
+  "game": "ActRaiser",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "ActRaiser (SNES) Recompilation Project",
+    "license": "NOASSERTION",
+    "stars": 35,
+    "release": "v0970",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "ActRaiserRecompBuilder-v0970-windows-x64-portable.zip",
+      "linux": "ActRaiserRecompBuilder-v0970-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

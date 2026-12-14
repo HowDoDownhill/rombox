@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "otavix010/gow-ascension-pc",
+  "name": "gow-ascension-pc",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "God of War: Ascension native PC port (static recompilation, bring your own disc)",
+    "license": "MIT",
+    "stars": 122,
+    "release": "shaders",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "shaders.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

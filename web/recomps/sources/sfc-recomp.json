@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "freeze-man-1/SFC-Recomp",
+  "name": "SFC-Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Spectral Force Chronicle (PS2) as a native PC game for Windows and Linux: 60 fps, widescreen, 4x resolution, language packs, save states, and an experimental browser build. Built from your own disc; no game data included. Unofficial fan project, not affiliated with Idea Factory.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.7.8",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "sfc-recomp-windows-x64.zip",
+      "linux": "sfc-recomp-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

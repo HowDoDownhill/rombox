@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "segovia-no/MotoRacerRecomp",
+  "name": "MotoRacerRecomp",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native port of Moto Racer (1997) for Mac, Windows, Linux, Steam Deck and PSP. Widescreen up to 4K, gamepads, high frame rates. Static recompilation built from your own GOG copy.",
+    "license": "MIT",
+    "stars": 23,
+    "release": "v0.2.0",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "MotoRacer-windows-x86_64.zip",
+      "linux": "MotoRacer-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

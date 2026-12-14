@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "junkx420/RecompHub",
+  "name": "RecompHub",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:n64recomp",
+      "topic:pc-port"
+    ],
+    "description": "Windows store for native PC ports of N64, Xbox 360, PlayStation and GameCube games: install, update and launch community recompilations and decompilations. Bring your own game files.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "RecompHub_0.1.0_x64-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

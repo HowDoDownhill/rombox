@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Buyukcaglar/PreH2",
+  "name": "Prehistorik 2 64bit (PreH2)",
+  "game": "Prehistorik 2",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Prehistorik 2 (Titus, 1993) recompiled as a native 64-bit Windows program. Bring your own game files.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "PreH2-1.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

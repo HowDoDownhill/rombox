@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "saulob/marvel-ultimate-alliance-bundle-recompiled",
+  "name": "Marvel Ultimate Alliance - PC Port",
+  "game": "Marvel: Ultimate Alliance",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recompilation"
+    ],
+    "description": "Marvel Ultimate Alliance 1, Gold Edition and 2 native PC ports via static recompilation, in one bundle with high frame rates, 4K rendering, ultrawide, HD Text, TRG launcher, and experimental Linux/Steam Deck support",
+    "license": null,
+    "stars": 134,
+    "release": "v0.2.0",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "MarvelUltimateAlliance-v0.2.0-windows-x64.zip",
+      "linux": "MarvelUltimateAlliance-v0.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

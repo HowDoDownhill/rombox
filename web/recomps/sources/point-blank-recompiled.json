@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "TekRantGaming/point-blank-recompiled",
+  "name": "Point Blank Recompiled",
+  "game": "Point Blank",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Namco's Point Blank (PlayStation) via static recompilation (PSXRecomp). Aim with your mouse or a controller, no light gun needed. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "v1.1.0",
+    "released": "2026-10-04",
+    "files": {
+      "windows": "PointBlank-PC-Port-v1.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

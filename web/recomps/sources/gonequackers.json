@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "SHAD0WDEM0N/GoneQuackers",
+  "name": "Donald Duck: Goin' Quackers Recompiled",
+  "game": "Donald Duck: Goin' Quackers",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "TestRelease1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "GoneQuackers-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

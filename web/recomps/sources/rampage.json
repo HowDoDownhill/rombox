@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/Rampage",
+  "name": "Rampage",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Native Windows ports of Rampage: World Tour and Rampage 2: Universal Tour (N64), statically recompiled with N64Recomp. Bring your own ROM.",
+    "license": "MIT",
+    "stars": 16,
+    "release": "v0.3.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "Rampage-Installer-windows-x64.exe",
+      "linux": "Rampage-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

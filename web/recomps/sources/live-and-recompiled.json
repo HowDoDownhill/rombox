@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "giacomozama/live-and-recompiled",
+  "name": "live-and-recompiled",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "An unofficial Conker: Live & Reloaded native recompilation and enhancement project.",
+    "license": "GPL-3.0",
+    "stars": 79,
+    "release": "v7.0.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "LiveAndRecompiled-v7.0.0-windows-x86_64.zip",
+      "linux": "LiveAndRecompiled-v7.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

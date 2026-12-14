@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "andresarevalo1/BattleBlockRecomp-NX",
+  "name": "BattleBlockRecomp-NX",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "BattleBlock Theater (Xbox 360 XBLA) ported to Nintendo Switch via static recompilation on the ReXGlue SDK. By DashX - Andres Arevalo.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.2.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "battleblock_theater.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

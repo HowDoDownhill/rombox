@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "ITSeniy/pvz-console-edition",
+  "name": "Plants vs. Zombies: Console Edition",
+  "game": "Plants vs. Zombies",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial Windows port of the Xbox 360 Plants vs. Zombies, statically recompiled with ReXGlue, with full mouse controls. Bring your own game copy.",
+    "license": null,
+    "stars": 26,
+    "release": "v0.7.0",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "pvz-console-edition-0.7.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

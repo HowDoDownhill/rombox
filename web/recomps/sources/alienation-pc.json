@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "saulob/alienation-pc",
+  "name": "Alienation PC Port",
+  "game": "Alienation",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Alienation PS4 running natively on Windows and Linux/Steam Deck with Vulkan, 4K, True Ultrawide, high-refresh presentation, local and online co-op for up to 4 players",
+    "license": "GPL-2.0",
+    "stars": 57,
+    "release": "v0.3.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "AlienationPC-v0.3.0-windows-x64.zip",
+      "linux": "AlienationPC-v0.3.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

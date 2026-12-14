@@ -1,0 +1,9 @@
+{
+  "status": "rejected",
+  "reason": "RomBox leaves it out: it is no longer kept up, and it sends players to an updater that doesn't check what it downloads.",
+  "repo": "tangerineturtle1/NX2navi",
+  "name": "NX2navi",
+  "game": null,
+  "origin": "switch",
+  "igdb": null
+}

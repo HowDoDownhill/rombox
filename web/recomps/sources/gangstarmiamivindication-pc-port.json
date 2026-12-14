@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Adriansyah101/GangstarMiamiVindication-PC-Port",
+  "name": "GangstarMiamiVindication-PC-Port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Unofficial PC port of Gangstar: Miami Vindication (Mac version) for x86 PCs, with fixes and optional enhancements. Requires your own copy of the game.",
+    "license": "MIT",
+    "stars": 12,
+    "release": "V1.0.1",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "GangstarMV-PC-Port-V1.0.1-Windows-x86.zip",
+      "linux": "GangstarMV-PC-Port-V1.0.1-Linux-x86.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

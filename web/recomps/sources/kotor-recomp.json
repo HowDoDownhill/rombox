@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/kotor-recomp",
+  "name": "kotor-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of Star Wars: Knights of the Old Republic (PC) to native C, on pcrecomp - fixing the engine's modern-PC problems in its own code",
+    "license": "NOASSERTION",
+    "stars": 39,
+    "release": "v0.1.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "KotOR-Recomp-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "birabittoh/EternalSonataReprise",
+  "name": "EternalSonataReprise",
+  "game": "Eternal Sonata",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Eternal Sonata, recompiled for PC.",
+    "license": "MIT",
+    "stars": 247,
+    "release": "v1.4.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "eternalsonata-v1.4.0-win-amd64.zip",
+      "linux": "eternalsonata-v1.4.0-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "desmou/MMXCMRecomp",
+  "name": "MMXCMRecomp",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Mega Man X: Command Mission (GameCube) running natively on PC, built from your own disc. Windows x64.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.1.6",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Command-Mission-Recomp-v0.1.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

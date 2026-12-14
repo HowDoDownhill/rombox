@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "chrissotraidis/bluewake",
+  "name": "bluewake",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation"
+    ],
+    "description": "The Legend of Zelda: The Wind Waker Recompiled. Native for macOS, iOS, Windows, Linux, and Android.",
+    "license": "GPL-3.0",
+    "stars": 727,
+    "release": "v0.14.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "BlueWake-v0.14.0-windows-x64.zip",
+      "linux": "BlueWake-v0.14.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

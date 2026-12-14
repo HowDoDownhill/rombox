@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "fabegalo/x360-native",
+  "name": "x360-native",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "topic:recompilation"
+    ],
+    "description": "An open-source Xbox 360 recompilation project bringing original games and the authentic dashboard to modern PCs. Experimental and actively developed.",
+    "license": "BSD-3-Clause",
+    "stars": 10,
+    "release": "v1.52.6",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "x360-native-1.52.6-windows-x64.zip",
+      "linux": "x360-native-1.52.6-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "DCRecomp/BlueStingerRecomp",
+  "name": "Blue Stinger Recompiled",
+  "game": "Blue Stinger",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Open-source static recompilation of Blue Stinger (Dreamcast, SH-4) into native Windows x64 C++20, focused on game preservation, hardware replacement, and modding.",
+    "license": "MIT",
+    "stars": 29,
+    "release": "v0.9.7-13",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "BlueStinger-Builder-v0.9.7-13-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

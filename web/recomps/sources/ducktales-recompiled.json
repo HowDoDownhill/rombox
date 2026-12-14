@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "formae-group/ducktales-recompiled",
+  "name": "ducktales-recompiled",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A native PC port of DuckTales (NES), powered by NESRecomp.",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "release": "v1.1.0",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "DuckTalesRecompiled-v1.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

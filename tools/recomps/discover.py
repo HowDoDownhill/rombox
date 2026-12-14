@@ -159,18 +159,23 @@ def gather_repositories(github, args, report):
                 count += 1
             report.append(f"- `{query}`: {count} repositories")
         gitlab = forge("gitlab.com")
-        for topic in GITLAB_TOPICS:
+        # GitLab rate-limits anonymous searches for minutes at a time. When it does, its
+        # searches wait for the next run and GitHub's go ahead.
+        gitlab.max_wait = 60
+        gitlab_searches = [(f"topic:{topic}", f"gitlab topic:{topic}", {"topic": topic}) for topic in GITLAB_TOPICS]
+        gitlab_searches += [(words, f"gitlab search:{words}", {"search": words, "order_by": "star_count", "sort": "desc"})
+                            for words in GITLAB_SEARCHES]
+        for name, why, params in gitlab_searches:
             count = 0
-            for project in gitlab.search_projects(args.limit, topic=topic):
-                add(project["path_with_namespace"], f"gitlab topic:{topic}", "gitlab.com")
-                count += 1
-            report.append(f"- GitLab `topic:{topic}`: {count} projects")
-        for words in GITLAB_SEARCHES:
-            count = 0
-            for project in gitlab.search_projects(args.limit, search=words, order_by="star_count", sort="desc"):
-                add(project["path_with_namespace"], f"gitlab search:{words}", "gitlab.com")
-                count += 1
-            report.append(f"- GitLab `{words}`: {count} projects")
+            try:
+                for project in gitlab.search_projects(args.limit, **params):
+                    add(project["path_with_namespace"], why, "gitlab.com")
+                    count += 1
+            except urllib.error.HTTPError as error:
+                print(f"  GitLab refused more searches ({error.code}); the rest wait for the next run", file=sys.stderr)
+                report.append(f"- GitLab `{name}` and later GitLab searches: skipped, GitLab's rate limit")
+                break
+            report.append(f"- GitLab `{name}`: {count} projects")
 
     for label in REQUEST_LABELS:
         for issue in github.search("issues", f"repo:{ROMBOX_REPO} is:issue is:open label:{label}", 200):

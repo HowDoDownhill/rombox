@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dennisabalo18-bot/red-dead-revolver-pc",
+  "name": "red-dead-revolver-pc",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Red Dead Revolver (Xbox, PAL/Europe version) running natively on PC — static recompilation port",
+    "license": null,
+    "stars": 67,
+    "release": "v1.5",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "RedDeadRevolverPC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

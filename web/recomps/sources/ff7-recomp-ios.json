@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "eepykith/ff7-recomp-ios",
+  "name": "ff7-recomp-ios",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "FINAL FANTASY VII on iPhone, natively: an iOS port of FF7Recomp. Build it from your own Steam copy with FF7Recomp Builder. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v1.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "FF7Recomp-Builder-Windows-1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "birabittoh/DQ9Recompiled",
+  "name": "DQ9Recompiled",
+  "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Static recompilation of Dragon Quest IX: Sentinels of the Starry Skies.",
+    "license": "MIT",
+    "stars": 65,
+    "release": "v1.1.4",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "DQ9Recompiled-v1.1.4-win-amd64.zip",
+      "linux": "DQ9Recompiled-v1.1.4-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

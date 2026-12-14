@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "aoxzh/digimon-rumble-arena-recomp",
+  "name": "Digimon Rumble Arena Recomp",
+  "game": "Digimon Rumble Arena",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Native Windows, Linux / Steam Deck & Android static recompilation port of Digimon Rumble Arena (SLUS-01404) & Digimon Tamers: Battle Evolution (SLPS-03357) — Boot EXE + all 13 A.VFS overlays AOT, Vulkan/OpenGL, no emulator, bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.2.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "DigimonRumbleArenaRecomp-v0.2.1-windows-x64.zip",
+      "linux": "DigimonRumbleArenaRecomp-v0.2.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "iCosiSenpai/age-of-decomp",
+  "name": "age-of-decomp",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows/Linux build of your own Hyrule Warriors: Age of Imprisonment (Switch 2): static recompilation, step-by-step setup, full settings, native controllers, RecompLauncher-ready. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 92,
+    "release": "v0.4.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "AgeOfDecomp-v0.4.4-Windows-x64.zip",
+      "linux": "AgeOfDecomp-v0.4.4-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "TheGh0stShip/BattleTanx-Global-Assault-PC-Port",
+  "name": "BattleTanx: Global Assault native PC port",
+  "game": "BattleTanx: Global Assault",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:n64recomp",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows and Linux port of BattleTanx: Global Assault using N64Recomp, N64ModernRuntime, RT64, and SDL2",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "v0.2.5",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "BattleTanxGA-0.2.5-windows-x64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "K1ngst0m/Dagda",
+  "name": "Dagda",
+  "game": null,
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Dagda — Native PC port of Shin Megami Tensei IV: Apocalypse (SMT4A) / Shin Megami Tensei IV: FINAL (真・女神転生IV FINAL, SMT4F)",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.0-preview",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Dagda-0.1.0-preview-Windows-x64.zip",
+      "linux": "Dagda-0.1.0-preview-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

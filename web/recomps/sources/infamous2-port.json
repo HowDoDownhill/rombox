@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "SamiEnazi/infamous2-port",
+  "name": "infamous2-port",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "inFAMOUS 2 (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
+    "license": "MIT",
+    "stars": 398,
+    "release": "v0.6.4",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "Infamous2-engine-win-x64.zip",
+      "linux": "inFAMOUS2-port-v0.6.4-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

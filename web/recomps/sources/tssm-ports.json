@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "aidp2/tssm-ports",
+  "name": "TSSM Dehydrated",
+  "game": "The SpongeBob SquarePants Movie",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "The SpongeBob SquarePants Movie Videogame: Dehydrated. The best way to play The SpongeBob SquarePants Movie game: ports for Windows, Linux, macOS, Android, Switch and 3DS, built on its matching decompilation. Bring your own game files.",
+    "license": "CC0-1.0",
+    "stars": 23,
+    "release": "v0.9.10",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "TSSM-Dehydrated-0.9.10-Windows-x64.zip",
+      "linux": "TSSM-Dehydrated-0.9.10-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "scandro1d/ShootManyRobots-PC-recomp",
+  "name": "ShootManyRobots-PC-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial PC port of the Xbox 360 (XBLA) game Shoot Many Robots, made by static recompilation. Bring your own game files.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "ShootManyRobots-Recomp-v0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

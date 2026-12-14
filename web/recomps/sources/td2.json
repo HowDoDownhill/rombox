@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Buyukcaglar/TD2",
+  "name": "Test Drive II: The Duel for Windows",
+  "game": "Test Drive II: The Duel",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Test Drive II (1989) as a native Windows game: EGA, CGA, Hercules and Amiga graphics switchable live, built on the Kylofon SDL3 port",
+    "license": "MIT",
+    "stars": 15,
+    "release": "v1.0",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "TD2-v1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

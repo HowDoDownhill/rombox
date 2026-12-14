@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "DaReelRigo85/thermik-recomp",
+  "name": "thermik-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "Thermik: Recompiled: Experimental, unofficial PAL (EU) port of a classic 1996 flight game for Linux, built via static recompilation. No game data included. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "nightly-20261206-t1029-dd76436",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "thermic64-recomp-20261206-windows-x64.zip",
+      "linux": "thermic64-recomp-20261206-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

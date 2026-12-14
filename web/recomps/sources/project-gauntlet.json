@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "760hdz-creator/Project-Gauntlet",
+  "name": "Project-Gauntlet",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Project Gauntlet: native PC port by static recompilation. Bring your own game disc.",
+    "license": null,
+    "stars": 6,
+    "release": "v0.2.14",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ProjectGauntlet-0.2.14-Windows-x64.zip",
+      "linux": "ProjectGauntlet-Linux-x64-0.2.14.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Cybermoon14/xc3-ns2-recomp",
+  "name": "xc3-ns2-recomp",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Project Ouroboros — Native Windows PC static recompilation of Xenoblade Chronicles 3 (Switch 2 Edition), featuring Vulkan, DLSS/DLAA, experimental FSR 3, mod support, Steam integration, and a signed Smart Updater.",
+    "license": "GPL-3.0",
+    "stars": 26,
+    "release": "v0.2.5-preview",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "xc3-ns2-recomp-v0.2.5-preview-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true
+}

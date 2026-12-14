@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "bangmcpe3321/sp2recomp",
+  "name": "sp2recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:recomplauncher.json"
+    ],
+    "description": "An unofficial, experimental attempt to port Splatoon 2 to PC using AI. This project explores the game’s code, assets, and functionality for research and educational purposes. It is not affiliated with or endorsed by Nintendo.",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "release": "v1.0.6",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "sp2recomp-v1.0.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

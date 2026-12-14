@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Guuzzeji/sneaky-whopper-recomp",
+  "name": "sneaky-whopper-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Burger King: Sneak King (original Xbox) statically recompiled into a native Windows PC port, plus an experimental WebAssembly browser build. No emulator. Bring your own disc. For the memes.",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "angle-feebf60",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "angle-feebf60-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "rauwman/geometry-wars-retro-evolved-2-online",
+  "name": "Geometry Wars: Retro Evolved 2 PC Port",
+  "game": "Geometry Wars: Retro Evolved 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Geometry Wars: Retro Evolved 2 on Windows, Linux and Steam Deck, with a global leaderboard, replays and player cards. Based on saulob's PC port.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "release": "v1.4.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "GeometryWarsRetroEvolved2-v1.4.2-windows-x64.zip",
+      "linux": "GeometryWarsRetroEvolved2Recompiled-v1.4.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

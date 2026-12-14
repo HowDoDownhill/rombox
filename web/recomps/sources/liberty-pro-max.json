@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Awis13/liberty-pro-max",
+  "name": "liberty-pro-max",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "GTA IV (PC 1.0.8.0) statically recompiled to run natively on Apple silicon Macs and iPads (Apple TV experimental): Metal renderer, the episodes, ~100 fixes, saves through iCloud. Build it from your own copy with the Builder app; no game data included.",
+    "license": "GPL-3.0",
+    "stars": 393,
+    "release": "v0.6.0-beta",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "Liberty.Pro.Max.Builder.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

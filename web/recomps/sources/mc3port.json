@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "SickSartori/mc3port",
+  "name": "mc3port",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Midnight Club 3: DUB Edition Remix PC port. Unofficial native Windows and Linux (Wine) port of the Xbox game, with 60 fps, true 16:9 and up to 5K resolution. Bring your own disc image: no game files included.",
+    "license": "MIT",
+    "stars": 61,
+    "release": "v0.4.3",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "mc3port-0.4.3-windows-portable.zip",
+      "linux": "mc3port-0.4.3-linux-wine.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

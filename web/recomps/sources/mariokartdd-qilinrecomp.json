@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Qilin1066/MarioKartDD--QilinRecomp",
+  "name": "MarioKartDD--QilinRecomp",
+  "game": "Mario Kart: Double Dash!!",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of Mario Kart: Double Dash!! (GameCube) by static recompilation: any aspect ratio, high frame rates, FSR, texture packs.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.7.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MarioKartDD--QilinRecomp-0.7.1-windows-x64.zip",
+      "linux": "MarioKartDD--QilinRecomp-0.7.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

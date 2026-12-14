@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "jcoker85/TwistedMetal1234Recomp",
+  "name": "TwistedMetal1234Recomp",
+  "game": "Twisted Metal",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "filename:.recomp.json",
+      "filename:.recomp.json",
+      "filename:.recomp.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Twisted Metal 1-4 (USA) recompiled for PC using psxrecomp",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "release": "v1.0.1",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "TwistedMetal1234Recomp-1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

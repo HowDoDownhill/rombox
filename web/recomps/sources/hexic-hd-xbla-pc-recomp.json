@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CaiusCodes/Hexic-HD-XBLA-PC-Recomp",
+  "name": "Hexic-HD-XBLA-PC-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows PC recompilation of Hexic HD (Xbox 360 XBLA) using ReXGlue. Requires your own copy.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.9a",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "Hexic-HD-PC-v0.9a.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lorransouzaaguiar/Digimon-World-4-Recomp",
+  "name": "Digimon-World-4-Recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Digimon World 4 PC port — static recompilation of the original Xbox game into a native Linux and Windows program (Vulkan / OpenGL). Playable; macOS planned. Bring your own game dump.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v1.1.0",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "DigimonWorld4-Recomp-v1.1.0-windows-x86_64.zip",
+      "linux": "DigimonWorld4-Recomp-v1.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

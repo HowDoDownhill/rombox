@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "PateeerQ/FreedomUniteRecomp",
+  "name": "FreedomUniteRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "AI Driven Project to Port Monster Hunter Freedom Unite Natively on Windows and Android, Multiplayer Supports across Platform and Regions.",
+    "license": "GPL-3.0",
+    "stars": 83,
+    "release": "v0.5.2",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "FreedomUniteRecomp-v0.5.2-windows-x64-universal.zip",
+      "linux": "FreedomUniteRecomp-v0.5.2-linux-x64-universal.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

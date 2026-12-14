@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "RodoLy/HarvestMoonAnimalParadeRecomp",
+  "name": "HarvestMoonAnimalParadeRecomp",
+  "game": "Harvest Moon: Animal Parade",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:recompilation"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 13,
+    "release": "v0.3.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "HarvestMoonAnimalParade-windows-x64.zip",
+      "linux": "HarvestMoonAnimalParade-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "n64hub/perfect-dark-recomp",
+  "name": "Perfect Dark: Recompiled",
+  "game": "Perfect Dark",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "AI-written static recompilation of Perfect Dark (N64, USA rev 1) for PC and the web. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "release": "v0.1.16",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "PerfectDarkRecompiled-v0.1.16-windows-x64.zip",
+      "linux": "PerfectDarkRecompiled-v0.1.16-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

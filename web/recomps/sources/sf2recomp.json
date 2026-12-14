@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "bipinkrish/sf2recomp",
+  "name": "sf2recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of Shadow Fight 2 (Switch) to native Linux, Windows, macOS and Andorid",
+    "license": "NOASSERTION",
+    "stars": 22,
+    "release": "v0.2.0",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "sf2recomp-0.2.0-windows-x86_64.zip",
+      "linux": "sf2recomp-0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

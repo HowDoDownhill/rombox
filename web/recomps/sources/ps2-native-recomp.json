@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "exoteric33/ps2-native-recomp",
+  "name": "ps2-native-recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Turns a PS2 disc image into a native PC program by static recompilation; builds on ps2-web-recomp (MIT). Work in progress. Bring your own disc.",
+    "license": "MIT",
+    "stars": 281,
+    "release": "v0.0.5",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "ps2-native-recomp-v0.0.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

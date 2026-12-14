@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "nsmbu-recomp/nsmbu-recomp",
+  "name": "nsmbu-recomp",
+  "game": null,
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation"
+    ],
+    "description": "New Super Mario Bros. U: Native Port / Recompilation",
+    "license": "MPL-2.0",
+    "stars": 217,
+    "release": "v0.14.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "NSMBU-v0.14.0-windows-x86_64.zip",
+      "linux": "NSMBU-v0.14.0-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

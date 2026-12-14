@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "rcostanza/dead-nation-ps4-recomp",
+  "name": "dead-nation-ps4-recomp",
+  "game": "Dead Nation: Apocalypse Edition",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Dead Nation (PS4) - Recompiled to PC",
+    "license": "GPL-2.0",
+    "stars": 57,
+    "release": "v0.5",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "deadnation-pc-v0.5-2026-11-17-windows-x64.zip",
+      "linux": "deadnation-pc-v0.5-2026-11-17-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

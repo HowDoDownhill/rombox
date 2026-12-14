@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dea7hsmiless/Midnight-Club-3-ReDUB",
+  "name": "Midnight-Club-3-ReDUB",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:recomplauncher.json",
+      "topic:static-recompilation"
+    ],
+    "description": "A Windows community edition of Midnight Club 3: DUB Edition Remix, built from the original Xbox game through static recompilation.",
+    "license": "MIT",
+    "stars": 22,
+    "release": "v0.2.10",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "ReDUB-0.2.10-Windows-x86_64.zip",
+      "linux": "ReDUB-0.2.10-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

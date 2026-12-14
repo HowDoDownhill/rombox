@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "ElGuslml/RB2Recomp",
+  "name": "RB2Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Rock Band 2 (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, drums and microphone (or any PC microphone), up to 240 FPS, ultrawide, achievements, DLC and the songs exported from the first Rock Band, and a launcher that installs the game from your own ISO.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.1.1",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "RB2Recomp-v0.1.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

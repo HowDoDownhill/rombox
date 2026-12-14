@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Cris9870/rock-and-roll-racing-pc",
+  "name": "rock-and-roll-racing-pc",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Rock n' Roll Racing (SNES) native PC port for Windows: widescreen 16:9 / 21:9 ultrawide, 4K, 144 Hz smooth motion, shaders, Xbox controller, save states. Bring your own ROM. En español.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v1.0.4",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "RockAndRollRacingPC-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

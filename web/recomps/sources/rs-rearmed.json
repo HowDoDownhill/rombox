@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "bbelgg/rs-rearmed",
+  "name": "RS Re-ARMed",
+  "game": "Rocksmith 2014 Edition - Remastered",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation"
+    ],
+    "description": "Native Apple Silicon port of Rocksmith 2014, recompiled from your own copy of the game. Mac and Learn & Play editions, offline, no game files included.",
+    "license": "MIT",
+    "stars": 46,
+    "release": "v1.23.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "RS.Re-ARMed.Installer.app.zip",
+      "linux": "RS_Re-ARMed-1.23.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

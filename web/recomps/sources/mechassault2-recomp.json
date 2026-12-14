@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "LegendaryXP/Mechassault2-recomp",
+  "name": "Mechassault2-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "An Xbox recomp of MechAssault 2: Lone Wolf with increased graphic fidelity and keyboard and mouse support.",
+    "license": "MIT",
+    "stars": 23,
+    "release": "v0.1.0",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "MechAssault2-PC-v0.1.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

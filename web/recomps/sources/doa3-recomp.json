@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "parkerallan/doa3-recomp",
+  "name": "doa3-recomp",
+  "game": "Dead or Alive 3",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recompilation"
+    ],
+    "description": "Dead or Alive 3 PC Port ",
+    "license": null,
+    "stars": 134,
+    "release": "v1.0.7",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "DOA3-v1.0.7-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

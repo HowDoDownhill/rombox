@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "G30vamv/MH3U-NativePC",
+  "name": "MH3U-NativePC",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "MH3U NativePC: Monster Hunter 3 Ultimate native PC port with online multiplayer, controller support and better performance. Unofficial, built on glinesbdev/mh3u-port.",
+    "license": "AGPL-3.0",
+    "stars": 14,
+    "release": "v0.9.20",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "MH3U_Port_Launcher_v0.9.20.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

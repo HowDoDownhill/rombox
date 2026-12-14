@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Adolini1715/Concrete-Jungle-PC",
+  "name": "Concrete-Jungle-PC",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Predator: Concrete Jungle (Xbox, 2005) by static recompilation. Build it from your own disc with Install.bat. No game data included.",
+    "license": "NOASSERTION",
+    "stars": 60,
+    "release": "v0.2.3",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "Concrete-Jungle-PC-v0.2.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

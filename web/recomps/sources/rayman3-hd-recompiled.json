@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "MysteriousAeon/rayman3-hd-recompiled",
+  "name": "Rayman 3 HD Recompiled",
+  "game": "Rayman 3 HD",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A native Windows port of Rayman 3 HD (Xbox 360) using static recompilation, with HD+ enhancements and Turkish localization.",
+    "license": "NOASSERTION",
+    "stars": 123,
+    "release": "v1.6.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Rayman3HDRecompiled-1.6.0-windows-x64-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

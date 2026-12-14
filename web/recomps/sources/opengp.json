@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "OpenGP-dev/OpenGP",
+  "name": "OpenGP",
+  "game": "Mario Kart Arcade GP 2",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A native PC port of Mario Kart Arcade GP and GP 2 by static recompilation. Builds the games from your own disc images.",
+    "license": "GPL-3.0",
+    "stars": 125,
+    "release": "v1.1.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "OpenGP-1.1.1-windows-x64.zip",
+      "linux": "OpenGP-1.1.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

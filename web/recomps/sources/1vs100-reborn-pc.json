@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "1vs100/1vs100-reborn-pc",
+  "name": "1vs100-reborn-pc",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "topic:recompilation"
+    ],
+    "description": "1 vs 100 Xbox 360 game, ported to PC (windows, linux, mac) and xbox one/series in dev mode",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.400",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "onevs100-windows-03c5138c.zip",
+      "linux": "onevs100-linux-amd64-03c5138c.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

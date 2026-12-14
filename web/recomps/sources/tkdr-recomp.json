@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "gasparegas/tkdr-recomp",
+  "name": "tkdr-recomp",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Tekken: Dark Resurrection (PSP) recompiled to native and WebAssembly, playable in the browser with your own dump",
+    "license": "NOASSERTION",
+    "stars": 21,
+    "release": "v0.1.0",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "tkdr-web-host.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

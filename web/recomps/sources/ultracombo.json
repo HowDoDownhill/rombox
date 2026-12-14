@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "thefixinhixon/UltraCombo",
+  "name": "UltraCombo",
+  "game": "Killer Instinct",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Native PC ports of the Killer Instinct arcade games - bring your own game files",
+    "license": "MIT",
+    "stars": 97,
+    "release": "v1.2.8",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "UltraCombo-Windows.zip",
+      "linux": "UltraCombo-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

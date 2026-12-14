@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "itskimo/LodeStar-Recomp",
+  "name": "LodeStar-Recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Pokémon Legends: Arceus (1.0.0) as a native Windows program, built from your own dump. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.5.1",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "LodeStar-Setup-0.1.5.1.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale",
+      "only installers"
+    ]
+  }
+}

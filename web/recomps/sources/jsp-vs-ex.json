@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Tsamiuy/jsp-vs-ex",
+  "name": "jsp-vs-ex",
+  "game": "J-Stars Victory VS+",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "J-Stars Victory VS-EX: Fan Revival. Unofficial PC port of J-Stars Victory VS+ (PS3) by static recompilation. Work in progress. Needs your own copy of the game.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.7.1",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "jsp-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "desmou/MM7Recomp",
+  "name": "MegaMan7SNESRecomp",
+  "game": "Mega Man 7",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Mega Man 7 (SNES) running natively on PC, built from your own ROM, with optional widescreen. Windows and Linux.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.1.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Mega-Man-7-Recomp-v1.1.2-Windows-x64.zip",
+      "linux": "Mega-Man-7-Recomp-v1.1.2-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

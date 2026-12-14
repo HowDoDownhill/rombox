@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ElKiro1311/smrpg-recompiled",
+  "name": "smrpg-recompiled",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "SMRPG Recomp: an unofficial static recompilation of Super Mario RPG (Switch, 2023) for Windows, built on LASRecomp. No game files included.",
+    "license": "MIT",
+    "stars": 115,
+    "release": "0.64.1-beta",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "SMRPG-Recomp-0.64.1-beta-Windows-x64.zip",
+      "linux": "SMRPG-Recomp-0.64.1-beta-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

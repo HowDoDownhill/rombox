@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "yanm1103/War_of_the_Monsters_recomp",
+  "name": "War of the Monsters recomp",
+  "game": "War of the Monsters",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "PC port of War of the Monsters focused on QoL and new features",
+    "license": "GPL-3.0",
+    "stars": 41,
+    "release": "v0.3.0",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "WotM-v0.3.0-win64-compat.zip",
+      "linux": "WotM-v0.3.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

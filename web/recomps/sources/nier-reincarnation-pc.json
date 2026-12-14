@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AllenWalkerED/nier-reincarnation-pc",
+  "name": "nier-reincarnation-pc",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native port of NieR Re[in]carnation (Global 3.7.1) for Windows and Linux: local server, Android runtime, launcher. Bring your own game files.",
+    "license": "AGPL-3.0",
+    "stars": 436,
+    "release": "v1.4",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "NieR-Reincarnation-PC-v1.4.zip",
+      "linux": "NieR-Reincarnation-PC-Linux-v1.4.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

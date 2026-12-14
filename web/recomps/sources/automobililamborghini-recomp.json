@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "alondero/automobililamborghini-recomp",
+  "name": "Automobili Lamborghini: Recompiled",
+  "game": "Automobili Lamborghini",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:recompilation"
+    ],
+    "description": "Static Recompilation of Automobili Lamborghini for the N64",
+    "license": "GPL-3.0",
+    "stars": 57,
+    "release": "v0.12.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "lamborghini-recomp-0.12.0-windows-x64.zip",
+      "linux": "lamborghini-recomp-0.12.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

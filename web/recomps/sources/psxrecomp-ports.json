@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "alexbeavs-ps1-ports/psxrecomp-ports",
+  "name": "psxrecomp-ports",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Unofficial noncommercial PlayStation recompilation releases",
+    "license": "NOASSERTION",
+    "stars": 138,
+    "release": "v0.3.4",
+    "released": "2026-09-02",
+    "files": {
+      "windows": "psxrecomp-diablo-usa-v0.3.4-owned-input-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

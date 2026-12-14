@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "saulob/el-chavo-kart-recompiled",
+  "name": "Chaves Kart (El Chavo Kart) Recompiled",
+  "game": "El Chavo Kart",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Chaves Kart (El Chavo Kart) for Xbox 360, statically recompiled as a native PC port for Windows and Linux, with online multiplayer, modern graphics options and Steam Deck support",
+    "license": "GPL-2.0",
+    "stars": 50,
+    "release": "v0.1.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "ElChavoKart-v0.1.0-windows-x64.zip",
+      "linux": "ElChavoKart-v0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "RodoLy/HMMMGC",
+  "name": "HMMMGC",
+  "game": "Harvest Moon: Magical Melody",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:recompilation"
+    ],
+    "description": "Harvest Moon: Magical Melody – PC recompilation",
+    "license": "GPL-3.0",
+    "stars": 18,
+    "release": "v0.5.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "HarvestMoonMM-native-v0.5.1-windows-x64.zip",
+      "linux": "HarvestMoonMM-native-v0.5.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

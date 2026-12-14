@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "DahSidiAbdallah/ConkerBFDReloaded",
+  "name": "ConkerBFDReloaded",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:recompilation"
+    ],
+    "description": "Conker's Bad Fur Day running natively on PC: an N64 recompilation with a Classic mode true to the N64 and a Modern mode (widescreen, smooth frame rate, free camera).",
+    "license": "MIT",
+    "stars": 217,
+    "release": "v1.4.8",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "ConkerBFDReloaded-v1.4.8-Windows.zip",
+      "linux": "ConkerBFDReloaded-v1.4.8-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

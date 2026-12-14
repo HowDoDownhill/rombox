@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "FrightWorks/FrightWorks-no100f",
+  "name": "FrightWorks",
+  "game": "Scooby-Doo! Night of 100 Frights",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "PC port of Scooby-Doo! Night of 100 Frights (GameCube)",
+    "license": "GPL-3.0",
+    "stars": 22,
+    "release": "v1.3.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "FrightWorks-1.3.0-Windows-x64.zip",
+      "linux": "FrightWorks-1.3.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

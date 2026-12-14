@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "mikeflare007/wwe2k14-recomp",
+  "name": "wwe2k14-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "WWE 2K14 Recomp: unofficial native PC port of WWE 2K14 (Xbox 360) for Windows, made by static recompilation. 60 FPS, up to 4K. Bring your own game. Based on WWE '13 Recomp and ReXGlue.",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "v1.1",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "WWE2K14-Recomp-v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

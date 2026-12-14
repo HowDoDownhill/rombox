@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "XiONDiGiTaL/EmblemWeave",
+  "name": "EmblemWeave",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp"
+    ],
+    "description": "A feature-rich recompilation launcher for Fire Emblem: Fortune's Weave, with integrated mod management and in-game enhancements.",
+    "license": "GPL-3.0",
+    "stars": 210,
+    "release": "v0.1.46",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "EmblemWeave-v0.1.46-windows-x64.zip",
+      "linux": "EmblemWeave-v0.1.46-linux-x64-launcher.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

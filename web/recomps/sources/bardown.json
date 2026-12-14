@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "griby-man/bardown",
+  "name": "bardown",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "NHL 14 (Xbox 360) statically recompiled to run natively on Linux and Windows, with its own Vulkan renderer. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v0.3.8",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "bardown-0.3.8-windows-x64.zip",
+      "linux": "bardown-0.3.8-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

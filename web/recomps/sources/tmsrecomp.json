@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "godofknife/TMSRecomp",
+  "name": "TMSRecomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Tokyo Mirage Sessions #FE Encore, recompiled to run natively on Windows and Linux / Steam Deck (experimental) (static recompilation, Vulkan, no emulator). Bring your own game.",
+    "license": "GPL-2.0",
+    "stars": 46,
+    "release": "v0.2.7-beta",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "TMSRecomp-v0.2.7.zip",
+      "linux": "TMSRecomp-v0.2.7-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

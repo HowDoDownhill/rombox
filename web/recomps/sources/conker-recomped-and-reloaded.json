@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Mabec-games/Conker-Recomped-and-Reloaded",
+  "name": "Conker-Recomped-and-Reloaded",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Conker: Live & Reloaded (Xbox) on Windows & Linux: a native recompilation with a launcher that builds it from your own disc, widescreen up to 240 FPS, enhancements, and online play with room codes.",
+    "license": "GPL-3.0",
+    "stars": 206,
+    "release": "v1.4.3",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "ConkerRecompedReloaded-windows-x64.zip",
+      "linux": "ConkerRecompedReloaded-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

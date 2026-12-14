@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "nikolaygorb/WetRecomp",
+  "name": "WetRecomp",
+  "game": "Wet",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation"
+    ],
+    "description": "Wet [Xbox360] game static recompilation project based on RexGlue-SDK",
+    "license": "MIT",
+    "stars": 84,
+    "release": "2.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "wet-recomp-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

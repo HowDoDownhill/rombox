@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Buguinha0202/SuperstarsRecomp",
+  "name": "SuperstarsRecomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Native Windows x86-64 static recompilation of Mario Party Superstars (Switch) with Vulkan NVN backend, HD scaling, and RecompLauncher support.",
+    "license": "MIT",
+    "stars": 19,
+    "release": "v0.6.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "SuperstarsRecomp-v0.6.0-Windows-x64.zip",
+      "linux": "SuperstarsRecomp-v0.6.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

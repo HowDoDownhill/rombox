@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "klorfmorf/Goemon64Recomp",
+  "name": "Goemon64Recomp",
+  "game": "Mystical Ninja Starring Goemon",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "An unofficial PC port of Mystical Ninja Starring Goemon achieved via static recompilation.",
+    "license": "GPL-3.0",
+    "stars": 349,
+    "release": "v0.2.0-dev",
+    "released": "2026-01-31",
+    "files": {
+      "windows": "Goemon64Recompiled-Windows-RelWithDebInfo.zip",
+      "linux": "Goemon64Recompiled-AppImage-X64-Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

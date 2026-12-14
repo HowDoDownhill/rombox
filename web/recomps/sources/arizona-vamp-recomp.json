@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Clergyman0013/arizona-vamp-recomp",
+  "name": "arizona-vamp-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Darkwatch (Xbox, 2005) by static recompilation: two-player co-op campaign, Direct3D 12 with MSAA, XAudio2, PC settings in the game's own menus, keyboard and mouse. Windows; bring your own game.",
+    "license": "MIT",
+    "stars": 27,
+    "release": "v0.5.5",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "ArizonaVampRecomp-v0.5.5-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

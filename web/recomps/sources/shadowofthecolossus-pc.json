@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "AjncSystem/ShadowOfTheColossus-PC",
+  "name": "ShadowOfTheColossus-PC",
+  "game": "Shadow of the Colossus",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Native Windows port of Shadow of the Colossus (PS4, CUSA08809) - bring your own game dump. Port nativo para PC.",
+    "license": "GPL-2.0",
+    "stars": 2203,
+    "release": "v0.80",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "SotC-PC.zip",
+      "linux": "SotC-PC-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "cleared": [
+    "4f75d0b36816e0880866692d142e91166a44fe41a51b180e48f3423aeb12e9cf"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "bolidbake/gihren-axis-v-pc-port",
+  "name": "gihren-axis-v-pc-port",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows & Linux PC port launcher and modular translation pipeline for Kidou Senshi Gundam: Gihren's Greed — Menace of Axis V (PS2, SLPS_259.14).",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.1.3",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "gihren-pc-port-launcher-v1.1.3-windows.zip",
+      "linux": "gihren-pc-port-launcher-v1.1.3-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

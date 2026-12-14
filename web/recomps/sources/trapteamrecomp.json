@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "tsapZ/TrapTeamRecomp",
+  "name": "TrapTeamRecomp",
+  "game": "Skylanders: Trap Team",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native Windows port of Skylanders: Trap Team (Xbox 360). Works with your real Portal of Power and figures, or without them. Recompiled with ReXGlue.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.10.0-beta.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "TrapTeamRecompSetup-0.10.0-beta.4.exe",
+      "linux": "TrapTeamRecomp-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

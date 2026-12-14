@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "engage-pc-recomp/engage-pc-recomp",
+  "host": "gitlab.com",
+  "name": "engage-pc-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab topic:recompilation",
+      "gitlab search:recomp"
+    ],
+    "description": "Experimental native Windows port of Fire Emblem Engage 2.0.0. Build locally from your own files; no game data included.",
+    "license": "MIT",
+    "stars": 33,
+    "release": "engage-v0.1.0-alpha.25",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Engage-Setup-0.1.0-alpha.25-windows.zip",
+      "linux": "Engage-Setup-0.1.0-alpha.25-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

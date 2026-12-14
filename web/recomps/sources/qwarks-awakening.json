@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "undecuple/qwarks-awakening",
+  "name": "Qwark's Awakening",
+  "game": "Ratchet & Clank Future: Tools of Destruction",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Qwark's Awakening: Ratchet & Clank (PS3) // Unofficial PC Port (static recompilation). Early work, not playable yet: in scripted runs from saves, All 4 One reaches its first eight locations; Tools of Destruction was played by hand from its first level.",
+    "license": "MIT",
+    "stars": 37,
+    "release": "launcher-v0.4.2",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "Qwarks-Awakening-0.4.2-Windows-x64.zip",
+      "linux": "qwarks-awakening-launcher-0.4.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

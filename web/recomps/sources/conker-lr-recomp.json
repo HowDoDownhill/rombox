@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "rashevskyv/conker-lr-recomp",
+  "name": "Conker: Live & Reloaded Recompiled",
+  "game": "Conker: Live & Reloaded",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Conker: Live & Reloaded (Xbox) on Nintendo Switch, Linux and Windows: static recompilation. Build it from your own XBE; no game data.",
+    "license": "MIT",
+    "stars": 46,
+    "release": "v0.57.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "conker-lr-recomp-windows-v0.57.zip",
+      "linux": "conker-lr-recomp-linux-v0.57.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

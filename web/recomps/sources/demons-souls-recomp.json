@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "timboat/demons-souls-recomp",
+  "name": "demons-souls-recomp",
+  "game": "Demon's Souls",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of Demon's Souls (PS3, BLUS-30443) via ps3recomp static recompilation. Bring your own disc image; no game files included.",
+    "license": "NOASSERTION",
+    "stars": 308,
+    "release": "v2026.12.05",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "DemonsSoulsRecomp-v2026.12.05-Windows.zip",
+      "linux": "DemonsSoulsRecomp_v2026.12.05-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

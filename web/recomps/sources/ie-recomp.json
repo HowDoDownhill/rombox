@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "NassCT/ie-recomp",
+  "name": "ie-recomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Inazuma Eleven 2 (Firestorm / Blizzard) and Inazuma Eleven on PC: unofficial native port of the Nintendo DS games for Windows and Linux. HD, widescreen, 60 fps, mods. Free and open source, from your own cartridge.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "launcher-v0.1.32",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "IE-Recomp-0.1.32-Windows-x64.zip",
+      "linux": "IE-Recomp-0.1.32-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

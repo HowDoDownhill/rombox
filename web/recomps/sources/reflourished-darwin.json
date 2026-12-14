@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "oenderg/Reflourished-Darwin",
+  "name": "Reflourished-Darwin",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "PvZ2: Reflourished native port for iPhone, iPad, Mac and Windows",
+    "license": "GPL-2.0",
+    "stars": 114,
+    "release": "v1.5.7",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "PvZ2-Reflourished-1.5.0-Darwin-1.5.7-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status": "rejected",
+  "reason": "RomBox leaves it out: it downloads build tools and builds the game on your computer.",
+  "repo": "chasem-dev/sms-launcher",
+  "name": "SMS Launcher",
+  "game": "Super Mario Sunshine",
+  "origin": "gc",
+  "igdb": null
+}

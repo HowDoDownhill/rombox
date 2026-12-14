@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "miroslavdanutalexandru-alt/Resistance-Fall-of-Man-Recomp",
+  "name": "Resistance: Fall of Man Recomp",
+  "game": "Resistance: Fall of Man",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Resistance: Fall of Man (PS3) by static recompilation: no emulator. Own Direct3D 12 renderer with DLSS/DLAA, FSR 3.1 and XeSS, 60 fps and more, ultrawide, raw mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
+    "license": "NOASSERTION",
+    "stars": 174,
+    "release": "v0.4.3-beta",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ResistancePort-0.4.3-beta-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

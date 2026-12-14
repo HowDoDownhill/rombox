@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "galarianpikachu2021-hue/Racing-8-DX-Recomp",
+  "name": "Racing-8-DX-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Mario Kart 8 Deluxe recompiled to run natively on your PC: no JIT, FSR 3.1 + frame generation, experimental DLSS, 720p to 4K output, HDR10. Bring your own game files.",
+    "license": "GPL-3.0",
+    "stars": 148,
+    "release": "v0.2.8",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "KartRecomp-windows-x64.zip",
+      "linux": "Racing_8_DX_Recomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

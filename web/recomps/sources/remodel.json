@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "asdfgasfhsn/reModel",
+  "name": "reModel",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Model 2 2026 edition",
+    "license": "MIT",
+    "stars": 39,
+    "release": "v0.20.0-rc3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "remodel-0.20.0-rc3-x86_64-pc-windows-msvc.zip",
+      "linux": "remodel-0.20.0-rc3-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "NoRain211/Shizzo2U",
+  "name": "Shizzo2U",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 148,
+    "release": "v0.7.6",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "DOA2U-0.7.6.zip",
+      "linux": "DOA2U-0.7.6-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

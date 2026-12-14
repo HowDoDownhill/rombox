@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "MisterAlex95/Xrecomp",
+  "name": "Xrecomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Console games statically recompiled into native Android, macOS and Linux apps. No emulator, bring your own games.",
+    "license": "MIT",
+    "stars": 29,
+    "release": "xrecomp-v0.19.6",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "xrecomp-v0.19.6-windows-x86_64.zip",
+      "linux": "xrecomp-v0.19.6-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

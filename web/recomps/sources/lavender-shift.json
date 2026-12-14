@@ -1,0 +1,24 @@
+{
+  "status": "new",
+  "repo": "arcanite24/lavender-shift",
+  "name": "Lavender Shift",
+  "game": "Forza Horizon 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "Native PC port of Forza Horizon 2 (Xbox 360) via static recompilation. Bring your own disc.",
+    "license": "BSD-3-Clause",
+    "stars": 61,
+    "release": "v0.2.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "LavenderShift-0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "plinkr/Wild9Recomp",
+  "name": "Wild9Recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Native PC port of the classic PlayStation 1 title `Wild 9`, powered by static recompilation. Features true widescreen, high-resolution rendering, PGXP correction, intro skipping, higher framerate support, multiple languages, controls and gameplay changes and an extensible mod system",
+    "license": "MIT",
+    "stars": 24,
+    "release": "v0.2.4",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "wild9-0.2.4-windows-x64.zip",
+      "linux": "wild9-0.2.4-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

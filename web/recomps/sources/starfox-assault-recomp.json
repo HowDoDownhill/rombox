@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Elroy1995/starfox-assault-recomp",
+  "name": "starfox-assault-recomp",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Static recompilation of Star Fox: Assault (GameCube, USA) to native Windows and Linux / Steam Deck. Bring your own disc image.",
+    "license": "CC0-1.0",
+    "stars": 28,
+    "release": "v0.2.24",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "sfa-recomp-windows-x64.zip",
+      "linux": "sfa-recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

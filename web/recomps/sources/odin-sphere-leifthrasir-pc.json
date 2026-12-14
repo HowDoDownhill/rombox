@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "saulob/odin-sphere-leifthrasir-pc",
+  "name": "Odin Sphere Leifthrasir PC Port",
+  "game": "Odin Sphere Leifthrasir",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:pc-port"
+    ],
+    "description": "Odin Sphere Leifthrasir native PC port for Windows, with direct PS4 PKG installation, TRG launcher and modern graphics options",
+    "license": "GPL-2.0",
+    "stars": 254,
+    "release": "v0.3.0",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "OdinSphereLeifthrasirPC-v0.3.0-windows-x64.zip",
+      "linux": "OdinSphereLeifthrasirPC-v0.3.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

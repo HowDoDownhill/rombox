@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "brianblakely/xenogears-ex-machina",
+  "name": "xenogears-ex-machina",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Xenogears decomp, enhanced native client, and modding tools.",
+    "license": "MIT",
+    "stars": 66,
+    "release": "v1.26",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "xenogears-ex-machina-v1.26-windows-x86_64.zip",
+      "linux": "xenogears-ex-machina-v1.26-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

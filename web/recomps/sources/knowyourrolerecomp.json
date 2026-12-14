@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Comfubar/KnowYourRoleRecomp",
+  "name": "KnowYourRoleRecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of the 2000 PlayStation wrestling game (NTSC-U), built on your PC from your own disc with the RecompOne static recompiler. No game data included.",
+    "license": "MIT",
+    "stars": 12,
+    "release": "v0.2.0",
+    "released": "2026-09-30",
+    "files": {
+      "windows": "KnowYourRole-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

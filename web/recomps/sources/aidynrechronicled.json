@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "spitzdano/AidynReChronicled",
+  "name": "AidynReChronicled",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:n64recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Aidyn Chronicles: The First Mage (N64) as a native Linux and Windows game: HD and widescreen, newly painted art, smooth frame rates, quicksaves and Aidyn Patch / Aidyn Plus support. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v1.1.5",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "AidynReChronicled-1.1.5-windows-x86_64.zip",
+      "linux": "AidynReChronicled-1.1.5-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

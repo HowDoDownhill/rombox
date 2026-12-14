@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AbdelmoumenDeghbouche/wipeout_pc",
+  "name": "wipeout_pc",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "WipEout Omega Collection (PS4) native PC port for Windows and Linux: the game's own x86-64 code on the CPU, a PS4 runtime and the shadPS4 Vulkan video core. Playable, in active development. No game files included. ⭐ Star it if you like it! 💙 Donate: PayPal a.deghbouche@esi-sba.dz or ko-fi.com/abd_dbh",
+    "license": "GPL-2.0",
+    "stars": 450,
+    "release": "windows-v0.2.81",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "wipeout-windows.zip",
+      "linux": "wipeout-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

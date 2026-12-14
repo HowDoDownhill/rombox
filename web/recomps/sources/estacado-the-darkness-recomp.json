@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "invinceble55-wq/Estacado-The-Darkness-Recomp",
+  "name": "Estacado-The-Darkness-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules",
+      "rexglue filename:.gitmodules",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Estacado: a native PC recompilation of The Darkness (Xbox 360). Unofficial fan port; bring your own copy of the game.",
+    "license": "MIT",
+    "stars": 169,
+    "release": "v0.9.8",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "Estacado-0.9.8-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

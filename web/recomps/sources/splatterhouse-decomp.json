@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "0c0de/splatterhouse-decomp",
+  "name": "splatterhouse-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 112,
+    "release": "v0.3",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "splatterhouse-decomp-release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Castlesea/infamous-second-son-pc-port",
+  "name": "infamous-second-son-pc-port",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of inFAMOUS Second Son (PS4): custom runtime + Vulkan renderer derived from shadPS4. Bring your own game.",
+    "license": null,
+    "stars": 205,
+    "release": "v0.3.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "inFAMOUS-Second-Son-PC-Port-v0.3.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "YuutaTsubasa/ChaotixRecompiled",
+  "name": "Knuckles' Chaotix Recompiled",
+  "game": "Knuckles' Chaotix",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation"
+    ],
+    "description": "Static recompilation of the Sega 32X game Knuckles' Chaotix into native C++ (Windows/Linux/macOS/Android), with true widescreen. Bring your own ROM; no game data included.",
+    "license": "MIT",
+    "stars": 85,
+    "release": "v0.16.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ChaotixRecompiled-0.16.4-windows-x64.zip",
+      "linux": "ChaotixRecompiled-0.16.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

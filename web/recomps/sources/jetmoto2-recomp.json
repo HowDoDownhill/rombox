@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "goodshepherd23/JetMoto2-Recomp",
+  "name": "Jet Moto 2 Recompiled",
+  "game": "Jet Moto 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Jet Moto 2 Recompiled - native PC build of Jet Moto 2: Championship Edition (PS1, SCUS-94167) via RecompOne static recompilation. Bring your own disc.",
+    "license": "MIT",
+    "stars": 15,
+    "release": "v0.1.6",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "JetMoto2-Recomp-v0.1.6-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

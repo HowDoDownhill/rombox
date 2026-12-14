@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "kayliox/transformers-armada-recomp",
+  "name": "transformers-armada-recomp",
+  "game": "Transformers",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Transformers (PS2, 2004) as a native PC game: static recompilation from your own disc, native Direct3D 12 renderer, up to 4K / 240 fps / ultrawide. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 79,
+    "release": "setup-v1.0.7",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "TransformersArmada-v1.0.7-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

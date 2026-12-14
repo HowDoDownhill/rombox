@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "finalpantasy/hot-shots-golf-ps3-recomp",
+  "name": "Hot Shots Golf: World Invitational PC Port",
+  "game": "Hot Shots Golf: World Invitational",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Hot Shots Golf: World Invitational (Everybody's Golf 6 / Minna no Golf 6) PC port for Windows. Native PS3 static recompilation, no emulator. 4K, ultrawide, up to 240 FPS, HD textures, Ultimate Edition with English text and capsule machine unlocks. Bring your own game files.",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v0.4.6",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "HotShotsGolfRecomp-v0.4.6-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "ABadGame/nascar-inside-line-recomp",
+  "name": "nascar-inside-line-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of NASCAR The Game: Inside Line (Xbox 360) via ReXGlue static recompilation. Bring your own disc - no game content included.",
+    "license": "BSD-3-Clause",
+    "stars": 4,
+    "release": "v0.1.1",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "nascar-inside-line-recomp-v0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

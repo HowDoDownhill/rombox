@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "coasterpop/Project-GeoFortress",
+  "name": "Project Geo-Fortress",
+  "game": "Shining Force EXA",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Static recompilation & native PC port of Shining Force EXA (USA SLUS-21567 & Japan SLPM-66646) with Vulkan 1.2+ Geo renderer and native 60 FPS.",
+    "license": "GPL-3.0",
+    "stars": 13,
+    "release": "v0.9.1-beta",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ProjectGeoFortress-v0.9.1-Windows-x64.zip",
+      "linux": "ProjectGeoFortress-v0.9.1-Linux-x64-Experimental.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

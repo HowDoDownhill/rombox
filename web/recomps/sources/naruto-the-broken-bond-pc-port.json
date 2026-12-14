@@ -1,0 +1,24 @@
+{
+  "status": "new",
+  "repo": "Auremana666/Naruto-The-Broken-Bond-PC-Port",
+  "name": "Naruto-The-Broken-Bond-PC-Port",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules"
+    ],
+    "description": "Unofficial PC port of Naruto: The Broken Bond (Xbox 360) - static recompilation with a full PC options menu. Bring your own game ISO.",
+    "license": "GPL-3.0",
+    "stars": 73,
+    "release": "v2.7",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "Naruto-The-Broken-Bond-PC-Port-v2.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

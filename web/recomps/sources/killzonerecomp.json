@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "drakolordx7/KillzoneRecomp",
+  "name": "KillzoneRecomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Abandoned. Native PC port of Killzone (PS2) via static recompilation. Mouse and keyboard, 120+ fps, upscaling. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 190,
+    "release": "v0.1.7-alpha",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "Killzone-PC-v0.1.7-alpha.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

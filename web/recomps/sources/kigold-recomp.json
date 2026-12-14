@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "geno55/kigold-recomp",
+  "name": "Killer Instinct Gold: Recompiled",
+  "game": "Killer Instinct Gold",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "Static recompilation of Killer Instinct Gold (N64) for Windows, built on N64Recomp, N64ModernRuntime and RT64",
+    "license": "GPL-3.0",
+    "stars": 48,
+    "release": "v0.4.1",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "kigold-recomp-v0.4.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

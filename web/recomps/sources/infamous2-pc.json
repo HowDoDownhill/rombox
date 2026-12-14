@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ThiagoFraga761/infamous2-pc",
+  "name": "infamous2-pc",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "inFAMOUS 2 native PC port: PS3 static recompilation to Linux, Vulkan renderer, up to 4K, unlocked fps, no emulator. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 60,
+    "release": "v0.3.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "infamous2-join-windows-v0.3.0-dirty.zip",
+      "linux": "infamous2-join-linux-v0.3.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

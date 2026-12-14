@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "jessetbh/AkiLauncher",
+  "name": "AkiLauncher",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Native Windows hub for the AKI-engine N64 wrestling recompilations - downloads and launches the ports. No game assets included.",
+    "license": "GPL-3.0",
+    "stars": 28,
+    "release": "v0.3.2",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "AkiLauncher-v0.3.2-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

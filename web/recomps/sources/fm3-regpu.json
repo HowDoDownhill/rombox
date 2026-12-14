@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "braaap-stututu/FM3-ReGPU",
+  "name": "FM3-ReGPU",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules"
+    ],
+    "description": "W.I.P. recomp of Forza Motorsport 3 using ReGPU and Xenonrecomp based off of the FM2 and FM4 projects thereof",
+    "license": "MIT",
+    "stars": 15,
+    "release": "v0.46.3-beta",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "FM3-ReGPU-Setup-0.46.3-beta.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

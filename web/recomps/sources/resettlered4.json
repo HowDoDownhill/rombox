@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "fthomys/ReSettlered4",
+  "name": "ReSettlered4",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation"
+    ],
+    "description": "Static recompiler for The Settlers IV Gold (Die Siedler IV Gold): the game's x86 code translated to C, with a native SDL3 runtime",
+    "license": "GPL-3.0",
+    "stars": 53,
+    "release": "nightly",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ReSettlered4-nightly-20261213-bc099cd-windows-x86_64.zip",
+      "linux": "ReSettlered4-nightly-20261213-bc099cd-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

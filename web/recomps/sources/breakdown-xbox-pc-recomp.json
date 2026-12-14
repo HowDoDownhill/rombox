@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CaiusCodes/Breakdown-Xbox-PC-Recomp",
+  "name": "Breakdown-Xbox-PC-Recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A Windows and Linux PC port of the Original Xbox game Breakdown (Namco, 2004), built by static recompilation. No game code or assets included; you supply your own copy",
+    "license": "MIT",
+    "stars": 26,
+    "release": "v0.8.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Breakdown-Windows-x64.zip",
+      "linux": "Breakdown-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

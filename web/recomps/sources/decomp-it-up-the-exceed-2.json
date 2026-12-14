@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "bmbelo87/decomp-it-up-the-exceed-2",
+  "name": "Exceed2Reconstructed",
+  "game": "Pump It Up: Exceed 2",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 8,
+    "release": "exceed-v0.4",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "Exceed2Reconstructed-exceed-v0.4-win32.zip",
+      "linux": "PumpyReconstructed-exceed-v0.4-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

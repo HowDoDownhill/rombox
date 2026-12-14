@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "christiansmmc/BatmanBeginsRecomp",
+  "name": "BatmanBeginsRecomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native Windows port of Batman Begins (original Xbox) via static recompilation",
+    "license": "MIT",
+    "stars": 27,
+    "release": "v1.2.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "BatmanBegins.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

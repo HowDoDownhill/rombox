@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "rages4calm/FinalFantasyMysticQuestSNESRecomp",
+  "name": "FinalFantasyMysticQuestSNESRecomp",
+  "game": "Final Fantasy Mystic Quest",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Final Fantasy Mystic Quest (SNES) with the official FFMQ Randomizer built in: widescreen up to 32:9 with zoom out, run-ahead, shaders, smarter allies, optional fixes and cheats, MSU-1 music, RetroAchievements. Bring your own ROM. Public test builds.",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "release": "v0.5.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "finalfantasymysticquest-0.5.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

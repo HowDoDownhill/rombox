@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "ravencaio/tlou-remastered-pc",
+  "name": "tlou-remastered-pc",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:pc-port"
+    ],
+    "description": "Unoficial Native Windows PC port of The Last of Us Remastered (PS4, CUSA00552). Runs the game’s own x86-64 code on a custom runtime, with PS4 system libraries reimplemented and a Vulkan renderer based on shadPS4. Includes a launcher. No game files included: you need your own copy.",
+    "license": "GPL-2.0",
+    "stars": 437,
+    "release": "v0.6.6",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "TLOU-Remastered-windows.zip",
+      "linux": "TLOU-Remastered-linux.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

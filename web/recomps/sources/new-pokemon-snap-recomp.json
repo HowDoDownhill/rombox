@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "finalpantasy/new-pokemon-snap-recomp",
+  "name": "New Pokémon Snap Switch Recomp",
+  "game": "New Pokémon Snap",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "New Pokémon Snap Switch Recomp: native Windows PC static recompilation (recomp) that works with your own copy of the game, version 2.0.1. 4K, 144 fps, DLSS/FSR, HD texture upscaling and mods. Code only: no game files included.",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v1.5.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "SnapRecomp.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

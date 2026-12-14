@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Mabec-games/ISS2000-RECOMP",
+  "name": "ISS2000-RECOMP",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:recompilation"
+    ],
+    "description": "Native Windows & Linux widescreen port of International Superstar Soccer 2000 (N64) via static recompilation",
+    "license": "GPL-3.0",
+    "stars": 27,
+    "release": "v1.7",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "Mabecs_ISS2000_Widescreen-Windows-x64.zip",
+      "linux": "Mabecs_ISS2000_Widescreen-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

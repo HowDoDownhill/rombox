@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "AsadSi/wwhd-recomp-mods",
+  "name": "wwhd-recomp-mods",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Wind Waker HD native port (macOS/Linux/Windows) with extra mods: spooky sea events, Tetra's ship, Shadow Beast, experimental online co-op. Bring your own copy of the game.",
+    "license": "MPL-2.0",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "WindWakerHD-v1.0.0-linux-x86_64.zip",
+      "linux": "WindWakerHD-v1.0.0-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

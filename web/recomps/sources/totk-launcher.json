@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "FurkanAnc/totk-launcher",
+  "name": "totk-launcher",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:pc-port"
+    ],
+    "description": "Launcher for the Tears of the Kingdom PC recomp: settings, key rebinding, keyboard & mouse button prompts, 55 achievements, save backups and cheats. Windows, English/Turkish.",
+    "license": "MIT",
+    "stars": 89,
+    "release": "v1.2.0",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "TotK-Launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

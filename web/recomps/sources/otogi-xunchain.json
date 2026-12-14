@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Guuzzeji/otogi-xunchain",
+  "name": "otogi-xunchain",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Otogi: Myth of Demons natively recompiled for Windows PC. Static recompilation of the original Xbox game (no emulator) with widescreen, high frame rates and up to 4x resolution. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 48,
+    "release": "v0.13.1",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "otogi-xunchain.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

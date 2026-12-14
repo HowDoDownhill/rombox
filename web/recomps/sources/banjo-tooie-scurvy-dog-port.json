@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "some-scurvy-dog/banjo-tooie-scurvy-dog-port",
+  "name": "banjo-tooie-scurvy-dog-port",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Banjo-Tooie Scurvy Dog Port: a static PC recompilation of Banjo-Tooie. **Not affiliated with the Banjo: Recompiled team**",
+    "license": "GPL-3.0",
+    "stars": 121,
+    "release": "v0.1.0-alpha.5",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "BanjoTooieScurvyDogPort-Alpha5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

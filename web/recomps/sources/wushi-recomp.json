@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "joaodvalexandre/wushi-recomp",
+  "name": "Wu Shi Recomp - MKSM (PAL), PS2 static recompilation",
+  "game": "MKSM",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Mortal Kombat: Shaolin Monks native PC port (PS2 static recompilation with PS2Recomp): 60 fps, Vulkan, widescreen, Windows launcher. Unofficial fan project.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "WuShiLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

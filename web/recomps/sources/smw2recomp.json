@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "mpolizel/SMW2Recomp",
+  "name": "Super Mario World 2: Yoshi's Island Recomp",
+  "game": "Super Mario World 2: Yoshi's Island",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Super Mario World 2: Yoshi's Island",
+    "license": "MIT",
+    "stars": 18,
+    "release": "v0.2.5",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "yoshisisland-0.2.5-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

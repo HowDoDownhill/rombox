@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "rcostanza/resogun-recomp",
+  "name": "resogun-recomp",
+  "game": "Resogun",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Resogun (PS4) - Recompiled to PC",
+    "license": "GPL-2.0",
+    "stars": 65,
+    "release": "v0.15",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "resogun-pc-v0.15-2026-11-17.zip",
+      "linux": "resogun-pc-v0.15-2026-11-17-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

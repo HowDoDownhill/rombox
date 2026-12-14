@@ -1,0 +1,9 @@
+{
+  "status": "rejected",
+  "reason": "RomBox leaves it out: a release can't be matched to its source.",
+  "repo": "TGP482/BLACK-XBERecomp",
+  "name": "BLACK XBE Recomp",
+  "game": "Black",
+  "origin": "xbox",
+  "igdb": null
+}

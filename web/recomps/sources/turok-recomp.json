@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "n64hub/turok-recomp",
+  "name": "Turok: Recompiled",
+  "game": "Turok: Dinosaur Hunter",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "AI-written static recompilation of Turok: Dinosaur Hunter (N64) for PC and the web. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "release": "v0.2.17",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "TurokRecompiled-v0.2.17-windows-x64.zip",
+      "linux": "TurokRecompiled-v0.2.17-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Felipe-Gomes-Amorim/kirby-amazing-mirror-recomp",
+  "name": "kirby-amazing-mirror-recomp",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of Kirby & The Amazing Mirror (GBA): ARM7TDMI/Thumb → C, with a hardware runtime. Educational. No ROM included.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.8.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "KirbyRecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

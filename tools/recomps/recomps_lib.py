@@ -37,8 +37,9 @@ def token():
         return None
 
 
-def fetch(url, headers, raw=False):
-    """One GET with retries: None for 404, waits out rate limits and brief outages."""
+def fetch(url, headers, raw=False, max_wait=900):
+    """One GET with retries: None for 404, waits out rate limits and brief outages.
+    A rate limit that asks for a longer wait than max_wait is raised straight away."""
     for attempt in range(5):
         request = urllib.request.Request(url, headers=headers)
         try:
@@ -55,7 +56,11 @@ def fetch(url, headers, raw=False):
             rate_limited = error.code == 429 or retry_after or error.headers.get("x-ratelimit-remaining") == "0"
             if error.code in (403, 429) and rate_limited and attempt < 4:
                 wait = int(retry_after) if retry_after else max(5, int(reset) - int(time.time()) + 2) if reset else 30
-                print(f"  rate limited, waiting {min(wait, 900)}s", file=sys.stderr)
+                host = urllib.parse.urlsplit(url).netloc
+                if wait > max_wait:
+                    print(f"  rate limited by {host} for {wait}s; giving up on this request", file=sys.stderr)
+                    raise
+                print(f"  rate limited by {host} ({error.code}), waiting {min(wait, 900)}s", file=sys.stderr)
                 time.sleep(min(wait, 900))
                 continue
             if error.code >= 500 and attempt < 4:
@@ -157,12 +162,14 @@ class GitLab:
         self.host = host
         self.api = f"https://{host}/api/v4/"
         self.token = os.environ.get("GITLAB_TOKEN") if host == "gitlab.com" else None
+        # The longest rate-limit wait to sit through; discovery lowers it.
+        self.max_wait = 900
 
     def _request(self, url, raw=False):
         headers = {"User-Agent": USER_AGENT}
         if self.token and url.startswith(self.api):
             headers["PRIVATE-TOKEN"] = self.token
-        return fetch(url, headers, raw)
+        return fetch(url, headers, raw, max_wait=self.max_wait)
 
     def get(self, path, **params):
         query = ("?" + urllib.parse.urlencode(params)) if params else ""

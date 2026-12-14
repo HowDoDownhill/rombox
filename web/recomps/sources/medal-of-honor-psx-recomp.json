@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "FractalEngineer/Medal-Of-Honor-PSX-Recomp",
+  "name": "psxrecomp.ico",
+  "game": "Medal of Honor",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 60,
+    "release": "v0.1.7",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "moh-0.1.7-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

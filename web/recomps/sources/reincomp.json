@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "veritr1x/reincomp",
+  "name": "reincomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation"
+    ],
+    "description": "NieR Reincarnation as a native Windows/Linux program, by static recompilation",
+    "license": "MIT",
+    "stars": 72,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "reincomp-1.0.0-windows-x64.zip",
+      "linux": "reincomp-1.0.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "evolis-game/donkey-kong-bananza-pc-lowspec",
+  "name": "donkey-kong-bananza-pc-lowspec",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Donkey Kong Bananza Native PC Recompilation - Low-Spec Optimization for Low-End PCs, Laptops and Integrated GPUs (Intel UHD, Iris Xe, AMD Vega). No Dedicated GPU Required.",
+    "license": null,
+    "stars": 8,
+    "release": "v1.3.4",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "DKB-LowSpec-Setup-v1.3.4-Windows-x64.zip",
+      "linux": "DKB-LowSpec-Setup-v1.3.4-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

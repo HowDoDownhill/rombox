@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ArmDucks/DigimonWorld3-Recomp",
+  "name": "DigimonWorld3-Recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp"
+    ],
+    "description": "Static recompilation of Digimon World 3 (PS1) for Windows, Linux and macOS. Widescreen, HD backgrounds, modern settings and gamepad support. Requires your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.0.2",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "DW3Recomp-v0.0.2-windows-x64.zip",
+      "linux": "DW3Recomp-v0.0.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

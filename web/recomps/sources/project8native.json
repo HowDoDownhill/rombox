@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "theokyr/Project8Native",
+  "name": "Project8Native",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Tony Hawk's Project 8 (Xbox 360) by static recompilation.",
+    "license": "NOASSERTION",
+    "stars": 70,
+    "release": "v1.0.0-beta4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Project8Native-1.0.0-beta4-windows-x86_64.zip",
+      "linux": "Project8Native-1.0.0-beta4-linux-x86_64.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

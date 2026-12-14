@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "LinkFarore/PH-PC-Recomp",
+  "name": "PH-PC-Recomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A native PC port of The Legend of Zelda: Phantom Hourglass (DS): one widescreen picture, keyboard, mouse or controller.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.9.5",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Phantom-Hourglass-PC-v0.9.5-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

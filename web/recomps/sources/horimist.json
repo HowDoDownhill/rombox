@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "HorimiX/horimist",
+  "name": "horimist",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native PC build of Tears of the Kingdom, made on your PC from your own dump. No game files included. Fork of totk-pc-recomp (MIT).",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0-rc1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Horimist-1.0.0-rc1-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

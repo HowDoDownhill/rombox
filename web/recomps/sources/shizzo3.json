@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "NoRain211/Shizzo3",
+  "name": "Shizzo3",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of an Xbox game, built by static recompilation with a hand-written runtime. Requires your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 75,
+    "release": "v0.8.2",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "DOA3-0.8.2.zip",
+      "linux": "DOA3-0.8.2-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

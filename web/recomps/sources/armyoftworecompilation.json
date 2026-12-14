@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "OpenPortroid/ArmyOfTwoRecompilation",
+  "name": "Army of Two Recompilation",
+  "game": "Army of Two",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation"
+    ],
+    "description": "Unofficial PC port of the Xbox 360 version of Army of Two (2008). Online co-op supported.",
+    "license": "MIT",
+    "stars": 202,
+    "release": "v1.6.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "ArmyOfTwo-v1.6.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

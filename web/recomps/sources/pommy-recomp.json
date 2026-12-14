@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "bdragoncore/pommy-recomp",
+  "name": "pommy-recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:recompilation"
+    ],
+    "description": "A native PC port of Bomberman 64: The Second Attack!, statically recompiled with N64Recomp",
+    "license": "GPL-3.0",
+    "stars": 17,
+    "release": "v1.0.0",
+    "released": "2026-10-26",
+    "files": {
+      "windows": "BM64U2Recompiled-v1.0.0-Windows-X64.zip",
+      "linux": "BM64U2Recompiled-v1.0.0-Linux-X64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

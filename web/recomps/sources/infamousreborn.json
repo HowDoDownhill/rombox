@@ -1,0 +1,9 @@
+{
+  "status": "rejected",
+  "reason": "RomBox leaves it out: its programs aren't built from its source, and it has no license.",
+  "repo": "whompay/inFAMOUSreborn",
+  "name": "inFAMOUS Reborn",
+  "game": "inFAMOUS",
+  "origin": "ps3",
+  "igdb": null
+}

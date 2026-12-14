@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "BindiJr/WiiCompiled-12-Player",
+  "name": "WiiCompiled",
+  "game": "Mario Kart Wii",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.9.7-8p.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "WiiCompiled8P-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

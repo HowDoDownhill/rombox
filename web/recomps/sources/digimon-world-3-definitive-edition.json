@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "al4xdev/digimon-world-3-definitive-edition",
+  "name": "digimon-world-3-definitive-edition",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp",
+      "topic:pc-port"
+    ],
+    "description": "Digimon World 3: Definitive Edition. Persona-style weakness combat, less grinding, a hunting economy, the Velvet Room and playable Kail. Native on PC, Android and RK3326 handhelds. Bring your own EU disc.",
+    "license": "MIT",
+    "stars": 27,
+    "release": "v0.9.6",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "dw2003-0.9.6-windows-x86_64.zip",
+      "linux": "dw2003-0.9.6-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

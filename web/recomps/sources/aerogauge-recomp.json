@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "alondero/aerogauge-recomp",
+  "name": "AeroGauge: Recompiled",
+  "game": "AeroGauge",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules",
+      "topic:n64recomp",
+      "topic:recompilation"
+    ],
+    "description": "A static recompilation of AeroGauge for the Nintendo N64",
+    "license": "GPL-3.0",
+    "stars": 52,
+    "release": "v0.8.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "aerogauge-recomp-0.8.0-windows-x64.zip",
+      "linux": "aerogauge-recomp-0.8.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

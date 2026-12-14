@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "desmou/MMVRecomp",
+  "name": "MegaManVGBRecomp",
+  "game": "Mega Man V",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:pc-port"
+    ],
+    "description": "Mega Man V (Game Boy) running natively on PC, built from your own ROM, with no sprite flicker, no slowdown, weapon quick-switch and automatic save. Windows x64.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.5.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "mega-man-v-0.5.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "junminlee2004/GR2port",
+  "name": "GR2port",
+  "game": "Gravity Rush 2",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "An unofficial, full-native port for Gravity Rush 2 on Windows (x86-64), Linux (x86-64, ARM64), macOS (ARM64), and Android (ARM64)",
+    "license": "GPL-2.0",
+    "stars": 428,
+    "release": "v1.22",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "GR2port.build.462274be.Windows.zip",
+      "linux": "GR2port.build.462274be.Linux.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

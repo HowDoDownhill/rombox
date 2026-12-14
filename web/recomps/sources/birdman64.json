@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "NoahVl/Birdman64",
+  "name": "Birdman64",
+  "game": "Pilotwings 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Pilotwings 64 as a native PC game for Windows and Linux: widescreen, 144+ FPS, gamepads, multiplayer! Bring your own ROM, no emulator.",
+    "license": "NOASSERTION",
+    "stars": 55,
+    "release": "v1.5.2-pre1",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "Birdman64-windows-x64.zip",
+      "linux": "birdman64-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

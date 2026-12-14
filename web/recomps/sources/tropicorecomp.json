@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "GameRecomp/TropicoRecomp",
+  "name": "TropicoRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "A static recompilation of Tropico and Tropico 2: Pirate Cove",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.1.1",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "TropicoRecomp-converter-windows-x86_64.zip",
+      "linux": "TropicoRecomp-converter-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

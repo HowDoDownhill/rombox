@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "mchughalex/skate3recomp",
+  "name": "skate3recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "rexglue filename:.gitmodules"
+    ],
+    "description": "A native recompilation of Skate 3 for Windows, Linux, and macOS.",
+    "license": "BSD-3-Clause",
+    "stars": 1872,
+    "release": "v2.1.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Skate3Recomp-Windows.zip",
+      "linux": "Skate3Recomp-Linux.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

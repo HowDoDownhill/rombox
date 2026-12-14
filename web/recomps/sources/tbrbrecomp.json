@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "ElGuslml/TBRBRecomp",
+  "name": "TBRBRecomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "🎸 The Beatles: Rock Band (Xbox 360, 2009) as a native Windows port. A static recompilation with Vulkan graphics, ultrawide, up to 240 FPS, guitar/drums/mic support and a launcher. No emulator. Requires your own game ISO.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.1.2",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "TBRBRecomp-v0.1.2-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

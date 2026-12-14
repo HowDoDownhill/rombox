@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "jillsandwich1998/reGH2",
+  "name": "reGH2",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Static recompilation of Guitar Hero 2 (Xbox 360) for PC",
+    "license": "NOASSERTION",
+    "stars": 35,
+    "release": "v0.3.0",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "reGH2-Setup-0.3.0.exe",
+      "linux": "reGH2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

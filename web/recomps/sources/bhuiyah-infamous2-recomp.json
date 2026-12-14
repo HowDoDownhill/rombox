@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "bhuiyah/infamous2-recomp",
+  "name": "infamous2-recomp",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "inFamous 2 (PS3) statically recompiled to a native Windows PC port, with a launcher that builds it from your own game files. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 101,
+    "release": "v0.1.48",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "inFamous2Recomp-v0.1.48-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  }
+}

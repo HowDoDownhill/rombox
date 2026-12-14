@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "saulob/geometry-wars-retro-evolved-2-recompiled",
+  "name": "Geometry Wars: Retro Evolved 2 PC Port",
+  "game": "Geometry Wars: Retro Evolved 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Geometry Wars: Retro Evolved 2 native PC port via static recompilation, with TRG launcher, high frame rates, local achievements and offline leaderboards",
+    "license": "GPL-2.0",
+    "stars": 81,
+    "release": "v0.6.1",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "GeometryWarsRetroEvolved2-v0.6.1-windows-x64.zip",
+      "linux": "GeometryWarsRetroEvolved2Recompiled-v0.6.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

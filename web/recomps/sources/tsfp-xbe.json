@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "navasemanuel-lab/TSFP-XBE",
+  "name": "TSFP-XBE",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "An unofficial original Xbox version PC port of TimeSplitters: Future Perfect(2005) via XBERecomp.",
+    "license": "GPL-3.0",
+    "stars": 17,
+    "release": "0.1.19",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "TSFP.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

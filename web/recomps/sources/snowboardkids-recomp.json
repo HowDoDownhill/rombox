@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "HikariLucy/SnowboardKids-Recomp",
+  "name": "SnowboardKids-Recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:recompilation"
+    ],
+    "description": "Native Snowboard Kids (N64) PC recompilation for Linux/Windows: RT64, Controller Pak persistence, savestates and modern controls.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.9.0-beta.1",
+    "released": "2026-09-29",
+    "files": {
+      "windows": "SnowboardKidsRecompiled-0.9.0-beta.1-Windows-x86_64.zip",
+      "linux": "SnowboardKidsRecompiled-0.9.0-beta.1-Linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

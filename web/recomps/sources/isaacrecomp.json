@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "whylurking/IsaacRecomp",
+  "name": "IsaacRecomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Native C++ recompilation of The Binding of Isaac (Flash) — 60 fps, 1080p, Windows/Linux/Switch. Requires the original game from Steam",
+    "license": "NOASSERTION",
+    "stars": 109,
+    "release": "v1.8.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "IsaacRecomp_Win64.zip",
+      "linux": "IsaacRecomp_Linux64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

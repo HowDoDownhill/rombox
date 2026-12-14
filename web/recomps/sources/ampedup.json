@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "AMPEDUP-2001/AMPEDUP",
+  "name": "AMPEDUP",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Unofficial Windows Xbox static recompilation of Amped: Freestyle Snowboarding",
+    "license": null,
+    "stars": 6,
+    "release": "v1.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "AMPEDUP-1.0-RecompLauncher-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

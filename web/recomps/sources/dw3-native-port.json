@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Feerdus95/dw3-native-port",
+  "name": "Digimon World 2003: native PC port",
+  "game": "Digimon World 3",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Digimon World 2003 (PS1, Europe) built from the dw3_decomp C code. Not an emulator, not a recompilation. Bring your own disc.",
+    "license": "MIT",
+    "stars": 16,
+    "release": "v1.0.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "dw2003-native-x64-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

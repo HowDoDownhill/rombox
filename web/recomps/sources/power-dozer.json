@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "djultra64/Power-Dozer",
+  "name": "Power Dozer",
+  "game": "Blast Corps",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:recompilation"
+    ],
+    "description": "Power Dozer — native Blast Corps PC port using static recompilation. Linux and Windows; bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 18,
+    "release": "v0.85",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "power-dozer-v0.85-windows-x86_64-setup.exe",
+      "linux": "power-dozer-v0.85-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  }
+}

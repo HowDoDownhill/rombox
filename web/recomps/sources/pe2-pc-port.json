@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Snaity-CORE/pe2-pc-port",
+  "name": "PE2PC",
+  "game": "Parasite Eve II",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Parasite Eve II PC Port",
+    "license": "CC0-1.0",
+    "stars": 121,
+    "release": "v0.9.3",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "pe2-pc-port-v0.9.3-windows-x86.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

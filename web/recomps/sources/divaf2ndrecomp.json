@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Amiiax/DivaF2ndRecomp",
+  "name": "DivaF2ndRecomp",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Hatsune Miku: Project DIVA F 2nd (PS3) statically recompiled to run natively on Windows. Direct3D 12, 60 fps, in-game options. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.2.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DivaF2ndRecomp-0.2.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

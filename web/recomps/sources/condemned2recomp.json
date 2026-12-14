@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "psxrestore/Condemned2Recomp",
+  "name": "Condemned2Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A static recompilation of Condemned 2: Bloodshot done with RexGlue.",
+    "license": "BSD-3-Clause",
+    "stars": 324,
+    "release": "0.6.1",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "condemned2recompV0.6.1_windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

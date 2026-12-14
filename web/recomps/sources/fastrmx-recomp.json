@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "hcc35980-ai/FASTRMX-Recomp",
+  "name": "FASTRMX-Recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "FAST RMX (Nintendo Switch) as a native Windows program: a static recompilation built on LAS Recomp. Bring your own copy.",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v0.2.14",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "FASTRMX-v0.2.14-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

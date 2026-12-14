@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/themepark-recomp",
+  "name": "themepark-recomp",
+  "game": null,
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of Bullfrog's Theme Park (DOS, 1994) to native Windows with pcrecomp. Bring your own GOG copy.",
+    "license": "NOASSERTION",
+    "stars": 25,
+    "release": "v0.7.1",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "ThemePark-Recomp-Installer-windows-x64.exe",
+      "linux": "ThemePark-Recomp-Installer-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

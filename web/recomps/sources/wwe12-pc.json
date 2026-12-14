@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "iMrBurn/wwe12-pc",
+  "name": "wwe12-pc",
+  "game": "WWE '12",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of WWE '12 (Xbox 360) for PC and Android. Native Vulkan / DirectX 12 / DirectX 11 renderer that still follows the Xbox 360 GPU model. Bring your own game.",
+    "license": "GPL-3.0",
+    "stars": 82,
+    "release": "v1.5.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "WWE12-PC-v1.5.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

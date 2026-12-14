@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "THPS64Recomp/THPS2-64Recomp",
+  "name": "THPS2-64Recomp",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:n64recomp"
+    ],
+    "description": "THPS2 64: Recompiled: a native PC port of Tony Hawk's Pro Skater 2 (N64) for macOS and Windows. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 13,
+    "release": "v0.3.0",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "THPS2-64Recomp-v0.3.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

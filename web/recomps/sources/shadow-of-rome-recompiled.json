@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Korvonordico/shadow-of-rome-recompiled",
+  "name": "shadow-of-rome-recompiled",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial PC port of Shadow of Rome (PS2), statically recompiled with PS2Recomp. Drawn by the video card with PCSX2's GS, VU1 by PCSX2's microVU: smooth 60 FPS, up to 8x, 16:9 and 21:9, wider field of view, a cleaner picture without blur and grain. The whole game played to the end. Discs: European (5 languages), its Russian translation, American.",
+    "license": "GPL-3.0",
+    "stars": 66,
+    "release": "v2.9.5",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "ShadowOfRome-2.9.5-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

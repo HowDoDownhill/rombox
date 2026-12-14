@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "GaetanVigner/TDURewrite",
+  "name": "TDURewrite",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:pc-port"
+    ],
+    "description": "Test Drive Unlimited (Xbox 360, 2006), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+    "license": null,
+    "stars": 0,
+    "release": "v2026.11.27",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "TDURewrite-v2026.11.27-windows-x64-standalone.zip",
+      "linux": "TDURewrite-v2026.11.27-linux-x64-standalone.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Dimi42FR/OcaDim",
+  "name": "OcaDim",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation"
+    ],
+    "description": "Récompilation native d'Ocarina of Time sur PC, depuis ta propre copie du jeu. Fork de Longshot : frame generation AMD (FSR) dans le jeu, correctifs au-delà de 60 fps, leviers CPU mesurés, Setup qui compile chez le joueur. Windows x64 · GPL-3.0 · aucune donnée de jeu.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.0.6",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "OcaDimSetup-0.0.6.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

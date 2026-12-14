@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "TekRantGaming/cartoon-network-racing-recompiled",
+  "name": "cartoon-network-racing-recompiled",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Cartoon Network Racing (PlayStation 2, USA and Europe) via static recompilation, with the TRG launcher: 16:9, up to 4K, up to 165 FPS. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "v1.0.0",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "CartoonNetworkRacing-v1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

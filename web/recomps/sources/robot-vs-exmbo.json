@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "azlekayn/Robot-vs-exMBO",
+  "name": "Robot-vs-exMBO",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "PC port runtime for your own copy of MOBILE SUIT GUNDAM EXTREME VS. MAXIBOOST ON (no game files included)",
+    "license": "GPL-2.0",
+    "stars": 9,
+    "release": "v0.8.0-rc11",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "Robot-vs-exMBO-windows.zip",
+      "linux": "Robot-vs-exMBO-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

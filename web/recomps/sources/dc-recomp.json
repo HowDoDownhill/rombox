@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "TheBozos/DC_Recomp",
+  "name": "DC_Recomp",
+  "game": "Dark Cloud",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Dark Cloud (NTSC-U, SCUS-97111) static recompilation with PS2Recomp: configs, scripts, notes (no game data)",
+    "license": "NOASSERTION",
+    "stars": 26,
+    "release": "v0.8.4",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "DC_Recomp-0.8.4-bozo.zip",
+      "linux": "DC_Recomp-0.8.4-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "secretpray/burnout-revenge",
+  "name": "burnout-revenge",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Unofficial native Burnout Revenge (Xbox 360, USA) port for Apple silicon Macs (macOS 15+). Static recompilation, up to 4K rendering via Vulkan/MoltenVK, controller support and experimental online play. Requires your own USA Xbox 360 ISO; no game data included. Based on SpeedBreaker.",
+    "license": "GPL-3.0",
+    "stars": 27,
+    "release": "v0.1.29",
+    "released": "2026-10-29",
+    "files": {
+      "linux": "BurnoutRevenge-0.1.29-linux-x86_64-app.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

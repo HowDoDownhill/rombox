@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "kuraeow/ultratears",
+  "name": "ultratears",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Unofficial native PC and Steam Deck port of Tears of the Kingdom 1.4.3 using static recompilation. Builds locally from the player's own extracted game dump; no game files included.",
+    "license": "GPL-3.0",
+    "stars": 1003,
+    "release": "v0.4.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "UltraTears-0.4.0-windows-x86_64.zip",
+      "linux": "UltraTears.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

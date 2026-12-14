@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "timbo722/ZLAA",
+  "name": "ZLAA",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "The Legend of Zelda: Link's Awakening (Switch) recompiled to run natively on Android",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v0.5.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ZLAA-Builder-0.5.0-windows.zip",
+      "linux": "ZLAA-Builder-0.5.0-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

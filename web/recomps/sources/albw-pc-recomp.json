@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "LinkFarore/ALBW-PC-Recomp",
+  "name": "ALBW-PC-Recomp",
+  "game": null,
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A native PC recompilation of The Legend of Zelda: A Link Between Worlds (3DS): one screen, widescreen, any resolution.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.9.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ALBW-PC-Recomp-v0.9.3-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

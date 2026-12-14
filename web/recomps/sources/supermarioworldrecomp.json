@@ -1,0 +1,11 @@
+{
+  "status": "listed",
+  "repo": "mstan/SuperMarioWorldRecomp",
+  "name": "SuperMarioWorldRecomp",
+  "game": "Super Mario World",
+  "origin": "snes",
+  "igdb": null,
+  "cleared": [
+    "3a24d6c1994e17ccb7d6e9e55573b3b49931157e4b4cc96e2467168fb9fbfe07"
+  ]
+}

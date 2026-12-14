@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "idevslop/mass-attack-recomp",
+  "name": "mass-attack-recomp",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Mass Attack Recomp: a native PC port of Kirby Mass Attack (Nintendo DS), built with static recompilation. Bring your own USA ROM. No BIOS dump required.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.2",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "MassAttackRecomp-0.1.2-Windows-x64.zip",
+      "linux": "MassAttackRecomp-0.1.2-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

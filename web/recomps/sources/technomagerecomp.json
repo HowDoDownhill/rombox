@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "GameRecomp/TechnoMageRecomp",
+  "name": "TechnoMageRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of TechnoMage",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.0.6",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "TechnoMageRecomp-converter-windows-x86_64.zip",
+      "linux": "TechnoMageRecomp-converter-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kensaiken/TvC-Stars",
+  "name": "TvC-Stars",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "TvC Stars: port nativo para PC de Tatsunoko vs. Capcom (Wii) por recompilación estática. Sin archivos del juego.",
+    "license": "NOASSERTION",
+    "stars": 91,
+    "release": "v0.4.3",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "TvC_Stars_Instalador_v0.4.3.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

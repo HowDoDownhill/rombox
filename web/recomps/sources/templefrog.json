@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "devall96/TempleFrog",
+  "name": "TempleFrog",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Frogger's Adventures: Temple of the Frog (GBA) for Windows, Linux, Steam Deck and Mac: a static recompilation with enhanced audio, filters, save states, rewind, controller support and five languages. Bring your own ROM and BIOS. Made with AI (Claude).",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.2.2",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "TempleFrog-0.2.2-windows-x64.zip",
+      "linux": "TempleFrog-0.2.2-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

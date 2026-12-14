@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "PaulCombal/mw2-recompiled",
+  "name": "mw2-recompiled",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules",
+      "topic:recompilation"
+    ],
+    "description": "Call of Duty: Modern Warfare 2 (2009) for Xbox 360 recompiled for Windows & Linux",
+    "license": "GPL-3.0",
+    "stars": 241,
+    "release": "v0.9.9",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "mw2-v0.9.9-windows.zip",
+      "linux": "mw2-v0.9.9-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

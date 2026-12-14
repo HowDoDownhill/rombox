@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "bryantmh/rush2recompiled",
+  "name": "Rush 2 Recompiled",
+  "game": "Rush 2: Extreme Racing USA",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "A recompilation of the N64 Classic: Rush 2",
+    "license": null,
+    "stars": 81,
+    "release": "v1.0.65",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Rush2Recompiled-1.0.65.zip",
+      "linux": "Rush2Recompiled-1.0.65-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "cleared": [
+    "c9b3e30a16b3267a6ae9aedffad2f91dc545dbcd28ec81491fae6f5e937ac70b"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "bmbelo87/decomp-it-up-Zero",
+  "name": "ZeroReconstructed",
+  "game": "Pump It Up: Zero",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 12,
+    "release": "v0.3.0",
+    "released": "2026-10-11",
+    "files": {
+      "windows": "decomp-it-up-Zero-win64.zip",
+      "linux": "PumpyReconstructed-v0.3.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

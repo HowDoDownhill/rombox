@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Llamapixels/TenchuRFDRecomp",
+  "name": "TenchuRFDRecomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Tenchu: Return from Darkness - HoloCatt Recomp Project: work-in-progress static recompilation of Tenchu: Return from Darkness (original Xbox) for Windows. Bring your own disc image: no game files included.",
+    "license": "NOASSERTION",
+    "stars": 38,
+    "release": "v0.1.6-alpha",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "TenchuRFD-0.1.6-alpha-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

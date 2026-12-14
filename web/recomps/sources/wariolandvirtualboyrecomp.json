@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "GameRecomp/WarioLandVirtualBoyRecomp",
+  "name": "WarioLandVirtualBoyRecomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of Wario Land for VirtualBoy",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "WarioLandVirtualBoyRecomp-converter-windows.zip",
+      "linux": "WarioLandVirtualBoyRecomp-converter-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

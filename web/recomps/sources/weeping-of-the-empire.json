@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "daniel-madrid-07/weeping-of-the-empire",
+  "name": "weeping-of-the-empire",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Zelda: Tears of the Kingdom (TotK) 1.0.0 recompiled to native Windows and Vulkan. Frame cap up to 240, DLSS option, mouse and keyboard. Open source, mostly written by AI agents. You build it from your own dump; no game files included. Measured on one PC so far.",
+    "license": "MIT",
+    "stars": 355,
+    "release": "v0.1.10.1",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "Weeping-of-the-Empire-Setup-v0.1.10.1.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale",
+      "only installers"
+    ]
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "gamboozino/ngbrecomp",
+  "name": "ngbrecomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Ninja Gaiden Black (Xbox, 2005) statically recompiled into native Linux, Windows and Android, drawn by its own Vulkan renderer. A steady 60 fps, widescreen and ultrawide, keyboard and mouse, touch controls on Android, Steam Deck ready. Bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 445,
+    "release": "v1.1.6",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "NinjaGaidenBlack-windows-x64.zip",
+      "linux": "NinjaGaidenBlack-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

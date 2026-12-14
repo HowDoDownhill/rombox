@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "novapowers0/BloodyRoar2Recomp",
+  "name": "Bloody Roar II Recompiled",
+  "game": "Bloody Roar II",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "PSX recompilation of Bloody Roar II (SLES-01722 EU / SCUS-94424 USA). Anti-copyright: bring your own disc. Dual-region builds, from-scratch widescreen + curated mods.",
+    "license": "MIT",
+    "stars": 105,
+    "release": "v0.7.1",
+    "released": "2026-09-26",
+    "files": {
+      "windows": "BloodyRoar2-v0.7.1.zip",
+      "linux": "BloodyRoar2-linux-x64-0.7.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

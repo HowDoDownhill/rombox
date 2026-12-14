@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "BrewSparrow/ArmyOfTwoTDC-Recomp",
+  "name": "ArmyOfTwoTDC-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules"
+    ],
+    "description": "Army of Two The Devil's Cartel Xbox 360 Recomp Project",
+    "license": null,
+    "stars": 58,
+    "release": "1.7",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Ao2TDC-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

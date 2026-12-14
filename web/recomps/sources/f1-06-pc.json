@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "KevinL50-sysadmin/F1-06-PC",
+  "name": "F1-06-PC",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of Formula One 06 (PS2, PAL) by static recompilation. GPU rendering, PC options in the game's menus, wheel support, photo mode. Free fan project, not affiliated; bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v1.4.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "F1-06-PC-v1.4.0-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

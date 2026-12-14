@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "TalhaMudo/NFSU2Recomp",
+  "name": "NFSU2Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Play Need for Speed: Underground 2 natively on Apple Silicon Macs (M1+). Static recompilation of the PC game (x86, Direct3D 9) to ARM64 + Metal: no Wine, CrossOver or emulator; 119 fps vs 10-15 fps under Wine. Bring your own copy; no game code or assets included.",
+    "license": "NOASSERTION",
+    "stars": 392,
+    "release": "v2.8-2026.12.02",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "NFSU2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

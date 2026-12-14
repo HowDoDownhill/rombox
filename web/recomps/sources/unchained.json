@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "devall96/Unchained",
+  "name": "Unchained",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Whiplash (original Xbox, 2003) as a native Windows and Linux PC port: a static recompilation with full resolution, real widescreen, Vulkan, FSR 1 and controller prompts. Bring your own copy of the game. Made with AI (Claude).",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "v0.1.4",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Unchained-0.1.4-Windows-x64.zip",
+      "linux": "Unchained-0.1.4-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

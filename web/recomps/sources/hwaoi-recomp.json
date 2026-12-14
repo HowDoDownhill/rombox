@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Alano6678/hwaoi-recomp",
+  "name": "hwaoi-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Experimental Hyrule Warriors: Age of Imprisonment recompilation for Windows, with a local NUP compiler. Non-60 FPS modes accelerate gameplay; higher resolutions are unstable.",
+    "license": "GPL-3.0",
+    "stars": 138,
+    "release": "v0.1.0-alpha.7",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "HWAoI-Compiler-Windows-x64.zip",
+      "linux": "HWAoI-Recomp-Linux-x86_64-Build-Kit.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

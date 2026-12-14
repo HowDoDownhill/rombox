@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Mango77x/MHForever",
+  "name": "MHForever",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native ports of the classic Monster Hunter games for Windows, Linux and Android, via static recompilation. Freedom, Freedom 2 and Freedom Unite (PSP), plus 4 Ultimate and 4G (3DS) in preview. No emulator. Bring your own copy.",
+    "license": "GPL-3.0",
+    "stars": 119,
+    "release": "v0.16.0",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "MHForever-0.16.0-windows-x64.zip",
+      "linux": "MHForever-0.16.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

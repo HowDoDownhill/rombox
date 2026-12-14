@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "DrummingBird1/gow-psp-recomp",
+  "name": "gow-psp-recomp",
+  "game": null,
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native PC ports of God of War: Chains of Olympus and Ghost of Sparta (PSP) by static recompilation. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 244,
+    "release": "v1.7.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "GoW_PSP_Launcher-v1.7.0.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

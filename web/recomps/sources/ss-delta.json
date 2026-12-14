@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "vita-recomps/ss-delta",
+  "name": "ss-delta",
+  "game": "Soul Sacrifice Delta",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "A native port of Soul Sacrifice Delta (PS Vita, v1.30)",
+    "license": "NOASSERTION",
+    "stars": 121,
+    "release": "v0.8.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ss-delta-v0.8.2-windows.zip",
+      "linux": "ss-delta-v0.8.2-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

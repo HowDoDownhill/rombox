@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Dittobyte/Recompia",
+  "name": "Recompia",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "A cozy life-simulation and sandbox builder with fantastical creatures (Switch 2), recompiled to run natively on Windows, Linux and macOS. Multiplayer, all events, modding, enhancements and more.",
+    "license": "GPL-3.0",
+    "stars": 1291,
+    "release": "v0.25.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Recompia-0.25.4-windows-x64.zip",
+      "linux": "Recompia-0.25.4-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

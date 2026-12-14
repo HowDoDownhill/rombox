@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "dalves408/hunter-redeemer-recomp",
+  "name": "hunter-redeemer-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Unofficial native Windows port of the Xbox game Hunter: The Reckoning - Redeemer, statically recompiled to x64. D3D11, true widescreen, up to 5x render scale, SDL3 gamepads, optional 4x hi-res texture pack. Bring your own game disc.",
+    "license": null,
+    "stars": 9,
+    "release": "v1.0.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "HunterRedeemer-v1.0.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

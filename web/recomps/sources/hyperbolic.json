@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "devall96/Hyperbolic",
+  "name": "Hyperbolic",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Dragon Ball Z: The Legacy of Goku, The Legacy of Goku II and Buu's Fury on PC from one launcher, as static recompilations with enhanced audio, HQx upscaling, widescreen, save states, rewind and controller support. Bring your own ROMs and BIOS.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "Hyperbolic-0.1.1-windows-x64.zip",
+      "linux": "Hyperbolic-0.1.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

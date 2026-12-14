@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "sonicnext-dev/MarathonRecomp",
+  "name": "MarathonRecomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "XenonRecomp filename:.gitmodules",
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "An unofficial PC port of the Xbox 360 version of Sonic the Hedgehog (2006) created through the process of static recompilation",
+    "license": "GPL-3.0",
+    "stars": 1055,
+    "release": "v1.0.1",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "MarathonRecomp-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

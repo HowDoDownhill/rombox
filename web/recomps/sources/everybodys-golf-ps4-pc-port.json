@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "finalpantasy/everybodys-golf-ps4-pc-port",
+  "name": "Everybody's Golf PS4 PC Port",
+  "game": "Everybody's Golf",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:pc-port"
+    ],
+    "description": "Everybody's Golf (Hot Shots Golf) PS4 port for Windows PC, playable: a full 9-hole round plays start to finish. Runs the original x86-64 game code on a PS4 HLE and Vulkan runtime. Goals: DLC unlocked, community-server online multiplayer, restored event gear, higher frame rates. Bring your own dump.",
+    "license": null,
+    "stars": 13,
+    "release": "v0.1.13",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "everybodys-golf-pc-v0.1.13-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

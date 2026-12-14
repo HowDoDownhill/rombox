@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Junior-Jones/Mega-Man-2-NES-Static-Recomp",
+  "name": "Mega Man 2 (NES) Static Recomp",
+  "game": "Mega Man 2",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Static recompilation of Mega Man 2 (NES) for Windows 10 and 11. ROM not included.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.2.3",
+    "released": "2026-11-19",
+    "files": {
+      "windows": "Mega-Man-2-NES-Static-Recomp-1.2.3-Windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

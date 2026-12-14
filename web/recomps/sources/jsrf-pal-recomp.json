@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "yacineolivier-maker/JSRF-PAL-Recomp",
+  "name": "JSRF-PAL-Recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native Windows port of Jet Set Radio Future (Xbox, PAL/Europe release) by static recompilation — XDK 4134 support for Xbox XBE Recomp. No game data included.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.1",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "JSRF.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

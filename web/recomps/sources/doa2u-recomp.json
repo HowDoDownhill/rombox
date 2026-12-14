@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "parkerallan/doa2u-recomp",
+  "name": "doa2u-recomp",
+  "game": "Dead or Alive 2 Ultimate",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recompilation"
+    ],
+    "description": "In Progress Dead or Alive 2 Ultimate PC Port ",
+    "license": null,
+    "stars": 34,
+    "release": "netplay-v1.0.1",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "DOA2U-netplay-v1.0.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

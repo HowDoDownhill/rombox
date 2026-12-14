@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "969981/totk-pc-recomp",
+  "name": "totk-pc-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.5.2",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "TotK-Setup-0.5.2-windows.zip",
+      "linux": "TotK-Setup-0.5.2-x86_64-pgo.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

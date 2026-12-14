@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "Anthonyp85/TheSuffering-Recomp",
+  "name": "TheSuffering-Recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Unofficial Original Xbox to Native Windows (D3D12) & Linux / Steam Deck (Vulkan + SDL3) static recompilation of The Suffering (USA)",
+    "license": "GPL-2.0",
+    "stars": 49,
+    "release": "v1.6.3",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "TheSuffering-Recomp-v1.6.3-win64-launcher.zip",
+      "linux": "TheSuffering-Recomp-v1.6.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

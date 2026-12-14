@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "almost-drowned-rat/Grand-Theft-Auto-2-Recompiled",
+  "name": "Grand Theft Auto 2 Recompiled",
+  "game": "Grand Theft Auto 2",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "GTA 2 (PC, 2004 freeware) statically recompiled for Linux, Windows and Android - Vulkan, no game data included",
+    "license": "MIT",
+    "stars": 79,
+    "release": "v1.3.5",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "GTA2-windows-x86_64.zip",
+      "linux": "GTA2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

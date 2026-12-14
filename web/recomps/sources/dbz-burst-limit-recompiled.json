@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "iExplosiveRage/DBZ-Burst-Limit-Recompiled",
+  "name": "DBZ-Burst-Limit-Recompiled",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "rexglue filename:.gitmodules",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Dragon Ball Z: Burst Limit Recompiled - native PC port via ReXGlue static recompilation",
+    "license": null,
+    "stars": 141,
+    "release": "v0.8.4",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "DBZ-Burst-Limit-Recompiled-v0.8.4.zip",
+      "linux": "DBZ-Burst-Limit-Recompiled-v0.8.4-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

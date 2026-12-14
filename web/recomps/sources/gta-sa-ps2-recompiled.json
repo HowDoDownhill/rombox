@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "batinium/gta-sa-ps2-recompiled",
+  "name": "gta-sa-ps2-recompiled",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation"
+    ],
+    "description": "GTA San Andreas (PS2) statically recompiled into a native program, with mod support. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 251,
+    "release": "v0.1.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "GTA-SA-PS2-Recompiled-0.1.1-Windows-x64.zip",
+      "linux": "GTA-SA-PS2-Recompiled-0.1.1-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

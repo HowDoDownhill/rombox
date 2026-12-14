@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "aoxzh/DigimonBattleChronicleRecomp",
+  "name": "Digimon Battle Chronicle Recomp",
+  "game": "Digimon Battle Chronicle",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Native static-recompilation port of Digimon Battle Chronicle / Digimon Rumble Arena 2 (GameCube, JP) to Windows, Linux and Android. No emulator; four-player; bring your own disc.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.1.1",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "DigimonBattleGC-builder-1.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

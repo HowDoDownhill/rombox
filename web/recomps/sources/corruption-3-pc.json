@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "bonllavier/Corruption_3-PC",
+  "name": "Corruption_3-PC",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows and Linux port of Metroid Prime 3: Corruption (Wii, USA) and Prime Trilogy built with static recompilation, no emulator. Play with keyboard and mouse or a gamepad, with PC visual upgrades and RetroAchievements (casual mode). Requires your own disc.",
+    "license": "GPL-3.0",
+    "stars": 121,
+    "release": "v0.1.8",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "Corruption_3-PC-v0.1.8-Trilogy-addon-win64.zip",
+      "linux": "Corruption_3-PC-v0.1.8-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lorransouzaaguiar/Digimon-World-Data-Squad-Recomp",
+  "name": "Digimon-World-Data-Squad-Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Linux & Windows port of Digimon World Data Squad (PS2, NTSC-U) by static recompilation. Widescreen, up to 4K, launcher with updates. Bring your own disc: no game files included.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DigimonDataSquad-Recomp-v1.0.0-windows-x86_64.zip",
+      "linux": "DigimonDataSquad-Recomp-v1.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

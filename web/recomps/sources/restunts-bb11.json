@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "CommonLoon102/restunts-bb11",
+  "name": "Chocolate Stunts",
+  "game": "Stunts",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Vanilla, Chocolate and SDL port for Stunts 1.1 (Brøderbund)",
+    "license": null,
+    "stars": 26,
+    "release": "v1.4.1",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "restunts-windows-x64.zip",
+      "linux": "restunts-linux-appimage-riscv64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "morpheus302/PS5_Grapnel",
+  "name": "PS5_Grapnel",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Longshot's static recompilation, ported to the jailbroken PS5. Built on your own PC, from your own copy of the game: no game files here.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "v0.2.6",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "Grapnel-Builder-0.2.6-windows-x64.zip",
+      "linux": "grapnel-toolchain-0.3.3-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

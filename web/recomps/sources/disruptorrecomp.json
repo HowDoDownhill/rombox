@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Phroster/DisruptorRecomp",
+  "name": "DisruptorRecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Disruptor (Insomniac, 1996 PS1) rebuilt as a native Windows game: 60 fps, 16:9 widescreen, mouse & keyboard, high-res graphics. Built on your PC from your own disc.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v1.0.0-rc.2",
+    "released": "2026-09-25",
+    "files": {
+      "windows": "DisruptorRecompiled-1.0.0-rc.2-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

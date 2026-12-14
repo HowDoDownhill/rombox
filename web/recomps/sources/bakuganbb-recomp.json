@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "RealAmethyst/BakuganBB-recomp",
+  "name": "BakuganBB-recomp",
+  "game": "Bakugan Battle Brawlers",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Research and development of native PC ports of Bakugan Battle Brawlers (2009) using static recompilation.",
+    "license": "BSD-3-Clause",
+    "stars": 9,
+    "release": "v0.1.0-alpha.1",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "bb-recomp-0.1.0-alpha.1-windows-x64.zip",
+      "linux": "bb-recomp-0.1.0-alpha.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

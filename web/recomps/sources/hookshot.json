@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "969981/Hookshot",
+  "name": "Hookshot",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v2.2.1-rc.sync.gd05e6ede8cde",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "HookshotBuilder.exe",
+      "linux": "Hookshot-v2.2.1-rc.sync.gd05e6ede8cde-0-g62f95747-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

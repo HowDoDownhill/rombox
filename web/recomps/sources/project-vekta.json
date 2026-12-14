@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "gustavomorinaga/project-vekta",
+  "name": "Project Vekta",
+  "game": "Killzone HD",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Unofficial native PC port of Killzone HD (PS3) by static recompilation. Builds on your PC from your own game.",
+    "license": "MIT",
+    "stars": 164,
+    "release": "v0.8.2",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "project-vekta-0.8.2-windows.zip",
+      "linux": "project-vekta-0.8.2-linux.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

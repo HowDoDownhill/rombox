@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "gooner-team/kar-recomp",
+  "host": "gitlab.com",
+  "name": "kar-recomp",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab topic:static-recompilation",
+      "gitlab topic:recompilation",
+      "gitlab search:recomp"
+    ],
+    "description": "Clean-room MIT static recompilation tooling for Kirby Air Riders (Nintendo Switch 2 -> native PC / Vulkan 1.3). Contains zero game assets, binaries, or keys.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.2.10",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "kar-recomp-0.2.10-windows-x64.zip",
+      "linux": "kar-recomp-0.2.10-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

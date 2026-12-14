@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AntisXP/Dune-2000-PS1-PC-Port",
+  "name": "Dune-2000-PS1-PC-Port",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Dune 2000 (PS1) as a native Windows game with mouse and keyboard, recompiled with PSXRecomp. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Dune2000-PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "tmcleroy/muscle-march-recomp",
+  "name": "Muscle March Recomp",
+  "game": "Muscle March",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial native PC port of Muscle March (WiiWare) via static recompilation: macOS, Linux, Steam Deck, Windows. Requires your own copy of the game. Beta.",
+    "license": "GPL-3.0",
+    "stars": 22,
+    "release": "v0.1.0-beta.5",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "MuscleMarch-windows.zip",
+      "linux": "MuscleMarch-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

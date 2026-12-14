@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "HammMannCH/HyperToken",
+  "name": "HyperToken",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "An unofficial Windows / Linux Recomp for Wacky Races Starring: Dastardly & Muttley built using ps2-native-recomp.",
+    "license": null,
+    "stars": 10,
+    "release": "SaveFix",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "HyperToken.Windows.zip",
+      "linux": "HyperToken.Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

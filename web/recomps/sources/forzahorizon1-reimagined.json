@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "FH1-ReImagined/ForzaHorizon1-ReImagined",
+  "name": "ForzaHorizon1-ReImagined",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "The 2012 Forza Horizon, native on Windows and Linux, and online again: Horizon World, leaderboards and Rivals on a public server you can also self-host. Bring your own copy.",
+    "license": "GPL-3.0",
+    "stars": 589,
+    "release": "v0.5.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ForzaHorizon1-ReImagined-0.5.0-Windows-x64.zip",
+      "linux": "ForzaHorizon1-ReImagined-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

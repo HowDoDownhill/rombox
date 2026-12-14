@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "mr-finster/vf1-recomp",
+  "name": "vf1-recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Virtua Fighter (Sega Model 1, 1993) statically recompiled for Mac, Windows and Steam Deck: up to 6x, widescreen, smooth 120 fps. Bring your own vf.zip.",
+    "license": "NOASSERTION",
+    "stars": 108,
+    "release": "v1.9.0",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "VirtuaFighterRecomp-windows.zip",
+      "linux": "VirtuaFighterRecomp-linux-arm64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

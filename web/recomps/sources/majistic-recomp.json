@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "kelvynzucco/majistic-recomp",
+  "name": "majistic-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port and static recompilation of Majin and the Forsaken Kingdom (Xbox 360) for Windows, with a focus on game preservation. Vulkan, locked 60 FPS, and 4K support.",
+    "license": "GPL-3.0",
+    "stars": 14,
+    "release": "v0.1.6",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "Majistic-Recomp-v0.1.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

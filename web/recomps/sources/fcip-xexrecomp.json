@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "TGP482/FCIP-XEXRecomp",
+  "name": "FCIP-XEXRecomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "An unofficial PC port of Far Cry Instincts: Predator via static recompilation.",
+    "license": "MIT",
+    "stars": 113,
+    "release": "V2",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "FCIP-XEXRecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

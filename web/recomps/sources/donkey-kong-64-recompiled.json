@@ -1,0 +1,11 @@
+{
+  "status": "listed",
+  "repo": "Rainchus/Donkey-Kong-64-Recompiled",
+  "name": "Donkey Kong 64: Recompiled",
+  "game": "Donkey Kong 64",
+  "origin": "n64",
+  "igdb": null,
+  "cleared": [
+    "bfde3985365247f083ee47568b496eaf8a4a0845155a95802bc8f4a4871c60d5"
+  ]
+}

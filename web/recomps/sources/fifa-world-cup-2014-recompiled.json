@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "HossEz/fifa-world-cup-2014-recompiled",
+  "name": "fifa-world-cup-2014-recompiled",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "2014 FIFA World Cup Brazil (Xbox 360) running natively on Windows. An unofficial recompilation, played from your own copy of the game.",
+    "license": "BSD-3-Clause",
+    "stars": 115,
+    "release": "v0.3.2",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "fifa-world-cup-2014-recompiled-0.3.2-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

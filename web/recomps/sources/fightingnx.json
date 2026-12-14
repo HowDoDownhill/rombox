@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "berio23/FightingNX",
+  "name": "FightingNX",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Fight Night Champion (Xbox 360) running natively on Nintendo Switch: static recompilation with a one-click Windows installer. Bring your own game; no game files included.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "tools-2",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "FightingNX-tools-2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

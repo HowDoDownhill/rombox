@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "Jstar269/Nakagawa-Recomp",
+  "name": "Nakagawa Recomp",
+  "game": "Hot Shots Tennis: Get a Grip",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Static Recomp for Hot Shots Tennis Get a Grip, LittleBigPlanet, Star Wars Battlefront Elite Squadron and countless other PSP games. Works on Windows with plans for more platforms. ",
+    "license": "GPL-3.0",
+    "stars": 52,
+    "release": "v0.0.4",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "nakagawa-recomp-0.0.4-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

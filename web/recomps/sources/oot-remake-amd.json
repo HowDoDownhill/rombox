@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "gokmenceylann/OOT-REMAKE-AMD",
+  "name": "OOT-REMAKE-AMD",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Open-source Zelda: Ocarina of Time Recompiled (OOTR) testing on Windows Vulkan with Mako 4.1.1 and AMD FSR 4.1.2. RX 6700M reports and open performance issues.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.2.0-rc.4",
+    "released": "2026-11-16",
+    "files": {
+      "windows": "OOT-REMAKE-AMD-v0.2.0-rc.4-game-import-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true
+}

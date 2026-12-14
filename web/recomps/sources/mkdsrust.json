@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CameronStorer/MKDSrust",
+  "name": "MKDSrust",
+  "game": null,
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Mario Kart DS native PC and Android port: a static recompilation and decompilation in Rust, with widescreen and mods. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "v2.6.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "MKDSrust-windows-x64.zip",
+      "linux": "MKDSrust-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

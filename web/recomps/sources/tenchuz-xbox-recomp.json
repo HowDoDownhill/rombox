@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Aulcreen/TenchuZ-Xbox-Recomp",
+  "name": "TenchuZ-Xbox-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Tenchu Z on PC and Mac: recompiled from the Xbox 360, with its own native renderer and Steam online play. Own copy required.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "TenchuZ-Setup-v0.1.0.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

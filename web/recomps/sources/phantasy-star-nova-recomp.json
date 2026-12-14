@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "aggc01/phantasy-star-nova-recomp",
+  "name": "phantasy-star-nova-recomp",
+  "game": null,
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Fork of Project Nativ (TheLostPantheon/nativ) focused on Phantasy Star Nova: the Japanese PS Vita game recompiled as a native Windows program, with English, 60 FPS and HD. Bring your own game.",
+    "license": "GPL-2.0",
+    "stars": 40,
+    "release": "v0.1.0-beta.4",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "Phantasy-Star-Nova-Recomp-0.1.0-beta.4-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

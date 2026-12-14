@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "arelkair/wiiparty-recomp",
+  "name": "Wii Party Recomp",
+  "game": "Wii Party",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Static recompilation of Wii Party for native PC. Requires your own legally obtained copy of the game; no copyrighted assets included.",
+    "license": "GPL-3.0",
+    "stars": 36,
+    "release": "v0.1.29-alpha",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "wiipartyrecomp-offline-windows.zip",
+      "linux": "wiipartyrecomp-launcher-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

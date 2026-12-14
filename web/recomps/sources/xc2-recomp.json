@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AksharDP/xc2-recomp",
+  "name": "xc2-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Static recompilation of Xenoblade Chronicles 2 to native Windows x86-64, with a Vulkan renderer. Game files not included.",
+    "license": "MIT",
+    "stars": 454,
+    "release": "v0.1.15",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "XC2-Setup-0.1.15-windows.zip",
+      "linux": "XC2-Setup-0.1.15-linux.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

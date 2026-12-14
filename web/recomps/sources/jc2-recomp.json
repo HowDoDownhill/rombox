@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "TheBozos/JC2_Recomp",
+  "name": "JC2_Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Jade Cocoon 2 (NTSC-U, SLUS-20309): a native PC port by static recompilation on BozoEngine, no PS2 emulation. Code, tools and notes only (no game data)",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.1.1",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "JC2_Recomp-0.1.1-bozo.zip",
+      "linux": "JC2_Recomp-0.1.1-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

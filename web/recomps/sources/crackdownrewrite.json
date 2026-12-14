@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "GaetanVigner/CrackdownRewrite",
+  "name": "Crackdown Recompiled",
+  "game": "Crackdown",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Crackdown (Xbox 360, 2007), statically recompiled to native PC code and rewritten step by step onto Any360: no emulation left at the end. Progress and roadmap inside; no game data.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "release": "v2026.11.26",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "CrackdownRewrite-v2026.11.26-windows-x64-standalone.zip",
+      "linux": "CrackdownRewrite-v2026.11.26-linux-x64-standalone.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

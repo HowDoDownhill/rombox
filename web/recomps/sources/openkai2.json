@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "7v0biscuit/OpenKai2",
+  "name": "OpenKai2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation"
+    ],
+    "description": "A Native Windows Port of ALL Dragon Ball Z: Budokai Games  (Early Access) ",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.9.6.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "OpenKai2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

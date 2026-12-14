@@ -1,0 +1,24 @@
+{
+  "status": "new",
+  "repo": "BanhMi93P/sleeping-dogs-nx",
+  "name": "sleeping-dogs-nx",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "A native Nintendo Switch port of the Xbox 360 version of Sleeping Dogs (2012)",
+    "license": "GPL-3.0",
+    "stars": 30,
+    "release": "v1.0.6",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "sleeping-dogs-nx-v1.0.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "jlagedo/dreams-to-reality-re",
+  "name": "Dreams to Reality, recompiled",
+  "game": "Dreams to Reality",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of Dreams to Reality (Cryo, 1997) for modern PCs: the Windows game lifted to C, with a GPU renderer, SDL3, a disc-image launcher, smooth motion, Cryo's restored level editor and a browser demo. Bring your own discs.",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v0.2.0",
+    "released": "2026-10-13",
+    "files": {
+      "windows": "DreamsToReality-v0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

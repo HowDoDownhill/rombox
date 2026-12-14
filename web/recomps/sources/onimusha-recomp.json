@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "TheBozos/Onimusha_Recomp",
+  "name": "Onimusha_Recomp",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Onimusha: Warlords (PS2, SLUS-20018), statically recompiled on BozoEngine",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "v0.5.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "Onimusha_Recomp-0.5.0-bozo.zip",
+      "linux": "Onimusha_Recomp-0.5.0-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

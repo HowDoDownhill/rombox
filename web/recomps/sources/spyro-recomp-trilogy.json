@@ -1,0 +1,36 @@
+{
+  "status": "new",
+  "repo": "leoncon99/Spyro-Recomp-Trilogy",
+  "name": "Spyro-Recomp-Trilogy",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "filename:.recomp.json",
+      "filename:.recomp.json",
+      "filename:.recomp.json",
+      "filename:.recomp.json",
+      "filename:.recomp.json",
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A non-commercial fan project dedicated to recompiling all three original Spyro the Dragon games for PlayStation 1, with support for both PAL and NTSC versions.",
+    "license": "NOASSERTION",
+    "stars": 50,
+    "release": "v0.10.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "SpyroRecompTrilogy-0.10.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

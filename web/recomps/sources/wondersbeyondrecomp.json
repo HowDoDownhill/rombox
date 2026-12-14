@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "eliasm4r/WondersBeyondRecomp",
+  "name": "WondersBeyondRecomp",
+  "game": null,
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "WondersBeyondRecomp: PokéPark 2: Wonders Beyond running natively on PC (static recompilation of the Wii game, up to 240 fps, 21:9, HD textures)",
+    "license": "GPL-3.0",
+    "stars": 33,
+    "release": "v0.8.0-alpha",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "WondersBeyondRecomp-Setup-Windows.zip",
+      "linux": "WondersBeyondRecomp-Setup-Linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

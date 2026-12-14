@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "maxevans60/cm0102-bosman-edition",
+  "name": "cm0102-bosman-edition",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Championship Manager 01/02 rebuilt to run natively on Mac, Windows, Linux and Steam Deck. Unofficial fan port.",
+    "license": "GPL-3.0",
+    "stars": 114,
+    "release": "v0.8.6",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "CM0102-Bosman-Edition-0.8.6-Setup.exe",
+      "linux": "CM0102-Bosman-Edition-0.8.6-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

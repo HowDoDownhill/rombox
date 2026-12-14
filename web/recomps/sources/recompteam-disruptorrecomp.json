@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "RecompTeam/DisruptorRecomp",
+  "name": "DisruptorRecomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Disruptor (PlayStation, 1996) recompiled for Windows and Linux: widescreen, 60 FPS, up to 8x resolution, mouse and gamepad, RetroAchievements, and much more",
+    "license": "MIT",
+    "stars": 38,
+    "release": "v0.21.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "DisruptorRecomp-win-Portable.zip",
+      "linux": "DisruptorRecomp-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

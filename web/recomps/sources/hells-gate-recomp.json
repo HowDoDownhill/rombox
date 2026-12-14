@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "florinp93/hells-gate-recomp",
+  "name": "hells-gate-recomp",
+  "game": "Dante's Inferno",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Xbox 360 to PC port of Dante's Inferno using ReXGlue (static recompilation)",
+    "license": null,
+    "stars": 1029,
+    "release": "v0.8.8-beta",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "DantesInfernoInstaller.exe",
+      "linux": "HellsGate-0.8.8-beta-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

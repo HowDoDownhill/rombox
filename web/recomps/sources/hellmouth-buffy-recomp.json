@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "djrobson5/Hellmouth-buffy-recomp",
+  "name": "Hellmouth-buffy-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation"
+    ],
+    "description": "Buffy the Vampire Slayer (Xbox, 2002) running natively on Apple Silicon Macs and Windows, by static recompilation, with built-in achievements. Bring your own disc: no game files included.",
+    "license": "MIT",
+    "stars": 20,
+    "release": "v0.5.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Hellmouth-0.5.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

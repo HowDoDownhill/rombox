@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "saulob/catherine-full-body-pc",
+  "name": "Catherine: Full Body PC Port",
+  "game": "Catherine: Full Body",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Catherine: Full Body native PC port for Windows and Linux/Steam Deck, with up to 240 FPS, online multiplayer, Brazilian Portuguese translation, TRG launcher and modern graphics options",
+    "license": "GPL-2.0",
+    "stars": 49,
+    "release": "v0.1.1",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "CatherineFullBodyPC-v0.1.1-windows-x64.zip",
+      "linux": "CatherineFullBodyPC-v0.1.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

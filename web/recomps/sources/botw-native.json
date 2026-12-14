@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "ryderclanky/BotW-Native",
+  "name": "BotW-Native",
+  "game": null,
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Breath of the Wild (Wii U, v1.5.0) statically recompiled to a native Windows program with a Vulkan renderer. ",
+    "license": "MIT",
+    "stars": 413,
+    "release": "v0.1.2",
+    "released": "2026-10-31",
+    "files": {
+      "windows": "BotW-Native-v0.1.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

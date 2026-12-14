@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "erikgaspar/pulseman-recomp",
+  "name": "pulseman-recomp",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Pulseman (Mega Drive, 1994, Game Freak) rodando nativo no Windows: widescreen, 60 fps, saves, filtros de TV e menus em PT/EN/ES. Não inclui arquivos do jogo: use a sua ROM original.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v1.4.1",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "Pulseman-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

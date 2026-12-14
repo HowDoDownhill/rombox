@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "GTTeancum/SotE-Recomp",
+  "name": "Shadows of the Empire: Recompiled",
+  "game": "Star Wars: Shadows of the Empire",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "Playable static recompilation of Star Wars: Shadows of the Empire for Nintendo 64",
+    "license": "MIT",
+    "stars": 78,
+    "release": "0.9.9",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "SotE-Recomp-0.9.9.zip",
+      "linux": "SotE-Recomp-0.9.9-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

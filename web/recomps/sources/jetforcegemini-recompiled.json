@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "VibinToast/JetForceGemini-Recompiled",
+  "name": "JFG Recomp",
+  "game": "Jet Force Gemini",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "Jet Force Gemini on the N64 ported to PC & Steam Deck. Supports Mouse & Keyboard, 60+ FPS and HD texture support. 100% Playable.",
+    "license": "GPL-3.0",
+    "stars": 53,
+    "release": "v1.3.2",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "JFG-1.3.2-windows-x64-portable.zip",
+      "linux": "JFG-1.3.2-linux-x86_64-portable.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "MTG9T4/strikers-recomp",
+  "name": "strikers-recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Static recompilation of Mario Strikers: Battle League to native Windows. Bring your own game: setup takes the ExeFS and RomFS you extracted from your own Switch; no game code, data, artwork or keys included, and nothing is decrypted.",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "v0.3.0-rc.2",
+    "released": "2026-12-04",
+    "files": {
+      "linux": "StrikersRecomp-0.3.0-rc.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true
+}

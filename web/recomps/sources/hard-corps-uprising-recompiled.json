@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "saulob/hard-corps-uprising-recompiled",
+  "name": "Hard Corps: Uprising PC Port",
+  "game": "Hard Corps: Uprising",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Hard Corps: Uprising native PC port via static recompilation, the Xbox 360 XBLA Contra spin-off, with TRG launcher",
+    "license": "GPL-2.0",
+    "stars": 96,
+    "release": "v0.7.1",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "HardCorpsUprising-v0.7.1-windows-x64.zip",
+      "linux": "HardCorpsUprisingRecompiled-v0.7.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

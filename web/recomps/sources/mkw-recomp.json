@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "adriadam10/mkw-recomp",
+  "name": "mkw-recomp",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Static recompilation of Mario Kart World (Nintendo Switch 2) to a native PC program",
+    "license": "MIT",
+    "stars": 2203,
+    "release": "v0.1.25",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "mkw-recomp-0.1.25-windows-x64-noavx2.zip",
+      "linux": "mkw-recomp-0.1.25-x86_64-noavx2.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Junior-Jones/SimCity-SNES-Static-Recomp",
+  "name": "SimCity SNES Static Recomp",
+  "game": "SimCity",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation"
+    ],
+    "description": "Static recompilation of SimCity (SNES) for Windows 10 and 11. ROM not included.",
+    "license": null,
+    "stars": 8,
+    "release": "v2.0.1",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "SimCity-SNES-Static-Recomp-2.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "status": "new",
+  "repo": "760hdz-creator/Project-Blacklist-360",
+  "name": "Project-Blacklist-360",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Tom Clancy's Splinter Cell: Blacklist (Xbox 360) static recompilation to native PC",
+    "license": "GPL-3.0",
+    "stars": 29,
+    "release": "v0.1.2",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "BlacklistRecomp-0.1.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

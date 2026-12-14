@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "astromaddie/mariokart64-vr",
+  "name": "mariokart64-vr",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "N64ModernRuntime filename:.gitmodules"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0",
+    "released": "2026-10-11",
+    "files": {
+      "linux": "MarioKart64VR-0.1.0-linux-arm64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

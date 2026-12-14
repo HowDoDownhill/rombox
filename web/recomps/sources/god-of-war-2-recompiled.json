@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "almost-drowned-rat/God-of-War-2-Recompiled",
+  "name": "God of War II Recompiled",
+  "game": "God of War II",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Static recompilation of God of War II (PS2, Europe/PAL) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "v0.5.2",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "GoW2-windows-x86_64.zip",
+      "linux": "GoW2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

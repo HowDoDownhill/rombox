@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "miroslavdanutalexandru-alt/Resistance3Port",
+  "name": "Resistance 3 Port",
+  "game": "Resistance 3",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Resistance 3 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, ultrawide, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
+    "license": "NOASSERTION",
+    "stars": 110,
+    "release": "v0.4.2-beta",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Resistance3Port-0.4.2-beta-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

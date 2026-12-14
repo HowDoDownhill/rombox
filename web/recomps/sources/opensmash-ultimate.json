@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "OpenSmash-Ultimate/OpenSmash-Ultimate",
+  "name": "OpenSmash-Ultimate",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Super Smash Bros. Ultimate as a native PC program by static recompilation: WindowSmash and ssbu-recomp merged. Bring your own dump. Discord: discord.gg/pkgyYGf3YB",
+    "license": "GPL-3.0",
+    "stars": 422,
+    "release": "v0.5.9",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "opensmash-runtime-windows-x86-64-v2.zip",
+      "linux": "OpenSmash-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

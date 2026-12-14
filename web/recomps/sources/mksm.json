@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lagando/MKSM",
+  "name": "MKSM",
+  "game": null,
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of Mortal Kombat: Shaolin Monks (PS2) to native PC code with PS2Recomp. With RPG mode and 68 characters (experimental). Vulkan GS renderer, VU1 JIT. No game data included: bring your own copy.",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v1.8",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "ShaolinMonksRPG-Windows.zip",
+      "linux": "ShaolinMonksRPG-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

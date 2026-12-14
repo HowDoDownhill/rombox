@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "fishy2964-sys/Ssbu-web",
+  "name": "Ssbu-web",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "A cool project!",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "launcher-main",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "OpenSmash.exe"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

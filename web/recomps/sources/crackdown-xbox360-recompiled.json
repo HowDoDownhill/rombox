@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "saulob/crackdown-xbox360-recompiled",
+  "name": "Crackdown Recompiled",
+  "game": "Crackdown",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Crackdown native PC port via static recompilation, with high frame rates, 4K rendering, ultrawide support, offline achievements, language selection, TRG launcher, and experimental Linux/Steam Deck support",
+    "license": "GPL-2.0",
+    "stars": 169,
+    "release": "v1.0.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Crackdown-v1.0.0-windows-x64.zip",
+      "linux": "CrackdownRecompiled-v1.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

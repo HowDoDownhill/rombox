@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "crabsmack/xmen2-pc",
+  "name": "xmen2-pc",
+  "game": null,
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "X-Men 2: Clone Wars (Genesis) as a native PC game, from a full decompilation: widescreen, high frame rate, up to 4 players on one PC or online (rollback netplay). Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 48,
+    "release": "v1.7.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "xmen2-native-windows.zip",
+      "linux": "xmen2-native-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/diddykongracing",
+  "name": "diddykongracing",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Native Windows port of Diddy Kong Racing (N64), statically recompiled with N64Recomp and rendered with RT64. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "release": "v0.3.0",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "DKR-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  }
+}

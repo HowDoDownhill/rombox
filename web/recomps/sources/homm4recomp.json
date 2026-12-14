@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "GameRecomp/HoMM4Recomp",
+  "name": "HoMM4Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Static recompilation of Heroes of Might and Magic IV",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.1",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "HoMM4Recomp-converter-windows-x86_64.zip",
+      "linux": "HoMM4Recomp-converter-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

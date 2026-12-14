@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "griches/PS5_MarioGalaxy",
+  "name": "PS5_MarioGalaxy",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Super Mario Galaxy on the PlayStation 5: Nebula's static recompilation on a Win32 compatibility layer, Direct3D 12 on vkd3d and RADV",
+    "license": "GPL-3.0",
+    "stars": 29,
+    "release": "v1.1.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "SuperMarioGalaxy-PS5-Builder-1.1.0-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}

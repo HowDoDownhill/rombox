@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "finalpantasy/ffx-rust",
+  "name": "ffx-rust",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Final Fantasy X in Rust: a 64-bit PC port of the FFX HD Remaster rebuilt from the original game, checked frame for frame against it, with an FPS unlock, fixes, VR and full modding tools. Bring your own Steam copy.",
+    "license": "Apache-2.0",
+    "stars": 9,
+    "release": "v0.1.0-test2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "ffx-rust-v0.1.0-test2-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

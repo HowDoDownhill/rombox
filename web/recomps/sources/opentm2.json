@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Tokatta007/OpenTM2",
+  "name": "OpenTM2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "A PC port of Twisted Metal 2 (PlayStation, 1996)",
+    "license": "NOASSERTION",
+    "stars": 75,
+    "release": "v1.1.21",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "OpenTM2-v1.1.21-Windows-x64.zip",
+      "linux": "OpenTM2-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

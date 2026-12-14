@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "miroslavdanutalexandru-alt/Resistance2Port",
+  "name": "Resistance 2 Port",
+  "game": "Resistance 2",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of Resistance 2 (PS3) by static recompilation: no emulator. RPCS3-based Vulkan renderer with DLSS/FSR and Frame Generation, 60 fps and more, keyboard and mouse, controllers, optional PC remaster extras, launcher with auto-updates. Bring your own copy; Setup builds it on your PC.",
+    "license": "NOASSERTION",
+    "stars": 99,
+    "release": "v0.4.2-beta",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Resistance2Port-0.4.2-beta-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

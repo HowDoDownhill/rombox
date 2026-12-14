@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "caesarnothere/PSNova-PC-Overhaul",
+  "name": "PSNova-PC-Overhaul",
+  "game": null,
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC controls and UI for Phantasy Star Nova Recomp: keyboard and mouse in the field, a PC HUD with the game's own art, and the mouse in every menu. Single player. Needs Phantasy Star Nova Recomp 0.1.0 Beta 4 and your own copy of the game.",
+    "license": "GPL-2.0",
+    "stars": 9,
+    "release": "v0.1.0-beta",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "psnova-pc-overhaul-0.1.0-beta.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true
+}

@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "apexJCL/blinx1-recomp",
+  "name": "blinx1-recomp",
+  "game": "BLiNX: the time sweeper",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json"
+    ],
+    "description": "BLiNX: the time sweeper — xbox recomp",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "release": "v2026.12.5",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "blinx1-wizard-v2026.12.5-windows-x64.zip",
+      "linux": "blinx1-wizard-v2026.12.5-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

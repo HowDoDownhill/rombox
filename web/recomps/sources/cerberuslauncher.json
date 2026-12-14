@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "rogeriojunior31/CerberusLauncher",
+  "name": "CerberusLauncher",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:n64recomp",
+      "topic:static-recompilation"
+    ],
+    "description": "Open-source game launcher for Windows: Steam, Epic, Xbox app and Game Pass in one library, achievements from Steam, Xbox, Epic and RetroAchievements, optional one-click PC recomps (Zelda 64: Recompiled, Ship of Harkinian and 2,000+ more) with Easy Setup, mods, save backups, RetroArch classics and Big Picture Mode. Built in Rust with Tauri + Leptos.",
+    "license": "MIT",
+    "stars": 17,
+    "release": "v0.13.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "Cerberus-Launcher_0.13.0_x64-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

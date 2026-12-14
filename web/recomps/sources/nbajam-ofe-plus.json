@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "DockingOnly/nbajam-ofe-plus",
+  "name": "nbajam-ofe-plus",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "NBA JAM: On Fire Edition (Xbox 360, 2011) running natively on Windows. Statically recompiled, up to 4K at 60, 120, 144 or 240 fps, with achievements, mods and a launcher that builds it from your own copy.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.2.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "nbajam-ofe-plus-1.2.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

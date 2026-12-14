@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "IvanBarbosaFilho/Yakuza-Dead-Souls-Recomp",
+  "name": "Yakuza-Dead-Souls-Recomp",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Yakuza: Dead Souls (PS3) recompiled into a native PC program for Windows and Linux. 60 FPS, Vulkan, no emulator. Bring your own disc (BLUS30826).",
+    "license": null,
+    "stars": 64,
+    "release": "v0.3.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "DeadSouls-Windows.zip",
+      "linux": "DeadSouls-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

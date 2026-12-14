@@ -1,0 +1,31 @@
+{
+  "status": "new",
+  "repo": "Elie-0066/SPR-Recomp-Project",
+  "name": "SPR-Recomp-Project",
+  "game": null,
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Unofficial static recompilation of Splatoon Raiders (Switch 2) to native Linux/Windows x86-64 with a Vulkan renderer. No game data included: bring your own dump.",
+    "license": "GPL-3.0",
+    "stars": 120,
+    "release": "v0.3.0",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SPR-Setup-0.3.0+b10eb9e-windows.zip",
+      "linux": "SPR-Setup-0.3.0+b10eb9e-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale",
+      "only installers"
+    ]
+  }
+}

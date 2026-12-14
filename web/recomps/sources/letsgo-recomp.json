@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "raulzrrs/letsgo-recomp",
+  "name": "letsgo-recomp",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Native Windows port of Pokémon: Let's Go, Eevee! (Switch v1.0.0) by static recompilation, built on LAS Recomp. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 350,
+    "release": "v0.7.8",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "LetsGoRecomp-0.7.8-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  }
+}

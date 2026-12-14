@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "wivi514/Dead_Rising_2_Case_West_Xenon_Recomp",
+  "name": "Dead_Rising_2_Case_West_Xenon_Recomp",
+  "game": "Dead Rising 2: Case West",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native PC port of the Xbox 360 XBLA game Dead Rising 2: Case West, by static recompilation. Windows and Linux, Vulkan, keyboard/mouse and controller. You supply your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 122,
+    "release": "v1.1.2",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "CaseWestRecomp-windows-x86_64.zip",
+      "linux": "CaseWestRecomp-linux-x86_64.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  }
+}

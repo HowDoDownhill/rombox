@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "sp00nznet/saintsrow",
+  "name": "saintsrow",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Saints Row (Xbox 360, 2006) - Static Recompilation",
+    "license": "MIT",
+    "stars": 33,
+    "release": "v0.1.0",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "SaintsRow-Installer-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  }
+}

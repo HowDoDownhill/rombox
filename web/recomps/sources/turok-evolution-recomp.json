@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "danfreitas97/turok-evolution-recomp",
+  "name": "turok-evolution-recomp",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Turok: Evolution (original Xbox, USA/NTSC) recompiled into a native PC game. Bring your own disc: the installer builds it on your machine. Launcher with widescreen, high resolution, uncapped frame rate and cheats. Windows; Linux and macOS experimental.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "turok-v1.0.0-windows-x86_64.zip",
+      "linux": "turok-v1.0.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

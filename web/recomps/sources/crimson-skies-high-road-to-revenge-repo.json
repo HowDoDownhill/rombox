@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "nacholuver1/Crimson-Skies-High-Road-To-Revenge-Repo",
+  "name": "Crimson-Skies-High-Road-To-Revenge-Repo",
+  "game": "Crimson Skies: High Road to Revenge",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port"
+    ],
+    "description": "Native Windows port of Crimson Skies: High Road to Revenge (original Xbox) via static recompilation with Xbox XBE Recomp. 30-240 fps, launcher, FXAA. No emulator, no game data: bring your own disc.",
+    "license": "MIT",
+    "stars": 63,
+    "release": "v1.19.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "CrimsonSkiesRecomp-1.19.0-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  }
+}

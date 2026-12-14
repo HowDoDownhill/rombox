@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "griches/PS5_EternalDarkness",
+  "name": "PS5_EternalDarkness",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:recompilation"
+    ],
+    "description": "Eternal Darkness: Sanity's Requiem on the PS5 (homebrew), built from Eternal Darkness Recomp and your own disc",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.9.5",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "EternalDarkness-PS5-0.9.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  }
+}
