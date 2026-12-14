@@ -1,0 +1,1183 @@
+{
+ "families": {
+  "n64recomp": {
+   "files": [
+    {
+     "path": "{install}/portable.txt",
+     "text": ""
+    }
+   ],
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "wm_option": "Fullscreen"
+      },
+      "file": "{install}/graphics.json",
+      "format": "json"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "place": [
+    {
+     "convert": "z64",
+     "from": "{input:game}",
+     "to": "{install}/{game_id}.z64"
+    }
+   ],
+   "saves": [
+    "{install}/saves",
+    "{install}/mods",
+    "{install}/mod_config",
+    "{install}/mods.json",
+    "{install}/general.json",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/sound.json"
+   ],
+   "start": {
+    "cwd": "{install}"
+   },
+   "vars": {
+    "game_id": ""
+   }
+  }
+ },
+ "format": 1,
+ "recomps": {
+  "2ship2harkinian": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "Window/Fullscreen/Enabled": "true"
+      },
+      "file": "{install}/2ship2harkinian.json",
+      "format": "json"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "place": [
+    {
+     "convert": "z64",
+     "from": "{input:game}",
+     "to": "{data}/mm.z64"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "The first start turns your Majora's Mask ROM into the game's files by itself, then the game opens. Needs the US N64 or US GameCube version.",
+   "saves": [
+    "{install}/saves",
+    "{install}/2ship2harkinian.json",
+    "{install}/mods",
+    "{install}/presets",
+    "{install}/randomizer"
+   ],
+   "start": {
+    "args": [
+     {
+      "args": [
+       "{data}/mm.z64"
+      ],
+      "if_missing": "{install}/mm.o2r"
+     }
+    ],
+    "cwd": "{install}",
+    "env": {
+     "SHIP_HOME": "{install}"
+    },
+    "program": [
+     "2ship.exe",
+     "2ship.appimage"
+    ]
+   }
+  },
+  "aerogauge-recomp": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "wm_option": "Fullscreen"
+      },
+      "file": "{data}/graphics.json",
+      "format": "json"
+     }
+    ]
+   },
+   "rating": "gold",
+   "rating_note": "Starts straight into the game."
+  },
+  "banjorecomp": {
+   "family": "n64recomp",
+   "rating": "silver",
+   "rating_note": "Press Start Game once in its menu.",
+   "vars": {
+    "game_id": "bk.n64.us.1.0"
+   }
+  },
+  "black-xberecomp": {
+   "hide": "RomBox leaves it out: a release can't be matched to its source."
+  },
+  "bloodborne-pc": {
+   "fullscreen": {
+    "env": {
+     "BB_FULLSCREEN": "1"
+    }
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Needs your game as a folder: the PS4 game with update 1.09 over it.",
+   "saves": [
+    "{install}/user/savedata"
+   ],
+   "start": {
+    "args": [
+     "--run"
+    ],
+    "cwd": "{install}",
+    "env": {
+     "BB_GAME_DIR": "{game}"
+    },
+    "program": "Bloodborne.exe"
+   }
+  },
+  "bm64recomp": {
+   "family": "n64recomp",
+   "rating": "silver",
+   "rating_note": "Press Start Game once in its menu.",
+   "vars": {
+    "game_id": "bm64_us"
+   }
+  },
+  "bmherorecomp": {
+   "family": "n64recomp",
+   "rating": "silver",
+   "rating_note": "Press Start Game once in its menu.",
+   "vars": {
+    "game_id": "bmhero"
+   }
+  },
+  "cbfd-recompiled": {
+   "config": [
+    {
+     "always": {
+      "start_game_directly": "On"
+     },
+     "file": "{install}/general.json",
+     "format": "json"
+    }
+   ],
+   "family": "n64recomp",
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "vars": {
+    "game_id": "conker.n64.us.1.0"
+   }
+  },
+  "cvlod-recomp": {
+   "family": "n64recomp",
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "window_mode": "Fullscreen"
+      },
+      "file": "{install}/graphics.json",
+      "format": "json"
+     }
+    ]
+   },
+   "place": [
+    {
+     "convert": "z64",
+     "from": "{input:game}",
+     "to": "{install}/rom.z64"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "saves": [
+    "{install}/saves",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/audio.json",
+    "{install}/cheats.cfg"
+   ],
+   "start": {
+    "env": {
+     "LOD_ZELDA_WAIT_FOR_START": "0"
+    }
+   },
+   "vars": {
+    "game_id": "castlevania2.n64.us"
+   }
+  },
+  "dino-recomp": {
+   "family": "n64recomp",
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "start": {
+    "args": [
+     "--skip-launcher",
+     "--game",
+     "dino-planet"
+    ]
+   },
+   "vars": {
+    "game_id": "dino"
+   }
+  },
+  "donkey-kong-64-recompiled": {
+   "family": "n64recomp",
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "start": {
+    "args": [
+     "--game",
+     "dk64"
+    ]
+   },
+   "vars": {
+    "game_id": "DK64"
+   }
+  },
+  "drmario64-recomp-plus": {
+   "family": "n64recomp",
+   "rating": "silver",
+   "rating_note": "Press Start Game once in its menu.",
+   "vars": {
+    "game_id": "drmario64.us"
+   }
+  },
+  "dusklight": {
+   "config": [
+    {
+     "always": {
+      "backend.skipPreLaunchUI": "false"
+     },
+     "ensure": {
+      "backend.wasPresetChosen": "true"
+     },
+     "file": "{data}/config.json",
+     "format": "json"
+    }
+   ],
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "video.enableFullscreen": "true"
+      },
+      "file": "{data}/config.json",
+      "format": "json"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "rating": "silver",
+   "rating_note": "The first time, answer the crash-report question once with the controller. After that Play goes straight into the game.",
+   "saves": [
+    "{data}"
+   ],
+   "start": {
+    "args": [
+     "{input:game}",
+     "--user-dir",
+     "{data}"
+    ],
+    "cwd": "{install}",
+    "program": [
+     "dusklight.exe",
+     "AppRun"
+    ]
+   }
+  },
+  "ghostship": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "Window/Fullscreen/Enabled": "true"
+      },
+      "file": "{install}/ghostship.cfg.json",
+      "format": "json"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "place": [
+    {
+     "convert": "z64",
+     "from": "{input:game}",
+     "to": "{data}/sm64.z64"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "The first start turns your Super Mario 64 ROM into the game's files by itself, then the game opens. Needs the US or Japanese N64 version. On Linux the first start asks two questions that need a mouse.",
+   "saves": [
+    "{install}/saves",
+    "{install}/ghostship.cfg.json",
+    "{install}/mods",
+    "{install}/randomizer",
+    "{install}/permissions.json"
+   ],
+   "start": {
+    "args": [
+     {
+      "args": [
+       "{data}/sm64.z64"
+      ],
+      "if_missing": "{install}/sm64.o2r"
+     }
+    ],
+    "cwd": "{install}",
+    "env": {
+     "SHIP_HOME": "{install}"
+    },
+    "program": [
+     "Ghostship.exe",
+     "ghostship.appimage"
+    ]
+   }
+  },
+  "goemon64recomp": {
+   "family": "n64recomp",
+   "rating": "silver",
+   "rating_note": "Press Start Game once in its menu.",
+   "vars": {
+    "game_id": "mnsg.us"
+   }
+  },
+  "harvestmoon64recomp": {
+   "family": "n64recomp",
+   "rating": "silver",
+   "rating_note": "Press Start Game once in its menu.",
+   "vars": {
+    "game_id": "harvest_moon_64"
+   }
+  },
+  "infamousreborn": {
+   "hide": "RomBox leaves it out: its programs aren't built from its source, and it has no license."
+  },
+  "larp": {
+   "fullscreen": {
+    "env": {
+     "LARP_DISPLAY_MODE": "borderless"
+    }
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "rating": "silver",
+   "rating_note": "On the first start it asks once, in its own overlay, whether to use recommended settings.",
+   "saves": [
+    "{install}/data/7952987A/saves",
+    "{install}/data/7952987A/storage",
+    "{install}/data/7952987A/settings.ini"
+   ],
+   "start": {
+    "args": [
+     "run",
+     "{game}/game_scarlett_master.exe",
+     "--execute",
+     "--",
+     "-skipToIIS"
+    ],
+    "cwd": "{install}",
+    "env": {
+     "LARP_CACHE_DIR": "{install}/cache",
+     "LARP_DATA_DIR": "{install}/data",
+     "LARP_DLSS_PATH": "{install}/bin/dlss",
+     "LARP_DS_TRIGGERS": "1",
+     "LARP_FRAME_RATE": "60",
+     "LARP_FSR_PATH": "{install}/bin/fsr",
+     "LARP_PROMPTS": "auto",
+     "LARP_TRAINER": "1"
+    },
+    "program": "bin/larp.exe"
+   }
+  },
+  "lasrecomp": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "fullscreen": "1"
+      },
+      "file": "{install}/larecomp.ini",
+      "format": "ini"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "prepare": {
+    "cwd": "{install}",
+    "done": [
+     "{install}/extracted/lasgame.dll"
+    ],
+    "env": {
+     "LARECOMP_DATA_ROOT": "{install}",
+     "LARECOMP_LAUNCHER_EXTRACT": "{input:game}",
+     "LARECOMP_NO_UPDATE_CHECK": "1"
+    },
+    "keeps_copy": true,
+    "label": "Copying your game files and building the game code",
+    "program": "lasrecomp.exe",
+    "timeout": 3600,
+    "version": "v0.6.3"
+   },
+   "rating": "gold",
+   "rating_note": "Needs your game as an extracted folder (exefs and romfs).",
+   "saves": [
+    "{install}/save",
+    "{install}/rando",
+    "{install}/larecomp.ini"
+   ],
+   "start": {
+    "args": [
+     "--play"
+    ],
+    "cwd": "{install}",
+    "env": {
+     "LARECOMP_DATA_ROOT": "{install}",
+     "LARECOMP_NO_UPDATE_CHECK": "1"
+    },
+    "program": "lasrecomp.exe"
+   }
+  },
+  "luigis-mansion-recompiled": {
+   "fullscreen": {
+    "args": [
+     "--fullscreen"
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Needs the USA disc (GLME01). The first start builds the game for your PC, which takes a minute or two.",
+   "saves": [
+    "{install}/portable"
+   ],
+   "start": {
+    "args": [
+     "--us-disc",
+     "{input:game}",
+     {
+      "args": [
+       "--setup-auto"
+      ],
+      "if_missing": "{install}/portable/game/GLME01/module.dll"
+     }
+    ],
+    "cwd": "{install}",
+    "env": {
+     "LM_PORTABLE": "1",
+     "LM_UPDATE_CHECK": "0"
+    },
+    "program": "LuigisMansionRecomp.exe"
+   }
+  },
+  "mario-party-2-recomp": {
+   "family": "n64recomp",
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "saves": [
+    "{install}/saves",
+    "{install}/mods",
+    "{install}/mod_config",
+    "{install}/mods.json",
+    "{install}/general.json",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/sound.json"
+   ],
+   "start": {
+    "args": [
+     "--boot"
+    ]
+   },
+   "vars": {
+    "game_id": "marioparty2.n64.us.1.0"
+   }
+  },
+  "mario-party-3-recomp": {
+   "family": "n64recomp",
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "saves": [
+    "{install}/saves",
+    "{install}/mods",
+    "{install}/mod_config",
+    "{install}/mods.json",
+    "{install}/general.json",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/sound.json"
+   ],
+   "start": {
+    "args": [
+     "--boot"
+    ]
+   },
+   "vars": {
+    "game_id": "marioparty3.n64.us.1.0"
+   }
+  },
+  "mario-party-recomp": {
+   "family": "n64recomp",
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "saves": [
+    "{install}/saves",
+    "{install}/mods",
+    "{install}/mod_config",
+    "{install}/mods.json",
+    "{install}/general.json",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/sound.json"
+   ],
+   "start": {
+    "args": [
+     "--boot"
+    ]
+   },
+   "vars": {
+    "game_id": "marioparty.n64.us.1.0"
+   }
+  },
+  "mariokart64recomp": {
+   "family": "n64recomp",
+   "rating": "silver",
+   "rating_note": "Press Start Game once in its menu.",
+   "vars": {
+    "game_id": "mk64.us"
+   }
+  },
+  "megaman64recompiled": {
+   "family": "n64recomp",
+   "rating": "silver",
+   "rating_note": "Press Start Game once in its menu.",
+   "vars": {
+    "game_id": "megaman.n64.us.1.0"
+   }
+  },
+  "mm3d-dekui": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "UI/fullscreen": "true"
+      },
+      "file": [
+       {
+        "if": "{install}/user/setup/ready.json",
+        "path": "{install}/user/config/qt-config.ini"
+       }
+      ],
+      "format": "ini"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "place": [
+    {
+     "from": "{input:game}",
+     "to": "{install}/game/mm3d.cci"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Goes straight into the game. The first start prepares the game for a minute before the window opens. Needs a decrypted USA Rev 1 game-card dump (.cci or .3ds).",
+   "saves": [
+    "{install}/user"
+   ],
+   "start": {
+    "cwd": "{install}",
+    "program": "Dekui.exe"
+   }
+  },
+  "nsmb-wii-multiplayer-recompilation": {
+   "config": [
+    {
+     "file": "{install}/UserData/Config.toml",
+     "format": "toml",
+     "game_path": "paths/dvd_root"
+    }
+   ],
+   "files": [
+    {
+     "path": "{install}/portable.txt",
+     "text": ""
+    }
+   ],
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "video/display_mode": "\"borderless\""
+      },
+      "file": "{install}/UserData/Config.toml",
+      "format": "toml"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Needs your disc as a folder extracted with Dolphin (USA or Europe, revision 1).",
+   "saves": [
+    "{install}/UserData",
+    "{install}/portable.txt"
+   ],
+   "start": {
+    "cwd": "{install}",
+    "env": {
+     "NSMBW_NO_UPDATE_CHECK": "1"
+    },
+    "program": "NSMBW.exe"
+   }
+  },
+  "nx2navi": {
+   "hide": "RomBox leaves it out: it is no longer kept up, and it sends players to an updater that doesn't check what it downloads."
+  },
+  "octr-nitrofueled-pc": {
+   "config": [
+    {
+     "file": "{install}/launcher.ini",
+     "format": "ini",
+     "game_path": "game_dir"
+    }
+   ],
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "fullscreen": "1"
+      },
+      "file": "{install}/bbport.ini",
+      "format": "ini"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Needs your game as one folder: the base game with update 1.21 merged in.",
+   "saves": [
+    "{install}/user/savedata",
+    "{install}/bbport.ini",
+    "{install}/launcher.ini"
+   ],
+   "start": {
+    "args": [
+     "--play"
+    ],
+    "cwd": "{install}",
+    "program": "Crash™ Team Racing Nitro-Fueled.exe"
+   }
+  },
+  "pcportastrobot": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "fullscreen": "true"
+      },
+      "file": "{install}/Build/astrohybrid-settings.json",
+      "format": "json"
+     }
+    ],
+    "env": {
+     "RECOMPLAUNCHER_MODE": "bigpicture"
+    }
+   },
+   "rating": "gold",
+   "rating_note": "The first start converts your copy once. The first game after that shows a Preparing shaders window that closes by itself."
+  },
+  "rush-2049-recomp": {
+   "family": "n64recomp",
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "saves": [
+    "{install}/saves",
+    "{install}/mods",
+    "{install}/mod_config",
+    "{install}/mods.json",
+    "{install}/general.json",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/sound.json"
+   ],
+   "start": {
+    "args": [
+     "--boot"
+    ]
+   },
+   "vars": {
+    "game_id": "rush2049.n64.us"
+   }
+  },
+  "rush2recompiled": {
+   "config": [
+    {
+     "ensure": {
+      "setup/profile": "enhanced"
+     },
+     "file": "{install}/players.json",
+     "format": "json"
+    }
+   ],
+   "family": "n64recomp",
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "saves": [
+    "{install}/saves",
+    "{install}/mods",
+    "{install}/mod_config",
+    "{install}/mods.json",
+    "{install}/general.json",
+    "{install}/graphics.json",
+    "{install}/controls.json",
+    "{install}/sound.json",
+    "{install}/players.json",
+    "{install}/games.json",
+    "{install}/cheats.json"
+   ],
+   "vars": {
+    "game_id": "rush2.n64.us"
+   }
+  },
+  "shadowofthecolossus-pc": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "fullscreen": "true"
+      },
+      "file": "{install}/user/launcher_settings.json",
+      "format": "json"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Needs your game as a folder.",
+   "saves": [
+    "{install}/user/savedata",
+    "{install}/user/launcher_settings.json"
+   ],
+   "start": {
+    "args": [
+     "--play"
+    ],
+    "cwd": "{install}",
+    "env": {
+     "SOTC_GAME_DIR": "{game}"
+    },
+    "program": "SotC.exe"
+   }
+  },
+  "sms-launcher": {
+   "hide": "RomBox leaves it out: it downloads build tools and builds the game on your computer."
+  },
+  "snap64recomp": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "fullscreen": "true"
+      },
+      "file": "{data}/snapsettings.json",
+      "format": "json"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "place": [
+    {
+     "convert": "z64",
+     "from": "{input:game}",
+     "to": "{data}/pokemonsnap.z64"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "saves": [
+    "{data}/saves",
+    "{data}/photos",
+    "{data}/mods",
+    "{data}/mod_config",
+    "{data}/mods.json",
+    "{data}/snapsettings.json",
+    "{data}/texture_packs"
+   ],
+   "start": {
+    "cwd": "{install}",
+    "env": {
+     "SNAP_DATA_DIR": "{data}"
+    }
+   }
+  },
+  "starfox64recomp": {
+   "accepted_dumps": [
+    {
+     "crc32": "b1b5fc46",
+     "name": "Star Fox 64 (USA) (Rev 1)",
+     "size": 12582912
+    }
+   ],
+   "family": "n64recomp",
+   "rating": "silver",
+   "rating_note": "Press Start Game once in its menu.",
+   "vars": {
+    "game_id": "sf64.n64.us.1.1"
+   }
+  },
+  "super-mario-64-recomp": {
+   "family": "n64recomp",
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "start": {
+    "args": [
+     "--boot"
+    ]
+   },
+   "vars": {
+    "game_id": "sm64.n64.us.1.0"
+   }
+  },
+  "super-mario-bros-remastered-public": {
+   "hide": "RomBox leaves it out: its author asked launchers not to include it."
+  },
+  "supermarioworldrecomp": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "Graphics/Fullscreen": "1"
+      },
+      "file": "{install}/config.ini",
+      "format": "ini"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "saves": [
+    "{install}/saves",
+    "{install}/config.ini"
+   ],
+   "start": {
+    "args": [
+     "--rom",
+     "{input:game}"
+    ],
+    "cwd": "{install}",
+    "program": "SuperMarioWorldSNESRecomp.exe"
+   }
+  },
+  "symphonyrecomp": {
+   "config": [
+    {
+     "ensure": {
+      "options/interface.big_picture_asked": "true",
+      "options/notices.SymphonyRecompBetaAck": "true",
+      "options/updates.check_on_startup": "false"
+     },
+     "file": "{install}/settings.json",
+     "format": "json",
+     "game_path": "system/discPath"
+    }
+   ],
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "options/display.fullscreen": "true"
+      },
+      "file": "{install}/settings.json",
+      "format": "json"
+     }
+    ]
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Goes straight into the game. Use the USA disc as a single .chd file. Windows needs Microsoft .NET 10 installed.",
+   "saves": [
+    "{install}/carda.sav",
+    "{install}/cardb.sav",
+    "{install}/settings.json"
+   ],
+   "start": {
+    "args": [
+     "--disable-updated"
+    ],
+    "cwd": "{install}",
+    "program": [
+     "sotn.exe",
+     "run.sh"
+    ]
+   }
+  },
+  "tenkaichi3decomp": {
+   "fullscreen": {
+    "env": {
+     "BT3_FULLSCREEN": "1"
+    }
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "prepare": {
+    "args": [
+     "--install",
+     "{input:game}"
+    ],
+    "cwd": "{install}",
+    "done": [
+     "{install}/gamedata/.installed"
+    ],
+    "label": "Unpacking the game data from your disc",
+    "program": [
+     "Tenkaichi3Decomp-setup.exe",
+     "Tenkaichi3Decomp-setup"
+    ],
+    "timeout": 1800
+   },
+   "rating": "gold",
+   "rating_note": "Goes straight into the game after a one-time unpack. Use the USA disc (SLUS-21678) as an .iso file.",
+   "saves": [
+    "{install}/saves",
+    "{install}/bt3_settings.txt"
+   ],
+   "start": {
+    "cwd": "{install}",
+    "env": {
+     "BT3_UPDATE_CHECK": "0"
+    },
+    "program": [
+     "Tenkaichi3Decomp.exe",
+     "Tenkaichi3Decomp"
+    ]
+   }
+  },
+  "uncharted-the-nathan-drake-collection-pc-port": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "display_mode": "borderless"
+      },
+      "file": "{install}/analysis/uncharted-user/probe-u1.ini",
+      "format": "ini"
+     },
+     {
+      "always": {
+       "display_mode": "borderless"
+      },
+      "file": "{install}/analysis/uncharted-user/probe-u2.ini",
+      "format": "ini"
+     },
+     {
+      "always": {
+       "display_mode": "borderless"
+      },
+      "file": "{install}/analysis/uncharted-user/probe-u3.ini",
+      "format": "ini"
+     }
+    ]
+   },
+   "prepare": {
+    "args": [
+     "{install}/tools/install_update.py",
+     "--game",
+     "{game}",
+     "{install}/game"
+    ],
+    "cwd": "{install}",
+    "done": [
+     "{install}/game/CUSA02344/uroot/eboot.bin"
+    ],
+    "label": "Unpacking your copy of the game",
+    "program": "python/python.exe"
+   },
+   "rating": "bronze",
+   "rating_note": "Starts Uncharted: Drake's Fortune. If your copy doesn't have update 1.02, it asks once whether to play without it: press OK.",
+   "saves": [
+    "{install}/analysis/uncharted-user/savedata",
+    "{install}/analysis/uncharted-user/probe-u1.ini",
+    "{install}/analysis/uncharted-user/probe-u2.ini",
+    "{install}/analysis/uncharted-user/probe-u3.ini"
+   ],
+   "start": {
+    "args": [
+     "--play",
+     "u1"
+    ],
+    "cwd": "{install}",
+    "program": "Uncharted Launcher.exe"
+   }
+  },
+  "wave-race-64-recomp": {
+   "family": "n64recomp",
+   "place": [
+    {
+     "convert": "z64",
+     "from": "{input:game}",
+     "to": "{data}/wr64.us.rev1.z64"
+    }
+   ],
+   "rating": "gold",
+   "rating_note": "Starts straight into the game.",
+   "start": {
+    "args": [
+     "{data}/wr64.us.rev1.z64"
+    ]
+   },
+   "vars": {
+    "game_id": "wr64.us.rev1"
+   }
+  },
+  "zelda64recomp": {
+   "family": "n64recomp",
+   "rating": "silver",
+   "rating_note": "Press Start Game once in its menu.",
+   "vars": {
+    "game_id": "mm.n64.us.1.0"
+   }
+  },
+  "zeldawwhdrecomp": {
+   "fullscreen": {
+    "env": {
+     "WWHD_FULLSCREEN": "1"
+    }
+   },
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    }
+   ],
+   "prepare": {
+    "args": [
+     {
+      "args": [
+       "--console-setup"
+      ],
+      "if_exists": "{install}/Wind Waker HD.exe"
+     },
+     "--image",
+     "{input:game}",
+     "--data-dir",
+     "{install}/data",
+     "--yes",
+     "--no-launch",
+     "--no-shortcuts",
+     "--no-desktop-entry"
+    ],
+    "cwd": "{install}",
+    "keeps_copy": true,
+    "label": "Preparing the game",
+    "program": [
+     "Wind Waker HD.exe",
+     "tools/setup-in-terminal.sh"
+    ],
+    "timeout": 3600
+   },
+   "rating": "gold",
+   "rating_note": "Needs the game as a Cemu .wua archive. The first Play prepares it once, which takes a few minutes and downloads a compiler.",
+   "saves": [
+    "{install}/data/save",
+    "{install}/data/user"
+   ],
+   "start": {
+    "args": [
+     "--data-dir",
+     "{install}/data"
+    ],
+    "cwd": "{install}",
+    "follow": "wwhd.exe",
+    "program": [
+     "Wind Waker HD.exe",
+     "AppRun"
+    ]
+   }
+  }
+ }
+}
