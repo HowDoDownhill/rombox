@@ -1,5 +1,6 @@
 """Shared helpers for RomBox's recomp list tools: GitHub and GitLab access, source files, asset choice."""
 
+import datetime
 import fnmatch
 import json
 import os
@@ -131,6 +132,26 @@ class GitHub:
             if len(items) < 100 or page >= 10:
                 return
             page += 1
+
+    def search_by_date(self, query, start="2015-01-01", end=None):
+        """Yields every repository a search finds, past the 1,000 results GitHub returns for one
+        search: a date range with more than 1,000 results is split in two until each half fits."""
+        end = end or datetime.date.today().isoformat()
+        wait = self.last_search["other"] + 2.2 - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        self.last_search["other"] = time.time()
+        ranged = f"{query} created:{start}..{end}"
+        total = (self.get("search/repositories", q=ranged, per_page=1) or {}).get("total_count", 0)
+        if total == 0:
+            return
+        first, last = datetime.date.fromisoformat(start), datetime.date.fromisoformat(end)
+        if total > 1000 and last > first:
+            middle = first + (last - first) // 2
+            yield from self.search_by_date(query, first.isoformat(), middle.isoformat())
+            yield from self.search_by_date(query, (middle + datetime.timedelta(days=1)).isoformat(), last.isoformat())
+            return
+        yield from self.search("repositories", ranged, 1000)
 
     def latest_release(self, repo, allow_prerelease=False):
         """The newest release with files: the one GitHub marks latest, or with prereleases allowed,

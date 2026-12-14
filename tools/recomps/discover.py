@@ -6,6 +6,10 @@ Where it looks:
   - GitHub repositories with a recomplauncher.json or .recomp.json (each project's own description)
   - GitHub repositories built on the known recomp toolchains (N64ModernRuntime, XenonRecomp, ReXGlue)
   - GitHub repositories tagged recomp, n64recomp, static-recompilation, recompilation or pc-port
+  - GitHub repositories with recomp, recompiled, decomp, pc port and similar words in their name or
+    description (NAME_SEARCHES), each search split by creation date past GitHub's 1,000 results
+  - the repository names in RecompLauncher's published list (names only; RomBox's own tools fetch
+    and check every release)
   - GitLab projects with those topics, or "recomp" or "recompiled" in their name or description
     (GitLab.com has no code search open to everyone, so files can't be searched for there)
   - open issues on RomBox's repository labelled recomp-request or recomp-listing, with a GitHub or
@@ -20,6 +24,7 @@ Writes build/recomps/discovery.md, the pull request's description.
 """
 
 import argparse
+import datetime
 import json
 import os
 import re
@@ -30,7 +35,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from recomps_lib import BUILD, GitHub, choose_files, forge, id_for, read_sources, repo_key, write_source  # noqa: E402
+from recomps_lib import (BUILD, USER_AGENT, WEB, GitHub, choose_files, fetch, forge, id_for, read_sources,  # noqa: E402
+                         repo_key, write_source)
 from build_index import read_manifest  # noqa: E402
 
 ROMBOX_REPO = "HowDoDownhill/rombox"
@@ -50,6 +56,31 @@ REPOSITORY_SEARCHES = [
     "topic:recompilation",
     "topic:pc-port",
 ]
+
+# Words recomps and ports use in their names and descriptions, taken from the projects RecompLauncher
+# lists. Each search is split by creation date, so none stops at GitHub's 1,000 results.
+NAME_SEARCHES = [
+    "recomp in:name",
+    "recompiled in:name",
+    "recompilation in:name",
+    "xberecomp in:name",
+    "decomp in:name",
+    "decompilation in:name",
+    "pc-port in:name",
+    '"pc port" in:name,description',
+    '"native port" in:description',
+    '"static recompilation" in:description',
+    '"recompiled" in:description',
+]
+
+# RecompLauncher's published list. Only its repository names are read: whatever RomBox offers is
+# fetched, checked and set up by RomBox's own tools from each project's releases.
+RECOMPLAUNCHER_LIST = "https://recomplauncher.com/pc-catalog.json"
+
+# Repositories looked at and passed over (no build yet, gone, refused) are looked at again after
+# this many days, so wide searches don't spend each night on the same ones.
+CHECKED_FILE = WEB / "checked.json"
+RECHECK_DAYS = 14
 
 GITLAB_TOPICS = ["recomp", "n64recomp", "static-recompilation", "recompilation", "pc-port"]
 
@@ -158,6 +189,24 @@ def gather_repositories(github, args, report):
                 add(item["full_name"], query)
                 count += 1
             report.append(f"- `{query}`: {count} repositories")
+        for query in NAME_SEARCHES:
+            count = 0
+            for item in github.search_by_date(query):
+                add(item["full_name"], query)
+                count += 1
+            report.append(f"- `{query}`: {count} repositories")
+        try:
+            listed = fetch(RECOMPLAUNCHER_LIST, {"User-Agent": USER_AGENT}) or {}
+            count = 0
+            for app in listed.get("apps", []):
+                repo = app.get("repo")
+                if isinstance(repo, str) and re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
+                    add(repo, "recomplauncher list", "gitlab.com" if "gitlab" in str(app.get("host", "")) else "github.com")
+                    count += 1
+            report.append(f"- RecompLauncher's list: {count} repositories")
+        except (urllib.error.URLError, ValueError) as error:
+            print(f"  RecompLauncher's list couldn't be read ({error}); skipped", file=sys.stderr)
+            report.append("- RecompLauncher's list: couldn't be read")
         gitlab = forge("gitlab.com")
         # GitLab rate-limits anonymous searches for minutes at a time. When it does, its
         # searches wait for the next run and GitHub's go ahead.
@@ -210,6 +259,13 @@ def main():
     igdb = Igdb()
     sources = read_sources()
     known = {repo_key(source.get("repo", ""), source.get("host")) for source in sources.values()}
+    checked = json.loads(CHECKED_FILE.read_text(encoding="utf-8")) if CHECKED_FILE.exists() else {}
+    today = datetime.date.today()
+    recent = {key for key, value in checked.items()
+              if (today - datetime.date.fromisoformat(value["checked"])).days < RECHECK_DAYS}
+
+    def passed_over(key, why):
+        checked[key] = {"checked": today.isoformat(), "why": why}
     taken = set(sources)
     searches = []
     found = gather_repositories(github, args, searches)
@@ -219,7 +275,7 @@ def main():
     # full of copied manifests ahead of the recomps people use.
     order = sorted(found.values(), key=lambda item: (not any(why.startswith("request") for why in item["why"]), -len(set(item["why"])), item["repo"].lower()))
     written = []
-    skipped = {"already known": 0, "no build in its newest release": 0, "gone": 0, "copies of a GitHub repository": 0, "refused": 0}
+    skipped = {"already known": 0, "no build in its newest release": 0, "gone": 0, "copies of a GitHub repository": 0, "refused": 0, "passed over lately": 0}
 
     for item in order:
         if len(written) >= args.max_new:
@@ -229,14 +285,19 @@ def main():
         if repo_key(repo, host) in known:
             skipped["already known"] += 1
             continue
+        if repo_key(repo, host) in recent:
+            skipped["passed over lately"] += 1
+            continue
         try:
             repository = client.repository(repo)
         except urllib.error.HTTPError as error:
             print(f"  {repo}: refused ({error.code}); skipped", file=sys.stderr)
             skipped["refused"] += 1
+            passed_over(repo_key(repo, host), "refused")
             continue
         if not repository:
             skipped["gone"] += 1
+            passed_over(repo_key(repo, host), "gone")
             continue
         repo = repository["full_name"]
         if repo_key(repo, host) in known:
@@ -256,6 +317,7 @@ def main():
         chosen = choose_files(release.get("assets", [])) if release else {}
         if not chosen:
             skipped["no build in its newest release"] += 1
+            passed_over(repo_key(repo, host), "no build")
             continue
 
         description = repository.get("description") or ""
@@ -329,6 +391,7 @@ def main():
         report += ["", "Requests answered: " + ", ".join(requests)]
     report += ["", "## Searches", ""] + searches + ["", "Skipped: " + ", ".join(f"{count} {why}" for why, count in skipped.items())]
     BUILD.mkdir(parents=True, exist_ok=True)
+    CHECKED_FILE.write_text(json.dumps(dict(sorted(checked.items())), indent=1) + "\n", encoding="utf-8", newline="\n")
     (BUILD / "discovery.md").write_text("\n".join(report) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(written)} new candidate(s); report in {BUILD / 'discovery.md'}")
     return 0

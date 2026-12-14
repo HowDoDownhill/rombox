@@ -214,8 +214,10 @@ builds are made by hand with binaries committed; it stays listed, flagged for re
 
 RecompLauncher's catalog states no license or terms (its launcher's code is GPL-3.0; the catalog,
 site and manifest schema say nothing), and recomp.fyi's table needs written permission to copy.
-So RomBox builds its own list from the original sources only: GitHub, each project's own repo and
-releases, and IGDB. Neither of those lists is used as a seed.
+So RomBox builds its own list from the original sources: GitHub, each project's own repo and
+releases, and IGDB. Discovery also reads the repository names in RecompLauncher's published list,
+as one more place to look (decided 2026-12-13). Nothing else is taken from it: each release, its
+files, checksums, virus check and setup come from RomBox's own tools. recomp.fyi is not used.
 
 - **Listings:** `web/recomps/sources/<id>.json`, one per recomp: `status` (`listed`, `new` or
   `rejected` with a `reason`), `repo`, `name`, `game`, `origin`, `igdb`, optional `games`,
