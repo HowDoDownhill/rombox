@@ -10,6 +10,11 @@
     "windows": "xbased",
     "linux": "xbased"
   },
+  "emulator_bios_path": {
+    "windows": "hdd/Partition2",
+    "linux": "data/xbased/hdd/Partition2"
+  },
+  "emulator_bios_include": ["xboxdash.xbe"],
   "launch_env": {
     "linux": {
       "XDG_DATA_HOME": "{emulator_dir}/data"
