@@ -150,6 +150,7 @@ Each emulator is a folder under `install_scripts/` with a `meta.json`, and optio
 | `emulator_dir_name` | Install folder per OS, under `emulators/` |
 | `emulator_bios_path` | Where the chosen BIOS is copied inside the install |
 | `emulator_bios_include` | File name patterns, such as `*.dkey`. Only matching files from the system's BIOS folder are copied. Without it every file is copied. |
+| `emulator_bios_archive` | A file name, such as `xboxdash.xbe`. A zip in the system's BIOS folder that holds this file is unpacked into `emulator_bios_path`, folders included. Files already there are kept. |
 | `relative_save_path` | Save folder inside the install, per system slug or `default`. A string or an array; `{system_slug}` is replaced. Either can also be an object keyed by OS with a `default` entry, for an emulator that keeps saves somewhere else on one OS. |
 | `preserve_on_reinstall` | Files kept when the emulator is reinstalled or updated |
 | `launch_args_with_game` | Arguments with `{rom_path}`, `{bios_path}`, `{system}` and `{settings}` |
@@ -302,6 +303,13 @@ xbased needs no BIOS, boot ROM or hard disk image. It plays `.iso` and XISO imag
 images, and an extracted game folder that holds `default.xbe`. Saves and save states stay in
 `emulators/xbased` and do not sync with RomM. In a game, Back + Start or the Guide button opens
 xbased's own menu.
+
+**The Xbox dashboard (optional).** xbased can open the original Xbox dashboard, version 5960, to
+create or recover an Xbox Live account for Insignia. Zip the whole dashboard folder, with
+`xboxdash.xbe`, `fonts`, `xodash` and `xboxdashdata.185ead00`, and put the zip in your library's
+Xbox firmware folder. RomBox unpacks it into `hdd/Partition2`, the Xbox's C: drive, before the next
+Xbox launch. Open it from xbased's own **Online** settings. With only `xboxdash.xbe` the dashboard
+starts and closes again.
 
 xbased is a new emulator with several releases a week. A game that fails in it may run in xemu.
 

@@ -1,3 +1,16 @@
+RomBox - Version 1.5.1 Changelog
+
+✨ New Features
+
+    Xbox Dashboard (xbased): RomBox can put the original Xbox dashboard on xbased's hard disk, where it's used to create or recover an Xbox Live account for Insignia. Zip your dashboard folder (xboxdash.xbe, its fonts and its other folders) and upload the zip to the Xbox firmware folder of your library. RomBox unpacks it the next time you start an Xbox game. xboxdash.xbe on its own is copied too, but the dashboard closes straight away without its other files.
+    Recomps That Come as an Installer: A recomp released only as an installer can now be installed, also when the installer is inside a zip. RomBox opens it with its own folder already filled in, and you click through it.
+    What Setup Takes: Get a Recomp and Play With say whether a recomp works with a controller or needs a mouse and keyboard to set up.
+
+⚠️ Known Limits
+
+    The dashboard was tested on Windows. It hasn't been tested on Linux yet.
+    Installers inside a zip are new and have had little testing.
+
 RomBox - Version 1.5.0 Changelog
 
 Everything since 1.4.0, including what the 1.4.90 to 1.4.96 test builds brought.

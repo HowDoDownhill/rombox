@@ -17,6 +17,7 @@
     "linux": "bios",
     "macos": "bios"
   },
+  "emulator_bios_include": ["*.bin"],
   "preserve_on_reinstall": [
     "xemu.toml",
     "bios",

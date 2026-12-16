@@ -530,6 +530,11 @@ public class EmulatorMeta
     [JsonPropertyName("emulator_bios_include")]
     public List<string> EmulatorBiosInclude { get; set; }
 
+    // A file name, such as xboxdash.xbe. A zip in the system's firmware folder that holds this file
+    // is unpacked into emulator_bios_path, folders included.
+    [JsonPropertyName("emulator_bios_archive")]
+    public string EmulatorBiosArchive { get; set; }
+
     public static bool MatchesFilePattern(string fileName, string filePattern)
     {
         string expression = "^" + System.Text.RegularExpressions.Regex.Escape(filePattern).Replace("\\*", ".*").Replace("\\?", ".") + "$";
@@ -2414,6 +2419,34 @@ public partial class EmulatorManager : Node
         }
     }
 
+    private static async Task UnpackBiosArchive(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string firmwarePath, string currentOperatingSystem)
+    {
+        if (string.IsNullOrEmpty(emulatorMetadata.EmulatorBiosArchive)
+            || string.IsNullOrEmpty(firmwarePath)
+            || emulatorMetadata.EmulatorBiosPath == null
+            || !emulatorMetadata.EmulatorBiosPath.TryGetValue(currentOperatingSystem, out string biosRelativePath))
+        {
+            return;
+        }
+
+        string biosSourceDirectoryPath = Path.GetDirectoryName(firmwarePath);
+        string emulatorBiosDirectoryPath = Path.GetFullPath(Path.Combine(emulatorInstallDirectory, biosRelativePath));
+
+        try
+        {
+            string unpackedFrom = await Task.Run(() => BiosArchive.Unpack(biosSourceDirectoryPath, emulatorBiosDirectoryPath, emulatorMetadata.EmulatorBiosArchive));
+
+            if (unpackedFrom != null)
+            {
+                GD.Print($"[Firmware] {Path.GetFileName(unpackedFrom)} is unpacked in {emulatorBiosDirectoryPath}.");
+            }
+        }
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Firmware] could not unpack the firmware zip for {emulatorMetadata.Name}: {exception.Message}");
+        }
+    }
+
     private string StripBiosPathPlaceholderFromArguments(string launchArguments)
     {
         launchArguments = System.Text.RegularExpressions.Regex.Replace(launchArguments, @"\s*-+[-a-zA-Z0-9_]+\s+""?\{bios_path\}""?", "");
@@ -3313,6 +3346,7 @@ public partial class EmulatorManager : Node
 
             string firmwarePath = ResolveFirmwarePath(game.System);
             await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem);
+            await UnpackBiosArchive(emulatorMetadata, emulatorInstallDirectory, firmwarePath, currentOperatingSystem);
             launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem);
             launchArguments = AppendDynamicSettingsToArguments(launchArguments, mappedEmulatorName, emulatorMetadata);
             launchArguments = ApplyNetplayArguments(launchArguments, emulatorMetadata, game.System.Slug);
@@ -3620,6 +3654,7 @@ public partial class EmulatorManager : Node
             {
                 string firmwarePath = ResolveFirmwarePath(currentGameSystem);
                 await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem);
+                await UnpackBiosArchive(emulatorMetadata, emulatorInstallDirectory, firmwarePath, currentOperatingSystem);
                 launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem);
             }
 
