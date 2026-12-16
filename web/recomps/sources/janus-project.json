@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Coockie1173/Janus-Project",
   "name": "Janus-Project",
-  "game": null,
+  "game": "GoldenEye 007",
   "origin": "wii",
   "igdb": null,
   "found": {
@@ -21,6 +21,5 @@
     "has_recomplauncher_json": false,
     "igdb_name": null,
     "flags": []
-  },
-  "waiting": "game unknown"
+  }
 }

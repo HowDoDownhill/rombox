@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "MiniBandit/MKW-3DS",
   "name": "MKW-3DS",
   "game": null,
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "It's built to run on a console, not on a PC."
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "LucaBarden/rhf-recomp",
   "name": "rhf-recomp",
-  "game": null,
+  "game": "Rhythm Heaven Fever",
   "origin": "wii",
   "igdb": null,
   "found": {
@@ -27,6 +27,5 @@
       "newest release is a pre-release"
     ]
   },
-  "prerelease": true,
-  "waiting": "game unknown"
+  "prerelease": true
 }

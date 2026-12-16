@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "SNO2207/WiindowsPlay",
   "name": "WiindowsPlay",
-  "game": null,
+  "game": "Wii Play",
   "origin": "wii",
   "igdb": null,
   "found": {
@@ -26,6 +26,5 @@
       "newest release is a pre-release"
     ]
   },
-  "prerelease": true,
-  "waiting": "game unknown"
+  "prerelease": true
 }

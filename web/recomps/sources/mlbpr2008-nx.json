@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "HopeAero/MLBPR2008-NX",
   "name": "MLBPR2008-NX",
   "game": null,
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "reason": "It's built to run on a console, not on a PC."
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "budtoker420/winlanders",
   "name": "winlanders",
-  "game": null,
+  "game": "Skylanders: Spyro's Adventure / Skylanders: Giants",
   "origin": "wii",
   "igdb": null,
   "found": {
@@ -21,5 +21,12 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "games": [
+    {
+      "name": "Skylanders: Spyro's Adventure"
+    },
+    {
+      "name": "Skylanders: Giants"
+    }
+  ]
 }

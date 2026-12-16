@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "franalepe/WuhuCompiled",
   "name": "WuhuCompiled",
-  "game": null,
+  "game": "Wii Sports / Wii Sports Resort",
   "origin": "wii",
   "igdb": null,
   "found": {
@@ -21,5 +21,12 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "games": [
+    {
+      "name": "Wii Sports"
+    },
+    {
+      "name": "Wii Sports Resort"
+    }
+  ]
 }

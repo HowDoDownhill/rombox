@@ -2,7 +2,7 @@
   "status": "listed",
   "repo": "Qilin1066/WiiSports-WiiPlay--QilinRecomp",
   "name": "WiiSports-WiiPlay--QilinRecomp",
-  "game": "Wii Play",
+  "game": "Wii Sports / Wii Play / Wii Sports Resort",
   "origin": "wii",
   "igdb": null,
   "found": {
@@ -24,5 +24,16 @@
     "flags": [
       "no license"
     ]
-  }
+  },
+  "games": [
+    {
+      "name": "Wii Sports"
+    },
+    {
+      "name": "Wii Play"
+    },
+    {
+      "name": "Wii Sports Resort"
+    }
+  ]
 }

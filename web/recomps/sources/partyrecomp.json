@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Hottuck71/PartyRecomp",
   "name": "PartyRecomp",
-  "game": null,
+  "game": "Wii Party",
   "origin": "wii",
   "igdb": null,
   "found": {
@@ -22,6 +22,5 @@
     "flags": [
       "only installers"
     ]
-  },
-  "waiting": "game unknown"
+  }
 }

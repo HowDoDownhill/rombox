@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BindiJr/WiiCompiled-12-Player",
   "name": "WiiCompiled",
   "game": "Mario Kart Wii",
@@ -22,6 +22,5 @@
     "flags": [
       "only installers"
     ]
-  },
-  "waiting": "not clearly a recomp or port"
+  }
 }
