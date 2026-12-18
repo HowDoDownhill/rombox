@@ -302,6 +302,10 @@ All of them are on the libretro build server for Windows, Linux, Mac (Intel and 
 
 `3ds` plays in Azahar exactly as `new-nintendo-3ds` does, with the same saves.
 
+RomM's slugs `tg16`, `pc-fx`, `sg1000`, `gamegear` and `virtualboy` play exactly as RomBox's older
+`pce`, `pcfx`, `sg-1000`, `game-gear` and `virtual-boy` do, with the same cores and saves. The
+older slugs still work for local libraries and saved settings.
+
 **Saves inside a disk image.** Hatari, Atari800, VICE, PX68k and Neko Project II kai write a
 game's saves into the disk image itself, in RomBox's copy of the game. Those saves stay on this
 computer and do not reach RomM. Save states work as usual. The X68000's settings memory,

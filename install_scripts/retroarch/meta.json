@@ -354,14 +354,27 @@
     "game-gear": [
       "genesis_plus_gx"
     ],
+    "gamegear": [
+      "genesis_plus_gx"
+    ],
     "sg-1000": [
+      "genesis_plus_gx"
+    ],
+    "sg1000": [
       "genesis_plus_gx"
     ],
     "pce": [
       "mednafen_pce",
       "mednafen_pce_fast"
     ],
+    "tg16": [
+      "mednafen_pce",
+      "mednafen_pce_fast"
+    ],
     "pcfx": [
+      "mednafen_pcfx"
+    ],
+    "pc-fx": [
       "mednafen_pcfx"
     ],
     "neogeoaes": [
@@ -424,6 +437,9 @@
       "mednafen_wswan"
     ],
     "virtual-boy": [
+      "mednafen_vb"
+    ],
+    "virtualboy": [
       "mednafen_vb"
     ],
     "3do": [

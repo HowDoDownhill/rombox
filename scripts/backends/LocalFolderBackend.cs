@@ -157,7 +157,7 @@ public static class LocalLibraryScanner
         ("dc", "Dreamcast", new[] { "dreamcast", "dc" }),
         ("sg-1000", "SG-1000", new[] { "sg-1000", "sg1000" }),
         ("pce", "TurboGrafx-16/PC Engine", new[] { "pcengine", "tg16", "turbografx16", "pce" }),
-        ("pcfx", "PC-FX", new[] { "pcfx" }),
+        ("pcfx", "PC-FX", new[] { "pcfx", "pc-fx" }),
         ("arcade", "Arcade", new[] { "arcade", "mame", "fbneo", "fba" }),
         ("neogeomvs", "Neo Geo", new[] { "neogeo", "neogeomvs" }),
         ("neo-geo-pocket", "Neo Geo Pocket", new[] { "ngp", "neo-geo-pocket" }),
