@@ -39,7 +39,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 from recomps_lib import (BUILD, RECOMPLAUNCHER_LIST, USER_AGENT, WEB, GitHub, choose_files, fetch, forge, id_for,  # noqa: E402
-                         rate_limited, read_sources, repo_key, write_source)
+                         loose_key, rate_limited, read_sources, repo_key, write_source)
 from build_index import read_manifest  # noqa: E402
 
 ROMBOX_REPO = "HowDoDownhill/rombox"
@@ -91,7 +91,21 @@ GITLAB_SEARCHES = ["recomp", "recompiled"]
 REQUEST_LABELS = ["recomp-request", "recomp-listing"]
 
 # Words that name a console, in .recomp.json's system field, topics or names, to RomBox's origin ids.
+# The first match wins. A game that says it came from DOS or a PC is checked first, since those
+# descriptions go on to name the consoles and handhelds the port runs on ("Rogue (DOS, 1985) ...
+# Windows, Linux, Nintendo 3DS"). "PC" on its own usually names where a port runs ("PC port",
+# "native PC game"), so only wording about the original counts: "(PC)", "the PC game", "Win32
+# binary", "Windows 95", "your own GOG copy", and the pcrecomp toolkit, which only takes PC games.
+# Neo Geo comes before the Nintendo 64, because the Hyper Neo Geo 64 is an arcade board whose
+# recomps build on N64Recomp.
 ORIGIN_WORDS = [
+    (r"\bdos\b|ms-dos", "dos"),
+    (r"(?<![a-z])pcrecomp|\((?:(?:gog|steam|windows|win32|win9x|\d{4}),? )?pc(?:,[^)]*)?\)|\(pc \d{4}\)|\b(?:the|original|classic|\d{4}) pc game\b"
+     r"|\bwin(?:32|16)\b(?=,|\)| (?:binary|game|games|exe|executable|client|build|edition|version))"
+     r"|\bwindows (?:95|98|9x|3\.1x?)\b|\bwin9x\b|\bgog\b|\bsteam (?:copy|version|release)\b|\(steam\b|\bx86 exe\b", "pc"),
+    (r"hyper neo ?-?geo(?: 64)?|\bhng64\b", "arcade"),
+    (r"neo ?-?geo ?cd", "neogeocd"),
+    (r"neo ?-?geo(?! ?pocket)|neogeorecomp|\bmvs\b", "neogeo"),
     (r"\bn64\b|nintendo ?64|n64recomp|n64modernruntime", "n64"),
     (r"xbox ?360|\bx360\b|xenon|rexglue", "x360"),
     (r"xbox ?series|\bxsx\b", "xseries"),
@@ -105,20 +119,30 @@ ORIGIN_WORDS = [
     (r"\bpsp\b", "psp"),
     (r"\bvita\b", "vita"),
     (r"gamecube|\bgcn?\b|dolphin", "gc"),
-    (r"\bwii ?u\b", "wiiu"),
+    (r"\bwii[ -]?u\b", "wiiu"),
     (r"\bwii\b", "wii"),
-    (r"\bsnes\b|super nintendo|super famicom", "snes"),
+    (r"\bsnes\b|super nintendo|super famicom|super nes\b", "snes"),
     (r"\bnes\b|famicom", "nes"),
     (r"\bgba\b|game ?boy advance", "gba"),
     (r"\bgbc\b|game ?boy colou?r", "gbc"),
-    (r"\bgb\b|game ?boy", "gb"),
+    (r"(?<!\d )(?<!\d)\bgb\b|game ?boy", "gb"),
     (r"\b3ds\b", "3ds"),
     (r"\bnds\b|nintendo ds|\bds\b", "ds"),
-    (r"genesis|mega ?drive", "genesis"),
+    (r"(?<!operation )\bgenesis\b|mega ?drive|genesisrecomp", "genesis"),
     (r"sega ?cd|mega ?cd", "segacd"),
+    (r"\b32x\b", "s32x"),
+    (r"master system", "sms"),
+    (r"game ?gear", "gg"),
     (r"saturn", "saturn"),
     (r"dreamcast|\bdc\b", "dc"),
-    (r"arcade|\bmame\b|\bcps[123]\b|naomi", "arcade"),
+    (r"arcade|\bmame\b|\bcps[123]\b|naomi|\bchihiro\b", "arcade"),
+    (r"(?<!\d )\bpc[ -]?engine\b(?! (?:in|written|for)\b)|turbografx", "pce"),
+    (r"virtual ?boy", "vb"),
+    (r"\bcd-?i\b", "cdi"),
+    (r"\bamiga\b", "amiga"),
+    (r"\b3do\b", "3do"),
+    (r"atari jaguar|\bjaguar\b(?= (?:game|version|rom))", "jaguar"),
+    (r"atari ?2600|\batari vcs\b", "atari2600"),
     (r"switch ?2", "switch2"),
     (r"\bswitch\b", "switch"),
     (r"\bdos\b", "dos"),
@@ -281,6 +305,7 @@ def main():
     igdb = Igdb()
     sources = read_sources()
     known = {repo_key(source.get("repo", ""), source.get("host")) for source in sources.values()}
+    known_loosely = {loose_key(source.get("repo", "")) for source in sources.values() if not source.get("host")}
     checked_file = CHECKED_RECOMPLAUNCHER_FILE if args.recomplauncher_only else CHECKED_FILE
     checked = json.loads(checked_file.read_text(encoding="utf-8")) if checked_file.exists() else {}
     today = datetime.date.today()
@@ -336,8 +361,10 @@ def main():
             skipped["already known"] += 1
             continue
         # Many GitLab projects copy a GitHub repository of the same path; the GitHub one is listed.
+        # The owner's name may differ in its punctuation ("Nostalgia_Realm" for "NostalgiaRealm").
         try:
-            copies_github = host != "github.com" and (repo_key(repo) in known or github.repository(repo))
+            copies_github = host != "github.com" and (repo_key(repo) in known or loose_key(repo) in known_loosely
+                                                      or github.repository(repo))
             release = None if copies_github else client.latest_release(repo, allow_prerelease=True)
         except urllib.error.HTTPError as error:
             if rate_limited(error):
@@ -348,6 +375,8 @@ def main():
             skipped["refused"] += 1
             continue
         known.add(repo_key(repo, host))
+        if host == "github.com":
+            known_loosely.add(loose_key(repo))
         if copies_github:
             skipped["copies of a GitHub repository"] += 1
             continue
@@ -401,6 +430,7 @@ def main():
                 "description": description,
                 "license": (repository.get("license") or {}).get("spdx_id"),
                 "stars": repository.get("stargazers_count"),
+                "topics": repository.get("topics") or [],
                 "release": release["tag_name"],
                 "released": (release.get("published_at") or "")[:10],
                 "files": {system: asset["name"] for system, asset in chosen.items()},

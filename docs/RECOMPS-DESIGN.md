@@ -275,9 +275,14 @@ and build code on the player's computer. Before this, only the list's repository
 - **Review:** discovery commits to one standing branch, `recomps/found`, with one draft pull
   request. Setting a listing to `listed` and merging lists it. For the many the rules leave
   undecided, `tools/recomps/review_page.py --library <RomM export>` builds a page: each one with
-  its link, description and best guess, games in the library first, plus those the rules listed
-  on their own (`"listed_by": "rules"`) so a wrong name can be put right. Its saved
-  `recomp-decisions.json` goes through `tools/recomps/apply_review.py`.
+  its link, description and best guess. From 2026-12-18 the page opens on the rows whose game is
+  known, most stars first (320 rows on that day, down from 1,797 on the whole page before). The
+  other groups are one click away: in your library, no game name, PC games, might be a launcher,
+  might not be a recomp, might not be a game, might not run on a PC, those the rules listed on
+  their own (`"listed_by": "rules"`) so a wrong name can be put right, and everything. Its saved
+  `recomp-decisions.json` goes through `tools/recomps/apply_review.py`. The five repositories
+  under "Left out until they change" are in `LEFT_OUT` in `recomps_lib.py`: `review.py` keeps
+  them rejected, the page never shows them and `apply_review.py` skips them.
 - **Listing rules** (`tools/recomps/review.py`, after discovery; decided 2026-12-13 and 14): a
   recomp or port of a game with a PC build is listed, including consoles still on sale, projects
   without a license, installer-only releases and accounts that publish hundreds of recomps.
@@ -290,6 +295,67 @@ and build code on the player's computer. Before this, only the list's repository
   list, then the description, and is filled in even when the candidate waits. A project on
   RecompLauncher's list skips these rules and is listed under that list's game and console.
   `build/recomps/review.md` sums up each run for the person checking it.
+- **Rules for candidates with no game of their own** (`no_game_of_its_own` in `review.py`,
+  2026-12-18). Each reads the repository's name, description, topics and flags, and each
+  rejection records its reason. Counts are from the first run, over 1,798 waiting candidates:
+  - *Tools* (184): the description opens with a tool word (tool, utility, plugin, library, SDK,
+    framework, decompiler, disassembler, compiler, converter, extractor, patcher, a save or level
+    editor, MCP server, emulator, compatibility layer), or the name or a topic says decompiler,
+    disassembler, toolkit or SDK. A recompiler, toolkit or runtime counts as a tool only when it
+    is for games in general ("for PS2 games", "turns ROMs into"). One that names its game stays
+    for a person ("Static recompiler that turns International Rally Championship into a native
+    Windows game"), and so does one that says "bring your own ROM".
+  - *Add-ons* (163): a mod, mod pack, fix, patch, translation or language pack for another port
+    ("Shiny Pokemon for gen1recomp", "Fixes for the PC port of Silent Hill 3"), by description,
+    name (`-mod`, `-fix`, `-patch`) or topic. A mod loader named last in a port's list of
+    features is left alone, and so is a repository that says it is a native port.
+  - *Launchers and library apps* (33): "launcher for ...", "one launcher for", "all in one
+    place", Obtainium-style update managers, and names with "launcher" whose description talks
+    of a library or hub. A launcher that comes with its maker's own port, or builds the game from
+    the player's copy, stays for a person under "might be a launcher".
+  - *Found by a word in the name* (77): decompress, decompose and recompress match the searches
+    for "decomp" and "recomp" and have nothing to do with games.
+  - *Programs that were never games* (12): a port of a compiler, a web server, a browser, a bot,
+    and descriptions about PDFs, Kubernetes, UEFI and the like.
+  - *Gone* (12): the repository no longer answers on GitHub (`--read-topics` flags these).
+  - *Copies* (12): a GitLab listing whose project also has a GitHub listing with the same name,
+    the same owner apart from punctuation, and the same release (Nostalgia_Realm on GitLab and
+    NostalgiaRealm on GitHub, which gave Kao the Kangaroo two rows). Discovery skips these too.
+  Every list was read in full while the rules were written, which found about twenty real ports
+  and led to the exceptions above. Two random samples followed (82 and 72 rejections). The first
+  found two real ports (a Tom & Jerry port described by its features, and a GTA VI launcher that
+  ships its maker's own port); both rules were fixed. The second found none.
+- **Doubts that keep a candidate waiting** (2026-12-18): "not clearly a game" (nothing in the
+  name, description or topics says game, ROM, disc, console, play or a recomp word: found by a
+  loose phrase such as "native port of TypeScript") and "might not run on a PC" (the description
+  names a phone, a Mac, a handheld or another console as the target, nothing says Windows, Linux
+  or PC, and no release file names Windows or Linux). Each has its own group on the review page.
+- **Topics:** discovery records each repository's topics in `found.topics`.
+  `review.py --read-topics` fills them in for waiting candidates found before 2026-12-18, 100
+  repositories a request.
+- **Consoles** (`ORIGIN_WORDS` in `discover.py`, 2026-12-18): DOS, PC and Neo Geo are looked for
+  ahead of every other console. A PC game is one built on pcrecomp, or described with "(PC)",
+  "the PC game", Win32, Win16, Windows 95/98/3.1, GOG or a Steam copy; it gets `pc`, or `dos`.
+  "Neo Geo", MVS and neogeorecomp give `neogeo`, "Neo Geo CD" gives `neogeocd` (new), and
+  "Hyper Neo Geo 64" gives `arcade`, since that board is an arcade machine and its recomps are
+  built on N64Recomp. Neo Geo Pocket is left alone. Also new in the guesses: 32X, Master System,
+  Game Gear, Virtual Boy, CD-i, Amiga, 3DO, Jaguar, Atari 2600, Sega Chihiro (arcade), "Super
+  NES", "Wii-U". Fixed: "8 GB" was read as the Game Boy, "Operation Genesis" and "Genesis3D" as
+  the Genesis, "PC engine in C++" as the PC Engine. `review.py` checks the console of a waiting
+  candidate again with these words. Eleven listed recomps had their console corrected by hand:
+  Metal Slug 3, 5 and X and Real Bout Fatal Fury (arcade to neogeo), Super Baseball 2020 (arcade
+  to neogeocd), Samurai Shodown 64 and Fatal Fury: Wild Ambition (n64 to arcade), Rogue (3ds to
+  dos), Handkerchief (vita to pc), Moto Racer (psp to pc), Donkey Kong Country 3 (nes to snes).
+  RomBox's own table of consoles (`SystemSlugsByOrigin` in `scripts/backends/RecompLibrary.cs`)
+  has no entry yet for `neogeo`, `neogeocd` or `dos`, so those recomps pair with no library game.
+- **Game names** (`GAME_IN_TEXT` and `tidy_game` in `review.py`, 2026-12-18): a name used to stop
+  at the first full stop, a capital "The" was dropped, and a clause about the port stayed on the
+  end ("Plants vs", "Thing", "Sly Cooper 2 done through"). A full stop now ends a name only
+  before a new sentence, "The" stays, and the name ends at "by", "made with", "built", "done
+  through", "that", "with <feature>" and the like. Names are also read from "<game> (Xbox 360)
+  ...", "<game> Recomp", "<game> running natively on ...", and from Spanish and Portuguese
+  phrases ("Port nativo para PC de <game>"). A name read from the description earlier is read
+  again on each run, so these fixes reach candidates that already waited.
 - **Requests:** issue forms "Request a recomp" and "List my recomp". A labelled issue runs
   discovery for just the requests at once. `recomps/request/` on gh-pages forwards to the form
   with `?game=` filled in, for a link from inside RomBox.
