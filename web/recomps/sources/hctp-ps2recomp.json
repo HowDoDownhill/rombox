@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PotatoRecomp/HCTP-PS2Recomp",
+  "name": "HCTP-PS2Recomp",
+  "game": "WWE SmackDown! Here Comes the Pain",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An unofficial native PC (Windows x64) and Android (ARM64) port of WWE SmackDown! Here Comes the Pain (PS2) via static recompilation.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "HCTP-PS2Recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

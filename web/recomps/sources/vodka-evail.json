@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "evaildev/vodka-evail",
+  "name": "vodka-evail",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Evail Speedometer: a speedometer for each kind of vehicle, a key panel and a small F4 menu (km/h or mph, your own keys) for the vodka v0.7.5 PC port. Source only, build it yourself.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v1.2.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "evail-speedometer-v1.2.1-vodka-v0.7.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

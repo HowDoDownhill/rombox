@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "AlexxRussell/gallai-path-decomposition-5-8",
+  "name": "gallai-path-decomposition-5-8",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A Universal Five-Eighths Bound for Path Decompositions (Lean 4.33.1 certified)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "01-gallai-5-8-supplement-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

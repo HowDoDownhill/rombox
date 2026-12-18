@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "anskun7-alt/SM3-PC-port",
+  "name": "SM3-PC-port",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v1.7",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "SM3-1.7-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

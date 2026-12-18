@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "davidptrssvea/Time-Crisis-4-Recomp",
+  "name": "Time-Crisis-4-Recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Time Crisis 4 on Windows from your own System 256 arcade files. Two linked cabinets on one PC, LAN co-op, 16:9 Arcade Safe 2, 4K rendering, HD HUD, CRT shaders and dual light gun support.",
+    "license": "GPL-3.0",
+    "stars": 53,
+    "release": "v0.2.18",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Time-Crisis-4-Windows-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

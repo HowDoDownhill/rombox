@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "anskun7-alt/ArcadeRecomp",
+  "name": "ArcadeRecomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.6",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "ArcadeLauncher-0.6-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

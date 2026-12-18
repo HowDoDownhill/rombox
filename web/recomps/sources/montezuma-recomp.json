@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "kero990/montezuma-recomp",
+  "name": "montezuma-recomp",
+  "game": "The Treasures of Montezuma",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "The Treasures of Montezuma static recompilation (desktop + Android/iOS), CI builds on GitHub Actions",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.3-pre.7",
+    "released": "2026-12-17",
+    "files": {
+      "linux": "montezuma-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "console unknown"
+}

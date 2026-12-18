@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "Eladerino/jsrf-encore-nx",
+  "name": "jsrf-encore-nx",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Jet Set Radio Future, running natively on Nintendo Switch. A static recomp built on JSRF Unleashed, with custom soundtrack support and new camera options. Bring your own copy of the game. Not affiliated with Sega.",
+    "license": "GPL-3.0",
+    "stars": 18,
+    "release": "v0.6.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "jsrf-encore-v0.6.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

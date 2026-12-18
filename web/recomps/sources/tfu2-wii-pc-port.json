@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "philippberk3l-ops/tfu2-wii-pc-port",
+  "name": "tfu2-wii-pc-port",
+  "game": "Star Wars: The Force Unleashed II",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Unofficial native Windows port of Star Wars: The Force Unleashed II (Wii), by static recompilation. No game files included - bring your own copy.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "TFU2PC.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

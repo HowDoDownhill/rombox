@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "toxicUnicorn/roadrash-jailbreak-decomp",
+  "name": "roadrash-jailbreak-decomp",
+  "game": "Road Rash: Jailbreak",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Matching decompilation of Road Rash: Jailbreak (PS1) and a native Windows PC port. No game assets included.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.3-alpha",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "RoadRashJailbreak-PC-0.3-alpha.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

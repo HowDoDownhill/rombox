@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "cobalticarus92/burnout2-rtx-remix",
+  "name": "Burnout 2 Recompilation",
+  "game": "Burnout 2: Point of Impact",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "RTX Remix Plus path tracing mod for the Burnout 2: Point of Impact static recompilation",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.17.1-remix",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Burnout2-RTX-Remix-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "rules"
+}

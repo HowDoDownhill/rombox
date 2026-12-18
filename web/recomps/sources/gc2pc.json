@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "GC-Guy-Recomp/GC2PC",
+  "name": "GC2PC",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Turns your own GameCube games into native Windows programs (static recompilation)",
+    "license": null,
+    "stars": 1,
+    "release": "v3.1.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "gc2pc_portable_3.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

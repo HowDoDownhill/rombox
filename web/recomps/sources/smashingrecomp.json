@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "TerpToke/SmashingRecomp",
+  "name": "SmashingRecomp",
+  "game": "The Wild Thornberrys: Animal Adventures,",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "The Wild Thornberrys: Animal Adventures (PS1), recompiled to run natively on Windows. Bring your own disc.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "SmashingRecomp-v0.3.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Vorlain/SegaRecomp-AutoToolkits",
+  "name": "SegaRecomp-AutoToolkits",
+  "game": "Cross-platform",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Cross-platform (Windows & macOS) static recompilation auto-toolkits for Master System, Genesis/Mega Drive, Sega CD, 32X, Saturn, and Dreamcast",
+    "license": null,
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SegaRecompStudio.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "twitchplayskh/TrafficGiantRecomp",
+  "name": "TrafficGiantRecomp",
+  "game": "Traffic Giant",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An unofficial static recompilation of Traffic Giant (JoWooD, 2000) for modern Windows.",
+    "license": null,
+    "stars": 5,
+    "release": "1.0.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "TrafficGiantRecomp-1.0.0-win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "CodaLilitari/OpenMKGold",
+  "name": "OpenMKGold",
+  "game": null,
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Native PC port in the making of Mortal Kombat Gold (Dreamcast), on katana-recomp. Bring your own disc; no game data here.",
+    "license": "Apache-2.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "openmkgold-v1.0.0-windows-x64.zip",
+      "linux": "openmkgold-v1.0.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

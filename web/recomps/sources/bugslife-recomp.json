@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "neck0l/bugslife-recomp",
+  "name": "bugslife-recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of A Bug's Life (PS1, SLUS-01538) using psxrecomp",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.4.0-alpha",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "BugsLifeBuilder.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "sebastianlofi/pacman-world-rally-decomp",
+  "name": "pacman-world-rally-decomp",
+  "game": "Pac-Man World Rally",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"native port\" in:description"
+    ],
+    "description": "Decompilation and enhanced native port of Pac-Man World Rally (2006).",
+    "license": null,
+    "stars": 0,
+    "release": "0.1.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "PacManWorldRally-0.1.0-Windows-x64.exe",
+      "linux": "PacManWorldRally-0.1.0-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

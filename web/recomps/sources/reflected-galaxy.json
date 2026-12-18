@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "EzequielLuppino/reflected-galaxy",
+  "name": "reflected-galaxy",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Reflected Galaxy: an unofficial mod adding traced reflections, refraction and per-kind Reflections settings to Starship v1.0.0's path tracer (Super Mario Galaxy 2 PC port). No game files included.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "ReflectedGalaxy-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

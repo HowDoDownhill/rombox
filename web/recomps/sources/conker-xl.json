@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "AdictCoffee/Conker-XL",
+  "name": "Conker-XL",
+  "game": null,
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "topic:pc-port",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Conker XL adds more bots to local multiplayer in Conker's Bad Fur Day: Recompiled for Windows. Matches support up to 224 participants total (humans + bots). The original human player limit stays the same. No online play.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ConkerXL-1.0-Instalador.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

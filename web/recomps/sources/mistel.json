@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "davdxpx/mistel",
+  "name": "mistel",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "Desktop workbench and CLI for Switch game builds, .pnk build kits, .mncf mods, and ADB device labs.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "app-v0.3.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "mistel-0.3.1-windows-x86_64.zip",
+      "linux": "mistel-0.3.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

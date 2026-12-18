@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "billymonks/radiant-historia-recomp",
+  "name": "radiant-historia-recomp",
+  "game": null,
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Native single-screen PC and Dreamcast ports of Radiant Historia. Requires your own ROM.",
+    "license": "MIT",
+    "stars": 4,
+    "release": "0.2.1",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "rh_pc.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

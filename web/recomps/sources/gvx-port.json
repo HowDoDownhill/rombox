@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "iblowmymind/gvx-port",
+  "name": "gvx-port",
+  "game": "Xerox GlobalView for X",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation"
+    ],
+    "description": "Port of Xerox GlobalView for X to modern UNIX platforms",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.5",
+    "released": "2026-12-17",
+    "files": {
+      "linux": "gvx-port-0.1.5-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

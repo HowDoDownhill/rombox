@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "akajimmy/tsto-untapped",
+  "name": "tsto-untapped",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "topic:pc-port"
+    ],
+    "description": "The Simpsons: Tapped Out as a native Windows program. Mouse, keyboard, wheel zoom. Built on your PC from your own copy of the game.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v1.0.3-beta",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Tapped.Out.Untapped.Setup.1.0.3.beta.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

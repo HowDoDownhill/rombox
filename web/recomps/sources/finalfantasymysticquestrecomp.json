@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/FinalFantasyMysticQuestRecomp",
+  "name": "FinalFantasyMysticQuestRecomp",
+  "game": "Final Fantasy Mystic Quest",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Final Fantasy Mystic Quest (SNES) recompiled for PC: 240 Hz smooth motion, plasma/CRT TV mode, still softening, dash, battle fast-forward",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-12-16",
+    "files": {
+      "linux": "FinalFantasyMysticQuest-EasyOnTheEyes-0.1.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

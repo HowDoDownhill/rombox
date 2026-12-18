@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "Zaxaerith/WarioLand4Recomp",
+  "name": "WarioLand4Recomp",
+  "game": null,
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Experimental native Windows x64 static recompilation of Wario Land 4 for the Game Boy Advance.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.1.0-preview",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "WarioLand4Recomp-windows-x64-v0.1.0-preview.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

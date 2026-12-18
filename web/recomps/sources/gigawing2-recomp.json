@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "DecompRecomp/gigawing2-recomp",
+  "host": "gitlab.com",
+  "name": "Gigawing2-decomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "gitlab search:recomp"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "release": "0.9",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "gw2-windows-0.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

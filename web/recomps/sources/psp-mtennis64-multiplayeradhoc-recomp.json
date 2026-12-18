@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Sanabrea/PSP_MTennis64_MultiplayerAdHoc_Recomp",
+  "name": "PSP_MTennis64_MultiplayerAdHoc_Recomp",
+  "game": "Mario Tennis",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:n64recomp",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PSP port of Mario Tennis (Nintendo 64, USA) with 2-PSP ad hoc multiplayer, built with N64Recomp static recompilation. Bring your own ROM: no game data included.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "MarioTennis-PSP-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

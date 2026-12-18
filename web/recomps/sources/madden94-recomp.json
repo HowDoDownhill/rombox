@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dirtyjobs/madden94-recomp",
+  "name": "JohnMaddenNFL94Recomp",
+  "game": "Madden NFL 94",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native port of Madden NFL '94 (Sega Genesis, 1993) by static recompilation (segagenesisrecomp)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-18",
+    "files": {
+      "linux": "MNFL94Recomp-linux-x86_64-v0.1.0.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

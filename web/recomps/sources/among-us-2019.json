@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CondemnedLight/Among-Us-2019",
+  "name": "Among-Us-2019",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "A recompiled version of Among Us 2019.2.15.1.0 through Electron integrated with a Crossplay feature including Discord RPC.",
+    "license": null,
+    "stars": 0,
+    "release": "2019.2.1.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Among.Us-2019.2.1-5.1.0-Portable.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

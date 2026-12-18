@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "desmou/MMX7Recomp",
+  "name": "MMX7Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.3",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Mega-Man-X7-Recomp-v0.1.3-Windows-x64.zip",
+      "linux": "Mega-Man-X7-Recomp-v0.1.3-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

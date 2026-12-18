@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Vorlain/XboxRecomp-AutoToolkits",
+  "name": "XboxRecomp-AutoToolkits",
+  "game": "Cross-platform",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Cross-platform (Windows & macOS) static recompilation auto-toolkits for Original Xbox, Xbox 360, Xbox One, and Xbox Series X|S",
+    "license": null,
+    "stars": 2,
+    "release": "v1.1.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "XboxRecompStudio.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

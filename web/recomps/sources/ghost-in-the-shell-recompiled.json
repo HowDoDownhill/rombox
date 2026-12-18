@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "E-Limes69/Ghost-in-the-Shell-Recompiled",
+  "name": "Ghost-in-the-Shell-Recompiled",
+  "game": "Ghost in the Shell",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Native PC Recompilation Of Ghost in the Shell (PS1, USA) - V1.1 Stable Launch Version. Vibecoded By E.Limes",
+    "license": null,
+    "stars": 0,
+    "release": "v1.1",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "Ghost-in-the-Shell-Recompiled-v1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

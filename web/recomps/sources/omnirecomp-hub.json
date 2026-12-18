@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Vorlain/OmniRecomp-Hub",
+  "name": "OmniRecomp-Hub",
+  "game": "Cross-platform multi-console",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Cross-platform (Windows & macOS) multi-console static recompilation hub & unified launcher for PlayStation, Nintendo, Sega, Xbox, Arcade, and DOS/Win9x",
+    "license": null,
+    "stars": 1,
+    "release": "v1.2.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "OmniRecompLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

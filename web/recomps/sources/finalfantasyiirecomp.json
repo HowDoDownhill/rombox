@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "gabbycat4/FinalFantasyIIRecomp",
+  "name": "FinalFantasyIISNESRecomp",
+  "game": "Final Fantasy II",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Final Fantasy II (SNES) recompiled for PC: 240 pictures a second, easy on the eyes. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-16",
+    "files": {
+      "linux": "FinalFantasyII-EasyOnTheEyes-0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

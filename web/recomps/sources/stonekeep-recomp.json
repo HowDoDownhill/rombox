@@ -1,0 +1,30 @@
+{
+  "status": "rejected",
+  "repo": "saulob/stonekeep-recomp",
+  "name": "Stonekeep Recompiled",
+  "game": "Stonekeep",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:static-recompilation",
+      "topic:recompilation",
+      "topic:pc-port",
+      "recomp in:name"
+    ],
+    "description": "Stonekeep (1995) native PC recompilation for Windows, Linux and Steam Deck, with enhanced graphics, waypoints, objective tracking, minimap, controller support, cheats and Save Editor",
+    "license": "MIT",
+    "stars": 22,
+    "release": "v0.1.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Stonekeep-Recompiled-v0.1.1-windows-x64.zip",
+      "linux": "Stonekeep-Recompiled-v0.1.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a save editor or trainer, not a recomp of a game."
+}

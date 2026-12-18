@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "dpusceddu/BlackVR",
+  "name": "BlackVR",
+  "game": "Black",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Virtual Reality port of Black (Criterion Games, 2006) for Meta Quest, Steam Frame & PCVR",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.5",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "BLACK-VR-Windows.zip",
+      "linux": "BlackVR-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

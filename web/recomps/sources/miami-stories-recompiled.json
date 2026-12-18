@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Minty1804/miami-stories-recompiled",
+  "name": "miami-stories-recompiled",
+  "game": "Grand Theft Auto: Vice City Stories",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"native port\" in:description",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native port of Grand Theft Auto: Vice City Stories (PS2, USA, SLUS-21590) for Windows, Linux and macOS: the game's code recompiled to C++, drawn natively. Bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.5.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Miami-Stories-Recompiled-0.5.0-windows.zip",
+      "linux": "Miami-Stories-Recompiled-0.5.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

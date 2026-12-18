@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "CondemnedLight/Skiing-Fred-Improved",
+  "name": "Skiing-Fred-Improved",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "A Recompile of the mobile game Skiing Fred made by @TrucyKin on YouTube. (NOTE: THIS IS A OLD PROJECT AS THERE WAS A OTHER CONTRIBUTOR THAT HAD A BAD REPUTATION ON THIS PROJECT AS THAT PERSON IS GONE.)",
+    "license": null,
+    "stars": 0,
+    "release": "Unofficial_Rel",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "SK_1.0.5a.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

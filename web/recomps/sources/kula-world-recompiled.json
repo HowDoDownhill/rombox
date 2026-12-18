@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "Barry2040/kula-world-recompiled",
+  "name": "kula-world-recompiled",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "Kula World (PS1, PAL) als native Windows-exe, gebaut aus der eigenen Disc",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "KulaWorldLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

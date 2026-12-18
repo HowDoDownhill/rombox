@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Dio666DaDeepWeb/Caldas",
+  "name": "Caldas",
+  "game": "GTA6",
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Unofficial GTA6 PC port for Windows x64, based on VODKA 0.7.1. Xbox Series compatibility layer with changes to texture allocation, shader caching and draw preparation, plus a bilingual launcher. Requires user-supplied game files.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.8.0",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "Caldas-0.8.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "console still on sale"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "rules"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "AmrDevEG/as3sorcerer-decompiler",
+  "name": "as3sorcerer-decompiler",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "A handy tool to peek inside SWF files! This is an archive for AS3 Sorcerer, a decompiler for Flash ActionScript 3.",
+    "license": null,
+    "stars": 1,
+    "release": "6.78",
+    "released": "2025-08-26",
+    "files": {
+      "windows": "as3sorcerer_setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "waiting": "game unknown"
+}

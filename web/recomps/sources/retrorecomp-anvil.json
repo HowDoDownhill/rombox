@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "ArthurReboulSalze/RetroRecomp-anvil",
+  "name": "RetroRecomp-anvil",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Retro-Anvil: the build toolkit Retro-Recomp downloads for its conversions (compiler, CMake, Ninja, prebuilt SDL); no ROM, no game",
+    "license": null,
+    "stars": 0,
+    "release": "anvil-1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "retro-anvil-sdl-1-windows-x86_64.zip",
+      "linux": "retro-anvil-1-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

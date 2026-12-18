@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "jnoundu89/rtype-collection-recomp",
+  "name": "rtype-collection-recomp",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows, Linux and Steam Deck versions of the arcade games R-Type, R-Type II and R-Type Leo, by static recompilation. Bring your own ROMs.",
+    "license": "BSD-3-Clause",
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "R-Type-Collection-Recompiled-1.1.0-windows-x64.zip",
+      "linux": "R-Type-Collection-Recompiled-1.1.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

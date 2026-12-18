@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "zeranemesis/Decompii",
+  "name": "Decompii",
+  "game": null,
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Lanceur pour jeux 3DS et GameCube recompilés en natif (ctrnative, dolnative)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.5.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Decompii-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dirtyjobs/joemontana2-recomp",
+  "name": "JoeMontanaSportsTalkFootball2Recomp",
+  "game": "Joe Montana II Sports Talk Football",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"native port\" in:description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native port of Joe Montana II Sports Talk Football (Sega Genesis, 1991) by static recompilation (segagenesisrecomp)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-15",
+    "files": {
+      "linux": "JMSTF2Recomp-linux-x86_64-v0.1.0.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

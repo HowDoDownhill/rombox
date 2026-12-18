@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "danisandoval/Hornet",
+  "name": "Hornet",
+  "game": "Daytona USA - Saturn",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Daytona USA - Saturn PC Port ",
+    "license": "NOASSERTION",
+    "stars": 25,
+    "release": "v1.0.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Hornet-1.0.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "DevCatLink/moonlight-recomp-build",
+  "name": "moonlight-recomp-build",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "beta-6.2.7",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "MoonlightRecomp-Windows-x64-portable-6.2.7.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

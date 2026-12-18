@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "maledict741-source/DoveZ-The-Second-Wave-2004-Recompiled-and-Remastered-",
+  "name": "DoveZ-The-Second-Wave-2004-Recompiled-and-Remastered-",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name"
+    ],
+    "description": "A sequência do shmup DOVE (1999), agora rodando no PC, Android e Nintendo Switch",
+    "license": null,
+    "stars": 0,
+    "release": "Funcional",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "dovez-switch-pkg.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

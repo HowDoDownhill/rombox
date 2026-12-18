@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "d0codesoft/bsl-1c-decompiler-public",
+  "name": "bsl-1c-decompiler-public",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name"
+    ],
+    "description": "BSL Decompiler for 1C:Enterprise: validated symbol binding, module initialization, CFG reconstruction and opt-in semantic optimization. Windows x64/x32 binaries.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "BSL-Decompiler-v0.2.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "2Jet2Set/Jet2",
+  "name": "Jet2",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port"
+    ],
+    "description": "Jet Set Radio Future for PC, Mac, Linux and Android: a source port from a 100% byte-matching decompilation, with 64-player multiplayer",
+    "license": null,
+    "stars": 9,
+    "release": "v0.9.9",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Jet2-v0.9.9-windows.zip",
+      "linux": "Jet2-v0.9.9-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

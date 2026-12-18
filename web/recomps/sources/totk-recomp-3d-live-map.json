@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "Ozibaldone/TOTK-Recomp-3D-Live-Map",
+  "name": "TOTK-Recomp-3D-Live-Map",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "TOTK Recomp 3D Live Map: a live 3D map of Tears of the Kingdom for the PC port, built from your own game files. Unofficial fan project, not affiliated with Nintendo, no game data is distributed.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.8.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "TotkRecomp3DLiveMap-win-Portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

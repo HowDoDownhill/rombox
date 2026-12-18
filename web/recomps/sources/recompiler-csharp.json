@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "asm-jaime/recompiler-csharp",
+  "name": "recompiler-csharp",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Recompile retro games into playable, editable C# projects. Explore game logic, create mods, and customize graphics and sound. Includes AI agent skills.",
+    "license": null,
+    "stars": 1,
+    "release": "v2.2.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "nes-recompiler-win-x64.zip",
+      "linux": "nes-recompiler-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

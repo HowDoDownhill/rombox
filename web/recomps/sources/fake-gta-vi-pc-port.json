@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "koutakutenn-sys/fake-GTA-VI-PC-Port",
+  "name": "fake-GTA-VI-PC-Port",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GTA 6 GTA 6 GTA6 GTA6 GTA6 GTAVI GTAVI GTAVI GTAVI GTA VI GTA VI GTA VI GTA VI GTA 6 GTA6 GTA VI GTA 6 GTA6 GTA VI PC PORT KYTY PS5",
+    "license": null,
+    "stars": 0,
+    "release": "hello-world-v1.0.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "hello-world-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "waiting": "game unknown"
+}

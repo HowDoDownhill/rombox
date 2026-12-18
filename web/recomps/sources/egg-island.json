@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "DavLink/egg-island",
+  "name": "egg-island",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PC port of an NES platformer via static recompilation. Bring your own ROM; no game data included.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.2",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "EggIsland-1.0.2-windows-x64.zip",
+      "linux": "EggIsland-1.0.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

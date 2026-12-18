@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "retrogameworld/PoPClassic-Recomp",
+  "name": "PoPClassic-Recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Prince of Persia Classic (Xbox 360 XBLA) as a native Windows game: static recompilation, real 120 fps with smooth animation, up to 4K, HD textures made on your PC. Bring your own game.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v1.2",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "PoPClassic-Recomp-v1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

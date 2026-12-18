@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "BlackhawkGT/Elysium",
+  "name": "Elysium",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"native port\" in:description"
+    ],
+    "description": "An unofficial native port for Mega Man Legends 2",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "elysium-win32-x86_64.zip",
+      "linux": "elysium-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

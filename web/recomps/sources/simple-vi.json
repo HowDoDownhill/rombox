@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Bormotos/Simple-VI",
+  "name": "Simple-VI",
+  "game": null,
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation"
+    ],
+    "description": "One launcher for every GTA VI PC project: CNF/Larp, VODKA, Clancy, Mothercore, Funk and more. Main page: git.gtahub.st/Bormotos/Simple-VI",
+    "license": null,
+    "stars": 2,
+    "release": "v0.9.7",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Simple-VI.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "might be a launcher"
+}

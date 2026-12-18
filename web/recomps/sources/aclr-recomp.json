@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "AmuroRX-93/ACLR-Recomp",
+  "name": "ACLR-Recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Local Windows x64 recompilation tools for ACLR (SLPS_254.62, JP / standard CN). Bring your own disc image.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0-preview.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "ACLR-Recomp-v0.1.0-preview.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "tokeneffortports/PacificRecompiled",
+  "name": "Pacific Recompiled",
+  "game": "Pacific Rim: The Video Game",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompiled in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Pacific Rim: The Video Game (Xbox 360) running natively on Windows, Linux / Steam Deck and Android through static recompilation, with a native Vulkan renderer. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "PacificRecompiled-windows-x64-0.1.0.zip",
+      "linux": "PacificRecompiled-linux-x64-0.1.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

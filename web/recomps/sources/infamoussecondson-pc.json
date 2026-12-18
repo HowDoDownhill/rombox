@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "driftciphrrr/InfamousSecondSon-PC",
+  "name": "InfamousSecondSon-PC",
+  "game": "inFAMOUS Second Son",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Hybrid PC port of inFAMOUS Second Son (compatibility engine, Vulkan renderer, PC features). Game files not included.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "InfamousSecondSon-PC-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

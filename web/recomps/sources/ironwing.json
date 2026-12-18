@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "AsukaNeo/ironwing",
+  "name": "IronWing",
+  "game": "GunValkyrie",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "\"recompiled\" in:description"
+    ],
+    "description": "GunValkyrie (Xbox) recompiled to run natively on Windows. Bring your own copy.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.9.0-beta",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "IronWing-0.9.0-beta-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "rules"
+}

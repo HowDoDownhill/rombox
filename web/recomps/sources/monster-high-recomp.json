@@ -1,0 +1,30 @@
+{
+  "status": "new",
+  "repo": "OPaiva-1721/monster-high-recomp",
+  "name": "monster-high-recomp",
+  "game": null,
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name"
+    ],
+    "description": "Experimental Monster High New Ghoul in School PS3 recompilation port for Windows/D3D12. Sources and tools only.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "monster-high-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

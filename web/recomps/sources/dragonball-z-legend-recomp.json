@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "lovemakerz/DragonBall-Z-Legend-Recomp",
+  "name": "DragonBall-Z-Legend-Recomp",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "recomp in:name"
+    ],
+    "description": "DragonBall Z Legend Recomp | AI-assisted PS1 recompilation for Windows and Linux x64 | Recompilation assistée par IA | SLPS-00355",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.1.72",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "DragonBall-Z-Legend-Recomp-v1.1.72-Windows-x64.zip",
+      "linux": "DragonBall-Z-Legend-Recomp-v1.1.72-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "EnderArrieta88/Uncharted-Port-Enhanced",
+  "name": "Uncharted-Port-Enhanced",
+  "game": "Enhanced build of the Uncharted: The Nathan Drake Collection",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Enhanced build of the Uncharted: The Nathan Drake Collection PC port (no game files)",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v0.9.2",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "Uncharted-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

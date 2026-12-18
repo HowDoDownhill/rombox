@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "BanhMi93P/evil_within-nx",
+  "name": "evil_within-nx",
+  "game": "The Evil Within",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"static recompilation\" in:description"
+    ],
+    "description": "The Evil Within (Xbox 360, TU5) static recompilation for Nintendo Switch via ReXGlue & deko3d",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v1.0.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "evil_within-nx-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

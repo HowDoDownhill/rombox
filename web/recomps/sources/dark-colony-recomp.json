@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "alexandretasca86/dark-colony-recomp",
+  "name": "dark-colony-recomp",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Static recompiler that turns your own copy of Dark Colony (SSI, 1997) into a native Windows x64 executable",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "dark-colony-recomp-1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

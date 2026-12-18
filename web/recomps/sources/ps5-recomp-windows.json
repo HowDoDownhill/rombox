@@ -1,0 +1,29 @@
+{
+  "status": "rejected",
+  "repo": "Cloudiny/ps5-recomp-windows",
+  "name": "ps5-recomp-windows",
+  "game": null,
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "PS5RecompHub — Universal Windows 10/11 & Linux launcher for all Cloudiny PS5 Static Recompilations (shared WSL2 + ps5-kit + live catalog)",
+    "license": "GPL-3.0",
+    "stars": 13,
+    "release": "v0.3.6",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "PS5RecompHub-v0.3.6-windows-x64.zip",
+      "linux": "PS5RecompHub-v0.3.6-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "reason": "It's built to run on a console, not on a PC."
+}
