@@ -20,6 +20,12 @@ BUILD = ROOT / "build" / "recomps"
 
 USER_AGENT = "RomBox-recomp-list"
 
+# RecompLauncher's published list. Discovery reads its repository names, and the virus check reads
+# its results to decide which files to check first. RomBox never offers a file on its say-so:
+# whatever RomBox offers is fetched, checked and set up by RomBox's own tools from each project's
+# releases.
+RECOMPLAUNCHER_LIST = "https://recomplauncher.com/pc-catalog.json"
+
 # The consoles RomBox matches recomps against, by the ids its library code uses.
 ORIGINS = {
     "n64", "x360", "xbox", "xone", "ps1", "ps2", "ps3", "ps4", "psp", "vita", "gc", "wii", "wiiu",

@@ -6,8 +6,9 @@ The free tier allows 500 lookups a day at 4 a minute. GitHub starts the hourly r
 times a day, so each run looks up as many checksums as fit in --minutes (default 25), up to what
 VirusTotal says is left of the day, less --keep (default 10) for the list's rebuilds. --max sets a
 fixed number instead. Order:
-  1. files never looked up ("pending"): Windows files first, then the rest, most-starred recomps
-     first within each
+  1. files never looked up ("pending"): first those RecompLauncher's list says passed its own
+     check, as they are the likeliest to become playable; Windows files ahead of the rest; most-
+     starred recomps first. RecompLauncher's results only set the order: every file is looked up.
   2. files VirusTotal hadn't seen ("unknown"), each retried every third day, on the day its
      checksum picks, so they don't use up the day's lookups
 Nothing is uploaded to VirusTotal.
@@ -29,13 +30,28 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from recomps_lib import BUILD, FINAL_SCANS, SYSTEMS, VirusTotal, cleared_hashes, promote, read_sources  # noqa: E402
+from recomps_lib import (BUILD, FINAL_SCANS, RECOMPLAUNCHER_LIST, SYSTEMS, USER_AGENT, VirusTotal,  # noqa: E402
+                         cleared_hashes, fetch, promote, read_sources)
 from build_index import write_index  # noqa: E402
 
 
-def files_to_check(index, day, first=()):
+def passed_elsewhere():
+    """Checksums of files RecompLauncher's list says passed its virus check. Empty when the list
+    can't be read."""
+    try:
+        listed = fetch(RECOMPLAUNCHER_LIST, {"User-Agent": USER_AGENT}) or {}
+    except (OSError, ValueError) as error:
+        print(f"  RecompLauncher's list couldn't be read ({error}); files go in the usual order", file=sys.stderr)
+        return set()
+    return {file["sha256"].lower() for app in listed.get("apps", []) if isinstance(app, dict)
+            for file in (app.get("files") or {}).values()
+            if isinstance(file, dict) and file.get("scan") == "green" and isinstance(file.get("sha256"), str)}
+
+
+def files_to_check(index, day, first=(), likely_clean=frozenset()):
     """(stars, file) pairs that want a lookup today, in the order to look them up. Recomps named in
-    first go ahead of the rest. day is a day number (date.toordinal())."""
+    first go ahead of the rest, then files whose checksum is in likely_clean. day is a day number
+    (date.toordinal())."""
     never, retry = [], []
     for app in index.get("apps", []):
         stars = (app.get("stars") or 0) + (10**9 if app.get("id") in first else 0)
@@ -48,7 +64,8 @@ def files_to_check(index, day, first=()):
                     if int(file["sha256"][:8], 16) % 3 == day % 3:
                         retry.append((stars, file))
                 else:
-                    never.append((stars + (10**8 if system == "windows" else 0), file))
+                    likely = 2 * 10**8 if file["sha256"].lower() in likely_clean else 0
+                    never.append((stars + likely + (10**8 if system == "windows" else 0), file))
     never.sort(key=lambda pair: -pair[0])
     retry.sort(key=lambda pair: -pair[0])
     return never + retry
@@ -98,7 +115,8 @@ def main():
         budget = min(int(args.minutes * 60 / 15.5) + 1, 20 if left is None else max(0, left - args.keep))
         print(f"VirusTotal has {'an unknown number of' if left is None else left} lookup(s) left today; this run uses up to {budget}.")
 
-    for _, file in files_to_check(index, today.toordinal(), set(args.first))[:budget]:
+    likely_clean = passed_elsewhere() if budget else set()
+    for _, file in files_to_check(index, today.toordinal(), set(args.first), likely_clean)[:budget]:
         result = virustotal.scan(file["sha256"])
         if virustotal.out_of_lookups:
             print("VirusTotal refused more lookups; the rest wait for the next run.")

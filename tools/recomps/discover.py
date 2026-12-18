@@ -35,8 +35,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from recomps_lib import (BUILD, USER_AGENT, WEB, GitHub, choose_files, fetch, forge, id_for, rate_limited,  # noqa: E402
-                         read_sources, repo_key, write_source)
+from recomps_lib import (BUILD, RECOMPLAUNCHER_LIST, USER_AGENT, WEB, GitHub, choose_files, fetch, forge, id_for,  # noqa: E402
+                         rate_limited, read_sources, repo_key, write_source)
 from build_index import read_manifest  # noqa: E402
 
 ROMBOX_REPO = "HowDoDownhill/rombox"
@@ -73,9 +73,6 @@ NAME_SEARCHES = [
     '"recompiled" in:description',
 ]
 
-# RecompLauncher's published list. Only its repository names are read: whatever RomBox offers is
-# fetched, checked and set up by RomBox's own tools from each project's releases.
-RECOMPLAUNCHER_LIST = "https://recomplauncher.com/pc-catalog.json"
 
 # Repositories looked at and passed over (no build yet, gone, refused) are looked at again after
 # this many days, so wide searches don't spend each night on the same ones.

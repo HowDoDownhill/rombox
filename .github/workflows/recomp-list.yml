@@ -135,7 +135,7 @@ jobs:
           if [ "${{ github.event_name }}" = "issues" ]; then
             python tools/recomps/discover.py --skip-searches
           else
-            python tools/recomps/discover.py --max-new 100
+            python tools/recomps/discover.py --max-new 300
           fi
           # The listing rules sort what was found; the pull request carries the result for a person to check.
           python tools/recomps/review.py
