@@ -13,7 +13,23 @@ public class RequestableGame
     public string IgdbId { get; set; } = "";
     public string Title { get; set; } = "";
     public int? Year { get; set; }
+    public DateTime? ReleaseDate { get; set; }
     public List<string> Platforms { get; set; } = new List<string>();
+    public List<string> Genres { get; set; } = new List<string>();
+    public List<string> Companies { get; set; } = new List<string>();
+    public string Summary { get; set; } = "";
+    public double? Rating { get; set; }
+
+    // Image addresses as the server gives them: a path on the request server, or an IGDB address.
+    public string CoverUrl { get; set; }
+    public List<string> Screenshots { get; set; } = new List<string>();
+
+    // The request server says the game is in the RomM library. Its RomM id, when it gave one.
+    public bool InLibrary { get; set; }
+    public long? LibraryId { get; set; }
+
+    // True once the full details have been read with GetGameAsync.
+    public bool HasDetails { get; set; }
 }
 
 // One of the player's own requests and where it stands.
@@ -24,6 +40,7 @@ public class GameRequestRecord
     public string Status { get; set; } = "";
     public List<string> Platforms { get; set; } = new List<string>();
     public DateTime? CreatedAt { get; set; }
+    public DateTime? UpdatedAt { get; set; }
 }
 
 public class GameRequestResult
@@ -45,6 +62,11 @@ public class GameRequestsClient
     private readonly string username;
     private readonly string password;
     private string sessionCookie;
+
+    // Pages ask for several lists at once. One sign-in serves them all.
+    private readonly System.Threading.SemaphoreSlim signInLock = new System.Threading.SemaphoreSlim(1, 1);
+
+    public string Username => username;
 
     public GameRequestsClient(string host, string username, string password)
     {
@@ -194,13 +216,27 @@ public class GameRequestsClient
         {
             if (string.IsNullOrEmpty(sessionCookie))
             {
-                var (signedIn, message) = await SignInAsync();
-                if (!signedIn) throw new GameRequestsException(message);
+                await signInLock.WaitAsync();
+
+                try
+                {
+                    if (string.IsNullOrEmpty(sessionCookie))
+                    {
+                        var (signedIn, message) = await SignInAsync();
+                        if (!signedIn) throw new GameRequestsException(message);
+                    }
+                }
+                finally
+                {
+                    signInLock.Release();
+                }
             }
+
+            string cookie = sessionCookie;
 
             using var request = new HttpRequestMessage(method, baseUrl + path);
             request.Headers.TryAddWithoutValidation("Origin", baseUrl);
-            request.Headers.TryAddWithoutValidation("Cookie", sessionCookie);
+            request.Headers.TryAddWithoutValidation("Cookie", cookie);
 
             if (jsonBody != null)
             {
@@ -224,7 +260,8 @@ public class GameRequestsClient
 
                 if (response.StatusCode == HttpStatusCode.Unauthorized && attempt == 0)
                 {
-                    sessionCookie = null;
+                    // Another request may have signed in again already.
+                    if (sessionCookie == cookie) sessionCookie = null;
                     continue;
                 }
 
@@ -255,24 +292,242 @@ public class GameRequestsClient
         foreach (JsonElement hit in hits.EnumerateArray())
         {
             JsonElement game = hit.TryGetProperty("document", out JsonElement inner) ? inner : hit;
-            string igdbId = ReadString(game, "igdb_id") ?? ReadString(game, "id");
-            string title = ReadString(game, "title") ?? ReadString(game, "name");
+            RequestableGame parsed = ReadGame(game);
 
-            if (string.IsNullOrEmpty(igdbId) || string.IsNullOrEmpty(title))
+            if (parsed != null)
             {
-                continue;
+                games.Add(parsed);
             }
-
-            games.Add(new RequestableGame
-            {
-                IgdbId = igdbId,
-                Title = title,
-                Year = ReadYear(game),
-                Platforms = ReadNames(game, "platforms")
-            });
         }
 
         return games;
+    }
+
+    // The most popular games on IGDB, for the Discover page.
+    public Task<List<RequestableGame>> PopularAsync(int limit = 20)
+    {
+        return ReadGameListAsync("/api/games/popular?limit=" + limit);
+    }
+
+    // Games that came out most recently, for the Discover page.
+    public Task<List<RequestableGame>> NewReleasesAsync(int limit = 20)
+    {
+        return ReadGameListAsync("/api/games/recent?limit=" + limit);
+    }
+
+    // Games added to the RomM library most recently. Empty when the request server can't read RomM.
+    public async Task<List<RequestableGame>> RecentlyAddedAsync(int limit = 20)
+    {
+        var (status, body) = await SendAsync(HttpMethod.Get, "/api/romm/recent?limit=" + limit);
+        return status == HttpStatusCode.OK ? ParseGameList(body) : new List<RequestableGame>();
+    }
+
+    private async Task<List<RequestableGame>> ReadGameListAsync(string path)
+    {
+        var (status, body) = await SendAsync(HttpMethod.Get, path);
+
+        if (status != HttpStatusCode.OK)
+        {
+            throw new GameRequestsException($"The game list couldn't be read ({(int)status}).");
+        }
+
+        return ParseGameList(body);
+    }
+
+    // Lists come back as "games" or, when empty, "items".
+    private static List<RequestableGame> ParseGameList(string body)
+    {
+        var games = new List<RequestableGame>();
+        using JsonDocument document = TryParse(body);
+
+        if (document == null)
+        {
+            return games;
+        }
+
+        foreach (string name in new[] { "games", "items" })
+        {
+            if (document.RootElement.TryGetProperty(name, out JsonElement list) && list.ValueKind == JsonValueKind.Array)
+            {
+                foreach (JsonElement item in list.EnumerateArray())
+                {
+                    RequestableGame game = ReadGame(item);
+                    if (game != null) games.Add(game);
+                }
+            }
+        }
+
+        return games;
+    }
+
+    // Everything the server knows about one game, with screenshots and who made it. Null when
+    // the server doesn't know the game.
+    public async Task<RequestableGame> GetGameAsync(string igdbId)
+    {
+        if (string.IsNullOrEmpty(igdbId) || !long.TryParse(igdbId, out _))
+        {
+            return null;
+        }
+
+        var (status, body) = await SendAsync(HttpMethod.Get, "/api/games/" + igdbId);
+
+        if (status != HttpStatusCode.OK)
+        {
+            return null;
+        }
+
+        using JsonDocument document = TryParse(body);
+        RequestableGame game = document != null ? ReadGame(document.RootElement) : null;
+
+        if (game != null)
+        {
+            game.HasDetails = true;
+        }
+
+        return game;
+    }
+
+    // Finds a game by its exact name, for requests the server lists without their IGDB id.
+    public async Task<RequestableGame> FindByTitleAsync(string title)
+    {
+        if (string.IsNullOrWhiteSpace(title))
+        {
+            return null;
+        }
+
+        var (status, body) = await SendAsync(HttpMethod.Get, "/api/search?per_page=5&q=" + Uri.EscapeDataString(title));
+
+        if (status != HttpStatusCode.OK)
+        {
+            return null;
+        }
+
+        using JsonDocument document = TryParse(body);
+
+        if (document == null || !document.RootElement.TryGetProperty("hits", out JsonElement hits) || hits.ValueKind != JsonValueKind.Array)
+        {
+            return null;
+        }
+
+        string wanted = SimplifyTitle(title);
+
+        foreach (JsonElement hit in hits.EnumerateArray())
+        {
+            RequestableGame game = ReadGame(hit.TryGetProperty("document", out JsonElement inner) ? inner : hit);
+
+            if (game != null && SimplifyTitle(game.Title) == wanted)
+            {
+                return game;
+            }
+        }
+
+        return null;
+    }
+
+    // Lower case letters and digits only, so "Chrono Trigger" and "chrono trigger" match.
+    public static string SimplifyTitle(string title)
+    {
+        return new string((title ?? "").ToLowerInvariant().Where(char.IsLetterOrDigit).ToArray());
+    }
+
+    // Downloads a picture from the request server. IGDB pictures go through the server's own
+    // picture relay. Pictures on any other site are skipped. Null when the picture can't be read.
+    public async Task<byte[]> DownloadImageAsync(string url)
+    {
+        string address = ResolveImageUrl(url);
+
+        if (address == null)
+        {
+            return null;
+        }
+
+        try
+        {
+            using var request = new HttpRequestMessage(HttpMethod.Get, address);
+            using HttpResponseMessage response = await httpClient.SendAsync(request);
+            return response.IsSuccessStatusCode ? await response.Content.ReadAsByteArrayAsync() : null;
+        }
+        catch (Exception exception) when (exception is HttpRequestException || exception is TaskCanceledException)
+        {
+            return null;
+        }
+    }
+
+    public string ResolveImageUrl(string url)
+    {
+        if (string.IsNullOrWhiteSpace(url) || string.IsNullOrEmpty(baseUrl))
+        {
+            return null;
+        }
+
+        if (url.StartsWith("//", StringComparison.Ordinal))
+        {
+            url = "https:" + url;
+        }
+
+        if (url.StartsWith("/", StringComparison.Ordinal))
+        {
+            return baseUrl + url;
+        }
+
+        if (!Uri.TryCreate(url, UriKind.Absolute, out Uri address))
+        {
+            return null;
+        }
+
+        if (address.Host.Equals("images.igdb.com", StringComparison.OrdinalIgnoreCase))
+        {
+            return baseUrl + "/api/images/proxy?url=" + Uri.EscapeDataString(address.AbsoluteUri);
+        }
+
+        return Uri.TryCreate(baseUrl, UriKind.Absolute, out Uri server) && address.Host.Equals(server.Host, StringComparison.OrdinalIgnoreCase) && address.Port == server.Port
+            ? address.AbsoluteUri
+            : null;
+    }
+
+    // One game in the shape the server uses for search results, lists and details.
+    private static RequestableGame ReadGame(JsonElement game)
+    {
+        if (game.ValueKind != JsonValueKind.Object)
+        {
+            return null;
+        }
+
+        string igdbId = ReadString(game, "igdb_id") ?? ReadString(game, "id");
+        string title = ReadString(game, "title") ?? ReadString(game, "name");
+
+        if (string.IsNullOrEmpty(igdbId) || string.IsNullOrEmpty(title))
+        {
+            return null;
+        }
+
+        bool inLibrary = ReadBool(game, "in_library") || ReadBool(game, "is_romm_game");
+        long? libraryId = long.TryParse(ReadString(game, "romm_id") ?? ReadString(game, "library_id"), out long rommId) ? rommId : null;
+
+        // A RomM game without an IGDB id is listed under its RomM id instead.
+        if (inLibrary && libraryId.HasValue && igdbId == libraryId.Value.ToString())
+        {
+            igdbId = "";
+        }
+
+        DateTime? released = ReadReleaseDate(game);
+
+        return new RequestableGame
+        {
+            IgdbId = igdbId,
+            Title = title,
+            ReleaseDate = released,
+            Year = released?.Year,
+            Platforms = ReadNames(game, "platforms"),
+            Genres = ReadNames(game, "genres"),
+            Companies = ReadNames(game, "companies"),
+            Summary = ReadString(game, "summary") ?? "",
+            Rating = double.TryParse(ReadString(game, "rating"), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out double rating) ? rating : null,
+            CoverUrl = ReadString(game, "cover_url"),
+            Screenshots = ReadNames(game, "screenshots"),
+            InLibrary = inLibrary,
+            LibraryId = inLibrary ? libraryId : null
+        };
     }
 
     public async Task<GameRequestResult> RequestAsync(RequestableGame game, string platform)
@@ -286,7 +541,18 @@ public class GameRequestsClient
             platforms,
             priority = "medium",
             description = "Requested from RomBox",
-            game_data = new { title = game.Title, platforms = game.Platforms }
+            game_data = new
+            {
+                title = game.Title,
+                platforms = game.Platforms,
+                summary = game.Summary,
+                cover_url = game.CoverUrl,
+                rating = game.Rating,
+                release_date = game.ReleaseDate.HasValue ? new DateTimeOffset(game.ReleaseDate.Value, TimeSpan.Zero).ToUnixTimeMilliseconds() : (long?)null,
+                genres = game.Genres,
+                screenshots = game.Screenshots,
+                companies = game.Companies
+            }
         });
 
         using JsonDocument document = TryParse(body);
@@ -339,7 +605,8 @@ public class GameRequestsClient
                 Title = ReadString(request, "title") ?? "",
                 Status = ReadString(request, "status") ?? "",
                 Platforms = ReadNames(request, "platforms"),
-                CreatedAt = DateTime.TryParse(ReadString(request, "created_at"), out DateTime created) ? created : null
+                CreatedAt = DateTime.TryParse(ReadString(request, "created_at"), out DateTime created) ? created : null,
+                UpdatedAt = DateTime.TryParse(ReadString(request, "updated_at"), out DateTime updated) ? updated : null
             });
         }
 
@@ -420,8 +687,13 @@ public class GameRequestsClient
         return names;
     }
 
+    private static bool ReadBool(JsonElement element, string name)
+    {
+        return element.ValueKind == JsonValueKind.Object && element.TryGetProperty(name, out JsonElement value) && value.ValueKind == JsonValueKind.True;
+    }
+
     // release_date comes as an ISO date or milliseconds, first_release_date as seconds.
-    private static int? ReadYear(JsonElement game)
+    private static DateTime? ReadReleaseDate(JsonElement game)
     {
         string release = ReadString(game, "release_date");
 
@@ -429,18 +701,18 @@ public class GameRequestsClient
         {
             if (long.TryParse(release, out long milliseconds) && milliseconds > 0)
             {
-                return DateTimeOffset.FromUnixTimeMilliseconds(milliseconds).Year;
+                return DateTimeOffset.FromUnixTimeMilliseconds(milliseconds).UtcDateTime;
             }
 
-            if (DateTime.TryParse(release, out DateTime date))
+            if (DateTime.TryParse(release, System.Globalization.CultureInfo.InvariantCulture, System.Globalization.DateTimeStyles.AdjustToUniversal, out DateTime date))
             {
-                return date.Year;
+                return date;
             }
         }
 
         if (long.TryParse(ReadString(game, "first_release_date"), out long seconds) && seconds > 0)
         {
-            return DateTimeOffset.FromUnixTimeSeconds(seconds).Year;
+            return DateTimeOffset.FromUnixTimeSeconds(seconds).UtcDateTime;
         }
 
         return null;

@@ -172,7 +172,9 @@ public partial class MainScene : Control
         gameRequestPanel = new GameRequestPanel
         {
             ClientFactory = () => GameRequestsClient.FromConfig(appInstance.configManager),
-            IsInLibrary = IsIgdbGameInLibrary
+            IsInLibrary = IsIgdbGameInLibrary,
+            LibraryCoverPath = LibraryCoverPath,
+            ArtDirectory = appInstance.configManager.RequestArtPath
         };
         AddChild(gameRequestPanel);
         panelStack.Register(gameRequestPanel);
@@ -692,8 +694,20 @@ public partial class MainScene : Control
                 break;
             case "downloads": SectionHandler.ShowSection(MainSceneSectionHandler.Section.Downloads, false); break;
             case "start": ToggleStartMenu(); break;
-            case "requests": gameRequestPanel.OpenForSearch(); break;
-            case "my-requests": gameRequestPanel.OpenForSearch(); gameRequestPanel.ShowMyRequests(); break;
+            case "requests": gameRequestPanel.OpenDiscover(); break;
+            case "my-requests": gameRequestPanel.OpenMyRequests(); break;
+            case "requests-search":
+            case "requests-detail":
+            case "requests-platform":
+                // --ui-capture-query=<words> is what the search types.
+                gameRequestPanel.OpenDiscover();
+                await ToSignal(GetTree().CreateTimer(1.5), SceneTreeTimer.SignalName.Timeout);
+                string requestQuery = CaptureArgument("--ui-capture-query=") ?? "chrono";
+
+                if (viewArgument.EndsWith("search")) await gameRequestPanel.CaptureSearchAsync(requestQuery);
+                else await gameRequestPanel.CaptureDetailAsync(requestQuery, viewArgument.EndsWith("platform"));
+
+                break;
             case "confirm": PopupHandler.OnUninstallEmulatorPressed(true); break;
             case "ring": ToggleQuickActions(); break;
             case "ring-chord":
@@ -775,6 +789,25 @@ public partial class MainScene : Control
         if (userArguments.Contains(LayoutCaptureControllerArgument))
         {
             SimulateControllerInput();
+        }
+
+        // --ui-capture-presses=ui_down,ui_accept presses those input actions in order, a moment apart.
+        if (CaptureArgument("--ui-capture-presses=") is string presses)
+        {
+            IsAutomatedInputRunning = true;
+
+            foreach (string action in presses.Split(',', StringSplitOptions.RemoveEmptyEntries))
+            {
+                await ToSignal(GetTree().CreateTimer(0.5), SceneTreeTimer.SignalName.Timeout);
+                SimulateAction(action.Trim());
+                await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
+                Control focusNow = GetViewport().GuiGetFocusOwner();
+                GD.Print($"[Capture] {action.Trim()} -> {focusNow?.GetType().Name} '{(focusNow as Button)?.Text}'");
+            }
+
+            await ToSignal(GetTree().CreateTimer(1.5), SceneTreeTimer.SignalName.Timeout);
+            Control focusOwner = GetViewport().GuiGetFocusOwner();
+            GD.Print($"[Capture] after presses focus is on {focusOwner?.GetType().Name} '{(focusOwner as Button)?.Text}' at {focusOwner?.GetPath()}");
         }
 
         await ToSignal(GetTree().CreateTimer(LayoutCaptureSettleSeconds - LayoutCaptureViewDelaySeconds), SceneTreeTimer.SignalName.Timeout);
@@ -1304,7 +1337,19 @@ public partial class MainScene : Control
     private void OnRequestGamePressed()
     {
         startMenuPanel?.Close();
-        gameRequestPanel.OpenForSearch();
+        gameRequestPanel.OpenDiscover();
+    }
+
+    // A RomM game's cover already on this machine, by its RomM id. A local library numbers its
+    // games differently, so it has none to offer.
+    private string LibraryCoverPath(long rommId)
+    {
+        if (appInstance.configManager.LibrarySource != LibrarySources.RomM || rommId <= 0 || rommId > int.MaxValue)
+        {
+            return null;
+        }
+
+        return GameListHandler?.ResolveExistingCoverPath((int)rommId);
     }
 
     // Whether a game with this IGDB id is in the library, on any console.

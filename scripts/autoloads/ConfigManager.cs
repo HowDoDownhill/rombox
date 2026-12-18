@@ -19,6 +19,9 @@ public partial class ConfigManager : Node
     // library keeps its artwork apart from RomM's.
     public string AssetsPath => LibrarySource == LibrarySources.Local ? sharedAssetsPath + "/local" : sharedAssetsPath;
 
+    // Covers and screenshots for the Request a Game screens.
+    public string RequestArtPath => sharedAssetsPath + "/requests";
+
     // Which library the app shows: LibrarySources.RomM or LibrarySources.Local.
     public string LibrarySource { get; private set; } = LibrarySources.RomM;
 
@@ -293,7 +296,8 @@ public partial class ConfigManager : Node
         "assets/marquees",
         "assets/covers_fallback",
         "assets/screenshots",
-        "assets/local"
+        "assets/local",
+        "assets/requests"
     };
 
     private static readonly string[] subdirectoriesHoldingNonProjectFiles = new string[]
@@ -310,7 +314,8 @@ public partial class ConfigManager : Node
         "assets/marquees",
         "assets/covers_fallback",
         "assets/screenshots",
-        "assets/local"
+        "assets/local",
+        "assets/requests"
     };
 
     public override void _Ready()
