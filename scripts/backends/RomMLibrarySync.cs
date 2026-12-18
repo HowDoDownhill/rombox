@@ -216,6 +216,16 @@ public sealed class RomMLibrarySync
 
             else if (answer.ServerIds != null)
             {
+                // The last check read the whole library for the same reason, and a server that
+                // reports every game as changed would have it read at every start. New and deleted
+                // games are still handled, and the changed ones wait for a later check.
+                if (tooManyToReadOneByOne)
+                {
+                    GD.Print($"[Library] The server lists {answer.ChangedIds?.Count ?? 0} games as changed again. Leaving the changed ones for a later check.");
+                    idsToRead.RemoveWhere(savedById.ContainsKey);
+                    readEverythingForChanges = true;
+                }
+
                 // A game the server no longer lists was deleted there.
                 foreach (var entry in games)
                 {
@@ -268,6 +278,7 @@ public sealed class RomMLibrarySync
             if (disagreeing.Count > 0 && !platformsAreFresh)
             {
                 platforms = await ReadPlatformsAsync().ConfigureAwait(false);
+                knownDifferences.Clear();
                 disagreeing = DisagreeingConsoles(platforms, games, savedState, knownDifferences);
             }
 
