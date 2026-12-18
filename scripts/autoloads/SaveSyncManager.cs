@@ -1301,6 +1301,14 @@ public partial class SaveSyncManager : Node
                 resolvedPattern = resolvedPattern.Replace(XeniaProfile.SignedInProfileMacro, signedInXuid);
             }
 
+            // A folder named outright is the save folder even before the emulator first makes it, so a
+            // save on RomM can be put there before the game's first launch on this device.
+            if (resolvedPattern.IndexOfAny(new[] { '*', '?' }) < 0)
+            {
+                matchedSavesDirs.Add(Path.Combine(emulatorInstallDirectory, resolvedPattern.Replace('/', Path.DirectorySeparatorChar)));
+                continue;
+            }
+
             matchedSavesDirs.AddRange(ExpandDirectoryPattern(emulatorInstallDirectory, resolvedPattern));
         }
 

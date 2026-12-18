@@ -29,7 +29,10 @@ public sealed class LibretroThumbnails : IArtworkScraper
     private static readonly Dictionary<string, string> FolderBySlug = new Dictionary<string, string>
     {
         { "nes", "Nintendo - Nintendo Entertainment System" },
+        { "famicom", "Nintendo - Nintendo Entertainment System" },
+        { "fds", "Nintendo - Family Computer Disk System" },
         { "snes", "Nintendo - Super Nintendo Entertainment System" },
+        { "sfam", "Nintendo - Super Nintendo Entertainment System" },
         { "n64", "Nintendo - Nintendo 64" },
         { "gb", "Nintendo - Game Boy" },
         { "gbc", "Nintendo - Game Boy Color" },
@@ -37,6 +40,7 @@ public sealed class LibretroThumbnails : IArtworkScraper
         { "nds", "Nintendo - Nintendo DS" },
         { "nintendo-dsi", "Nintendo - Nintendo DSi" },
         { "new-nintendo-3ds", "Nintendo - Nintendo 3DS" },
+        { "3ds", "Nintendo - Nintendo 3DS" },
         { "ngc", "Nintendo - GameCube" },
         { "wii", "Nintendo - Wii" },
         { "virtual-boy", "Nintendo - Virtual Boy" },
@@ -55,6 +59,8 @@ public sealed class LibretroThumbnails : IArtworkScraper
         { "dc", "Sega - Dreamcast" },
         { "sg-1000", "Sega - SG-1000" },
         { "pce", "NEC - PC Engine - TurboGrafx 16" },
+        { "turbografx-cd", "NEC - PC Engine CD - TurboGrafx-CD" },
+        { "supergrafx", "NEC - PC Engine SuperGrafx" },
         { "pcfx", "NEC - PC-FX" },
         { "arcade", "MAME" },
         { "mame", "MAME" },
@@ -64,6 +70,7 @@ public sealed class LibretroThumbnails : IArtworkScraper
         { "naomi", "Sega - Naomi" },
         { "atomiswave", "Atomiswave" },
         { "neogeomvs", "SNK - Neo Geo" },
+        { "neo-geo-cd", "SNK - Neo Geo CD" },
         { "neo-geo-pocket", "SNK - Neo Geo Pocket" },
         { "neo-geo-pocket-color", "SNK - Neo Geo Pocket Color" },
         { "atari2600", "Atari - 2600" },
@@ -80,7 +87,23 @@ public sealed class LibretroThumbnails : IArtworkScraper
         { "msx2", "Microsoft - MSX2" },
         { "c64", "Commodore - 64" },
         { "amiga", "Commodore - Amiga" },
-        { "vectrex", "GCE - Vectrex" }
+        { "vectrex", "GCE - Vectrex" },
+        { "philips-cd-i", "Philips - CD-i" },
+        { "amiga-cd32", "Commodore - CD32" },
+        { "odyssey-2", "Magnavox - Odyssey2" },
+        { "videopac-g7400", "Philips - Videopac+" },
+        { "dos", "DOS" },
+        { "atari-st", "Atari - ST" },
+        { "atari8bit", "Atari - 8-bit Family" },
+        { "atari800", "Atari - 8-bit Family" },
+        { "zxs", "Sinclair - ZX Spectrum" },
+        { "zx81", "Sinclair - ZX 81" },
+        { "acpc", "Amstrad - CPC" },
+        { "vic-20", "Commodore - VIC-20" },
+        { "cpet", "Commodore - PET" },
+        { "sharp-x68000", "Sharp - X68000" },
+        { "pc-8800-series", "NEC - PC-88" },
+        { "pc-9800-series", "NEC - PC-98" }
     };
 
     private readonly ConcurrentDictionary<string, Lazy<Task<LibretroThumbnailMatcher.Index>>> indexes = new();
