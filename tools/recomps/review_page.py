@@ -1,13 +1,18 @@
-"""Builds a page for a person to go through the recomps the listing rules left undecided.
+"""Builds a page for a person to go through the recomps RomBox's own search found.
 
     python tools/recomps/review_page.py [--library romm.tsv] [--out PATH]
 
-The page shows every listing whose status is "new", plus the ones review.py listed on its own, so a
-wrong name or console can be put right. Each row has the project's link, its description, the best
-guess at its game and console, and buttons to list or reject it. With --library (a tab-separated
-export of a RomM library: platform slug in column 2, game name in column 3), the games in that
-library come first. Decisions stay in the browser until "Save decisions" downloads them as
-recomp-decisions.json, which apply_review.py writes into the listings.
+Everything on RecompLauncher's published list is listed by the nightly sync and needs no person, so
+the page leaves out every repository on that list and every listing the sync made (listed_by
+"recomplauncher"). What remains is RomBox's own finds: listings whose status is "new", plus the
+ones review.py listed on its own, so a wrong name or console can be put right. When RecompLauncher's
+list can't be read, the page leaves out only the listings the sync made and the output says so.
+
+Each row has the project's link, its description, the best guess at its game and console, and
+buttons to list or reject it. With --library (a tab-separated export of a RomM library: platform
+slug in column 2, game name in column 3), the games in that library come first. Decisions stay in
+the browser, keyed by listing id, until "Save decisions" downloads them as recomp-decisions.json,
+which apply_review.py writes into the listings.
 """
 
 import argparse
@@ -19,7 +24,7 @@ import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from recomps_lib import BUILD, ORIGINS, read_sources  # noqa: E402
+from recomps_lib import BUILD, ORIGINS, RECOMPLAUNCHER_LIST, USER_AGENT, fetch, read_sources, repo_key  # noqa: E402
 
 # RomM platform slugs for each console id the listings use.
 SLUGS_BY_ORIGIN = {
@@ -67,9 +72,30 @@ def in_library(game, origin, library):
     return sorted(consoles)
 
 
-def rows(library):
+def recomplauncher_repositories():
+    """The repo_key of every repository on RecompLauncher's published list, or None when the list
+    can't be read."""
+    try:
+        listed = fetch(RECOMPLAUNCHER_LIST, {"User-Agent": USER_AGENT})
+    except (OSError, ValueError) as error:
+        print(f"RecompLauncher's list couldn't be read ({error})", file=sys.stderr)
+        return None
+    if not isinstance(listed, dict) or not isinstance(listed.get("apps"), list):
+        print("RecompLauncher's list couldn't be read (no apps in it)", file=sys.stderr)
+        return None
+    return {repo_key(app["repo"], "gitlab.com" if "gitlab" in str(app.get("host", "")) else None)
+            for app in listed["apps"] if isinstance(app, dict) and isinstance(app.get("repo"), str)}
+
+
+def rows(library, theirs):
+    """One row per listing a person should look at. theirs holds the repositories on
+    RecompLauncher's list, which the sync lists, so they are left out."""
     result = []
     for recomp_id, source in read_sources().items():
+        if source.get("listed_by") == "recomplauncher":
+            continue
+        if repo_key(source["repo"], source.get("host")) in theirs:
+            continue
         listed_by_rules = source.get("status") == "listed" and source.get("listed_by") == "rules"
         if source.get("status") != "new" and not listed_by_rules:
             continue
@@ -194,7 +220,11 @@ def main():
     parser.add_argument("--out", default=str(BUILD / "review.html"))
     args = parser.parse_args()
     library = read_library(args.library) if args.library else {}
-    data = rows(library)
+    theirs = recomplauncher_repositories()
+    if theirs is None:
+        print("Leaving out only the listings the sync made. Repositories on RecompLauncher's list that "
+              "RomBox's own search found first may still show up.")
+    data = rows(library, theirs or set())
     page = PAGE.replace("__ROWS__", json.dumps(data, ensure_ascii=False).replace("</", "<\\/"))
     page = page.replace("__ORIGINS__", json.dumps(sorted(ORIGINS)))
     out = Path(args.out)
