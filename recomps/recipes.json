@@ -130,6 +130,15 @@
   "black-xberecomp": {
    "hide": "RomBox leaves it out: a release can't be matched to its source."
   },
+  "blackthorne-snes-recomp": {
+   "accepted_dumps": [
+    {
+     "crc32": "856beab1",
+     "name": "Blackthorne (USA), headerless",
+     "size": 1048576
+    }
+   ]
+  },
   "bloodborne-pc": {
    "fullscreen": {
     "env": {
@@ -563,6 +572,13 @@
    }
   },
   "mario-party-recomp": {
+   "accepted_dumps": [
+    {
+     "crc32": "4d60abe5",
+     "name": "Mario Party (USA)",
+     "size": 33554432
+    }
+   ],
    "family": "n64recomp",
    "rating": "gold",
    "rating_note": "Starts straight into the game.",
@@ -639,6 +655,20 @@
     "cwd": "{install}",
     "program": "Dekui.exe"
    }
+  },
+  "newblitz": {
+   "accepted_dumps": [
+    {
+     "crc32": "b591cfea",
+     "name": "NFL Blitz 2000 (USA) (Rev 1)",
+     "size": 16777216
+    },
+    {
+     "crc32": "7f471773",
+     "name": "NFL Blitz 2000 (USA)",
+     "size": 16777216
+    }
+   ]
   },
   "nsmb-wii-multiplayer-recompilation": {
    "config": [
@@ -1113,6 +1143,20 @@
    "vars": {
     "game_id": "wr64.us.rev1"
    }
+  },
+  "xg2-decomp": {
+   "accepted_dumps": [
+    {
+     "crc32": "81a4c28b",
+     "name": "USA",
+     "size": 12582912
+    },
+    {
+     "crc32": "849c18ce",
+     "name": "USA (.v64)",
+     "size": 12582912
+    }
+   ]
   },
   "zelda64recomp": {
    "family": "n64recomp",
