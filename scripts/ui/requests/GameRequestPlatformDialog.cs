@@ -24,7 +24,6 @@ public partial class GameRequestPlatformDialog : Control
 
     private readonly List<(Button Row, RadioMark Mark, string Platform)> rows = new List<(Button, RadioMark, string)>();
     private string chosenPlatform;
-    private bool anyConsole;
     private bool sending;
 
     public RequestableGame Game { get; private set; }
@@ -153,21 +152,16 @@ public partial class GameRequestPlatformDialog : Control
         }
 
         rows.Clear();
-        anyConsole = game.Platforms.Count == 0;
-        promptLabel.Text = anyConsole
-            ? "The server doesn't list a console for this game. It will be requested for any console."
-            : game.Platforms.Count == 1
-                ? "It came out on one console."
-                : "Which console do you want it on?";
+        // Only consoles RomBox can play are offered. Each is sent under the name the server files it by.
+        List<RequestConsoles.Console> consoles = panel.ConsolesFor(game);
+        bool someLeftOut = game.Platforms.Count > consoles.Count;
+        promptLabel.Text = consoles.Count == 1
+            ? (someLeftOut ? "RomBox plays it on one of its consoles." : "It came out on one console.")
+            : (someLeftOut ? "Which console do you want it on? Only consoles RomBox can play are listed." : "Which console do you want it on?");
 
-        if (anyConsole)
+        foreach (RequestConsoles.Console console in consoles)
         {
-            AddRow("Any console", null);
-        }
-
-        foreach (string platform in game.Platforms)
-        {
-            AddRow(platform, platform);
+            AddRow(console.Name, console.SendAs);
         }
 
         platformScroll.CustomMinimumSize = new Vector2(0, Math.Min(rows.Count, VisibleRows) * (RowHeight + 4) + 12);
@@ -237,7 +231,7 @@ public partial class GameRequestPlatformDialog : Control
     {
         if (sending || Game == null) return;
 
-        if (chosenPlatform == null && !anyConsole)
+        if (chosenPlatform == null)
         {
             ShowMessage("Pick a console first.");
             rows[0].Row.GrabFocus();

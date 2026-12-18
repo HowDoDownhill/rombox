@@ -22,6 +22,15 @@ RomBox never talks to ROMarr: ROMarr's key gives full control of it.
   year, consoles, genres, a summary, a box of facts and a **Request** button. Request asks which
   console, then sends it. A game in the library, or one already waiting or approved, has no
   Request button. A request that was turned down or cancelled can be sent again.
+- Only consoles RomBox can play are offered. A console counts when the emulator map names an
+  emulator for it that installs on this computer (and, for RetroArch, has a core for it). The
+  request box lists only those consoles. A game with none of them still shows in Search, dimmed
+  and tagged "Can't play yet", and its page says RomBox can't play it on any of its consoles yet,
+  with no Request button. Popular and New Releases leave such games out.
+- The request server names consoles the way IGDB does. `scripts/backends/RequestConsoles.cs` turns
+  those names into RomM slugs, for every console in the emulator map, and holds the name each
+  console is sent under. "Nintendo 3DS" and "New Nintendo 3DS" both count as RomBox's
+  `new-nintendo-3ds`. "TurboGrafx-16/PC Engine" is sent as "TurboGrafx-16", the name ROMarr knows.
 - Status badges: green for "In your library" and "Added to the library", yellow for "Waiting for
   approval", indigo for "Approved, being found", red for "Turned down", grey for "Cancelled". A
   game shows "In your library" when the library has a game with the same IGDB id, or when the
@@ -56,6 +65,22 @@ site other than the request server and IGDB are skipped. A Recently Added game w
 on another site shows the cover RomBox already has for it, when the library comes from RomM.
 
 GG Requestz has no list of upcoming games, so there is no "Coming Soon" row.
+
+### Keeping the server to RomBox's consoles
+
+RomBox only offers its own consoles, but GG Requestz's website lets anyone request any console,
+and ROMarr downloads whatever it is sent:
+
+- GG Requestz has no console list. A request's `platforms` is stored as sent. The only gate is
+  approval: with `request.auto_approve` off (and no user holding the auto-approve permission), an
+  admin approves each request before it reaches ROMarr.
+- ROMarr's webhook (`/api/v1/webhook/ggrequestz`) takes the first console in `data.platforms`. A
+  name it doesn't know is recorded as a failed request. Any console it knows is searched and
+  downloaded, and its folder is created if missing. ROMarr has no setting to accept only some
+  consoles.
+- ROMarr files both "Nintendo 3DS" and "New Nintendo 3DS" under `3ds`. A RomM library that keeps
+  3DS games in `new-nintendo-3ds` needs ROMarr's platform folder override `3ds = new-nintendo-3ds`
+  (Settings, Media Management, the Advanced section).
 
 For screenshots: `--ui-capture-view=requests`, `my-requests`, `requests-search`, `requests-detail`
 and `requests-platform`, with `--ui-capture-query=<words>` for the search. `--ui-capture-presses=

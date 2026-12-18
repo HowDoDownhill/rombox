@@ -1675,6 +1675,34 @@ public partial class EmulatorManager : Node
         return new List<string>();
     }
 
+    // Consoles RomBox can play here: mapped to an emulator that installs on this system, with a
+    // core for that console when the emulator is RetroArch.
+    public HashSet<string> GetPlayableSystems()
+    {
+        var playable = new HashSet<string>();
+        var metadataByName = new Dictionary<string, EmulatorMeta>();
+
+        foreach (string systemSlug in systemToEmulatorMap.Keys)
+        {
+            foreach (string emulatorName in GetSupportedEmulators(systemSlug))
+            {
+                if (!metadataByName.TryGetValue(emulatorName, out EmulatorMeta emulatorMetadata))
+                {
+                    emulatorMetadata = LoadEmulatorMetadataFromDisk(emulatorName);
+                    metadataByName[emulatorName] = emulatorMetadata;
+                }
+
+                if (emulatorMetadata != null && (emulatorMetadata.SystemCores == null || emulatorMetadata.GetSelectableCores(systemSlug).Count > 0))
+                {
+                    playable.Add(systemSlug);
+                    break;
+                }
+            }
+        }
+
+        return playable;
+    }
+
     public Dictionary<string, EmulatorMeta> GetAllAvailableEmulators()
     {
         Dictionary<string, EmulatorMeta> availableEmulators = new Dictionary<string, EmulatorMeta>();

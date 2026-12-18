@@ -174,6 +174,7 @@ public partial class MainScene : Control
             ClientFactory = () => GameRequestsClient.FromConfig(appInstance.configManager),
             IsInLibrary = IsIgdbGameInLibrary,
             LibraryCoverPath = LibraryCoverPath,
+            PlayableSystems = appInstance.emulatorManager.GetPlayableSystems,
             ArtDirectory = appInstance.configManager.RequestArtPath
         };
         AddChild(gameRequestPanel);

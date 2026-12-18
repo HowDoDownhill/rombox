@@ -23,6 +23,7 @@ public partial class GameRequestDetailPage : Control
     private Button requestButton;
     private Button backButton;
     private Label messageLabel;
+    private Label playNote;
     private Label summaryLabel;
     private VBoxContainer factsRows;
 
@@ -109,6 +110,10 @@ public partial class GameRequestDetailPage : Control
         backButton.Pressed += panel.GoBack;
         buttons.AddChild(backButton);
         info.AddChild(buttons);
+
+        playNote = RequestUi.Text("", 22, new Color(1, 0.86f, 0.6f), true);
+        playNote.Visible = false;
+        info.AddChild(playNote);
 
         messageLabel = RequestUi.Text("", 22, new Color(1, 1, 1, 0.85f), true);
         messageLabel.CustomMinimumSize = new Vector2(0, 30);
@@ -227,7 +232,13 @@ public partial class GameRequestDetailPage : Control
             summaryLabel.Text = "No summary for this game.";
         }
 
-        bool canRequest = GameRequestPanel.CanRequest(state) && !string.IsNullOrEmpty(game.IgdbId);
+        bool playable = panel.CanPlay(game);
+        playNote.Visible = !playable;
+        playNote.Text = game.Platforms.Count == 0
+            ? "The request server doesn't say which consoles this game came out on, so it can't be requested."
+            : "RomBox can't play this game on any of its consoles yet, so it can't be requested.";
+
+        bool canRequest = playable && GameRequestPanel.CanRequest(state) && !string.IsNullOrEmpty(game.IgdbId);
         requestButton.Visible = canRequest;
         requestButton.Text = state == RequestState.TurnedDown || state == RequestState.Cancelled ? "Request Again" : "Request";
 
@@ -249,6 +260,11 @@ public partial class GameRequestDetailPage : Control
         if (request != null && request.Platforms.Count > 0) AddFact("Requested for", string.Join(", ", request.Platforms));
         if (game.ReleaseDate.HasValue) AddFact("Released", game.ReleaseDate.Value.ToString("MMMM d, yyyy"));
         if (game.Platforms.Count > 0) AddFact("Consoles", string.Join(", ", game.Platforms));
+        if (state != RequestState.InLibrary)
+        {
+            var playableConsoles = panel.ConsolesFor(game);
+            AddFact("Playable on", playableConsoles.Count == 0 ? "None yet" : string.Join(", ", playableConsoles.Select(console => console.Name)));
+        }
         if (game.Genres.Count > 0) AddFact("Genres", string.Join(", ", game.Genres));
         if (game.Companies.Count > 0) AddFact("Made by", ShortList(game.Companies, 3));
         if (game.Rating.HasValue) AddFact("Rating", $"{Math.Round(game.Rating.Value)} out of 100");

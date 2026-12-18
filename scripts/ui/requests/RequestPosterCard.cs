@@ -12,6 +12,8 @@ public partial class RequestPosterCard : Card
     private Control caption;
     private Label statusLabel;
     private RequestStatusDot dot;
+    private Control unplayableShade;
+    private Vector2 imageSize;
 
     public RequestableGame Game { get; private set; }
 
@@ -25,7 +27,7 @@ public partial class RequestPosterCard : Card
         Payload = game;
         Build(game.Title, game.Year?.ToString() ?? "", CardShape.Poster, width, showText: false);
 
-        Vector2 imageSize = ImageSize(CardShape.Poster, width);
+        imageSize = ImageSize(CardShape.Poster, width);
         Control body = GetChild<Control>(0);
 
         caption = new Control
@@ -82,6 +84,37 @@ public partial class RequestPosterCard : Card
             statusLabel.Text = RequestStatus.Describe(value);
             statusLabel.AddThemeColorOverride("font_color", value == RequestState.None ? Colors.White : RequestStatus.ColorOf(value).Lightened(0.35f));
             statusLabel.Visible = value != RequestState.None;
+        }
+    }
+
+    // Dims the cover and tags it for a game RomBox has no console for.
+    public void MarkUnplayable()
+    {
+        if (unplayableShade != null || dot == null) return;
+        Control body = GetChild<Control>(0);
+
+        unplayableShade = new Panel
+        {
+            Position = new Vector2(CardPadding, CardPadding),
+            Size = imageSize,
+            MouseFilter = MouseFilterEnum.Ignore
+        };
+        unplayableShade.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0.05f, 0.05f, 0.07f, 0.62f), 6));
+        body.AddChild(unplayableShade);
+        body.MoveChild(unplayableShade, caption.GetIndex());
+
+        var tag = new Label { Text = "Can't play yet", MouseFilter = MouseFilterEnum.Ignore };
+        tag.AddThemeFontSizeOverride("font_size", 15);
+        tag.AddThemeColorOverride("font_color", Colors.White);
+        tag.AddThemeStyleboxOverride("normal", Ui.Box(new Color(0.1f, 0.1f, 0.12f, 0.9f), 10, padX: 10, padY: 3));
+        tag.Position = new Vector2(10, 10);
+        unplayableShade.AddChild(tag);
+
+        if (State == RequestState.None)
+        {
+            statusLabel.Text = "RomBox can't play it yet";
+            statusLabel.AddThemeColorOverride("font_color", new Color(1, 1, 1, 0.75f));
+            statusLabel.Visible = true;
         }
     }
 

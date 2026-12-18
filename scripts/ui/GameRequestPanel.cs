@@ -28,6 +28,8 @@ public partial class GameRequestPanel : UiPanel
     public Func<GameRequestsClient> ClientFactory;
     public Func<string, bool> IsInLibrary;
     public Func<long, string> LibraryCoverPath;
+    // RomM slugs of the consoles RomBox can play on this computer.
+    public Func<HashSet<string>> PlayableSystems;
     public string ArtDirectory;
 
     public GameRequestsClient Client { get; private set; }
@@ -38,6 +40,7 @@ public partial class GameRequestPanel : UiPanel
     private readonly Dictionary<Page, Control> lastFocus = new Dictionary<Page, Control>();
 
     private List<GameRequestRecord> myRequests;
+    private HashSet<string> playableSlugs = new HashSet<string>();
     private Task<List<GameRequestRecord>> myRequestsLoading;
     // Finding requested games by name is a search on the server each, so a few run at a time.
     private readonly System.Threading.SemaphoreSlim lookupSlots = new System.Threading.SemaphoreSlim(3);
@@ -382,6 +385,7 @@ public partial class GameRequestPanel : UiPanel
     private void OpenPanel()
     {
         Client = ClientFactory?.Invoke();
+        playableSlugs = PlayableSystems?.Invoke() ?? new HashSet<string>();
         Art ??= new RequestArt(ArtDirectory) { LibraryCoverPath = LibraryCoverPath };
         Art.Client = Client;
         Art.TrimDisk();
@@ -500,6 +504,18 @@ public partial class GameRequestPanel : UiPanel
         if (game.InLibrary || IsInLibrary?.Invoke(game.IgdbId) == true) return RequestState.InLibrary;
         GameRequestRecord request = RequestFor(game);
         return request == null ? RequestState.None : RequestStatus.FromServer(request.Status);
+    }
+
+    // The consoles RomBox can play this game on. Only these are offered in a request.
+    public List<RequestConsoles.Console> ConsolesFor(RequestableGame game)
+    {
+        return RequestConsoles.Playable(game?.Platforms, playableSlugs);
+    }
+
+    // Whether RomBox can play the game: it's in the library, or it came out on a console RomBox plays.
+    public bool CanPlay(RequestableGame game)
+    {
+        return game != null && (StateOf(game) == RequestState.InLibrary || ConsolesFor(game).Count > 0);
     }
 
     public static bool CanRequest(RequestState state)
@@ -646,8 +662,9 @@ public partial class GameRequestPanel : UiPanel
 
         discoverRows.Clear();
         List<GameRequestRecord> records = Succeeded(requests);
-        List<RequestableGame> popularGames = Succeeded(popular) ?? new List<RequestableGame>();
-        List<RequestableGame> newGames = Succeeded(newReleases) ?? new List<RequestableGame>();
+        // Popular and New Releases leave out games RomBox can't play.
+        List<RequestableGame> popularGames = (Succeeded(popular) ?? new List<RequestableGame>()).Where(CanPlay).ToList();
+        List<RequestableGame> newGames = (Succeeded(newReleases) ?? new List<RequestableGame>()).Where(CanPlay).ToList();
         List<RequestableGame> addedGames = Succeeded(recentlyAdded) ?? new List<RequestableGame>();
         Remember(popularGames.Concat(newGames).Concat(addedGames));
 
@@ -691,6 +708,7 @@ public partial class GameRequestPanel : UiPanel
     {
         var card = new RequestPosterCard(game, RowCoverWidth, StateOf(game));
         card.SetCoverSource(() => Art.GetCoverAsync(game, RowCoverWidth * 2));
+        if (!CanPlay(game)) card.MarkUnplayable();
         return card;
     }
 
@@ -814,6 +832,7 @@ public partial class GameRequestPanel : UiPanel
         {
             var card = new RequestPosterCard(game, GridCoverWidth, StateOf(game));
             card.SetCoverSource(() => Art.GetCoverAsync(game, GridCoverWidth * 2));
+            if (!CanPlay(game)) card.MarkUnplayable();
             searchResults.Add(card, OnCardPressed);
         }
 
@@ -830,7 +849,7 @@ public partial class GameRequestPanel : UiPanel
 
     public void OpenPlatformDialog(RequestableGame game)
     {
-        if (game == null || Client == null) return;
+        if (game == null || Client == null || ConsolesFor(game).Count == 0) return;
         platformDialog.Open(game);
     }
 
