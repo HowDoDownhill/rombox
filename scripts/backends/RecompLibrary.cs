@@ -31,11 +31,13 @@ public static class RecompLibrary
         { "gbc", new[] { "gbc" } },
         { "gba", new[] { "gba" } },
         { "ds", new[] { "nds", "ds" } },
-        { "3ds", new[] { "3ds", "n3ds" } },
+        { "3ds", new[] { "3ds", "n3ds", "new-nintendo-3ds" } },
         { "vb", new[] { "virtualboy", "vb" } },
         { "dc", new[] { "dc", "dreamcast" } },
         { "saturn", new[] { "saturn" } },
         { "genesis", new[] { "genesis", "genesis-slash-megadrive", "megadrive" } },
+        { "segacd", new[] { "segacd", "sega-cd" } },
+        { "sms", new[] { "sms", "mastersystem" } },
         { "s32x", new[] { "sega32", "sega32x" } },
         { "gg", new[] { "gamegear", "gg" } },
         { "arcade", new[] { "arcade" } },
@@ -287,11 +289,13 @@ public static class RecompLibrary
         return result;
     }
 
-    // The catalog's recomps for one console, looked up by IGDB id and by name.
+    // The catalog's recomps for one console, looked up by IGDB id, by name, and by the checksums of
+    // the copies of the game they accept.
     private class OriginIndex
     {
         private readonly Dictionary<long, List<CatalogRecomp>> byIgdbId = new Dictionary<long, List<CatalogRecomp>>();
         private readonly Dictionary<string, List<CatalogRecomp>> byMatchName = new Dictionary<string, List<CatalogRecomp>>();
+        private readonly Dictionary<string, List<CatalogRecomp>> byChecksum = new Dictionary<string, List<CatalogRecomp>>();
 
         public OriginIndex(IEnumerable<CatalogRecomp> recomps)
         {
@@ -311,22 +315,49 @@ public static class RecompLibrary
                         Add(byMatchName, matchName, recomp);
                     }
                 }
+
+                foreach (RecompAcceptedDump dump in RecompRecipes.AcceptedDumps(recomp.Id) ?? recomp.AcceptedDumps)
+                {
+                    Add(byChecksum, dump.Crc32, recomp);
+                }
             }
         }
 
         // A game with an IGDB id is matched by it alone, so two games that share a name stay apart.
-        // A game without one, or whose id no recomp names, is matched by name.
+        // A game without one, or whose id no recomp names, is matched by name. A recomp that lists
+        // this exact copy of the game by checksum is a match too, whatever the names say.
         public List<CatalogRecomp> Find(Game game)
         {
+            List<CatalogRecomp> found;
+
             if (game.IgdbId is long igdbId && igdbId > 0 && byIgdbId.TryGetValue(igdbId, out List<CatalogRecomp> byId))
             {
-                return byId;
+                found = byId;
             }
 
-            string matchName = BuildMatchName(game.Name);
-            return matchName.Length > 0 && byMatchName.TryGetValue(matchName, out List<CatalogRecomp> byName)
-                ? byName
-                : new List<CatalogRecomp>();
+            else
+            {
+                string matchName = BuildMatchName(game.Name);
+                found = matchName.Length > 0 && byMatchName.TryGetValue(matchName, out List<CatalogRecomp> byName)
+                    ? byName
+                    : new List<CatalogRecomp>();
+            }
+
+            if (byChecksum.Count == 0)
+            {
+                return found;
+            }
+
+            var byFile = (game.Files ?? new List<RomFile>())
+                .Select(file => CatalogRecomp.NormaliseCrc32(file.CrcHash))
+                .Append(CatalogRecomp.NormaliseCrc32(game.CrcHash))
+                .Where(checksum => checksum != null && byChecksum.ContainsKey(checksum))
+                .SelectMany(checksum => byChecksum[checksum])
+                .Where(recomp => !found.Contains(recomp))
+                .Distinct()
+                .ToList();
+
+            return byFile.Count == 0 ? found : found.Concat(byFile).ToList();
         }
 
         private static void Add<TKey>(Dictionary<TKey, List<CatalogRecomp>> lookup, TKey key, CatalogRecomp recomp)

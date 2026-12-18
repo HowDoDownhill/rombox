@@ -142,7 +142,9 @@ def collect_recipes(errors):
         check_setup(f"recipes/{path.name}", recipe, RECIPE_KEYS, errors)
         if "family" in recipe and recipe["family"] not in families:
             errors.append(f"recipes/{path.name}: family '{recipe['family']}' has no file in families/")
-        elif not recipe.get("hide") and "fullscreen" not in recipe and "fullscreen" not in families.get(recipe.get("family"), {}):
+        # A recipe that only lists the copies of the game a recomp accepts leaves its setup alone.
+        elif (not recipe.get("hide") and set(recipe) - {"accepted_dumps", "notes"}
+              and "fullscreen" not in recipe and "fullscreen" not in families.get(recipe.get("family"), {})):
             errors.append(f"recipes/{path.name}: says nothing about starting fullscreen (see fullscreen above)")
         recipes[path.stem] = without_notes(recipe)
 

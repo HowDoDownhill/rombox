@@ -14,6 +14,10 @@ The rules (decided with the project owner on 2026-12-13):
     says it needs a mouse and keyboard to set up.
   - A candidate whose game or console can't be worked out stays "new" for a person, since RomBox
     matches recomps to library games by name and console.
+  - A project on RecompLauncher's published list counts as a recomp or port without saying so in
+    its description (2026-12-18). Everything else about it is decided by these rules.
+  - A port of a PC or DOS game stays "new" for a person (2026-12-18): that list holds original
+    open-source games too, and its names for them are often wrong.
 
 The game and console come from the project's own .recomp.json first (discovery reads it), then
 RecompLauncher's published list (its game name and console for that repository), then the
@@ -111,6 +115,18 @@ def recomplauncher_hints():
             for app in listed.get("apps", []) if isinstance(app.get("repo"), str)}
 
 
+def fill_names(source, hints):
+    """Fills in the game and console when they are missing, from the hints and the description.
+    Done for every candidate, so one left for a person carries the best guess."""
+    found = source.get("found", {})
+    hint_game, hint_origin = hints.get(source["repo"].lower(), (None, None))
+    if not source.get("game"):
+        source["game"] = (hint_game if hint_game and not NOT_A_GAME_NAME.search(hint_game) else None) or game_from_text(found.get("description"))
+    if not source.get("origin"):
+        origin = guess_origin(found.get("description", ""), source["repo"]) or hint_origin
+        source["origin"] = origin if origin in ORIGINS else None
+
+
 def review(source, hints):
     """The decision for one candidate: ("listed", None), ("rejected", reason) or ("new", note)."""
     found = source.get("found", {})
@@ -126,19 +142,17 @@ def review(source, hints):
     if CONSOLE_BUILD_FILE.search(files) or (CONSOLE_TARGET.search(description) and not PC_WORDS.search(description) and not pc_files):
         return "rejected", "It's built to run on a console, not on a PC."
     if LOOK_FIRST.search(source["repo"].split("/")[-1]) or LOOK_FIRST.search(description[:60]):
+        fill_names(source, hints)
         return "new", "might be a launcher"
-    if not IS_A_PORT.search(text):
+    fill_names(source, hints)
+    if not IS_A_PORT.search(text) and source["repo"].lower() not in hints:
         return "new", "not clearly a recomp or port"
-    hint_game, hint_origin = hints.get(source["repo"].lower(), (None, None))
-    if not source.get("game"):
-        source["game"] = (hint_game if hint_game and not NOT_A_GAME_NAME.search(hint_game) else None) or game_from_text(found.get("description"))
-    if not source.get("origin"):
-        origin = guess_origin(found.get("description", ""), source["repo"]) or hint_origin
-        source["origin"] = origin if origin in ORIGINS else None
     if not source.get("game"):
         return "new", "game unknown"
     if not source.get("origin"):
         return "new", "console unknown"
+    if source["origin"] in ("pc", "dos"):
+        return "new", "port of a PC game"
     return "listed", None
 
 
@@ -159,7 +173,9 @@ def main():
         if status == "rejected":
             source["status"], source["reason"] = "rejected", note
         elif status == "listed":
-            source["status"] = "listed"
+            # Marked so the review page can show what the rules listed without a person.
+            source["status"], source["listed_by"] = "listed", "rules"
+            source.pop("waiting", None)
         else:
             source["waiting"] = note
         write_source(recomp_id, source)

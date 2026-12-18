@@ -1,0 +1,15 @@
+{
+  "accepted_dumps": [
+    {
+      "name": "USA",
+      "crc32": "81a4c28b",
+      "size": 12582912
+    },
+    {
+      "name": "USA (.v64)",
+      "crc32": "849c18ce",
+      "size": 12582912
+    }
+  ],
+  "notes": "accepted_dumps from the game input of RecompLauncher's published setup for this recomp (2026-12-18)."
+}

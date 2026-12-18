@@ -1,0 +1,15 @@
+{
+  "accepted_dumps": [
+    {
+      "name": "NFL Blitz 2000 (USA) (Rev 1)",
+      "crc32": "b591cfea",
+      "size": 16777216
+    },
+    {
+      "name": "NFL Blitz 2000 (USA)",
+      "crc32": "7f471773",
+      "size": 16777216
+    }
+  ],
+  "notes": "accepted_dumps from the game input of RecompLauncher's published setup for this recomp (2026-12-18)."
+}

@@ -26,7 +26,9 @@ close hotkey, and the window loses the controller under Steam Input.
 - **No catalog media.** A recomp shows the art of the game it converts, from the player's library.
 - **Only games the player has.** A recomp is listed only against a game in the library, of the
   console the recomp came from. Matched by IGDB id (`about.igdb` in the catalog, `igdb_id` from
-  RomM), or by name when either side has no id.
+  RomM), or by name when either side has no id. A recomp whose accepted dumps include the CRC32 of
+  the game's copy matches too, whatever the names say (from 2026-12-18). The 3DS matches RomM's
+  `new-nintendo-3ds` as well as `3ds` and `n3ds`.
 - **Only copies the recomp accepts.** When the recomp's manifest lists accepted dumps and RomM has a
   CRC32 for the copy, the checksum decides. Otherwise demos, prototypes, kiosk and LodgeNet copies,
   hacks, bad dumps and other special releases are turned down by their name tags, and a retail copy
@@ -96,7 +98,8 @@ launcher that starts it and exits; RomBox tracks that process for up to 90 s of 
 conditional arguments (`{"args": [...], "if_missing": path}` or `"if_exists"`, a path in the
 recomp's folder, checked at each start), `fullscreen` (see below) and `vars` (extra placeholders).
 A recipe adds `family`, `hide`, `accepted_dumps`, `rating`, `rating_note` and `notes` (for
-reviewers, left out of the built file). Objects merge key by key; other values replace; a `null`
+reviewers, left out of the built file). A recipe holding only `accepted_dumps` and `notes` leaves
+the setup alone and needs no `fullscreen`. Objects merge key by key; other values replace; a `null`
 removes what a lower layer said.
 
 `format` is the recipe format version. A RomBox that does not know the format ignores the file and
@@ -247,24 +250,35 @@ files, checksums, virus check and setup come from RomBox's own tools. recomp.fyi
   outside GitHub carry `url`, which RomBox downloads from (the checksum check still applies).
   Discovery searches GitLab projects by topic and by "recomp"/"recompiled" (gitlab.com offers no
   public code search) and skips GitLab copies of GitHub repositories. Requests may link either.
-- **Virus checks** (`tools/recomps/scan.py`, hourly): up to 20 VirusTotal checksum lookups a
-  run (10 in the nightly run), about 490 a day against the free tier's 500. `pending` files first,
-  most-starred recomps first; a file VirusTotal hasn't seen becomes `unknown` and is retried once a
-  day at the hour its checksum picks. 3+ engines red, any flag yellow, none green. Nothing is
+- **Virus checks** (`tools/recomps/scan.py`, hourly, though GitHub starts it only a few times a
+  day): each run looks up as many checksums as fit in 25 minutes, up to what VirusTotal says is
+  left of the day's 500, less 10 kept for the list's rebuilds (10 a rebuild). `pending` files
+  first: those RecompLauncher's list says passed its own check, then Windows files, then the rest,
+  most-starred recomps first. RecompLauncher's results only set the order; every file is looked up
+  (two it passed came back harmful here). A file VirusTotal hasn't seen becomes `unknown` and is
+  retried every third day. The checks and the rebuild read the list from the gh-pages branch,
+  since the published copy can be ten minutes old. 3+ engines red, any flag yellow, none green. Nothing is
   uploaded. A waiting release replaces the offered one once every file is green, or yellow with
   its sha256 in the listing's `cleared` (which also marks it `reviewed` for RomBox). A flagged
   file records the engines and their verdicts in `flagged_by`. From 2026-12-14 only green files
   are offered: no new yellow file is cleared (project owner's decision).
 - **Review:** discovery commits to one standing branch, `recomps/found`, with one draft pull
-  request. Setting a listing to `listed` and merging lists it.
+  request. Setting a listing to `listed` and merging lists it. For the many the rules leave
+  undecided, `tools/recomps/review_page.py --library <RomM export>` builds a page: each one with
+  its link, description and best guess, games in the library first, plus those the rules listed
+  on their own (`"listed_by": "rules"`) so a wrong name can be put right. Its saved
+  `recomp-decisions.json` goes through `tools/recomps/apply_review.py`.
 - **Listing rules** (`tools/recomps/review.py`, after discovery; decided 2026-12-13 and 14): a
   recomp or port of a game with a PC build is listed, including consoles still on sale, projects
   without a license, installer-only releases and accounts that publish hundreds of recomps.
   Rejected with a reason: app stores, launchers, tools and toolchains, mod managers, resource
   packs, add-ons for another port (mods, online play, patches, repackaged AppImages), builds that
   only run on a console (PS5 packages, Vita, Wii U, Xbox Developer Mode), and programs that aren't
-  games. A candidate whose game or console can't be worked out stays `new` for a person. The game
-  name comes from the project's `.recomp.json`, then RecompLauncher's list, then the description.
+  games. A candidate whose game or console can't be worked out stays `new` for a person, and so
+  does a port of a PC or DOS game (2026-12-18: that list holds original open-source games, often
+  under wrong names). The game name comes from the project's `.recomp.json`, then RecompLauncher's
+  list, then the description, and is filled in even when the candidate waits. A project on
+  RecompLauncher's list counts as a recomp or port without saying so.
   `build/recomps/review.md` sums up each run for the person checking it.
 - **Requests:** issue forms "Request a recomp" and "List my recomp". A labelled issue runs
   discovery for just the requests at once. `recomps/request/` on gh-pages forwards to the form

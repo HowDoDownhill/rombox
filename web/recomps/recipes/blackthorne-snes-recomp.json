@@ -1,0 +1,10 @@
+{
+  "accepted_dumps": [
+    {
+      "name": "Blackthorne (USA), headerless",
+      "crc32": "856beab1",
+      "size": 1048576
+    }
+  ],
+  "notes": "accepted_dumps from the game input of RecompLauncher's published setup for this recomp (2026-12-18)."
+}
