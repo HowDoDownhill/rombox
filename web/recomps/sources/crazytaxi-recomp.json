@@ -3,7 +3,7 @@
   "repo": "sp00nznet/crazytaxi-recomp",
   "name": "crazytaxi-recomp",
   "game": "Crazy Taxi",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "crazy-taxi",
+      "direct3d8",
+      "directinput",
+      "pcrecomp",
+      "recomp",
+      "sega",
+      "static-recompilation",
+      "windows"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

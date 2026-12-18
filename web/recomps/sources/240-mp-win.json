@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "john-videojockey/240-MP-Win",
   "name": "240-MP-Win",
-  "game": "240-MP with per-title playback settings",
+  "game": "240-MP",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

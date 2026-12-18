@@ -21,6 +21,16 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "contract-killer",
+      "decompilation",
+      "game-preservation",
+      "glu-mobile",
+      "ios",
+      "pc-port",
+      "reverse-engineering-",
+      "unity"
     ]
   },
   "waiting": "console unknown"

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "GameRecomp/WarioLandVirtualBoyRecomp",
   "name": "WarioLandVirtualBoyRecomp",
-  "game": "Wario Land for VirtualBoy",
-  "origin": null,
+  "game": "Wario Land",
+  "origin": "vb",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "recomp",
+      "recompilation",
+      "rust",
+      "static",
+      "virtualboy",
+      "wario",
+      "warioland"
+    ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

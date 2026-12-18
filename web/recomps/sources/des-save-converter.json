@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Hammanek/des-save-converter",
   "name": "des-save-converter",
-  "game": "Convert Demon's Souls saves from KytyPS5 to the",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Mikompilation/MioPan",
   "name": "MioPan",
-  "game": "Fatal Frame 2 Based On AI Code Recreation",
+  "game": "Fatal Frame 2",
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
   "waiting": "console unknown"
 }

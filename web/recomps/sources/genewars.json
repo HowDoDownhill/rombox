@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Polocop/genewars",
   "name": "genewars",
-  "game": null,
+  "game": "GWRecomp v1.2: Gene Wars",
   "origin": "dos",
   "igdb": null,
   "found": {
@@ -23,7 +23,19 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "bullfrog",
+      "dos-game",
+      "game-port",
+      "recompilation",
+      "reverse-engineering",
+      "sdl2",
+      "static-recompilation",
+      "widescreen",
+      "windows",
+      "gene-wars"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "port of a PC game"
 }

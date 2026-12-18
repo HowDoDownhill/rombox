@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "ImageProcessing-ElectronicPublications/jpeg-recompress",
   "name": "jpeg-recompress",
   "game": null,
@@ -19,7 +19,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "jpeg",
+      "compress",
+      "iga",
+      "smallfry",
+      "metrics",
+      "lossy",
+      "webp"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

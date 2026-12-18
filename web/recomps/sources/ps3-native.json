@@ -22,6 +22,19 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "aot",
+      "linux",
+      "macos",
+      "native",
+      "playstation-3",
+      "ps3",
+      "ps3recomp",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "ps3-recompilation"
     ]
   },
   "prerelease": true,

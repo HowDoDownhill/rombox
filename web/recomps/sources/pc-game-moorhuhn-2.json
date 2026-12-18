@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Haehnchen/pc-game-moorhuhn-2",
   "name": "pc-game-moorhuhn-2",
-  "game": null,
+  "game": "Moorhuhn 2",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,6 +23,11 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "moorhuhn",
+      "recomp",
+      "game"
     ]
   },
   "prerelease": true,

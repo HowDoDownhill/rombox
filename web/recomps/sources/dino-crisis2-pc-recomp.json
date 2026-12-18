@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "andruxaster/dino-crisis2-pc-recomp",
   "name": "dino-crisis2-pc-recomp",
-  "game": null,
+  "game": "Dino Crisis 2",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

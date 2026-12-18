@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "mflr0/Arkeyan-Launcher",
   "name": "Arkeyan-Launcher",
-  "game": null,
+  "game": "Skylanders",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -24,6 +24,18 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "dear-imgui",
+      "launcher",
+      "sdl3",
+      "skylanders",
+      "static-recompilation",
+      "xbox-360",
+      "linux",
+      "macos",
+      "steam-deck",
+      "windows"
     ]
   },
   "prerelease": true,

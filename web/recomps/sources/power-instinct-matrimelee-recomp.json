@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/-Power-Instinct-Matrimelee-Recomp",
   "name": "-Power-Instinct-Matrimelee-Recomp",
   "game": "Power Instinct Matrimelee",
-  "origin": null,
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,19 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "linux",
+      "m68k",
+      "neo-geo",
+      "sdl2",
+      "static-recompilation",
+      "steam-deck",
+      "windows",
+      "matrimelee",
+      "neogeorecomp",
+      "power-instinct"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

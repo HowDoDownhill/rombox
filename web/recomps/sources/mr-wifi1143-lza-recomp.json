@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "mr.wifi1143/LZA-Recomp",
   "host": "gitlab.com",
   "name": "LZA-Recomp",
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "reason": "It's a copy of github.com/MrWifi1143/LZA-Recomp, which has its own listing."
 }

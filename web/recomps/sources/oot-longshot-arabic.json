@@ -19,7 +19,17 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "arabic-localization",
+      "longshot",
+      "mod-installer",
+      "ocarina-of-time",
+      "recomp",
+      "rtl",
+      "windows",
+      "zelda"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

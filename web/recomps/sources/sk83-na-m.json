@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "5C8/sk83_na_m",
   "name": "sk83_na_m",
-  "game": null,
+  "game": "Skate 3 milestone",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -21,7 +21,12 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "recompilation",
+      "rexglue",
+      "skate-3"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "martinnicev/CoinBlockLauncher",
   "name": "CoinBlockLauncher",
   "game": null,
@@ -22,7 +22,19 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "emulator",
+      "launcher",
+      "mario",
+      "pywebview",
+      "recompilation",
+      "windows",
+      "pc-port",
+      "retro-gaming",
+      "retroarch",
+      "gamelauncher"
     ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

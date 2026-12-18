@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aitorcachero/metal-gear-solid-recomp",
   "name": "metal-gear-solid-recomp",
-  "game": null,
+  "game": "Metal Gear Solid",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
   "waiting": "game unknown"

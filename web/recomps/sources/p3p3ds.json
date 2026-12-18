@@ -20,7 +20,22 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "3ds",
+      "3ds-homebrew",
+      "psp",
+      "psp-homebrew",
+      "reverse-engineering",
+      "nintendo",
+      "atlus",
+      "sega",
+      "persona",
+      "homebrew",
+      "nintendo-3ds",
+      "persona-3",
+      "static-recompilation"
+    ]
   },
   "waiting": "game unknown"
 }

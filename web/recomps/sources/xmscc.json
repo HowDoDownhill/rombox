@@ -19,7 +19,26 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "xms",
+      "extended-memory",
+      "memory",
+      "memory-management",
+      "memory-info",
+      "memory-block",
+      "text-user-interface",
+      "tui",
+      "command-line",
+      "command-line-tool",
+      "dos",
+      "ms-dos",
+      "dosbox",
+      "retrocomputing",
+      "retroprogramming",
+      "cpp",
+      "borland-cpp"
+    ]
   },
   "waiting": "game unknown"
 }

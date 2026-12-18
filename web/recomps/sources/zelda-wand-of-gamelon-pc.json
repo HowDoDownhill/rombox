@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ByteDecompiler/zelda-wand-of-gamelon-pc",
   "name": "zelda-wand-of-gamelon-pc",
   "game": "Zelda: The Wand of Gamelon",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,13 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "cdi",
+      "decompilation",
+      "reverse-engineering",
+      "zelda"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

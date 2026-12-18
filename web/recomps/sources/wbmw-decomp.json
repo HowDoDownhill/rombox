@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "matthewkris/wbmw-decomp",
   "name": "wbmw-decomp",
-  "game": null,
+  "game": "Wonder Boy in Monster World",
   "origin": "genesis",
   "igdb": null,
   "found": {
@@ -21,7 +21,16 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "68000",
+      "decompilation",
+      "mega-drive",
+      "native-port",
+      "reverse-engineering",
+      "sdl2",
+      "sega-genesis"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

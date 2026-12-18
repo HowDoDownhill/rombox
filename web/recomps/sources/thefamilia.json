@@ -23,6 +23,24 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "airecompilation",
+      "arm64",
+      "driving",
+      "game",
+      "game-dev",
+      "game-development",
+      "gameport",
+      "games",
+      "mafia",
+      "open-world",
+      "portmaster",
+      "recompilation",
+      "recompile",
+      "recompiled",
+      "static-recompilation",
+      "third-person-shooter"
     ]
   },
   "prerelease": true,

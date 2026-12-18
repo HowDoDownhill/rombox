@@ -3,7 +3,7 @@
   "repo": "omegakatana92/Garou-Mark-of-the-Wolves-Recomp",
   "name": "Garou-Mark-of-the-Wolves-Recomp",
   "game": null,
-  "origin": null,
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "game unknown"
 }

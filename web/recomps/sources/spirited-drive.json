@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BytesNRust/spirited-drive",
   "name": "spirited-drive",
-  "game": null,
-  "origin": null,
+  "game": "Road & Track Presents: The Need for Speed - Special Edition",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -20,7 +20,24 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "game-engine",
+      "macos",
+      "need-for-speed",
+      "racing-game",
+      "reimplementation",
+      "retro-gaming",
+      "sdl3",
+      "nfs",
+      "open-source-game",
+      "source-port",
+      "tnfs",
+      "windows",
+      "linux",
+      "game",
+      "nfs-se"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "recomplauncher"
 }

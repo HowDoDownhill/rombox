@@ -21,6 +21,18 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "action-rpg",
+      "cpp",
+      "direct3d9",
+      "game-engine",
+      "reimplementation",
+      "retro-gaming",
+      "reverse-engineering",
+      "sacred",
+      "windows-xp",
+      "retro-games"
     ]
   },
   "waiting": "not clearly a recomp or port"

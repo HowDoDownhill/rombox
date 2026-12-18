@@ -23,6 +23,20 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "c11",
+      "capcom",
+      "decompilation",
+      "marvel",
+      "recompilation",
+      "reverse-engineering",
+      "sdl3",
+      "snes",
+      "snesrecomp",
+      "static-recompilation",
+      "up-for-grabs",
+      "widescreen"
     ]
   },
   "prerelease": true,

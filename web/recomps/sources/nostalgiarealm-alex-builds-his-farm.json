@@ -21,6 +21,14 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "game-port",
+      "playmobil",
+      "preservation",
+      "reverse-engineering",
+      "webassembly",
+      "webgl"
     ]
   },
   "waiting": "console unknown"

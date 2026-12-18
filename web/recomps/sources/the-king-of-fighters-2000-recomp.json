@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/The-King-of-Fighters-2000-Recomp",
   "name": "The-King-of-Fighters-2000-Recomp",
-  "game": "King of Fighters 2000",
-  "origin": null,
+  "game": "The King of Fighters 2000",
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

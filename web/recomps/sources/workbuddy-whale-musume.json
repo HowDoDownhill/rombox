@@ -21,7 +21,17 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "desktop-mascot",
+      "desktop-pet",
+      "rust",
+      "whale-musume",
+      "win32",
+      "windows",
+      "no-webview2",
+      "unofficial-port"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

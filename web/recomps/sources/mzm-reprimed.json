@@ -23,6 +23,13 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "decompilation",
+      "metroid",
+      "pc-port",
+      "windows",
+      "zero-mission"
     ]
   },
   "prerelease": true,

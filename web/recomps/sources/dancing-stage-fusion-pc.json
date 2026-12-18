@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "jmokikearns-png/Dancing-Stage-Fusion-PC",
   "name": "Dancing-Stage-Fusion-PC",
-  "game": null,
+  "game": "Dancing Stage Fusion",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

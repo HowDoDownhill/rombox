@@ -3,7 +3,7 @@
   "repo": "sp00nznet/v7x86-recomp",
   "name": "v7x86-recomp",
   "game": "Seventh Edition UNIX userland",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,16 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "decompilation",
+      "pcrecomp",
+      "retro-computing",
+      "reverse-engineering",
+      "static-recompilation",
+      "unix",
+      "v7-unix"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "penettrator/prototype2-nx",
   "name": "prototype2-nx",
-  "game": null,
+  "game": "Prototype 2",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -22,7 +22,27 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "activision",
+      "game-port",
+      "homebrew",
+      "nintendo-switch",
+      "nro",
+      "nsp",
+      "port",
+      "prototype-2",
+      "prototype2",
+      "radical-entertainment",
+      "recompilation",
+      "rexglue",
+      "static-recompilation",
+      "switch",
+      "switch-homebrew",
+      "vulkan",
+      "xbox-360",
+      "xbox360"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

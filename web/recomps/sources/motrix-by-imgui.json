@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "kurokumo-l/Motrix-By-ImGui",
   "name": "Motrix-By-ImGui",
-  "game": "Motrix powered by aria2-next",
+  "game": "Motrix",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,18 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "aria2",
+      "aria2-next",
+      "cpp23",
+      "directx11",
+      "download-manager",
+      "imgui",
+      "motrix",
+      "win32",
+      "windows"
+    ]
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

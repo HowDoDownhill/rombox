@@ -24,6 +24,12 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "command-and-conquer",
+      "reverse-engineering",
+      "static-recompilation",
+      "tiberian-sun"
     ]
   },
   "waiting": "console unknown"

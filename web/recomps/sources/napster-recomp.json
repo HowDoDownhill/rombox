@@ -3,7 +3,7 @@
   "repo": "sp00nznet/napster-recomp",
   "name": "napster-recomp",
   "game": "classic Napster 2.0 beta 10.3 Win32 client",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "decompilation",
+      "napster",
+      "opennap",
+      "p2p",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "win32"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

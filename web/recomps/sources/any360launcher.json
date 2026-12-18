@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "GaetanVigner/Any360Launcher",
   "name": "Any360Launcher",
   "game": null,
@@ -22,7 +22,17 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "any360",
+      "big-picture",
+      "game-launcher",
+      "game-preservation",
+      "recomp",
+      "recompilation",
+      "steam-deck",
+      "xbox-360"
     ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

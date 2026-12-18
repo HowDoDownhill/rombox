@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "GameRecomp/TheStingRecomp",
   "name": "TheStingRecomp",
-  "game": "Sting!",
+  "game": "The Sting!",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,7 +23,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "recomp",
+      "recompilation",
+      "static",
+      "derclou",
+      "thesting",
+      "rust"
+    ]
   },
   "waiting": "console unknown"
 }

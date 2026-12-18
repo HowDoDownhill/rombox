@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Nostalgia_Realm/RedCat-Spookkasteel",
   "host": "gitlab.com",
   "name": "RedCat-Spookkasteel",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a copy of github.com/NostalgiaRealm/RedCat-Spookkasteel, which has its own listing."
 }

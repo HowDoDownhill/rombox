@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "KonradKasza/Macbook-TouchbarTimer-arm64",
   "name": "Macbook-TouchbarTimer-arm64",
   "game": "touchbar timer that's very useful",
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "reason": "It's a program that was never a game. Only recomps of games are listed."
 }

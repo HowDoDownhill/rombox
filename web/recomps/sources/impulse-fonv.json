@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "ImpulsiveFun/Impulse-FONV",
   "name": "Impulse-FONV",
-  "game": "Fallout: New Vegas built through static",
+  "game": "Fallout: New Vegas",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
   "waiting": "console unknown"
 }

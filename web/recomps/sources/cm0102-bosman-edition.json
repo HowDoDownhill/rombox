@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "maxevans60/cm0102-bosman-edition",
   "name": "cm0102-bosman-edition",
-  "game": null,
+  "game": "Championship Manager 01/02",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,8 +23,21 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "championship-manager",
+      "cm0102",
+      "football-manager",
+      "linux",
+      "macos",
+      "recompilation",
+      "retro-gaming",
+      "sdl2",
+      "static-recompilation",
+      "steam-deck",
+      "windows"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

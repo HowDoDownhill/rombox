@@ -22,6 +22,20 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "binary-analysis",
+      "compiler",
+      "cpp",
+      "csharp",
+      "game-preservation",
+      "open-source",
+      "playstation",
+      "ps1",
+      "psx",
+      "recompiler",
+      "static-analysis",
+      "reverse-engineering"
     ]
   },
   "prerelease": true,

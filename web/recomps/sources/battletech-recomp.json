@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "sp00nznet/battletech-recomp",
   "name": "battletech-recomp",
-  "game": null,
+  "game": "BATTLETECH",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,7 +23,16 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "battletech",
+      "il2c",
+      "mono",
+      "netrecomp",
+      "static-recompilation",
+      "turn-based-strategy",
+      "unity"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

@@ -21,6 +21,21 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "codeware",
+      "cyberpunk-2077",
+      "cyberpunk2077",
+      "cyberpunk2077-mods",
+      "decompiled-scripts",
+      "game-modding",
+      "redengine",
+      "redengine4",
+      "redscript",
+      "reverse-engineering",
+      "equipment-ex",
+      "mod-reference",
+      "redscript-modding"
     ]
   },
   "waiting": "game unknown"

@@ -21,6 +21,28 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "dlss-frame-generation",
+      "hookshot",
+      "hookshot-builder",
+      "hookshot-ocarina-of-time",
+      "hookshot-oot",
+      "hookshot-oot-pc",
+      "kokiri-forest",
+      "longshot-oot",
+      "native-pc-recomp",
+      "notrexed-hookshot",
+      "ocarina-of-time-pc-port",
+      "ocarina-of-time-recomp",
+      "ocarina-recomp",
+      "oot-recomp",
+      "oot-switch-2-pc",
+      "static-recompilation",
+      "switch-2-recomp",
+      "vulkan-mesh-shaders",
+      "zelda-ocarina-of-time-pc",
+      "zelda-oot-remake-pc"
     ]
   },
   "waiting": "game unknown"

@@ -24,6 +24,16 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "audio-engine",
+      "ejay",
+      "music-software",
+      "retrocomputing",
+      "reverse-engineering",
+      "static-recompilation",
+      "visual-basic",
+      "windows"
     ]
   },
   "waiting": "console unknown"

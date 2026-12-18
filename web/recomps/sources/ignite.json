@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "glkmax/Ignite",
   "name": "Ignite",
   "game": null,
@@ -21,7 +21,17 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "aria2",
+      "electron",
+      "game-launcher",
+      "launcher",
+      "portable",
+      "react",
+      "typescript",
+      "windows"
     ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "NostalgiaRealm/RedCat-Spookkasteel",
   "name": "RedCat-Spookkasteel",
-  "game": null,
-  "origin": "genesis",
+  "game": "RedCat Spookkasteel",
+  "origin": null,
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,10 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "porting-game"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

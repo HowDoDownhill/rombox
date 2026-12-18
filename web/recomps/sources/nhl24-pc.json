@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "bakarserpil22/NHL24-PC",
   "name": "NHL24-PC",
   "game": null,
@@ -20,8 +20,9 @@
     "has_recomplauncher_json": false,
     "igdb_name": null,
     "flags": [
-      "no license"
+      "no license",
+      "repository gone"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "Its repository is no longer on GitHub."
 }

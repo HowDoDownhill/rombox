@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "sp00nznet/hotd-recomp",
   "name": "hotd-recomp",
-  "game": "SEGA's The House of the Dead",
-  "origin": null,
+  "game": "The House of the Dead",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,12 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "house-of-the-dead",
+      "pcrecomp",
+      "static-recompilation"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

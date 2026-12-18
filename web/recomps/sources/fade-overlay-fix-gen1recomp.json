@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "harryw4444/fade_overlay_fix_gen1recomp",
   "name": "fade_overlay_fix_gen1recomp",
   "game": null,
@@ -21,7 +21,11 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "gen1recomp",
+      "gen1recomp-mod"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "It's an add-on for another port (a mod, fix, patch, translation or installer). It has no game build of its own."
 }

@@ -19,7 +19,17 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "apple-vision-pro",
+      "arm64",
+      "game-port",
+      "halo",
+      "halo-combat-evolved",
+      "metal",
+      "static-recompilation",
+      "visionos"
+    ]
   },
   "waiting": "game unknown"
 }

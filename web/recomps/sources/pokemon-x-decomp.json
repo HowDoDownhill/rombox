@@ -23,6 +23,17 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "arm",
+      "c",
+      "decompilation",
+      "game-preservation",
+      "ghidra",
+      "nintendo-3ds",
+      "pokemon",
+      "pokemon-x",
+      "reverse-engineering"
     ]
   },
   "waiting": "game unknown"

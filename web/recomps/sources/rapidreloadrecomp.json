@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "omegakatana92/RapidReloadRecomp",
   "name": "RapidReloadRecomp",
-  "game": null,
+  "game": "Rapid Reload",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

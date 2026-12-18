@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "dsi-hub/HookLink",
   "name": "HookLink",
-  "game": null,
+  "game": "The Legend of Zelda: Ocarina of Time",
   "origin": "switch2",
   "igdb": null,
   "found": {
@@ -21,6 +21,14 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "ios",
+      "iphone",
+      "macos",
+      "nxnative",
+      "ocarina-of-time",
+      "static-recompilation"
     ]
   },
   "waiting": "not clearly a recomp or port"

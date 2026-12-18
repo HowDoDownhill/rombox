@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/Ninja-Gaiden-III-The-Ancient-Ship-of-Doom",
   "name": "Ninja-Gaiden-III-The-Ancient-Ship-of-Doom",
-  "game": null,
+  "game": "Ninja Gaiden III: The Ancient Ship of Doom",
   "origin": "nes",
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

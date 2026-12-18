@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "donelysentretenimiento/Donelys-B2recomp",
   "name": "Donelys-B2recomp",
-  "game": null,
+  "game": "DONELYS Enhanced Edition de Bayonetta 2",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,8 +22,19 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "game-modding",
+      "hdr10",
+      "mods",
+      "scrgb",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "bayonetta-2",
+      "donelys"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

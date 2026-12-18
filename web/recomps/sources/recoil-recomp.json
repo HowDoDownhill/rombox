@@ -3,7 +3,7 @@
   "repo": "sp00nznet/recoil-recomp",
   "name": "recoil-recomp",
   "game": "Recoil",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

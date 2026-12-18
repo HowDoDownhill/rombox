@@ -19,7 +19,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "gen1recomp",
+      "love2d",
+      "mod",
+      "pokemon",
+      "quality-of-life"
+    ]
   },
   "waiting": "game unknown"
 }

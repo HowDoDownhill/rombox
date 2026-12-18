@@ -21,6 +21,13 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "discord-rpc",
+      "majoras-mask",
+      "python",
+      "n64-decompilation",
+      "zelda-64-recompiled"
     ]
   },
   "waiting": "game unknown"

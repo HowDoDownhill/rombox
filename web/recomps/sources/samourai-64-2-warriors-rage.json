@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "nnnns75/samourai-64---2-warriors-rage-",
   "name": "samourai-64---2-warriors-rage-",
   "game": "Samurai Shodown 64 2 warrior rage",
-  "origin": null,
+  "origin": "arcade",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

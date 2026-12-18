@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "denisfox3554/asphalt-3-street-rules---j2me-decompilation",
   "name": "asphalt-3-street-rules---j2me-decompilation",
-  "game": null,
+  "game": "asphalt 3 street rules - j2me",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,8 +22,9 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

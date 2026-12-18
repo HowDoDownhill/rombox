@@ -3,7 +3,7 @@
   "repo": "sp00nznet/flashmx-recomp",
   "name": "flashmx-recomp",
   "game": "Macromedia Flash MX 2004",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,16 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "flash",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "macromedia-flash",
+      "static-recompilation",
+      "win32"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

@@ -24,6 +24,11 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "decompilation",
+      "recompilation",
+      "reverse-enginnering"
     ]
   },
   "prerelease": true,

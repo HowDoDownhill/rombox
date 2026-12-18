@@ -22,6 +22,12 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "n64",
+      "recompilation",
+      "windows",
+      "rocket-group-orion"
     ]
   },
   "prerelease": true,

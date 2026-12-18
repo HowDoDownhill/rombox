@@ -22,6 +22,13 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "battle-arena-toshinden",
+      "openbios",
+      "playstation",
+      "sdl3",
+      "psxrecomp"
     ]
   },
   "waiting": "console unknown"

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "d4rksp4rt4n/SpartanPort",
   "name": "SpartanPort",
-  "game": "SpartanPort (God of War III",
+  "game": "God of War III",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
   "waiting": "console unknown"
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "brandongillespie17-jpg/third-age-pc-recomp",
   "name": "third-age-pc-recomp",
-  "game": null,
+  "game": "The Lord of the Rings: The Third Age",
   "origin": "gba",
   "igdb": null,
   "found": {
@@ -22,8 +22,9 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -21,7 +21,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "homm4",
+      "recomp",
+      "recompilation",
+      "static",
+      "sdl3"
+    ]
   },
   "waiting": "console unknown"
 }

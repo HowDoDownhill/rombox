@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "eshdev11/fifa12-native-mac",
   "name": "fifa12-native-mac",
-  "game": "FIFA 12 PC,",
+  "game": "FIFA 12 PC",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

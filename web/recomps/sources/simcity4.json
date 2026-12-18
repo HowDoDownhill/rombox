@@ -3,7 +3,7 @@
   "repo": "sp00nznet/simcity4",
   "name": "simcity4",
   "game": "SimCity 4 Deluxe",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,14 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "pcrecomp",
+      "reverse-engineering",
+      "simcity4",
+      "static-recompilation",
+      "x86"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

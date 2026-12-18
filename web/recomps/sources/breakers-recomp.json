@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/Breakers-Recomp",
   "name": "Breakers-Recomp",
   "game": "Breakers",
-  "origin": null,
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

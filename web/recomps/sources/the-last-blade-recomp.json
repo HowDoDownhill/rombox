@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/The-Last-Blade-recomp",
   "name": "The-Last-Blade-recomp",
-  "game": "SNK's The Last Blade",
-  "origin": null,
+  "game": "The Last Blade",
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

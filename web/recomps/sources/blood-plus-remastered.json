@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "samioan/blood-plus-remastered",
   "name": "blood-plus-remastered",
-  "game": "Glu Mobile's J2ME phone game based on the anime",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,22 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "anime",
+      "cpp",
+      "decompilation",
+      "game-port",
+      "glu-mobile",
+      "j2me",
+      "java-me",
+      "pc-port",
+      "remaster",
+      "reverse-engineering",
+      "widescreen",
+      "windows",
+      "blood-plus"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

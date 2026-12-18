@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Mahir29Flame/Infinite-Wiki-Native",
   "name": "Infinite-Wiki-Native",
-  "game": null,
+  "game": "Infinite Wiki",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,21 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "android",
+      "android-app",
+      "android-application",
+      "port",
+      "tauri",
+      "tauri-app",
+      "tauri-apps",
+      "tauri-v2",
+      "tauri2",
+      "windows",
+      "windows-app",
+      "windows-desktop"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

@@ -3,7 +3,7 @@
   "repo": "rages4calm/g-nome-recomp",
   "name": "g-nome-recomp",
   "game": "G-Nome natively",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -20,7 +20,21 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "direct3d11",
+      "recompilation",
+      "retro-gaming",
+      "static-recompilation",
+      "windows",
+      "7th-level",
+      "game-preservation",
+      "mech",
+      "multiplayer",
+      "pcrecomp",
+      "renderware",
+      "g-nome"
+    ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "sp00nznet/sambar-recomp",
   "name": "sambar-recomp",
   "game": "Sambar Server 6.4",
@@ -23,7 +23,15 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "pcrecomp",
+      "recompilation",
+      "sambar",
+      "static-recompilation",
+      "web-server",
+      "win32"
     ]
   },
-  "waiting": "console unknown"
+  "reason": "It's a program that was never a game. Only recomps of games are listed."
 }

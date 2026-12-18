@@ -22,6 +22,20 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "apple-silicon",
+      "arm64",
+      "game-porting",
+      "ios",
+      "ipados",
+      "macos",
+      "metal",
+      "static-recompilation",
+      "switch",
+      "s2arm",
+      "android",
+      "vulkan"
     ]
   },
   "waiting": "not clearly a recomp or port"

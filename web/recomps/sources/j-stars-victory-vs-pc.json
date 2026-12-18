@@ -20,7 +20,18 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "anti-lag",
+      "fsr3",
+      "nvidia-reflex",
+      "pc-port",
+      "ps4",
+      "recomplauncher",
+      "vulkan",
+      "windows-x64",
+      "j-stars"
+    ]
   },
   "waiting": "game unknown"
 }

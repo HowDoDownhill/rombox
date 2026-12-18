@@ -21,6 +21,18 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "cpp20",
+      "direct3d11",
+      "image-warping",
+      "kais-power-goo",
+      "preservation",
+      "recomp",
+      "retro-computing",
+      "reverse-engineering",
+      "sdl3",
+      "windows11"
     ]
   },
   "waiting": "console unknown"

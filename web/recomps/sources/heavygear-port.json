@@ -3,7 +3,7 @@
   "repo": "BatMahn/HeavyGear-Port",
   "name": "Heavy Gear Native Port",
   "game": "Heavy Gear",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

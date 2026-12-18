@@ -21,6 +21,28 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "astc-bc3",
+      "bc3-texture-recompression",
+      "eden-nx2",
+      "eglantine-emulator",
+      "eglantine-mkw",
+      "eglantine-switch-2",
+      "how-to-play-mario-kart-world-on-pc",
+      "mario-kart-world",
+      "mario-kart-world-1-8-0",
+      "mario-kart-world-60fps",
+      "mario-kart-world-pc",
+      "mario-kart-world-pc-emulator",
+      "mario-kart-world-pc-port",
+      "mario-kart-world-switch-2",
+      "nintendo-switch-2-emulator",
+      "switch-2-emulator",
+      "switch-2-emulator-pc",
+      "switch-2-pc",
+      "takoroka-nx2",
+      "vulkan-shader-cache"
     ]
   },
   "waiting": "not clearly a recomp or port"

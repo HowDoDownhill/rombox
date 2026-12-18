@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Nekuzaky/mortis-flash-decompiler",
   "name": "mortis-flash-decompiler",
   "game": null,
@@ -20,7 +20,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "actionscript",
+      "actionscript3",
+      "avalonia",
+      "csharp",
+      "decompiler",
+      "flash",
+      "game-modding",
+      "reverse-engineering",
+      "ruffle",
+      "swf"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

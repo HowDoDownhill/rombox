@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Nostalgia_Realm/A2-Racer-III-Europa-Tour",
   "host": "gitlab.com",
   "name": "A2-Racer-III-Europa-Tour",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "reason": "It's a copy of github.com/NostalgiaRealm/A2-Racer-III-Europa-Tour, which has its own listing."
 }

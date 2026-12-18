@@ -3,7 +3,7 @@
   "repo": "sp00nznet/amazingmidi-recomp",
   "name": "amazingmidi-recomp",
   "game": "AmazingMIDI 1.70",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,15 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "mfc",
+      "midi",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "win32"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

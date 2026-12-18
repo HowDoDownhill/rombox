@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "whiplash-unchained/Unchained",
   "name": "Unchained",
-  "game": null,
+  "game": "Whiplash",
   "origin": "xbox",
   "igdb": null,
   "found": {
@@ -23,7 +23,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

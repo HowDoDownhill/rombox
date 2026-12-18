@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Katamaran21/jumpyball-decomp",
   "name": "jumpyball-decomp",
-  "game": null,
+  "game": "JumpyBall",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,8 +23,9 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

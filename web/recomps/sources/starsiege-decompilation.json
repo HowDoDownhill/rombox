@@ -22,6 +22,11 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "decompilation",
+      "tribes",
+      "starsiege"
     ]
   },
   "waiting": "game unknown"

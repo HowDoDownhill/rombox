@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Cogential/Starship-frame",
   "name": "Starship-frame",
-  "game": "Starship (Star Fox 64",
+  "game": "Star Fox 64",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
   "waiting": "console unknown"

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "GrzybDev/MGTools",
   "name": "MGTools",
   "game": null,
@@ -19,7 +19,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "converter",
+      "data-export",
+      "data-extraction",
+      "data-import",
+      "data-import-export",
+      "metal-gear",
+      "metal-gear-2"
+    ]
   },
-  "waiting": "not clearly a recomp or port"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Hailey-Ross/nativeMons",
   "name": "nativeMons",
   "game": null,
@@ -22,8 +22,30 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "pokemon-alpha-sapphire",
+      "pokemon-black",
+      "pokemon-black-2",
+      "pokemon-firered",
+      "pokemon-heartgold",
+      "pokemon-leafgreen",
+      "pokemon-moon",
+      "pokemon-omega-ruby",
+      "pokemon-platinum",
+      "pokemon-soulsilver",
+      "pokemon-sun",
+      "pokemon-ultra-moon",
+      "pokemon-ultra-sun",
+      "pokemon-white-2",
+      "pokemon-x",
+      "pokemon-y",
+      "pokemon-diamond",
+      "pokemon-pearl",
+      "pokemon-white",
+      "pokemon-games"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

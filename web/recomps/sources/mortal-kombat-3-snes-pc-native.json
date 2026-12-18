@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kingzmanh/mortal-kombat-3-snes-pc-native",
   "name": "mortal-kombat-3-snes-pc-native",
-  "game": null,
+  "game": "Mortal Kombat 3",
   "origin": "snes",
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

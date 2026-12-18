@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "omegakatana92/CrashBandicootRecomp",
   "name": "CrashBandicootRecomp",
-  "game": null,
+  "game": "Crash Bandicoot",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

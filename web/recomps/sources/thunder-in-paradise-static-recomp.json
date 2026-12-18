@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/thunder-in-paradise-static-recomp",
   "name": "thunder-in-paradise-static-recomp",
   "game": "Thunder in Paradise",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,12 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "cdi",
+      "philips-cdi",
+      "recompilation"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

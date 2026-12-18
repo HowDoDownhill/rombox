@@ -21,7 +21,11 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "dictionary",
+      "pdic"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

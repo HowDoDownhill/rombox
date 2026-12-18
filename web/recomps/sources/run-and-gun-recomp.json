@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "lovemakerz/Run-And-Gun-Recomp",
   "name": "Run-And-Gun-Recomp",
-  "game": null,
+  "game": "Konami Run And Gun",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

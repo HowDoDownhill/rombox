@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "CyberillcButSmarter/Plants-vs.-Goblins-1-Decompilation",
   "name": "Plants-vs.-Goblins-1-Decompilation",
-  "game": "Plants vs",
+  "game": "Plants vs. Goblins",
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,12 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "games",
+      "assetripper"
+    ]
   },
   "waiting": "console unknown"
 }

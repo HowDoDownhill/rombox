@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/chaos-control-recomp",
   "name": "chaos-control-recomp",
   "game": "Chaos Control",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,12 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "cdi",
+      "recompilation",
+      "philips-cdi"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

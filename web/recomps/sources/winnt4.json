@@ -3,7 +3,7 @@
   "repo": "sp00nznet/winnt4",
   "name": "winnt4",
   "game": null,
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,6 +22,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "decompilation",
+      "operating-system",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows",
+      "windows-nt",
+      "windows-nt4"
     ]
   },
   "waiting": "game unknown"

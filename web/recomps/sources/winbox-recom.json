@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "meizfl/winbox-recom",
   "name": "winbox-recom",
   "game": null,
@@ -21,8 +21,9 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "reason": "It's a program that was never a game. Only recomps of games are listed."
 }

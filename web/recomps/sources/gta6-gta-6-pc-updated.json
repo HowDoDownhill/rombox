@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Uploadtreclip/gta6-gta-6-pc-updated",
   "name": "gta6-gta-6-pc-updated",
   "game": "GTA 6",
@@ -21,8 +21,9 @@
     "has_recomplauncher_json": false,
     "igdb_name": null,
     "flags": [
-      "only installers"
+      "only installers",
+      "repository gone"
     ]
   },
-  "waiting": "console unknown"
+  "reason": "Its repository is no longer on GitHub."
 }

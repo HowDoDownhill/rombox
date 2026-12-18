@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Rio77/fe3h-deck-recomp",
   "name": "fe3h-deck-recomp",
-  "game": null,
+  "game": "FE3H Deck",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,13 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "linux",
+      "static-recompilation",
+      "steam-deck",
+      "steamos"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

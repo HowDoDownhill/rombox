@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "HExhim/Portable-PC-Specs-Requirements-Analyzer",
   "name": "Portable-PC-Specs-Requirements-Analyzer",
   "game": null,
@@ -21,8 +21,9 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/christmas-crisis-static-recomp",
   "name": "christmas-crisis-static-recomp",
   "game": "Christmas Crisis",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,12 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "cdi",
+      "philips-cdi",
+      "recompilation"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

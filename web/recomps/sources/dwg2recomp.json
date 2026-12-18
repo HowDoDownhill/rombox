@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Adeelshah001/DWG2Recomp",
   "name": "DWG2Recomp",
-  "game": null,
+  "game": "Dynasty Warriors: Gundam 2 & Gundam Musou 2",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

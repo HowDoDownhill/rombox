@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Joaovitor404silva/bloodborne-pc-path-tracing",
   "name": "bloodborne-pc-path-tracing",
-  "game": "Closed: path tracing offered to SuperMedo's Bloodborne",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "archived"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

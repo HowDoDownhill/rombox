@@ -23,6 +23,13 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "openxr",
+      "pcvr",
+      "quest",
+      "recompilation",
+      "vr"
     ]
   },
   "prerelease": true,

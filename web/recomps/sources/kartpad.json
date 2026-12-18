@@ -19,7 +19,22 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "padmint",
+      "android",
+      "ios",
+      "ipad",
+      "ipados",
+      "iphone",
+      "macos",
+      "mario-kart-wii",
+      "retro-rewind",
+      "static-recompilation",
+      "touch-controls",
+      "tvos",
+      "wii"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

@@ -21,6 +21,16 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "game-mod",
+      "mod",
+      "mouse-and-keyboard",
+      "ocarina-of-time",
+      "pc-port",
+      "ship-of-harkinian",
+      "shipwright",
+      "zelda"
     ]
   },
   "waiting": "not clearly a recomp or port"

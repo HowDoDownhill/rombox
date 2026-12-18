@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Linox-IDK/LNX-xsp",
   "name": "LNX-xsp",
   "game": null,
@@ -21,7 +21,23 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "directx-12",
+      "emulator",
+      "gpu-emulation",
+      "help-wanted",
+      "nvidia",
+      "port",
+      "rdna2",
+      "recompilation",
+      "rtx",
+      "rust",
+      "shader-translation",
+      "xbox-series-s",
+      "xbox-series-x",
+      "xbox-to-pc"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

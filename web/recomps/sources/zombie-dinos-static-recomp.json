@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/zombie-dinos-static-recomp",
   "name": "zombie-dinos-static-recomp",
-  "game": "Philips CD-i game Zombie Dinos from Planet Zeltoid",
-  "origin": null,
+  "game": "Zombie Dinos from Planet Zeltoid",
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,12 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "cdi",
+      "philips-cdi",
+      "recompilation"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

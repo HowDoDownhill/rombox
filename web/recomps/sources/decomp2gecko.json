@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "johnqherman/Decomp2Gecko",
   "name": "Decomp2Gecko",
-  "game": "Turn Melee",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "gecko-codes",
+      "melee",
+      "modding",
+      "slippi"
+    ]
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

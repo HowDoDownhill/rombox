@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "makkaX2/DroneFlames-PC-Port",
   "name": "DroneFlames-PC-Port",
-  "game": "🚁 DroneFlames",
+  "game": "DroneFlames",
   "origin": null,
   "igdb": null,
   "found": {
@@ -25,6 +25,28 @@
       "no license",
       "newest release is a pre-release",
       "only installers"
+    ],
+    "topics": [
+      "decompilation",
+      "game-port",
+      "game-porting",
+      "game-porting-toolkit",
+      "gaming",
+      "godot",
+      "godot-engine",
+      "godot4",
+      "godotengine",
+      "multiplayer",
+      "multiplayer-game",
+      "pc-port",
+      "reverse-engineering-tools",
+      "rts",
+      "strategy",
+      "strategy-game",
+      "windows",
+      "windows-10",
+      "windows-11",
+      "droneflames"
     ]
   },
   "prerelease": true,

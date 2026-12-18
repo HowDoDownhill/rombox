@@ -3,7 +3,7 @@
   "repo": "sp00nznet/simcity2000",
   "name": "simcity2000",
   "game": "SimCity 2000",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,15 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "simcity-2000",
+      "static-recompilation",
+      "win32"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

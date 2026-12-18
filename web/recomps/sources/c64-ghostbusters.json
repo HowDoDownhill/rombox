@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Haehnchen/c64-ghostbusters",
   "name": "c64-ghostbusters",
-  "game": "Ghostbusters the 1984 C64 game",
+  "game": "Ghostbusters",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,6 +23,12 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "c64",
+      "c64-game",
+      "game",
+      "recomp"
     ]
   },
   "prerelease": true,

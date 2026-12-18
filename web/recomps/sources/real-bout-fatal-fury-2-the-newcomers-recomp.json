@@ -3,7 +3,7 @@
   "repo": "omegakatana92/Real-Bout-Fatal-Fury-2-The-Newcomers-Recomp",
   "name": "Real-Bout-Fatal-Fury-2-The-Newcomers-Recomp",
   "game": null,
-  "origin": "arcade",
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "game unknown"
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mathisto/rogue-galaxy-hd",
   "name": "rogue-galaxy-hd",
-  "game": null,
+  "game": "Rogue Galaxy",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -21,7 +21,14 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "pc-port",
+      "ps2",
+      "rogue-galaxy",
+      "static-recompilation",
+      "ultrawide"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

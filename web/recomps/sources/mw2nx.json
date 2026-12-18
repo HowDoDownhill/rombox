@@ -22,7 +22,13 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "call-of-duty",
+      "nintendo-port",
+      "static-recompilation",
+      "xbox360"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

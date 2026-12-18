@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "denukernel/Randm64",
   "name": "Randm64",
   "game": null,
@@ -19,7 +19,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "leveleditor",
+      "n64",
+      "sm64",
+      "sm64-rom-manager",
+      "supermario64",
+      "sm64ex",
+      "mario64",
+      "n64recomp",
+      "sm64ex-coop",
+      "supermario"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

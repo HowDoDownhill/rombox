@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Shupian0510/Ludonimbus",
   "name": "Ludonimbus",
-  "game": "Open-source Steam Cloud alternative for non-Steam games, emulators, and",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,29 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "cloud-saves",
+      "cloud-sync",
+      "emulation",
+      "emulator",
+      "game-saves",
+      "google-drive",
+      "ludusavi",
+      "millennium",
+      "non-steam-games",
+      "recompilation",
+      "rust",
+      "s3",
+      "save-backup",
+      "save-manager",
+      "save-sync",
+      "steam",
+      "steam-cloud",
+      "tauri",
+      "webdav",
+      "windows"
+    ]
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

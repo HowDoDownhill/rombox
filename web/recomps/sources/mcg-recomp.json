@@ -3,7 +3,7 @@
   "repo": "sp00nznet/mcg-recomp",
   "name": "mcg-recomp",
   "game": "MechCommander Gold",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "game-preservation",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows",
+      "x86",
+      "mechcommander"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

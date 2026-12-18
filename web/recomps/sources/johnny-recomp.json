@@ -3,7 +3,7 @@
   "repo": "sp00nznet/johnny-recomp",
   "name": "johnny-recomp",
   "game": "Johnny Castaway",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,15 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "pcrecomp",
+      "recomp",
+      "screensaver",
+      "static-recompilation",
+      "win16",
+      "windows-3-1"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

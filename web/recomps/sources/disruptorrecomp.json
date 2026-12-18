@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Phroster/DisruptorRecomp",
   "name": "DisruptorRecomp",
-  "game": null,
+  "game": "Disruptor",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -24,7 +24,29 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "60fps",
+      "decompilation",
+      "disruptor",
+      "first-person-shooter",
+      "fps-game",
+      "game-preservation",
+      "insomniac-games",
+      "native-port",
+      "pc-port",
+      "playstation",
+      "playstation-1",
+      "ps1",
+      "psx",
+      "psxrecomp",
+      "recompilation",
+      "retro-fps",
+      "retro-gaming",
+      "static-recompilation",
+      "widescreen",
+      "windows"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

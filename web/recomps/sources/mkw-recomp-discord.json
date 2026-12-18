@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Meti0X7CB/mkw-recomp-discord",
   "name": "mkw-recomp-discord",
   "game": null,
@@ -20,7 +20,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "discord",
+      "discord-rich-presence",
+      "mario-kart-world",
+      "powershell",
+      "mkw-recomp"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "It's an add-on for another port (a mod, fix, patch, translation or installer). It has no game build of its own."
 }

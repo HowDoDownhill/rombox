@@ -24,6 +24,19 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "gamecube",
+      "reverse-engineering",
+      "static-recompilation",
+      "powerpc",
+      "compatibility-layer",
+      "enhanced-graphics",
+      "runtime",
+      "launcher",
+      "llvm",
+      "llvm-ir",
+      "qt6"
     ]
   },
   "prerelease": true,

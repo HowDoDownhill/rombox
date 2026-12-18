@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Haehnchen/c64-weatherwar-2",
   "name": "c64-weatherwar-2",
-  "game": "Weatherwar II the C64 game",
+  "game": "Weatherwar II",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,6 +23,12 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "c64",
+      "c64-game",
+      "game",
+      "recomp"
     ]
   },
   "prerelease": true,

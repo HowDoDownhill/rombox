@@ -21,8 +21,11 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "steam-frame"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

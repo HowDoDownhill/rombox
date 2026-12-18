@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "longshot-hookshot/Longshot-Ocarina-Recomp",
   "name": "Longshot-Ocarina-Recomp",
-  "game": null,
+  "game": "Longshot Ocarina",
   "origin": "switch2",
   "igdb": null,
   "found": {
@@ -22,7 +22,29 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "dlaa-fsr4",
+      "hookshot-continuation",
+      "longshot",
+      "longshot-3-0",
+      "longshot-launcher",
+      "longshot-ocarina-of-time",
+      "longshot-oot",
+      "longshot-recomp",
+      "magicbean-longshot",
+      "native-pc-recomp",
+      "ocarina-of-time-recomp",
+      "ocarina-recomp",
+      "oot-pc-port",
+      "oot-recomp",
+      "oot-switch-2-pc",
+      "romfs-mods",
+      "static-recompilation",
+      "switch-2-recomp",
+      "vulkan-hdr",
+      "zelda-ocarina-of-time-pc"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

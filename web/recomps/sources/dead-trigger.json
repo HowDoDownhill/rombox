@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Decomp-And-Recomp/Dead-Trigger",
   "name": "Dead-Trigger",
-  "game": "Dead Trigger version 1.9.5 in Unity 2017.4.40f1",
+  "game": "Dead Trigger version 1.9.5",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

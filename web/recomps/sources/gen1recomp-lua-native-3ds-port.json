@@ -19,7 +19,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "3ds",
+      "homebrew",
+      "love2d",
+      "lovepotion",
+      "lua",
+      "nintendo-3ds",
+      "pokemon"
+    ]
   },
   "waiting": "game unknown"
 }

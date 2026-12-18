@@ -20,7 +20,21 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "biohazard",
+      "dotnet",
+      "game-preservation",
+      "playstation",
+      "prototype",
+      "recompone",
+      "resident-evil",
+      "static-recompilation",
+      "windows",
+      "biohazard-2",
+      "re15",
+      "resident-evil-1-5"
+    ]
   },
   "waiting": "console unknown"
 }

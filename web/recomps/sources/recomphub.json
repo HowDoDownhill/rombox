@@ -23,6 +23,20 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "decomp",
+      "decompilation",
+      "game-launcher",
+      "n64",
+      "n64recomp",
+      "pc-port",
+      "recomp",
+      "static-recompilation",
+      "tauri",
+      "windows",
+      "xbox360",
+      "xenonrecomp"
     ]
   },
   "waiting": "game unknown"

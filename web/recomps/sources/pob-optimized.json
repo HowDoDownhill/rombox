@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "alexvikman/pob-optimized",
   "name": "pob-optimized",
-  "game": "Path of Building to macOS and Windows",
+  "game": "Path of Building",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "pathofbuilding",
+      "pathofexile",
+      "poe-tools",
+      "pob",
+      "poe"
+    ]
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

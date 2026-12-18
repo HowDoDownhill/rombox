@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "Ieatzcrayonz/RuffNSnooker",
   "name": "RuffNSnooker",
-  "game": "Amiga game Ruff 'n' Tumble",
-  "origin": null,
+  "game": "Ruff 'n' Tumble",
+  "origin": "amiga",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "might be a launcher"
 }

@@ -19,7 +19,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "ds-decomp-studio",
+      "matching-decompilation",
+      "nintendo-ds",
+      "reverse-engineering"
+    ]
   },
   "waiting": "game unknown"
 }

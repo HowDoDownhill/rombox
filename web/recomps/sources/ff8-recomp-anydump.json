@@ -23,6 +23,20 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "clang",
+      "cmake",
+      "ff8",
+      "final-fantasy-viii",
+      "game-port",
+      "playstation",
+      "ps1",
+      "psx",
+      "quiver-launcher",
+      "recompilation",
+      "static-recompilation",
+      "windows"
     ]
   },
   "waiting": "game unknown"

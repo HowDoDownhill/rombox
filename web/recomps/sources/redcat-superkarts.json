@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Nostalgia_Realm/RedCat-SuperKarts",
   "host": "gitlab.com",
   "name": "RedCat SuperKarts",
@@ -26,5 +26,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "reason": "It's a copy of github.com/NostalgiaRealm/RedCat-SuperKarts, which has its own listing."
 }

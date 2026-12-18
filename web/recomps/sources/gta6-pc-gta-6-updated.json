@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "neutronattorneygraph/gta6-pc-gta-6-updated",
   "name": "gta6-pc-gta-6-updated",
   "game": "GTA VI",
@@ -21,8 +21,9 @@
     "has_recomplauncher_json": false,
     "igdb_name": null,
     "flags": [
-      "only installers"
+      "only installers",
+      "repository gone"
     ]
   },
-  "waiting": "console unknown"
+  "reason": "Its repository is no longer on GitHub."
 }

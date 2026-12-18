@@ -24,6 +24,18 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "7th-level",
+      "fighting-game",
+      "recompilation",
+      "sdl2",
+      "static-recompilation",
+      "tinycc",
+      "win16",
+      "windows",
+      "x86",
+      "battle-beast"
     ]
   },
   "prerelease": true,

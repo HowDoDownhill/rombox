@@ -20,7 +20,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "homebrew",
+      "model1",
+      "multiplayer",
+      "playstation-vita",
+      "psvita",
+      "sega",
+      "static-recompilation",
+      "virtua-racing",
+      "vita",
+      "vita-homebrew"
+    ]
   },
   "waiting": "game unknown"
 }

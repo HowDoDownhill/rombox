@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "dhverso/lost-odyssey-ptbr",
   "name": "lost-odyssey-ptbr",
   "game": null,
@@ -21,7 +21,18 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "lost-odyssey",
+      "portuguese",
+      "pt-br",
+      "recomp",
+      "romhacking",
+      "traducao",
+      "translation",
+      "xbox-360",
+      "xenia"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "It's an add-on for another port (a mod, fix, patch, translation or installer). It has no game build of its own."
 }

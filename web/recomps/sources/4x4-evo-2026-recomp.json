@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "antonflor/4x4-Evo-2026-Recomp",
   "name": "4x4-Evo-2026-Recomp",
-  "game": null,
+  "game": "4x4 Evolution",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,18 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "direct3d9",
+      "game-preservation",
+      "hd-textures",
+      "real-esrgan",
+      "retro-gaming",
+      "terminal-reality",
+      "widescreen-fix",
+      "windows",
+      "4x4-evolution"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

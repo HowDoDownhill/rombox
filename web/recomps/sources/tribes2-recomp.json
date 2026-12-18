@@ -3,7 +3,7 @@
   "repo": "sp00nznet/tribes2-recomp",
   "name": "tribes2-recomp",
   "game": "Tribes 2",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -25,7 +25,14 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "pcrecomp",
+      "recomp",
+      "static-recompilation",
+      "torque",
+      "tribes2"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

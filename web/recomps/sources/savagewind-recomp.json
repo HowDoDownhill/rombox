@@ -23,6 +23,28 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "c-language",
+      "decomp",
+      "direct3d-12",
+      "game-preservation",
+      "high-fps",
+      "linux-gaming",
+      "native-pc-port",
+      "nintendo-switch",
+      "reverse-engineering",
+      "static-recompilation",
+      "switch-recomp",
+      "vulkan",
+      "botw-pc-port",
+      "botw-recomp",
+      "revivedx",
+      "savage-wind-recomp",
+      "savagewind",
+      "savagewindrecomp",
+      "zelda-botw-recomp",
+      "savage-wind"
     ]
   },
   "waiting": "game unknown"

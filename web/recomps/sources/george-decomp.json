@@ -21,6 +21,11 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "decompilation",
+      "ps2",
+      "reverse-engineering"
     ]
   },
   "waiting": "game unknown"

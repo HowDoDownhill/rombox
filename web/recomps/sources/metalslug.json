@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sp00nznet/metalslug",
   "name": "metalslug",
   "game": "Metal Slug (1996)",
-  "origin": null,
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,14 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "m68k",
+      "metal-slug",
+      "neo-geo",
+      "recompilation",
+      "static-recompilation"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

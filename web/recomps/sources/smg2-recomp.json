@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Vyzroh/smg2-recomp",
   "name": "smg2-recomp",
-  "game": null,
+  "game": "Super Mario Galaxy 2",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     },
     "has_recomplauncher_json": true,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

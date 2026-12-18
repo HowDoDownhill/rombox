@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "ctrlb-hq/ctrlb-decompose",
   "name": "ctrlb-decompose",
   "game": null,
@@ -19,7 +19,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "compression-algorithm",
+      "llm",
+      "logging",
+      "monitoring",
+      "telemetry",
+      "token-optimization"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

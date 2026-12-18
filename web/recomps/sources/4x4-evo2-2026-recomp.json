@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "antonflor/4x4-Evo2-2026-Recomp",
   "name": "4x4-Evo2-2026-Recomp",
-  "game": null,
+  "game": "4x4 Evolution 2",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,21 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "direct3d9",
+      "game-preservation",
+      "game-preservation-reverse-engineering",
+      "hd-textures",
+      "real-esrgan",
+      "retro-gaming",
+      "source-port",
+      "terminal-reality",
+      "widescreen-fix",
+      "windows-11",
+      "4x4-evo-2",
+      "4x4-evolution-2"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

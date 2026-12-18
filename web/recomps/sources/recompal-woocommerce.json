@@ -21,6 +21,16 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "ai",
+      "ai-agents",
+      "ai-assistant",
+      "recommendation",
+      "shopify",
+      "widget",
+      "woocommerce",
+      "woocommerce-plugin"
     ]
   },
   "waiting": "game unknown"

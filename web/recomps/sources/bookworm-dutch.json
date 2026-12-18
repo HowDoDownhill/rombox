@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Nostalgia_Realm/Bookworm-Dutch",
   "host": "gitlab.com",
   "name": "Bookworm-Dutch",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a copy of github.com/NostalgiaRealm/Bookworm-Dutch, which has its own listing."
 }

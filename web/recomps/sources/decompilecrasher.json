@@ -19,7 +19,12 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "obfuscation",
+      "obfuscator",
+      "gradle-plugin"
+    ]
   },
   "waiting": "game unknown"
 }

@@ -22,6 +22,14 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "launcher",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "tauri",
+      "vulkan"
     ]
   },
   "prerelease": true,

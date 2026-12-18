@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "berio23/FightingNX",
   "name": "FightingNX",
-  "game": null,
+  "game": "Fight Night Champion",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -20,7 +20,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "fight-night-champion",
+      "homebrew",
+      "nintendo-switch",
+      "recompilation",
+      "static-recompilation",
+      "xbox-360"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

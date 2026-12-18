@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "DohmBoy64Bit/RecompHamr-Legacy",
   "name": "RecompHamr-Legacy",
   "game": "Local-first terminal coding agent for reverse engineering,",
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "archived"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

@@ -24,6 +24,15 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "clean-room",
+      "csharp",
+      "dotnet",
+      "static-recompilation",
+      "win-x64",
+      "meadowvalley",
+      "reslate"
     ]
   },
   "prerelease": true,

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "matfsouza/sh3vita",
   "name": "sh3vita",
-  "game": null,
-  "origin": "vita",
+  "game": "Silent Hill 3",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "port of a PC game"
 }

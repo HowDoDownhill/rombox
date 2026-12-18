@@ -24,6 +24,20 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "cpp",
+      "macos",
+      "metal",
+      "model2",
+      "retrogaming",
+      "sdl3",
+      "sega-rally",
+      "static-recompilation",
+      "ios",
+      "linux",
+      "vulkan",
+      "windows"
     ]
   },
   "prerelease": true,

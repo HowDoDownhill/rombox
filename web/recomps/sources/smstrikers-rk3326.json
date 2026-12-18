@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "jbcgames/smstrikers-rk3326",
   "name": "smstrikers-rk3326",
-  "game": null,
+  "game": "Super Mario Strikers",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

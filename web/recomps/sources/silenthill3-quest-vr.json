@@ -3,7 +3,7 @@
   "repo": "moistman42069/SilentHill3-Quest-VR",
   "name": "SilentHill3-Quest-VR",
   "game": "Silent Hill 3",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,20 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "android",
+      "meta-quest",
+      "openxr",
+      "quest",
+      "quest-3",
+      "recompilation",
+      "sidequest",
+      "silent-hill",
+      "silent-hill-3",
+      "virtual-reality",
+      "vr-mod"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

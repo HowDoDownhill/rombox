@@ -22,6 +22,14 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "decompilation",
+      "pc-port",
+      "wii",
+      "wiilink",
+      "wii-forecast-channel",
+      "wii-news-channel"
     ]
   },
   "waiting": "game unknown"

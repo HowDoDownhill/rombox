@@ -3,7 +3,7 @@
   "repo": "sp00nznet/winxp",
   "name": "winxp",
   "game": null,
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,6 +23,16 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "decompilation",
+      "operating-system",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows",
+      "windows-xp"
     ]
   },
   "waiting": "game unknown"

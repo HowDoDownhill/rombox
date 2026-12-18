@@ -23,6 +23,16 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "game-preservation",
+      "pc-port",
+      "persona-2",
+      "playstation",
+      "ps1",
+      "static-recompilation",
+      "3ds",
+      "atlus"
     ]
   },
   "waiting": "game unknown"

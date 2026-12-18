@@ -3,7 +3,7 @@
   "repo": "sp00nznet/ut99-recomp",
   "name": "ut99-recomp",
   "game": "Unreal Tournament",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,14 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "remaster",
+      "reverse-engineering",
+      "static-recompilation",
+      "unreal-engine",
+      "unreal-tournament"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

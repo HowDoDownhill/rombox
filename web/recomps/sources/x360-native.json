@@ -21,7 +21,18 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "gaming",
+      "open-source",
+      "pc-gaming",
+      "xbox",
+      "xbox-360",
+      "xbox360",
+      "native",
+      "dashboard",
+      "recompilation"
+    ]
   },
   "waiting": "game unknown"
 }

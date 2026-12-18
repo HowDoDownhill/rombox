@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "verdite-project/verdite2",
   "name": "verdite2",
-  "game": null,
+  "game": "King's Field",
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,6 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
-  }
+    "flags": [],
+    "topics": []
+  },
+  "waiting": "not clearly a game"
 }

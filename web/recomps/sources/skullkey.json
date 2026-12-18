@@ -3,7 +3,7 @@
   "repo": "Necrosiak/SkullKey",
   "name": "SkullKey",
   "game": null,
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -21,6 +21,24 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "decky",
+      "decky-loader",
+      "decky-plugin",
+      "steam-deck",
+      "steamdeck",
+      "steamos",
+      "bazzite",
+      "epic-games",
+      "gog",
+      "amazon-games",
+      "game-launcher",
+      "game-mode",
+      "handheld",
+      "linux-gaming",
+      "mihoyo",
+      "emulation"
     ]
   },
   "waiting": "game unknown"

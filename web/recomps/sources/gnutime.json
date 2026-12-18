@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "ivosetyadi/gnutime",
   "name": "gnutime",
   "game": "GNU time",
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "reason": "It's a program that was never a game. Only recomps of games are listed."
 }

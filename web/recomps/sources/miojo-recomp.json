@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sostenesfreitas/miojo-recomp",
   "name": "miojo-recomp",
-  "game": null,
+  "game": "Miojo",
   "origin": "switch2",
   "igdb": null,
   "found": {
@@ -24,8 +24,9 @@
     "flags": [
       "newest release is a pre-release",
       "console still on sale"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

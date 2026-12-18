@@ -23,6 +23,28 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "bbport",
+      "bloodborne",
+      "bloodborne-pc",
+      "decompilation",
+      "optimization",
+      "pc-port",
+      "recompilation",
+      "vulkan",
+      "dlss",
+      "linux",
+      "linux-gaming",
+      "pc-gaming",
+      "ps4",
+      "disassembly",
+      "shadps4",
+      "fromsoftware",
+      "windows-gaming",
+      "co-op",
+      "coop",
+      "cooperative"
     ]
   },
   "waiting": "game unknown"

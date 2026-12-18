@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "jbcgames/mp6-rk3326",
   "name": "mp6-rk3326",
-  "game": null,
+  "game": "Mario Party 6",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

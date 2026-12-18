@@ -19,7 +19,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "hpc",
+      "ld-preload",
+      "linux",
+      "memory-profiler",
+      "mpi",
+      "profiler",
+      "slurm"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

@@ -3,7 +3,7 @@
   "repo": "sp00nznet/fallouttactics-recomp",
   "name": "fallouttactics-recomp",
   "game": "Fallout Tactics: Brotherhood of Steel",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -25,7 +25,14 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "fallout-tactics",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

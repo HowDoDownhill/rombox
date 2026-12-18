@@ -22,6 +22,19 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "android",
+      "clean-room",
+      "game-preservation",
+      "gamedev",
+      "ghidra",
+      "porting",
+      "recompilation",
+      "reverse-engineering",
+      "static-recomp",
+      "windows",
+      "arm-to-x64"
     ]
   },
   "waiting": "console unknown"

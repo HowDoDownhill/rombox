@@ -21,6 +21,18 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "cpp",
+      "decompilation",
+      "game-preservation",
+      "ghidra",
+      "retro-gaming",
+      "reverse-engineering",
+      "rts",
+      "starship-troopers",
+      "windows",
+      "retro-games"
     ]
   },
   "waiting": "console unknown"

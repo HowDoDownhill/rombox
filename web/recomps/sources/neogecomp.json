@@ -3,7 +3,7 @@
   "repo": "tmcleroy/neogecomp",
   "name": "neogecomp",
   "game": null,
-  "origin": null,
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
   "waiting": "game unknown"
 }

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Ke619/LamaCelata2-iOS",
   "name": "LamaCelata2-iOS",
-  "game": null,
+  "game": "Assassin's Creed II",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

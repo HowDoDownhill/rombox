@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "kingzmanh/curse-of-enchantia-pc-native",
   "name": "curse-of-enchantia-pc-native",
-  "game": null,
+  "game": "Curse of Enchantia",
   "origin": "dos",
   "igdb": null,
   "found": {
@@ -23,7 +23,19 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "adlib",
+      "adventure-game",
+      "core-design",
+      "dos-game",
+      "pc-port",
+      "point-and-click",
+      "retro-gaming",
+      "static-recompilation",
+      "windows",
+      "curse-of-enchantia"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "port of a PC game"
 }

@@ -23,7 +23,8 @@
     "flags": [
       "archived",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

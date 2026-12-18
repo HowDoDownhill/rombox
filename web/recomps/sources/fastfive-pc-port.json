@@ -22,7 +22,22 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "fastfive",
+      "game-port",
+      "gameloft",
+      "linux",
+      "loader",
+      "mach-o",
+      "opengl",
+      "pc-port",
+      "pc-ports",
+      "pcport",
+      "sdl3",
+      "windows",
+      "fast-five"
+    ]
   },
   "waiting": "console unknown"
 }

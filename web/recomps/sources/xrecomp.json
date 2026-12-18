@@ -21,7 +21,22 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "android",
+      "recompilation",
+      "static-recompilation",
+      "xbox",
+      "android-gaming",
+      "emulation",
+      "gamecube",
+      "gba",
+      "n64",
+      "ps1",
+      "recompiler",
+      "retro-handheld",
+      "xbox-360"
+    ]
   },
   "waiting": "game unknown"
 }

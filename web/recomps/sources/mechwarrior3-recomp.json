@@ -3,7 +3,7 @@
   "repo": "sp00nznet/mechwarrior3-recomp",
   "name": "mechwarrior3-recomp",
   "game": "MechWarrior 3",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "directx",
+      "game-preservation",
+      "mechwarrior",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "win32",
+      "mechwarrior-3"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

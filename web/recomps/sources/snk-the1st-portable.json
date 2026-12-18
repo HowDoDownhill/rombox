@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Cetto9923/snk-the1st-portable",
   "name": "snk-the1st-portable",
-  "game": null,
+  "game": "Sora no Kiseki the 1st",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

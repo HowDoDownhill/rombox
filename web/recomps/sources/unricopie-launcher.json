@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Nio03/unricopie-launcher",
   "name": "unricopie-launcher",
   "game": null,
@@ -22,7 +22,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "game-launcher",
+      "launcher",
+      "mod-manager",
+      "pc-ports",
+      "recompilation",
+      "rust",
+      "slint",
+      "static-recompilation",
+      "thunderstore"
+    ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

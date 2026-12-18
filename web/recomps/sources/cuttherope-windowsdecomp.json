@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "CtRHome/CutTheRope-WindowsDecomp",
   "name": "CutTheRope-WindowsDecomp",
-  "game": "Cut the Rope by gzhybfhhj",
+  "game": "Cut the Rope",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "archived"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

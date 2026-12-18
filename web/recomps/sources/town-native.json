@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "akronman1/town-native",
   "name": "town-native",
-  "game": null,
+  "game": "The Town With No Name",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

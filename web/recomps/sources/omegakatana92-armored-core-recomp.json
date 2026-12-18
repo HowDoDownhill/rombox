@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/Armored-Core-Recomp",
   "name": "Armored-Core-Recomp",
-  "game": null,
+  "game": "armored core",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

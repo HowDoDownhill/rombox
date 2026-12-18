@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ArtemSupa/sims-bustin-out-recomp",
   "name": "sims-bustin-out-recomp",
-  "game": null,
+  "game": "The Sims: Bustin' Out",
   "origin": "gba",
   "igdb": null,
   "found": {
@@ -20,7 +20,20 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "android",
+      "arm7tdmi",
+      "c",
+      "decompilation",
+      "game-boy-advance",
+      "gba",
+      "recompilation",
+      "reverse-engineering",
+      "sdl2",
+      "static-recompilation",
+      "the-sims"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

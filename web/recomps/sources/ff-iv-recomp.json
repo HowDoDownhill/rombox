@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aitorcachero/FF-IV-Recomp",
   "name": "FF-IV-Recomp",
-  "game": null,
+  "game": "Final Fantasy IV",
   "origin": "snes",
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

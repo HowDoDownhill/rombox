@@ -21,6 +21,28 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "anyps5",
+      "converter",
+      "csharp",
+      "dotnet",
+      "game-porting",
+      "gpl2",
+      "gui",
+      "homebrew",
+      "open-source",
+      "pc-port",
+      "playstation-5",
+      "portable",
+      "ps5",
+      "ps5-homebrew",
+      "ps5-to-pc",
+      "relinker",
+      "windows",
+      "windows-10",
+      "windows-11",
+      "winforms"
     ]
   },
   "waiting": "not clearly a recomp or port"

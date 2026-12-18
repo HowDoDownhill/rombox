@@ -3,7 +3,7 @@
   "repo": "kuriimusoftcake/Silent-Hill-3-Definitive-Edition",
   "name": "Silent-Hill-3-Definitive-Edition",
   "game": null,
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "game unknown"
 }

@@ -21,6 +21,14 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "box2d",
+      "cpp",
+      "game-engine",
+      "lua",
+      "reverse-engineering",
+      "sdl2"
     ]
   },
   "waiting": "console unknown"

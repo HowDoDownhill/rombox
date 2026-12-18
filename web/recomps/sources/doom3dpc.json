@@ -22,8 +22,9 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

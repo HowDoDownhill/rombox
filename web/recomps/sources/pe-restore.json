@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "FeverDreams420/pe-restore",
   "name": "pe-restore",
-  "game": "Turns a Parasite Eve",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

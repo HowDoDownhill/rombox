@@ -21,6 +21,15 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "decompilation",
+      "multiplayer",
+      "racing",
+      "racing-game",
+      "recompilation",
+      "reimplementation",
+      "bigredracing"
     ]
   },
   "waiting": "console unknown"

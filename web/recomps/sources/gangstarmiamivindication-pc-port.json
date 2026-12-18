@@ -20,7 +20,23 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "game-port",
+      "gameloft",
+      "gangstar",
+      "gangstar-gameloft",
+      "linux",
+      "loader",
+      "mach-o",
+      "opengl",
+      "sdl3",
+      "windows",
+      "gangstar-miami-vindication",
+      "gangstar-mv",
+      "pc-port",
+      "pc-ports"
+    ]
   },
   "waiting": "console unknown"
 }

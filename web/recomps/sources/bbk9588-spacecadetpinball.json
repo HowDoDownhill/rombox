@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "HelloClyde/BBK9588-SpaceCadetPinball",
   "name": "BBK9588-SpaceCadetPinball",
-  "game": null,
+  "game": "Space Cadet Pinball",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,8 +21,9 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

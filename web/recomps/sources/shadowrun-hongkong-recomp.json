@@ -22,6 +22,15 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "crpg",
+      "il2c",
+      "mono",
+      "netrecomp",
+      "shadowrun",
+      "static-recompilation",
+      "unity"
     ]
   },
   "waiting": "game unknown"

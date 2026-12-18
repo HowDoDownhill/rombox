@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "JayElDragon/poke-survivor",
   "name": "poke-survivor",
-  "game": "PokéSurvivor by JayElDragon",
+  "game": "PokéSurvivor",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

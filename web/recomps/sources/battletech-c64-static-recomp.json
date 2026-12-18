@@ -24,6 +24,22 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "battletech",
+      "c",
+      "c64",
+      "commodore-64",
+      "game-preservation",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl2",
+      "static-recomp",
+      "static-recompilation",
+      "windows",
+      "windows-10",
+      "windows-11",
+      "crescent-hawks-inception"
     ]
   },
   "waiting": "console unknown"

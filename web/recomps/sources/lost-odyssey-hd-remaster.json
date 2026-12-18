@@ -23,6 +23,18 @@
     "flags": [
       "no license",
       "archived"
+    ],
+    "topics": [
+      "direct3d12",
+      "game-porting-toolkit",
+      "game-preservation",
+      "jrpg",
+      "pc-port",
+      "rexglue",
+      "static-recompilation",
+      "vulkan",
+      "xbox360",
+      "lost-odyssey"
     ]
   },
   "waiting": "game unknown"

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "AsadSi/wwhd-recomp-mods",
   "name": "wwhd-recomp-mods",
-  "game": null,
-  "origin": "wii",
+  "game": "Wind Waker HD",
+  "origin": "wiiu",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "game-mods",
+      "macos",
+      "metal",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "wii-u",
+      "wind-waker",
+      "wind-waker-hd",
+      "zelda"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

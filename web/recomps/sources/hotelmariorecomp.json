@@ -3,7 +3,7 @@
   "repo": "mstan/HotelMarioRecomp",
   "name": "HotelMarioRecomp",
   "game": null,
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -23,6 +23,14 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "cdi",
+      "hotel-mario",
+      "m68k",
+      "philips-cdi",
+      "recompiler",
+      "static-recompilation"
     ]
   },
   "prerelease": true,

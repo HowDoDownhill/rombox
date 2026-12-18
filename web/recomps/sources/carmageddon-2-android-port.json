@@ -3,7 +3,7 @@
   "repo": "afrowebster/Carmageddon-2-Android-port",
   "name": "Carmageddon-2-Android-port",
   "game": "Carmageddon II: Carpocalypse Now",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

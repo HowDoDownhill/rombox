@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "asm-jaime/recompiler-nes-csharp",
   "name": "recompiler-nes-csharp",
   "game": null,
@@ -22,7 +22,17 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "csharp",
+      "dotnet",
+      "genesis",
+      "modding",
+      "nes",
+      "recompiler",
+      "retro-game",
+      "skills"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

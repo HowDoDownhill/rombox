@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Cor3Duo/kirikae",
   "name": "kirikae",
   "game": null,
@@ -21,7 +21,21 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "aarch64",
+      "arm64",
+      "cranelift",
+      "game-preservation",
+      "horizon-os",
+      "maxwell",
+      "nintendo-switch",
+      "recompiler",
+      "rust",
+      "spirv",
+      "static-recompilation",
+      "vulkan"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

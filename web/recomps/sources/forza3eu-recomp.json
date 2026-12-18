@@ -24,6 +24,15 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "forza",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox-360",
+      "forza-motorsport-3"
     ]
   },
   "prerelease": true,

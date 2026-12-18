@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "fthdgn-gh/Engstrom",
   "name": "Engstrom",
-  "game": "2005 street-racing game Juiced",
-  "origin": null,
+  "game": "Juiced",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -20,7 +20,17 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "cpp",
+      "cross-platform",
+      "game-engine",
+      "juiced",
+      "racing-game",
+      "reimplementation",
+      "reverse-engineering",
+      "sdl3"
+    ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

@@ -21,6 +21,15 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "decompilation",
+      "game-port",
+      "platformer",
+      "preservation",
+      "reverse-engineering",
+      "threejs",
+      "webgl"
     ]
   },
   "waiting": "console unknown"

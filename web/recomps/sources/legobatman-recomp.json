@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "surblazer/legobatman-recomp",
   "name": "legobatman-recomp",
-  "game": null,
+  "game": "LEGO Batman: The Videogame",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

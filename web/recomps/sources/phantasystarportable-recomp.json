@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Vorlain/PhantasyStarPortable-Recomp",
   "name": "PhantasyStarPortable-Recomp",
-  "game": "Combined",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": true,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
   "waiting": "might be a launcher"
 }

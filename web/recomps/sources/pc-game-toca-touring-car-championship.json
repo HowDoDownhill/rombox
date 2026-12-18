@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Haehnchen/pc-game-toca-touring-car-championship",
   "name": "pc-game-toca-touring-car-championship",
-  "game": null,
+  "game": "TOCA Touring Car Championship",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,8 +23,12 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "game",
+      "recomp"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

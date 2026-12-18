@@ -3,7 +3,7 @@
   "repo": "sp00nznet/spacebucks-recomp",
   "name": "spacebucks-recomp",
   "game": "Space Bucks",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "pcrecomp",
+      "recomp",
+      "recompilation",
+      "sierra",
+      "space-bucks",
+      "static-recompilation",
+      "win16",
+      "windows-3-1"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

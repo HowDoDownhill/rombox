@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "rashevskyv/sotn-decomp",
   "name": "sotn-decomp",
-  "game": null,
+  "game": "Castlevania SOTN",
   "origin": "switch",
   "igdb": null,
   "found": {
@@ -23,7 +23,8 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

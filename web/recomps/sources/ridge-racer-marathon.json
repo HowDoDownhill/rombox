@@ -22,6 +22,14 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "emulation",
+      "launcher",
+      "recompilation",
+      "retro-gaming",
+      "ridge-racer",
+      "ultrawide"
     ]
   },
   "waiting": "game unknown"

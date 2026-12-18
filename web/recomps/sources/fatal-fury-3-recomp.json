@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/Fatal-Fury-3-Recomp",
   "name": "Fatal-Fury-3-Recomp",
   "game": "Fatal Fury 3: Road to the Final Victory",
-  "origin": null,
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,16 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "linux",
+      "neogeo",
+      "sdl2",
+      "static-recompilation",
+      "steam-deck",
+      "windows",
+      "fatal-fury-3"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

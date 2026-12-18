@@ -22,6 +22,14 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "recomp",
+      "recompilation",
+      "recompile",
+      "recompiled",
+      "recompiler",
+      "recomposition"
     ]
   },
   "waiting": "game unknown"

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Mitra-88/WorkshopDecompressor",
   "name": "WorkshopDecompressor",
   "game": null,
@@ -20,7 +20,27 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "7zip",
+      "archive-extractor",
+      "cli",
+      "cross-platform",
+      "decompressor",
+      "garrys-mod",
+      "gma",
+      "gmod",
+      "linux",
+      "macos",
+      "pyinstaller",
+      "python",
+      "rich",
+      "steam-workshop",
+      "windows",
+      "workshop",
+      "addon-extractor",
+      "fastgmad"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

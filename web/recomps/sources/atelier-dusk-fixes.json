@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "nicoverbruggen/atelier-dusk-fixes",
   "name": "atelier-dusk-fixes",
   "game": null,
@@ -21,7 +21,12 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "atelier",
+      "bugfix",
+      "dusk"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "reason": "It's an add-on for another port (a mod, fix, patch, translation or installer). It has no game build of its own."
 }

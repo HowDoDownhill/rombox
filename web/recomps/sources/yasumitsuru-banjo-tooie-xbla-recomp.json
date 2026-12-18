@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "yasumitsuru/Banjo-Tooie-XBLA-Recomp",
   "name": "Banjo-Tooie-XBLA-Recomp",
-  "game": null,
+  "game": "Banjo-Tooie XBLA",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

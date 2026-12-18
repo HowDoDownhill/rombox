@@ -3,7 +3,7 @@
   "repo": "badcats72/alienshooter2-portmaster",
   "name": "alienshooter2-portmaster",
   "game": "Alien Shooter 2: Reloaded",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "might not run on a PC"
 }

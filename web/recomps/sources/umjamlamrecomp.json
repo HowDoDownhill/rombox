@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "NJH-1001/UmJamLamRecomp",
   "name": "UmJamLamRecomp",
-  "game": null,
+  "game": "Um Jammer Lammy",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,8 +21,9 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

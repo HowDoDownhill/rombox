@@ -21,6 +21,10 @@
     "igdb_name": null,
     "flags": [
       "archived"
+    ],
+    "topics": [
+      "containers",
+      "gitops"
     ]
   },
   "waiting": "game unknown"

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "kry-vex-gta/XBOX-Inspector",
   "name": "XBOX-Inspector",
   "game": null,
@@ -21,9 +21,10 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release",
-      "console still on sale"
+      "console still on sale",
+      "repository gone"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "reason": "Its repository is no longer on GitHub."
 }

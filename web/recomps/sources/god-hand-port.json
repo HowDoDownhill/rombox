@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElGuaman/god-hand-port",
   "name": "god-hand-port",
-  "game": null,
+  "game": "God Hand",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -21,7 +21,16 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "god-hand",
+      "opengl",
+      "pc-port",
+      "ps2",
+      "ps2recomp",
+      "recompilation",
+      "windows"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

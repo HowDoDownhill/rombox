@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "samioan/pop-ww-j2me-remastered",
   "name": "pop-ww-j2me-remastered",
-  "game": "Gameloft's 2004 J2ME phone game with widescreen",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,23 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "cpp",
+      "decompilation",
+      "game-port",
+      "gameloft",
+      "j2me",
+      "java-me",
+      "pc-port",
+      "prince-of-persia",
+      "remaster",
+      "reverse-engineering",
+      "ubisoft",
+      "warrior-within",
+      "widescreen",
+      "windows"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

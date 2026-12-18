@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "sp00nznet/virtualspringfield",
   "name": "virtualspringfield",
-  "game": "Simpsons: Virtual Springfield",
-  "origin": null,
+  "game": "The Simpsons: Virtual Springfield",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,8 +24,16 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
+    ],
+    "topics": [
+      "game-preservation",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows-95"
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

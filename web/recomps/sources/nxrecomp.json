@@ -24,6 +24,14 @@
     "flags": [
       "newest release is a pre-release",
       "console still on sale"
+    ],
+    "topics": [
+      "aarch64",
+      "recompilation",
+      "static-recompilation",
+      "switch",
+      "vulkan",
+      "windows"
     ]
   },
   "prerelease": true,

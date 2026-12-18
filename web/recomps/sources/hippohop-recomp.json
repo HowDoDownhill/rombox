@@ -24,6 +24,18 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "disney",
+      "recompilation",
+      "sdl2",
+      "static-recompilation",
+      "timon-and-pumbaa",
+      "tinycc",
+      "win16",
+      "windows",
+      "x86",
+      "7th-level"
     ]
   },
   "prerelease": true,

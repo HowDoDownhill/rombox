@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "arnaldolima1/totk-recomp",
   "name": "totk-recomp",
-  "game": null,
+  "game": "TotK",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "might be a launcher"
 }

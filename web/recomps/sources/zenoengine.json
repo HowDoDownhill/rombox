@@ -19,7 +19,23 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "backend",
+      "blade-template",
+      "excel-processing",
+      "fault-tolerance",
+      "golang",
+      "hotreload",
+      "htmx",
+      "inertiajs",
+      "interpreter",
+      "laravel",
+      "livereload",
+      "low-code",
+      "scripting-language",
+      "web-framework"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

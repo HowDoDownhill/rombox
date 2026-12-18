@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "dropt1mx0/DecompFlow",
   "name": "DecompFlow",
   "game": null,
@@ -20,7 +20,21 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "electron",
+      "ghidra",
+      "langgraph",
+      "mcp",
+      "reverse-engineering",
+      "security",
+      "ai-agent",
+      "cli",
+      "decompiler",
+      "deepseek",
+      "radare2"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

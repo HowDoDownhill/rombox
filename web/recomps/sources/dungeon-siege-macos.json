@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "Joshspeakman/dungeon-siege-macos",
   "name": "dungeon-siege-macos",
-  "game": null,
-  "origin": null,
+  "game": "Dungeon Siege",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -21,6 +21,26 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "apple-silicon",
+      "directplay",
+      "dungeon-siege",
+      "macos",
+      "metal",
+      "static-recompilation",
+      "arm64",
+      "arpg",
+      "cross-play",
+      "game-port",
+      "gog",
+      "legends-of-aranna",
+      "multiplayer",
+      "native-port",
+      "pc-gaming",
+      "retro-gaming",
+      "rpg",
+      "steam"
     ]
   },
   "prerelease": true,

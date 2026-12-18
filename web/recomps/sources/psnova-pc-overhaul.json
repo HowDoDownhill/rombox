@@ -23,6 +23,17 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "keyboard-and-mouse",
+      "mod",
+      "pc-port",
+      "phantasy-star",
+      "phantasy-star-nova",
+      "ps-vita",
+      "recomp",
+      "recompilation",
+      "windows"
     ]
   },
   "prerelease": true,

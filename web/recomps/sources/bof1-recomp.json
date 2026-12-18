@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Adeelshah001/bof1-Recomp",
   "name": "bof1-Recomp",
-  "game": null,
+  "game": "Breath of Fire",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

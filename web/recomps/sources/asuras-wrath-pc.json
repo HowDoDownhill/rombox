@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "otavix010/asuras-wrath-pc",
   "name": "asuras-wrath-pc",
-  "game": null,
+  "game": "Asura's Wrath",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -22,8 +22,17 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "game-port",
+      "pc-port",
+      "rexglue",
+      "static-recompilation",
+      "windows",
+      "xbox-360",
+      "asuras-wrath"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

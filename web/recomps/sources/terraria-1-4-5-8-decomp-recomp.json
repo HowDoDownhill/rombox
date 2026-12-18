@@ -22,6 +22,19 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "terraria",
+      "decompiled",
+      "decompiled-source",
+      "decompiled-sources",
+      "game",
+      "game-2d",
+      "game-dev",
+      "game-engine",
+      "rebuild",
+      "source",
+      "source-code"
     ]
   },
   "waiting": "game unknown"

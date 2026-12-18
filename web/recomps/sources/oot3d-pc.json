@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Despical/OoT3D-PC",
   "name": "OoT3D-PC",
-  "game": "Zelda: Ocarina of Time 3D natively",
+  "game": "Zelda: Ocarina of Time 3D",
   "origin": "3ds",
   "igdb": null,
   "found": {
@@ -19,7 +19,23 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "3ds",
+      "amd",
+      "guide",
+      "nintendo-3ds",
+      "ocarina-of-time",
+      "oot3d",
+      "pc-port",
+      "radeon",
+      "recompilation",
+      "vulkan",
+      "windows",
+      "zelda",
+      "topscreen",
+      "triaevum"
+    ]
   },
   "waiting": "not clearly a recomp or port"
 }

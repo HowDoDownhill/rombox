@@ -19,7 +19,23 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "avalonia",
+      "c-sharp",
+      "church-music",
+      "cpp",
+      "cross-platform",
+      "dotnet",
+      "juce",
+      "live-audio",
+      "midi",
+      "multitrack-audio",
+      "music-production",
+      "stem-player",
+      "voice-control",
+      "worship-tools"
+    ]
   },
   "waiting": "game unknown"
 }

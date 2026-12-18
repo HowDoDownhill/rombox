@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "guimaraf/newM-DS-recomp",
   "name": "New Super Mario Bros. DS Recomp",
-  "game": null,
+  "game": "Project New Super Mario Bros DS",
   "origin": "ds",
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

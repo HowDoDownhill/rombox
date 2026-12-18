@@ -22,7 +22,18 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "game-port",
+      "gameloft",
+      "opengl",
+      "sdl3",
+      "windows",
+      "gtracing",
+      "gtracing-gameloft",
+      "gtracingfree",
+      "gtracingmotoracademy"
+    ]
   },
   "waiting": "console unknown"
 }

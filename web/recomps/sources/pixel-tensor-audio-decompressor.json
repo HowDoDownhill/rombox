@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "JoshuaDoes/pixel-tensor-audio-decompressor",
   "name": "pixel-tensor-audio-decompressor",
   "game": null,
@@ -21,7 +21,28 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "audio",
+      "decompression",
+      "decompressor",
+      "google",
+      "google-pixel",
+      "gs101",
+      "gs201",
+      "magisk",
+      "magisk-module",
+      "pixel-6",
+      "tensor",
+      "pixel-6-pro",
+      "pixel-6a",
+      "pixel-7",
+      "pixel-7-pro",
+      "pixel-7a",
+      "audio-compression",
+      "pixel-fold",
+      "pixel-tablet"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

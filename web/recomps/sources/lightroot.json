@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "el1sc/lightroot",
   "name": "lightroot",
   "game": "Legend of Zelda: Tears of the Kingdom",
@@ -21,7 +21,11 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "totk-recomp",
+      "zelda"
     ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

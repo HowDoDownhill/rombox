@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }
