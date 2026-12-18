@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "gminustwo/SuperNova1",
+  "name": "SuperNova1",
+  "game": "Super Mario Galaxy",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Super Mario Galaxy (Nintendo Switch) recompiled to run natively on Windows, Linux and the Steam Deck. Bring your own game files.",
+    "license": "MIT",
+    "stars": 12,
+    "release": "v0.0.3",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "SuperNova1-v0.0.3-windows.zip",
+      "linux": "SuperNova1-v0.0.3-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

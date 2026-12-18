@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "godspirit00/IronPhoenix_port",
+  "name": "IronPhoenix_port",
+  "game": "Iron Phoenix",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native Windows runtime for Iron Phoenix, the Original Xbox game.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "nightly",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "ironphoenix-nightly.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

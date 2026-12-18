@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "YuriPlanet/vera20k",
+  "name": "vera20k",
+  "game": "Command & Conquer: Yuri's Revenge",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Red Alert 2: Yuri's Revenge reimplemented in Rust  用 Rust 重写的《红警2：尤里的复仇》",
+    "license": "GPL-3.0",
+    "stars": 1330,
+    "release": "v0.5.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "vera20k-0.5.0-windows-x64-setup.exe",
+      "linux": "vera20k-0.5.0-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

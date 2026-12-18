@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "tioitachinho/wwe-svr-collection",
+  "name": "wwe-svr-collection",
+  "game": "WWE SmackDown vs. Raw 2008",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "WWE SmackDown vs. Raw Collection - launcher para os ports de PC de 2008 a 2011 (interface baseada no COGBox)",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "wwe-svr-collection-0.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

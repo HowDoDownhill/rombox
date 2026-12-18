@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "bolidbake/gihren-axis-v-pc-port",
   "name": "gihren-axis-v-pc-port",
   "game": "Mobile Suit Gundam Gihren's Greed: The Fear of Axis V",
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

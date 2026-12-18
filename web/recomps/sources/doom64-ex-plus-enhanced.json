@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Styd051/DOOM64-EX-Plus-Enhanced",
+  "name": "DOOM64-EX-Plus-Enhanced",
+  "game": "Doom 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "This is a custom fork of the EX+ engine with news customs contents, news customs options, news customs features, and possibly more in the future.",
+    "license": "NOASSERTION",
+    "stars": 54,
+    "release": "V1.0.0.2.Developement",
+    "released": "2026-02-02",
+    "files": {
+      "windows": "doom64ex-plus-enhanced-1.0.0.2-development-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

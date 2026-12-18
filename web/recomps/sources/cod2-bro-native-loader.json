@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "SmokeDoggy044/CoD2-BRO-Native-Loader",
+  "name": "CoD2-BRO-Native-Loader",
+  "game": "Call of Duty 2: Big Red One",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Call of Duty 2: Big Red One - Custom Engine: our own engine implementation of the Xbox game, built from source for Linux and Windows (bring your own game).",
+    "license": "GPL-2.0",
+    "stars": 128,
+    "release": "v1.0.11",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "cod_bro-1.0.11-windows.zip",
+      "linux": "cod_bro-1.0.11-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

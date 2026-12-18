@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "varnholt/dynablaster_revenge",
+  "name": "dynablaster_revenge",
+  "game": "Dynablaster",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dynablaster Revenge",
+    "license": "NOASSERTION",
+    "stars": 71,
+    "release": "1.0.2",
+    "released": "2019-05-20",
+    "files": {
+      "windows": "dynablaster_revenge_v1_0_2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

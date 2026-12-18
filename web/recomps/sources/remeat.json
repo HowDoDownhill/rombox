@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/ReMeat",
+  "name": "ReMeat",
+  "game": "Super Meat Boy",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Super Meat Boy Recompiled!!! (Switch)",
+    "license": null,
+    "stars": 2,
+    "release": "v1.2.8",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "ReMeat-windows.zip",
+      "linux": "ReMeat-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

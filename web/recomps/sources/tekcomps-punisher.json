@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "TeKComps/TeKComps-Punisher",
+  "name": "TeKComps-Punisher",
+  "game": "The Punisher",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC recompilation of The Punisher (PS2, 2005, USA). Bring your own disc. No game files.",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "release": "v1.0.11",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "TeKComps-Punisher-v1.0.11-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

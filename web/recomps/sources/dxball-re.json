@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "miasimbilir/dxball-re",
+  "name": "dxball-re",
+  "game": "DX-Ball",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "DX-Ball (1996) recompiled for today's PCs, with a Turkish translation. Bring your own copy.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "DX-Ball-RE-0.2.0-windows-x64.zip",
+      "linux": "DX-Ball-RE-0.2.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

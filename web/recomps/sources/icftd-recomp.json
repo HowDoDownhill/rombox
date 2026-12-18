@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Santorayo3/icftd-recomp",
   "name": "icftd-recomp",
   "game": "It Came From the Desert",
-  "origin": null,
+  "origin": "amiga",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

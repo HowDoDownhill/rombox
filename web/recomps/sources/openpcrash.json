@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "wegfawefgawefg/OpenPCrash",
+  "name": "OpenPCrash",
+  "game": "Phantom Crash",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A PC reimplementation of Phantom Crash (Xbox, 2002). Needs your own copy of the game. Not affiliated with Genki.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "OpenPCrash-windows.zip",
+      "linux": "OpenPCrash-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

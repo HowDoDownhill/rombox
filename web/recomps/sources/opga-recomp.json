@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Onepiecefreak-s-Recompilations/opga-recomp",
+  "name": "One Piece: Grand Recompilation",
+  "game": "One Piece: Grand Adventure",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recompilation toolchain for the GameCube game \"One Piece Grand Adventure\".",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "opga-recomp-setup.exe",
+      "linux": "opga-recomp-setup-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

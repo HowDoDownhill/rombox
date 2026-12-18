@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tsapZ/SkylandersCoreOfLight",
   "name": "SkylandersCoreOfLight",
   "game": "Skylanders: Spyro's Adventure; Skylanders: Giants; Skylanders: Swap Force; Skylanders: Trap Team; Skylanders: SuperCharg",
@@ -27,5 +27,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

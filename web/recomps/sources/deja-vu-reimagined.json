@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "rages4calm/deja-vu-reimagined",
+  "name": "Deja Vu for PC",
+  "game": "Déjà Vu: A Nightmare Comes True!!",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Deja Vu (NES) reimagined: painted widescreen rooms, a detective's-desk interface and mouse play over the original game, unchanged underneath. Built on geno55/deja-vu.",
+    "license": "MIT",
+    "stars": 11,
+    "release": "v0.1.1",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "DejaVu-Reimagined-0.1.1-Windows-program-only.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

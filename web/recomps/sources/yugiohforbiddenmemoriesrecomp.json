@@ -1,8 +1,8 @@
 {
-  "status": "rejected",
+  "status": "listed",
   "repo": "Unchiga/YuGiOhForbiddenMemoriesRecomp",
   "name": "YuGiOhForbiddenMemoriesRecomp",
-  "game": null,
+  "game": "Yu-Gi-Oh! Forbidden Memories",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -27,5 +27,5 @@
       "no license"
     ]
   },
-  "reason": "It's a save editor or trainer, not a recomp of a game."
+  "listed_by": "recomplauncher"
 }

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "pkiesshauer/warriors-orochi-recomp-cook",
+  "name": "warriors-orochi-recomp-cook",
+  "game": "Warriors Orochi",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Warriors Orochi (PS2) for Windows, built from your own disc with Recomp Cook",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.5.1",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "warriors-orochi-1.5.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

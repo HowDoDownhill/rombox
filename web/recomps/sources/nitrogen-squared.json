@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "TheEelYT/Nitrogen-Squared",
+  "name": "Nitrogen-Squared",
+  "game": "N2O: Nitrous Oxide",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Nitrogen-Squared is native recomp w/ enhancements of N2O - Nitrous Oxide for Windows and other devices. ",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.2.2",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Nitrogen-Squared-Windows-x64.zip",
+      "linux": "Nitrogen-Squared-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

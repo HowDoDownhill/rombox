@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "wootbeer/opcarnagedecomp",
+  "name": "opcarnagedecomp",
+  "game": "Operation Carnage",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Operation Carnage DOS Decomp and Port",
+    "license": null,
+    "stars": 2,
+    "release": "v0.3.3",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "opcarnage-0.3.3-windows-x64.zip",
+      "linux": "opcarnage-0.3.3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

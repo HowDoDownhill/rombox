@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "AndrewAltimit/legend-of-legaia-re",
+  "name": "legend-of-legaia-re",
+  "game": "Legend of Legaia",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Reverse-engineering Legend of Legaia (PSX, 1999): Ghidra-traced format documentation, Rust extractors for every asset on the disc, and an engine reimplementation targeting wgpu/SDL3 with optional WASM.  BYO-disc model, no assets distributed.",
+    "license": "Unlicense",
+    "stars": 54,
+    "release": "v1.62.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "legaia-tools-1.62.0-x86_64-pc-windows-gnu.zip",
+      "linux": "legaia-tools-1.62.0-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

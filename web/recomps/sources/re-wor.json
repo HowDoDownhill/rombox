@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ronniecloud/re-wor",
+  "name": "re-wor",
+  "game": "Guitar Hero: Warriors of Rock",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation of Guitar Hero: Warriors of Rock (Xbox 360) for PC",
+    "license": null,
+    "stars": 59,
+    "release": "v1.1.0",
+    "released": "2026-03-03",
+    "files": {
+      "windows": "re-wor-v1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

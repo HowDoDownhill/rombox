@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Squall1904/ffx-recomp",
+  "name": "ffx-recomp",
+  "game": "Final Fantasy X",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Final Fantasy X (PS2, European/International SCES-50490), built from your own disc. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v1.0.7",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "ffx-recomp-1.0.7-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

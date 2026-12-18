@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "reG2-project/reG2",
+  "name": "reG2",
+  "game": "Grand Theft Auto 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The definitive way to play GTA2 (Grand Theft Auto 2): native on Windows, Linux, macOS, Android, and in your browser. Faithful by default, with carefully tuned extras: smooth frame rates, a new netcode for lag-free multiplayer, new lighting, day and night, twin stick, autosave and more.",
+    "license": null,
+    "stars": 454,
+    "release": "v0.10.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "reG2-server-windows-x64.zip",
+      "linux": "reG2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of CriminalRETeam/gta2_re"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

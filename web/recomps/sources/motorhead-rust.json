@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RadiatorTwo/motorhead_rust",
+  "name": "motorhead_rust",
+  "game": "Motorhead",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 16,
+    "release": "v0.13.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "motorhead-v0.13.0-windows-x64.zip",
+      "linux": "motorhead-v0.13.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

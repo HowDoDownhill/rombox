@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "GurekamDhillon/gd-melee-workspace",
   "name": "gd-melee-workspace",
   "game": "Super Smash Bros. Melee",
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

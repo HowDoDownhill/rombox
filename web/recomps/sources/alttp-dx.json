@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "YeOldPress/alttp-dx",
+  "name": "alttp-dx",
+  "game": "The Legend of Zelda: A Link to the Past",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC Port of The Legend of Zelda: A Link to the Past ",
+    "license": "NOASSERTION",
+    "stars": 34,
+    "release": "nightly",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "alttp-dx-nightly-windows-x86_64.zip",
+      "linux": "alttp-dx-nightly-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/zelda-adventures-static-recomp",
   "name": "zelda-adventures-static-recomp",
   "game": "Zelda's Adventure",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -27,5 +27,5 @@
       "only installers"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

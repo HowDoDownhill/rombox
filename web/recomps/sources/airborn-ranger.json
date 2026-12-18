@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "xor2003/airborn-ranger",
+  "name": "airborn-ranger",
+  "game": "Airborne Ranger",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Airborne Ranger — C port / decompilation",
+    "license": null,
+    "stars": 1,
+    "release": "v0.3",
+    "released": "2026-10-03",
+    "files": {
+      "windows": "ar-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

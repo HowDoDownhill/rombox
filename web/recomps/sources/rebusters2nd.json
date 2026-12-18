@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "QuietClubGames/ReBusters2nd",
+  "name": "ReBusters2nd",
+  "game": "Re-Loaded",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Beast Busters: Second Nightmare (SNK / ADK, 1998, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Mouse as gun, up to three players. Bring your own ROMs.",
+    "license": "NOASSERTION",
+    "stars": 49,
+    "release": "v0.1.13",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ReBusters2nd-Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

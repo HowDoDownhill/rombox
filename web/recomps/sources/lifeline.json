@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "S95Sedan/lifeline",
+  "name": "lifeline",
+  "game": "Lifeline",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC and Steam Deck port of Lifeline (PS2), featuring original voice recognition, enhanced graphics, and full gameplay support.",
+    "license": null,
+    "stars": 3,
+    "release": "v1.0.2",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "installer-v1.0.2-windows-x86_64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

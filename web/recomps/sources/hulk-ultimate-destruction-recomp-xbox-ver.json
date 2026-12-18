@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "lookingcoding/hulk-ultimate-destruction-recomp-xbox-ver-",
+  "name": "hulk-ultimate-destruction-recomp-xbox-ver-",
+  "game": "The Incredible Hulk: Ultimate Destruction",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 89,
+    "release": "v0.5.9",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "HulkRecompiled-v0.5.9-windows-x64.zip",
+      "linux": "HulkRecompiled-v0.5.9-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "vitoralvesdev/recomp-ps2-pc-disneys-extreme-skate-adventure",
+  "name": "recomp-ps2-pc-disneys-extreme-skate-adventure",
+  "game": "Disney's Extreme Skate Adventure",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Projeto para recompilar nativamente o jogo de PlayStation 2 Disney's Extreme Skate Adventure",
+    "license": null,
+    "stars": 1,
+    "release": "0.8.1",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "DisneySkateSetup-0.8.1.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

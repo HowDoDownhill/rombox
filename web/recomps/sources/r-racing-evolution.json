@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/r-racing-evolution",
+  "name": "r-racing-evolution",
+  "game": "R: Racing Evolution",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "R: Racing Evolution PS2 recompilation launcher for your own disc",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.9",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "RRacingRecomp-v0.1.9-Windows-x64.zip",
+      "linux": "RRacingRecomp-v0.1.9-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

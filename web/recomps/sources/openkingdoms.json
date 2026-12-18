@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "OpenKingdoms/OpenKingdoms",
+  "name": "OpenKingdoms",
+  "game": "Total Annihilation: Kingdoms",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source engine reimplementation of Total Annihilation: Kingdoms (C11, native + WebAssembly). Bring your own game files.",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "release": "v0.8.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "openkingdoms-0.8.2-windows-x64.zip",
+      "linux": "openkingdoms-0.8.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ZacheerKour/desert-breeze-dust",
+  "name": "desert-breeze-dust",
+  "game": "Phantom Dust",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 15,
+    "release": "v0.1.9",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "PhantomDust-PC-0.1.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/tokyo-xtreme-racer-drift-2",
+  "name": "tokyo-xtreme-racer-drift-2",
+  "game": "Tokyo Xtreme Racer Drift 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Windows launcher for Tokyo Xtreme Racer Drift 2. Builds locally from your own PlayStation 2 disc image using ps2-native-recomp.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.9",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "TXRDrift2Recomp-v0.1.9-Windows-x64.zip",
+      "linux": "TXRDrift2Recomp-v0.1.9-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

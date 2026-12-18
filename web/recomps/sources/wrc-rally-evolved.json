@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/wrc-rally-evolved",
+  "name": "wrc-rally-evolved",
+  "game": "WRC: Rally Evolved",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows recompilation of WRC: Rally Evolved from your own PlayStation 2 disc.",
+    "license": "MIT",
+    "stars": 10,
+    "release": "v0.2.15",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "WrcRecomp-v0.2.15-Windows-x64.zip",
+      "linux": "WrcRecomp-v0.2.15-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

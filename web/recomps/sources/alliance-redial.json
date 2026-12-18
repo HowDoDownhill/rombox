@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Stargate-Redial/alliance-redial",
+  "name": "alliance-redial",
+  "game": "Stargate SG-1: The Alliance",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Stargate SG-1: The Alliance, the unreleased 2005 Xbox game, playable on PC. Native Windows port on UT2004 (OldUnreal): up to 4K, widescreen FOV, mouse & keyboard or controller, online multiplayer with bots, auto-updates.",
+    "license": null,
+    "stars": 56,
+    "release": "v0.2.3",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Stargate-Redial-Alliance-v0.2.3-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

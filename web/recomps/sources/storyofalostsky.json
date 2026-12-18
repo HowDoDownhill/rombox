@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "runedevros/storyofalostsky",
+  "name": "storyofalostsky",
+  "game": "Story of a Lost Sky",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "This is an old Touhou fan game project. You need Python 2.7 and Pygame 1.9.1 to run it. Project development ended in 2017, after 10 years of work. ",
+    "license": "BSD-3-Clause",
+    "stars": 1,
+    "release": "v1.1.1",
+    "released": "2023-09-23",
+    "files": {
+      "windows": "lostsky-v1.1.1C-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "saintiron82/macross30-releases",
+  "name": "Macross 30 Recompiled",
+  "game": "Macross 30: Voices across the Galaxy",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Macross 30 local-build launcher and verified distribution packages. Original game ISO required.",
+    "license": null,
+    "stars": 17,
+    "release": "v0.5.5",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Macross30-program-0.5.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

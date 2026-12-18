@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "vahokif/I26",
+  "name": "I26",
+  "game": "Interstate '76",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Godot engine reimplementation of Interstate '76",
+    "license": "GPL-3.0",
+    "stars": 80,
+    "release": "v0.13.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "i26-0.13.0-windows.zip",
+      "linux": "i26-0.13.0-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

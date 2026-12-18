@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "rages4calm/babel-recomp-companion",
+  "name": "babel-recomp-companion",
+  "game": "Illusion of Gaia",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Illusion of Gaia as a native PC port: widescreen, area and world maps, retranslation, achievements and optional MSU-1 music. Based on Babel Recomp by mr0ta / mrOt4. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 16,
+    "release": "v0.4.10",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "babel-recomp-0.4.10-windows-x86_64.zip",
+      "linux": "babel-recomp-0.4.10-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of mrOt4/babel-recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

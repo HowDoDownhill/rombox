@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "voodatari/Dogs-of-War-Atari-ST-Recomp",
   "name": "Dogs-of-War-Atari-ST-Recomp",
   "game": "Dogs of War",
-  "origin": null,
+  "origin": "other",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

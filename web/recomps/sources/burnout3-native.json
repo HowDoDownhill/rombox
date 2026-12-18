@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "u0rhs/burnout3-native",
+  "name": "burnout3-native",
+  "game": "Burnout 3: Takedown",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Burnout 3: Takedown, native on every platform",
+    "license": "MIT",
+    "stars": 151,
+    "release": "v1.5.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "burnout3-native-1.5.2-927bea39-win64.zip",
+      "linux": "burnout3-native-1.5.2-927bea39-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

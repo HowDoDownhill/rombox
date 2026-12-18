@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "swfans/syndicatfx",
+  "name": "syndicatfx",
+  "game": "Syndicate Plus",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Syndicate Fan Expansion, Open Source implementation of the classic game from Bullfrog, based on Syndicate Plus.",
+    "license": "NOASSERTION",
+    "stars": 25,
+    "release": "0.0.6.1022",
+    "released": "2025-12-09",
+    "files": {
+      "windows": "syndicatfx-0_0_6_1022-win32-patch.zip",
+      "linux": "syndicatfx-0_0_6_1022-ubuntu-patch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

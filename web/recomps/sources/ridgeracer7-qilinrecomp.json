@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/RidgeRacer7--QilinRecomp",
+  "name": "RidgeRacer7--QilinRecomp",
+  "game": "Ridge Racer 7",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of Ridge Racer 7 (PS3) by static recompilation: 21:9 and 32:9, up to 4x resolution, 120 fps, SMAA, AMD FSR 1, texture packs.",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "v0.17.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "RidgeRacer7--QilinRecomp-0.17.0-windows-x64.zip",
+      "linux": "RidgeRacer7--QilinRecomp-0.17.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

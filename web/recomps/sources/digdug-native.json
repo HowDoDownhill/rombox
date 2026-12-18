@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TekRantGaming/digdug-native",
+  "name": "digdug-native",
+  "game": "Dig Dug",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows and Linux port of Namco's Dig Dug arcade game (bring your own ROMs). Controller support, widescreen fill, in-game menu. ",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v1.1.0",
+    "released": "2026-10-01",
+    "files": {
+      "windows": "DigDug-windows-x64.zip",
+      "linux": "DigDug-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

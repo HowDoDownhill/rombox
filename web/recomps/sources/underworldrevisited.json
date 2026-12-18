@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "PQMarine/UnderworldRevisited",
+  "name": "UnderworldRevisited",
+  "game": "Ultima Underworld: The Stygian Abyss",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open-source reimplementation of Ultima Underworld I and II (UW1 and UW2) in Unity, faithful to the originals' rules. The first game is complete, the second in beta. Needs the GOG, Steam or EA version; no game data included.",
+    "license": "MIT",
+    "stars": 58,
+    "release": "v0.32.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "UnderworldRevisited-0.32.0-TranslationKit-win64.zip",
+      "linux": "UnderworldRevisited-0.32.0-linux64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

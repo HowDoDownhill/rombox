@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/flintstones-jetsons-timewarp-static-recomp",
   "name": "flintstones-jetsons-timewarp-static-recomp",
   "game": "The Flintstones/The Jetsons: TimeWarp",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
       "only installers"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

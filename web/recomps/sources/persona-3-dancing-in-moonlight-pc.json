@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Piscacho/Persona-3-Dancing-in-Moonlight-PC",
+  "name": "Persona-3-Dancing-in-Moonlight-PC",
+  "game": "Persona 3: Dancing in Moonlight",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Persona 3: Dancing in Moonlight (PS4) for Windows (experimental AppImage). No game files included.",
+    "license": "GPL-2.0",
+    "stars": 9,
+    "release": "windows-v1.1.3",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "Persona-3-Dancing-in-Moonlight-PC-v1.1.3.zip",
+      "linux": "p3d-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

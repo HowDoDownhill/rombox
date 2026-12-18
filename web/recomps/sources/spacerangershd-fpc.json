@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "pakompom/SpaceRangersHD_FPC",
+  "name": "SpaceRangersHD_FPC",
+  "game": "Space Rangers HD: A War Apart",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modern port of Space Rangers HD: A War Apart with cross-platform support",
+    "license": "NOASSERTION",
+    "stars": 112,
+    "release": "build-20261218-025000-323c35096bcc",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "SpaceRangersHD-Windows-x86_64.zip",
+      "linux": "SpaceRangersHD-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

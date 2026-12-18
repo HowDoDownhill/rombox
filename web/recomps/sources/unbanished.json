@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tanepiper/unbanished",
+  "name": "unbanished",
+  "game": "Banished",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Un-Banished: a from-scratch Rust reimplementation of the Banished engine, native and in the browser. Bring your own copy of the game.",
+    "license": "Apache-2.0",
+    "stars": 35,
+    "release": "v0.5.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "unbanished-0.5.0-windows-x64.zip",
+      "linux": "unbanished-0.5.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

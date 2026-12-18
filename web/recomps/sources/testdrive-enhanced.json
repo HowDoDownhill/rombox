@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kylofon/testdrive-enhanced",
   "name": "testdrive-enhanced",
   "game": "Test Drive",
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

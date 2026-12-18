@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "UltimaBeaR/OpenChaos",
+  "name": "OpenChaos",
+  "game": "Urban Chaos",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenChaos — Fan Modernization of Urban Chaos",
+    "license": "MIT",
+    "stars": 36,
+    "release": "v1.0.2",
+    "released": "2026-06-27",
+    "files": {
+      "windows": "OpenChaos-v1.0.2-windows-x64.zip",
+      "linux": "OpenChaos-v1.0.2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

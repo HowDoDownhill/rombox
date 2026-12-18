@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "taisei-project/taisei",
+  "name": "taisei",
+  "game": "Taisei Project",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A free and open-source Touhou Project fangame",
+    "license": "NOASSERTION",
+    "stars": 1687,
+    "release": "v1.4.6",
+    "released": "2026-08-02",
+    "files": {
+      "windows": "Taisei-1.4.6-windows-x86_64.zip",
+      "linux": "Taisei-1.4.6-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

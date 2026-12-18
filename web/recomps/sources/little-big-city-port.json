@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Oficina-do-Berg/little-big-city-port-",
   "name": "little-big-city-port-",
   "game": "Little Big City",
-  "origin": null,
+  "origin": "mobile",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

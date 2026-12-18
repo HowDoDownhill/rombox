@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "vcmi/vcmi",
+  "name": "vcmi",
+  "game": "Heroes of Might and Magic III",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source engine for Heroes of Might and Magic III",
+    "license": "GPL-2.0",
+    "stars": 6099,
+    "release": "1.7.5",
+    "released": "2026-08-15",
+    "files": {
+      "windows": "VCMI-Windows.zip",
+      "linux": "VCMI-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

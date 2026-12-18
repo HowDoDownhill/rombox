@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "SuperCatElvis/UntilDawn_PC",
+  "name": "UntilDawn_PC",
+  "game": "Until Dawn",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC recompilation of the original Until Dawn (2015), running natively on Windows with a custom Vulkan renderer.",
+    "license": "GPL-2.0",
+    "stars": 84,
+    "release": "v0.5.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "UntilDawn_v0.5.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

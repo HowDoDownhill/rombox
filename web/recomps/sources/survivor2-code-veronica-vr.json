@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "vr4all-standalone/survivor2-code-veronica-vr",
+  "name": "survivor2-code-veronica-vr",
+  "game": "Resident Evil Survivor 2 Code: Veronica",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Resident Evil Survivor 2 - Code: Veronica in VR. Single-player NAOMI World port for Meta Quest and PC OpenXR, based on Flycast and hotd2-vr. Your own game and BIOS required.",
+    "license": "GPL-2.0",
+    "stars": 8,
+    "release": "v1.0.11",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "survivor2-code-veronica-vr-pcvr.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

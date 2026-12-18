@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "shagg88/skyroad",
+  "host": "gitlab.com",
+  "name": "SkyRoad",
+  "game": "Crimson Skies: High Road to Revenge",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "OTHER",
+    "stars": 1,
+    "release": "v0.5.11",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SkyRoad-v0.5.11-Windows-x64.7z"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

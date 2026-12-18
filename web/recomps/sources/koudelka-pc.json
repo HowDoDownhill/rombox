@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Cho1409/koudelka-pc",
+  "name": "koudelka-pc",
+  "game": "Koudelka",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Koudelka recomp for PC.",
+    "license": "MIT",
+    "stars": 13,
+    "release": "v0.3.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "KoudelkaPC-v0.3.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

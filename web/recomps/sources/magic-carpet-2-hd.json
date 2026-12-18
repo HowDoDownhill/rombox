@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "thobbsinteractive/magic-carpet-2-hd",
+  "name": "magic-carpet-2-hd",
+  "game": "Magic Carpet 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recode Binary code of game Magic Carpet2 to C/C++ language(remake MC2 for any platform)",
+    "license": "GPL-3.0",
+    "stars": 127,
+    "release": "0.9.27.0-beta-stable-vr",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "remc2-win-x64.zip",
+      "linux": "remc2-linux-ubuntu22-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of turican0/remc2"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

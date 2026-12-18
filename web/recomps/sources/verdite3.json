@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "verdite-project/verdite3",
+  "name": "verdite3",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "AI driven attempt at porting King's Field II (SLUS-00255) to PC with a variety of improvements ",
+    "license": "MIT",
+    "stars": 64,
+    "release": "v0.3.1",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "Verdite3-0.3.1-win-x64.zip",
+      "linux": "Verdite3-0.3.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

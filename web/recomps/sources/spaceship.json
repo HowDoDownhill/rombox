@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "gminustwo/spaceship",
+  "name": "spaceship",
+  "game": "Pikmin 1+2",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Pikmin 1 and Pikmin 2 recompiled for PC: Windows, Linux and the Steam Deck. Bring your own copy.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.0.2",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Spaceship-v0.0.2-windows.zip",
+      "linux": "Spaceship-v0.0.2-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

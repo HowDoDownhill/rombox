@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "portemon-nitro/portemon",
+  "name": "portemon",
+  "game": "Pokémon HeartGold Version",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Getting HeartGold/SoulSilver out of the DS",
+    "license": "AGPL-3.0",
+    "stars": 14,
+    "release": "v0.1.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "portemon-nitro-0.1.0-windows-x86_64.zip",
+      "linux": "portemon-nitro-0.1.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

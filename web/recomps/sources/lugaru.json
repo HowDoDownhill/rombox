@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "osslugaru/lugaru",
+  "name": "lugaru",
+  "game": "Lugaru HD",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Read-only GitHub mirror of Lugaru, hosted on GitLab. Please contribute there.",
+    "license": "GPL-2.0",
+    "stars": 66,
+    "release": "1.2",
+    "released": "2020-09-29",
+    "files": {
+      "windows": "Lugaru-1.2-Windows64.zip",
+      "linux": "Lugaru-1.2-Linux64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

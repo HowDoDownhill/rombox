@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "xander-haj/Z3R",
+  "name": "Z3R",
+  "game": "The Legend of Zelda: A Link to the Past",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Zelda 3 Reborn",
+    "license": "NOASSERTION",
+    "stars": 35,
+    "release": "v0.2.4",
+    "released": "2026-06-16",
+    "files": {
+      "windows": "Z3R-windows-x64.zip",
+      "linux": "Z3R-linux-x64.AppImage.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

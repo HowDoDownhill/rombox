@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "team-eternity/eternity",
+  "name": "eternity",
+  "game": "Doom",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The Eternity Engine",
+    "license": "GPL-3.0",
+    "stars": 275,
+    "release": "4.06.00",
+    "released": "2026-06-13",
+    "files": {
+      "windows": "ee-4.06.00-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RetroPortingToolKit/F-ZeroForever",
+  "name": "F-ZeroForever",
+  "game": "F-Zero",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 129,
+    "release": "v2.2.0-alpha.9",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "F-Zero-Forever-v2.2.0-alpha.9-windows-x86_64-with-msu.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

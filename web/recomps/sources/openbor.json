@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "DCurrent/openbor",
   "name": "openbor",
   "game": "Silent Hill 2: Streets of Rage",
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

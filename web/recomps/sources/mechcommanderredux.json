@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "RevenantBob/MechCommanderRedux",
+  "name": "MechCommanderRedux",
+  "game": "MechCommander Gold",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "MechCommander Gold Recreated For Modern Systems",
+    "license": null,
+    "stars": 59,
+    "release": "v0.2.1.61",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "MechCommanderRedux-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

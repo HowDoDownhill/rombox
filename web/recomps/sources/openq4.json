@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "DarkMatter-Productions/openQ4",
+  "name": "openQ4",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
+    "license": "GPL-3.0",
+    "stars": 258,
+    "release": "v0.15.0",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "openq4-0.15.0-windows-x64-update.zip",
+      "linux": "openq4-0.15.0-linux-x64-update.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  }
+}

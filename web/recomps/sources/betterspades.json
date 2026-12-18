@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "xtreme8000/BetterSpades",
+  "name": "BetterSpades",
+  "game": "Ace of Spades",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "BetterSpades, an Ace of Spades client targeted at low end systems (GL/ES 1.1). Runs on your grandmother's rig!",
+    "license": "GPL-3.0",
+    "stars": 289,
+    "release": "v0.1.5",
+    "released": "2021-05-14",
+    "files": {
+      "windows": "betterspades_win32_v0.1.5.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

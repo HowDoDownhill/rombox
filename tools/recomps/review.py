@@ -14,10 +14,12 @@ The rules (decided with the project owner on 2026-12-13):
     says it needs a mouse and keyboard to set up.
   - A candidate whose game or console can't be worked out stays "new" for a person, since RomBox
     matches recomps to library games by name and console.
-  - A project on RecompLauncher's published list counts as a recomp or port without saying so in
-    its description (2026-12-18). Everything else about it is decided by these rules.
-  - A port of a PC or DOS game stays "new" for a person (2026-12-18): that list holds original
-    open-source games too, and its names for them are often wrong.
+  - Everything on RecompLauncher's published list is listed, under that list's game and console
+    (2026-12-18: the project owner wants all of it, for a small group of friends). The rules below
+    are for what RomBox's own search finds. Only files that pass RomBox's own virus check are
+    offered, whichever list a recomp came from, and a listing RomBox rejected on purpose stays
+    rejected, since only "new" listings are reviewed.
+  - A port of a PC or DOS game found by the search stays "new" for a person (2026-12-18).
 
 The game and console come from the project's own .recomp.json first (discovery reads it), then
 RecompLauncher's published list (its game name and console for that repository), then the
@@ -129,6 +131,11 @@ def fill_names(source, hints):
 
 def review(source, hints):
     """The decision for one candidate: ("listed", None), ("rejected", reason) or ("new", note)."""
+    hint_game, hint_origin = hints.get(source["repo"].lower(), (None, None))
+    if hint_game and hint_origin in ORIGINS:
+        source["game"] = hint_game
+        source["origin"] = hint_origin
+        return "listed", "recomplauncher"
     found = source.get("found", {})
     text = f"{source.get('name', '')} {source['repo'].split('/')[-1]} {found.get('description', '')}"
     description = found.get("description") or ""
@@ -159,12 +166,13 @@ def review(source, hints):
 def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--dry-run", action="store_true", help="write the summary only")
+    parser.add_argument("--recomplauncher-only", action="store_true", help="only listings on RecompLauncher's list")
     args = parser.parse_args()
 
     hints = recomplauncher_hints()
     outcomes = {"listed": [], "rejected": [], "new": []}
     for recomp_id, source in sorted(read_sources().items()):
-        if source.get("status") != "new":
+        if source.get("status") != "new" or args.recomplauncher_only and source["repo"].lower() not in hints:
             continue
         status, note = review(source, hints)
         outcomes[status].append((recomp_id, source, note))
@@ -174,7 +182,7 @@ def main():
             source["status"], source["reason"] = "rejected", note
         elif status == "listed":
             # Marked so the review page can show what the rules listed without a person.
-            source["status"], source["listed_by"] = "listed", "rules"
+            source["status"], source["listed_by"] = "listed", note or "rules"
             source.pop("waiting", None)
         else:
             source["waiting"] = note

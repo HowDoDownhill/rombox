@@ -1,9 +1,9 @@
 {
-  "status": "rejected",
+  "status": "listed",
   "repo": "Oantar/xbox-sports-recomp",
   "name": "xbox-sports-recomp",
-  "game": null,
-  "origin": "xbox",
+  "game": "Madden NFL 12",
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "reason": "It's a launcher, not a recomp of a game."
+  "listed_by": "recomplauncher"
 }

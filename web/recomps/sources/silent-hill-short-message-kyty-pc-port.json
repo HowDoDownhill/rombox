@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "edremix/SILENT-HILL-Short-Message-Kyty-PC-Port",
+  "name": "SILENT-HILL-Short-Message-Kyty-PC-Port",
+  "game": "Silent Hill: The Short Message",
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SILENT HILL: The Short Message for Windows using KytyPS5 — packaged by edremix.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "silent-hill-short-message-pc-port-by-edremix-v1.0.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "nmlgc/ReC98",
   "name": "ReC98",
   "game": "Touhou Rei'iden: The Highly Responsive to Prayers",
-  "origin": "dos",
+  "origin": "other",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

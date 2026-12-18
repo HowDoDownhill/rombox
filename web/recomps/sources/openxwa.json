@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "elyosh/OpenXWA",
   "name": "OpenXWA",
   "game": "Star Wars: X-Wing Alliance",
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

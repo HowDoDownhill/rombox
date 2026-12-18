@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "voobrazimoe/pinball-fantasies-native",
+  "name": "pinball-fantasies-native",
+  "game": "Pinball Fantasies",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Go reimplementation of Pinball Fantasies — beta, original game data required",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.11",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "PinballFantasies-Windows-x64.zip",
+      "linux": "PinballFantasies-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

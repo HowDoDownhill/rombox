@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Supermedo/bloodborne_pc",
+  "name": "bloodborne_pc",
+  "game": "Bloodborne",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bloodborne running natively on Windows 10/11: launcher in 13 languages, DLSS, FSR 3.1/4, unlocked FPS, cheats, mods, one-click updates.",
+    "license": "GPL-2.0",
+    "stars": 5989,
+    "release": "windows-v1.9.9",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Bloodborne-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of deadinside28/bloodborne_pc"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

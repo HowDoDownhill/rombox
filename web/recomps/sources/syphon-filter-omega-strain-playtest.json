@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "zm2283145/syphon-filter-omega-strain-playtest",
+  "name": "syphon-filter-omega-strain-playtest",
+  "game": "Syphon Filter: The Omega Strain",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Syphon Filter: The Omega Strain native PC/Vita port - play-test build (no game data)",
+    "license": "GPL-3.0",
+    "stars": 27,
+    "release": "playtest-170-c72f18c9",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "OmegaStrain-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

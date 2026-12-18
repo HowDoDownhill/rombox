@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "wanszai/Scud-Race",
+  "name": "Scud-Race",
+  "game": "SCUD Race",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Scud Race PC, X360 and XSX.",
+    "license": null,
+    "stars": 233,
+    "release": "0.0.17",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "ScudRace-PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

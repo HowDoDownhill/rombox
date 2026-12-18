@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Wargus/wargus",
+  "name": "wargus",
+  "game": "Warcraft II: Tides of Darkness",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Importer and scripts for Warcraft II: Tides of Darkness, the expansion Beyond the Dark Portal, and Aleonas Tales",
+    "license": "GPL-2.0",
+    "stars": 459,
+    "release": "v3.3.2",
+    "released": "2022-08-10",
+    "files": {
+      "windows": "Wargus-portable-3.3.2.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

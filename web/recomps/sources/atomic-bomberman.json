@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "elraro/atomic-bomberman",
   "name": "atomic-bomberman",
   "game": "Atomic Bomberman",
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

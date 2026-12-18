@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "wootbeer/btgarecomp",
+  "name": "btgarecomp",
+  "game": "BattleTanx: Global Assault",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "BattleTanx: Global Assault (1999 N64) Recomp and Port",
+    "license": "GPL-3.0",
+    "stars": 24,
+    "release": "v0.1.13",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "BattleTanxGARecompiled-0.1.13-windows.zip",
+      "linux": "BattleTanxGARecompiled-0.1.13-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

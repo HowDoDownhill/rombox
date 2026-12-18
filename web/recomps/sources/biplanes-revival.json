@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "regular-dev/biplanes-revival",
+  "name": "biplanes-revival",
+  "game": "BiPlanes",
+  "origin": "mobile",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An old cellphone arcade recreated for PC",
+    "license": "GPL-3.0",
+    "stars": 41,
+    "release": "v1.2.1",
+    "released": "2025-02-17",
+    "files": {
+      "windows": "BiplanesRevival-v1.2.1-win64.zip",
+      "linux": "BiplanesRevival-v1.2.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Lorentz114514/NoraTimeStudioRecomp",
+  "name": "NoraTimeStudioRecomp",
+  "game": "Nora to Toki no Koubou: Kiri no Mori no Majo",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "NoraRecomp-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

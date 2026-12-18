@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Mabec-games/Gran-Turismo-6-PC",
   "name": "Gran-Turismo-6-PC",
   "game": "Gran Turismo 6",
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

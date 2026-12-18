@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "stellargames/bakagain",
   "name": "BaK-Again",
   "game": "Betrayal at Krondor",
-  "origin": "dos",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

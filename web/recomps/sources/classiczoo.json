@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "OpenZoo/ClassicZoo",
+  "name": "ClassicZoo",
+  "game": "ZZT",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A maintained version of the original (\"classic\") Pascal codebase for ZZT.",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "release": "czoo440",
+    "released": "2025-02-05",
+    "files": {
+      "windows": "czoo440-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of asiekierka/reconstruction-of-zzt"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

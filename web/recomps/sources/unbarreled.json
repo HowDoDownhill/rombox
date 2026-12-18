@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "williamlavant7-dev/Unbarreled",
+  "name": "Unbarreled",
+  "game": "Donkey Kong Country Returns HD",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native Windows version of Donkey Kong Country Returns HD, built from your own game files",
+    "license": "NOASSERTION",
+    "stars": 52,
+    "release": "v1.0.5",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Unbarreled-v1.0.5-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

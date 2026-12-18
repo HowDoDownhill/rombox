@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/CaptainToad--QilinRecomp",
+  "name": "CaptainToad--QilinRecomp",
+  "game": "Captain Toad: Treasure Tracker",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "CaptainToad--QilinRecomp-0.3.0-windows-x64.zip",
+      "linux": "CaptainToad--QilinRecomp-0.3.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

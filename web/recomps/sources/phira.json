@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "TeamFlos/phira",
+  "name": "phira",
+  "game": "Phira",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 2846,
+    "release": "v0.8.3",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "Phira-windows-x86_64-v0.8.3.zip",
+      "linux": "Phira-linux-x86_64-v0.8.3.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

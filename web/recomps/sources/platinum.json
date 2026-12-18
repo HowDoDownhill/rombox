@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "xgcModding/platinum",
+  "name": "platinum",
+  "game": "Pokemon Platinum",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 28,
+    "release": "0.3",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "platinum-windows-0.3.zip",
+      "linux": "platinum-linux-0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

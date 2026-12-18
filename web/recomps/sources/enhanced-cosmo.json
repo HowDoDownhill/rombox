@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "GITitdoneboi/enhanced-cosmo",
   "name": "enhanced-cosmo",
   "game": "Cosmo's Cosmic Adventure",
@@ -23,5 +23,5 @@
       "fork of digows/cosmo"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

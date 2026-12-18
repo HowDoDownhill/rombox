@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Yokimitsuro/khdays-port",
+  "name": "khdays-port",
+  "game": "Kingdom Hearts 358/2 Days",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental native PC runtime for Kingdom Hearts 358/2 Days, developed alongside the matching Nintendo DS decompilation. No copyrighted game data included.",
+    "license": "MIT",
+    "stars": 266,
+    "release": "v0.1.6-beta.194",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "KH358-2-Days-Port-Setup-0.1.6-beta.194.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

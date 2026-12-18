@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "oneup03/dino-recomp-3D",
+  "name": "dino-recomp-3D",
+  "game": "Dinosaur Planet",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation/native port of Dinosaur Planet (Dec 2000 prototype).",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "rolling",
+    "released": "2026-09-12",
+    "files": {
+      "windows": "DinosaurPlanetRecompiled3D-windows-3149603.zip",
+      "linux": "DinosaurPlanetRecompiled3D-linux-x64-3149603.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of DinosaurPlanetRecomp/dino-recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

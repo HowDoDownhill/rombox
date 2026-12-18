@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "xbenjames/SWBF3-PC",
+  "name": "SWBF3-PC",
+  "game": "Star Wars: Battlefront III",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "KadeFett's SWBF3 Recompilation of Star Wars Battlefront III Wii for the PC ",
+    "license": null,
+    "stars": 89,
+    "release": "v0.7.2",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "BattlefrontIII.exe",
+      "linux": "SWBF3_PC_Linux_v0.7.2.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Pau-537/pes6-xbox-recomp",
+  "name": "pes6-xbox-recomp",
+  "game": "Pro Evolution Soccer 6",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "V_0.2",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "pes6-xbox-recomp-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

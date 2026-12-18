@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Paril/q2repro",
+  "name": "q2repro",
+  "game": "Quake II",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Enhanced Quake 2 client and server focused on multiplayer",
+    "license": "GPL-2.0",
+    "stars": 71,
+    "release": "nightly",
+    "released": "2024-11-18",
+    "files": {
+      "windows": "q2pro-rerelease-client_win64_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of richard-allen/q2pro"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ianitsky/gt2-multiplayer",
+  "name": "gt2-multiplayer",
+  "game": "Gran Turismo 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Multiplayer version of the great game GranTurismo 2",
+    "license": "MIT",
+    "stars": 33,
+    "release": "1.0.1",
+    "released": "2026-09-12",
+    "files": {
+      "windows": "1.0.1-relay-win-x64.zip",
+      "linux": "1.0.1-relay-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

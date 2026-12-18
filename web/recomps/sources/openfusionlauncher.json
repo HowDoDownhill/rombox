@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "OpenFusionProject/OpenFusionLauncher",
+  "name": "OpenFusionLauncher",
+  "game": "FusionFall",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenFusionClient rewrite with Tauri, Next.js and React.",
+    "license": "MIT",
+    "stars": 22,
+    "release": "2.4.1",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "OpenFusionLauncher-Windows-Portable.zip",
+      "linux": "OpenFusionLauncher-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

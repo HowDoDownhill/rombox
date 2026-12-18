@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SigneGit/HeroesPort",
+  "name": "HeroesPort",
+  "game": "Dungeons & Dragons: Heroes",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recomp of Dungeons and Dragons Heroes for the original Xbox",
+    "license": null,
+    "stars": 6,
+    "release": "v0.4.0",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "Heroes-PC-v0.4.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

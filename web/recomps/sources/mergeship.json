@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sonsegajp/mergeship",
+  "name": "mergeship",
+  "game": "The Legend of Zelda: Ocarina of Time",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Ocarina of Time and Majora's Mask as one game on PC: Ship of Harkinian + 2 Ship 2 Harkinian in one program, MM's transformation masks in OoT, adult Link in Termina, a unified randomizer. Bring your own ROMs.",
+    "license": null,
+    "stars": 7,
+    "release": "v1.0.10",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "MergeShip-1.0.10-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

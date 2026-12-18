@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ztpeditor/project-amp",
+  "host": "gitlab.com",
+  "name": "project-amp",
+  "game": "Amplitude",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Amplitude (PS2) for PC.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.1",
+    "released": "2026-10-03",
+    "files": {
+      "windows": "Project-Amp-1.0.1-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

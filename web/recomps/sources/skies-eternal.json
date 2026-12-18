@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "itsendymion/skies-eternal",
+  "name": "skies-eternal",
+  "game": "Skies of Arcadia Legends",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.4.3",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "skies-eternal-1.4.3-windows-x64.zip",
+      "linux": "skies-eternal-1.4.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

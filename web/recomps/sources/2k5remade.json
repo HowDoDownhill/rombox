@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "BeyondTomrrow/2K5Remade",
+  "name": "2K5Remade",
+  "game": "ESPN NFL 2K5",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "NFL 2K5 Redump ",
+    "license": null,
+    "stars": 35,
+    "release": "v0.7.0-sandbox-preview",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "NFL2K5-PC-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

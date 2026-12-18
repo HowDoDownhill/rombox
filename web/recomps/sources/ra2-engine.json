@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omarelarab/ra2-engine",
   "name": "ra2-engine",
   "game": "Command & Conquer: Red Alert 2",
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

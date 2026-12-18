@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "open-annihilation/open-annihilation",
+  "name": "open-annihilation",
+  "game": "Total Annihilation",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Free, open source engine that plays the original Total Annihilation on macOS, Windows, Linux, iPhone, iPad and Steam Deck.",
+    "license": "GPL-3.0",
+    "stars": 123,
+    "release": "v0.9.7",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "open-annihilation-v0.9.7-windows-x64.zip",
+      "linux": "open-annihilation-v0.9.7-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

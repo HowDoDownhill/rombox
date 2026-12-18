@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "dgamermohammad09/friday-night-at-funkin-mono-engine",
   "name": "friday-night-at-funkin-mono-engine",
   "game": "Friday Night Funkin'",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

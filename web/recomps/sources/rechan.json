@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "SilverwireGames/ReChan",
+  "name": "ReChan",
+  "game": "Jackie Chan Stuntmaster",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Jackie Chan Stuntmaster reimplementation",
+    "license": "MIT",
+    "stars": 84,
+    "release": "v1.0.3",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "rechan-win64.zip",
+      "linux": "rechan-linux64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

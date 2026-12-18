@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "reeno49/nhl24plus",
+  "name": "nhl24plus",
+  "game": "NHL 24",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play NHL 24 (PS4) on Windows PC, with a custom launcher and optional '26-'27 roster + CBA patches.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "release": "v0.1.1-beta",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "NHL24Plus.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of HajDEO/nhl24pc",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "santiagoarce-rgb/OceanCrab",
+  "name": "Ocean Crab",
+  "game": "SpongeBob's Truth or Square",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC static recompilation of SpongeBob's Truth or Square (PSP)",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.80.2",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "OceanCrab-Setup.exe",
+      "linux": "OceanCrab-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

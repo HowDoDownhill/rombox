@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "thegh0sts/NHL-19-PS4-PORT-WINDOWS",
+  "name": "NHL-19-PS4-PORT-WINDOWS",
+  "game": "NHL 19",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "EA SPORTS NHL 19 (PS4) native port for Windows — SacredFire/bbport runtime + shadPS4-derived Vulkan renderer",
+    "license": "GPL-2.0",
+    "stars": 11,
+    "release": "v0.4.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "NHL19Native-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of GNSB/UFC-3-PS4-PORT-LINUX-WINDOWS"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

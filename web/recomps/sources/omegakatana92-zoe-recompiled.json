@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/ZOE-Recompiled",
+  "name": "ZOE-Recompiled",
+  "game": "Zone of the Enders",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Zone of the Enders - Static Recompilation Project for PC, and steam deck",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "linux-v0.1.0",
+    "released": "2026-10-30",
+    "files": {
+      "linux": "ZOE-Recompiled-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of Yaz-Myst/ZOE-Recompiled"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

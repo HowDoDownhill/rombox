@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Time-Travelers-Translation/tt-recomp",
+  "name": "tt-recomp",
+  "game": "Time Travelers",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recompilation toolchain for the PSP game \"Time Travelers\".",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.9.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "tt-recomp-setup.exe",
+      "linux": "tt-recomp-setup-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

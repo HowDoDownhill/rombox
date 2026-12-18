@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "sergiou87/open-supaplex",
+  "name": "open-supaplex",
+  "game": "Supaplex",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Reverse engineering Supaplex",
+    "license": null,
+    "stars": 322,
+    "release": "v7.2.2",
+    "released": "2026-03-30",
+    "files": {
+      "windows": "OpenSupaplex-windows-x86_64.zip",
+      "linux": "OpenSupaplex-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

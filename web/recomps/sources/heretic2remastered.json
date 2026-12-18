@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "spacefarergames/Heretic2Remastered",
+  "name": "Heretic2Remastered",
+  "game": "Heretic II",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Heretic II (1998, Raven Software) HD 64-bit Remastered edition, with OpenGL 3.3 Renderer, Modern game controller support, HD Textures. post processing and QOL fixes",
+    "license": "GPL-3.0",
+    "stars": 48,
+    "release": "R8_0",
+    "released": "2026-04-14",
+    "files": {
+      "windows": "HereticIIRemasteredMInimalR8_0.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of m-x-d/Heretic2R"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

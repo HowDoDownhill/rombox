@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "elpideus/AkaRedux",
   "name": "AkaRedux",
   "game": "Pokémon Red Version",
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

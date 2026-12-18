@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "OpenMW/openmw",
+  "name": "openmw",
+  "game": "The Elder Scrolls III: Morrowind",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenMW is an open-source open-world RPG game engine that supports playing Morrowind. Main repo and issue tracker can be found here: https://gitlab.com/OpenMW/openmw/",
+    "license": "GPL-3.0",
+    "stars": 6844,
+    "release": "openmw-52-rc3",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "OpenMW-0.52.0-RC3-Windows-x64.exe",
+      "linux": "OpenMW-0.52.0-RC3-Linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MorsGames/MoonChildFE",
   "name": "MoonChildFE",
   "game": "Moon Child",
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

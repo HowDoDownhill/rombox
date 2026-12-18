@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "UZDoom/UZDoom",
+  "name": "UZDoom",
+  "game": "Doom",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "UZDoom is a feature centric port for all Doom engine games, based on GZDoom, adding an advanced renderer and powerful scripting capabilities",
+    "license": "NOASSERTION",
+    "stars": 2461,
+    "release": "x-preview",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "Windows-UZDoom-Preview-x86_64.zip",
+      "linux": "Linux-UZDoom-Preview-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

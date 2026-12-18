@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "nvd123-YT/CastleCrashersXBLA-Recomp",
+  "name": "CastleCrashersXBLA-Recomp",
+  "game": "Castle Crashers",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native recompilation of the Xbox 360 XBLA Castle Crashers (584108B7) for Windows, macOS and Linux using ReXGlue. Bring your own game files.",
+    "license": null,
+    "stars": 2,
+    "release": "v1.1.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "castle-crashers-windows-x86_64.zip",
+      "linux": "castle-crashers-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "VoidPassenger/HarvestMoonNativeEdition",
+  "name": "HarvestMoonNativeEdition",
+  "game": "Harvest Moon",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Harvest Moon (SNES) decompiled to readable C, verified byte by byte — and playable natively from that C: launcher, widescreen 16:9, HM64-style pause menu, endless game, cheats, save states. ROM not included.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v2.3.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "HarvestMoon-2.3.2-Windows.zip",
+      "linux": "HarvestMoon-2.3.2-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of RodoLy/HarvestMoonSnesDecomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

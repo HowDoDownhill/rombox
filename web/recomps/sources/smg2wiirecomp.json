@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "mpolizel/SMG2WiiRecomp",
+  "name": "SMG2WiiRecomp",
+  "game": "Super Mario Galaxy 2",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Super Mario Galaxy 2 Recomp",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.0.5rc",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "SMG2WiiRecomp-v0.0.5rc-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

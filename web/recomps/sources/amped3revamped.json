@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "minty-hippo/amped3revamped",
+  "name": "amped3revamped",
+  "game": "Amped 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "This is a recompilation of Amped 3 that has made use of Claude to port the Xbox 360 code to modern platforms.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "launcher-experimental",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "amped3-launcher-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Peterrppl/sm64ach",
+  "host": "gitlab.com",
+  "name": "sm64ach",
+  "game": "Super Mario 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Super Mario 64 PC port (based on Ghostship) with Recomp Achievements support for RecompLauncher.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v3.0.0-1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "sm64ach-3.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

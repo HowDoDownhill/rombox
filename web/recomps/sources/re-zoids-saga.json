@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "serivt/re-zoids-saga",
+  "name": "re-zoids-saga",
+  "game": "Zoids Saga",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A FOSS cross-platform reimplementation of Zoids Saga (GBA, Japan) in Rust, with localization support. Not an emulator or a ROM hack: bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.8.0",
+    "released": "2026-10-04",
+    "files": {
+      "windows": "re-zoids-saga-v0.8.0-windows-x86_64.zip",
+      "linux": "re-zoids-saga-v0.8.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

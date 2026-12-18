@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "synthwave-pixel/ultima5",
+  "name": "ultima5",
+  "game": "Ultima V: Warriors of Destiny",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Modernized engine for Ultima V",
+    "license": "NOASSERTION",
+    "stars": 66,
+    "release": "v1.1.260",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Ultima-V-1.1.260-win-x64-portable.exe",
+      "linux": "ultima5-sp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Wndwsqrrl/TigerWoods05-recomp",
+  "name": "TigerWoods05-recomp",
+  "game": "Tiger Woods PGA Tour 2005",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows, Linux and Android port of Tiger Woods PGA TOUR 2005 (Original Xbox) via static recompilation. Bring your own copy.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "TigerWoods05-Win64.zip",
+      "linux": "TigerWoods05-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

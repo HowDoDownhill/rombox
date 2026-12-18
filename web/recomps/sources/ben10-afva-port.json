@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Semiror78/Ben10-AFVA-port",
+  "name": "Ben10-AFVA-port",
+  "game": "Ben 10: Alien Force - Vilgax Attacks",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Ben 10: Alien Force - Vilgax Attacks (PSP) with D3D11, 60 FPS, ultrawide & mods.",
+    "license": null,
+    "stars": 1,
+    "release": "v1.2",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Ben10-AFVA-port-v1.2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TheOmega-hash/X-Men-2-Remastered",
+  "name": "X-Men-2-Remastered",
+  "game": "X-Men 2: Clone Wars",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "X-Men 2: Clone Wars (Genesis) remastered in HD: native PC and Android port with redrawn graphics, widescreen, 60 fps and up to four players",
+    "license": "NOASSERTION",
+    "stars": 20,
+    "release": "v1.4",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "XMen2-Remastered-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of crabsmack/xmen2-pc"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

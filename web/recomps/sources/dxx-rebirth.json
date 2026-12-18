@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "alexstrout/dxx-rebirth",
   "name": "dxx-rebirth",
   "game": "Descent",
@@ -27,5 +27,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

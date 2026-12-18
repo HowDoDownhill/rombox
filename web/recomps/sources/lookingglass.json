@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "looking-glass-project/LookingGlass",
   "name": "LookingGlass",
   "game": "American McGee's Alice",
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

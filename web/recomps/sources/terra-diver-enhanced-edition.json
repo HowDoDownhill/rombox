@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TheShmupDev/terra-diver-enhanced-edition",
+  "name": "terra-diver-enhanced-edition",
+  "game": "Soukyuu Guren-tai",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 24,
+    "release": "v0.4.63",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Terra-Diver-Enhanced-Edition-Windows-x64.zip",
+      "linux": "Terra-Diver-Enhanced-Edition-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "RandyVie/Laserlords",
+  "name": "Laserlords",
+  "game": "Laserlords",
+  "origin": "cdi",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.8.1",
+    "released": "2026-10-24",
+    "files": {
+      "windows": "LaserLords-0.8.1-windows-x64.zip",
+      "linux": "LaserLords-0.8.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

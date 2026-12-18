@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "QW-Group/ezquake-source",
+  "name": "ezquake-source",
+  "game": "QuakeWorld",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "main ezQuake source code base",
+    "license": "GPL-2.0",
+    "stars": 429,
+    "release": "3.6.9",
+    "released": "2026-03-01",
+    "files": {
+      "windows": "ezQuake-windows-x64.zip",
+      "linux": "ezQuake-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

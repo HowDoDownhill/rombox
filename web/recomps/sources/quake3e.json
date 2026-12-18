@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ec-/Quake3e",
   "name": "Quake3e",
   "game": "Quake III Arena",
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

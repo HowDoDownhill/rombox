@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Shmargus/GSRecomp",
+  "name": "GSRecomp",
+  "game": "Golden Sun",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 204,
+    "release": "0.9.5",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "GoldenSunRecompiled-0.9.5-windows.zip",
+      "linux": "GoldenSunRecompiled-0.9.5-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "shmupsbr/rude-breaker",
+  "name": "rude-breaker",
+  "game": "Rude Breaker",
+  "origin": "other",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Rude Breaker PC-98 decompilation/port",
+    "license": null,
+    "stars": 9,
+    "release": "v0.8.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "rudebreaker-windows-x86_64.zip",
+      "linux": "rudebreaker-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

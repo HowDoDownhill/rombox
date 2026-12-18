@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "qnfn/GRport",
+  "name": "GRport",
+  "game": "Gravity Rush Remastered / Gravity Rush 2",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Gravity Rush Remastered and Gravity Rush 2 on Windows and Linux: PS4 compatibility runtime (game code runs natively, graphics translated to Vulkan), FSR 4.1.2 / DLSS, GR2 up to 120 FPS. Unofficial; bring your own dump.",
+    "license": "GPL-2.0",
+    "stars": 228,
+    "release": "v0.5.3",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "GRport-0.5.3-windows-fsr.zip",
+      "linux": "GRport-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

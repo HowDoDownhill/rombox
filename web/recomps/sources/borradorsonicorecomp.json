@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Sonic1908/Borradorsonicorecomp",
+  "name": "Borradorsonicorecomp",
+  "game": "Sonic Eraser",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static Recomp of Sonic Eraer",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.1.0",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "SonicEraser-v1.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "HikikoMarmy/Piko-Runtime",
+  "name": "Piko-Runtime",
+  "game": "Gitaroo Man",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native reimplementation of the Gitaroo Man game engine for Windows",
+    "license": "AGPL-3.0",
+    "stars": 3,
+    "release": "v0.1.1-beta",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "Piko-Runtime-0.1.1-beta-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

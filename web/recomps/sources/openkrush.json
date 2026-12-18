@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "IceReaper/OpenKrush",
   "name": "OpenKrush",
   "game": "Krush, Kill 'n' Destroy Xtreme",
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

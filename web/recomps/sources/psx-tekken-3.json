@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/psx-tekken-3",
+  "name": "psx-tekken-3",
+  "game": "Tekken 3",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC-native PSX port of Tekken 3, built on psxport.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.2.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Tekken_3_Revamped-v0.2.1-windows-x86_64.zip",
+      "linux": "Tekken_3_Revamped-v0.2.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

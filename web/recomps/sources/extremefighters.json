@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "kensaiken/ExtremeFighters",
+  "name": "ExtremeFighters",
+  "game": "Dragon Ball Z: Extreme Butoden",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC (Windows x64) port of DBZ Extreme Butoden. All-in-one installer: just bring your own .3ds.",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v0.5.1",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "ExtremeFighters_Instalador.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

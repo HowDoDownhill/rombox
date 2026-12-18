@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "meandmydawgcoco-collab/Faceship",
+  "name": "Faceship",
+  "game": "Super Mario Galaxy 2",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Faceship: build Super Mario Galaxy 2 (USA) for PC from your own disc. Bring your own game: no game files included.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Faceship.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

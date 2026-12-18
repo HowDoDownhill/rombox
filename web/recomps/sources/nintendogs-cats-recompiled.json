@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "nintendogs-recomp/nintendogs-cats-recompiled",
+  "host": "gitlab.com",
+  "name": "Nintendogs + Cats Recompiled",
+  "game": "Nintendogs + Cats: Golden Retriever & New Friends",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A single-screen PC recompilation project for Nintendogs + Cats, aiming to make all 27 dog breeds available from your first visit to the kennel.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.2.5",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "NintendogsCatsRecompiled-0.2.5-windows.zip",
+      "linux": "NintendogsCatsRecompiled-0.2.5-x86_64-linux.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

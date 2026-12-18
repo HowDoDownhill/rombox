@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "swfans/syndwarsfx",
+  "name": "syndwarsfx",
+  "game": "Syndicate Wars",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Syndicate Wars Fan Expansion, Open Source remake of the classic Bullfrog game",
+    "license": "NOASSERTION",
+    "stars": 283,
+    "release": "0.3.8.4358",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "syndwarsfx-0_3_8_4358-win32-patch.zip",
+      "linux": "syndwarsfx-0_3_8_4358-ubuntu-patch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

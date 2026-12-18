@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "spacefarergames/Goemon64Remastered",
+  "name": "Goemon64Remastered",
+  "game": "Mystical Ninja Starring Goemon",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modern remake / remaster of Mystical Ninja Starring Goemon. Using a unique ROM memory extraction approach, it aims to recreate the gameplay 1:1 with modern graphics, controls, camera and other enhancements so that new players and fans alike can enjoy a new version of the game but still enjoy what made the original great. Requires ROM.",
+    "license": "MIT",
+    "stars": 13,
+    "release": "0.6.0",
+    "released": "2026-05-20",
+    "files": {
+      "windows": "MNSG_Remastered_0.6_Testing_Win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

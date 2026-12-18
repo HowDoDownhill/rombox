@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "dafioram/dead-space-mobile-pc",
   "name": "dead-space-mobile-pc",
-  "game": "Dead Space mobile",
-  "origin": null,
+  "game": "Dead Space",
+  "origin": "mobile",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

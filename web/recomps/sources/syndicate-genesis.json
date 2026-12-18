@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Real-Gecko/syndicate-genesis",
+  "name": "syndicate-genesis",
+  "game": "Syndicate",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "release": "1.0",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "syndicate-1.0-Windows-x64.zip",
+      "linux": "syndicate-1.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

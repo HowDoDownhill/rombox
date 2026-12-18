@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "007hacky007/thats-you-desktop",
+  "name": "thats-you-desktop",
+  "game": "That's You!",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play the PS4 party game That's You! on Mac and PC, with phones as controllers via a web page. Bring your own copy.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "ThatsYou-Builder-Windows.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

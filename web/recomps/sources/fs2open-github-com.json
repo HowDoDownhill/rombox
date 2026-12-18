@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "scp-fs2open/fs2open.github.com",
+  "name": "fs2open.github.com",
+  "game": "Freespace 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Origin Repository for SCP FreeSpace 2 Open",
+    "license": "NOASSERTION",
+    "stars": 525,
+    "release": "release_26_2_0",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "fs2_open_26_2_0-builds-Win32-AVX.zip",
+      "linux": "fs2_open_26_2_0-builds-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

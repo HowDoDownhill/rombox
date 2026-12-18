@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "verdite-project/verdite1",
+  "name": "verdite1",
+  "game": "King's Field",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "AI driven attempt at porting King's Field (SLPS-00017) to PC with a variety of improvements",
+    "license": "MIT",
+    "stars": 86,
+    "release": "v0.4.1",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Verdite1-0.4.1-win-x64.zip",
+      "linux": "Verdite1-0.4.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

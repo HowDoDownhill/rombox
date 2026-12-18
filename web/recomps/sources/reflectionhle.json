@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ReflectionHLE/ReflectionHLE",
+  "name": "ReflectionHLE",
+  "game": "Commander Keen in Keen Dreams",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Ports of Keen Dreams, the 3D Catacomb games and Wolfenstein 3D and derived games, and BioMenace (DOS)",
+    "license": null,
+    "stars": 146,
+    "release": "release-20260606",
+    "released": "2026-06-06",
+    "files": {
+      "windows": "reflectionhle-win64-20260606.zip",
+      "linux": "reflectionhle-linux-x86_64-20260606.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

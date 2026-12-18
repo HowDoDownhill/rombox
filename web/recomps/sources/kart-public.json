@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "STJr/Kart-Public",
+  "name": "Kart-Public",
+  "game": "SRB2Kart",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SRB2 Kart Public",
+    "license": "GPL-2.0",
+    "stars": 428,
+    "release": "v1.6",
+    "released": "2022-11-04",
+    "files": {
+      "windows": "srb2kart-v16-Installer.exe",
+      "linux": "AssetsLinuxOnly.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

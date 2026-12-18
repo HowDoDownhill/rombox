@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "qurious-pixel/SMAS_Launcher",
+  "name": "SMAS_Launcher",
+  "game": "Super Mario All-Stars",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 62,
+    "release": "launcher",
+    "released": "2023-10-19",
+    "files": {
+      "windows": "SMAS_LAUNCHER_Windows.zip",
+      "linux": "SMAS_LAUNCHER_Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of stephini/SMAS_Launcher"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

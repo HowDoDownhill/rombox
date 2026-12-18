@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ogdanimal/FFDimensions-Recomp",
   "name": "Final Fantasy Dimensions: Recompiled",
   "game": "Final Fantasy Dimensions",
-  "origin": null,
+  "origin": "mobile",
   "igdb": null,
   "found": {
     "where": [
@@ -28,5 +28,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

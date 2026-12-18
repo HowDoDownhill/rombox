@@ -1,9 +1,9 @@
 {
-  "status": "rejected",
+  "status": "listed",
   "repo": "didslima/PokeV-Recomp",
   "name": "PokeV-Recomp",
-  "game": null,
-  "origin": null,
+  "game": "Pokémon Violet",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [
@@ -27,5 +27,5 @@
       "no license"
     ]
   },
-  "reason": "It's a launcher, not a recomp of a game."
+  "listed_by": "recomplauncher"
 }

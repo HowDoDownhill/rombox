@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "SecondCoat/second-coat-london",
+  "name": "second-coat-london",
+  "game": "The Getaway",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A new and free engine for the game The Getaway (PS2)",
+    "license": "NOASSERTION",
+    "stars": 47,
+    "release": "v0.6.3",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "getaway-tool-windows-x86_64.zip",
+      "linux": "getaway-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

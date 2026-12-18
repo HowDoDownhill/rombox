@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "omf2097/openomf",
+  "name": "openomf",
+  "game": "One Must Fall 2097",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "One Must Fall 2097 Remake",
+    "license": "MIT",
+    "stars": 514,
+    "release": "latest",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "openomf_0.8.7-257-fdd3f562_windows.zip",
+      "linux": "openomf_0.8.7-257-fdd3f562_linux_amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

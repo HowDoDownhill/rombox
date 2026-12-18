@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "PeterRichardsonGolf/Halo-CE-Arena-Evolved",
+  "name": "Halo-CE-Arena-Evolved",
+  "game": "Halo: Combat Evolved",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Halo CE: Arena Evolved — releases and issue tracker. Halo: Combat Evolved with modern quality of life, on any PC.",
+    "license": "AGPL-3.0",
+    "stars": 36,
+    "release": "v1.0.0-rc12.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "arena-evolved-1.0.0-rc12.1-server-windows-x64.zip",
+      "linux": "arena-evolved-1.0.0-rc12.1-linux64-arch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Wario-Land-II-Recomp",
+  "name": "Wario-Land-II-Recomp",
+  "game": "Wario Land II",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A fan-made recompilation of Wario Land II for Game Boy Color. Requires the user's own legally obtained ROM. No copyrighted ROM or Nintendo assets are included. Supports fullscreen with Alt+Enter, keyboard controls, and community contributions. Switch 2 support may be considered.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "recomp",
+    "released": "2026-08-28",
+    "files": {
+      "windows": "Wario.Land.II.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

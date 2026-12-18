@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Xanfre/T2Fix",
+  "name": "T2Fix",
+  "game": "Thief II: The Metal Age",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A Thief II: The Metal Age patcher and installer",
+    "license": "MIT",
+    "stars": 53,
+    "release": "v1.29-2026-11-24",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "T2Fix_1.29-2026-11-24.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

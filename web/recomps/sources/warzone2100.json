@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Warzone2100/warzone2100",
+  "name": "warzone2100",
+  "game": "Warzone 2100",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Command the forces of The Project in a battle to rebuild the world after mankind has been nearly destroyed by nuclear missiles. A 100% free and open source real-time strategy game for Windows, macOS, Linux, BSD+",
+    "license": "GPL-3.0",
+    "stars": 4100,
+    "release": "4.7.0",
+    "released": "2026-04-07",
+    "files": {
+      "windows": "warzone2100_win_x64_archive.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

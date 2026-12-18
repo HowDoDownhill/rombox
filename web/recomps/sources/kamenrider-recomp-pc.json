@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "indrasundanese/KamenRider-Recomp-PC",
   "name": "KamenRider-Recomp-PC",
   "game": "Kamen Rider: Memory of Heroez",
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

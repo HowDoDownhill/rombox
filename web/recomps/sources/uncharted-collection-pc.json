@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "zorde23/Uncharted_Collection_PC",
+  "name": "Uncharted_Collection_PC",
+  "game": "Uncharted: The Nathan Drake Collection",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Uncharted: The Nathan Drake Collection (PS4). UC3 at 60 FPS, UC2 playable, UC1 experimental. No game files included.",
+    "license": "GPL-2.0",
+    "stars": 191,
+    "release": "v0.3.9",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "ucndc_pc-v0.3.9-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of FelipePrado0/SpartanPort"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

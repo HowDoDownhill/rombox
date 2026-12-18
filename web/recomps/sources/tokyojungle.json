@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SilvioDiaz/tokyojungle",
+  "name": "tokyojungle",
+  "game": "Tokyo Jungle",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tokyo Jungle Recompiled",
+    "license": "MIT",
+    "stars": 33,
+    "release": "v0.2.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "TokyoJungle-Recompiled-v0.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of LasVola/tokyojungle"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

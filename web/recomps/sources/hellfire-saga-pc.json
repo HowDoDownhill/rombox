@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "thebradshaw/hellfire-saga-pc",
+  "name": "hellfire-saga-pc",
+  "game": "Sonic the HellFire Saga",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Ports of one of the best Sonic hacks ever. ",
+    "license": null,
+    "stars": 15,
+    "release": "v1.3.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "hellfire-saga-pc-windows-x64.zip",
+      "linux": "hellfire-saga-pc-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

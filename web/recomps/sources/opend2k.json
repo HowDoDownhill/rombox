@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "OpenD2K/opend2k",
+  "name": "opend2k",
+  "game": "Dune 2000",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native open-source rebuild of Dune 2000 (1998) for macOS, Windows, Linux, Android and iOS — not OpenRA; needs your own game data",
+    "license": "GPL-3.0",
+    "stars": 552,
+    "release": "v0.0.6",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "OpenD2K-0.0.6-windows-x64.zip",
+      "linux": "OpenD2K-0.0.6-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "STJr/SRB2",
+  "name": "SRB2",
+  "game": "Sonic Robo Blast 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SRB2 2.2 Public (GitLab Mirror)",
+    "license": "GPL-2.0",
+    "stars": 581,
+    "release": "SRB2_release_2.2.15",
+    "released": "2025-01-26",
+    "files": {
+      "windows": "SRB2-v2215-Installer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

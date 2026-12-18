@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TheForceEngine/TheForceEngine",
+  "name": "TheForceEngine",
+  "game": "Star Wars: Dark Forces",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Modern \"Jedi Engine\" replacement supporting Dark Forces, mods, and in the future Outlaws.",
+    "license": "GPL-2.0",
+    "stars": 1201,
+    "release": "v.1.30.000",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "TheForceEngine-v1.30.000.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

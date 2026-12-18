@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "razzconnect/basara4-native-pc",
   "name": "basara4-native-pc",
   "game": "Sengoku Basara 4 Sumeragi",
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

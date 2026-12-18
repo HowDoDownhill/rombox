@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "krprojecthts/Bleach-HTS7-Releases",
+  "name": "Bleach-HTS7-Releases",
+  "game": "Bleach: Heat the Soul 7",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bleach: Heat the Soul 7 PC Native Recompilation Releases",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v1.02.9",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "Bleach_HTS7_v1.02.9_patch.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

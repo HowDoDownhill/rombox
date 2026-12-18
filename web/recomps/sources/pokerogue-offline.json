@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PokeRogue-Offline/pokerogue-offline",
+  "name": "pokerogue-offline",
+  "game": "PokéRogue",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Offline PokeRogue App",
+    "license": null,
+    "stars": 23,
+    "release": "v1.12.3.0-421",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "PokeRogueOffline.exe",
+      "linux": "PokeRogueOffline.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

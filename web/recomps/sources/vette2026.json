@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PlasticCog/Vette2026",
+  "name": "Vette2026",
+  "game": "Vette!",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Vette! Source Port",
+    "license": null,
+    "stars": 8,
+    "release": "v0.10.0",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "vette2026-0.10.0-windows-x64.zip",
+      "linux": "vette2026-0.10.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

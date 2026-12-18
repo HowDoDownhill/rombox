@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "privacymatters42069-del/PokiNative",
+  "name": "PokiNative",
+  "game": "Pokémon Scarlet and Pokémon Violet Double Pack",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A fork of KarPur by Grunttanamo, A Native Windows port of Pokémon Scarlet/Violet (Switch) Aiming to fix AMD and Intel gpus, static recompilation, built on LAS Recomp and TotK Recomp. No game files included.",
+    "license": "MIT",
+    "stars": 100,
+    "release": "0.7.5",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "PokiNative-0.7.5-Windows-x64.zip",
+      "linux": "PokiNative-0.7.5-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of Grunttanamo/KarPur",
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "grovdata/RodLegacy",
   "name": "RodLegacy",
   "game": "Street Rod; Street Rod 2",
-  "origin": null,
+  "origin": "amiga",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

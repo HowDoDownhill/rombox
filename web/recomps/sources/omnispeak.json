@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "sulix/omnispeak",
+  "name": "omnispeak",
+  "game": "Commander Keen: Goodbye Galaxy!",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open-source re-implementation of \"Commander Keen in Goodbye Galaxy\"",
+    "license": "GPL-2.0",
+    "stars": 323,
+    "release": "1.2preview",
+    "released": "2024-12-16",
+    "files": {
+      "windows": "omnispeak-modding-preview.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

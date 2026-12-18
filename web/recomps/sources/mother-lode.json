@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Vedsuvius/mother-lode",
+  "name": "mother-lode",
+  "game": "Mega Man Legends 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Enhanced port of MML2",
+    "license": "MIT",
+    "stars": 6,
+    "release": "0.2.2",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "motherlode-0.2.2-windows.zip",
+      "linux": "motherlode-0.2.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

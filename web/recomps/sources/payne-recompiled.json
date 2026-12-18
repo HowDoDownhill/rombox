@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "endmgs/payne-recompiled",
+  "name": "payne-recompiled",
+  "game": "Max Payne",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native Windows recompilation of Max Payne (Xbox). Bring your own disc image.",
+    "license": null,
+    "stars": 24,
+    "release": "v1.0.0",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "PayneRecompiled-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of phobos665/payne-recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

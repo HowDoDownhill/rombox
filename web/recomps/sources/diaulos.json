@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "team-hippodrome/diaulos",
+  "name": "diaulos",
+  "game": "Pokémon Stadium 2",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC port of an of the Sequel of a 3D Monster Battling Simulator, with transfer pak support and enhancements.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.0.2",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "diaulos-windows-x64-v0.0.2.zip",
+      "linux": "diaulos-linux-x86_64-v0.0.2.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

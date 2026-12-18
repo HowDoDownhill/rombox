@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kylofon/testdrive2-enhanced",
   "name": "testdrive2-enhanced",
   "game": "The Duel: Test Drive II",
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

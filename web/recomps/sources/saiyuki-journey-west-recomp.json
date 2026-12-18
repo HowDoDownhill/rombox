@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "LUUKASR1/saiyuki-journey-west-recomp",
+  "name": "saiyuki-journey-west-recomp",
+  "game": "Saiyuki: Journey West",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Saiyuki: Journey West (PS1) - tradução PT-BR + port nativo (PSXRecomp) para Windows e Android: widescreen, 60 fps, texturas e texto em HD. PT-BR translation + native remaster.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.2.0",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "Saiyuki-PTBR-Remaster-v1.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

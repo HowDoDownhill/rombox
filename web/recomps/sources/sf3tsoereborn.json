@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "updeshxp/SF3TSOEReborn",
+  "name": "SF3TSOEReborn",
+  "game": "Street Fighter III: 3rd Strike Online Edition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of SFIII 3rd Strike Online Edition (XBLA) for Windows and Linux, built on the ReXGlue SDK. ",
+    "license": "MIT",
+    "stars": 30,
+    "release": "v0.2.0-beta",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "sf3tsoereborn-tu-v0.2.0-beta-win-amd64.zip",
+      "linux": "sf3tsoereborn-tu-v0.2.0-beta-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of birabittoh/TheDarknessReborn"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

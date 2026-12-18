@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MatzeLoCal/NOLF2",
   "name": "NOLF2",
   "game": "No One Lives Forever 2: A Spy in H.A.R.M.'s Way",
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

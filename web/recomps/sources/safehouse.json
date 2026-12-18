@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "FridiNaTor1/SafeHouse",
   "name": "SafeHouse",
   "game": "The Sly Trilogy",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

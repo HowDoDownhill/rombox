@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "gminustwo/spaceship3",
+  "name": "spaceship3",
+  "game": "Pikmin 3 Deluxe",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Pikmin 3 Deluxe recompiled for PC: Windows, Linux and the Steam Deck. Bring your own copy.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.0.2",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Spaceship3-v0.0.2-windows.zip",
+      "linux": "Spaceship3-v0.0.2-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

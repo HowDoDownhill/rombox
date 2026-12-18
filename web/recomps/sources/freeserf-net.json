@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Pyrdacor/freeserf.net",
+  "name": "freeserf.net",
+  "game": "The Settlers",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Settlers 1 clone written in C#",
+    "license": "GPL-3.0",
+    "stars": 185,
+    "release": "v2.2.13",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Freeserf.net-Windows.zip",
+      "linux": "Freeserf.net-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

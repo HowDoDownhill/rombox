@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "atsb/BurgerDoom",
   "name": "BurgerDoom",
   "game": "Doom",
-  "origin": null,
+  "origin": "other",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "fork of BodbDearg/phoenix_doom"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

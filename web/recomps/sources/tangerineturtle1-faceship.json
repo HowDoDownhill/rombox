@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "tangerineturtle1/Faceship",
+  "name": "Faceship",
+  "game": "Super Mario Galaxy 2",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 340,
+    "release": "v1.0.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Starship-Setup-v1.0.0-windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

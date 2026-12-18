@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "BluetufieBugado/BotW-Native-Plus",
+  "name": "BotW-Native-Plus",
+  "game": "The Legend of Zelda: Breath of the Wild",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Breath of the Wild (Wii U, v1.5.0) statically recompiled to a native Windows program with a Vulkan renderer. ",
+    "license": "MIT",
+    "stars": 24,
+    "release": "Release",
+    "released": "2026-10-29",
+    "files": {
+      "windows": "BotW-Native-Plus-v0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of ryderclanky/BotW-Native"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

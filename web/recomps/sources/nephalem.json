@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Ald3b4r4n/Nephalem",
+  "name": "Nephalem",
+  "game": "Diablo",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC and Android port (source recompilation) of Diablo (1996) and Hellfire, based on DevilutionX, with a Kotlin launcher, cheat panel and AMD FSR",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v1.4.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Nephalem-1.4.0-windows-portable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

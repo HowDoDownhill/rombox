@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "GrognardsFromHell/TemplePlus",
   "name": "TemplePlus",
   "game": "The Temple of Elemental Evil",
@@ -23,5 +23,5 @@
       "only installers"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

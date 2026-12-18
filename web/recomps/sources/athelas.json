@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "shagg88/athelas",
+  "host": "gitlab.com",
+  "name": "Athelas",
+  "game": "The Lord of the Rings: The Fellowship of the Ring / The Two Towers / The Return of the King",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 1,
+    "release": "1.9.18",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "Athelas-1.9.18.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

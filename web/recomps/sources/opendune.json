@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "OpenDUNE/OpenDUNE",
+  "name": "OpenDUNE",
+  "game": "Dune II: The Building of a Dynasty",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "DUNE, REINVENTED",
+    "license": "GPL-2.0",
+    "stars": 1710,
+    "release": "0.9",
+    "released": "2018-05-25",
+    "files": {
+      "windows": "opendune-0.9-windows-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

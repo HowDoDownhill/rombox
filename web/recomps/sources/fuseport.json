@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "RichardJames571/fuseport",
+  "name": "fuseport",
+  "game": "Dragon Ball Fusions",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v0.5.2",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "fuseport-v0.5.2-x64-windows.zip",
+      "linux": "fuseport-v0.5.2-x64-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

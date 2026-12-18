@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "OpenOP2/OpenOP2",
+  "name": "OpenOP2",
+  "game": "Outpost 2: Divided Destiny",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenOP2 is a re-implementation of the gameplay inspired by colony building games like Outpost 2, using the OpenRA engine. The gameplay follows the colony simulation and combat flow, concepts and gameplay mechanics. It features the modernized controls and customization of the OpenRA engine. Find us in",
+    "license": "GPL-3.0",
+    "stars": 19,
+    "release": "20210823",
+    "released": "2021-08-24",
+    "files": {
+      "windows": "OpenOP2-20210823-x64.exe",
+      "linux": "OpenOP2-20210823-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

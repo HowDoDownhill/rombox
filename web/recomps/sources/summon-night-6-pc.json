@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ACGNnsj/summon-night-6-pc",
+  "name": "summon-night-6-pc",
+  "game": "Summon Night 6: Lost Borders",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental native Windows port of Summon Night 6: Lost Borders (PS4 CUSA04105 Chinese 1.00) — the game executable runs on x86-64 with an HLE PS4 runtime and vendored shadPS4 GPU core. Boots to title, menu works.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-11-15",
+    "files": {
+      "windows": "Summon-Night-6-Lost-Borders-PC-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

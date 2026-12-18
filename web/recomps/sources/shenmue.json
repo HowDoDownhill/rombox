@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "LemonHaze420/shenmue",
+  "name": "shenmue",
+  "game": "Shenmue I & II",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Shenmue I & II C++ reimplementation/decompilation and tooling",
+    "license": "NOASSERTION",
+    "stars": 88,
+    "release": "pc-b279de6ac7d3e6319ba910705ebcc1ee1d1a4f49cc4598cf93dc0119de559d1c",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "shenmue-pc.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

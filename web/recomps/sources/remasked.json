@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "OTPR26/ReMasked",
+  "name": "ReMasked",
+  "game": "The Legend of Zelda: Majora's Mask 3D",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Majora ReMasked. Single-screen Majora’s Mask 3D for Android, Windows, Linux and macOS, with optional player model mods.",
+    "license": "GPL-2.0",
+    "stars": 86,
+    "release": "v0.4.7",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "Majora-ReMasked-0.4.6-Windows-x64-Hotfix.zip",
+      "linux": "Majora-ReMasked-0.4.6-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of tgacquin/mm3d-dekui"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

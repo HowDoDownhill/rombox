@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "MarquitoK/TTTRecomp",
+  "name": "TTTRecomp",
+  "game": "Dragon Ball Z: Tenkaichi Tag Team",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "DBZ TTT Recomp C++",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v1.1.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "TTTRecomp-Setup-v1.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

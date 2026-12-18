@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "VirtuaQuest/Anarchy-Reigns-Supreme",
+  "name": "Anarchy-Reigns-Supreme",
+  "game": "Anarchy Reigns",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "this is a xbox 360 recomp of the Platinum games forgotten game Anarchy Reigns published by Sega. This game was a sequel to Mad World on the Wii and this game was quickly forgotten after release. This is a stylish 3d arena fighter game with a lot of cool characters and designs that few people actually got to experience. ",
+    "license": "GPL-3.0",
+    "stars": 30,
+    "release": "v0.2.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Anarchy-Reigns-Supreme-v0.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

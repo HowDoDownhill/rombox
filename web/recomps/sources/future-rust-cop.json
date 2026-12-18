@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RadiatorTwo/future_rust_cop",
+  "name": "future_rust_cop",
+  "game": "Future Cop: L.A.P.D.",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 50,
+    "release": "v0.19.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "fcop-v0.19.0-windows-x64.zip",
+      "linux": "fcop-v0.19.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

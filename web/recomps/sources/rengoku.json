@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "NeonLightning/rengoku",
+  "name": "rengoku",
+  "game": "Rengoku: The Tower of Purgatory",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Linux and Windows port of Rengoku: The Tower of Purgatory for PSP. Build locally from your own US ISO with the bundled launcher and SDK.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.5.3",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "rengoku-v0.5.3-windows-x86_64.zip",
+      "linux": "rengoku-v0.5.3-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ErikBergamim/ben10-vilgax-attacks-recomp",
+  "name": "ben10-vilgax-attacks-recomp",
+  "game": "Ben 10 Alien Force: Vilgax Attacks",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompilação estática experimental de Ben 10: Alien Force – Vilgax Attacks para Linux usando o SDK ReXGlue. Em desenvolvimento; requer arquivos de uma cópia própria do jogo.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.0-dx12",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Ben10-Vilgax-Attacks-DX12-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

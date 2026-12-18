@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "wlfn1116/OpenTyrian2000-Engaged",
+  "name": "OpenTyrian2000-Engaged",
+  "game": "Tyrian 2000",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open-source port of the DOS shoot-'em-up Tyrian 2000, with added 16:9 widescreen support, display-rate motion, an Endless roguelite mode and online cross-platform play available across all modes",
+    "license": "GPL-3.0",
+    "stars": 42,
+    "release": "1.5.3",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "OpenTyrian2000-Engaged-Windows-x86_64.7z",
+      "linux": "OpenTyrian2000-Engaged-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

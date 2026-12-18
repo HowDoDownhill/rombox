@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "drizztdourden08/relic-of-the-past",
   "name": "relic-of-the-past",
   "game": "The Legend of Zelda: A Link to the Past",
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

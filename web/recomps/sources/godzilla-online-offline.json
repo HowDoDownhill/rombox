@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ONLYUSEmeFEET/godzilla-online-offline",
+  "name": "godzilla-online-offline",
+  "game": "Godzilla Online",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Godzilla Online (1998) v0.71 - Offline-Only Preservation, Engine Fixes, Bot AI & Game Modes",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.4.5",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "godzilla-online-offline-v0.4.5-windows-x86.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

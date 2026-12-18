@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Tacitts/BeanDreamsRecomp",
   "name": "BeanDreamsRecomp",
   "game": "Bean Dreams",
-  "origin": null,
+  "origin": "mobile",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

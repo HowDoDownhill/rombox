@@ -1,6 +1,11 @@
 """Finds recomps RomBox doesn't list yet and writes a source file for each, marked "new".
 
     python tools/recomps/discover.py [--limit N] [--max-new N] [--skip-searches]
+    python tools/recomps/discover.py --recomplauncher-only [--max-new N]
+
+RomBox lists everything on RecompLauncher's published list (decided 2026-12-18). The nightly sync
+runs with --recomplauncher-only on main, and review.py lists what it writes without a person. The
+search below runs on the pull request branch and leaves RecompLauncher's repositories to the sync.
 
 Where it looks:
   - GitHub repositories with a recomplauncher.json or .recomp.json (each project's own description)
@@ -8,8 +13,6 @@ Where it looks:
   - GitHub repositories tagged recomp, n64recomp, static-recompilation, recompilation or pc-port
   - GitHub repositories with recomp, recompiled, decomp, pc port and similar words in their name or
     description (NAME_SEARCHES), each search split by creation date past GitHub's 1,000 results
-  - the repository names in RecompLauncher's published list (names only; RomBox's own tools fetch
-    and check every release)
   - GitLab projects with those topics, or "recomp" or "recompiled" in their name or description
     (GitLab.com has no code search open to everyone, so files can't be searched for there)
   - open issues on RomBox's repository labelled recomp-request or recomp-listing, with a GitHub or
@@ -77,6 +80,8 @@ NAME_SEARCHES = [
 # Repositories looked at and passed over (no build yet, gone, refused) are looked at again after
 # this many days, so wide searches don't spend each night on the same ones.
 CHECKED_FILE = WEB / "checked.json"
+# The sync's own record, so it and the search, on different branches, never change the same file.
+CHECKED_RECOMPLAUNCHER_FILE = WEB / "checked-recomplauncher.json"
 RECHECK_DAYS = 14
 
 GITLAB_TOPICS = ["recomp", "n64recomp", "static-recompilation", "recompilation", "pc-port"]
@@ -197,18 +202,6 @@ def gather_repositories(github, args, report):
         run_searches(REPOSITORY_SEARCHES, lambda query: github.search("repositories", query, args.limit),
                      lambda item: item["full_name"], "repositories")
         run_searches(NAME_SEARCHES, github.search_by_date, lambda item: item["full_name"], "repositories")
-        try:
-            listed = fetch(RECOMPLAUNCHER_LIST, {"User-Agent": USER_AGENT}) or {}
-            count = 0
-            for app in listed.get("apps", []):
-                repo = app.get("repo")
-                if isinstance(repo, str) and re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
-                    add(repo, "recomplauncher list", "gitlab.com" if "gitlab" in str(app.get("host", "")) else "github.com")
-                    count += 1
-            report.append(f"- RecompLauncher's list: {count} repositories")
-        except (urllib.error.URLError, ValueError) as error:
-            print(f"  RecompLauncher's list couldn't be read ({error}); skipped", file=sys.stderr)
-            report.append("- RecompLauncher's list: couldn't be read")
         gitlab = forge("gitlab.com")
         # GitLab rate-limits anonymous searches for minutes at a time. When it does, its
         # searches wait for the next run and GitHub's go ahead.
@@ -250,6 +243,23 @@ def gather_repositories(github, args, report):
     return found
 
 
+def recomplauncher_repositories():
+    """{repo_key: {"repo", "host", "why"}} for every repository on RecompLauncher's published list.
+    Empty when the list can't be read."""
+    try:
+        listed = fetch(RECOMPLAUNCHER_LIST, {"User-Agent": USER_AGENT}) or {}
+    except (urllib.error.URLError, ValueError) as error:
+        print(f"  RecompLauncher's list couldn't be read ({error})", file=sys.stderr)
+        return {}
+    found = {}
+    for app in listed.get("apps", []):
+        repo = app.get("repo")
+        if isinstance(repo, str) and re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo):
+            host = "gitlab.com" if "gitlab" in str(app.get("host", "")) else "github.com"
+            found[repo_key(repo, host)] = {"repo": repo, "host": host, "why": ["recomplauncher list"]}
+    return found
+
+
 def read_recomp_json(client, repo, branch):
     data = client.file_at(repo, branch, ".recomp.json")
     try:
@@ -264,13 +274,15 @@ def main():
     parser.add_argument("--limit", type=int, default=1000, help="results read per search")
     parser.add_argument("--max-new", type=int, default=40, help="new candidates written per run, to keep each review short")
     parser.add_argument("--skip-searches", action="store_true", help="only read requests")
+    parser.add_argument("--recomplauncher-only", action="store_true", help="only RecompLauncher's list (the nightly sync)")
     args = parser.parse_args()
 
     github = GitHub()
     igdb = Igdb()
     sources = read_sources()
     known = {repo_key(source.get("repo", ""), source.get("host")) for source in sources.values()}
-    checked = json.loads(CHECKED_FILE.read_text(encoding="utf-8")) if CHECKED_FILE.exists() else {}
+    checked_file = CHECKED_RECOMPLAUNCHER_FILE if args.recomplauncher_only else CHECKED_FILE
+    checked = json.loads(checked_file.read_text(encoding="utf-8")) if checked_file.exists() else {}
     today = datetime.date.today()
     recent = {key for key, value in checked.items()
               if (today - datetime.date.fromisoformat(value["checked"])).days < RECHECK_DAYS}
@@ -279,7 +291,12 @@ def main():
         checked[key] = {"checked": today.isoformat(), "why": why}
     taken = set(sources)
     searches = []
-    found = gather_repositories(github, args, searches)
+    on_their_list = recomplauncher_repositories()
+    if args.recomplauncher_only:
+        found = on_their_list
+        searches.append(f"- RecompLauncher's list: {len(found)} repositories")
+    else:
+        found = {key: item for key, item in gather_repositories(github, args, searches).items() if key not in on_their_list}
 
     # Requests first, then the repositories found by the most searches. A search counts once per
     # repository: a code search returns a file per fork and per copy, which would push repositories
@@ -416,7 +433,7 @@ def main():
         report += ["", "GitHub's rate limit stopped this run early. The repositories it didn't get to wait for the next run."]
     report += ["", "## Searches", ""] + searches + ["", "Skipped: " + ", ".join(f"{count} {why}" for why, count in skipped.items())]
     BUILD.mkdir(parents=True, exist_ok=True)
-    CHECKED_FILE.write_text(json.dumps(dict(sorted(checked.items())), indent=1) + "\n", encoding="utf-8", newline="\n")
+    checked_file.write_text(json.dumps(dict(sorted(checked.items())), indent=1) + "\n", encoding="utf-8", newline="\n")
     (BUILD / "discovery.md").write_text("\n".join(report) + "\n", encoding="utf-8", newline="\n")
     print(f"{len(written)} new candidate(s); report in {BUILD / 'discovery.md'}")
     return 0

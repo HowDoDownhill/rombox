@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "danekon1/monado-next",
   "name": "monado-next",
   "game": "Xenoblade Chronicles: Definitive Edition",
@@ -23,5 +23,5 @@
       "console still on sale"
     ]
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

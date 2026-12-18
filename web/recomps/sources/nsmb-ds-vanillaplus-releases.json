@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "xcoffeetommyx/NSMB-DS-VanillaPlus-Releases",
+  "name": "NSMB-DS-VanillaPlus-Releases",
+  "game": "New Super Mario Bros.",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Public patch releases for New Super Mario Bros. DS: Vanilla+. USA A2DE xdelta; no ROMs or project source.",
+    "license": null,
+    "stars": 34,
+    "release": "native-v1.7",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "NSMB-VanillaPlus-Offline-Builder.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

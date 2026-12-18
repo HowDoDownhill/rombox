@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "OpenReliant/openreliant",
+  "name": "openreliant",
+  "game": "StarLancer",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open-source reimplementation of StarLancer's engine, in Zig on SDL3. Needs your own copy of the game.",
+    "license": "MPL-2.0",
+    "stars": 62,
+    "release": "v1.1.0-rc.8",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "openreliant-v1.1.0-rc.8-windows-x86_64.zip",
+      "linux": "openreliant-v1.1.0-rc.8-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

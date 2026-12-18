@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Dima353/heroes_lore_decomp",
   "name": "heroes_lore_decomp",
   "game": "Heroes Lore: Wind of Soltia",
-  "origin": null,
+  "origin": "mobile",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

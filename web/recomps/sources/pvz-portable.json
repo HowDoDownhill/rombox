@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "wszqkzqk/PvZ-Portable",
+  "name": "PvZ-Portable",
+  "game": "Plants vs. Zombies",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A cross-platform reimplementation of Plants vs. Zombies by the community. Aiming to bring 100% authentic experience of GOTY edition.",
+    "license": "LGPL-3.0",
+    "stars": 1037,
+    "release": "0.3.2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "pvz-portable-windows-msvc-x64-static.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

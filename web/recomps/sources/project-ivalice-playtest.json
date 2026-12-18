@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "peachpuppy/Project-Ivalice-Playtest",
+  "name": "Project-Ivalice-Playtest",
+  "game": "Final Fantasy Tactics A2: Grimoire of the Rift",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Final Fantasy Tactics A2 as a native PC game, built from your own copy. Optional 16:9 widescreen mode.",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "release": "v0.4.5",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "Project-Ivalice-Playtest.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

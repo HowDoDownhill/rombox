@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "viewizard/astromenace",
+  "name": "astromenace",
+  "game": "AstroMenace",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Hardcore 3D space scroll-shooter with spaceship upgrade possibilities.",
+    "license": "NOASSERTION",
+    "stars": 300,
+    "release": "v1.4.3",
+    "released": "2025-02-09",
+    "files": {
+      "windows": "astromenace-win-1.4.3.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

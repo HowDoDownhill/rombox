@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "stefanhendriks/Dune-II---The-Maker",
+  "name": "Dune-II---The-Maker",
+  "game": "Dune II",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A remake of the classic Dune 2 - The Building of a Dynasty (by Westwood Studios) with several enhancements. Like: higher screenresolutions, zooming, multiselect, skirmish play, etc.",
+    "license": "NOASSERTION",
+    "stars": 382,
+    "release": "bleeding-edge-a16bc4eff",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "d2tm-windows-a16bc4eff.zip",
+      "linux": "d2tm-linux-a16bc4eff.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

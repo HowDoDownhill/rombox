@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Try/OpenGothic",
+  "name": "OpenGothic",
+  "game": "Gothic 2: Night of the Raven",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Reimplementation of Gothic 2 Notr",
+    "license": "MIT",
+    "stars": 1717,
+    "release": "opengothic-v1.0.4259",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "opengothic_1.0.4259_win_x64.zip",
+      "linux": "opengothic_1.0.4259_linux_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

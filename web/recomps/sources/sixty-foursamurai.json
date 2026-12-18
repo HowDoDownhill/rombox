@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RaddSpencer/Sixty-FourSamurai",
+  "name": "Sixty-FourSamurai",
+  "game": "Samurai Shodown 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of the Samurai Shodown 64 games for Hyper Neogeo 64",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v0.1.0-beta-2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "SixtyFourSamurai-0.1.0-beta-2-Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

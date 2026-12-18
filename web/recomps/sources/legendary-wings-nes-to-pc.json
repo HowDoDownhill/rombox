@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "retroreplay82/Legendary-Wings-NES-to-PC",
+  "name": "Legendary-Wings-NES-to-PC",
+  "game": "Legendary Wings",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native Windows port of Legendary Wings with revamped artwork and faithful gameplay. Requires your own compatible NES ROM; no ROM or extracted ROM assets included.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.0-beta.1",
+    "released": "2026-10-05",
+    "files": {
+      "windows": "LegendaryWings-windows-x64-beta.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

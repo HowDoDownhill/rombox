@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Veemyu/strahlender-xnu",
+  "name": "strahlender-xnu",
+  "game": "Pokémon Brilliant Diamond",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 175,
+    "release": "installer-v0.1.6",
+    "released": "2026-11-05",
+    "files": {
+      "windows": "Strahlender-Installer-x86_64.exe",
+      "linux": "Strahlender-Installer-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

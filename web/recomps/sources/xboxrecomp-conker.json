@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Txukie/xboxrecomp-conker",
+  "name": "xboxrecomp-conker",
+  "game": "Conker: Live & Reloaded",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bring-up experimental de Conker: Live & Reloaded mediante recompilación estática de Xbox original",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v0.7.0",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "Conker-Recomp-0.7.0-windows-x86_64.zip",
+      "linux": "Conker-Recomp-0.7.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of codepdbh/xboxrecomp-conker"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

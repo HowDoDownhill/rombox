@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "omenhachi/geometry-wars-2-pc-plus",
+  "name": "Geometry Wars 2 PC Plus",
+  "game": "Geometry Wars: Retro Evolved 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Geometry Wars: Retro Evolved 2 on PC with real mouse aim, keyboard prompts and controls screens. Based on saulob's static recompilation port.",
+    "license": "GPL-2.0",
+    "stars": 21,
+    "release": "v2.0.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "GeometryWarsRetroEvolved2-v2.0.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of saulob/geometry-wars-retro-evolved-2-recompiled"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "andusro5-sketch/creatures-recomp",
   "name": "creatures-recomp",
   "game": "Creatures",
-  "origin": null,
+  "origin": "other",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

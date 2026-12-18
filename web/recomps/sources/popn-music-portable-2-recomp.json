@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "rising-flow/popn-music-portable-2-recomp",
+  "name": "popn-music-portable-2-recomp",
+  "game": "Pop'n Music Portable 2",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Projeto pessoal: recompilação nativa de Pop'n Music Portable 2 (ULJM05959) para Windows x64 (e futuramente Android) com configuração independente de timing/offset e controles Arcade 1000 Hz (BYOD).",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "popn2-recomp-v0.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

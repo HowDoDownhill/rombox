@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Real-Gecko/zero-tolerance",
+  "name": "zero-tolerance",
+  "game": "Zero Tolerance",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 11,
+    "release": "1.0.1",
+    "released": "2026-11-23",
+    "files": {
+      "windows": "zt-1.0.1-Windows-x64.zip",
+      "linux": "zt-1.0.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

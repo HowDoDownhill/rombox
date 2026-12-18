@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "XiONDiGiTaL/EmblemWeave",
   "name": "EmblemWeave",
   "game": "Fire Emblem: Fortune's Weave",
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

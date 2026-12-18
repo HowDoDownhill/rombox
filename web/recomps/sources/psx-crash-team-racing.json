@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/psx-crash-team-racing",
+  "name": "psx-crash-team-racing",
+  "game": "Crash Team Racing",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC-native PSX port of Crash Team Racing, built on psxport.",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.2.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "CTR__Crash_Team_Racing_Revamped-v0.2.1-windows-x86_64.zip",
+      "linux": "CTR__Crash_Team_Racing_Revamped-v0.2.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

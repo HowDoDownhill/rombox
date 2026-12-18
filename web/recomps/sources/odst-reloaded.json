@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "madebyjordan/odst-reloaded",
   "name": "odst-reloaded",
   "game": "Halo 3: ODST",
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "afkarxyz/PistonPort",
+  "name": "PistonPort",
+  "game": "Cars 3: Driven to Win",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native Windows x64 port of Cars 3: Driven to Win (PS4).",
+    "license": "GPL-2.0",
+    "stars": 22,
+    "release": "v1.1.14",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "PistonPort-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of FelipePrado0/SpartanPort"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

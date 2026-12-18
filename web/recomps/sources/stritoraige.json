@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "slex2jf/STRITORAIGE",
+  "name": "STRITORAIGE",
+  "game": "Streets of Rage",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.1.0-experimental",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "STRITORAIGE-Windows.zip",
+      "linux": "STRITORAIGE-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

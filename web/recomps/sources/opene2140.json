@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "OpenE2140/OpenE2140",
+  "name": "OpenE2140",
+  "game": "Earth 2140",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Remake of Earth 2140 using OpenRA.",
+    "license": "GPL-3.0",
+    "stars": 82,
+    "release": "release-20261122",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "OpenE2140-release-20261122-x64.exe",
+      "linux": "OpenE2140-release-20261122-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

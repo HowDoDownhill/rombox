@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "miibrito92/slave-zero-modern",
+  "name": "slave-zero-modern",
+  "game": "Slave Zero",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Modern Direct3D 11 renderer and launcher for Slave Zero (1999): native 4K, widescreen, CRT filters, HD textures, in-game settings. Windows and Linux (Proton), GOG and Steam.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.2.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "SlaveZero-Modern-v0.2.0-Windows-x64.zip",
+      "linux": "SlaveZero-Launcher-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

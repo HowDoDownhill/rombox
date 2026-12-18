@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RadiatorTwo/rust_pod_gold",
+  "name": "rust_pod_gold",
+  "game": "POD Gold",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "release": "v0.11.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "rust_pod_gold-v0.11.0-windows-x64.zip",
+      "linux": "rust_pod_gold-v0.11.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

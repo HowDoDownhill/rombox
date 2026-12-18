@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "topaxi/OpenAntiGrav",
+  "name": "OpenAntiGrav",
+  "game": "Wipeout Pulse",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "Apache-2.0",
+    "stars": 53,
+    "release": "nightly",
+    "released": "2026-10-07",
+    "files": {
+      "windows": "OpenAntiGrav-nightly-20261218-3f61cad-windows-x86_64.zip",
+      "linux": "OpenAntiGrav-nightly-20261218-3f61cad-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

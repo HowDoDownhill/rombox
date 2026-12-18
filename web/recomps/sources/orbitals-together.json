@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "sinedgiveaways/Orbitals-Together",
+  "name": "Orbitals-Together",
+  "game": "Orbitals",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 19,
+    "release": "v0.6.20",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "orbitals-together-0.6.20-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

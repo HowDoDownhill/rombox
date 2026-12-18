@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "wootbeer/ortarecomp",
+  "name": "ortarecomp",
+  "game": "Panzer Dragoon Orta",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Panzer Dragoon Orta Recomp and Port",
+    "license": "GPL-3.0",
+    "stars": 101,
+    "release": "v0.1.20",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "OrtaRecomp-v0.1.20-windows-x64.zip",
+      "linux": "OrtaRecomp-v0.1.20-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

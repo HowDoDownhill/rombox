@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Pyrdacor/Ambermoon.net",
+  "name": "Ambermoon.net",
+  "game": "Ambermoon",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Ambermoon rewrite in C#",
+    "license": "GPL-3.0",
+    "stars": 565,
+    "release": "v1.17.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Ambermoon.net-Windows.zip",
+      "linux": "Ambermoon.net-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

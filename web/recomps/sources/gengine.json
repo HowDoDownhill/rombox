@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kromenak/gengine",
   "name": "gengine",
   "game": "Gabriel Knight 3: Blood of the Sacred, Blood of the Damned",
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

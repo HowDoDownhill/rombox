@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ripleyXLR8/atlantis-native",
+  "name": "atlantis-native",
+  "game": "Atlantis: The Lost Tales",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Rust port of Cryo's Atlantis adventures: The Lost Tales (1997), Atlantis II (1999), Atlantis III (2001) and Atlantis Evolution (2004). Windows, macOS, Linux, PortMaster handhelds and the browser (WebAssembly); bring your own copy (GOG.com, CD, DVD or disc images).",
+    "license": "GPL-3.0",
+    "stars": 24,
+    "release": "v1.0.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "atlantis-native-windows-x64.zip",
+      "linux": "atlantis-native-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Atecep/Crimson-Sea-PC-Port",
+  "name": "Crimson-Sea-PC-Port",
+  "game": "Crimson Sea",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Crimson Sea (2002) for Windows and Linux, featuring enhanced Vulkan rendering, modern camera and controls and HD typography.",
+    "license": "MIT",
+    "stars": 18,
+    "release": "v0.8.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "CrimsonSea-v0.8.0-windows-x86_64.zip",
+      "linux": "CrimsonSea-v0.8.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

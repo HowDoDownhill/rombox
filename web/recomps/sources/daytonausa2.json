@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "wanszai/DaytonaUSA2",
+  "name": "DaytonaUSA2",
+  "game": "Daytona USA 2: Power Edition",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Release Page for Daytona2 multiplayer port",
+    "license": null,
+    "stars": 140,
+    "release": "0.0.18",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "DaytonaUSA2-0.0.18-PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

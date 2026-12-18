@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "OpenDriver2/REDRIVER2",
+  "name": "REDRIVER2",
+  "game": "Driver 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Driver 2 Playstation game reverse engineering effort",
+    "license": "MIT",
+    "stars": 1485,
+    "release": "8.0",
+    "released": "2026-07-02",
+    "files": {
+      "windows": "REDRIVER2_Win32_Release.zip",
+      "linux": "REDRIVER2_Linux_Release.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

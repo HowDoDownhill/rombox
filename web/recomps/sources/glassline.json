@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MoonCellar-Team/Glassline",
   "name": "Glassline",
   "game": "Mirror's Edge",
-  "origin": null,
+  "origin": "mobile",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

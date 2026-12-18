@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BTr-RJ/SuperMonacoDuo-Remix_Recomp",
   "name": "SuperMonacoDuo-Remix_Recomp",
   "game": "Super Monaco GP and Ayrton Senna's Super Monaco GP II",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "NoxiousGit/SporeCreatures-Recomp",
+  "name": "SporeCreatures-Recomp",
+  "game": "Spore Creatures",
+  "origin": "mobile",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Android ARM64 static recompilation and portable Builder for Spore Creatures.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "SporeCreatures-Recomp-Builder-1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

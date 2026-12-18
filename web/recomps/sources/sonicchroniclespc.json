@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "SanicSlopball/SonicChroniclesPC",
+  "name": "SonicChroniclesPC",
+  "game": "Sonic Chronicles: The Dark Brotherhood",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A PC Port of Sonic Chronicles: the Dark Brotherhood with widescreen battles, cheats, and more.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "recomp",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "SonicChroniclesWide_win_c012.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

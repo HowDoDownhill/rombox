@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/TokyoBusGuide--QilinRecomp",
+  "name": "TokyoBusGuide--QilinRecomp",
+  "game": "Tokyo Bus Guide",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.2.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "TokyoBusGuide--QilinRecomp-0.2.1-windows-x64.zip",
+      "linux": "TokyoBusGuide--QilinRecomp-0.2.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

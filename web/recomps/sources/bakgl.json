@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "xavieran/BaKGL",
+  "name": "BaKGL",
+  "game": "Betrayal at Krondor",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Remake of Betrayal at Krondor using OpenGL",
+    "license": "GPL-3.0",
+    "stars": 78,
+    "release": "0.0.2",
+    "released": "2024-12-01",
+    "files": {
+      "windows": "bakgl.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

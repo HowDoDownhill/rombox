@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "GianImpr/Castlevania-Remnants-of-Darkness",
   "name": "Castlevania-Remnants-of-Darkness",
   "game": "Castlevania: Remnants of Darkness",
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "VlcekM/MeitouClient",
+  "name": "MeitouClient",
+  "game": "Kenshi",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source reimplementation of the Kenshi engine in C# / .NET 10 using a custom Vulkan renderer. Needs your own copy of Kenshi.",
+    "license": "GPL-3.0",
+    "stars": 355,
+    "release": "v0.34.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Meitou-0.34.0-win-x64.zip",
+      "linux": "Meitou-0.34.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

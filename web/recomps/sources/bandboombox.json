@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "thomeval/BandBoomBox",
+  "name": "BandBoomBox",
+  "game": "Band BoomBox",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Band BoomBox - An open source, controller friendly, 2D Rhythm game with cooperative multiplayer",
+    "license": "MIT",
+    "stars": 9,
+    "release": "v1.8.2",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Band.BoomBox.1.8.2.Full.Windows64.Songs.v13.zip",
+      "linux": "Band.BoomBox.1.8.2.Full.Linux64.Songs.v13.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

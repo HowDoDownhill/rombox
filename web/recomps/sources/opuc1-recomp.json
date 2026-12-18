@@ -1,5 +1,5 @@
 {
-  "status": "rejected",
+  "status": "listed",
   "repo": "One-Piece-Unlimited-Cruise/opuc1-recomp",
   "name": "One Piece: Unlimited Recompilation Episode 1",
   "game": "One Piece: Unlimited Cruise Episode 1",
@@ -25,5 +25,5 @@
       "only installers"
     ]
   },
-  "reason": "It's a recompiler or toolchain, not a recomp of a game."
+  "listed_by": "recomplauncher"
 }

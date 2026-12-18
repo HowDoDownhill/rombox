@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "paran01d/sturmovik",
+  "name": "sturmovik",
+  "game": "Stormovik: Soviet Attack Fighter SU-25",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A faithful C17 + SDL3 reimplementation of the DOS flight sim Su-25 Stormovik for Linux (bring your own game data)",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "v0.6.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "sturmovik-v0.6.1-windows-x86_64.zip",
+      "linux": "sturmovik-v0.6.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

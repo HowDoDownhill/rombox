@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tgacquin/oot3d-sariaui",
+  "name": "oot3d-sariaui",
+  "game": "The Legend of Zelda: Ocarina of Time 3D",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Single screen, frame interpolation, and integrated randomizer for OOT3D",
+    "license": "GPL-2.0",
+    "stars": 75,
+    "release": "v1.0.0",
+    "released": "2026-11-24",
+    "files": {
+      "windows": "SariaUI-1.0.0-windows-x64.zip",
+      "linux": "SariaUI-1.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/King-of-Fighters-XI",
+  "name": "King-of-Fighters-XI",
+  "game": "The King of Fighters XI",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental project bringing the PS2 version of The King of Fighters XI to Windows, Linux, and Steam Deck using ps2-native-recomp. Goals include native builds, controller support, reliable saves, and AppImage packaging. Requires your own game disc image. Compatibility and performance remain under testing.",
+    "license": "GPL-2.0",
+    "stars": 11,
+    "release": "v1.0.0",
+    "released": "2026-11-05",
+    "files": {
+      "linux": "KOF-XI-Steam-Deck-v0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

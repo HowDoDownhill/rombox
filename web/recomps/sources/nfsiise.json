@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "zaps166/NFSIISE",
+  "name": "NFSIISE",
+  "game": "Need for Speed II: Special Edition",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Need For Speed™ II SE - Cross-platform wrapper with 3D acceleration and TCP protocol!",
+    "license": "MIT",
+    "stars": 808,
+    "release": "v1.4.0",
+    "released": "2024-03-16",
+    "files": {
+      "windows": "nfs2se-win32-v1.4.0.zip",
+      "linux": "nfs2se-linux-x86-v1.4.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

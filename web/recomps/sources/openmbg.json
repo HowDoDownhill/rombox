@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "The-New-Platinum-Team/OpenMBG",
+  "name": "OpenMBG",
+  "game": "Marble Blast Gold",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "MBG but reverse engineered",
+    "license": "MIT",
+    "stars": 22,
+    "release": "2.2.1",
+    "released": "2026-04-25",
+    "files": {
+      "windows": "OpenMBG-Win.zip",
+      "linux": "OpenMBG-Linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Panzerschrek/Chasm-Reverse",
+  "name": "Chasm-Reverse",
+  "game": "Chasm: The Rift",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tools for reverse-engineering of game \"Chasm: The Rift\"",
+    "license": null,
+    "stars": 182,
+    "release": "0.3",
+    "released": "2017-12-03",
+    "files": {
+      "windows": "PanzerChasm.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

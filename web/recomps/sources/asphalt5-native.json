@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mrbaazzman/Asphalt5-Native",
   "name": "Asphalt5-Native",
   "game": "Asphalt 5",
-  "origin": null,
+  "origin": "mobile",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "only installers"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

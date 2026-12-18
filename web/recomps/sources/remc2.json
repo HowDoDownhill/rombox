@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "turican0/remc2",
+  "name": "remc2",
+  "game": "Magic Carpet 2: The Netherworlds",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recode Binary code of game Magic Carpet2 to C/C++ language(remake MC2 for any platform)",
+    "license": null,
+    "stars": 158,
+    "release": "0.9.23.0-alpha-stable-mc1-hw-mc2",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "remc2-win-x64.zip",
+      "linux": "remc2-linux-ubuntu22-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

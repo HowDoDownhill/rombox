@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "TDRRmk2/uhexen2-tweaked",
+  "name": "uhexen2-tweaked",
+  "game": "Hexen II",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Hexen II: Hammer of Thyrion Tweaked -- A lightly touched up version of the excellent Hexen II source port.",
+    "license": null,
+    "stars": 12,
+    "release": "test-1",
+    "released": "2026-03-30",
+    "files": {
+      "windows": "H2HoT-Tweaked-Test1-win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of sezero/uhexen2",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

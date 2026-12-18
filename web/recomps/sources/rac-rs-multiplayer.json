@@ -1,8 +1,8 @@
 {
-  "status": "rejected",
+  "status": "listed",
   "repo": "adamlbunch/rac-rs-multiplayer",
   "name": "rac-rs-multiplayer",
-  "game": null,
+  "game": "Ratchet & Clank",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "reason": "It's an add-on for another port, not a recomp of a game."
+  "listed_by": "recomplauncher"
 }

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Phangrade-Ports/PhantomCrash_Xbox_NativePort",
+  "name": "PhantomCrash_Xbox_NativePort",
+  "game": "Phantom Crash",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Data-driven, moddable native 64-bit (x64) C++ source port of Phantom Crash (Europe, Original Xbox) on SDL3 and Direct3D 11 — a behavior-focused rewrite, not a byte-matching decomp. Game data not included.",
+    "license": "MIT",
+    "stars": 19,
+    "release": "v0.5.25-preview",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "PhantomCrash-0.5.25-preview-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

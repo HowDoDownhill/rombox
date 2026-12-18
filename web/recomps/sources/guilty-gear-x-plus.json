@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "devin-thomas/guilty-gear-x-plus",
+  "name": "guilty-gear-x-plus",
+  "game": "Guilty Gear X Plus",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Matching decompilation of Guilty Gear X Plus (PS2): 3,615/3,615 functions, byte-identical on SLPS-20137 and SLPM-64525",
+    "license": "CC0-1.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "ggx-plus-1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

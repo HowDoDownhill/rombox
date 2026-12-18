@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "OpenXRay/xray-16",
+  "name": "xray-16",
+  "game": "S.T.A.L.K.E.R.: Call of Pripyat",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Improved version of the X-Ray Engine, the game engine used in the world-famous S.T.A.L.K.E.R. game series by GSC Game World. Join OpenXRay! ;)",
+    "license": "NOASSERTION",
+    "stars": 3641,
+    "release": "latest-nightly",
+    "released": "2023-02-11",
+    "files": {
+      "windows": "OpenXRay.Mixed.64-bit.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

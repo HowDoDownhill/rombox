@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "skate6743/skate2-rust-port",
+  "name": "skate2-rust-port",
+  "game": "Skate 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Port of Skate 2 rewritten in Rust natively for PC.",
+    "license": "GPL-3.0",
+    "stars": 170,
+    "release": "v0.3.8",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "skate2-windows-x64.zip",
+      "linux": "skate2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

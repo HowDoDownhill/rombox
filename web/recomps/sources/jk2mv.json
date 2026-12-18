@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mvdevs/jk2mv",
   "name": "jk2mv",
   "game": "Star Wars: Jedi Knight II - Jedi Outcast",
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

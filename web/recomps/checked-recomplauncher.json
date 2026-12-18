@@ -1,0 +1,410 @@
+{
+ "0xd34db8/lf2-decomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "adi0900/greenkid-mv": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "adrbn/bo2-mac": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "adriadam10/twoxy": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "afcurtis/thpsource2": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "alboria-studio/azura-releases": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "alex-stampede/grfs-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "aliveteam/alive_reversing": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "alountk/opencrown-mac": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "andiweli/zgloom-macos": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "andrebrumdev/gow2-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "aoxzh/digimon-story-sunburst-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "arnaldolima1/gow-ascension-pc": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "arnaldolima1/gow-chains-of-olympus-pc": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "arnaldolima1/gow-ghost-of-sparta-pc": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "batinium/gta-stories-recompiled": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "bloodborne-native/bloodborne-mac": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "bmy/bbport-mac": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "claitonllemes/gran-turismo-mac": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "crabinacrabic/badcompanyrecomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "crabinacrabic/vivapinatarecomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "crabscrab650-sketch/armyoftwo40thday-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "danisandoval/fukami": {
+  "checked": "2026-12-17",
+  "why": "gone"
+ },
+ "dc-decomp/ikaruga-decomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "doldecomp/brawl": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "dougchansan/mk8-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "dpt/the-great-escape-in-c": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "duckynerdball/bioshock2360productrelease": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "duckynerdball/bioshock360productrelease": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "dyotson/recompiledhaloreach": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "dyzz/srw64-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "elforeign/nfs-most-wanted-mac": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "elripalda/raw2-reloaded": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "erikomis/heavenly-sword-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "erikomis/pes2013-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "erikomis/resistance-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "erikomis/resistance2-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "erikomis/resistance3-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "estebanpdn/worms-3d-decomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "exyled/xenogears-pc": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "faligame/parasite-eve-hd-remaster": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "gitlab.com/bighead.0/ladxhd_updated": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "gitlab.com/dringgstein/commander-genius": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "gitlab.com/peterrppl/bloodborne_pc": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "gitlab.com/peterrppl/demon-souls-with-recomp-achievements": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "gitlab.com/peterrppl/wind-waker-with-recomp-achievements": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "gitlab.com/rolandhazoto/e-r": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "gitlab.com/rolandhazoto/lolc": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "gitlab.com/rolandhazoto/m-l": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "gitlab.com/sonicdcer/extremegrecomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "glkarin/com.n0n3m4.diii4a": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "goldielegenie/dqiv-recompiled": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "grayrats/armoredcorev-port": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "gwencrow/xenosaga-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "hankaiyanh-dot/nfsmw2012-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "itar3/fable2recompmac": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "joesnose/deadbabiesx-windows-native-port": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "kiesxoxo/burnout-crash-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "kilnan/darkriftrecomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "kirby-letsgo/tintin-prisoners-decomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "kirklandsig/halo2-decompiled": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "knivesdevilish/sr-source": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "krystalgamer/spidey-decomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "leandrossb/moh-vanguard-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "luisxl15/god-of-war-hd-collection": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "masterllgod/naruto-storm-generations-port-nativo": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "matymeatboy/shiningsource": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "noext/gta-sa-port": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "nvd123-yt/warioswoodsnesrecomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "nycolazs/eowrecomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "overyonder/openzt2": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "patheticaesthetic94/water-storm": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "pipeknight/dirt3-apple-silicon-launcher": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "popeyep1ay/dead-island-riptide-recompiled": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "pushbackgames/cat-in-the-hat-mac-port": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "recomp-code/dbz-bt4-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "redtreerat/crash-team-racing-nitro-fueled-macos": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "retronative/recarbon": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "retropcp/pokexy-victor": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "ryzellx/godhand-port": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "sanyokkua/hp4-gof-xbox-port": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "sanyokkua/hp5-ootp-x360-port": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "sanyokkua/hp6-hbp-x360-port": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "sanyokkua/hp7-dh-part1-x360-port": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "sanyokkua/hp7-dh-part2-x360-port": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "segovia-no/gh3-macos-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "sergiomanzur/noble-archimedes": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "sergiomanzur/project-midas": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "sirsymo/sm2-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "slickamogus/sh1pc": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "snicolast/starwarstrilogynative": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "speedbreakerproject/speedbreaker": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "speedbreakerproject/speedbreaker-carbon": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "themoonpeople/chronicle": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "themoonpeople/chronicletwo": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "theplayer14/project-gate-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "timboat/dark-souls-ps3-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "xesf/k2boy": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "ysrdevs/goldeneye-metal": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "yuukii-i/apeescape3_recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "ze-castro/spartan-total-warrior-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "zofiansalonga-bit/one-piece-grand-battle-2-recomp": {
+  "checked": "2026-12-17",
+  "why": "no build"
+ }
+}

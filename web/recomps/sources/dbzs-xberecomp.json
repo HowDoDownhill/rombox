@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Pirobito16/DBZS-XBERecomp",
+  "name": "DBZS-XBERecomp",
+  "game": "Dragon Ball Z: Sagas",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows PC recompilation of Dragon Ball Z: Sagas Xbox Version",
+    "license": null,
+    "stars": 0,
+    "release": "v1.108",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "DBZSagas-v1.108-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

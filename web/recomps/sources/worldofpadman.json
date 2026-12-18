@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PadWorld-Entertainment/worldofpadman",
+  "name": "worldofpadman",
+  "game": "World of PADMAN",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "World of PADMAN game repository",
+    "license": "NOASSERTION",
+    "stars": 73,
+    "release": "v1.7.0",
+    "released": "2024-12-06",
+    "files": {
+      "windows": "wop-1.7.0-installer.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

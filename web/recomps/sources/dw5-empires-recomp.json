@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "TheSlackbringer/dw5-empires-recomp",
+  "name": "dw5-empires-recomp",
+  "game": "Dynasty Warriors 5: Empires",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v0.1.0-alpha.13",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "DW5E-v0.1.0-alpha.13-windows-x64.zip",
+      "linux": "DW5E-v0.1.0-alpha.13-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

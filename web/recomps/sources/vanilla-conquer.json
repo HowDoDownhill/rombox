@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "TheAssemblyArmada/Vanilla-Conquer",
+  "name": "Vanilla-Conquer",
+  "game": "Command & Conquer: Tiberian Dawn",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Vanilla Conquer provides clean, cross-platform builds of the C&C Remastered Collection and the standalone legacy games.",
+    "license": "NOASSERTION",
+    "stars": 484,
+    "release": "latest",
+    "released": "2026-11-18",
+    "files": {
+      "windows": "vanilla-conquer-internal-win-gcc-x86_64-9103a8e.zip",
+      "linux": "vanilla-conquer-internal-linux-clang-ubuntu-22.04-x86_64-9103a8e.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

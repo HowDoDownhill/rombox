@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "edremix/GOAL-Amiga-PC-Port-by-edremix",
   "name": "GOAL-Amiga-PC-Port-by-edremix",
   "game": "Goal",
-  "origin": null,
+  "origin": "amiga",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

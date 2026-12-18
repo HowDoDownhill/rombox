@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dcmpbass/im2_remix",
+  "name": "im2_remix",
+  "game": "Iron Man 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Iron Man 2 (Xbox 360) native Linux port: bring your own disc. No game data included.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.3.0",
+    "released": "2026-12-14",
+    "files": {
+      "linux": "im2_remix-linux-x86_64-v0.3.0-review10.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OpenTS-Developers/OpenTS",
+  "name": "OpenTS",
+  "game": "Command & Conquer: Tiberian Sun",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modern and faithful open source rebuild of the Tiberian Sun engine.",
+    "license": "NOASSERTION",
+    "stars": 673,
+    "release": "v0.2.0",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "OpenTS-v0.2.0-Win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

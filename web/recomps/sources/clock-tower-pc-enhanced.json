@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "VeladeLibra/clock-tower-pc-enhanced",
+  "name": "clock-tower-pc-enhanced",
+  "game": "Clock Tower",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Launcher independente Clock Tower PC Enhanced - Criado por VeladeLibra",
+    "license": null,
+    "stars": 7,
+    "release": "Clock_Tower",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "ClockTower_PC_Enhanced_Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

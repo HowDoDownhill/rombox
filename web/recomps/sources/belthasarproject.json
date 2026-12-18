@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "TemplarServant/BelthasarProject",
+  "name": "BelthasarProject",
+  "game": "Chrono Trigger (SNES)",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Chrono Trigger (SNES) reimplemented as a native PC game in C, with optional widescreen and 60+ fps. Requires your own copy of the original ROM; no game data is included. Not affiliated with Square Enix.",
+    "license": "NOASSERTION",
+    "stars": 76,
+    "release": "v0.35.0-preview",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Belthasar-v0.35.0-preview-windows-x64.zip",
+      "linux": "Belthasar-v0.35.0-preview-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

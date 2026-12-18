@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ETdoFreshRAID/ThunderForceIVRecomp",
+  "name": "ThunderForceIVRecomp",
+  "game": "Thunder Force IV",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native recompilation of the US Lightening Force cartridge",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.1.24",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "ThunderForceIVRecomp-v0.1.24-win64.zip",
+      "linux": "ThunderForceIVRecomp-v0.1.24-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

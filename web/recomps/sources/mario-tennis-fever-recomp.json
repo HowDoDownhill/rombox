@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "AngeloAscheri/mario-tennis-fever-recomp",
+  "name": "mario-tennis-fever-recomp",
+  "game": "Mario Tennis Fever",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Mario Tennis Fever (Nintendo Switch 2) into a native PC program. No game files included: bring your own dump.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-12-15",
+    "files": {
+      "linux": "mtf-recomp-0.2.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

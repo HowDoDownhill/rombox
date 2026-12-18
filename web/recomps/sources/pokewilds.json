@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SheerSt/pokewilds",
+  "name": "pokewilds",
+  "game": "PokeWilds",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PokeWilds - A Gen 2 Game/Engine using libGDX",
+    "license": null,
+    "stars": 2933,
+    "release": "v0.8.11",
+    "released": "2024-01-17",
+    "files": {
+      "windows": "pokewilds-windows64.zip",
+      "linux": "pokewilds-linux64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

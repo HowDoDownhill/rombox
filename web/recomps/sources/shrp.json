@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OrangeFirman/SHRP",
+  "name": "SHRP",
+  "game": "Sweet Home",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Sweet Home Recompilation Project",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v0.4.1",
+    "released": "2026-12-07",
+    "files": {
+      "windows": "SweetHomeRecomp-0.4.1-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

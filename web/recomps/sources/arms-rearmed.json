@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "VirtuaQuest/Arms-Rearmed",
+  "name": "Arms-Rearmed",
+  "game": "ARMS",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "a recompilation of Arms for the NS",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "release": "v0.1.6",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "ARMS-Rearmed-v0.1.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

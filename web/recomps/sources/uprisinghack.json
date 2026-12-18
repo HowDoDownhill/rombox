@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "patricksmill/UprisingHack",
+  "name": "UprisingHack",
+  "game": "Kid Icarus: Uprising",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Kid Icarus: Uprising running natively on PC, with mouse aim, widescreen single-screen play and high refresh rates. USA, Europe and Japan.",
+    "license": "MIT",
+    "stars": 53,
+    "release": "nightly",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "UprisingHack-4755e9c6f1d5ecb0b47274c9c26765458d2174d8-windows-x86_64.zip",
+      "linux": "UprisingHack-4755e9c6f1d5ecb0b47274c9c26765458d2174d8-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of fearkov/zakuro",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

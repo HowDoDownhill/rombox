@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "PiratesAhoy/storm-engine",
+  "name": "storm-engine",
+  "game": "Sea Dogs: To Each Their Own",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Game engine behind Sea Dogs, Pirates of the Caribbean and Age of Pirates games.",
+    "license": "GPL-3.0",
+    "stars": 25,
+    "release": "pa15.0.0-beta.6+4",
+    "released": "2025-10-25",
+    "files": {
+      "windows": "storm-engine.release-steam-false.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of storm-devs/storm-engine",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

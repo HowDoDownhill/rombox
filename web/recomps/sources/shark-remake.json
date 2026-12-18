@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "thespieler11/Shark-Remake",
+  "name": "Shark-Remake",
+  "game": "Shark! Hunting the Great White Remake",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Shark! Remake — Clean-room Unreal Engine 5.8 remake of Shark! Hunting the Great White (2001). Requires a legally owned 2001 copy.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.13",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Shark-Remake-v1.0.13-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

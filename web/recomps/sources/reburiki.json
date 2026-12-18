@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "QuietClubGames/ReBuriki",
+  "name": "ReBuriki",
+  "game": "Buriki One",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Buriki One (SNK, 1999, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Bring your own ROMs.",
+    "license": "NOASSERTION",
+    "stars": 33,
+    "release": "v0.1.8",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "ReBuriki-Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

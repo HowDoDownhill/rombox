@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "PlagueDrRiess/salsburysteaks",
+  "name": "salsburysteaks",
+  "game": "Metroid Prime 4: Beyond",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "mp4windows native",
+    "license": "GPL-3.0",
+    "stars": 163,
+    "release": "v2026.11.36",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "MetroidPrime4Recomp-PC-v2026.11.36.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "openmoh/openmohaa",
+  "name": "openmohaa",
+  "game": "Medal of Honor: Allied Assault",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open re-implementation of Medal of Honor: Allied Assault including Spearhead and Breakthrough expansions with modern features and bugfixes from ioquake3 with cross-platform support",
+    "license": "GPL-2.0",
+    "stars": 894,
+    "release": "v0.82.1",
+    "released": "2025-08-05",
+    "files": {
+      "windows": "openmohaa-v0.82.1-windows-x64-pdb.zip",
+      "linux": "openmohaa-v0.82.1-linux-amd64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "PercAngle312/Icon-Recomp",
+  "name": "Icon-Recomp",
+  "game": "Def Jam: Icon",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Def Jam Icon recomp for PC.",
+    "license": null,
+    "stars": 2,
+    "release": "playtest-1",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "Def-Jam-Icon-playtest-1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ZQuestClassic/ZQuestClassic",
+  "name": "ZQuestClassic",
+  "game": "The Legend of Zelda",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ZQuest Classic is a game engine for creating games similar to the original NES Zelda",
+    "license": "GPL-3.0",
+    "stars": 575,
+    "release": "3.0.0-prerelease.245+2026-12-16",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "3.0.0-prerelease.245+2026-12-16-windows-x64.zip",
+      "linux": "3.0.0-prerelease.245+2026-12-16-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

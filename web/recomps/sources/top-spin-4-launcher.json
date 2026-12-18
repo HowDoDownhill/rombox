@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Mabec-games/Top-Spin-4-Launcher",
   "name": "Top-Spin-4-Launcher",
   "game": "Top Spin 4",
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

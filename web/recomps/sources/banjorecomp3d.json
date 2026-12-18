@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "oneup03/BanjoRecomp3D",
+  "name": "BanjoRecomp3D",
+  "game": "Banjo-Kazooie",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC Port of Banjo-Kazooie made using N64: Recompiled (Windows/Linux/Mac) ",
+    "license": "GPL-3.0",
+    "stars": 41,
+    "release": "rolling",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "BanjoRecompiled3D-windows-eaaf4e1.zip",
+      "linux": "BanjoRecompiled3D-linux-x64-eaaf4e1.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of BanjoRecomp/BanjoRecomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

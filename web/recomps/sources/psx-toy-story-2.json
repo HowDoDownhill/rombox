@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/psx-toy-story-2",
+  "name": "psx-toy-story-2",
+  "game": "Toy Story 2: Buzz Lightyear to the Rescue!",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC-native port of Toy Story 2: Buzz Lightyear to the Rescue! (PS1, SLUS_008.93) built on psxport — no decomp exists, so RE from zero",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v0.2.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Toy_Story_2_Revamped-v0.2.1-windows-x86_64.zip",
+      "linux": "Toy_Story_2_Revamped-v0.2.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

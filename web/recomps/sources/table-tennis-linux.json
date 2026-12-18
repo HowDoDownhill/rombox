@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ThisIsAkill/Table-Tennis-Linux",
+  "name": "Table-Tennis-Linux",
+  "game": "Rockstar Games presents Table Tennis",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Linux/Vulkan static recompilation of Rockstar Games Presents Table Tennis (Xbox 360) on ReXGlue, with a Steam Deck installer, haptics and in-game PC settings.",
+    "license": "NOASSERTION",
+    "stars": 17,
+    "release": "linux-v1.6.2",
+    "released": "2026-11-10",
+    "files": {
+      "linux": "install-table-tennis-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of davidptrssvea/Table-Tennis-Rockstar-PC"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

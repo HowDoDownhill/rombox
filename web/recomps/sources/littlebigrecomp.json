@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "meandmydawgcoco-collab/LittleBigRecomp",
+  "name": "LittleBigRecomp",
+  "game": "LittleBigPlanet",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "LittleBigPlanet (PS3) running natively on Windows via static recompilation, with a settings menu. BRING YOUR OWN GAME: no game files included.",
+    "license": null,
+    "stars": 9,
+    "release": "v0.1.3-beta",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "LittleBigPlanet-OneClick-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of benjidotsh/LittleBigRecomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

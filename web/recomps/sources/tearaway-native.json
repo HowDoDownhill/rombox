@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "sumeriangod/tearaway-native",
+  "name": "Tearaway Native",
+  "game": "Tearaway: Unfolded",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows port of Tearaway Unfolded for PS4. Requires your own EU or USA 1.04 game files.",
+    "license": "GPL-2.0",
+    "stars": 7,
+    "release": "v0.2.9",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "TearawayNative-v0.2.9-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

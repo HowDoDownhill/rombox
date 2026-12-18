@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "RohanBhattacharyya/oSBM",
+  "name": "oSBM",
+  "game": "Starbound",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An OpenStarbound port to mobile devices.",
+    "license": null,
+    "stars": 118,
+    "release": "v1.1",
+    "released": "2026-07-24",
+    "files": {
+      "windows": "oSBM-1.1-pc-launcher-windows.zip",
+      "linux": "oSBM-1.1-pc-launcher-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

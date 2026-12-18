@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Razoc/Akibot",
+  "name": "Akibot",
+  "game": "Astro Bot",
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 15,
+    "release": "v0.3.6",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "AkiBot-v0.3.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of imnotsharingmyname/pcportastrobot"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

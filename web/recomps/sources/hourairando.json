@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sinoc229/hourairando",
+  "name": "hourairando",
+  "game": "Shanghai.EXE: Genso Network",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 24,
+    "release": "ver0.2.2",
+    "released": "2026-03-22",
+    "files": {
+      "windows": "Release_022.rar"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

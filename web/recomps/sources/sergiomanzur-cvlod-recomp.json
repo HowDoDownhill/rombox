@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "sergiomanzur/cvlod_recomp",
+  "name": "cvlod_recomp",
+  "game": "Castlevania: Legacy of Darkness",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompile Castlevania: Legacy of Darkness (N64) into a native executable using N64Recomp",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v0.2.31",
+    "released": "2026-09-29",
+    "files": {
+      "windows": "LodRecomp-v0.2.31-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of fliperama86/cvlod_recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

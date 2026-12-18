@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Toyz/piney_apples",
+  "name": "piney_apples",
+  "game": ".hack//Infection",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native port of the .hack engine (Infection, Mutation, Outbreak, Quarantine) in Rust, from reverse engineering. Bring your own discs.",
+    "license": "Apache-2.0",
+    "stars": 46,
+    "release": "v0.1.14",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "piney-apples-0.1.14-windows-x86_64.zip",
+      "linux": "piney-apples-0.1.14-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

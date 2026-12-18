@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Atlantean98/Alien-Trilogy-Enhanced-Version",
+  "name": "Alien-Trilogy-Enhanced-Version",
+  "game": "Alien Trilogy",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Alien Trilogy: Enhanced Version - a native Windows port of Alien Trilogy (1996) with new modes. Bring your own PS1 disc; no game files included.",
+    "license": "MIT",
+    "stars": 68,
+    "release": "v0.9.8-beta",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Alien_Trilogy_Enhanced_Version_v0.9.8-beta.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

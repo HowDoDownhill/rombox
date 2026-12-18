@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "bpwhelan/Tantei-Recomp",
+  "name": "Tantei-Recomp",
+  "game": "Famicom Detective Club: The Missing Heir",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows (x64) Rust launcher and local static recompilation frontend for The Missing Heir, The Girl Who Stands Behind, and Emio – The Smiling Man.",
+    "license": "AGPL-3.0",
+    "stars": 3,
+    "release": "v0.2.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Tantei-Recomp-v0.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

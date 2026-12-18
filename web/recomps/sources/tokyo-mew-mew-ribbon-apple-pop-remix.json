@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "VirtuaQuest/Tokyo-Mew-Mew-Ribbon-Apple-Pop-Remix",
+  "name": "Tokyo-Mew-Mew-Ribbon-Apple-Pop-Remix",
+  "game": "Tokyo Mew Mew",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "TokyoMewMew-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

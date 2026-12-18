@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/hotel-mario-static-recomp",
   "name": "hotel-mario-static-recomp",
   "game": "Hotel Mario",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

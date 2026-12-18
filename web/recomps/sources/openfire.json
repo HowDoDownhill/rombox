@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "return-fire/openfire",
+  "name": "openfire",
+  "game": "Return Fire",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open Fire: a low-poly Godot remake of Return Fire (1996). Bring your own copy of the original.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "OpenFire-v1.0.0-Windows-x64.zip",
+      "linux": "OpenFire-v1.0.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Ludoport/pokeblack2-pc",
+  "name": "pokeblack2-pc",
+  "game": "Pokémon Black Version 2",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Port PC natif (Windows) de Pokémon Noire 2, par recompilation statique du désassemblage nds197/pokeblack2, sans émulateur - avec votre propre ROM",
+    "license": null,
+    "stars": 0,
+    "release": "v2026.12.08",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "PokemonBlanche2-FR-PC-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

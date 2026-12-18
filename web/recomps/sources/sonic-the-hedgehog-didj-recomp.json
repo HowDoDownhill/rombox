@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "IamMrUnemployed/sonic-the-hedgehog-didj-recomp",
   "name": "sonic-the-hedgehog-didj-recomp",
   "game": "Sonic the Hedgehog",
-  "origin": null,
+  "origin": "other",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

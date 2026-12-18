@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "zuhairamahdi/SuperVolleyballRecomp",
+  "name": "SuperVolleyballRecomp",
+  "game": "Super Volley Ball",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental Super Volleyball Sega Genesis recompilation for Linux",
+    "license": null,
+    "stars": 0,
+    "release": "0.0.1",
+    "released": "2026-12-14",
+    "files": {
+      "linux": "SuperVolleyballRecomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

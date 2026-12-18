@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "philippberk3l-ops/lightsaber-duels-pc-port",
+  "name": "lightsaber-duels-pc-port",
+  "game": "Star Wars: The Clone Wars - Lightsaber Duels",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Star Wars: The Clone Wars - Lightsaber Duels (Wii), by static recompilation. No game files included - bring your own copy.",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "LightsaberDuelsPC.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

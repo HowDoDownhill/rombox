@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "soldieg/BLACK-XBERecomp",
+  "name": "BLACK-XBERecomp",
+  "game": "Black",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial Original Xbox version PC port of BLACK (2006) via static recompilation.",
+    "license": null,
+    "stars": 6,
+    "release": "v2.0.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "BLACK-V2.0-Mais-Funcionalidades.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of TGP482/BLACK-XBERecomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

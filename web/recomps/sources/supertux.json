@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "SuperTux/supertux",
+  "name": "supertux",
+  "game": "SuperTux",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SuperTux source code",
+    "license": "GPL-3.0",
+    "stars": 3249,
+    "release": "v0.7.0.1",
+    "released": "2026-11-22",
+    "files": {
+      "windows": "SuperTux-v0.7.0.1-win64-portable.zip",
+      "linux": "SuperTux-v0.7.0.1.glibc2.43-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

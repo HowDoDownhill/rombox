@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "osw4ldd/wos-native",
+  "name": "wos-native",
+  "game": "Spider-Man: Web of Shadows",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Spider-Man: Web of Shadows native Windows x64 build from your own Xbox 360 disc (ReXGlue recompilation, FSR 1, FSR 3 frame generation)",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "WoS-Native.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

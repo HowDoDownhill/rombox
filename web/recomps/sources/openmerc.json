@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sidreshot/openMERC",
+  "name": "openMERC",
+  "game": "Soldier of Fortune",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source (GPL v2) engine for Soldier of Fortune (2000): clean-room, Yamagi Quake II based. Bring your own licensed copy.",
+    "license": "GPL-2.0",
+    "stars": 108,
+    "release": "v0.2.6",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "openMERC-0.2.6-win32.zip",
+      "linux": "openMERC-0.2.6-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

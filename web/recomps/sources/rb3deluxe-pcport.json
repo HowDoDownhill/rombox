@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mercurialw0rld/rb3deluxe-pcport",
+  "name": "rb3deluxe-pcport",
+  "game": "Rock Band 3: Deluxe",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A PC Recomp for Rock Band 3 Deluxe (Xbox 360)",
+    "license": null,
+    "stars": 5,
+    "release": "0.1.0",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "RockBand3Deluxe-v0.1.0-preview-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

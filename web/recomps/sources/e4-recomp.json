@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SirFGoat/e4-recomp",
+  "name": "e4-recomp",
+  "game": "Every Extend Extra Extreme",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC & Mac recompilation of E4: Every Extend Extra Extreme (XBLA) - bring your own game files",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v0.5.2",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "E4-Builder-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

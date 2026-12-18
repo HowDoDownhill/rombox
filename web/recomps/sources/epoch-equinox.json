@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ZakyPew/epoch-equinox",
+  "name": "epoch-equinox",
+  "game": "The Legend of Zelda: Oracle of Ages",
+  "origin": "gbc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The Legend of Zelda: Oracle of Ages recompilation using gb-recompiled",
+    "license": "NOASSERTION",
+    "stars": 29,
+    "release": "v0.7.3",
+    "released": "2026-09-18",
+    "files": {
+      "windows": "epoch-equinox-windows-x64.zip",
+      "linux": "epoch-equinox-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

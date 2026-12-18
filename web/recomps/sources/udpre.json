@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "u2-bot/uDPRE",
+  "name": "uDPRE",
+  "game": "Pokémon Brilliant Diamond",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play your own Pokemon Brilliant Diamond dump on native windows: convert it once, then play.",
+    "license": "MIT",
+    "stars": 93,
+    "release": "v0.5.15",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "uDPRE-0.5.15-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

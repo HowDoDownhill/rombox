@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "cortex-command-community/Cortex-Command-Community-Project",
   "name": "Cortex-Command-Community-Project",
   "game": "Cortex Command Community Project",
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

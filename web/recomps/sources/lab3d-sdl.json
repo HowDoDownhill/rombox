@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "sacredbanana/lab3d-sdl",
+  "name": "lab3d-sdl",
+  "game": "Ken's Labyrinth",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Ken's Labyrinth",
+    "license": "NOASSERTION",
+    "stars": 27,
+    "release": "4.4.1",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "Kens-Labyrinth-Windows-x64.zip",
+      "linux": "kens-labyrinth-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of PinkPandaKatie/lab3d-sdl"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

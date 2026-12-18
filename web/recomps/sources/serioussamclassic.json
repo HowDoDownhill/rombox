@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tx00100xt/SeriousSamClassic",
+  "name": "SeriousSamClassic",
+  "game": "Serious Sam: The First Encounter",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open source game engine version developed by Croteam for Serious Sam Classic (Windows, Linux, FreeBSD, OpenBSD, NetBSD, macOS, Raspberry Pi OS). Based on https://github.com/Croteam-official/Serious-Engine and linux port https://github.com/icculus/Serious-Engine",
+    "license": "GPL-2.0",
+    "stars": 198,
+    "release": "1.10.7",
+    "released": "2025-02-02",
+    "files": {
+      "windows": "SeriousSamClassic-1.10.7-directx9-win64-bin.7z",
+      "linux": "SeriousSamTFE-1.10.7-glibc-2.23-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sdlpal/sdlpal",
+  "name": "sdlpal",
+  "game": "The Legend of Sword and Fairy",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SDL-based reimplementation of the classic Chinese-language RPG known as PAL.",
+    "license": "GPL-3.0",
+    "stars": 2036,
+    "release": "v3.0.2025.0616",
+    "released": "2025-06-15",
+    "files": {
+      "windows": "sdlpal-win32-mingw.zip",
+      "linux": "SDLPal-366bc36-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

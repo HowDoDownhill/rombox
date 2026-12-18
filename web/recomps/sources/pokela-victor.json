@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "retropcp/PokeLA-Victor",
+  "name": "PokeLA-Victor",
+  "game": "Pokémon Legends: Arceus",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modified version of PokeL-ARecomp that enables you to play Pokemon Legends Arceus natively on your PC.",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v1.1.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "PokeLA-Victor-windows-x64.zip",
+      "linux": "PokeLA-Victor-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

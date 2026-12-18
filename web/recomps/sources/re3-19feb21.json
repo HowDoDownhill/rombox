@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "leanndroguedes/re3-19feb21",
   "name": "re3-19feb21",
   "game": "Grand Theft Auto III",
@@ -25,5 +25,5 @@
       "archived"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

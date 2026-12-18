@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "gminustwo/reluxe",
+  "name": "reluxe",
+  "game": "New Super Mario Bros. U Deluxe",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "New Super Mario Bros. U Deluxe on PC, recompiled from your own copy of the game",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.0.2",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Reluxe-v0.0.2-windows.zip",
+      "linux": "Reluxe-v0.0.2-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

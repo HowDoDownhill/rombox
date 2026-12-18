@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "KaikoClanworth1/wwe-raw2-pc",
+  "name": "wwe-raw2-pc",
+  "game": "WWE Raw 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of WWE RAW 2 (Xbox, 2003). Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.1.3",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "WWE-RAW-2-PC-v0.1.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

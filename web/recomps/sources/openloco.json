@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "OpenLoco/OpenLoco",
+  "name": "OpenLoco",
+  "game": "Chris Sawyer's Locomotion",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open source re-implementation of Chris Sawyer's Locomotion",
+    "license": "MIT",
+    "stars": 1991,
+    "release": "v26.12",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "OpenLoco-v26.12-windows-portable-x64.zip",
+      "linux": "OpenLoco-v26.12-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "meteo-dream/mf-community-edition",
   "name": "mf-community-edition",
   "game": "Mario Forever: Community Edition",
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

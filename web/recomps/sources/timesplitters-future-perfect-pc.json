@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "TheDoffman/timesplitters-future-perfect-pc",
+  "name": "timesplitters-future-perfect-pc",
+  "game": "TimeSplitters: Future Perfect",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental TimeSplitters: Future Perfect PC integration: keyboard and mouse controls, source patches, and build instructions. Requires your own Xbox game dump.",
+    "license": "GPL-3.0",
+    "stars": 180,
+    "release": "v0.8.0-mapmaker.3",
+    "released": "2026-12-01",
+    "files": {
+      "windows": "TimeSplitters-Future-Perfect-PC-v0.8.0-mapmaker.3-windows-x64.zip",
+      "linux": "TimeSplitters-Future-Perfect-PC-v0.8.0-mapmaker.3-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

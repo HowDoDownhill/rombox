@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/laser-lords-static-recomp",
   "name": "laser-lords-static-recomp",
   "game": "Laser Lords",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -27,5 +27,5 @@
       "only installers"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

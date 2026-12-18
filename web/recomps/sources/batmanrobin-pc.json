@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "crabsmack/batmanrobin-pc",
+  "name": "batmanrobin-pc",
+  "game": "The Adventures of Batman & Robin",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The Adventures of Batman and Robin (Genesis) as a native PC game, from a full decompilation: widescreen, high frame rate, no sprite flicker. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v1.6",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "batmanrobin-native-windows.zip",
+      "linux": "batmanrobin-native-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

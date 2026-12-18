@@ -218,9 +218,19 @@ builds are made by hand with binaries committed; it stays listed, flagged for re
 RecompLauncher's catalog states no license or terms (its launcher's code is GPL-3.0; the catalog,
 site and manifest schema say nothing), and recomp.fyi's table needs written permission to copy.
 So RomBox builds its own list from the original sources: GitHub, each project's own repo and
-releases, and IGDB. Discovery also reads the repository names in RecompLauncher's published list,
-as one more place to look (decided 2026-12-13). Nothing else is taken from it: each release, its
-files, checksums, virus check and setup come from RomBox's own tools. recomp.fyi is not used.
+releases, and IGDB. recomp.fyi is not used.
+
+**RecompLauncher's list in full (decided 2026-12-18).** RomBox is mostly for the project owner's
+friends, and the owner wants every recomp on RecompLauncher's published list. A nightly sync job
+(`discover.py --recomplauncher-only`, then `review.py --recomplauncher-only`) lists what is new on
+it straight onto main, under that list's game and console, with no review. RomBox's own search
+keeps looking for recomps that list doesn't have and proposes them through the pull request; it
+leaves the repositories on that list to the sync. Each release, its files, checksums, virus check
+and setup still come from RomBox's own tools, and only files that pass RomBox's own virus check are
+offered. The listings RomBox left out on purpose stay out: an author who asked launchers not to
+include their project, builds that can't be matched to their source, and projects that download
+and build code on the player's computer. Before this, only the list's repository names were read
+(2026-12-13).
 
 - **Listings:** `web/recomps/sources/<id>.json`, one per recomp: `status` (`listed`, `new` or
   `rejected` with a `reason`), `repo`, `name`, `game`, `origin`, `igdb`, optional `games`,
@@ -278,7 +288,7 @@ files, checksums, virus check and setup come from RomBox's own tools. recomp.fyi
   does a port of a PC or DOS game (2026-12-18: that list holds original open-source games, often
   under wrong names). The game name comes from the project's `.recomp.json`, then RecompLauncher's
   list, then the description, and is filled in even when the candidate waits. A project on
-  RecompLauncher's list counts as a recomp or port without saying so.
+  RecompLauncher's list skips these rules and is listed under that list's game and console.
   `build/recomps/review.md` sums up each run for the person checking it.
 - **Requests:** issue forms "Request a recomp" and "List my recomp". A labelled issue runs
   discovery for just the requests at once. `recomps/request/` on gh-pages forwards to the form

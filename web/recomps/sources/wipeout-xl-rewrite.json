@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Yash-Singh1/wipeout-xl-rewrite",
+  "name": "wipeout-xl-rewrite",
+  "game": "Wipeout XL",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Multiplatform modern rewrite of Wipeout XL / 2097 inspired by wipeout-rewrite that was built for Wipeout (1995)",
+    "license": null,
+    "stars": 86,
+    "release": "v0.0.9",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "WipeoutXL-0.0.9-Windows-x64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

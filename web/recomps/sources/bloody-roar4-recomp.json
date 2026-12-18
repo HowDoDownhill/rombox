@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "recomp-code/bloody-roar4-recomp",
+  "name": "bloody-roar4-recomp",
+  "game": "Bloody Roar 4",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bloody Roar 4 [Analog Stick Mod] (PS2, PAL) as a native PC program: PS2Recomp + the PCSX2 renderer, 60 fps, 16:9, DLSS and DLSS 5",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.0.5",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "BR4_Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

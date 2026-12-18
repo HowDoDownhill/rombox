@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Zwarteziel/SWOTL.Enhanced",
+  "name": "SWOTL.Enhanced",
+  "game": "Secret Weapons of the Luftwaffe",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SWOTL Enhanced enables you to use your own files to play the 1991 MS-DOS game Secret Weapons of the Luftwaffe on Windows.",
+    "license": "GPL-3.0",
+    "stars": 19,
+    "release": "v01.39",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "SWOTL-Enhanced-v0.1.39.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

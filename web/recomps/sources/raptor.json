@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "skynettx/raptor",
+  "name": "raptor",
+  "game": "Raptor: Call of the Shadows",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Reversed-engineered source port from Raptor Call Of The Shadows",
+    "license": "GPL-2.0",
+    "stars": 146,
+    "release": "v0.8.2",
+    "released": "2026-09-28",
+    "files": {
+      "windows": "raptor-0.8.2-win64.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

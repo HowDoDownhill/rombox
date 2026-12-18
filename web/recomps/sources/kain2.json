@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Gh0stBlade/KAIN2",
+  "name": "KAIN2",
+  "game": "Legacy of Kain: Soul Reaver",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Legacy of Kain: Soul Reaver Decompile",
+    "license": "Unlicense",
+    "stars": 176,
+    "release": "B6007",
+    "released": "2024-04-24",
+    "files": {
+      "windows": "KAIN2-B6007-Win32-Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

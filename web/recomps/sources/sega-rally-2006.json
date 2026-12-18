@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/sega-rally-2006",
+  "name": "sega-rally-2006",
+  "game": "Sega Rally 2006",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Sega Rally 2006 PS2 recompilation launcher for your own disc",
+    "license": "MIT",
+    "stars": 4,
+    "release": "v0.1.9",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "SegaRally2006Recomp-v0.1.9-Windows-x64.zip",
+      "linux": "SegaRally2006Recomp-v0.1.9-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

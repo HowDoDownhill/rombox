@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "openprototype-game/openprototype",
+  "name": "openprototype",
+  "game": "Prototype",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 19,
+    "release": "v0.3.0",
+    "released": "2026-07-04",
+    "files": {
+      "windows": "openprototype-x86_64-pc-windows-msvc.zip",
+      "linux": "openprototype-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

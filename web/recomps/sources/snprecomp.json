@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "wootbeer/snprecomp",
+  "name": "snprecomp",
+  "game": "Sin and Punishment",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Sin and Punishment N64 Recomp",
+    "license": "GPL-3.0",
+    "stars": 115,
+    "release": "0.2.13",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "SnPRecompiled-0.2.13-windows.zip",
+      "linux": "SnPRecompiled-0.2.13-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

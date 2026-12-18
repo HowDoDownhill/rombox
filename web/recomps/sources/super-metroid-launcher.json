@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "RadzPrower/Super-Metroid-Launcher",
+  "name": "Super-Metroid-Launcher",
+  "game": "Super Metroid",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Conversion of Zelda 3 Launcher to Super Metroid Launcher",
+    "license": "MIT",
+    "stars": 219,
+    "release": "v1.0.1",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "Super_Metroid_Launcher_v1.0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

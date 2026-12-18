@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "DanimanX/ProjectRedDoor",
+  "name": "ProjectRedDoor",
+  "game": "Elevator Action Returns",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation of Elevator Action Returns (Taito F3), built on the Taitof3Decomp decompilation",
+    "license": "MIT",
+    "stars": 2,
+    "release": "0.4.1",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "ProjectRedDoor-0.4.1-windows-x64.zip",
+      "linux": "ProjectRedDoor-0.4.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

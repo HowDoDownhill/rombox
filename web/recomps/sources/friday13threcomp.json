@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "fredwurd/Friday13thRecomp",
+  "name": "Friday13thRecomp",
+  "game": "Friday the 13th",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native Windows port of Friday the 13th (USA) for the NES, made by static recompilation with NESRecomp. No game ROM is included.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Friday13thRecomp-v1.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

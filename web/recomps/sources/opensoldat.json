@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "opensoldat/opensoldat",
+  "name": "opensoldat",
+  "game": "Soldat",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenSoldat is a unique 2D (side-view) multiplayer action game",
+    "license": "MIT",
+    "stars": 1472,
+    "release": "continuous",
+    "released": "2024-04-21",
+    "files": {
+      "windows": "OpenSoldat-win32-x64-1.8.0.zip",
+      "linux": "OpenSoldat-linux-x64-1.8.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

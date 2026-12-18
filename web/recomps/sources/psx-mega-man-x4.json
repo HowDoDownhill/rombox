@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/psx-mega-man-x4",
+  "name": "psx-mega-man-x4",
+  "game": "Mega Man X4",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC-native enhancement port of Mega Man X4 (PS1, SLUS_005.61) built on psxport — widescreen, load removal, drop-in co-op",
+    "license": "AGPL-3.0",
+    "stars": 0,
+    "release": "v0.2.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Mega_Man_X4_Revamped-v0.2.1-windows-x86_64.zip",
+      "linux": "Mega_Man_X4_Revamped-v0.2.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

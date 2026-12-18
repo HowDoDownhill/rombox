@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Samurai-Western-Recomp",
+  "name": "Samurai-Western-Recomp",
+  "game": "Samurai Western",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PS2 recompilation of Samurai Western for Linux and Steam Deck",
+    "license": null,
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-10-30",
+    "files": {
+      "linux": "Samurai-Western-SteamDeck-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

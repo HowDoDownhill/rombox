@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "wizydeka-lang/NarutoRevXbox",
+  "name": "NarutoRevXbox",
+  "game": "Naruto Shippuden: Ultimate Ninja Storm Revolution",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC recompilation of Naruto Shippuden: Ultimate Ninja Storm Revolution (Xbox 360) with ReXGlue. Bring your own game files.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0",
+    "released": "2026-11-09",
+    "files": {
+      "linux": "NarutoRevXbox-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

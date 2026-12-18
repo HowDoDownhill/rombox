@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Emil007/Project-Sunburn",
   "name": "Project-Sunburn",
   "game": "Holiday Island",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

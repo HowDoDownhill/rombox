@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "telltaleatheist/mw3-re",
+  "name": "mw3-re",
+  "game": "MechWarrior 3",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Download page for the BattleTech launcher: MechWarrior 3 (1999) and its family rebuilt from the original games for Windows, macOS and Linux. Bring your own copies of the games.",
+    "license": "NOASSERTION",
+    "stars": 84,
+    "release": "v2.5.2",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "BattleTech-Launcher-v2.5.2-win64-portable.zip",
+      "linux": "BattleTech-Launcher-v2.5.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

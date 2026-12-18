@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "taysta/TaystJK",
+  "name": "TaystJK",
+  "game": "Star Wars Jedi Knight: Jedi Academy",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Effort to maintain and improve EternalJK",
+    "license": "GPL-2.0",
+    "stars": 56,
+    "release": "latest-build",
+    "released": "2026-11-09",
+    "files": {
+      "windows": "TaystJK-windows-x86_64-AddressSanitizer.zip",
+      "linux": "TaystJK-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of eternalcodes/EternalJK"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

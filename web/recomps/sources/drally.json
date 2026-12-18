@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "urxp/dRally",
+  "name": "dRally",
+  "game": "Death Rally",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open Source Engine / Death Rally [1996]",
+    "license": "MIT",
+    "stars": 81,
+    "release": "v0.2",
+    "released": "2022-01-13",
+    "files": {
+      "windows": "dRally_Windows_x64.zip",
+      "linux": "dRally_Linux_x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

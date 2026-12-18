@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Roman215/Weltall",
+  "name": "Weltall",
+  "game": "Xenogears",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An Unreal Engine port of Xenogears with additional modern features",
+    "license": "MIT",
+    "stars": 252,
+    "release": "v1.0.5",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "Weltall-1.0.5-Windows-x64.zip",
+      "linux": "Weltall-1.0.5-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

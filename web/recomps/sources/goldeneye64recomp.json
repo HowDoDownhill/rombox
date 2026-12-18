@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "podulator/GoldenEye64Recomp",
+  "name": "GoldenEye64Recomp",
+  "game": "GoldenEye 007",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native macOS and Linux port of GoldenEye 007 (N64) via static recompilation (N64Recomp + RT64). No emulator. Contains no ROM or game assets — you supply your own cartridge dump. Optional builds ship zero game code and recompile from your ROM at launch.",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v1.6.0",
+    "released": "2026-11-04",
+    "files": {
+      "windows": "GoldenEye64Recomp-v1.6.0-Windows-x64.zip",
+      "linux": "GoldenEye64Recomp-v1.6.0-Linux-x86_64-SteamDeck.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of cblock85/GoldenEye64Recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

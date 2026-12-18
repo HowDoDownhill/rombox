@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "cthedark/svc-cf2-decomp",
   "name": "svc-cf2-decomp",
   "game": "SNK vs. Capcom: Card Fighters 2 - Expand Edition",
-  "origin": null,
+  "origin": "other",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

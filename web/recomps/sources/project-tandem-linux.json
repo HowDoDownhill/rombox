@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "slex2jf/Project-Tandem-Linux",
+  "name": "Project-Tandem-Linux",
+  "game": "Mario Kart: Double Dash!!",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Linux version of Project Tandem with textures applied. Credits to badcompany94-rcmp.",
+    "license": null,
+    "stars": 13,
+    "release": "V.1.1",
+    "released": "2026-11-02",
+    "files": {
+      "linux": "PROJECT-TANDEM-LINUX-V1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

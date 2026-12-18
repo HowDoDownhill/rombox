@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "joao-rab/tales-of-hearts-r-recomp",
+  "name": "tales-of-hearts-r-recomp",
+  "game": "Tales of Hearts R",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Build Tales of Hearts R (PS Vita, US 1.00) for PC from your own game files using Project Nativ. Windows installer and experimental Linux support.",
+    "license": "GPL-2.0",
+    "stars": 9,
+    "release": "v1.4",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "TalesOfHeartsR-v1.4-windows-x64.zip",
+      "linux": "TalesOfHeartsR-v1.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

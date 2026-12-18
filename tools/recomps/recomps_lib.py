@@ -31,6 +31,8 @@ ORIGINS = {
     "n64", "x360", "xbox", "xone", "ps1", "ps2", "ps3", "ps4", "psp", "vita", "gc", "wii", "wiiu",
     "snes", "nes", "gb", "gbc", "gba", "ds", "3ds", "genesis", "segacd", "saturn", "dc", "arcade",
     "pc", "dos", "sms", "gg", "pce", "neogeo", "atari2600", "jaguar", "3do", "switch", "switch2", "ps5", "xseries",
+    # RecompLauncher's list uses these too; mobile and other match no console in a library.
+    "s32x", "vb", "cdi", "amiga", "mobile", "other",
 }
 
 

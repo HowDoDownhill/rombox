@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "SickSartori/sm2port",
+  "name": "sm2port",
+  "game": "Spider-Man 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Spider-Man 2 (Xbox). Bring your own disc image.",
+    "license": "MIT",
+    "stars": 26,
+    "release": "v0.2.3",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "sm2port-0.2.3-windows-portable.zip",
+      "linux": "sm2port-0.2.3-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

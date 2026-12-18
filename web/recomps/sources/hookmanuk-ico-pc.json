@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "hookmanuk/ico-pc",
+  "name": "ico-pc",
+  "game": "Ico",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC VR port of the ICO (PS2) decompilation (nathanialf/ico): Windows. Contains no game data.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.11.4-vr-0.1",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "ico-pc-v0.11.4-vr-0.1-win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of nathanialf/ico-pc"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

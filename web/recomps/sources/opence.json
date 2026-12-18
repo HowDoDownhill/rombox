@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "OpenCommunityEdition/OpenCE",
+  "name": "OpenCE",
+  "game": "Halo: Combat Evolved",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Halo: Combat Evolved (for original Xbox) ported to Windows, Linux and Android",
+    "license": "AGPL-3.0",
+    "stars": 2104,
+    "release": "build-616",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "halo-windows-release.zip",
+      "linux": "halo-linux-release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of bnunu/halo-1"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "TechnicallyComputers/GundamWingEndlessDuelSNESRecomp",
+  "name": "GundamWingEndlessDuelSNESRecomp",
+  "game": "Shin Kidō Senki Gundam Wing: Endless Duel",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Made with SNESrecomp, a Super Nintendo game static recompiler ecosystem · Part of the R.A.I.D. community",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v0.1.13",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "gundamwingendlessduel-0.1.13-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "OpenRA/OpenRA",
+  "name": "OpenRA",
+  "game": "Command & Conquer: Red Alert",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open Source real-time strategy game engine for early Westwood games such as Command & Conquer: Red Alert written in C# using SDL and OpenGL. Runs on Windows, Linux, *BSD and Mac OS X.",
+    "license": "GPL-3.0",
+    "stars": 17985,
+    "release": "playtest-20261026",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "OpenRA-playtest-20261026-x64.exe",
+      "linux": "OpenRA-Dune-2000-playtest-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

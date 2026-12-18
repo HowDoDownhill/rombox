@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "SeventySixx/LuxAntiqua",
+  "name": "LuxAntiqua",
+  "game": "King's Field: The Ancient City",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of the European (PAL) release of King's Field IV, with all five disc languages. Built on Holyland. ",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.5.3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "LuxAntiqua-0.5.3-win-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

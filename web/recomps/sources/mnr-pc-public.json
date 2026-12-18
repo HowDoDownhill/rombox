@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "quackmeansquack/mnr-pc-public",
+  "name": "mnr-pc-public",
+  "game": "ModNation Racers",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ModNation Racers (PS3) as a native PC game for Windows and Linux, built on your PC from your own copy of the game",
+    "license": null,
+    "stars": 38,
+    "release": "v2026.12.17.0552",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "runtime.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

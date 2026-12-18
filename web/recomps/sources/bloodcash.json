@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sanviler/BloodCash",
+  "name": "BloodCash",
+  "game": "Bloodwash",
+  "origin": "amiga",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.0.0",
+    "released": "2026-11-10",
+    "files": {
+      "windows": "bloodcash-v1.0.0-windows-x64.zip",
+      "linux": "bloodcash-v1.0.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

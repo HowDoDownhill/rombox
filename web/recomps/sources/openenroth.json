@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "OpenEnroth/OpenEnroth",
+  "name": "OpenEnroth",
+  "game": "Might and Magic VII: For Blood and Honor",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open reimplementation of Might and Magic 6 7 8 game engine",
+    "license": "LGPL-3.0",
+    "stars": 894,
+    "release": "nightly",
+    "released": "2026-09-28",
+    "files": {
+      "windows": "OpenEnroth_nightly_Windows_x86_64_RelWithDebInfo.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

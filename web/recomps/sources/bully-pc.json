@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "meandmydawgcoco-collab/bully-pc",
+  "name": "bully-pc",
+  "game": "Bully: Scholarship Edition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bully: Scholarship Edition (Xbox 360) on PC: one-click builder for BullyRecomp. Bring your own game, no game files.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.1.3",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "BullyPC-v0.1.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

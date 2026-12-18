@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "JosiahJack/Citadel",
   "name": "Citadel",
   "game": "System Shock",
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

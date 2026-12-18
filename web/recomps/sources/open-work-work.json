@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "saschb2b/open-work-work",
+  "name": "open-work-work",
+  "game": "Warcraft III: Reign of Chaos",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source reimplementation of the Warcraft III engine in C. Plays Reign of Chaos and The Frozen Throne (campaigns, skirmish, LAN) from your own copy of the game on Linux, Windows, the Steam Deck and other handhelds.",
+    "license": "MIT",
+    "stars": 14,
+    "release": "v0.17.2",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "open-work-work-0.17.2-windows-x64.zip",
+      "linux": "open-work-work-0.17.2-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

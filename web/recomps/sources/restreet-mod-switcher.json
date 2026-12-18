@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "smelbravo/restreet-mod-switcher",
+  "name": "restreet-mod-switcher",
+  "game": "FIFA Street",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Windows launcher for ReStreet (FIFA Street 2012) with Thunderstore integration, separate mod profiles and saves, and a team and squad browser.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.3.3-beta.1",
+    "released": "2026-12-08",
+    "files": {
+      "windows": "ReStreet-Mod-Switcher-v0.3.3-Windows-x64.zip",
+      "linux": "ReStreet-Mod-Switcher-v0.3.3-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of samuelit0davila/fifa-street-pc-port",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

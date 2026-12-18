@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mstan/MarioTennisVirtualBoyRecomp",
   "name": "MarioTennisVirtualBoyRecomp",
   "game": "Mario's Tennis",
-  "origin": null,
+  "origin": "vb",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

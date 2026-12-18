@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Xarishark/Phantom-Spider-RE",
+  "name": "Phantom-Spider-RE",
+  "game": "Phantom Spider",
+  "origin": "mobile",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.3.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "PhantomSpiderRE-v1.3.0-Windows-x64.zip",
+      "linux": "PhantomSpiderRE-v1.3.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

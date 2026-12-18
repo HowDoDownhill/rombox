@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "invisivel46/edf2027",
+  "name": "edf2027",
+  "game": "Earth Defense Force 2017",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "EDF 2017 recompilation project",
+    "license": "MIT",
+    "stars": 6,
+    "release": "v0.3.1-beta",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "EDF2027-PC-0.3.1-beta-b18f35b.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

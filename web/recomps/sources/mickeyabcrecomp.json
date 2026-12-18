@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "rages4calm/MickeyABCRecomp",
+  "name": "MickeyABCRecomp",
+  "game": "Mickey's ABCs: A Day at the Fair",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native pcrecomp development preview of Mickey's ABC's: A Day at the Fair, with Companion and local original-file import",
+    "license": "MIT",
+    "stars": 3,
+    "release": "v0.1.2",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "MickeyABCRecomp-v0.1.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Dzierzan/OpenSA",
   "name": "OpenSA",
   "game": "Swarm Assault",
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

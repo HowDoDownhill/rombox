@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "itsbigcforme67/mh1-xbox",
+  "name": "mh1-xbox",
+  "game": "Monster Hunter",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Monster Hunter (PS2, 2004) to original Xbox: matching decompilation of the Japanese release. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "test-20261008",
+    "released": "2026-10-08",
+    "files": {
+      "windows": "mh1pc-win32-20261008-63aa516b.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

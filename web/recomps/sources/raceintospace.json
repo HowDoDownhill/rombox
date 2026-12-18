@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "raceintospace/raceintospace",
+  "name": "raceintospace",
+  "game": "Buzz Aldrin's Race into Space",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "This is the GitHub home of Race Into Space, the computer version of the Liftoff! board game by Fritz Bronner. It was developed by Strategic Visions and published by Interplay as a disk-based game in 1993 and a CD-ROM in 1994.  It was open-sourced in 2005 and a number of improvements have been made over the original.",
+    "license": "GPL-2.0",
+    "stars": 239,
+    "release": "v2.0.0",
+    "released": "2025-03-27",
+    "files": {
+      "windows": "raceintospace-2.0.0-win32.exe",
+      "linux": "raceintospace-2.0.0-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

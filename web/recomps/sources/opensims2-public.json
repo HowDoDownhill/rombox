@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "opensims2/opensims2-public",
+  "name": "opensims2-public",
+  "game": "The Sims 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native reimplementation of The Sims 2 (2004) engine in C++ for 64-bit macOS (Metal) and 64-bit Windows (Direct3D 12). Code only, no game files.",
+    "license": "MPL-2.0",
+    "stars": 14,
+    "release": "v0.6.0",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "opensims2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

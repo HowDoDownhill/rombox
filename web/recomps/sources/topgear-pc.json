@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "thebradshaw/topgear-pc",
+  "name": "topgear-pc",
+  "game": "Top Gear",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Top Gear SNES Port",
+    "license": "GPL-3.0",
+    "stars": 61,
+    "release": "v2.3.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "topgear-pc-windows-x64.zip",
+      "linux": "topgear-pc-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

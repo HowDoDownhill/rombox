@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Spark198rus/black-pc",
+  "name": "black-pc",
+  "game": "BLACK",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of BLACK (Xbox, NTSC-U). Runs your own copy of the game's code on the PC; no game data included.",
+    "license": "GPL-2.0",
+    "stars": 414,
+    "release": "v0.4.0",
+    "released": "2026-11-14",
+    "files": {
+      "windows": "black-pc-0.4.0-win32.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

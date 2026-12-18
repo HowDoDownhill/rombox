@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "OMKR/DuckTales-The-Quest-for-Gold-Amiga-Recompilation",
   "name": "DuckTales-The-Quest-for-Gold-Amiga-Recompilation",
   "game": "DuckTales: The Quest for Gold",
-  "origin": null,
+  "origin": "amiga",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

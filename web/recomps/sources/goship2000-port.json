@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "provector/goship2000-port",
+  "name": "goship2000-port",
+  "game": "Gunship 2000",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modern golang port of \"Gunship 2000\" from 1991. ",
+    "license": "MIT",
+    "stars": 37,
+    "release": "1.RC1-W6.0",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "goship2000-prod-windows-amd64-v1.RC1-W6.0.zip",
+      "linux": "goship2000-prod-linux-amd64-v1.RC1-W6.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

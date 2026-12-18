@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Ald3b4r4n/AgeOfNostalgia",
+  "name": "AgeOfNostalgia",
+  "game": "Age of Empires II: The Age of Kings",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Age of Empires II: The Age of Kings (1999) no Android e no Windows a partir do seu CD original. Launcher em Kotlin + Compose sobre o motor OpenAoK.",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v1.3.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "AgeOfNostalgia-1.3.0-windows-setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

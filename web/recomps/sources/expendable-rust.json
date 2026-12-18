@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RadiatorTwo/expendable_rust",
+  "name": "expendable_rust",
+  "game": "Expendable",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.4.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "expendable_rust-v0.4.1-windows-x64.zip",
+      "linux": "expendable_rust-v0.4.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

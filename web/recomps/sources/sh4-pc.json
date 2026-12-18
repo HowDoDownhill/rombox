@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "phoenixd123/sh4-pc",
+  "name": "sh4-pc",
+  "game": "Silent Hill 4: The Room",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Silent Hill 4: The Room - native Windows port, recompiled from the GOG release (based on sh4vita)",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.3.0",
+    "released": "2026-11-28",
+    "files": {
+      "windows": "sh4-pc-launcher-0.3.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

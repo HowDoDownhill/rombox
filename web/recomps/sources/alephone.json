@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Aleph-One-Marathon/alephone",
   "name": "alephone",
   "game": "Marathon",
@@ -24,5 +24,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Nyaldee/dokuro-chan-ps2",
+  "name": "dokuro-chan-ps2",
+  "game": "Game ni Natta yo! Dokuro-chan",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows and Linux port of Game ni Natta yo! Dokuro-chan ~Kenkou Shindan Daisakusen~ (PS2)",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "11/27/26",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "Dokuro-chan.PS2.Windows.zip",
+      "linux": "Dokuro-chan.PS2.Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

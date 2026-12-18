@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "YAPhoa/rnc-pc",
+  "name": "rnc-pc",
+  "game": "Ratchet & Clank",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Ratchet and Clank (PS4) PC recomp",
+    "license": "GPL-2.0",
+    "stars": 14,
+    "release": "v1.0.2",
+    "released": "2026-12-04",
+    "files": {
+      "windows": "rnc-pc-v1.0.2-windows-x64.zip",
+      "linux": "rnc-pc-v1.0.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

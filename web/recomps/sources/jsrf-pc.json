@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "spriteice/JSRF-PC",
+  "name": "JSRF-PC",
+  "game": "Jet Set Radio Future",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Jet Set Radio Future for Linux and Windows, with various enhancements and bug fixes.",
+    "license": "GPL-2.0",
+    "stars": 55,
+    "release": "b2.2-hotfix",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "JSRF-PC-b2.2-hotfix-windows-x86_64.zip",
+      "linux": "JSRF-PC-b2.2-hotfix-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

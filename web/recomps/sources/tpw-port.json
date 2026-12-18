@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ThemeParkWorldDecomp/tpw-port",
+  "name": "tpw-port",
+  "game": "Sim Theme Park",
+  "origin": "other",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Sim Theme Park (AKA Theme Park World, 1999) playable port for Apple Silicon Macs and 64-bit Windows: host platform layer, launcher and the port's fixes over the tpw-decomp submodule (100% of functions translated).",
+    "license": "GPL-3.0",
+    "stars": 30,
+    "release": "v0.6.5",
+    "released": "2026-11-29",
+    "files": {
+      "windows": "STP-TPW-Launcher-0.6.5-windows-x64.zip",
+      "linux": "STP-TPW-Launcher-0.6.5-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

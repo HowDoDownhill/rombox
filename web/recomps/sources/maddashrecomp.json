@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "wootbeer/maddashrecomp",
+  "name": "maddashrecomp",
+  "game": "Mad Dash Racing",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mad Dash Racing Xbox Recomp",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.1.0",
+    "released": "2026-12-02",
+    "files": {
+      "windows": "MadDashRecomp-v0.1.0-windows-x64.zip",
+      "linux": "MadDashRecomp-v0.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

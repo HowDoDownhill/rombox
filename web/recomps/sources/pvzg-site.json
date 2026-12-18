@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Gzh0821/pvzg_site",
   "name": "pvzg_site",
   "game": "Plants vs. Zombies 2",
-  "origin": null,
+  "origin": "mobile",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

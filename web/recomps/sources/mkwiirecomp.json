@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "nhawkp/MKWiiRecomp",
+  "name": "WiiCompiled",
+  "game": "Mario Kart Wii",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A fork of Mario Kart WiiCompiled",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.4.0",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "MKWiiRecomp-win-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of patchzyy/Wiicompiled"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

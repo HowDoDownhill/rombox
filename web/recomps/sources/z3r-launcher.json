@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "xander-haj/Z3R-Launcher",
+  "name": "Z3R-Launcher",
+  "game": "The Legend of Zelda: A Link to the Past",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 15,
+    "release": "v0.1.1",
+    "released": "2026-06-28",
+    "files": {
+      "windows": "Z3R-Launcher-windows-x64.exe",
+      "linux": "Z3R-Launcher-linux-x64.AppImage.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "rages4calm/LagoonSNESRecomp",
+  "name": "LagoonSNESRecomp",
+  "game": "Lagoon",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Lagoon Companion: native SNES port for Windows/Linux/macOS plus X68000 Enhanced on Windows. Widescreen, zoom, maps, QoL, achievements and in-app Windows updates. Bring your own games. Playthrough: https://www.youtube.com/watch?v=YdY6WtsjzGg",
+    "license": "NOASSERTION",
+    "stars": 10,
+    "release": "v0.6.13",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Lagoon-Companion-0.6.13-win-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

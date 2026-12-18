@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "RyGT-Team/rygt7",
+  "name": "rygt7",
+  "game": "Gran Turismo 7",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mirror of https://gitlab.com/rygt-team/rygt7",
+    "license": "GPL-2.0",
+    "stars": 131,
+    "release": "gt7-2026-11-16",
+    "released": "2026-11-17",
+    "files": {
+      "windows": "RyGT7-2026-11-16.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "archived"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

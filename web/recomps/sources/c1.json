@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "wurlyfox/c1",
+  "name": "c1",
+  "game": "Crash Bandicoot",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Port of Crash Bandicoot to C",
+    "license": null,
+    "stars": 290,
+    "release": "v1.2.0",
+    "released": "2026-11-20",
+    "files": {
+      "windows": "c1-v1.2.0-windows-x86.zip",
+      "linux": "c1-v1.2.0-linux-x86.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

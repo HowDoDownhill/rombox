@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "RaddSpencer/BioNick2",
+  "name": "BioNick2",
+  "game": "Bionic Commando Rearmed 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of BC Rearmed 2 for Xbox 360",
+    "license": null,
+    "stars": 8,
+    "release": "v1.1",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "BioNick2-1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

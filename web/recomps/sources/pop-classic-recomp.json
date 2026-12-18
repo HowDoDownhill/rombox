@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "willisit-sudo/pop-classic-recomp",
+  "name": "pop-classic-recomp",
+  "game": "Prince of Persia Classic",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial bring-your-own-files build kit for Prince of Persia Classic on Linux and Windows.",
+    "license": null,
+    "stars": 2,
+    "release": "v0.2.2_Update",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "PoP-Classic-Windows-Player-controller-FSR1-test.zip",
+      "linux": "PoP-Classic-Linux-Player-controller-FSR1-test.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

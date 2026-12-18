@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "41437y/SaLE2",
+  "name": "SaLE2",
+  "game": "Colin McRae: Dirt 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "recompilation de dirt2 sur xbox360 pour pc",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.2.3",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "DiRT2Recomp-Builder-20261210-b217f90.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

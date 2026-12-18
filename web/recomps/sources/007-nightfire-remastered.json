@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "papand7/007-NightFire-Remastered",
+  "name": "007-NightFire-Remastered",
+  "game": "James Bond 007: Nightfire",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "007 Remastered: 007: NightFire and 007: Agent Under Fire running natively on PC, with Vulkan, ray tracing, co-op and LAN play",
+    "license": "MIT",
+    "stars": 47,
+    "release": "v1.6.6",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "007Remastered.exe",
+      "linux": "007Remastered-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

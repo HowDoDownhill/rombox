@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "OpenHV/OpenHV",
+  "name": "OpenHV",
+  "game": "Hard Vacuum",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An Open Source Pixelart Science-Fiction Real-Time-Strategy game",
+    "license": "GPL-3.0",
+    "stars": 1106,
+    "release": "20261108",
+    "released": "2026-11-08",
+    "files": {
+      "windows": "OpenHV-20261108-x64.exe",
+      "linux": "OpenHV-20261108-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

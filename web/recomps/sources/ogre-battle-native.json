@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "rue9x/ogre-battle-native",
+  "name": "ogre-battle-native",
+  "game": "Ogre Battle: The March of the Black Queen",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native build of Ogre Battle USA (SNES): bring your own ROM, mouse-driven UI, mod support",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "ogre-1.0.1-windows-x86_64.zip",
+      "linux": "ogre-1.0.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

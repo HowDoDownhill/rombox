@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "ZENJWG/Red-Skies",
+  "name": "Red Skies",
+  "game": "Crimson Skies: High Road to Revenge",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 7,
+    "release": "v1.23.1",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "RedSkies-1.23.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

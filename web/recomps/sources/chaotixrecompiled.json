@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "YuutaTsubasa/ChaotixRecompiled",
   "name": "Knuckles' Chaotix Recompiled",
   "game": "Knuckles' Chaotix",
-  "origin": null,
+  "origin": "s32x",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

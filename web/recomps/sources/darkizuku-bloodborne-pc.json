@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "DarkIzuku/bloodborne_pc",
   "name": "bloodborne_pc",
   "game": "Bloodborne",
@@ -23,5 +23,5 @@
       "fork of deadinside28/bloodborne_pc"
     ]
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

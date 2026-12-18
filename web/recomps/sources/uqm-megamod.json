@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "JHGuitarFreak/UQM-MegaMod",
   "name": "UQM-MegaMod",
   "game": "Star Control II",
@@ -23,5 +23,5 @@
       "only installers"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

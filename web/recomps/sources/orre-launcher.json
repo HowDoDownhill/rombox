@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "chasem-dev/orre-launcher",
   "name": "orre-launcher",
   "game": "Pokémon Colosseum",
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "redeclipse/base",
+  "name": "base",
+  "game": "Red Eclipse",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Base environment for Red Eclipse and associated source files.",
+    "license": null,
+    "stars": 549,
+    "release": "v2.0.0",
+    "released": "2019-12-19",
+    "files": {
+      "windows": "redeclipse_2.0.0_win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

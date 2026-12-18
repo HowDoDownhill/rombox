@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "youkaicountry/yknytt",
+  "name": "yknytt",
+  "game": "Knytt Stories",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Implementation of Knytt Stories in the Godot engine",
+    "license": "NOASSERTION",
+    "stars": 110,
+    "release": "0.7.3",
+    "released": "2026-07-08",
+    "files": {
+      "windows": "YKnytt_v0.7.3_win.zip",
+      "linux": "YKnytt_v0.7.3_linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

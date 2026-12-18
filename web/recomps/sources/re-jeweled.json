@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "thefixinhixon/Re-Jeweled",
+  "name": "Re-Jeweled",
+  "game": "Bejeweled Blitz Live",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bejeweled Blitz Live (XBLA) native Linux port - ReXGlue static recompilation",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "test1-win",
+    "released": "2026-11-01",
+    "files": {
+      "windows": "ReJeweled-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "bigevilmods/World-of-Magic-Starring-Mickey-Mouse",
   "name": "World-of-Magic-Starring-Mickey-Mouse",
   "game": "Kid Dracula",
-  "origin": null,
+  "origin": "mobile",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

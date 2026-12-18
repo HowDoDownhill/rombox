@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "re-rac/rerac-launcher",
+  "name": "rerac-launcher",
+  "game": "Ratchet & Clank",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ReRAC: The Ratchet & Clank Rewrite Launcher",
+    "license": "ISC",
+    "stars": 186,
+    "release": "v0.3.1-alpha",
+    "released": "2026-10-23",
+    "files": {
+      "linux": "rerac-launcher-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

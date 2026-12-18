@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "opentyrian/opentyrian",
+  "name": "opentyrian",
+  "game": "Tyrian",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open-source port of the scrolling shooter Tyrian.",
+    "license": "GPL-2.0",
+    "stars": 618,
+    "release": "v2.1.20260913",
+    "released": "2026-09-14",
+    "files": {
+      "windows": "opentyrian-v2.1.20260913-windows-x86_64.zip",
+      "linux": "opentyrian-v2.1.20260913-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

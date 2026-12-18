@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/psx-crash-bash",
+  "name": "psx-crash-bash",
+  "game": "Crash Bash",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC-native PSX port of Crash Bash, built on psxport.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "release": "v0.2.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Crash_Bash_Revamped-v0.2.1-windows-x86_64.zip",
+      "linux": "Crash_Bash_Revamped-v0.2.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

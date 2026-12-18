@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "zerocoregithub/PerfectDarkZeroReworked",
+  "name": "PerfectDarkZeroReworked",
+  "game": "Perfect Dark Zero",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Controller, gyro, gameplay and presentation enhancements for PerfectDarkZeroRecomp, with a matched modified ReXGlue SDK. No game assets; legally owned supported ISO required.",
+    "license": null,
+    "stars": 23,
+    "release": "v0.9.0-rc1",
+    "released": "2026-10-19",
+    "files": {
+      "windows": "PerfectDarkZeroReworked-v0.9.0-rc1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

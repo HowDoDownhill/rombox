@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "oneup03/Donkey-Kong-64-3D",
+  "name": "Donkey-Kong-64-3D",
+  "game": "Donkey Kong 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 31,
+    "release": "rolling",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DK64Recompiled3D-windows-639afd0.zip",
+      "linux": "DK64Recompiled3D-linux-x64-639afd0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of Rainchus/Donkey-Kong-64-Recompiled"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "team-hippodrome/stadion",
+  "name": "stadion",
+  "game": "Pokémon Stadium",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "stadion: a native N64 game port for Windows, macOS, Linux and Android, with local multiplayer, Transfer Pak support and a built-in Game Boy Tower.",
+    "license": "MIT",
+    "stars": 13,
+    "release": "nightly",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "stadion-windows-x64-nightly.zip",
+      "linux": "stadion-linux-x86_64-nightly.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

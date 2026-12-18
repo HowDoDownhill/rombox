@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "speedydevil007/road-sdl2-rash",
+  "name": "road-sdl2-rash",
+  "game": "Road Rash",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Modern native 64-bit C port and WebAssembly release of Road Rash (1996 PC). Runs natively on Windows 10/11, Linux, Steam Deck, and Web Browsers via SDL2. Features gamepad support,   1280x960 high-res rendering, SoundFont audio, in-game options overlay, and real-time physics/AI modding",
+    "license": null,
+    "stars": 48,
+    "release": "v1.3.3",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "road-sdl2-rash-v1.3.3-windows-x64.zip",
+      "linux": "road-sdl2-rash-v1.3.3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

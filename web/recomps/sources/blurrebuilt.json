@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "uKER/BlurRebuilt",
+  "name": "BlurRebuilt",
+  "game": "Blur",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The 2010 game Blur, rebuilt for current PCs",
+    "license": null,
+    "stars": 66,
+    "release": "v1.9",
+    "released": "2026-11-21",
+    "files": {
+      "windows": "BlurRebuilt-v1.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

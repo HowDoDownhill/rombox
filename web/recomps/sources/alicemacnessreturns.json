@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TheCodeGuardian/AliceMacnessReturns",
+  "name": "AliceMacnessReturns",
+  "game": "Alice: Madness Returns",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native port of Alice: Madness Returns for Apple Silicon based on the Xbox 360 game",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "release": "0.2.a",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "AliceMacnessReturns-0.2.a.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

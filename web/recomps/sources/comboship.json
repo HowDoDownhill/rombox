@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Varuuna/ComboShip",
+  "name": "ComboShip",
+  "game": "The Legend of Zelda: Ocarina of Time / Majora's Mask",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An OOTMM randomizer experience using Ship of Harkinian and 2 Ship 2 Harkinian",
+    "license": null,
+    "stars": 25,
+    "release": "v0.3.1",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "ComboShip-v0.3.1-windows.zip",
+      "linux": "ComboShip-v0.3.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

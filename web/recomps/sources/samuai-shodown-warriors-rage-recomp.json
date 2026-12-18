@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "omegakatana92/Samuai-Shodown-Warriors-Rage-Recomp",
+  "name": "Samuai-Shodown-Warriors-Rage-Recomp",
+  "game": "Samurai Shodown: Warriors Rage",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A fan made port using mstans psxrecomp and no assets from the game nor bios or the game itself is included.",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "release": "v1.0.0",
+    "released": "2026-09-09",
+    "files": {
+      "windows": "Samurai.Shodown.Warriors.Rage.recomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

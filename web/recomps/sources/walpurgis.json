@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Arkana-Mechanika-Studios/walpurgis",
+  "name": "walpurgis",
+  "game": "Darklands",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Darklands (MicroProse, 1992) rebuilt in C#: every rule checked against the original, for today's Windows, Linux and the Steam Deck. Requires your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 18,
+    "release": "v1.3.0-rc1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Walpurgis-1.3.0-rc1-win-x64.zip",
+      "linux": "Walpurgis-1.3.0-rc1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

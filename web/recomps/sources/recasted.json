@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "AndyALRLabs/ReCasted",
+  "host": "gitlab.com",
+  "name": "ReCasted",
+  "game": "Ratchet & Clank",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0+",
+    "stars": 16,
+    "release": "v1.0.0",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "recasted-windows-x86_64.zip",
+      "linux": "recasted-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

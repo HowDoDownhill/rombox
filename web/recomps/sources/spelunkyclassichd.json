@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "yancharkin/SpelunkyClassicHD",
+  "name": "SpelunkyClassicHD",
+  "game": "Spelunky Classic",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modified version of Derek Yu's game Spelunky Classic.",
+    "license": "NOASSERTION",
+    "stars": 263,
+    "release": "1.2.2",
+    "released": "2025-09-03",
+    "files": {
+      "windows": "spelunky_classic_hd-windows-x86_64.zip",
+      "linux": "spelunky_classic_hd-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

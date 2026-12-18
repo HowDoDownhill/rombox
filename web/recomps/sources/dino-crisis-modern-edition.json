@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Rotmill/Dino-Crisis-Modern-Edition",
+  "name": "Dino-Crisis-Modern-Edition",
+  "game": "Dino Crisis",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fan mod of Dino Crisis (PS1). It brings a modern Resident evil Remakes like over-the-shoulder camera, updated controls, visual/gameplay improvements, and plenty of Quality of Life settings to customize the experience to your liking.",
+    "license": "NOASSERTION",
+    "stars": 207,
+    "release": "v1.08",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "DinoCrisisME_Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

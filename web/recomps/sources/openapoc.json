@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "OpenApoc/OpenApoc",
+  "name": "OpenApoc",
+  "game": "X-COM: Apocalypse",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Opensource rebuild of the XCOM Apocalypse Engine that requires the original files to run.",
+    "license": "GPL-3.0",
+    "stars": 614,
+    "release": "20261205",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "install-openapoc-20261205.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

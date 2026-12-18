@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "hachi23/unicorn_overlord_pc",
+  "name": "unicorn_overlord_pc",
+  "game": "Unicorn Overlord",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unicorn Overlord (PS4) native PC port",
+    "license": "GPL-2.0",
+    "stars": 336,
+    "release": "v1.8.0",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "Unicorn-Overlord-PC-windows.zip",
+      "linux": "Unicorn-Overlord-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

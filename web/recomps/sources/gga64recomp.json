@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "StopSine/GGA64Recomp",
+  "name": "GGA64Recomp",
+  "game": "Goemon's Great Adventure",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial PC port of Goemon's Great Adventures achieved via static recompilation.",
+    "license": "GPL-3.0",
+    "stars": 19,
+    "release": "v0.1.0",
+    "released": "2026-09-19",
+    "files": {
+      "windows": "GGA64Recompiled-Windows-RelWithDebInfo.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of klorfmorf/Goemon64Recomp",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

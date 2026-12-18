@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "edremix/Art-of-Balance-Switch-PC-Port-by-edremix",
+  "name": "Art-of-Balance-Switch-PC-Port-by-edremix",
+  "game": "Art of Balance",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Art of Balance Switch PC port by edremix. Windows x64 HD release with a ROM-free installer; requires user-provided prepared SwitchRecomp game files.",
+    "license": "AGPL-3.0",
+    "stars": 0,
+    "release": "v1.2.5",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Art-of-Balance-PC-Port-v1.2.5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

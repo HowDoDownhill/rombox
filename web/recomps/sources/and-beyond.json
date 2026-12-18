@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Runig006/And-Beyond",
+  "name": "And-Beyond",
+  "game": "Buzz Lightyear of Star Command",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial fan patch for the PC game Buzz Lightyear of Star Command (2000): Direct3D 11 engine, 60 fps, any resolution and widescreen, gamepad support and a modern installer for Windows 10/11. No game files included.",
+    "license": "NOASSERTION",
+    "stars": 5,
+    "release": "v1.1",
+    "released": "2026-10-17",
+    "files": {
+      "windows": "BuzzSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

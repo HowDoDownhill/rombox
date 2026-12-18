@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Joshua-1248/Alien-V.S.-Predator-Atari-Jaguar-PC-Port",
   "name": "Alien-V.S.-Predator-Atari-Jaguar-PC-Port",
-  "game": "Alien V.S",
-  "origin": null,
+  "game": "Alien vs Predator",
+  "origin": "other",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

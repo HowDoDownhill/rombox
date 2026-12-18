@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Vetao22/Comix-Sharp",
+  "name": "Comix-Sharp",
+  "game": "Comix Zone",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "COMIX SHARP is a cross-platform C# / .NET 8 static recompilation project and enhanced PC port runner for Comix Zone (USA) (Sega Mega Drive / Genesis).",
+    "license": null,
+    "stars": 4,
+    "release": "Recomp",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "ComixSharp-v1.0.0-win-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

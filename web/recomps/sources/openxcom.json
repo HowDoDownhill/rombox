@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Xilmi/OpenXcom",
+  "name": "OpenXcom",
+  "game": "X-COM: UFO Defense",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source clone of the original X-Com",
+    "license": "GPL-3.0",
+    "stars": 31,
+    "release": "v_2026_09_29",
+    "released": "2026-09-29",
+    "files": {
+      "windows": "Brutal-OXCE.2026-09-29.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of MeridianOXC/OpenXcom"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

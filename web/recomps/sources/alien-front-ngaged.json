@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ONLYUSEmeFEET/alien-front-ngaged",
+  "name": "alien-front-ngaged",
+  "game": "Alien Front",
+  "origin": "mobile",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows 11 x64 static recompilation, 1v1 multiplayer restoration, and Arcade Mode for canceled Alien Front (Nokia N-Gage Beta v0.5)",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "AlienFront-NGage-Win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

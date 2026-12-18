@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "desmou/CSSRecomp",
+  "name": "CSSRecomp",
+  "game": "Contra: Shattered Soldier",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.2.1",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "Contra-Shattered-Soldier-Recomp-v0.2.1-Windows-x64.zip",
+      "linux": "Contra-Shattered-Soldier-Recomp-v0.2.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

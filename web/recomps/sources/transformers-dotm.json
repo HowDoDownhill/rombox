@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Soilwork2k4k/transformers-dotm",
+  "name": "transformers-dotm",
+  "game": "Transformers: Dark of the Moon",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of Transformers: Dark of the Moon (Xbox 360, ReXGlue 0.12.0), full Russian localization. v1.3.0: native 1080p (960x540 base), FXAA, High textures, 16x AF, bigger cache; v1.2.0: single ISO installer, RU/EN UI; v1.1.0: XSF/ISO/XGD support, license notices.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.4.0",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "DOTM_Installer.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

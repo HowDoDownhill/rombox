@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "CrownParkComputing/Xbox360-Native-Ports",
   "name": "Xbox360-Native-Ports",
   "game": "Split/Second",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

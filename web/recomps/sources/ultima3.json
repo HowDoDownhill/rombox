@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "synthwave-pixel/ultima3",
+  "name": "ultima3",
+  "game": "Ultima III: Exodus",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Modernized Version of LairWare's Ultima III",
+    "license": "MIT",
+    "stars": 71,
+    "release": "v1.0.93",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "Ultima-III-1.0.93-win-x64-portable.exe",
+      "linux": "Ultima-III-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of beastie/ultima3"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

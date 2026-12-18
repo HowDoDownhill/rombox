@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "YAPhoa/theatrhythm-fbl-pc",
+  "name": "theatrhythm-fbl-pc",
+  "game": "Theatrhythm Final Bar Line",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 29,
+    "release": "v1.0.6",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "theatrhythm-fbl-pc-v1.0.6-windows-x64.zip",
+      "linux": "theatrhythm-fbl-pc-v1.0.6-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

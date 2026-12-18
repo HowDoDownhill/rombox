@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "TanookiStudios/VPW64DeluxeRecomp",
+  "name": "VPW64DeluxeRecomp",
+  "game": "Virtual Pro Wrestling 2",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Virtual Pro Wrestling 64 Deluxe (N64) rebuilt as a native Mac, Windows and Linux program. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.1.0",
+    "released": "2026-10-18",
+    "files": {
+      "linux": "VPW64Deluxe-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

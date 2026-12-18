@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "stanriders/ks-summersclover",
+  "name": "ks-summersclover",
+  "game": "Katawa Shoujo: Summer's Clover",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Katawa Shoujo: Summer's Clover",
+    "license": null,
+    "stars": 15,
+    "release": "v1.2",
+    "released": "2015-06-01",
+    "files": {
+      "windows": "ks-summersclover-v12-release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "archived"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

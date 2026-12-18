@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "CleverRaven/Cataclysm-DDA",
   "name": "Cataclysm-DDA",
   "game": "Cataclysm: Dark Days Ahead",
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

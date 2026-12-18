@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "desmou/RFWSRecomp",
+  "name": "RockmanForteWSRecomp",
+  "game": "Rockman & Forte: Mirai kara no Chousensha",
+  "origin": "other",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Rockman & Forte: Mirai kara no Chousensha (WonderSwan) running natively on Windows and Linux, built from your own ROM with wskit. Rumble, an in-game menu, remappable controls, smooth motion and experimental widescreen.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.8.1",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "Rockman-Forte-WS-Recomp-v0.8.1-Windows-x64.zip",
+      "linux": "Rockman-Forte-WS-Recomp-v0.8.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ZDoom/Raze",
+  "name": "Raze",
+  "game": "Duke Nukem 3D",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Build engine port backed by GZDoom tech. Currently supports Duke Nukem 3D, Blood, Shadow Warrior, Redneck Rampage and Powerslave/Exhumed.",
+    "license": null,
+    "stars": 903,
+    "release": "1.11.0",
+    "released": "2025-02-22",
+    "files": {
+      "windows": "Raze-1.11.0-windows-pdb.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

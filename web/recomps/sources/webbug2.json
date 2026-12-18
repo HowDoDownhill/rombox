@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "w1284603830/WebBug2",
+  "name": "WebBug2",
+  "game": "Spider-Man 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Spider-Man 2 (Xbox) native Windows port with a Simplified Chinese translation. Bring your own disc. 《蜘蛛侠 2》Xbox 版 PC 原生移植与简体中文版",
+    "license": "GPL-2.0",
+    "stars": 10,
+    "release": "v0.4.4",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "WebBug2-0.4.4-win32.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

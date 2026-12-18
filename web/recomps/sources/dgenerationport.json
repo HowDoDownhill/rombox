@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "uosdwashi/DGenerationPort",
+  "name": "DGenerationPort",
+  "game": "D/Generation",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modern source port for 1991 MS-DOS Game D/Generation.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-11-07",
+    "files": {
+      "windows": "dgen-1.0.0-windows-x86_64.zip",
+      "linux": "dgen-1.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

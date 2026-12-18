@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "RadzPrower/Zelda-3-Launcher",
+  "name": "Zelda-3-Launcher",
+  "game": "The Legend of Zelda: A Link to the Past",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An all-purpose GUI tool to download, extract, compile, and launch Zelda 3 on PC.",
+    "license": "MIT",
+    "stars": 513,
+    "release": "v1.3.7.0",
+    "released": "2026-10-20",
+    "files": {
+      "windows": "Zelda_3_Launcher_v1.3.7.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

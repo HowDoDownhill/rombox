@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "rotators/Fo1in2",
+  "name": "Fo1in2",
+  "game": "Fallout 1",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fallout 1 to 2 engine conversion",
+    "license": null,
+    "stars": 868,
+    "release": "v2.0.3911",
+    "released": "2026-10-14",
+    "files": {
+      "windows": "Fallout1in2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

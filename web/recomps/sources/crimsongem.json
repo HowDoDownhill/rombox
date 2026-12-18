@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "NeonLightning/crimsongem",
+  "name": "crimsongem",
+  "game": "Crimson Gem Saga",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC recompilation tools for Crimson Gem Saga on PSP. Build offline from your own US 1.00 ISO on Linux or Windows.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.4",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "CrimsonGemSaga-Windows-x64.zip",
+      "linux": "CrimsonGemSaga-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

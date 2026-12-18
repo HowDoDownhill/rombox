@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "zeropaulsy/hit-and-run-linux",
+  "name": "hit-and-run-linux",
+  "game": "The Simpsons: Hit & Run",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A Linux 64-Bit build of The Simpsons Hit & Run using Vulkan 1.3/OpenGL 3.3. Running on X11 and Wayland, with widescreen, high resolutions, anti-aliasing, anisotropic filtering, controllers and optional post-processing shaders.",
+    "license": "MPL-2.0",
+    "stars": 38,
+    "release": "v0.3.0",
+    "released": "2026-11-15",
+    "files": {
+      "linux": "shar-linux-x86_64-20261115.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

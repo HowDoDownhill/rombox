@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "760hdz-creator/SCDA360pcport",
+  "name": "SCDA360pcport",
+  "game": "Tom Clancy's Splinter Cell: Double Agent",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tom Clancy's Splinter Cell: Double Agent (Xbox 360) static recomp for native Windows x64. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.1.23",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "SCDA-Recomp-0.1.23-Windows-x64.zip",
+      "linux": "SCDA-Recomp-0.1.23-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

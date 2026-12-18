@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "thiagofmedeiros/FearEffectRe",
+  "name": "FearEffectRe",
+  "game": "Fear Effect",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fear Effect (PlayStation, 2000, USA release) running natively on Windows, with the improvements a modern PC can give it: sharp high-resolution 3D, widescreen, AI-enlarged movies and backgrounds, optional modern controls and the game's own cheats.",
+    "license": null,
+    "stars": 5,
+    "release": "v1.1.0",
+    "released": "2026-12-03",
+    "files": {
+      "windows": "FearEffectRe-v1.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

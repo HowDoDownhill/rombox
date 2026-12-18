@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Supermedo/uncharted_pc",
+  "name": "uncharted_pc",
+  "game": "Uncharted: The Nathan Drake Collection",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Uncharted: The Nathan Drake Collection running natively on Windows - by SuperMedo",
+    "license": "GPL-2.0",
+    "stars": 2478,
+    "release": "v0.3.17",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "uncharted-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

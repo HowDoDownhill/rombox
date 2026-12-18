@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "previouslevelgames/recharged",
+  "name": "recharged",
+  "game": "Mario Strikers Charged",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mario Strikers Charged for PC, Mac & Linux. Ported from decompiled code. Not a recompilation.",
+    "license": "CC0-1.0",
+    "stars": 261,
+    "release": "test-pr247-ca5088fc231a",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "recharged-1.2.9+gca5088fc231a-windows-x86_64.zip",
+      "linux": "recharged-1.2.9+gca5088fc231a-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

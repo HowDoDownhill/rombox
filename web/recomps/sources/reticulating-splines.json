@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "Realm667/Reticulating-Splines",
+  "name": "Reticulating-Splines",
+  "game": "SimCity 2000",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Free, unofficial remake of SimCity 2000 with classic city imports, expanded simulation, regions, optional visual enhancements, and multiplayer in beta.",
+    "license": "MIT",
+    "stars": 96,
+    "release": "v1.0.0-beta.3",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "ReticulatingSplines-1.0.0-beta.3-windows-x64.zip",
+      "linux": "ReticulatingSplines-1.0.0-beta.3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of OpenSC2K/OpenSC2K",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

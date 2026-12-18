@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Lucas-blip-png/smg2-pc-recomp",
+  "name": "smg2-pc-recomp",
+  "game": "Super Mario Galaxy 2",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Super Mario Galaxy 2 (Switch) to a native PC exe; the game's own Vulkan runs on your driver. Boots to the title screen, not playable yet. Roadmap: docs/galaxy-plan.md. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "release": "v0.1.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Galaxy-Launcher.exe",
+      "linux": "Galaxy-Setup-0.1.1+24bdda73-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

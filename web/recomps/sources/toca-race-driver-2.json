@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/toca-race-driver-2",
+  "name": "toca-race-driver-2",
+  "game": "TOCA Race Driver 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation launcher for TOCA Race Driver 2 on PlayStation 2",
+    "license": null,
+    "stars": 6,
+    "release": "v1.0.10",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "RaceDriver2Recomp-v1.0.10-Windows-x64.zip",
+      "linux": "RaceDriver2Recomp-v1.0.10-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

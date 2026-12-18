@@ -1,8 +1,8 @@
 {
-  "status": "rejected",
+  "status": "listed",
   "repo": "danielalves96/gow-pc-port",
   "name": "gow-pc-port",
-  "game": null,
+  "game": "God of War",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -25,5 +25,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "reason": "It's a save editor or trainer, not a recomp of a game."
+  "listed_by": "recomplauncher"
 }

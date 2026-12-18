@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "openOMSI-org/openOMSI",
+  "name": "openOMSI",
+  "game": "OMSI 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OMSI 2 recreated from scratch in Rust, compatible with every map and mod (requires the original OMSI 2)",
+    "license": "AGPL-3.0",
+    "stars": 822,
+    "release": "v0.3.61",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "openOMSI-0.3.61-server-windows-x64.zip",
+      "linux": "openOMSI-0.3.61-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

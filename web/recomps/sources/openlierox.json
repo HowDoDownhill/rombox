@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "openlierox/openlierox",
+  "name": "openlierox",
+  "game": "Liero",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "OpenLieroX - Liero clone / Worms realtime / 2D shooter",
+    "license": "NOASSERTION",
+    "stars": 309,
+    "release": "20261027.5",
+    "released": "2026-10-27",
+    "files": {
+      "windows": "openlierox-20261027.5-windows.zip",
+      "linux": "openlierox-20261027.5-linux-bundle.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

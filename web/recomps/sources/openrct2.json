@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "OpenRCT2/OpenRCT2",
+  "name": "OpenRCT2",
+  "game": "RollerCoaster Tycoon 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An open source re-implementation of RollerCoaster Tycoon 2 🎢",
+    "license": "GPL-3.0",
+    "stars": 16694,
+    "release": "v0.5.8",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "OpenRCT2-v0.5.8-windows-portable-x64.zip",
+      "linux": "OpenRCT2-v0.5.8-Linux-noble-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

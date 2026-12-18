@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "maxr-dot-org/maxr",
   "name": "maxr",
   "game": "M.A.X.: Mechanized Assault & Exploration",
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

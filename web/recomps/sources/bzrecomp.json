@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "wootbeer/bzrecomp",
+  "name": "bzrecomp",
+  "game": "Battlezone: Rise of the Black Dogs",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Battlezone: Rise of the Black Dogs N64 Recomp",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "release": "v0.1.3-beta",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "BattlezoneRecompiled-0.1.3-beta-windows.zip",
+      "linux": "BattlezoneRecompiled-0.1.3-beta-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

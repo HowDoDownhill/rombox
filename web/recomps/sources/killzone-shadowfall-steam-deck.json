@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "HilistonGit/killzone-shadowfall-steam-deck",
+  "name": "killzone-shadowfall-steam-deck",
+  "game": "Killzone: Shadow Fall",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-12-16",
+    "files": {
+      "linux": "KillzoneShadowFall-Deck-v0.2.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

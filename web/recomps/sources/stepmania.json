@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "stepmania/stepmania",
+  "name": "stepmania",
+  "game": "StepMania",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Advanced rhythm game for Windows, Linux and OS X. Designed for both home and arcade use.",
+    "license": null,
+    "stars": 2138,
+    "release": "v5.1.0-b2",
+    "released": "2018-07-24",
+    "files": {
+      "windows": "stepmania-5.1.0-b2-win32.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

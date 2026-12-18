@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Rinnegatamante/Crash-Team-Racing-High-Octane",
+  "name": "Crash-Team-Racing-High-Octane",
+  "game": "Crash Team Racing",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Advanced sourceport of Crash Team Racing for PSVita, PC and Web Browser.",
+    "license": "GPL-3.0",
+    "stars": 233,
+    "release": "v.1.5",
+    "released": "2026-10-12",
+    "files": {
+      "windows": "ctr-high-octane-x64.win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of CTR-tools/ctr-native"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

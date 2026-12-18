@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Silentwarior112/GT3-PC-ENHANCED",
+  "name": "GT3-PC-ENHANCED",
+  "game": "Gran Turismo 3: A-Spec",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Gran Turismo 3 Decompiled, ported to Windows, and enhanced.",
+    "license": "Unlicense",
+    "stars": 314,
+    "release": "1.0.4",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "GT3-PC-ENHANCED_1.0.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

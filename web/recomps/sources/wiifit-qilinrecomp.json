@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/WiiFit--QilinRecomp",
+  "name": "WiiFit--QilinRecomp",
+  "game": "Wii Fit",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "WiiFit--QilinRecomp-0.2.0-windows-x64.zip",
+      "linux": "WiiFit--QilinRecomp-0.2.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

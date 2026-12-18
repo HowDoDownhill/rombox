@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PokaMilkTea/VirtuaRacingDeluxeEnhanced",
+  "name": "VirtuaRacingDeluxeEnhanced",
+  "game": "Virtua Racing Deluxe",
+  "origin": "s32x",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Virtua Racing Deluxe (32X) with enhanced graphics, for Windows, macOS and Linux",
+    "license": "NOASSERTION",
+    "stars": 39,
+    "release": "v1.2.2",
+    "released": "2026-11-03",
+    "files": {
+      "windows": "VirtuaRacingDeluxeEnhanced-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

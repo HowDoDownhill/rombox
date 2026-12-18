@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "shehab4546/RatchetPort",
+  "name": "RatchetPort",
+  "game": "Ratchet & Clank",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "RatchetPort: unofficial Ratchet & Clank (2016) PS4 PC port project for Windows. Pre-Alpha (CUSA01047 USA v1.00). Requires your own original-disc dump; no game files included.",
+    "license": "GPL-2.0",
+    "stars": 190,
+    "release": "v2.0",
+    "released": "2026-10-28",
+    "files": {
+      "windows": "RatchetPort-V2.0-Stellar-Update-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of FelipePrado0/SpartanPort"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

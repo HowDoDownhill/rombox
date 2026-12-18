@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "riverzhou/InitialD-ps3recomp",
+  "name": "InitialD-ps3recomp",
+  "game": "Initial D Extreme Stage",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PS3「頭文字D EXTREME STAGE」ps3recomp 静态重编译移植(A native PC port of Initial D Extreme Stage via static recompilation) — 画面/菜单/比赛/BGM/音效全部正常",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "InitialD-Port-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

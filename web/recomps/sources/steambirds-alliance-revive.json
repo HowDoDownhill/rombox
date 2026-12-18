@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Vithor14/Steambirds-Alliance-Revive",
   "name": "Steambirds-Alliance-Revive",
   "game": "Steambirds Alliance",
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

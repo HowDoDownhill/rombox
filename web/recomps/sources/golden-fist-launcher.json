@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Petexy/Golden-Fist-Launcher",
   "name": "Golden-Fist-Launcher",
   "game": "Tekken Tag Tournament 2: Wii U Edition",
@@ -25,5 +25,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Lucas4411/ACNL-Recomp",
   "name": "ACNL-Recomp",
   "game": "Animal Crossing: New Leaf",
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

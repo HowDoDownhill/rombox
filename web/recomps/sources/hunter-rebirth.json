@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "slingblade1170/Hunter-Rebirth",
+  "name": "Hunter-Rebirth",
+  "game": "Hunter: The Reckoning",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Hunter: The Reckoning Rebirth for Windows x64. Build from your US Xbox disc image with local co-op, AI companions, HD graphics and modern PC controls.",
+    "license": null,
+    "stars": 14,
+    "release": "v3.5",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Hunter-Rebirth-3.5-Portable-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Pigmassacre/neodriftenhanced",
+  "name": "neodriftenhanced",
+  "game": "Neo Drift Out: New Technology",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 8,
+    "release": "v1.1.2",
+    "released": "2026-11-12",
+    "files": {
+      "windows": "NeoDriftOutEnhanced-1.1.2-windows.zip",
+      "linux": "NeoDriftOutEnhanced-1.1.2-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

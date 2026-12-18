@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Wargus/war1gus",
+  "name": "war1gus",
+  "game": "Warcraft: Orcs & Humans",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Importer and scripts for Warcraft: Orcs and Humans",
+    "license": "GPL-2.0",
+    "stars": 143,
+    "release": "v3.3.2",
+    "released": "2022-08-10",
+    "files": {
+      "windows": "War1gus-portable-3.3.2.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

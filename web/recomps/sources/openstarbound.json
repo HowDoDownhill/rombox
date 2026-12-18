@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OpenStarbound/OpenStarbound",
+  "name": "OpenStarbound",
+  "game": "Starbound",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1525,
+    "release": "v0.1.15.1",
+    "released": "2026-09-05",
+    "files": {
+      "windows": "OpenStarbound-Windows-Client.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

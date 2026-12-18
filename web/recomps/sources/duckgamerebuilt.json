@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TheFlyingFoool/DuckGameRebuilt",
+  "name": "DuckGameRebuilt",
+  "game": "Duck Game",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Duck Game decompiled & rebuilt with some added features, ",
+    "license": null,
+    "stars": 210,
+    "release": "v1.4.8.5",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "DuckGameRebuilt.zip",
+      "linux": "DuckGameRebuilt.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

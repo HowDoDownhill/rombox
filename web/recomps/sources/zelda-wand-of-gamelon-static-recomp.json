@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/zelda-wand-of-gamelon-static-recomp",
   "name": "zelda-wand-of-gamelon-static-recomp",
   "game": "Zelda: The Wand of Gamelon",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

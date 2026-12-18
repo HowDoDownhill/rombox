@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "dcmpbass/kid_remix",
+  "name": "kid_remix",
+  "game": "Killer Is Dead",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Killer Is Dead (Xbox 360) native Linux port: bring your own disc. No game data included.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.3.0",
+    "released": "2026-12-14",
+    "files": {
+      "linux": "kid_remix-linux-x86_64-v0.3.0-review10.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

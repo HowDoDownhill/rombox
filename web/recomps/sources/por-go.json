@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "retro-ware/por-go",
+  "name": "por-go",
+  "game": "Advanced Dungeons & Dragons: Pool of Radiance",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Pool of Radiance, Go port",
+    "license": null,
+    "stars": 6,
+    "release": "v0.1.15",
+    "released": "2026-11-02",
+    "files": {
+      "windows": "por-go-v0.1.15-windows-amd64.zip",
+      "linux": "por-go-v0.1.15-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

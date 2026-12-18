@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "OverkillLabs3/DC-PS5",
+  "name": "DC-PS5",
+  "game": "Dead Cells: Return to Castlevania Edition",
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dead Cells for PS5, running on Windows through AnyPS5",
+    "license": "GPL-2.0",
+    "stars": 9,
+    "release": "v0.1.0",
+    "released": "2026-10-09",
+    "files": {
+      "windows": "DeadCells-PS5-Native-0.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

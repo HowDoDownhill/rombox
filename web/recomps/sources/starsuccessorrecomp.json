@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "VininhosannZX/StarSuccessorRecomp",
+  "name": "StarSuccessorRecomp",
+  "game": "Sin & Punishment: Star Successor",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental native Windows port of Sin and Punishment: Star Successor",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "release": "v0.3",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "StarSuccessor.v0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

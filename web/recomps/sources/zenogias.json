@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "project-geas/zenogias",
+  "name": "zenogias",
+  "game": "Xenogears",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "AGPL-3.0",
+    "stars": 20,
+    "release": "v1.0.5",
+    "released": "2026-12-09",
+    "files": {
+      "windows": "ProjectZenogias-v1.0.5-windows-x64.zip",
+      "linux": "ProjectZenogias-v1.0.5-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "snesrev/smw",
+  "name": "smw",
+  "game": "Super Mario World",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Smw",
+    "license": "NOASSERTION",
+    "stars": 658,
+    "release": "v0.1",
+    "released": "2023-08-16",
+    "files": {
+      "windows": "smw_0.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

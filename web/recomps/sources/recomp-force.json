@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "gminustwo/recomp-force",
+  "name": "recomp-force",
+  "game": "Metroid Prime: Federation Force",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 17,
+    "release": "v0.0.2",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "recomp-force-0.0.2-windows-x64.zip",
+      "linux": "recomp-force-0.0.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

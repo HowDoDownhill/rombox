@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "WiredForWar/machines",
+  "name": "machines",
+  "game": "Machines",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Community fork of Machines: Wired for War",
+    "license": "GPL-3.0",
+    "stars": 53,
+    "release": "v1.7.5",
+    "released": "2026-09-02",
+    "files": {
+      "windows": "machines-win64-editor-wfw-20260911.7z"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

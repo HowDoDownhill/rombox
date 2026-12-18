@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SilversRayGA/Cha-Cha-Plus",
+  "name": "Cha-Cha-Plus",
+  "game": "Monster Hunter 3 Ultimate",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Cha-Cha Fork adding Mod support, optional Mods, local coop and more. Bring your own dump.  AI Assisted",
+    "license": "GPL-3.0",
+    "stars": 34,
+    "release": "v0.4.0",
+    "released": "2026-11-11",
+    "files": {
+      "windows": "Cha-Cha-0.4.0-windows-x64.zip",
+      "linux": "Cha-Cha-0.4.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of BoyClinton/Cha-Cha"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

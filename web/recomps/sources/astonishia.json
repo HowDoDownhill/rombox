@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "NeonLightning/astonishia",
+  "name": "astonishia",
+  "game": "Astonishia Story",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PSP recompilation of Astonishia Story for Linux and Windows. Build offline from your own US 1.02 ISO.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "release": "v0.1.3",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Astonishia-Story-Windows-x86_64.zip",
+      "linux": "Astonishia-Story-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

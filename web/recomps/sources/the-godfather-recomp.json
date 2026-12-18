@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Neo-Recomp/The-Godfather-Recomp",
+  "name": "The-Godfather-Recomp",
+  "game": "The Godfather",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 5,
+    "release": "v0.1.0-alpha.2",
+    "released": "2026-12-14",
+    "files": {
+      "windows": "The-Godfather-Recomp-alpha2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

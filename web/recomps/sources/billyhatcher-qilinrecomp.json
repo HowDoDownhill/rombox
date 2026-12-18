@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Qilin1066/BillyHatcher--QilinRecomp",
+  "name": "BillyHatcher--QilinRecomp",
+  "game": "Billy Hatcher and the Giant Egg",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC, Mac, Linux and iPad/iPhone port of Billy Hatcher and the Giant Egg (GameCube) by static recompilation: any aspect ratio, high frame rates, MSAA, texture packs.",
+    "license": "NOASSERTION",
+    "stars": 8,
+    "release": "v0.5.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "BillyHatcher--QilinRecomp-0.5.0-windows-x64.zip",
+      "linux": "BillyHatcher--QilinRecomp-0.5.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

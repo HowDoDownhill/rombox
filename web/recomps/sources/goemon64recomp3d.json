@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "oneup03/Goemon64Recomp3D",
+  "name": "Goemon64Recomp3D",
+  "game": "Mystical Ninja Starring Goemon",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial PC port of Mystical Ninja Starring Goemon achieved via static recompilation.",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "release": "rolling",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "Goemon64Recompiled3D-windows-abb70c7.zip",
+      "linux": "Goemon64Recompiled3D-linux-x64-abb70c7.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of klorfmorf/Goemon64Recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

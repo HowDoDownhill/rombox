@@ -7,8 +7,11 @@
 #   scan     hourly, though GitHub starts it only a few times a day: up to 25 minutes of VirusTotal
 #            lookups, as many as are left of the free tier's 500 a day, then offers new releases
 #            whose files came back clean.
-#   discover nightly, and when a request issue is opened: looks for recomps not listed yet and
-#            keeps one draft pull request with them. Nothing is listed until a person merges it.
+#   sync     nightly: lists everything new on RecompLauncher's published list straight onto main
+#            (decided 2026-12-18). Only files that pass the virus check are offered.
+#   discover nightly after sync, and when a request issue is opened: RomBox's own search for
+#            recomps not listed yet, kept in one draft pull request. Nothing it finds is listed
+#            until a person merges it.
 # publish and scan read the list from the gh-pages branch itself. The published copy can be up to
 # 10 minutes old, and a run that started from an old copy put back what the run before it changed.
 #
@@ -95,15 +98,56 @@ jobs:
             bash tools/recomps/publish.sh "Virus checks"
           fi
 
+  # RecompLauncher's list, straight onto main. The search below starts from main after this, and
+  # leaves the repositories on that list to this job, so the two never propose the same one.
+  sync:
+    if: github.event.schedule == '17 6 * * *' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    concurrency:
+      group: recomp-list-sync
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: List what's new on RecompLauncher's list
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLAB_TOKEN: ${{ secrets.GITLAB_TOKEN }}
+          TWITCH_CLIENT_ID: ${{ secrets.TWITCH_CLIENT_ID }}
+          TWITCH_CLIENT_SECRET: ${{ secrets.TWITCH_CLIENT_SECRET }}
+        run: |
+          python tools/recomps/discover.py --recomplauncher-only --max-new 1000
+          python tools/recomps/review.py --recomplauncher-only
+          cat build/recomps/discovery.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Commit to main
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web/recomps/sources web/recomps/checked-recomplauncher.json
+          if git diff --cached --quiet; then
+            echo "Nothing new on RecompLauncher's list."
+            exit 0
+          fi
+          git commit -m "List what's new on RecompLauncher's list $(date -u +%Y-%m-%d)"
+          git pull --rebase origin main
+          git push origin HEAD:main
+
   # Discovery works on one standing branch, recomps/found, with one draft pull request. Each run
   # adds to it, so recomps waiting for review aren't proposed twice. Merging the pull request
   # deletes the branch and the next run starts a new one from main. Closing it without merging
   # leaves the branch, and with it every recomp it held, out of later runs.
   discover:
+    needs: sync
     concurrency:
       group: recomp-list-discover
       cancel-in-progress: false
-    if: github.event.schedule == '17 6 * * *' || github.event_name == 'workflow_dispatch' || (github.event_name == 'issues' && (contains(github.event.issue.labels.*.name, 'recomp-request') || contains(github.event.issue.labels.*.name, 'recomp-listing')))
+    # (runs when sync was skipped or failed too)
+    if: ${{ !cancelled() && (github.event.schedule == '17 6 * * *' || github.event_name == 'workflow_dispatch' || (github.event_name == 'issues' && (contains(github.event.issue.labels.*.name, 'recomp-request') || contains(github.event.issue.labels.*.name, 'recomp-listing')))) }}
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:

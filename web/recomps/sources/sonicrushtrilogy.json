@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "SanicSlopball/SonicRushTrilogy",
+  "name": "SonicRushTrilogy",
+  "game": "Sonic Rush",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A PC Port of Sonic Rush, Sonic Rush Adventure, and Sonic Colors DS with a Launcher, True Widescreen, Super Forms and Extras.",
+    "license": "MIT",
+    "stars": 2,
+    "release": "Recomp",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "SonicRushWide_win_m314.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

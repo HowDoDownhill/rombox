@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sm35recomp/sm35recomp",
+  "name": "sm35recomp",
+  "game": "Super Mario Bros. 35",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 31,
+    "release": "v0.4.0",
+    "released": "2026-10-21",
+    "files": {
+      "windows": "SM35Recomp-windows-x86_64.zip",
+      "linux": "SM35Recomp-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

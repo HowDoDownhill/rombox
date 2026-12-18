@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tisquantum/dojo",
+  "name": "dojo",
+  "game": "Bushido Blade",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 19,
+    "release": "v0.1.15",
+    "released": "2026-11-30",
+    "files": {
+      "windows": "Dojo-0.1.15-windows.zip",
+      "linux": "Dojo-0.1.15-linux.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sn0wdnmail-lab/TwistedMetalHead-On-Port",
+  "name": "TwistedMetalHead-On-Port",
+  "game": "Twisted Metal: Head-On – Extra Twisted Edition",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "release": "v9.1",
+    "released": "2026-11-25",
+    "files": {
+      "windows": "TMHO-Port-V9.1-Windows-x64.zip",
+      "linux": "TMHO-Port-V9.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

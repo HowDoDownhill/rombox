@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "pastamania/sonicpocketredux",
+  "name": "sonicpocketredux",
+  "game": "Sonic the Hedgehog Pocket Adventure",
+  "origin": "other",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "This is an upgraded version of GlitchKiss's recompliation from https://github.com/GLITCHKISS/Sonic-Pocket.   It adds 16:9/16:10 support, as well as 60/90/120hz, as well as the dropdash from more recent games. For Windows, Mac and Proton. ",
+    "license": null,
+    "stars": 6,
+    "release": "v0.1.0",
+    "released": "2026-11-13",
+    "files": {
+      "windows": "SonicPocket-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

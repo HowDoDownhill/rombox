@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "shinyquagsire23/OpenJKDF2",
+  "name": "OpenJKDF2",
+  "game": "Star Wars Jedi Knight: Dark Forces II",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A cross-platform reimplementation of JKDF2 in C",
+    "license": "NOASSERTION",
+    "stars": 808,
+    "release": "v0.9.9",
+    "released": "2026-07-05",
+    "files": {
+      "windows": "nintendo-dsi-shareware-demo.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

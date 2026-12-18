@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "riomoo/canopus-protocol",
+  "name": "canopus-protocol",
+  "game": "Shin Megami Tensei: Devil Survivor 2 Record Breaker",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 9,
+    "release": "v3.1.0",
+    "released": "2026-11-27",
+    "files": {
+      "windows": "CanopusProtocol-windows-x64-3.1.0.zip",
+      "linux": "CanopusProtocol-linux-x64-3.1.0.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

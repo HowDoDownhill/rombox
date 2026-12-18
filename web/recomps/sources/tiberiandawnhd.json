@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "OpenRA/TiberianDawnHD",
+  "name": "TiberianDawnHD",
+  "game": "Command & Conquer Remastered Collection",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Multiplayer compatible OpenRA mod that uses Command & Conquer: Remastered assets",
+    "license": "GPL-3.0",
+    "stars": 90,
+    "release": "playtest-20261026",
+    "released": "2026-10-25",
+    "files": {
+      "windows": "TiberianDawnHD-playtest-20261026-x64.exe",
+      "linux": "TiberianDawnHD-playtest-20261026-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/mutant-rampage-bodyslam-static-recomp",
   "name": "mutant-rampage-bodyslam-static-recomp",
   "game": "Mutant Rampage: Bodyslam",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

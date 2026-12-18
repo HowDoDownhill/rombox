@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "zeranemesis/Marioparty4",
+  "name": "Marioparty4",
+  "game": "Mario Party 4",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 95,
+    "release": "v0.21.1",
+    "released": "2026-11-06",
+    "files": {
+      "windows": "PartyBoard-win-x64.zip",
+      "linux": "PartyBoard-v0.21.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

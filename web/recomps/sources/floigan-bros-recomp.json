@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ch1ppyone/floigan-bros-recomp",
+  "name": "floigan-bros-recomp",
+  "game": "Floigan Bros.",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Floigan Bros. Episode 1 — native Apple Silicon and Windows port powered by dreamcomp",
+    "license": null,
+    "stars": 1,
+    "release": "v1.2.0",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "Floigan-Bros-Windows-x64.zip",
+      "linux": "Floigan-Bros-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

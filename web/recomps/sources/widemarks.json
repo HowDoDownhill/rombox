@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sanviler/WideMarks",
+  "name": "WideMarks",
+  "game": "Skidmarks",
+  "origin": "amiga",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v0.4.7",
+    "released": "2026-12-12",
+    "files": {
+      "windows": "widemarks-0.4.7-windows-x64.zip",
+      "linux": "widemarks-0.4.7-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "troyedwardsjr/z2rs",
+  "name": "z2rs",
+  "game": "Zelda II: The Adventure of Link",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Clean-room reconstruction of Zelda II: The Adventure of Link (NES) in Rust. Desktop and browser, bring your own ROM.",
+    "license": "MIT",
+    "stars": 227,
+    "release": "v0.6.0",
+    "released": "2026-10-22",
+    "files": {
+      "windows": "z2rs-0.6.0-x86_64-pc-windows-msvc.zip",
+      "linux": "z2rs-0.6.0-x86_64-unknown-linux-gnu.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

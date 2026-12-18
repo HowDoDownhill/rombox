@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "yairm210/Unciv",
+  "name": "Unciv",
+  "game": "Sid Meier's Civilization V",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source Android/Desktop remake of Civ V",
+    "license": "MPL-2.0",
+    "stars": 11741,
+    "release": "5.0.7",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "Unciv-Windows64.zip",
+      "linux": "Unciv-Linux64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

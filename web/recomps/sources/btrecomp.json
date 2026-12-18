@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "wootbeer/btrecomp",
+  "name": "btrecomp",
+  "game": "BattleTanx",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "BattleTanx (1999 N64) Recomp and Port",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "0.1.6",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "BattleTanxRecompiled-0.1.6-windows.zip",
+      "linux": "BattleTanxRecompiled-0.1.6-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
