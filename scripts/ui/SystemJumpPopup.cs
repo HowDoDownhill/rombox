@@ -4,6 +4,7 @@ using System.Collections.Generic;
 public partial class SystemJumpPopup : UiPanel
 {
     private GridContainer gridContainer;
+    private ScrollContainer scrollContainer;
     private List<GameSystem> systems;
 
 
@@ -29,15 +30,64 @@ public partial class SystemJumpPopup : UiPanel
         margin.AddThemeConstantOverride("margin_bottom", 30);
         ContentRoot.AddChild(margin);
 
+        // The grid sits in a scroll area, so a long console list stays on screen.
+        scrollContainer = new ScrollContainer
+        {
+            FollowFocus = true,
+            HorizontalScrollMode = ScrollContainer.ScrollMode.Disabled
+        };
+        margin.AddChild(scrollContainer);
+
         gridContainer = new GridContainer();
-        gridContainer.Columns = 5;
-        gridContainer.AddThemeConstantOverride("h_separation", 20);
-        gridContainer.AddThemeConstantOverride("v_separation", 12);
-        margin.AddChild(gridContainer);
+        gridContainer.Columns = MinColumns;
+        gridContainer.AddThemeConstantOverride("h_separation", ColumnGap);
+        gridContainer.AddThemeConstantOverride("v_separation", RowGap);
+        scrollContainer.AddChild(gridContainer);
     }
 
     private static readonly Vector2 TileSize = new Vector2(180, 200);
     private const int TileInset = 16;
+    private const int ColumnGap = 20;
+    private const int RowGap = 12;
+    private const int MinColumns = 5;
+    private const int MaxColumns = 8;
+    private const int ScrollBarRoom = 20;
+    // Share of the screen the popup may fill, and the room its own margins and frame take.
+    private const float ScreenShare = 0.9f;
+    private const int FrameRoom = 100;
+
+    // Picks the column count and the height of the scroll area for this many consoles.
+    private void FitToScreen(int count)
+    {
+        Vector2 screen = GetViewportRect().Size;
+        float roomWide = screen.X * ScreenShare - FrameRoom - ScrollBarRoom;
+        float roomTall = screen.Y * ScreenShare - FrameRoom;
+
+        int columns = MinColumns;
+        int rowsThatFit = Mathf.Max(1, Mathf.FloorToInt((roomTall + RowGap) / (TileSize.Y + RowGap)));
+
+        // A list too long for five columns gets more of them, as far as the screen is wide.
+        while (columns < MaxColumns
+            && Mathf.CeilToInt(count / (float)columns) > rowsThatFit
+            && (columns + 1) * TileSize.X + columns * ColumnGap <= roomWide)
+        {
+            columns++;
+        }
+
+        gridContainer.Columns = columns;
+
+        int rows = Mathf.Max(1, Mathf.CeilToInt(count / (float)columns));
+        float gridWide = columns * TileSize.X + (columns - 1) * ColumnGap;
+        float gridTall = rows * TileSize.Y + (rows - 1) * RowGap;
+        bool scrolls = gridTall > roomTall;
+
+        // A whole number of rows shows when the list scrolls, so no row is cut in half.
+        float shownTall = scrolls ? rowsThatFit * TileSize.Y + (rowsThatFit - 1) * RowGap : gridTall;
+
+        scrollContainer.VerticalScrollMode = scrolls ? ScrollContainer.ScrollMode.Auto : ScrollContainer.ScrollMode.Disabled;
+        scrollContainer.CustomMinimumSize = new Vector2(gridWide + (scrolls ? ScrollBarRoom : 0), shownTall);
+        scrollContainer.ScrollVertical = 0;
+    }
 
     public void Populate(List<GameSystem> systems, int currentIndex = 0)
     {
@@ -84,6 +134,8 @@ public partial class SystemJumpPopup : UiPanel
 
             gridContainer.AddChild(entryBtn);
         }
+
+        FitToScreen(systems.Count);
     }
 
 
@@ -103,6 +155,7 @@ public partial class SystemJumpPopup : UiPanel
         {
             var btn = gridContainer.GetChild<Button>(index);
             btn.GrabFocus();
+            scrollContainer.CallDeferred(ScrollContainer.MethodName.EnsureControlVisible, btn);
         }
     }
 
@@ -145,6 +198,8 @@ public partial class SystemJumpPopup : UiPanel
         else if (@event.IsActionPressed("MoveDown", true) || @event.IsActionPressed("ui_down", true))
         {
             if (current + columns < count) target = current + columns;
+            // From above a short last row, Down lands on that row's last console.
+            else if (current / columns < (count - 1) / columns) target = count - 1;
         }
 
         if (target != current) FocusSystem(target);
