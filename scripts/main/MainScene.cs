@@ -94,6 +94,7 @@ public partial class MainScene : Control
     public MainSceneUpdaterHandler UpdaterHandler { get; private set; }
     public MainScenePopupHandler PopupHandler { get; private set; }
     public MainSceneSteamHandler SteamHandler { get; private set; }
+    public MainSceneLibraryHandler LibraryHandler { get; private set; }
 
     public UiPanel fuzzySearchPopup;
     public Label fuzzySearchLabel;
@@ -137,6 +138,7 @@ public partial class MainScene : Control
         NetplayHandler = new MainSceneNetplayHandler(this, appInstance);
         NetplayHandler.Initialise();
         UpdaterHandler = new MainSceneUpdaterHandler(this, appInstance);
+        LibraryHandler = new MainSceneLibraryHandler(this, appInstance);
         InputHandler = new MainSceneInputHandler(this, appInstance);
         SteamHandler = new MainSceneSteamHandler(this, appInstance);
 
@@ -299,6 +301,8 @@ public partial class MainScene : Control
         AddChords();
 
         appInstance.saveSyncManager?.UploadUnfinishedSessionInBackground();
+        LibraryHandler.CheckServerIfDue();
+        LibraryHandler.RunReportIfRequested();
         NetplayHandler.ApplyStartupSessionArguments();
         OfferControllerLayerOnceTheInterfaceHasSettled();
         CaptureLayoutIfRequested();
@@ -963,6 +967,39 @@ public partial class MainScene : Control
         GameListHandler.SelectSystemByIndex(0);
 
         GD.Print($"[Browse] mode={(IsBrowsingCollections ? "collections" : "systems")} entries={GameListHandler.gameSystems?.Count ?? -1} index={GameListHandler.currentGameSystemIndex}");
+    }
+
+    // Draws the library again after its games or consoles changed, and stays on the console and
+    // game that were showing when they are still there.
+    public void ShowLibraryAgain()
+    {
+        List<GameSystem> listed = GameListHandler.gameSystems;
+        int shownIndex = GameListHandler.currentGameSystemIndex;
+        GameSystem shown = listed != null && shownIndex >= 0 && shownIndex < listed.Count ? listed[shownIndex] : null;
+
+        if (IsBrowsingCollections && !HasCollections)
+        {
+            IsBrowsingCollections = false;
+        }
+
+        GameListHandler.currentGameSystemIndex = -1;
+        GetCache();
+
+        // A collection's id is its place in the list, which can move. Its slug stays.
+        int index = shown == null ? -1 : GameListHandler.gameSystems.FindIndex(system =>
+            system.IsCollection == shown.IsCollection && (shown.IsCollection ? system.Slug == shown.Slug : system.Id == shown.Id));
+
+        if (index < 0)
+        {
+            GameListHandler.SelectSystemByIndex(0);
+            return;
+        }
+
+        GameListHandler.currentGameSystemIndex = index;
+        systemCarousel?.SetSelectionSilently(index);
+        UpdateHeaderLabel();
+        GameListHandler.ApplyFiltersAndRefresh();
+        GameListHandler.ShowSelectedGameAgain();
     }
 
     public void GetCache()

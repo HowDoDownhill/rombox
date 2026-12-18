@@ -110,7 +110,7 @@ public partial class LoginScreen : Control
         string password = rommPasswordInput.Text;
         string apiKey = rommApiKeyInput.Text;
         StartupTimeline.Mark("auth start");
-        result = await appInstance.rommApi.AuthenticateAsync(username, password, host, apiKey);
+        result = await appInstance.rommApi.AuthenticateAsync(username, password, host, apiKey, checkPassword: !MainSceneLibraryHandler.IsReportRequested);
         StartupTimeline.Mark("auth done");
         GD.Print($"[Login] sign-in {(result.isSuccess ? "succeeded." : "failed: " + result.errorMessage)}");
 

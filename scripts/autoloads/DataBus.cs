@@ -10,6 +10,14 @@ public partial class DataBus : Node
     public int favoriteCollectionId { get; set; }
     public HashSet<int> favoriteRomIds { get; set; } = new HashSet<int>();
 
+    // The server's collections as last fetched. The collection groupings are rebuilt from them when
+    // the library changes.
+    public List<Collection> collections { get; set; } = new List<Collection>();
+
+    // Set when the library on screen came from the saved copy, so the main screen checks the
+    // server for changes once it is up.
+    public bool libraryCheckIsDue { get; set; }
+
     public bool HasFavoriteCollection => favoriteCollectionId > 0;
 
     public bool IsFavorite(int romId) => favoriteRomIds.Contains(romId);

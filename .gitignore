@@ -62,6 +62,7 @@ config.cfg
 themes.json
 games.cache
 systems.cache
+library.state
 romhashes.cache
 assets/screenshots/
 

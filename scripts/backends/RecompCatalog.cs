@@ -223,9 +223,7 @@ public static class RecompCatalog
 
     private static HttpClient CreateHttpClient()
     {
-        var handler = HttpHandlers.Create();
-        handler.AutomaticDecompression = DecompressionMethods.All;
-        var client = new HttpClient(handler) { Timeout = TimeSpan.FromMinutes(5) };
+        var client = new HttpClient(HttpHandlers.CreateForApi()) { Timeout = TimeSpan.FromMinutes(5) };
         client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
         return client;
     }

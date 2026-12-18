@@ -55,7 +55,9 @@ public sealed class RomMBackend : ILibraryBackend
 
             reportCount?.Invoke(games.Count);
 
-            if (games.Count >= response.Total)
+            bool wasLastPage = response.Total is int total ? games.Count >= total : response.Games.Count < PageSize;
+
+            if (wasLastPage)
             {
                 break;
             }

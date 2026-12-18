@@ -177,6 +177,27 @@ public partial class MainSceneGameListHandler
         OnGameSelected(gameIndex);
     }
 
+    // After the library changed: the selected game may have been replaced by a newer copy of
+    // itself, or be gone. Its details are shown again in the first case and the first game's in
+    // the second.
+    public void ShowSelectedGameAgain()
+    {
+        if (currentlyShownGames == null || currentlyShownGames.Count == 0)
+        {
+            currentlySelectedGame = null;
+            return;
+        }
+
+        int index = currentlySelectedGame == null ? -1 : currentlyShownGames.FindIndex(game => game.Id == currentlySelectedGame.Id);
+
+        if (index >= 0 && ReferenceEquals(currentlyShownGames[index], currentlySelectedGame))
+        {
+            return;
+        }
+
+        OnGameSelected(Math.Max(index, 0));
+    }
+
     private void ScrollGameListTo(int gameIndex)
     {
         mainScene.ActiveGameList?.SelectIndex(gameIndex, true);
@@ -473,6 +494,13 @@ public partial class MainSceneGameListHandler
             else
             {
                 currentlyShownGames = cachedGames;
+            }
+
+            // A game whose file is gone from the server can't be downloaded. It shows only when a
+            // copy is already on this device.
+            if (currentlyShownGames.Any(g => g.MissingFromFs))
+            {
+                currentlyShownGames = currentlyShownGames.Where(g => !g.MissingFromFs || CheckIfGameIsDownloaded(g) || g.HasInstalledRecomp).ToList();
             }
 
             if (showOnlyInstalledGames && !IsFollowingALobby)

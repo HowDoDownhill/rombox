@@ -40,6 +40,7 @@ public partial class LoadingScreen : Control
 
         var startupTimer = System.Diagnostics.Stopwatch.StartNew();
         ILibraryBackend library = appInstance.Library;
+        appInstance.dataBus.libraryCheckIsDue = false;
 
         // A source without a cache is read fresh at every start. Its firmware list comes from the
         // systems it finds, so nothing is requested ahead of the scan.
@@ -62,7 +63,18 @@ public partial class LoadingScreen : Control
         Task<Dictionary<int, List<Firmware>>> firmwareRequest = GetFirmwareByPlatformAsync();
         Task<List<Collection>> collectionsRequest = library.GetCollectionsAsync();
 
-        var (cachedSystems, cachedGames) = await Task.Run(() => appInstance.cacheManager.LoadCache());
+        // A library saved from another server or user is left unread, and this one is read in full.
+        LibraryState savedState = appInstance.cacheManager.LoadLibraryState();
+        bool savedLibraryIsFromHere = savedState == null || savedState.BelongsTo(SignedInHost, appInstance.configManager.RomMUsername);
+
+        if (!savedLibraryIsFromHere)
+        {
+            GD.Print("[Library] The saved library is from another server or user. Reading this one in full.");
+        }
+
+        var (cachedSystems, cachedGames) = savedLibraryIsFromHere
+            ? await Task.Run(() => appInstance.cacheManager.LoadCache())
+            : (null, null);
         long cacheMilliseconds = startupTimer.ElapsedMilliseconds;
 
         if (cachedSystems != null && cachedSystems.Any() && cachedGames != null && cachedGames.Any())
@@ -80,7 +92,8 @@ public partial class LoadingScreen : Control
             
             appInstance.dataBus.systems = cachedSystems;
             appInstance.dataBus.gameCache = cachedGames;
-            
+            appInstance.dataBus.libraryCheckIsDue = library.SourceId == LibrarySources.RomM;
+
             if (statusLabel != null)
             {
                 statusLabel.Text = "Loaded from cache!";
@@ -125,6 +138,8 @@ public partial class LoadingScreen : Control
 
     private const int MessageVisibleMilliseconds = 3000;
 
+    private string SignedInHost => appInstance.rommApi.ApiHost ?? appInstance.configManager.RomMHost;
+
     private async void PreloadDataAsync()
     {
         ILibraryBackend library = appInstance.Library;
@@ -134,8 +149,18 @@ public partial class LoadingScreen : Control
             statusLabel.Text = library.Has(LibraryFeatures.Cache) ? "Loading systems..." : "Looking for games...";
         }
 
+        bool isRomM = library.SourceId == LibrarySources.RomM;
+        var readTimer = System.Diagnostics.Stopwatch.StartNew();
+        TransferCounter transfer = appInstance.rommApi.ApiTransfer;
+        long requestsBefore = transfer.Requests;
+        long bytesReceivedBefore = transfer.BytesReceived;
+
         List<GameSystem> systems = await library.GetSystemsAsync();
         appInstance.dataBus.systems = systems ?? new List<GameSystem>();
+
+        // The server's clock from before the first game is read. The next start asks for games
+        // changed after it.
+        System.DateTimeOffset? serverTimeAtStart = isRomM ? appInstance.rommApi.SystemsServerTime : null;
 
         if (systems == null || !systems.Any())
         {
@@ -170,8 +195,12 @@ public partial class LoadingScreen : Control
         
         if (library.Has(LibraryFeatures.Cache))
         {
-            GD.Print($"Saving {appInstance.dataBus.gameCache.Sum(x => x.Value.Count)} games to cache.");
-            appInstance.cacheManager.SaveCache(appInstance.dataBus.systems, appInstance.dataBus.gameCache);
+            LibraryState state = isRomM
+                ? new RomMLibrarySync(appInstance.rommApi, SignedInHost, appInstance.configManager.RomMUsername).StateAfterFullRead(serverTimeAtStart)
+                : null;
+
+            GD.Print($"[Library] Read the whole library: {appInstance.dataBus.gameCache.Sum(x => x.Value.Count)} games on {systems.Count} consoles; {transfer.Requests - requestsBefore} request(s), {(transfer.BytesReceived - bytesReceivedBefore) / 1024.0:F1} KB received, {readTimer.Elapsed.TotalSeconds:F2} s. Saving it.");
+            appInstance.cacheManager.SaveCache(appInstance.dataBus.systems, appInstance.dataBus.gameCache, state);
         }
 
         await SyncFirmwareAsync();
@@ -198,6 +227,7 @@ public partial class LoadingScreen : Control
         }
 
         var collections = await (startedRequest ?? appInstance.Library.GetCollectionsAsync()) ?? new List<Collection>();
+        appInstance.dataBus.collections = collections;
         appInstance.dataBus.collectionSystems = CollectionProjection.Project(collections, appInstance.dataBus.gameCache);
 
         var favoriteCollection = collections?.FirstOrDefault(collection => collection.IsFavorite);

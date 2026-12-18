@@ -7,11 +7,26 @@ using System.Net.Http;
 using System.Net.Http.Headers;
 using System.Text;
 using System.Text.Json;
+using System.Text.Json.Serialization.Metadata;
+using System.Threading;
 using System.Threading.Tasks;
 
 public partial class RomMAPI : Node
 {
-    private readonly System.Net.Http.HttpClient httpClient = new System.Net.Http.HttpClient(HttpHandlers.Create());
+    // Bytes the API client has sent and received over the network, as compressed.
+    public TransferCounter ApiTransfer { get; } = new TransferCounter();
+
+    // RomM's API answers in JSON, which the server compresses to about a sixth of its size.
+    private readonly System.Net.Http.HttpClient httpClient;
+
+    // Art, saves and other files arrive as stored, so their Content-Length is the file's size.
+    private readonly System.Net.Http.HttpClient fileClient = new System.Net.Http.HttpClient(HttpHandlers.Create());
+
+    public RomMAPI()
+    {
+        httpClient = new System.Net.Http.HttpClient(HttpHandlers.CreateForApi(ApiTransfer));
+    }
+
     public string ApiHost => apiHostUrl;
     private string apiHostUrl;
     private string authenticationToken;
@@ -26,7 +41,9 @@ public partial class RomMAPI : Node
         appInstance.rommApi = this;
     }
 
-    public async Task<(bool isSuccess, string errorMessage)> AuthenticateAsync(string username, string password, string host, string apiKey)
+    // checkPassword is off only for the library check's own test run, which signs in with the
+    // key alone so that it sends nothing but GET requests.
+    public async Task<(bool isSuccess, string errorMessage)> AuthenticateAsync(string username, string password, string host, string apiKey, bool checkPassword = true)
     {
         apiHostUrl = host.EndsWith("/") ? host.TrimEnd('/') : host;
 
@@ -38,7 +55,9 @@ public partial class RomMAPI : Node
 
         httpClient.DefaultRequestHeaders.Clear();
         httpClient.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
+        fileClient.DefaultRequestHeaders.Clear();
         authenticationToken = null;
+        signInPlatforms = null;
 
         apiKey = CleanApiKey(apiKey);
 
@@ -54,7 +73,7 @@ public partial class RomMAPI : Node
 
         try
         {
-            if (!await IsPasswordAcceptedAsync(username, password))
+            if (checkPassword && !await IsPasswordAcceptedAsync(username, password))
             {
                 return (false, "RomM didn't accept that username and password.");
             }
@@ -69,12 +88,17 @@ public partial class RomMAPI : Node
                 return (false, "RomM didn't accept that API key.");
             }
 
+            // The key check's answer is the console list, which the library check at start reads.
+            string platformsJson = await keyResponse.Content.ReadAsStringAsync();
+
             string keyOwner = await ReadKeyOwnerAsync(apiKey);
 
             if (keyOwner != null && !string.Equals(keyOwner, username.Trim(), StringComparison.OrdinalIgnoreCase))
             {
                 return (false, "That API key belongs to a different RomM user.");
             }
+
+            signInPlatforms = (platformsJson, System.Diagnostics.Stopwatch.StartNew());
         }
 
         catch (HttpRequestException exception)
@@ -92,6 +116,7 @@ public partial class RomMAPI : Node
         // Every request after sign-in uses the key. The password is only checked here.
         authenticationToken = apiKey;
         httpClient.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", apiKey);
+        fileClient.DefaultRequestHeaders.Authorization = new AuthenticationHeaderValue("Bearer", apiKey);
         return (true, null);
     }
 
@@ -154,14 +179,73 @@ public partial class RomMAPI : Node
             .ToArray());
     }
 
+    private (string json, System.Diagnostics.Stopwatch age)? signInPlatforms;
+
+    // The console list that sign-in fetched, when it is no older than maximumAge. Each console
+    // carries the number of games the server has for it.
+    public List<GameSystem> TakeSignInPlatforms(TimeSpan maximumAge)
+    {
+        var kept = signInPlatforms;
+        signInPlatforms = null;
+
+        if (kept == null || kept.Value.age.Elapsed > maximumAge)
+        {
+            return null;
+        }
+
+        try
+        {
+            return JsonSerializer.Deserialize(kept.Value.json, RommJsonContext.Default.ListGameSystem);
+        }
+
+        catch (JsonException)
+        {
+            return null;
+        }
+    }
+
+    public sealed class ApiReply<T>
+    {
+        public T Value;
+
+        // The server's clock when it answered, from the Date header.
+        public DateTimeOffset? ServerTime;
+    }
+
+    // One GET for the library check. Throws when the server can't be reached, answers with an
+    // error, or sends something that isn't the expected JSON.
+    public async Task<ApiReply<T>> GetJsonAsync<T>(string pathAndQuery, JsonTypeInfo<T> typeInfo, CancellationToken cancellationToken)
+    {
+        using HttpResponseMessage response = await httpClient
+            .GetAsync($"{apiHostUrl}{pathAndQuery}", HttpCompletionOption.ResponseHeadersRead, cancellationToken)
+            .ConfigureAwait(false);
+
+        response.EnsureSuccessStatusCode();
+
+        using System.IO.Stream body = await response.Content.ReadAsStreamAsync(cancellationToken).ConfigureAwait(false);
+        T value = await JsonSerializer.DeserializeAsync(body, typeInfo, cancellationToken).ConfigureAwait(false);
+
+        return new ApiReply<T> { Value = value, ServerTime = response.Headers.Date };
+    }
+
+    // What every request for games asks for: each game's files, and none of the bulky details
+    // RomBox doesn't read.
+    public const string GameListOptions = "with_files=true&with_provider_metadata=false&with_char_index=false&with_filter_values=false";
+
+    // The server's clock when it last answered GetSystemsAsync, from the Date header.
+    public DateTimeOffset? SystemsServerTime { get; private set; }
+
     public async Task<List<GameSystem>> GetSystemsAsync()
     {
+        signInPlatforms = null;
+
         try
         {
             HttpResponseMessage platformsResponse = await httpClient.GetAsync($"{apiHostUrl}/api/platforms");
 
             if (platformsResponse.IsSuccessStatusCode)
             {
+                SystemsServerTime = platformsResponse.Headers.Date;
                 string platformsResponseBody = await platformsResponse.Content.ReadAsStringAsync();
                 List<GameSystem> allGameSystems = JsonSerializer.Deserialize(platformsResponseBody, RommJsonContext.Default.ListGameSystem);
 
@@ -264,75 +348,13 @@ public partial class RomMAPI : Node
         try
         {
             int queryOffset = (pageNumber - 1) * pageSize;
-            string gamesRequestUrl = $"{apiHostUrl}/api/roms?platform_ids={gameSystem.Id}&limit={pageSize}&offset={queryOffset}&include=path_cover_3d,path_cover_large&with_files=true&with_provider_metadata=false";
+            string gamesRequestUrl = $"{apiHostUrl}/api/roms?platform_ids={gameSystem.Id}&limit={pageSize}&offset={queryOffset}&{GameListOptions}";
             HttpResponseMessage gamesResponse = await httpClient.GetAsync(gamesRequestUrl);
             string gamesResponseBody = await gamesResponse.Content.ReadAsStringAsync();
 
             if (gamesResponse.IsSuccessStatusCode)
             {
-                var response = JsonSerializer.Deserialize(gamesResponseBody, RommJsonContext.Default.GameResponse);
-
-
-                try
-                {
-                    using var doc = JsonDocument.Parse(gamesResponseBody);
-
-                    if (doc.RootElement.TryGetProperty("items", out var itemsElement) && itemsElement.ValueKind == JsonValueKind.Array)
-                    {
-                        int i = 0;
-
-                        foreach (var itemElement in itemsElement.EnumerateArray())
-                        {
-                            if (i >= response.Games.Count)
-                            {
-                                break;
-                            }
-
-                            if (itemElement.TryGetProperty("files", out var filesElement) && filesElement.ValueKind == JsonValueKind.Array)
-                            {
-                                var filesList = new List<RomFile>();
-
-                                foreach (var fileElement in filesElement.EnumerateArray())
-                                {
-                                    var romFile = new RomFile();
-
-                                    if (fileElement.TryGetProperty("id", out var idElem) && idElem.ValueKind == JsonValueKind.Number)
-                                    {
-                                        romFile.Id = idElem.GetInt32();
-                                    }
-
-                                    if (fileElement.TryGetProperty("file_name", out var fnElem) && fnElem.ValueKind == JsonValueKind.String)
-                                    {
-                                        romFile.FileName = fnElem.GetString();
-                                    }
-
-                                    if (fileElement.TryGetProperty("full_path", out var fpElem) && fpElem.ValueKind == JsonValueKind.String)
-                                    {
-                                        romFile.FullPath = fpElem.GetString();
-                                    }
-
-                                    if (fileElement.TryGetProperty("file_path", out var filePathElem) && filePathElem.ValueKind == JsonValueKind.String)
-                                    {
-                                        romFile.FilePath = filePathElem.GetString();
-                                    }
-
-                                    filesList.Add(romFile);
-                                }
-
-                                response.Games[i].Files = filesList;
-                            }
-
-                            i++;
-                        }
-                    }
-                }
-
-                catch (Exception fallbackEx)
-                {
-                    GD.PrintErr($"Fallback manual JSON parsing failed: {fallbackEx.Message}");
-                }
-
-                return response;
+                return JsonSerializer.Deserialize(gamesResponseBody, RommJsonContext.Default.GameResponse);
             }
 
             else
@@ -492,7 +514,7 @@ public partial class RomMAPI : Node
 
         try
         {
-            var assetResponse = await httpClient.GetAsync(assetUrl, HttpCompletionOption.ResponseHeadersRead);
+            var assetResponse = await fileClient.GetAsync(assetUrl, HttpCompletionOption.ResponseHeadersRead);
 
             if (assetResponse.IsSuccessStatusCode)
             {
