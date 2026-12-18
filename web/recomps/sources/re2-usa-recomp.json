@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "amrshreef525-tech/RE2-USA-Recomp",
+  "name": "RE2-USA-Recomp",
+  "game": "Resident Evil 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Windows build kit for Resident Evil 2 (original US PlayStation discs) by Amr Shreef. English CRT launcher, camera-relative controls, OpenGL effects and 50 local trophies. Requires your own discs.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "RE2-USA-Recomp-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
