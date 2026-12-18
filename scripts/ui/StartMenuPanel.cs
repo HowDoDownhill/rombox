@@ -28,6 +28,7 @@ public partial class StartMenuPanel : UiPanel
     [Export] public Button refreshCurrentSystemButton;
     [Export] public Button openRomsFolderButton;
     [Export] public Button getRecompButton;
+    [Export] public Button requestGameButton;
     [Export] public Button playWithButton;
     [Export] public Button removeRecompButton;
     [Export] public Button quitButton;

@@ -39,6 +39,11 @@ public partial class ConfigManager : Node
     public string RomMPassword { get; private set; }
     public string RomMApiKey { get; private set; }
 
+    // A game request server (GG Requestz) and the player's own account on it. Empty when off.
+    public string GameRequestsHost { get; private set; } = "";
+    public string GameRequestsUsername { get; private set; } = "";
+    public string GameRequestsPassword { get; private set; } = "";
+
     public string RomMDeviceId { get; private set; }
 
     public void SaveDeviceId(string deviceId)
@@ -545,6 +550,9 @@ public partial class ConfigManager : Node
         RomMUsername = (string)configurationFile.GetValue("RomM", "Username", "");
         RomMPassword = (string)configurationFile.GetValue("RomM", "Password", "");
         RomMApiKey = (string)configurationFile.GetValue("RomM", "ApiKey", "");
+        GameRequestsHost = (string)configurationFile.GetValue("Requests", "Host", "");
+        GameRequestsUsername = (string)configurationFile.GetValue("Requests", "Username", "");
+        GameRequestsPassword = (string)configurationFile.GetValue("Requests", "Password", "");
         RomMValidLoginLastUsed = (bool)configurationFile.GetValue("RomM", "ValidLoginLastUsed", "");
         RomMDeviceId = (string)configurationFile.GetValue("RomM", "DeviceId", "");
         PreferDiscreteGpu = (bool)configurationFile.GetValue("Graphics", "PreferDiscreteGpu", true);
@@ -697,6 +705,9 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("RomM", "Username", RomMUsername);
         configurationFile.SetValue("RomM", "Password", RomMPassword);
         configurationFile.SetValue("RomM", "ApiKey", RomMApiKey);
+        configurationFile.SetValue("Requests", "Host", GameRequestsHost ?? "");
+        configurationFile.SetValue("Requests", "Username", GameRequestsUsername ?? "");
+        configurationFile.SetValue("Requests", "Password", GameRequestsPassword ?? "");
         configurationFile.SetValue("RomM", "ValidLoginLastUsed", RomMValidLoginLastUsed);
         configurationFile.SetValue("RomM", "DeviceId", RomMDeviceId ?? "");
         configurationFile.SetValue("Graphics", "PreferDiscreteGpu", PreferDiscreteGpu);
@@ -798,6 +809,14 @@ public partial class ConfigManager : Node
         RomMPassword = password;
         RomMApiKey = apiKey;
         RomMValidLoginLastUsed = true;
+        SaveConfig();
+    }
+
+    public void SaveGameRequestsAccount(string host, string username, string password)
+    {
+        GameRequestsHost = host?.Trim() ?? "";
+        GameRequestsUsername = username?.Trim() ?? "";
+        GameRequestsPassword = password ?? "";
         SaveConfig();
     }
 

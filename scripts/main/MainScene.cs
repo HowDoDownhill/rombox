@@ -101,6 +101,7 @@ public partial class MainScene : Control
     public SystemJumpPopup systemJumpPopup;
     public ReleasePickerPopup releasePickerPopup;
     private ReleasePickerPopup recompPickerPopup;
+    private GameRequestPanel gameRequestPanel;
     public UiPanelStack panelStack = new UiPanelStack();
 
     // FishUI's overlays: questions, the quick panel and the radial menu. It reads its own input.
@@ -167,6 +168,14 @@ public partial class MainScene : Control
         recompPickerPopup.ReleaseChosen += OnRecompChosen;
         recompPickerPopup.Closed += OnReleasePickerClosed;
         panelStack.Register(recompPickerPopup);
+
+        gameRequestPanel = new GameRequestPanel
+        {
+            ClientFactory = () => GameRequestsClient.FromConfig(appInstance.configManager),
+            IsInLibrary = IsIgdbGameInLibrary
+        };
+        AddChild(gameRequestPanel);
+        panelStack.Register(gameRequestPanel);
 
         systemJumpPopup = new SystemJumpPopup();
         AddChild(systemJumpPopup);
@@ -238,6 +247,12 @@ public partial class MainScene : Control
                 startMenuPanel.getRecompButton.Pressed += OnGetRecompPressed;
                 startMenuPanel.AboutToOpen += UpdateRecompMenuOptions;
                 UpdateRecompMenuOptions();
+            }
+
+            if (startMenuPanel.requestGameButton != null)
+            {
+                startMenuPanel.requestGameButton.Pressed += OnRequestGamePressed;
+                startMenuPanel.AboutToOpen += () => startMenuPanel.requestGameButton.Visible = GameRequestsClient.IsConfigured(appInstance.configManager);
             }
 
             if (startMenuPanel.choosePcProgramButton != null)
@@ -677,6 +692,8 @@ public partial class MainScene : Control
                 break;
             case "downloads": SectionHandler.ShowSection(MainSceneSectionHandler.Section.Downloads, false); break;
             case "start": ToggleStartMenu(); break;
+            case "requests": gameRequestPanel.OpenForSearch(); break;
+            case "my-requests": gameRequestPanel.OpenForSearch(); gameRequestPanel.ShowMyRequests(); break;
             case "confirm": PopupHandler.OnUninstallEmulatorPressed(true); break;
             case "ring": ToggleQuickActions(); break;
             case "ring-chord":
@@ -1282,6 +1299,23 @@ public partial class MainScene : Control
                 OpenRecompPicker(RecompPickerPurpose.PlayWith);
                 return;
         }
+    }
+
+    private void OnRequestGamePressed()
+    {
+        startMenuPanel?.Close();
+        gameRequestPanel.OpenForSearch();
+    }
+
+    // Whether a game with this IGDB id is in the library, on any console.
+    private bool IsIgdbGameInLibrary(string igdbId)
+    {
+        if (!long.TryParse(igdbId, out long id) || appInstance?.dataBus?.gameCache == null)
+        {
+            return false;
+        }
+
+        return appInstance.dataBus.gameCache.Values.Any(games => games != null && games.Any(game => game.IgdbId == id));
     }
 
     private void UpdateRecompMenuOptions()

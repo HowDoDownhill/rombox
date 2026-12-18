@@ -101,6 +101,10 @@ public partial class SettingsListEntry : MarginContainer
                 popup.Show();
             }
         }
+        else if (interactableWidget is LineEdit field)
+        {
+            EditTextField(field);
+        }
         else if (interactableWidget is BaseButton btn)
         {
             if (btn.ToggleMode)
@@ -113,6 +117,37 @@ public partial class SettingsListEntry : MarginContainer
                 btn.EmitSignal(BaseButton.SignalName.Pressed);
             }
         }
+    }
+
+    // A starts typing in the row's text field. Enter, or leaving the field, hands focus back to the
+    // row so the list moves on as before.
+    private void EditTextField(LineEdit field)
+    {
+        field.FocusMode = FocusModeEnum.All;
+        field.GrabFocus();
+        field.Edit();
+
+        void Finish()
+        {
+            field.TextSubmitted -= OnSubmitted;
+            field.FocusExited -= Finish;
+            field.FocusMode = FocusModeEnum.None;
+
+            if (IsInsideTree() && field.HasFocus())
+            {
+                GrabFocus();
+            }
+        }
+
+        void OnSubmitted(string _)
+        {
+            field.Unedit();
+            GrabFocus();
+            Finish();
+        }
+
+        field.TextSubmitted += OnSubmitted;
+        field.FocusExited += Finish;
     }
 
     private void OnFocusEntered()

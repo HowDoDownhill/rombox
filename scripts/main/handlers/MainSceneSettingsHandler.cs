@@ -101,6 +101,7 @@ public class MainSceneSettingsHandler
         AddNavEntry("Game List Settings", GenerateGameListSettingsForm);
         AddNavEntry("Input Settings", GenerateInputSettingsForm);
         AddNavEntry(SessionSettingsSectionName, GenerateSessionSettingsForm);
+        AddNavEntry(GameRequestsSectionName, GenerateGameRequestsSettingsForm);
 
         AddNavHeader("Platform Settings");
 
@@ -247,6 +248,109 @@ public class MainSceneSettingsHandler
     public void CycleFocusInContainer(Control container, int direction)
     {
         FocusCycler.Cycle(container, direction);
+    }
+
+    private const string GameRequestsSectionName = "Game Requests";
+
+    // Where players ask for games the library doesn't have. Each player signs in with their own
+    // account on the request server (GG Requestz).
+    private void GenerateGameRequestsSettingsForm()
+    {
+        if (mainScene.sectionOptionsContainer == null)
+        {
+            return;
+        }
+
+        string nodeName = BuildSectionNodeName(GameRequestsSectionName);
+
+        if (mainScene.sectionOptionsContainer.HasNode(nodeName))
+        {
+            return;
+        }
+
+        var formContainer = new MarginContainer { Name = nodeName, Visible = false, SizeFlagsVertical = Control.SizeFlags.ExpandFill };
+        var scrollContainer = new ScrollContainer
+        {
+            SizeFlagsVertical = Control.SizeFlags.ExpandFill,
+            SizeFlagsHorizontal = Control.SizeFlags.ExpandFill,
+            HorizontalScrollMode = ScrollContainer.ScrollMode.Disabled,
+            FollowFocus = true
+        };
+        formContainer.AddChild(scrollContainer);
+        var vbox = new VBoxContainer { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill };
+        scrollContainer.AddChild(vbox);
+        mainScene.sectionOptionsContainer.AddChild(formContainer);
+
+        var explanation = new Label
+        {
+            Text = "Ask for games your library doesn't have. Once a request is approved, the game is found and added to the library. Use the account the library's owner gave you.",
+            ThemeTypeVariation = "MutedLabel",
+            AutowrapMode = TextServer.AutowrapMode.WordSmart
+        };
+        var explanationMargin = new MarginContainer();
+        explanationMargin.AddThemeConstantOverride("margin_left", 14);
+        explanationMargin.AddThemeConstantOverride("margin_right", 14);
+        explanationMargin.AddThemeConstantOverride("margin_bottom", 6);
+        explanationMargin.AddChild(explanation);
+        vbox.AddChild(explanationMargin);
+
+        var config = appInstance.configManager;
+        LineEdit hostField = AddGameRequestsTextRow(vbox, "Request Server", config.GameRequestsHost, "192.168.1.12:12142", false);
+        LineEdit usernameField = AddGameRequestsTextRow(vbox, "Username", config.GameRequestsUsername, "", false);
+        LineEdit passwordField = AddGameRequestsTextRow(vbox, "Password", config.GameRequestsPassword, "", true);
+
+        var statusRow = new HBoxContainer();
+        statusRow.AddThemeConstantOverride("separation", 16);
+        var statusLabel = new Label
+        {
+            Text = GameRequestsClient.IsConfigured(config) ? "Set up. Request a Game is in the menu." : "Not set up.",
+            ThemeTypeVariation = "MutedLabel",
+            SizeFlagsHorizontal = Control.SizeFlags.ExpandFill,
+            TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis
+        };
+        statusRow.AddChild(statusLabel);
+
+        var signInButton = new Button { Text = "Save and Sign In", ThemeTypeVariation = "ListButton" };
+        signInButton.Pressed += async () =>
+        {
+            config.SaveGameRequestsAccount(hostField.Text, usernameField.Text, passwordField.Text);
+
+            if (string.IsNullOrWhiteSpace(hostField.Text))
+            {
+                statusLabel.Text = "Game requests are off.";
+                return;
+            }
+
+            statusLabel.Text = "Signing in...";
+            var (signedIn, message) = await new GameRequestsClient(hostField.Text, usernameField.Text, passwordField.Text).SignInAsync();
+            statusLabel.Text = signedIn ? message + " Request a Game is in the menu." : message;
+        };
+        statusRow.AddChild(signInButton);
+
+        var statusEntry = settingsListEntryScene.Instantiate<SettingsListEntry>();
+        statusEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(statusRow);
+        vbox.AddChild(statusEntry);
+    }
+
+    private LineEdit AddGameRequestsTextRow(VBoxContainer vbox, string labelText, string value, string placeholder, bool secret)
+    {
+        var row = new HBoxContainer();
+        var label = new Label { Text = labelText, SizeFlagsHorizontal = Control.SizeFlags.ExpandFill };
+        row.AddChild(label);
+
+        var field = new LineEdit
+        {
+            Text = value ?? "",
+            PlaceholderText = placeholder,
+            Secret = secret,
+            CustomMinimumSize = new Vector2(320, 0)
+        };
+        row.AddChild(field);
+
+        var entry = settingsListEntryScene.Instantiate<SettingsListEntry>();
+        entry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(row);
+        vbox.AddChild(entry);
+        return field;
     }
 
     private void GenerateGeneralSettingsForm()
