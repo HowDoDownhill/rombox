@@ -1,3 +1,13 @@
+RomBox - Version 1.5.2 Changelog
+
+✨ New Features
+
+    Recomps Found by the Game's Checksum: When a recomp lists the copies of the game it accepts, RomBox finds it for your game by the file's checksum, even when the names differ.
+
+🐛 Fixes
+
+    3DS Recomps: RomBox now finds recomps for 3DS games in a library that calls the console "new-nintendo-3ds", as RomM does. Sega CD and Master System recomps can be found too.
+
 RomBox - Version 1.5.1 Changelog
 
 ✨ New Features
