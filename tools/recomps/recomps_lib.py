@@ -76,6 +76,12 @@ def fetch(url, headers, raw=False, max_wait=900):
     return None
 
 
+def rate_limited(error):
+    """True when an error fetch() raised is a rate limit, which a later run gets past."""
+    return isinstance(error, urllib.error.HTTPError) and (
+        error.code == 429 or (error.code == 403 and (error.headers.get("retry-after") or error.headers.get("x-ratelimit-remaining") == "0")))
+
+
 class GitHub:
     """A small GitHub REST client that keeps within the rate limits.
 
@@ -433,6 +439,20 @@ class VirusTotal:
         self.key = key
         self.last = 0.0
         self.flagged_by = []  # the engines that flagged the last file looked up
+        self.out_of_lookups = False  # VirusTotal refused a lookup: the day's or the hour's are used up
+
+    def lookups_left_today(self):
+        """How many of the day's 500 lookups are left, as VirusTotal counts them, or None when it
+        doesn't say. Asking doesn't use one up."""
+        request = urllib.request.Request(f"https://www.virustotal.com/api/v3/users/{self.key}/overall_quotas",
+                                         headers={"x-apikey": self.key, "User-Agent": USER_AGENT})
+        try:
+            with urllib.request.urlopen(request, timeout=60) as response:
+                daily = json.load(response)["data"]["api_requests_daily"]["user"]
+                return max(0, int(daily["allowed"]) - int(daily["used"]))
+        except (urllib.error.URLError, ValueError, KeyError, TypeError) as error:
+            print(f"  VirusTotal didn't say how many lookups are left ({error})", file=sys.stderr)
+            return None
 
     def scan(self, sha256):
         """green, yellow, red, pending (VirusTotal hasn't seen the file) or None (no answer)."""
@@ -451,6 +471,8 @@ class VirusTotal:
         except urllib.error.HTTPError as error:
             if error.code == 404:
                 return "pending"
+            if error.code == 429:
+                self.out_of_lookups = True
             print(f"  VirusTotal: {error.code} for {sha256}", file=sys.stderr)
             return None
         except (urllib.error.URLError, ValueError, KeyError) as error:

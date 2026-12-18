@@ -1,12 +1,15 @@
-"""Checks the recomp list's files on VirusTotal, a few at a time. Runs every hour.
+"""Checks the recomp list's files on VirusTotal. Runs every hour, when GitHub starts it.
 
-    python tools/recomps/scan.py [--index PATH] [--from URL] [--max N]
+    python tools/recomps/scan.py [--index PATH] [--from URL] [--minutes N] [--max N] [--keep N]
 
-Each run looks up at most --max checksums (default 20: about 480 a day, inside the free tier's 500)
-at 4 a minute. Order:
-  1. files never looked up ("pending"), most-starred recomps first
-  2. files VirusTotal hadn't seen ("unknown"), each retried once a day, at the hour its checksum
-     picks, so they don't use up the day's lookups
+The free tier allows 500 lookups a day at 4 a minute. GitHub starts the hourly run only a few
+times a day, so each run looks up as many checksums as fit in --minutes (default 25), up to what
+VirusTotal says is left of the day, less --keep (default 10) for the list's rebuilds. --max sets a
+fixed number instead. Order:
+  1. files never looked up ("pending"): Windows files first, then the rest, most-starred recomps
+     first within each
+  2. files VirusTotal hadn't seen ("unknown"), each retried every third day, on the day its
+     checksum picks, so they don't use up the day's lookups
 Nothing is uploaded to VirusTotal.
 
 After the lookups, a new release whose files are all clean (or flagged and cleared by a person in
@@ -30,9 +33,9 @@ from recomps_lib import BUILD, FINAL_SCANS, SYSTEMS, VirusTotal, cleared_hashes,
 from build_index import write_index  # noqa: E402
 
 
-def files_to_check(index, hour, first=()):
-    """(stars, file) pairs that want a lookup this hour, in the order to look them up. Recomps named
-    in first go ahead of the rest."""
+def files_to_check(index, day, first=()):
+    """(stars, file) pairs that want a lookup today, in the order to look them up. Recomps named in
+    first go ahead of the rest. day is a day number (date.toordinal())."""
     never, retry = [], []
     for app in index.get("apps", []):
         stars = (app.get("stars") or 0) + (10**9 if app.get("id") in first else 0)
@@ -42,10 +45,10 @@ def files_to_check(index, hour, first=()):
                 if system not in SYSTEMS or file.get("scan") in FINAL_SCANS:
                     continue
                 if file.get("scan") == "unknown":
-                    if int(file["sha256"][:8], 16) % 24 == hour:
+                    if int(file["sha256"][:8], 16) % 3 == day % 3:
                         retry.append((stars, file))
                 else:
-                    never.append((stars, file))
+                    never.append((stars + (10**8 if system == "windows" else 0), file))
     never.sort(key=lambda pair: -pair[0])
     retry.sort(key=lambda pair: -pair[0])
     return never + retry
@@ -55,7 +58,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--index", default=str(BUILD / "index.json"), help="the list to update in place")
     parser.add_argument("--from", dest="source_url", help="download the list from here first (the published copy)")
-    parser.add_argument("--max", type=int, default=20)
+    parser.add_argument("--minutes", type=float, default=25, help="how long the lookups may take")
+    parser.add_argument("--max", type=int, help="look up this many at most, whatever is left of the day")
+    parser.add_argument("--keep", type=int, default=10, help="lookups left for the day's other runs")
     parser.add_argument("--first", nargs="*", default=[], help="recomp ids whose files are looked up first")
     args = parser.parse_args()
 
@@ -81,12 +86,23 @@ def main():
     index = json.loads(index_path.read_text(encoding="utf-8"))
     before = json.loads(json.dumps(index))
     virustotal = VirusTotal(key)
-    hour = datetime.datetime.now(datetime.timezone.utc).hour
+    today = datetime.datetime.now(datetime.timezone.utc).date()
     checked = 0
     results = {}
 
-    for _, file in files_to_check(index, hour, set(args.first))[:args.max]:
+    if args.max is not None:
+        budget = args.max
+    else:
+        left = virustotal.lookups_left_today()
+        # 15.5 seconds a lookup; without an answer from VirusTotal, a small run that can't overrun.
+        budget = min(int(args.minutes * 60 / 15.5) + 1, 20 if left is None else max(0, left - args.keep))
+        print(f"VirusTotal has {'an unknown number of' if left is None else left} lookup(s) left today; this run uses up to {budget}.")
+
+    for _, file in files_to_check(index, today.toordinal(), set(args.first))[:budget]:
         result = virustotal.scan(file["sha256"])
+        if virustotal.out_of_lookups:
+            print("VirusTotal refused more lookups; the rest wait for the next run.")
+            break
         if result is None:
             continue
         checked += 1

@@ -35,8 +35,8 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 
-from recomps_lib import (BUILD, USER_AGENT, WEB, GitHub, choose_files, fetch, forge, id_for, read_sources,  # noqa: E402
-                         repo_key, write_source)
+from recomps_lib import (BUILD, USER_AGENT, WEB, GitHub, choose_files, fetch, forge, id_for, rate_limited,  # noqa: E402
+                         read_sources, repo_key, write_source)
 from build_index import read_manifest  # noqa: E402
 
 ROMBOX_REPO = "HowDoDownhill/rombox"
@@ -176,25 +176,30 @@ def gather_repositories(github, args, report):
         if repo and "/" in repo:
             found.setdefault(repo_key(repo, host), {"repo": repo, "host": host, "why": []})["why"].append(why)
 
+    def run_searches(queries, results, repo_of, unit):
+        """Runs one kind of GitHub search. When GitHub's rate limit stops one, what it found so far
+        is kept and the rest of that kind wait for the next run."""
+        for position, query in enumerate(queries):
+            count = 0
+            try:
+                for item in results(query):
+                    add(repo_of(item), query)
+                    count += 1
+            except urllib.error.HTTPError as error:
+                if not rate_limited(error):
+                    raise
+                print(f"  GitHub's rate limit stopped `{query}` ({error.code}); it and the rest of its kind wait for the next run", file=sys.stderr)
+                report.append(f"- `{query}`: stopped by GitHub's rate limit after {count} {unit}")
+                report.extend(f"- `{later}`: skipped, GitHub's rate limit" for later in queries[position + 1:])
+                return
+            report.append(f"- `{query}`: {count} {unit}")
+
     if not args.skip_searches:
-        for query in CODE_SEARCHES:
-            count = 0
-            for item in github.search("code", query, args.limit):
-                add(item["repository"]["full_name"], query)
-                count += 1
-            report.append(f"- `{query}`: {count} file(s)")
-        for query in REPOSITORY_SEARCHES:
-            count = 0
-            for item in github.search("repositories", query, args.limit):
-                add(item["full_name"], query)
-                count += 1
-            report.append(f"- `{query}`: {count} repositories")
-        for query in NAME_SEARCHES:
-            count = 0
-            for item in github.search_by_date(query):
-                add(item["full_name"], query)
-                count += 1
-            report.append(f"- `{query}`: {count} repositories")
+        run_searches(CODE_SEARCHES, lambda query: github.search("code", query, args.limit),
+                     lambda item: item["repository"]["full_name"], "file(s)")
+        run_searches(REPOSITORY_SEARCHES, lambda query: github.search("repositories", query, args.limit),
+                     lambda item: item["full_name"], "repositories")
+        run_searches(NAME_SEARCHES, github.search_by_date, lambda item: item["full_name"], "repositories")
         try:
             listed = fetch(RECOMPLAUNCHER_LIST, {"User-Agent": USER_AGENT}) or {}
             count = 0
@@ -226,8 +231,17 @@ def gather_repositories(github, args, report):
                 break
             report.append(f"- GitLab `{name}`: {count} projects")
 
+    def open_requests(label):
+        try:
+            return list(github.search("issues", f"repo:{ROMBOX_REPO} is:issue is:open label:{label}", 200))
+        except urllib.error.HTTPError as error:
+            if not rate_limited(error):
+                raise
+            report.append(f"- requests labelled `{label}`: skipped, GitHub's rate limit")
+            return []
+
     for label in REQUEST_LABELS:
-        for issue in github.search("issues", f"repo:{ROMBOX_REPO} is:issue is:open label:{label}", 200):
+        for issue in open_requests(label):
             body = issue.get("body") or ""
             for repo in re.findall(r"github\.com/([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)", body):
                 add(repo.removesuffix(".git"), f"request #{issue['number']}")
@@ -277,6 +291,7 @@ def main():
     written = []
     skipped = {"already known": 0, "no build in its newest release": 0, "gone": 0, "copies of a GitHub repository": 0, "refused": 0, "passed over lately": 0}
 
+    stopped_by_limit = False
     for item in order:
         if len(written) >= args.max_new:
             break
@@ -291,6 +306,9 @@ def main():
         try:
             repository = client.repository(repo)
         except urllib.error.HTTPError as error:
+            if rate_limited(error):
+                stopped_by_limit = True
+                break
             print(f"  {repo}: refused ({error.code}); skipped", file=sys.stderr)
             skipped["refused"] += 1
             passed_over(repo_key(repo, host), "refused")
@@ -303,16 +321,21 @@ def main():
         if repo_key(repo, host) in known:
             skipped["already known"] += 1
             continue
-        known.add(repo_key(repo, host))
         # Many GitLab projects copy a GitHub repository of the same path; the GitHub one is listed.
-        if host != "github.com" and (repo_key(repo) in known or github.repository(repo)):
-            skipped["copies of a GitHub repository"] += 1
-            continue
         try:
-            release = client.latest_release(repo, allow_prerelease=True)
+            copies_github = host != "github.com" and (repo_key(repo) in known or github.repository(repo))
+            release = None if copies_github else client.latest_release(repo, allow_prerelease=True)
         except urllib.error.HTTPError as error:
+            if rate_limited(error):
+                stopped_by_limit = True
+                break
+            known.add(repo_key(repo, host))
             print(f"  {repo}: its releases were refused ({error.code}); skipped", file=sys.stderr)
             skipped["refused"] += 1
+            continue
+        known.add(repo_key(repo, host))
+        if copies_github:
+            skipped["copies of a GitHub repository"] += 1
             continue
         chosen = choose_files(release.get("assets", [])) if release else {}
         if not chosen:
@@ -325,6 +348,9 @@ def main():
             recomp_json = read_recomp_json(client, repo, repository.get("default_branch", "main")) or {}
             manifest = read_manifest(client, repo, release)
         except (OSError, UnicodeError, ValueError) as error:
+            if rate_limited(error):
+                stopped_by_limit = True
+                break
             print(f"  {repo}: its files couldn't be read ({getattr(error, 'code', error)}); skipped", file=sys.stderr)
             skipped["refused"] += 1
             continue
@@ -389,6 +415,8 @@ def main():
     requests = sorted({why for _, source in written for why in source["found"]["where"] if why.startswith("request")})
     if requests:
         report += ["", "Requests answered: " + ", ".join(requests)]
+    if stopped_by_limit:
+        report += ["", "GitHub's rate limit stopped this run early. The repositories it didn't get to wait for the next run."]
     report += ["", "## Searches", ""] + searches + ["", "Skipped: " + ", ".join(f"{count} {why}" for why, count in skipped.items())]
     BUILD.mkdir(parents=True, exist_ok=True)
     CHECKED_FILE.write_text(json.dumps(dict(sorted(checked.items())), indent=1) + "\n", encoding="utf-8", newline="\n")
