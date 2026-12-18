@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MGRayd/Fable2PubGames-Recomp",
   "name": "Fable2PubGames-Recomp",
-  "game": null,
+  "game": "Fable II: Pub Games",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

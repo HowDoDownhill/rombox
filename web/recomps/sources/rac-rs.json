@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "AsobiCodes/rac-rs",
   "name": "rac-rs",
-  "game": null,
-  "origin": null,
+  "game": "Ratchet & Clank",
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

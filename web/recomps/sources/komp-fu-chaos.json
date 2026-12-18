@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "onedeck-launcher/komp-fu-chaos",
   "name": "komp-fu-chaos",
-  "game": null,
+  "game": "Kung Fu Chaos",
   "origin": "xone",
   "igdb": null,
   "found": {
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

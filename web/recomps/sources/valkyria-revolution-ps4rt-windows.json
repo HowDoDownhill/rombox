@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "DiamondDogz/Valkyria-Revolution-PS4RT-Windows",
   "name": "Valkyria-Revolution-PS4RT-Windows",
-  "game": null,
-  "origin": null,
+  "game": "Valkyria Revolution",
+  "origin": "ps4",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "fork of HekamiAeon/valkyria-revolution-ps4rt"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

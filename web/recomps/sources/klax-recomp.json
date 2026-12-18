@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "andusro5-sketch/Klax-recomp",
   "name": "Klax-recomp",
-  "game": null,
-  "origin": null,
+  "game": "Klax",
+  "origin": "arcade",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

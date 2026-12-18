@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "buasfe/twilight-princess-hd-recomp-windows",
   "name": "twilight-princess-hd-recomp-windows",
-  "game": null,
-  "origin": null,
+  "game": "The Legend of Zelda: Twilight Princess HD",
+  "origin": "wiiu",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

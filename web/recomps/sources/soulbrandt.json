@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "JonathanDC64/Soulbrandt",
   "name": "Soulbrandt",
   "game": "Demon's Souls",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

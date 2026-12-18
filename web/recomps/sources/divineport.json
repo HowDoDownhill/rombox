@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "ahkurdev/DivinePort",
   "name": "DivinePort",
-  "game": null,
+  "game": "PS2-to-PC porting tool and launcher for PlayStation 2",
   "origin": "ps2",
   "igdb": null,
   "found": {

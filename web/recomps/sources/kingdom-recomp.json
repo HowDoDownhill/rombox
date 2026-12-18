@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aismor/kingdom-recomp",
   "name": "kingdom-recomp",
-  "game": null,
-  "origin": null,
+  "game": "The Legend of Zelda: Tears of the Kingdom",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "only installers"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

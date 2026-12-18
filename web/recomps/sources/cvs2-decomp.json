@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mrbrainz/cvs2-decomp",
   "name": "cvs2-decomp",
-  "game": null,
-  "origin": null,
+  "game": "Capcom vs. SNK 2",
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

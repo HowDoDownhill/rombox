@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "CipherNovaa/twine-pc",
   "name": "twine-pc",
-  "game": null,
+  "game": "007: The World Is Not Enough",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "MatzeLoCal/NOLF2",
   "name": "NOLF2",
-  "game": null,
-  "origin": null,
+  "game": "No One Lives Forever 2: A Spy in H.A.R.M.'s Way",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "PresidentRaptor/Ace-Combat-04-PC-Port",
   "name": "Ace-Combat-04-PC-Port",
   "game": "Ace Combat 04: Shattered Skies",
-  "origin": null,
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
       "only installers"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

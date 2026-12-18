@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "catskull/ShadowComplex-Recomp",
   "name": "ShadowComplex-Recomp",
   "game": "Shadow Complex Remastered,",
-  "origin": null,
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

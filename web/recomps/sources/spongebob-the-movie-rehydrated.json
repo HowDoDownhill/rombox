@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "lilsy372/SpongeBob-The-Movie-Rehydrated",
   "name": "SpongeBob-The-Movie-Rehydrated",
-  "game": null,
-  "origin": null,
+  "game": "The SpongeBob SquarePants Movie",
+  "origin": "xbox",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

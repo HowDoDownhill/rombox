@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "second-save/tengai-makyou-ziria-recomp",
   "name": "tengai-makyou-ziria-recomp",
-  "game": null,
+  "game": "Tengai Makyou Ziria",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -27,5 +27,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

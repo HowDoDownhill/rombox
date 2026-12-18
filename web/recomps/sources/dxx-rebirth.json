@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "alexstrout/dxx-rebirth",
   "name": "dxx-rebirth",
-  "game": null,
-  "origin": null,
+  "game": "Descent",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -27,5 +27,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

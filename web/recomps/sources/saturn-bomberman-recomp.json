@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MauricioSuporte/Saturn-Bomberman-Recomp",
   "name": "Saturn-Bomberman-Recomp",
-  "game": null,
+  "game": "Saturn Bomberman",
   "origin": "saturn",
   "igdb": null,
   "found": {
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

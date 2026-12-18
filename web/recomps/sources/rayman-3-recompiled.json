@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kaelixssmodz/Rayman-3-Recompiled",
   "name": "Rayman-3-Recompiled",
-  "game": null,
+  "game": "Rayman 3: Hoodlum Havoc",
   "origin": "gc",
   "igdb": null,
   "found": {
@@ -28,5 +28,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

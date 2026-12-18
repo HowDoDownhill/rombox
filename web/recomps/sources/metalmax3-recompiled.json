@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "lvmaozilinke/MetalMax3-Recompiled",
   "name": "MetalMax3-Recompiled",
-  "game": null,
-  "origin": null,
+  "game": "Metal Max 3",
+  "origin": "ds",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

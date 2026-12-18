@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "DrEvil-TitaniumHelix/MegaTraveller-Remaster",
   "name": "MegaTraveller-Remaster",
-  "game": null,
-  "origin": null,
+  "game": "MegaTraveller 1: The Zhodani Conspiracy",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

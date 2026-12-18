@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "0x1F9F1/Open1560",
   "name": "Open1560",
-  "game": null,
-  "origin": null,
+  "game": "Midtown Madness",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

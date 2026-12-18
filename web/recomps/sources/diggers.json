@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Mhatxotic/Diggers",
   "name": "Diggers",
-  "game": null,
+  "game": "Diggers",
   "origin": "dos",
   "igdb": null,
   "found": {
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

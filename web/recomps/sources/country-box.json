@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "zWalt01/Country-Box",
   "name": "Country-Box",
-  "game": null,
-  "origin": null,
+  "game": "Donkey Kong Country Returns HD and Donkey Kong Country: Tropical Freeze",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

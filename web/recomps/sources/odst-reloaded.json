@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "madebyjordan/odst-reloaded",
   "name": "odst-reloaded",
-  "game": null,
-  "origin": null,
+  "game": "Halo 3: ODST",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

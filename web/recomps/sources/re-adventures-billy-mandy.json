@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "lcsmcm/re-adventures-billy-mandy",
   "name": "re-adventures-billy-mandy",
-  "game": null,
+  "game": "The Grim Adventures of Billy & Mandy",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

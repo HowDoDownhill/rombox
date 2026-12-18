@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "DeadlySync/doa1u",
   "name": "doa1u",
-  "game": null,
+  "game": "Dead or Alive 1 Ultimate",
   "origin": "xbox",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "elpideus/AkaRedux",
   "name": "AkaRedux",
-  "game": null,
-  "origin": null,
+  "game": "Pokémon Red Version",
+  "origin": "gb",
   "igdb": null,
   "found": {
     "where": [

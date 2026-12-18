@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "henricj/dunelegacy",
   "name": "dunelegacy",
-  "game": null,
-  "origin": null,
+  "game": "Dune II: The Building of a Dynasty",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

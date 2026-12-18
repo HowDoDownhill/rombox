@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "worrycloud23/dw8xl-pc-port",
   "name": "dw8xl-pc-port",
-  "game": null,
-  "origin": null,
+  "game": "Dynasty Warriors 4: Xtreme Legends",
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

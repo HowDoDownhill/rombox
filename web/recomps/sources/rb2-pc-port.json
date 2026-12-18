@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "Castlesea/rb2-pc-port",
   "name": "rb2-pc-port",
-  "game": null,
-  "origin": null,
+  "game": "Dragon Ball: Raging Blast 2",
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [

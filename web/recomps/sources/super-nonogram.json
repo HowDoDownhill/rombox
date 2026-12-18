@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "adil192/super_nonogram",
   "name": "super_nonogram",
-  "game": null,
-  "origin": null,
+  "game": "Super Nonogram",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

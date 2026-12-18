@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Brawmario/infinite-mario-64-ever",
   "name": "infinite-mario-64-ever",
-  "game": null,
-  "origin": null,
+  "game": "Super Mario 64 [Infinite Mario 64 Ever]",
+  "origin": "n64",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

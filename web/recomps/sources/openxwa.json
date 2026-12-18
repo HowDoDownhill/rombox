@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "elyosh/OpenXWA",
   "name": "OpenXWA",
-  "game": null,
-  "origin": null,
+  "game": "Star Wars: X-Wing Alliance",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "cortex-command-community/Cortex-Command-Community-Project",
   "name": "Cortex-Command-Community-Project",
-  "game": null,
-  "origin": null,
+  "game": "Cortex Command Community Project",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "danilenko22/NBA-LIVE-19-PS4-PORT-WINDOWS",
   "name": "NBA-LIVE-19-PS4-PORT-WINDOWS",
-  "game": null,
+  "game": "NBA Live 19",
   "origin": "ps4",
   "igdb": null,
   "found": {
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

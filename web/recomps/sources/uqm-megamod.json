@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "JHGuitarFreak/UQM-MegaMod",
   "name": "UQM-MegaMod",
-  "game": null,
-  "origin": null,
+  "game": "Star Control II",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "only installers"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

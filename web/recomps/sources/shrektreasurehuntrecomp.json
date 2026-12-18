@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Blake20039/ShrekTreasureHuntRecomp",
   "name": "ShrekTreasureHuntRecomp",
-  "game": null,
+  "game": "Shrek: Treasure Hunt",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

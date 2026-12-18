@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MegaCadeDev/NaughtyBearRecomp",
   "name": "NaughtyBearRecomp",
-  "game": null,
+  "game": "Naughty Bear",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

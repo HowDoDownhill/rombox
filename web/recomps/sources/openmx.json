@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "FIZL0/openmx",
   "name": "openmx",
-  "game": null,
+  "game": "MX Unleashed",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

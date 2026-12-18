@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "jedeyesniv-art/Tempest-Collection",
   "name": "Tempest-Collection",
-  "game": null,
+  "game": "Tempest 2000",
   "origin": "vita",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "panedivitasei/CrashCourseRecomp",
   "name": "CrashCourseRecomp",
   "game": "Doritos Crash Course",
-  "origin": null,
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "only installers"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

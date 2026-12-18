@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "championofwar/gauntlet-legends-windows",
   "name": "gauntlet-legends-windows",
-  "game": null,
+  "game": "Gauntlet Legends",
   "origin": "n64",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

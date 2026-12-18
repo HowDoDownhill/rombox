@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "fragglet/sdl-sopwith",
   "name": "sdl-sopwith",
-  "game": null,
-  "origin": null,
+  "game": "Sopwith",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "VCKing101/Dissidia012-pc",
   "name": "Dissidia012-pc",
-  "game": null,
-  "origin": null,
+  "game": "Dissidia 012 Duodecim Final Fantasy",
+  "origin": "psp",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

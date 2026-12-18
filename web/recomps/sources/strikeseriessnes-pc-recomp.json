@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "scandro1d/StrikeSeriesSNES-PC-recomp",
   "name": "StrikeSeriesSNES-PC-recomp",
-  "game": null,
+  "game": "Desert Strike: Return to the Gulf",
   "origin": "snes",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

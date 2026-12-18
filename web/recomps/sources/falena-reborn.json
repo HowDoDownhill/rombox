@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Fructose0517/falena-reborn",
   "name": "falena-reborn",
-  "game": null,
-  "origin": null,
+  "game": "Suikoden V",
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

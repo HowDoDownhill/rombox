@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "andrei-drexler/ironwail",
   "name": "ironwail",
-  "game": null,
-  "origin": null,
+  "game": "Quake",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "fork of sezero/quakespasm"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

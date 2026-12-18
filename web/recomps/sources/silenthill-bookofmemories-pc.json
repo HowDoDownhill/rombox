@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aphixe/SilentHill-BookOfMemories-PC",
   "name": "SilentHill-BookOfMemories-PC",
-  "game": null,
-  "origin": null,
+  "game": "Silent Hill: Book of Memories",
+  "origin": "vita",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "only installers"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

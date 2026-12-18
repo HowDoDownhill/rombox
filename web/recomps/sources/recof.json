@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "caixax/ReCoF",
   "name": "ReCoF",
-  "game": null,
-  "origin": null,
+  "game": "Cry of Fear",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

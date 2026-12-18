@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "CyriacFR/Kalamar",
   "name": "Kalamar",
-  "game": null,
-  "origin": null,
+  "game": "Splatoon 3",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [

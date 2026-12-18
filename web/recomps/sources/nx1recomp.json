@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "goshavindtburg/NX1recomp",
   "name": "NX1recomp",
   "game": "Call of Duty: Future Warfare",
-  "origin": null,
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [
@@ -27,5 +27,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

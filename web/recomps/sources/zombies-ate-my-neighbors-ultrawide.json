@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Bentley734/zombies-ate-my-neighbors-ultrawide",
   "name": "zombies-ate-my-neighbors-ultrawide",
-  "game": null,
-  "origin": null,
+  "game": "Zombies Ate My Neighbors",
+  "origin": "snes",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "fork of moshferatu/zombies-ate-my-neighbors-pc-port"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

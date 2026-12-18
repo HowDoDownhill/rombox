@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ThreeToucansInATrenchcoat/catherinefullbody",
   "name": "catherinefullbody",
-  "game": null,
-  "origin": null,
+  "game": "Catherine: Full Body",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

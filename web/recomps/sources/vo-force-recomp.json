@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kitaaaaaa/VO-Force-recomp",
   "name": "VO-Force-recomp",
-  "game": null,
-  "origin": null,
+  "game": "Cyber Troopers Virtual-On Force",
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

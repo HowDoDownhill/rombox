@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "KakaoXI/PlayroomNative",
   "name": "PlayroomNative",
-  "game": null,
+  "game": "Astro's Playroom",
   "origin": "ps5",
   "igdb": null,
   "found": {
@@ -24,5 +24,5 @@
       "console still on sale"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

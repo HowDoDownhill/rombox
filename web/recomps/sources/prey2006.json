@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "FriskTheFallenHuman/Prey2006",
   "name": "Prey2006",
-  "game": null,
-  "origin": null,
+  "game": "Prey (2006)",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

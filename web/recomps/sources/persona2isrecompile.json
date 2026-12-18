@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "flmoraes01/Persona2ISRecompile",
   "name": "Persona2ISRecompile",
-  "game": null,
-  "origin": null,
+  "game": "Persona 2: Innocent Sin",
+  "origin": "psp",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

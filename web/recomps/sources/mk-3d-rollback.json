@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Jstackzz/MK-3D-rollback",
   "name": "MK-3D-rollback",
-  "game": null,
-  "origin": null,
+  "game": "Mortal Kombat: Deadly Alliance, Deception and Armageddon",
+  "origin": "xbox",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

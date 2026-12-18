@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "grasmanek94/ToyStory2Fix",
   "name": "ToyStory2Fix",
-  "game": null,
-  "origin": null,
+  "game": "Toy Story 2: Buzz Lightyear to the Rescue!",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "fork of Juan-Antonio-Doe/ToyStory2Fix"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

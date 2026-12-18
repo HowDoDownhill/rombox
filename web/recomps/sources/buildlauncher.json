@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "fgsfds/BuildLauncher",
   "name": "BuildLauncher",
-  "game": null,
-  "origin": null,
+  "game": "BuildLauncher",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [

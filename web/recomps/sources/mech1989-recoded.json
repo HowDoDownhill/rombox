@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "madcatse/Mech1989-Recoded",
   "name": "Mech1989-Recoded",
-  "game": null,
-  "origin": null,
+  "game": "MechWarrior",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

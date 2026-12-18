@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BTFighter/Super-Mario-World-Remastered-Plus",
   "name": "Super-Mario-World-Remastered-Plus",
-  "game": null,
-  "origin": null,
+  "game": "Super Mario World",
+  "origin": "snes",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "fork of JHDev2006/Super-Mario-World-Remastered-Public"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

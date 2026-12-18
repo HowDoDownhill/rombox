@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "digdat0/mkdd-nx",
   "name": "mkdd-nx",
-  "game": null,
-  "origin": null,
+  "game": "MKDD-NX: Mario Kart: Double Dash!!",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

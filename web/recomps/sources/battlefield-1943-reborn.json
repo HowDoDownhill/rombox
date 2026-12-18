@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "TekRantGaming/Battlefield-1943-Reborn",
   "name": "Battlefield-1943-Reborn",
-  "game": null,
+  "game": "Battlefield 1943",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

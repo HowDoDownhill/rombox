@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sonsegajp/PokeRecomp",
   "name": "PokeRecomp",
-  "game": null,
-  "origin": null,
+  "game": "Pokémon FireRed Version",
+  "origin": "gba",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

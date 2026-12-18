@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "LLCOOLT/paper-cut",
   "name": "paper-cut",
-  "game": null,
+  "game": "Paper Mario: The Thousand-Year Door",
   "origin": "gc",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

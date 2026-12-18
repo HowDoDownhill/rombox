@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "LeithSilver/mgsm",
   "name": "mgsm",
-  "game": null,
+  "game": "Metal Gear Solid Mobile",
   "origin": null,
   "igdb": null,
   "found": {
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "waiting": "console unknown"
 }

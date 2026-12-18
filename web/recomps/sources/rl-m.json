@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "atsb/RL_M",
   "name": "RL_M",
-  "game": null,
-  "origin": null,
+  "game": "Larn",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

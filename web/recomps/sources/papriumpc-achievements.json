@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Cappuccin0PT/PapriumPC-Achievements",
   "name": "PapriumPC-Achievements",
-  "game": null,
-  "origin": null,
+  "game": "Paprium",
+  "origin": "genesis",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

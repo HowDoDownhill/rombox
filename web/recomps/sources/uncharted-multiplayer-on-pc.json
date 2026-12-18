@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Sasiraj123/Uncharted-Multiplayer-on-PC",
   "name": "Uncharted-Multiplayer-on-PC",
-  "game": null,
+  "game": "Uncharted 3: Drake's Deception",
   "origin": "ps3",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

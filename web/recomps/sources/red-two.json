@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "gminustwo/red_two",
   "name": "red_two",
-  "game": null,
-  "origin": null,
+  "game": "Star Wars: Rogue Squadron II – Rogue Leader",
+  "origin": "gc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

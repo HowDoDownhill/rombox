@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "hk21x/fightnight2-recomp",
   "name": "fightnight2-recomp",
-  "game": null,
+  "game": "Fight Night Round 2",
   "origin": "xbox",
   "igdb": null,
   "found": {
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

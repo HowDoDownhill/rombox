@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "drakenabarion/virtualon_pc",
   "name": "virtualon_pc",
-  "game": null,
+  "game": "Cyber Troopers Virtual-On Masterpiece 1995~2001",
   "origin": "ps4",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

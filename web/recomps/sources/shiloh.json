@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "Asterber/shiloh",
   "name": "shiloh",
-  "game": null,
-  "origin": null,
+  "game": "The X-Files Game",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

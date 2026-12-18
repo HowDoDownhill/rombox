@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "clover-moe/lilium-voyager",
   "name": "lilium-voyager",
-  "game": null,
-  "origin": null,
+  "game": "Star Trek: Voyager - Elite Force",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

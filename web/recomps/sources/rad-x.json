@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "jval1972/Rad-X",
   "name": "Rad-X",
-  "game": null,
-  "origin": null,
+  "game": "Radix: Beyond the Void",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

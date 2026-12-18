@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omarma/tekken3-expanded",
   "name": "tekken3-expanded",
-  "game": null,
+  "game": "Tekken 3",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

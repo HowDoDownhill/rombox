@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "kylofon/testdrive-enhanced",
   "name": "testdrive-enhanced",
-  "game": null,
-  "origin": null,
+  "game": "Test Drive",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "andersfischernielsen/ssx3-decomp",
   "name": "ssx3-decomp",
   "game": "SSX 3 in Rust",
-  "origin": null,
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

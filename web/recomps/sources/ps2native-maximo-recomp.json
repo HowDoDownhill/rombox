@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "jyjubileu/PS2Native-Maximo-Recomp",
   "name": "PS2Native-Maximo-Recomp",
-  "game": null,
+  "game": "Maximo vs. Army of Zin",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

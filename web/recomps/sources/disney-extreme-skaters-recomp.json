@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "FrosttysBots/Disney-Extreme-Skaters-Recomp",
   "name": "Disney-Extreme-Skaters-Recomp",
-  "game": null,
-  "origin": null,
+  "game": "Disney's Extreme Skate Adventure",
+  "origin": "gc",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

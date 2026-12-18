@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "defaultdotcfg/rushlauncher",
   "name": "rushlauncher",
-  "game": null,
+  "game": "OnRush",
   "origin": "xone",
   "igdb": null,
   "found": {

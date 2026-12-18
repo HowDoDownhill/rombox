@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Ayrtoo/dothack-recomp",
   "name": "dothack-recomp",
-  "game": null,
-  "origin": null,
+  "game": ".hack//Quarantine",
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "only installers"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

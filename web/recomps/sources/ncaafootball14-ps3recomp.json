@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "LtCheeseburger/NCAAFootball14-PS3Recomp",
   "name": "NCAAFootball14-PS3Recomp",
-  "game": null,
-  "origin": null,
+  "game": "NCAA Football 14",
+  "origin": "ps3",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

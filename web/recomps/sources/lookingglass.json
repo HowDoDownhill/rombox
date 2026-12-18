@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "looking-glass-project/LookingGlass",
   "name": "LookingGlass",
-  "game": null,
-  "origin": null,
+  "game": "American McGee's Alice",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "daid/EmptyEpsilon",
   "name": "EmptyEpsilon",
-  "game": null,
-  "origin": null,
+  "game": "EmptyEpsilon",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

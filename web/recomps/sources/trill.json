@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "HikariCalyx/trill",
   "name": "trill",
-  "game": null,
-  "origin": null,
+  "game": "Mega Man Battle Network",
+  "origin": "gba",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "fork of tangobattle/tango"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

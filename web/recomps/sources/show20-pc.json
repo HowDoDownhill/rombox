@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ChronoRixun/show20-pc",
   "name": "show20-pc",
-  "game": null,
+  "game": "MLB The Show 20",
   "origin": "ps4",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

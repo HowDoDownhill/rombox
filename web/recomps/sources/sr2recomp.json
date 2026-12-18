@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "jcoker85/SR2Recomp",
   "name": "SR2Recomp",
-  "game": null,
+  "game": "Smuggler's Run 2: Hostile Territory",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

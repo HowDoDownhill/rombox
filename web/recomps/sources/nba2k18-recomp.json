@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "itsvolkee/nba2k18-recomp",
   "name": "nba2k18-recomp",
-  "game": null,
-  "origin": null,
+  "game": "NBA 2K18",
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

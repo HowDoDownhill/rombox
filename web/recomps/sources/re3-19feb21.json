@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "leanndroguedes/re3-19feb21",
   "name": "re3-19feb21",
-  "game": null,
-  "origin": null,
+  "game": "Grand Theft Auto III",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "archived"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

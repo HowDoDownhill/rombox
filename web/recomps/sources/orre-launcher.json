@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "chasem-dev/orre-launcher",
   "name": "orre-launcher",
-  "game": null,
-  "origin": null,
+  "game": "Pokémon Colosseum",
+  "origin": "gc",
   "igdb": null,
   "found": {
     "where": [

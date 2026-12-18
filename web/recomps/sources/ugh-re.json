@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Buyukcaglar/ugh-re",
   "name": "UGH! 64bit",
-  "game": null,
+  "game": "UGH!",
   "origin": "dos",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

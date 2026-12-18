@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "machinebreak/mk9-lauta",
   "name": "mk9-lauta",
-  "game": null,
+  "game": "Mortal Kombat: Komplete Edition",
   "origin": "xbox",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

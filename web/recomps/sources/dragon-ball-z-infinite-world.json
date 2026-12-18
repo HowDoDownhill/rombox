@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aynthor-recomps/dragon-ball-z-infinite-world",
   "name": "dragon-ball-z-infinite-world",
-  "game": null,
+  "game": "Dragon Ball Z: Infinite World",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "lesca-191204/killzone-shadowfall-pc",
   "name": "killzone-shadowfall-pc",
-  "game": null,
-  "origin": null,
+  "game": "Killzone Shadow Fall",
+  "origin": "ps4",
   "igdb": null,
   "found": {
     "where": [
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

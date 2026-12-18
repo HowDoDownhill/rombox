@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sloppy-seconds/destroy-all-humans-xbox-recompile",
   "name": "destroy-all-humans-xbox-recompile",
-  "game": null,
+  "game": "Destroy All Humans!",
   "origin": "xbox",
   "igdb": null,
   "found": {
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

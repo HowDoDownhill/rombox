@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "LANCommander/TonyWasAProSkater",
   "name": "TonyWasAProSkater",
-  "game": null,
-  "origin": null,
+  "game": "Tony Hawk's Pro Skater",
+  "origin": "ps1",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "fork of LANCommander/THPS"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

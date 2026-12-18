@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "khorne-hub/xx-native",
   "name": "xx-native",
   "game": "Monster Hunter XX and Monster Hunter Generations",
-  "origin": null,
+  "origin": "3ds",
   "igdb": null,
   "found": {
     "where": [
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

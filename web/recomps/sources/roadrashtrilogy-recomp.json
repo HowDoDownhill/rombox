@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "BTr-RJ/RoadRashTrilogy_Recomp",
   "name": "RoadRashTrilogy_Recomp",
-  "game": null,
-  "origin": null,
+  "game": "Road Rash",
+  "origin": "genesis",
   "igdb": null,
   "found": {
     "where": [

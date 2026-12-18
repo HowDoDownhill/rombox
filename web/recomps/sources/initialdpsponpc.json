@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "cassnadra/initialdpsponpc",
   "name": "initialdpsponpc",
-  "game": null,
+  "game": "Initial D Street Stage",
   "origin": "psp",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

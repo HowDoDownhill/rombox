@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "Matteo842/CrashBandicoot-Launcher",
   "name": "CrashBandicoot-Launcher",
-  "game": null,
-  "origin": null,
+  "game": "Crash Bandicoot",
+  "origin": "ps1",
   "igdb": null,
   "found": {
     "where": [

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MBU-Team/OpenMBU",
   "name": "OpenMBU",
-  "game": null,
+  "game": "Marble Blast Ultra",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

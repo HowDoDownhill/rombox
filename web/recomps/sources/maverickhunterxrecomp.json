@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mstan/MaverickHunterXRecomp",
   "name": "MaverickHunterXRecomp",
   "game": "Mega Man Maverick Hunter X",
-  "origin": null,
+  "origin": "psp",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

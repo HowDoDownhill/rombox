@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "cxong/cdogs-sdl",
   "name": "cdogs-sdl",
-  "game": null,
-  "origin": null,
+  "game": "C-Dogs",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

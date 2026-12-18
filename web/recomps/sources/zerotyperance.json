@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "DarthNuts/ZeroTyperance",
   "name": "ZeroTyperance",
-  "game": null,
-  "origin": null,
+  "game": "Zero Tolerance",
+  "origin": "genesis",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

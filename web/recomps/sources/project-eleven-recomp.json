@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ThePlayer14/project-eleven-recomp",
   "name": "project-eleven-recomp",
-  "game": null,
+  "game": "11eyes CrossOver",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

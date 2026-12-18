@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "itsbybanshee/wwe12-pc",
   "name": "wwe12-pc",
-  "game": null,
-  "origin": null,
+  "game": "WWE '12",
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "fork of iMrBurn/wwe12-pc"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

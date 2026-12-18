@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "JHDev2006/Super-Mario-World-Remastered-Public",
   "name": "Super-Mario-World-Remastered-Public",
-  "game": null,
-  "origin": null,
+  "game": "Super Mario World",
+  "origin": "snes",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "archived"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

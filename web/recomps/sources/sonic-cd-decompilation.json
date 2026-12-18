@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Clownacy/Sonic-CD-Decompilation",
   "name": "Sonic-CD-Decompilation",
   "game": "Sonic Gems Collection's Sonic CD",
-  "origin": null,
+  "origin": "gc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

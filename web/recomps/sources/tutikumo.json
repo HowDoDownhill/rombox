@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Aoyagi01/Tutikumo",
   "name": "Tutikumo",
-  "game": null,
-  "origin": null,
+  "game": "Monster Hunter Portable 2nd G",
+  "origin": "psp",
   "igdb": null,
   "found": {
     "where": [
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

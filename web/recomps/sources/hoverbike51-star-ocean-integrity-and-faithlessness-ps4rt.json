@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Hoverbike51/Star-Ocean-Integrity-and-Faithlessness-PS4RT",
   "name": "Star-Ocean-Integrity-and-Faithlessness-PS4RT",
-  "game": null,
-  "origin": null,
+  "game": "Star Ocean: Integrity and Faithlessness",
+  "origin": "ps4",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "fork of HekamiAeon/Star-Ocean-Integrity-and-Faithlessness-PS4RT"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "lodilorenzo/cybermage-darklight-re-awakening",
   "name": "cybermage-darklight-re-awakening",
-  "game": null,
-  "origin": null,
+  "game": "CyberMage: Darklight Awakening",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

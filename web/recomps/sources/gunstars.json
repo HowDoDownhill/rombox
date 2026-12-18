@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "1nputs/gunstars",
   "name": "gunstars",
-  "game": null,
-  "origin": null,
+  "game": "Gunstar Heroes",
+  "origin": "genesis",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

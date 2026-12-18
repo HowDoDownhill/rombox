@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "danisandoval/Stratos",
   "name": "Stratos",
-  "game": null,
+  "game": "Sega Rally Championship",
   "origin": "saturn",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

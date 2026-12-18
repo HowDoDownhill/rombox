@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "conongnang/totk-sw2-recomp",
   "name": "totk-sw2-recomp",
-  "game": null,
+  "game": "The Legend of Zelda: Tears of the Kingdom",
   "origin": "switch2",
   "igdb": null,
   "found": {
@@ -26,5 +26,5 @@
       "only installers"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

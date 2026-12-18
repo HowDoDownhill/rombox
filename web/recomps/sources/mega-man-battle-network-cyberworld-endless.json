@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "saschb2b/Mega-Man-Battle-Network-Cyberworld-Endless",
   "name": "Mega-Man-Battle-Network-Cyberworld-Endless",
-  "game": null,
+  "game": "Mega Man Battle Network 6: Cybeast Gregar",
   "origin": "gba",
   "igdb": null,
   "found": {
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ayozetr/bloodborne_linux",
   "name": "bloodborne_linux",
-  "game": null,
+  "game": "Bloodborne",
   "origin": "ps4",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "fork of deadinside28/bloodborne_pc"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

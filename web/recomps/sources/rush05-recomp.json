@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Fantasy003/rush05-recomp",
   "name": "rush05-recomp",
   "game": "Sonic Rush",
-  "origin": null,
+  "origin": "ds",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

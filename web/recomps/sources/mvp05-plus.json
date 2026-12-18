@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "spy-jam/MVP05-Plus",
   "name": "MVP05-Plus",
-  "game": null,
+  "game": "MVP Baseball 2005",
   "origin": "xbox",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "GloriousEggroll/squarehole360",
   "name": "squarehole360",
-  "game": null,
+  "game": "Gears of War 3",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

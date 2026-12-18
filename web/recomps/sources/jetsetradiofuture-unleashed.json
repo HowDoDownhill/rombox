@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "JuMatt/JetSetRadioFuture-Unleashed",
   "name": "JetSetRadioFuture-Unleashed",
-  "game": null,
-  "origin": null,
+  "game": "Jet Set Radio Future",
+  "origin": "xbox",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

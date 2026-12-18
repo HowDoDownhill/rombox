@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Eggscantfly/robox-recompiled",
   "name": "robox-recompiled",
   "game": "WiiWare title Robox",
-  "origin": null,
+  "origin": "wii",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

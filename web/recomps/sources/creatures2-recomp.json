@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "andusro5-sketch/creatures2-recomp",
   "name": "creatures2-recomp",
-  "game": null,
+  "game": "Creatures II: Torture Trouble",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "maxr-dot-org/maxr",
   "name": "maxr",
-  "game": null,
-  "origin": null,
+  "game": "M.A.X.: Mechanized Assault & Exploration",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

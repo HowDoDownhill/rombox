@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "kroplabeskidu/flipendo",
   "name": "flipendo",
-  "game": null,
+  "game": "Unreal Engine 1:",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "console unknown"
 }

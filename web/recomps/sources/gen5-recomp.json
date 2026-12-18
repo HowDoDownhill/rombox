@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "danicenador/gen5-recomp",
   "name": "gen5-recomp",
-  "game": null,
+  "game": "Pokémon Black Version 2",
   "origin": "ds",
   "igdb": null,
   "found": {
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

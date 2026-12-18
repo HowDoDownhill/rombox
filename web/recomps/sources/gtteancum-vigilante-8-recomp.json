@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "GTTeancum/Vigilante-8-recomp",
   "name": "Vigilante-8-recomp",
   "game": "Vigilante 8 and Vigilante 8: 2nd Offense",
-  "origin": null,
+  "origin": "ps1",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

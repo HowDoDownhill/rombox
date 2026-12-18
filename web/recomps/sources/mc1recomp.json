@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "jcoker85/MC1Recomp",
   "name": "MC1Recomp",
-  "game": null,
+  "game": "Midnight Club: Street Racing",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

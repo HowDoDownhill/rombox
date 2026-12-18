@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Fulixts/OpenJamboree",
   "name": "OpenJamboree",
-  "game": null,
+  "game": "Super Mario Party Jamboree",
   "origin": "switch",
   "igdb": null,
   "found": {
@@ -25,5 +25,5 @@
       "console still on sale"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

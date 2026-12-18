@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "DarkIzuku/bloodborne_pc",
   "name": "bloodborne_pc",
-  "game": null,
-  "origin": null,
+  "game": "Bloodborne",
+  "origin": "ps4",
   "igdb": null,
   "found": {
     "where": [

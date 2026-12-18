@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "b0realis/ShandalarGodot",
   "name": "ShandalarGodot",
-  "game": null,
-  "origin": null,
+  "game": "Magic: The Gathering",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

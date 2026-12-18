@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "davidptrssvea/HOTD-4-Special-recomp",
   "name": "HOTD-4-Special-recomp",
   "game": "House of The Dead 4 Special",
-  "origin": null,
+  "origin": "arcade",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "meandmydawgcoco-collab/sticker-star-pc",
   "name": "sticker-star-pc",
-  "game": null,
-  "origin": null,
+  "game": "Paper Mario: Sticker Star",
+  "origin": "3ds",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

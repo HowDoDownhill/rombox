@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "creamyisatranny-cpu/shield-recomp",
   "name": "shield-recomp",
-  "game": null,
-  "origin": null,
+  "game": "The Shield",
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

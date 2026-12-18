@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MrPinguimBr/Arcade-GDX",
   "name": "Arcade-GDX",
-  "game": null,
+  "game": "Mario Kart Arcade GP DX",
   "origin": "arcade",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

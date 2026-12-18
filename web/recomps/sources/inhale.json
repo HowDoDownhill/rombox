@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mario-ttide/Inhale",
   "name": "Inhale",
-  "game": null,
-  "origin": null,
+  "game": "Kirby and the Forgotten Land",
+  "origin": "switch2",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

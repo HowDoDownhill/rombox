@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "RyGT-Team/RyGT",
   "name": "RyGT",
-  "game": null,
-  "origin": null,
+  "game": "Gran Turismo Sport",
+  "origin": "ps4",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

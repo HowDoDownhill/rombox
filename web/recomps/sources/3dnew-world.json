@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "gminustwo/3dnew-world",
   "name": "3dnew-world",
-  "game": null,
-  "origin": null,
+  "game": "Super Mario 3D World + Bowser's Fury",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

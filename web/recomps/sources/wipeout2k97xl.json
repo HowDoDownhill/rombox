@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "NJH-1001/Wipeout2K97XL",
   "name": "Wipeout2K97XL",
-  "game": null,
-  "origin": null,
+  "game": "Wipeout XL",
+  "origin": "ps1",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

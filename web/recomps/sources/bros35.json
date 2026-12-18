@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "gminustwo/bros35",
   "name": "bros35",
-  "game": null,
-  "origin": null,
+  "game": "Super Mario Bros. 35",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

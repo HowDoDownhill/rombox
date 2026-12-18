@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "bifftannen1/Dead-Space-2-Recomp",
   "name": "Dead-Space-2-Recomp",
-  "game": null,
-  "origin": null,
+  "game": "Dead Space 2",
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

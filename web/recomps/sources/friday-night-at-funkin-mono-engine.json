@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "dgamermohammad09/friday-night-at-funkin-mono-engine",
   "name": "friday-night-at-funkin-mono-engine",
-  "game": null,
-  "origin": null,
+  "game": "Friday Night Funkin'",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

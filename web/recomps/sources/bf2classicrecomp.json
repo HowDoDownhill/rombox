@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sageajnz-create/BF2classicRecomp",
   "name": "BF2classicRecomp",
-  "game": null,
+  "game": "Star Wars: Battlefront II",
   "origin": "xbox",
   "igdb": null,
   "found": {
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ausnick2001/OpenFF3-Enhanced",
   "name": "OpenFF3 Enhanced",
-  "game": null,
-  "origin": null,
+  "game": "Final Fantasy III",
+  "origin": "ds",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "fork of zerratar/openff"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

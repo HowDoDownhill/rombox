@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Misterobots/Revolvers",
   "name": "Revolvers",
-  "game": null,
+  "game": "Orbitals",
   "origin": "switch2",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "console still on sale"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

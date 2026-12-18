@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "spy-jam/MVP06-Plus",
   "name": "MVP06-Plus",
-  "game": null,
+  "game": "MVP 06: NCAA Baseball",
   "origin": "xbox",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

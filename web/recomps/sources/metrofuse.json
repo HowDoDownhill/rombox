@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sweatyeggs69/MetroFuse",
   "name": "MetroFuse",
-  "game": null,
-  "origin": null,
+  "game": "Metroid Fusion",
+  "origin": "gba",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

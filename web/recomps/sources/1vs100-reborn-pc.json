@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "1vs100/1vs100-reborn-pc",
   "name": "1vs100-reborn-pc",
-  "game": null,
+  "game": "1 vs 100",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -26,5 +26,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

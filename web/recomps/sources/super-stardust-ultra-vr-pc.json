@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "rcostanza/Super-Stardust-Ultra-VR-PC",
   "name": "Super-Stardust-Ultra-VR-PC",
-  "game": null,
+  "game": "Super Stardust Ultra VR",
   "origin": "ps4",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

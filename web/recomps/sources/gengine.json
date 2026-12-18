@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "kromenak/gengine",
   "name": "gengine",
-  "game": null,
-  "origin": null,
+  "game": "Gabriel Knight 3: Blood of the Sacred, Blood of the Damned",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "JAEnhanced/JAEnhanced",
   "name": "JAEnhanced",
-  "game": null,
-  "origin": null,
+  "game": "Star Wars Jedi Knight: Jedi Academy",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
       "fork of JKEnhanced/OpenJK"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

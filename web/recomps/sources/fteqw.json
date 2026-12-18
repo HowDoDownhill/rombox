@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "fte-team/fteqw",
   "name": "fteqw",
-  "game": null,
-  "origin": null,
+  "game": "Quake",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

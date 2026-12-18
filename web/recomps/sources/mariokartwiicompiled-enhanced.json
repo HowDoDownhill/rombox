@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "nvd123-YT/MarioKartWiiCompiled-Enhanced",
   "name": "MarioKartWiiCompiled-Enhanced",
-  "game": null,
-  "origin": null,
+  "game": "Mario Kart Wii Compiled Enhanced",
+  "origin": "wii",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "only installers"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "GurekamDhillon/gd-melee-workspace",
   "name": "gd-melee-workspace",
-  "game": null,
-  "origin": null,
+  "game": "Super Smash Bros. Melee",
+  "origin": "gc",
   "igdb": null,
   "found": {
     "where": [

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ufodriverr/jade-cocoon-bevy-public-v1",
   "name": "Jade Cocoon on Bevy",
   "game": "Jade Cocoon: Story of the Tamamayu",
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

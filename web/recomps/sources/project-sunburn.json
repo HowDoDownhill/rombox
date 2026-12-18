@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "Emil007/Project-Sunburn",
   "name": "Project-Sunburn",
-  "game": null,
-  "origin": null,
+  "game": "Holiday Island",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

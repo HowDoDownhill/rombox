@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ChronoRixun/show24-pc",
   "name": "show24-pc",
-  "game": null,
+  "game": "MLB The Show 24",
   "origin": "ps4",
   "igdb": null,
   "found": {
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

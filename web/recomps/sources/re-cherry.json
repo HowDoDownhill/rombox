@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MaxDeadBear/Re-Cherry",
   "name": "Re-Cherry",
-  "game": null,
-  "origin": null,
+  "game": "Lollipop Chainsaw",
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

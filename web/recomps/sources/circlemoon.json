@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sweatyeggs69/CircleMoon",
   "name": "CircleMoon",
-  "game": null,
-  "origin": null,
+  "game": "Castlevania: Circle of the Moon",
+  "origin": "gba",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "GITitdoneboi/enhanced-cosmo",
   "name": "enhanced-cosmo",
-  "game": null,
-  "origin": null,
+  "game": "Cosmo's Cosmic Adventure",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "fork of digows/cosmo"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "danny199012/StreetFighter-X-Tekken-Recomp",
   "name": "StreetFighter-X-Tekken-Recomp",
-  "game": null,
+  "game": "Street Fighter X Tekken",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

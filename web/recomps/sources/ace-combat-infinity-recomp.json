@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "The-OPERATIONS-Team/Ace-combat-infinity-recomp",
   "name": "Ace-combat-infinity-recomp",
   "game": "ace combat infinity",
-  "origin": null,
+  "origin": "ps3",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

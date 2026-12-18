@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "BodbDearg/PsyDoom",
   "name": "PsyDoom",
-  "game": null,
+  "game": "Doom",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -25,5 +25,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

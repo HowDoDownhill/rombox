@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Azzulin/EXCUUUUSE-ME-PRINCESS-",
   "name": "EXCUUUUSE-ME-PRINCESS-",
-  "game": null,
-  "origin": null,
+  "game": "Hyrule Warriors: Age of Calamity",
+  "origin": "switch",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

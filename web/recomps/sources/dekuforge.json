@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "BrutusBossNL/DekuForge",
   "name": "DekuForge",
-  "game": null,
-  "origin": null,
+  "game": "The Legend of Zelda: Ocarina of Time",
+  "origin": "switch2",
   "igdb": null,
   "found": {
     "where": [

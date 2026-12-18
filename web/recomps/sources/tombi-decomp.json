@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "afsenovilla/Tombi-Decomp",
   "name": "Tombi-Decomp",
   "game": "Tombi!",
-  "origin": null,
+  "origin": "ps1",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

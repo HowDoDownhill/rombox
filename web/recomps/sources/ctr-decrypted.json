@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Decryptu/ctr-decrypted",
   "name": "ctr-decrypted",
-  "game": null,
+  "game": "Crash Team Racing",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "marcoscodas/bravely-emerald",
   "name": "bravely-emerald",
-  "game": null,
-  "origin": null,
+  "game": "Pokémon Emerald",
+  "origin": "gba",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

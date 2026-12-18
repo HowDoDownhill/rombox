@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "buser2/killzone-shadowfall-owl",
   "name": "killzone-shadowfall-owl",
   "game": "Buser's fork of Lesca's Killzone Shadow Fall",
-  "origin": null,
+  "origin": "ps4",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

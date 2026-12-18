@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "issdrecomp/issdrecomp",
   "name": "issdrecomp",
-  "game": null,
+  "game": "International Superstar Soccer Deluxe",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

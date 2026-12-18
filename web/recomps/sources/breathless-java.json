@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "guillaumemonet/breathless-java",
   "name": "breathless-java",
-  "game": null,
+  "game": "Breathless",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "console unknown"
 }

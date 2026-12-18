@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "TekRantGaming/avp-evolution-pc-edition",
   "name": "avp-evolution-pc-edition",
-  "game": null,
+  "game": "AVP: Evolution",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "console unknown"
 }

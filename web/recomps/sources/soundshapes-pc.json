@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "lupinthird/soundshapes-pc",
   "name": "soundshapes-pc",
   "game": "Sound Shapes",
-  "origin": null,
+  "origin": "ps3",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

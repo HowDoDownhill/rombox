@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ElFDA/SuperHangOn-MD-Recomp",
   "name": "SuperHangOn-MD-Recomp",
-  "game": null,
-  "origin": null,
+  "game": "Super Hang-On",
+  "origin": "genesis",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

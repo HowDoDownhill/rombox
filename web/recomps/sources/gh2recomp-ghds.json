@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Diegots123/GH2Recomp-GHDS",
   "name": "GH2Recomp-GHDS",
-  "game": null,
-  "origin": null,
+  "game": "Guitar Hero II",
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [
@@ -21,5 +21,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

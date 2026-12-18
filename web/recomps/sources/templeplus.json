@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "GrognardsFromHell/TemplePlus",
   "name": "TemplePlus",
-  "game": null,
-  "origin": null,
+  "game": "The Temple of Elemental Evil",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "only installers"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "waiting": "port of a PC game"
 }

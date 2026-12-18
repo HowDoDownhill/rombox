@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "HighDrexler/RACiT",
   "name": "RACiT",
-  "game": null,
-  "origin": null,
+  "game": "Ratchet & Clank Future: A Crack in Time",
+  "origin": "ps3",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
       "no license"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }

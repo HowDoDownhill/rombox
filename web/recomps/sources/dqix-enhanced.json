@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sackchief/dqix-enhanced",
   "name": "dqix-enhanced",
-  "game": null,
-  "origin": null,
+  "game": "Dragon Quest IX: Sentinels of the Starry Skies",
+  "origin": "ds",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "not clearly a recomp or port"
+  "listed_by": "rules"
 }
