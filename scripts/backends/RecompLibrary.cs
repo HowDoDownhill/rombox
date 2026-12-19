@@ -42,6 +42,8 @@ public static class RecompLibrary
         { "pce", new[] { "tg16", "pce" } },
         { "gg", new[] { "gamegear", "game-gear", "gg" } },
         { "arcade", new[] { "arcade" } },
+        { "neogeo", new[] { "neogeoaes", "neogeomvs" } },
+        { "neogeocd", new[] { "neo-geo-cd" } },
         { "cdi", new[] { "philips-cd-i", "cdi" } },
         { "amiga", new[] { "amiga" } },
         { "pc", new[] { "win", "pc", "dos" } }
