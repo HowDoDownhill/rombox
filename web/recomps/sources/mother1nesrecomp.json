@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "pelcountryballs-ui/Mother1NESRecomp",
+  "name": "Mother1NESRecomp",
+  "game": "Mother",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC static recompilation of Mother 1 / EarthBound Beginnings (NES) with true widescreen overworld, smooth 60/120fps, multi-ROM language selector, and RecompLauncher support",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.0.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Mother1NESRecomp-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

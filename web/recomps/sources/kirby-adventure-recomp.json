@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "baiconhair/kirby-adventure-recomp",
+  "name": "kirby-adventure-recomp",
+  "game": "Kirby's Adventure",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental native static recompilation of Kirby's Adventure (USA) for Linux and Android using NESRecomp (no ROMs or copyrighted assets included).",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "release": "v0.2.0",
+    "released": "2026-12-17",
+    "files": {
+      "linux": "KirbyAdventureRecomp-v0.2.0-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

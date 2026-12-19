@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "tioitachinho/ben10-protetor-da-terra",
+  "name": "ben10-protetor-da-terra",
+  "game": "Ben 10: Protector of Earth",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Port nativo para PC de Ben 10: Protetor da Terra (PS2), por recompilação estática, com tradução PT-BR. Requer a ISO da sua cópia.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "ben10-port.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

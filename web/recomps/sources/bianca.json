@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "K1ngst0m/Bianca",
+  "name": "Bianca",
+  "game": "Dragon Quest V: Tenkuu no Hanayome",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Bianca is a native PC port of the PS2 remake of Dragon Quest V.",
+    "license": null,
+    "stars": 1,
+    "release": "v0.1.0-preview",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "DQ5-v0.1.0-preview-Windows-x64.zip",
+      "linux": "DQ5-v0.1.0-preview-Linux-x64.tar.zst"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

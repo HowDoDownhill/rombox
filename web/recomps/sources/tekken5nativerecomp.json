@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "Isaaki87/Tekken5NativeRecomp",
+  "name": "Tekken5NativeRecomp",
+  "game": "Tekken 5",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tekken 5 (PS2, PAL) statically recompiled to native x86-64 for Windows. Bring your own disc: the game is generated locally.",
+    "license": "Apache-2.0",
+    "stars": 2,
+    "release": "v0.0.1",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Tekken5NativeRecomp-v0.0.1-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
