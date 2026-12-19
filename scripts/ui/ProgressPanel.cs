@@ -25,6 +25,20 @@ public partial class ProgressPanel : UiPanel
         SetStatus(status);
         SetProgress(percent);
         Open();
+        MeasureAgainOnceLaidOut(status);
+    }
+
+    // A box that has never been shown has no width yet, so its label counts far too many lines
+    // and the box comes out tall. The lines are counted again once the box has its width, while
+    // it is still fading in.
+    private async void MeasureAgainOnceLaidOut(string status)
+    {
+        await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
+
+        if (IsInstanceValid(this) && statusLabel != null && statusLabel.Text == status)
+        {
+            SetStatus(status);
+        }
     }
 
     // A long message wraps onto more lines, and the panel grows taller to keep them inside it.

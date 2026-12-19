@@ -177,6 +177,16 @@ public class Game
     [JsonPropertyName("crc_hash")]
     public string CrcHash { get; set; }
 
+    // The server's own sorting name. A console's games are kept in this order.
+    [JsonPropertyName("name_sort_key")]
+    public string NameSortKey { get; set; }
+
+    // The server still lists the game, and its file is gone from the server's disk. It can't be
+    // downloaded, so it only shows when a copy is already on this device.
+    [JsonPropertyName("missing_from_fs")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingDefault)]
+    public bool MissingFromFs { get; set; }
+
     // Filled in for local games once they have been identified.
     [JsonIgnore]
     public string LocalCompany { get; set; }
@@ -298,14 +308,59 @@ public class GameResponse
     [JsonPropertyName("items")]
     public List<Game> Games { get; set; }
 
+    // Empty when the games were asked for by id.
     [JsonPropertyName("total")]
-    public int Total { get; set; }
+    public int? Total { get; set; }
+
+    // Every game the request matches, on any page. Filled in when the request asks for it.
+    [JsonPropertyName("rom_id_index")]
+    public List<int> RomIdIndex { get; set; }
 
     [JsonPropertyName("limit")]
     public int Limit { get; set; }
 
     [JsonPropertyName("offset")]
     public int Offset { get; set; }
+}
+
+// What the saved library (systems.cache and games.cache) holds, kept next to it as library.state.
+public class LibraryState
+{
+    public const int CurrentVersion = 1;
+
+    public int Version { get; set; } = CurrentVersion;
+
+    // The server and user the saved library was read from.
+    public string Host { get; set; }
+
+    public string Username { get; set; }
+
+    // Server time up to which the saved library is known to be current, as an ISO time ending in Z.
+    // The next check asks the server for games changed after it.
+    public string Cutoff { get; set; }
+
+    // Games saved for each console, by the console's id.
+    public Dictionary<int, int> Counts { get; set; } = new Dictionary<int, int>();
+
+    // Consoles whose full list came back with a different number of games than the server's own
+    // count for the console, by console id, with that server count. The check leaves these alone
+    // until either number changes.
+    public Dictionary<int, int> KnownDifferences { get; set; } = new Dictionary<int, int>();
+
+    // True when the last check found so many changed games that it read the whole library again.
+    // The check doesn't do that twice in a row.
+    public bool ReadEverythingForChanges { get; set; }
+
+    public bool BelongsTo(string host, string username)
+    {
+        return string.Equals(NormaliseHost(Host), NormaliseHost(host), StringComparison.OrdinalIgnoreCase)
+            && string.Equals((Username ?? "").Trim(), (username ?? "").Trim(), StringComparison.OrdinalIgnoreCase);
+    }
+
+    public static string NormaliseHost(string host)
+    {
+        return (host ?? "").Trim().TrimEnd('/');
+    }
 }
 
 public class User
