@@ -221,7 +221,7 @@ public partial class GameOverlay : Node
     private async void Reveal(Rect2I? bounds, bool takeFocus)
     {
         int reveal = ++revealCount;
-        Rect2I target = bounds ?? ScreenOfRomBox();
+        Rect2I target = KeepOffExactScreenSize(bounds ?? ScreenOfRomBox());
         appInstance.emulatorManager?.SetOverlayShowing(true);
 
         if (!isOnScreen)
@@ -268,6 +268,23 @@ public partial class GameOverlay : Node
         }
 
         appInstance.emulatorManager?.SetOverlayShowing(false);
+    }
+
+    // A see-through window that covers a screen exactly is taken for a fullscreen program by some
+    // graphics drivers (seen on AMD Radeon RX 9070 XT and RX 9060). They show it straight to the
+    // screen, skipping the step that blends it with the game, and the screen goes black. One row
+    // short of the screen keeps the window an ordinary one. Godot's own fullscreen mode does the same.
+    private static Rect2I KeepOffExactScreenSize(Rect2I bounds)
+    {
+        for (int screen = 0; screen < DisplayServer.GetScreenCount(); screen++)
+        {
+            if (bounds.Size == DisplayServer.ScreenGetSize(screen))
+            {
+                return new Rect2I(bounds.Position, new Vector2I(bounds.Size.X, bounds.Size.Y - 1));
+            }
+        }
+
+        return bounds;
     }
 
     private static Rect2I ScreenOfRomBox()
@@ -344,8 +361,9 @@ public partial class GameOverlay : Node
         if (bounds != null && bounds != lastSeenBounds && isOnScreen)
         {
             lastSeenBounds = bounds;
-            window.Size = bounds.Value.Size;
-            window.Position = bounds.Value.Position;
+            Rect2I target = KeepOffExactScreenSize(bounds.Value);
+            window.Size = target.Size;
+            window.Position = target.Position;
             GameWindowBounds.BringToFront(OverlayHandle(), takeFocus: false);
             GD.Print($"[Overlay] the game's window moved to {bounds.Value}; the hint follows it.");
         }
