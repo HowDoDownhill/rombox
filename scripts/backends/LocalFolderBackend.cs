@@ -374,6 +374,9 @@ public static class LocalLibraryScanner
         string[] files = SafeFiles(folder);
         var skipped = FilesCoveredByDiscIndexes(folder, files);
 
+        // The system's own folder holds loose games, so its .pkg files and archives always list.
+        bool holdsExtractedPlayStation4Game = depth > 0 && system.Slug == PlayStation4Slug && HoldsPlayStation4GameFolder(folder);
+
         foreach (string file in files.OrderBy(path => path, StringComparer.OrdinalIgnoreCase))
         {
             string fileName = Path.GetFileName(file);
@@ -386,6 +389,12 @@ public static class LocalLibraryScanner
 
             // A Switch update or add-on file belongs to a game. It stays out of the list.
             if (system.Slug == SwitchSlug && IsSwitchGameFile(file) && IsSwitchAddOnFile(fileName))
+            {
+                continue;
+            }
+
+            // The packages and update archives an extracted PS4 game came from stay out of the list.
+            if (holdsExtractedPlayStation4Game && IsPlayStation4Leftover(fileName))
             {
                 continue;
             }
@@ -446,7 +455,7 @@ public static class LocalLibraryScanner
 
             if (folderGameBootFile != null)
             {
-                games.Add(BuildFolderGame(subfolder, folderGameBootFile, rootPath, system, usedGameIds));
+                games.Add(BuildFolderGame(subfolder, folderGameBootFile, rootPath, system, usedGameIds, depth == 0));
                 continue;
             }
 
@@ -676,6 +685,173 @@ public static class LocalLibraryScanner
         return false;
     }
 
+    private static readonly HashSet<string> PlayStation4ArchiveExtensions = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+    {
+        ".zip", ".7z", ".rar"
+    };
+
+    // True for a folder with an extracted PS4 game folder directly inside it.
+    private static bool HoldsPlayStation4GameFolder(string folder)
+    {
+        return SafeDirectories(folder)
+            .Any(subfolder => !IsFolderGameCompanion(PlayStation4Slug, subfolder) && FindPlayStation4BootFile(subfolder) != null);
+    }
+
+    // True for a file left beside an extracted PS4 game: a .pkg the game was extracted from, or
+    // an archive of its update or mods, named with -UPDATE, -patch or -mods.
+    private static bool IsPlayStation4Leftover(string fileName)
+    {
+        string extension = Path.GetExtension(fileName);
+
+        if (string.Equals(extension, ".pkg", StringComparison.OrdinalIgnoreCase))
+        {
+            return true;
+        }
+
+        if (!PlayStation4ArchiveExtensions.Contains(extension))
+        {
+            return false;
+        }
+
+        string baseName = Path.GetFileNameWithoutExtension(fileName);
+        return PlayStation4CompanionEndings.Any(ending => baseName.EndsWith(ending, StringComparison.OrdinalIgnoreCase));
+    }
+
+    private static readonly Regex PlayStation4TitleId = new Regex(@"^[A-Z]{4}\d{5}$", RegexOptions.Compiled);
+
+    // The name a PS4 game folder lists under. The game's own title comes from sce_sys/param.sfo.
+    // A folder named by title ID, such as CUSA03173, with no readable title takes the name of
+    // the folder it sits in, unless that folder is the system's own.
+    private static string PlayStation4GameTitle(string folder, string folderName, bool parentIsSystemFolder)
+    {
+        string title = ReadParamSfoTitle(Path.Combine(folder, "sce_sys", "param.sfo"));
+
+        if (!string.IsNullOrEmpty(title))
+        {
+            return title;
+        }
+
+        if (!parentIsSystemFolder && PlayStation4TitleId.IsMatch(folderName))
+        {
+            string parentName = Path.GetFileName(Path.GetDirectoryName(Path.TrimEndingDirectorySeparator(Path.GetFullPath(folder))));
+
+            if (!string.IsNullOrEmpty(parentName))
+            {
+                return parentName;
+            }
+        }
+
+        return folderName;
+    }
+
+    // A param.sfo larger than this is no real one, and is left unread.
+    private const int MaximumParamSfoBytes = 1024 * 1024;
+
+    // The TITLE entry of a PlayStation param.sfo file, with trademark signs removed, or null when
+    // the file is missing, damaged or has no title. The file starts with "\0PSF", a version, the
+    // offsets of its key table and data table, and an entry count, all little-endian. Each
+    // 16-byte index entry gives a key's offset, a format, the value's length, its largest
+    // length and its offset in the data table.
+    public static string ReadParamSfoTitle(string path)
+    {
+        try
+        {
+            if (!File.Exists(path))
+            {
+                return null;
+            }
+
+            using FileStream stream = File.OpenRead(path);
+
+            if (stream.Length < 20 || stream.Length > MaximumParamSfoBytes)
+            {
+                return null;
+            }
+
+            byte[] data = new byte[stream.Length];
+            int read = 0;
+
+            while (read < data.Length)
+            {
+                int count = stream.Read(data, read, data.Length - read);
+
+                if (count <= 0)
+                {
+                    return null;
+                }
+
+                read += count;
+            }
+
+            if (data[0] != 0 || data[1] != (byte)'P' || data[2] != (byte)'S' || data[3] != (byte)'F')
+            {
+                return null;
+            }
+
+            long keyTable = BitConverter.ToUInt32(data, 8);
+            long dataTable = BitConverter.ToUInt32(data, 12);
+            long entryCount = BitConverter.ToUInt32(data, 16);
+
+            for (long entry = 0; entry < entryCount; entry++)
+            {
+                long index = 20 + entry * 16;
+
+                if (index + 16 > data.Length)
+                {
+                    return null;
+                }
+
+                long keyStart = keyTable + BitConverter.ToUInt16(data, (int)index);
+                long length = BitConverter.ToUInt32(data, (int)index + 4);
+                long valueStart = dataTable + BitConverter.ToUInt32(data, (int)index + 12);
+
+                if (!ParamSfoKeyIs(data, keyStart, "TITLE"))
+                {
+                    continue;
+                }
+
+                if (valueStart >= data.Length)
+                {
+                    return null;
+                }
+
+                long valueEnd = Math.Min(valueStart + length, data.Length);
+                int end = Array.IndexOf(data, (byte)0, (int)valueStart, (int)(valueEnd - valueStart));
+                int byteCount = (end < 0 ? (int)valueEnd : end) - (int)valueStart;
+                string title = System.Text.Encoding.UTF8.GetString(data, (int)valueStart, byteCount);
+
+                title = title.Replace("\u2122", "").Replace("\u00AE", "").Replace("\u00A9", "");
+                title = Regex.Replace(title, @"\s+", " ").Trim();
+                return title.Length > 0 ? title : null;
+            }
+
+            return null;
+        }
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException || exception is ArgumentException)
+        {
+            return null;
+        }
+    }
+
+    // True when the NUL-terminated key at this offset is exactly the given one.
+    private static bool ParamSfoKeyIs(byte[] data, long start, string key)
+    {
+        if (start < 0 || start + key.Length >= data.Length)
+        {
+            return false;
+        }
+
+        for (int position = 0; position < key.Length; position++)
+        {
+            if (data[start + position] != (byte)key[position])
+            {
+                return false;
+            }
+        }
+
+        return data[start + key.Length] == 0;
+    }
+
     // An extracted Wii U game is a folder holding code, content and meta. Its program is the .rpx
     // file in code. A game kept as the eShop delivers it is a folder of .app files beside
     // title.tmd, and title.tmd is what Cemu opens. Either folder lists as one game.
@@ -701,7 +877,7 @@ public static class LocalLibraryScanner
         return File.Exists(titleIndex) ? titleIndex : null;
     }
 
-    private static Game BuildFolderGame(string folder, string bootFile, string rootPath, GameSystem system, HashSet<int> usedGameIds)
+    private static Game BuildFolderGame(string folder, string bootFile, string rootPath, GameSystem system, HashSet<int> usedGameIds, bool parentIsSystemFolder)
     {
         // ES-DE names PS3 folders "Game.ps3". The name is kept in that form, with the console's own
         // ending, so the code that reads a title out of a file name treats a folder the way it
@@ -719,10 +895,14 @@ public static class LocalLibraryScanner
             id = id == int.MaxValue ? 1 : id + 1;
         }
 
+        // A PS4 game shows its own title. Its file name stays the folder's, which is how the
+        // game's folder is found again.
+        string displayName = system.Slug == PlayStation4Slug ? PlayStation4GameTitle(folder, title, parentIsSystemFolder) : title;
+
         return new Game
         {
             Id = id,
-            Name = CleanName(title),
+            Name = CleanName(displayName),
             LocalFilename = title + folderGameExtension,
             LocalPath = Path.GetFullPath(bootFile),
             PlatformId = system.Id,

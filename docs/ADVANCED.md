@@ -437,10 +437,16 @@ release for Windows and Linux.
 | Extracted game folder, holding `eboot.bin` and `sce_sys` | RomM and a local library |
 | Game archive, a `.zar` made from that folder | RomM and a local library |
 
-A game folder lists as one game, named after the folder, and shadPS4 is handed the `eboot.bin`
-inside it. A game's update goes in a folder beside the game with `-UPDATE` or `-patch` added to
+A game folder lists as one game, and shadPS4 is handed the `eboot.bin` inside it. A RomM library
+shows the name RomM gives the game. A local library reads the game's title from
+`sce_sys/param.sfo` in the folder, so a folder named `CUSA03173` lists as "Bloodborne". A folder
+named by title ID with no readable `param.sfo` takes the name of the folder it sits in, and any
+other folder keeps its own name. A game's update goes in a folder beside the game with `-UPDATE` or `-patch` added to
 the game folder's name, and mods go in one ending in `-mods`: `Game`, `Game-UPDATE`, `Game-mods`.
 shadPS4 lays those over the game when it starts. A local library keeps them out of the game list.
+It also leaves out files sitting beside an extracted game folder in a folder of their own: the
+`.pkg` files the game came from, and `.zip`, `.7z` or `.rar` archives named with `-UPDATE`,
+`-patch` or `-mods`. Files directly in the `ps4` folder always list.
 
 **`.pkg` files do not play.** shadPS4 has no package installer and cannot open a `.pkg`. RomBox
 still lists and downloads a `.pkg`, and starting one opens shadPS4, which closes straight away.
@@ -462,7 +468,9 @@ update.
 **Saves.** shadPS4 keeps each game's saves in a folder named after the game's title ID, such as
 `CUSA00900`, in `home/1000/savedata`. `1000` is shadPS4's first user. RomBox uploads the folder
 that changed while a game was running as that game's save, and puts a save from RomM back under
-the same name.
+the same name. Most games save under their own title ID. A re-release can use the original game's
+ID: Bloodborne Game of the Year Edition (`CUSA03173`) saves to `CUSA00207`. RomBox uploads
+whichever save folder changed during the session, so those games sync too.
 
 **Controllers.** Xbox and PlayStation controllers work as soon as they are connected, with buttons
 in the PS4 controller's positions. The Back or Share button is the touchpad click. Bindings live
