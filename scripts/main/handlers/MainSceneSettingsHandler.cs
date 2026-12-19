@@ -253,8 +253,9 @@ public class MainSceneSettingsHandler
     private const string GameRequestsSectionName = "Game Requests";
 
     // Where players ask for games the library doesn't have. Each player signs in with their own
-    // account on the request server (GG Requestz).
-    private void GenerateGameRequestsSettingsForm()
+    // account on the request server (GG Requestz). Left empty, the address comes from the RomM
+    // server and the login is the RomM one. Anything typed here is used as typed.
+    private async void GenerateGameRequestsSettingsForm()
     {
         if (mainScene.sectionOptionsContainer == null)
         {
@@ -283,7 +284,7 @@ public class MainSceneSettingsHandler
 
         var explanation = new Label
         {
-            Text = "Ask for games your library doesn't have. Once a request is approved, the game is found and added to the library. Use the account the library's owner gave you.",
+            Text = "Ask for games your library doesn't have. Once a request is approved, the game is found and added to the library.\n\nYou can leave these boxes empty. RomBox then uses the request server your RomM server points to, and signs you in with your RomM username and password. Fill a box in to use a different address or account.",
             ThemeTypeVariation = "MutedLabel",
             AutowrapMode = TextServer.AutowrapMode.WordSmart
         };
@@ -295,9 +296,10 @@ public class MainSceneSettingsHandler
         vbox.AddChild(explanationMargin);
 
         var config = appInstance.configManager;
-        LineEdit hostField = AddGameRequestsTextRow(vbox, "Request Server", config.GameRequestsHost, "192.168.1.12:12142", false);
-        LineEdit usernameField = AddGameRequestsTextRow(vbox, "Username", config.GameRequestsUsername, "", false);
-        LineEdit passwordField = AddGameRequestsTextRow(vbox, "Password", config.GameRequestsPassword, "", true);
+        bool hasRomMLogin = GameRequestsClient.HasRomMLogin(config);
+        LineEdit hostField = AddGameRequestsTextRow(vbox, "Request Server", config.GameRequestsHost, GameRequestsHostPlaceholder(config), false);
+        LineEdit usernameField = AddGameRequestsTextRow(vbox, "Username", config.GameRequestsUsername, hasRomMLogin ? "Your RomM username" : "", false);
+        LineEdit passwordField = AddGameRequestsTextRow(vbox, "Password", config.GameRequestsPassword, hasRomMLogin ? "Your RomM password" : "", true);
 
         var statusRow = new HBoxContainer();
         statusRow.AddThemeConstantOverride("separation", 16);
@@ -314,22 +316,69 @@ public class MainSceneSettingsHandler
         signInButton.Pressed += async () =>
         {
             config.SaveGameRequestsAccount(hostField.Text, usernameField.Text, passwordField.Text);
+            statusLabel.Text = "Signing in...";
+            await GameRequestsClient.DiscoverAsync(config, askAgain: true);
 
-            if (string.IsNullOrWhiteSpace(hostField.Text))
+            if (!GodotObject.IsInstanceValid(statusLabel))
             {
-                statusLabel.Text = "Game requests are off.";
                 return;
             }
 
-            statusLabel.Text = "Signing in...";
-            var (signedIn, message) = await new GameRequestsClient(hostField.Text, usernameField.Text, passwordField.Text).SignInAsync();
-            statusLabel.Text = signedIn ? message + " Request a Game is in the menu." : message;
+            hostField.PlaceholderText = GameRequestsHostPlaceholder(config);
+            GameRequestsClient client = GameRequestsClient.FromConfig(config);
+
+            if (client == null)
+            {
+                statusLabel.Text = DescribeMissingGameRequestsSetup(config);
+                return;
+            }
+
+            var (signedIn, message) = await client.SignInAsync();
+
+            if (GodotObject.IsInstanceValid(statusLabel))
+            {
+                statusLabel.Text = signedIn ? message + " Request a Game is in the menu." : message;
+            }
         };
         statusRow.AddChild(signInButton);
 
         var statusEntry = settingsListEntryScene.Instantiate<SettingsListEntry>();
         statusEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(statusRow);
         vbox.AddChild(statusEntry);
+
+        // The RomM server may still be answering. The address and the status fill in when it has.
+        await GameRequestsClient.DiscoverAsync(config);
+
+        if (GodotObject.IsInstanceValid(statusLabel) && statusLabel.Text == "Not set up.")
+        {
+            hostField.PlaceholderText = GameRequestsHostPlaceholder(config);
+            statusLabel.Text = GameRequestsClient.IsConfigured(config) ? "Set up. Request a Game is in the menu." : "Not set up.";
+        }
+    }
+
+    // The empty address box shows the address RomBox uses for it.
+    private static string GameRequestsHostPlaceholder(ConfigManager config)
+    {
+        if (config.LibrarySource != LibrarySources.RomM)
+        {
+            return "192.168.1.12:12142";
+        }
+
+        string discovered = GameRequestsClient.DiscoveredHostFor(config);
+        return discovered.Length > 0 ? discovered : "From your RomM server";
+    }
+
+    // Says which part of the setup is still missing, in the order a player would fix it.
+    private static string DescribeMissingGameRequestsSetup(ConfigManager config)
+    {
+        if (string.IsNullOrEmpty(GameRequestsClient.HostFor(config)))
+        {
+            return config.LibrarySource == LibrarySources.RomM
+                ? "Your RomM server didn't give a request server address. Type one in above."
+                : "Game requests are off.";
+        }
+
+        return "Type in your username and password for the request server.";
     }
 
     private LineEdit AddGameRequestsTextRow(VBoxContainer vbox, string labelText, string value, string placeholder, bool secret)

@@ -255,7 +255,8 @@ public partial class MainScene : Control
             if (startMenuPanel.requestGameButton != null)
             {
                 startMenuPanel.requestGameButton.Pressed += OnRequestGamePressed;
-                startMenuPanel.AboutToOpen += () => startMenuPanel.requestGameButton.Visible = GameRequestsClient.IsConfigured(appInstance.configManager);
+                startMenuPanel.AboutToOpen += UpdateRequestGameMenuOption;
+                UpdateRequestGameMenuOption();
             }
 
             if (startMenuPanel.choosePcProgramButton != null)
@@ -1332,6 +1333,20 @@ public partial class MainScene : Control
             case GameActionKind.ChoosePlayWith:
                 OpenRecompPicker(RecompPickerPurpose.PlayWith);
                 return;
+        }
+    }
+
+    // Request a Game shows once there is a request server and a login for it. With no address in
+    // Settings, the RomM server is asked for one, and the entry appears when it answers.
+    private async void UpdateRequestGameMenuOption()
+    {
+        ConfigManager config = appInstance.configManager;
+        startMenuPanel.requestGameButton.Visible = GameRequestsClient.IsConfigured(config);
+        await GameRequestsClient.DiscoverAsync(config);
+
+        if (IsInstanceValid(startMenuPanel) && IsInstanceValid(startMenuPanel.requestGameButton))
+        {
+            startMenuPanel.requestGameButton.Visible = GameRequestsClient.IsConfigured(config);
         }
     }
 

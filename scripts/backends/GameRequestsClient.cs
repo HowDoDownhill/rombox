@@ -68,6 +68,9 @@ public class GameRequestsClient
 
     public string Username => username;
 
+    // True when the client signs in with the player's RomM username and password.
+    public bool UsesRomMLogin { get; private set; }
+
     public GameRequestsClient(string host, string username, string password)
     {
         baseUrl = NormaliseHost(host);
@@ -77,17 +80,226 @@ public class GameRequestsClient
 
     public static GameRequestsClient FromConfig(ConfigManager config)
     {
-        return IsConfigured(config)
-            ? new GameRequestsClient(config.GameRequestsHost, config.GameRequestsUsername, config.GameRequestsPassword)
-            : null;
+        if (!IsConfigured(config))
+        {
+            return null;
+        }
+
+        var (username, password, isRomMLogin) = LoginFor(config);
+        return new GameRequestsClient(HostFor(config), username, password) { UsesRomMLogin = isRomMLogin };
     }
 
+    // Game requests are set up once there is an address and a login to use. Both can come from
+    // Settings or from RomM.
     public static bool IsConfigured(ConfigManager config)
     {
+        if (config == null || string.IsNullOrEmpty(HostFor(config)))
+        {
+            return false;
+        }
+
+        var (username, password, _) = LoginFor(config);
+        return !string.IsNullOrWhiteSpace(username) && !string.IsNullOrEmpty(password);
+    }
+
+    // The request server's address. A typed address always wins. With none typed, it is the
+    // address the RomM server gave during this run, or empty when it gave none.
+    public static string HostFor(ConfigManager config)
+    {
+        if (config == null)
+        {
+            return "";
+        }
+
+        return string.IsNullOrWhiteSpace(config.GameRequestsHost) ? DiscoveredHostFor(config) : config.GameRequestsHost.Trim();
+    }
+
+    // The login for the request server. A typed username or password always wins. With both left
+    // empty, it is the RomM username and password, which the request server mirrors.
+    public static (string Username, string Password, bool IsRomMLogin) LoginFor(ConfigManager config)
+    {
+        if (config == null)
+        {
+            return ("", "", false);
+        }
+
+        if (!string.IsNullOrWhiteSpace(config.GameRequestsUsername) || !string.IsNullOrEmpty(config.GameRequestsPassword))
+        {
+            return (config.GameRequestsUsername ?? "", config.GameRequestsPassword ?? "", false);
+        }
+
+        return HasRomMLogin(config) ? (config.RomMUsername.Trim(), config.RomMPassword, true) : ("", "", false);
+    }
+
+    // RomBox keeps a RomM username and password only for a library that comes from RomM.
+    public static bool HasRomMLogin(ConfigManager config)
+    {
         return config != null
-            && !string.IsNullOrWhiteSpace(config.GameRequestsHost)
-            && !string.IsNullOrWhiteSpace(config.GameRequestsUsername)
-            && !string.IsNullOrEmpty(config.GameRequestsPassword);
+            && config.LibrarySource == LibrarySources.RomM
+            && !string.IsNullOrWhiteSpace(config.RomMUsername)
+            && !string.IsNullOrEmpty(config.RomMPassword);
+    }
+
+    // Where a RomM server says which request server goes with it. The file holds
+    // {"requests_url": "https://requests.example.com"}.
+    public const string DiscoveryPath = "/.well-known/rombox.json";
+
+    private const int LargestDiscoveryFileLength = 16 * 1024;
+    private static readonly TimeSpan DiscoveryTimeout = TimeSpan.FromSeconds(10);
+    private static readonly TimeSpan DiscoveryRetryWait = TimeSpan.FromSeconds(30);
+
+    // What the RomM server answered during this run. Nothing is written to the settings file.
+    private static readonly object discoveryLock = new object();
+    private static string discoveryRomMHost = "";
+    private static string discoveredHost = "";
+    private static Task discoveryTask = Task.CompletedTask;
+    private static DateTime discoveryFinishedAt = DateTime.MinValue;
+
+    // The address the RomM server gave for the RomM server in use now. Empty before it has been
+    // asked, and when it gave none.
+    public static string DiscoveredHostFor(ConfigManager config)
+    {
+        string rommHost = RomMHostFor(config);
+
+        if (rommHost.Length == 0)
+        {
+            return "";
+        }
+
+        lock (discoveryLock)
+        {
+            return discoveryRomMHost == rommHost ? discoveredHost : "";
+        }
+    }
+
+    // Asks the RomM server for the request server's address when Settings has none. Finishes
+    // straight away when the answer is already known. An answer of "none" is asked again after a
+    // short wait, or at once with askAgain.
+    public static Task DiscoverAsync(ConfigManager config, bool askAgain = false)
+    {
+        string rommHost = RomMHostFor(config);
+
+        if (rommHost.Length == 0 || !string.IsNullOrWhiteSpace(config.GameRequestsHost))
+        {
+            return Task.CompletedTask;
+        }
+
+        lock (discoveryLock)
+        {
+            bool isSameServer = discoveryRomMHost == rommHost;
+
+            if (isSameServer && !discoveryTask.IsCompleted)
+            {
+                return discoveryTask;
+            }
+
+            if (isSameServer && discoveredHost.Length > 0)
+            {
+                return Task.CompletedTask;
+            }
+
+            if (isSameServer && !askAgain && DateTime.UtcNow - discoveryFinishedAt < DiscoveryRetryWait)
+            {
+                return Task.CompletedTask;
+            }
+
+            discoveryRomMHost = rommHost;
+            discoveredHost = "";
+            discoveryTask = RunDiscoveryAsync(rommHost);
+            return discoveryTask;
+        }
+    }
+
+    private static async Task RunDiscoveryAsync(string rommHost)
+    {
+        string found = await FetchDiscoveredHostAsync(rommHost);
+
+        lock (discoveryLock)
+        {
+            if (discoveryRomMHost == rommHost)
+            {
+                discoveredHost = found;
+                discoveryFinishedAt = DateTime.UtcNow;
+            }
+        }
+    }
+
+    private static string RomMHostFor(ConfigManager config)
+    {
+        if (config == null || config.LibrarySource != LibrarySources.RomM)
+        {
+            return "";
+        }
+
+        return (config.RomMHost ?? "").Trim().TrimEnd('/');
+    }
+
+    // Reads the request server's address from a RomM server. Empty when the file is missing, is
+    // unreadable, or the server can't be reached.
+    public static async Task<string> FetchDiscoveredHostAsync(string rommHost)
+    {
+        string root = (rommHost ?? "").Trim().TrimEnd('/');
+
+        if (root.Length == 0)
+        {
+            return "";
+        }
+
+        try
+        {
+            using var timeout = new System.Threading.CancellationTokenSource(DiscoveryTimeout);
+            using HttpResponseMessage response = await httpClient.GetAsync(root + DiscoveryPath, timeout.Token);
+
+            if (!response.IsSuccessStatusCode || response.Content.Headers.ContentLength > LargestDiscoveryFileLength)
+            {
+                return "";
+            }
+
+            return ReadDiscoveryFile(await response.Content.ReadAsStringAsync(timeout.Token));
+        }
+        catch (Exception exception) when (exception is HttpRequestException || exception is OperationCanceledException
+            || exception is InvalidOperationException || exception is UriFormatException)
+        {
+            return "";
+        }
+    }
+
+    // The "requests_url" of a discovery file when it is an http or https address. Empty for
+    // anything else, such as the web page a RomM server sends for a file it doesn't have.
+    public static string ReadDiscoveryFile(string body)
+    {
+        if (string.IsNullOrWhiteSpace(body) || body.Length > LargestDiscoveryFileLength)
+        {
+            return "";
+        }
+
+        try
+        {
+            using JsonDocument document = JsonDocument.Parse(body);
+
+            if (document.RootElement.ValueKind != JsonValueKind.Object
+                || !document.RootElement.TryGetProperty("requests_url", out JsonElement address)
+                || address.ValueKind != JsonValueKind.String)
+            {
+                return "";
+            }
+
+            string url = (address.GetString() ?? "").Trim();
+
+            if (!Uri.TryCreate(url, UriKind.Absolute, out Uri parsed)
+                || (parsed.Scheme != Uri.UriSchemeHttp && parsed.Scheme != Uri.UriSchemeHttps)
+                || string.IsNullOrEmpty(parsed.Host)
+                || !string.IsNullOrEmpty(parsed.UserInfo))
+            {
+                return "";
+            }
+
+            return url.TrimEnd('/');
+        }
+        catch (JsonException)
+        {
+            return "";
+        }
     }
 
     // "192.168.1.12:12142" and "requests.example.com" work as typed. A host without a scheme is
@@ -155,9 +367,14 @@ public class GameRequestsClient
 
             if (!response.IsSuccessStatusCode)
             {
-                return (false, response.StatusCode == HttpStatusCode.Unauthorized || response.StatusCode == HttpStatusCode.BadRequest
-                    ? "The username or password is wrong."
-                    : $"The request server answered {(int)response.StatusCode}.");
+                if (response.StatusCode != HttpStatusCode.Unauthorized && response.StatusCode != HttpStatusCode.BadRequest)
+                {
+                    return (false, $"The request server answered {(int)response.StatusCode}.");
+                }
+
+                return (false, UsesRomMLogin
+                    ? "The request server didn't accept your RomM username and password. Enter your request account in Settings > Game Requests."
+                    : "The username or password is wrong.");
             }
 
             sessionCookie = ReadSessionCookie(response);

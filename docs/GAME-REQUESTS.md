@@ -7,9 +7,13 @@ RomBox never talks to ROMarr: ROMarr's key gives full control of it.
 
 ## In RomBox
 
-- **Settings > Game Requests:** the request server's address and the player's own account on it.
-  Saved in `config.cfg` under `[Requests]`.
-- **Request a Game** (start menu, Library group) shows once a server is set. It opens a full-screen
+- **Nothing to type.** With a RomM library, RomBox finds the request server and signs in by
+  itself. See "Setting itself up" below.
+- **Settings > Game Requests:** the request server's address and the player's account on it. All
+  three boxes can stay empty. Anything typed is saved in `config.cfg` under `[Requests]` and is
+  used as typed.
+- **Request a Game** (start menu, Library group) shows once RomBox has an address and a login,
+  typed or found. It opens a full-screen
   panel laid out like the Overseerr and Jellyseerr request apps, with a sidebar of three pages:
   - **Discover:** a search bar over rows of covers. "Your Requests", "Popular", "New Releases" and
     "Recently Added to the Library". A row with nothing in it is left out.
@@ -39,6 +43,59 @@ RomBox never talks to ROMarr: ROMarr's key gives full control of it.
   through the sidebar's pages, Y opens or clears the search, X deletes a letter while searching.
 - Code: `scripts/backends/GameRequestsClient.cs`, `scripts/ui/GameRequestPanel.cs` and the screens
   in `scripts/ui/requests/`.
+
+### Setting itself up
+
+Both steps apply to a library that comes from RomM. A local library uses what is typed in Settings.
+
+**The address.** When the Request Server box is empty, RomBox asks the RomM server:
+
+```
+GET <RomM address>/.well-known/rombox.json
+```
+
+The server admin puts this file beside RomM, served at exactly that path:
+
+```json
+{"requests_url": "https://romm-requests.example.com"}
+```
+
+- `requests_url` is the request server's full address, starting with `http://` or `https://`.
+- RomBox asks when the main screen opens, when the start menu opens and when Settings > Game
+  Requests opens. An answer is kept until RomBox closes and is never written to `config.cfg`.
+- A typed address always wins, and RomBox then skips the question.
+- When the file is missing, is something other than that JSON, or the server can't be reached,
+  game requests stay "Not set up" and Request a Game stays hidden. RomBox asks again the next time
+  one of those screens opens, at most once every 30 seconds. A RomM server answers an unknown path
+  with its own web page; RomBox reads that as "no file".
+- With Caddy in front of RomM, one way to serve it:
+
+  ```
+  romm.example.com {
+      handle /.well-known/rombox.json {
+          header Content-Type application/json
+          respond `{"requests_url": "https://romm-requests.example.com"}`
+      }
+      handle {
+          reverse_proxy romm:8080
+      }
+  }
+  ```
+
+**The login.** When the Username and Password boxes are both empty, RomBox signs in to the request
+server with the RomM username and password it already has (`[RomM] Username` and `Password`). This
+needs the request server to hold the same accounts as RomM.
+
+- A typed username or password always wins. With either box filled in, RomBox uses the two boxes
+  as typed.
+- RomBox's RomM sign-in always stores a username and password next to the API key. A `config.cfg`
+  holding only an API key has no password to offer, so the player types a login in Settings.
+- When the request server turns the RomM login down, the message asks the player to type their
+  request account in Settings.
+
+Code: `GameRequestsClient.DiscoverAsync`, `HostFor`, `LoginFor` and `IsConfigured`.
+
+### What the client reads
 
 The client signs in with `POST /api/auth/basic/login` and sends the `basic_auth_session` cookie
 itself. It reads:
