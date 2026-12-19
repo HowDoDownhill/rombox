@@ -13,11 +13,14 @@ public static class RequestConsoles
     // Slug, the name RomBox shows, the name sent with a request, then every IGDB name for it.
     // The sent name is one ROMarr files into the matching console's folder.
     // The emulator map also holds second slugs for consoles listed here: famicom, sfam, 3ds, gamegear,
-    // sg1000, tg16, pc-fx, virtualboy, atari800, and mame, mame-advmame, fbneo and fba for Arcade.
+    // sg1000, tg16, pc-fx, virtualboy, atari800, visual-memory-unit-slash-visual-memory-system, and mame,
+    // mame-advmame, fbneo and fba for Arcade.
     // Each plays whenever its listed twin plays, so one row covers both.
     // IGDB lists Commodore 128 games under "Commodore C64/128/MAX", which is the c64 row.
-    // IGDB has no platform for psp-minis, naomi2, naomigd, stv, pocket-challenge-v2, atari-xegs, pc-8000,
-    // timex-sinclair-2068, pc-booter or pc-jr, so those consoles have no row and cannot be requested.
+    // IGDB lists PSP minis under "PlayStation Portable", Atari XEGS under "Atari 8-bit", PC-8001 under
+    // "PC-8800 Series", and NAOMI 2 and ST-V under "Arcade", so those rows cover them.
+    // IGDB has no platform for naomigd, pocket-challenge-v2, timex-sinclair-2068, pc-booter, pc-jr, creativision,
+    // thomson-to, enterprise, tvc, tic-80, wasm-4, lowresnx or vircon32, so those consoles have no row.
     private static readonly (string Slug, string Name, string SendAs, string[] IgdbNames)[] Table =
     {
         ("nes", "Nintendo Entertainment System", "Nintendo Entertainment System", new[] { "Nintendo Entertainment System", "Family Computer", "NES", "Famicom" }),
@@ -99,7 +102,17 @@ public static class RequestConsoles
         ("commodore-cdtv", "Commodore CDTV", "Commodore CDTV", new[] { "Commodore CDTV", "CDTV" }),
         ("segacd32", "Sega CD 32X", "Sega CD 32X", new[] { "Sega CD 32X", "Sega Mega-CD 32X" }),
         ("sega-pico", "Sega Pico", "Sega Pico", new[] { "Sega Pico" }),
-        ("satellaview", "Satellaview", "Satellaview", new[] { "Satellaview" })
+        ("satellaview", "Satellaview", "Satellaview", new[] { "Satellaview" }),
+        ("pokemon-mini", "Pokémon Mini", "Pokémon mini", new[] { "Pokémon mini", "Pokemon mini" }),
+        ("g-and-w", "Game & Watch", "Game & Watch", new[] { "Game & Watch" }),
+        ("supervision", "Watara Supervision", "Watara/QuickShot Supervision", new[] { "Watara/QuickShot Supervision", "Watara Supervision", "Supervision" }),
+        ("mega-duck-slash-cougar-boy", "Mega Duck", "Mega Duck/Cougar Boy", new[] { "Mega Duck/Cougar Boy", "Mega Duck" }),
+        ("fairchild-channel-f", "Fairchild Channel F", "Fairchild Channel F", new[] { "Fairchild Channel F", "Channel F" }),
+        ("vmu", "Dreamcast VMU", "Visual Memory Unit / Visual Memory System", new[] { "Visual Memory Unit / Visual Memory System", "Visual Memory Unit", "VMU" }),
+        ("thomson-mo5", "Thomson MO5", "Thomson MO5", new[] { "Thomson MO5" }),
+        ("x1", "Sharp X1", "Sharp X1", new[] { "Sharp X1" }),
+        ("uzebox", "Uzebox", "Uzebox", new[] { "Uzebox" }),
+        ("arduboy", "Arduboy", "Arduboy", new[] { "Arduboy" })
     };
 
     private static readonly Regex Punctuation = new Regex("[^a-z0-9]+", RegexOptions.Compiled);

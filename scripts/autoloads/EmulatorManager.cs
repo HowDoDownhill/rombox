@@ -3878,7 +3878,26 @@ public partial class EmulatorManager : Node
             {"sega-pico", new List<string>{"retroarch"}},
             {"satellaview", new List<string>{"retroarch"}},
             {"pc-booter", new List<string>{"retroarch"}},
-            {"pc-jr", new List<string>{"retroarch"}}
+            {"pc-jr", new List<string>{"retroarch"}},
+            {"pokemon-mini", new List<string>{"retroarch"}},
+            {"g-and-w", new List<string>{"retroarch"}},
+            {"supervision", new List<string>{"retroarch"}},
+            {"mega-duck-slash-cougar-boy", new List<string>{"retroarch"}},
+            {"fairchild-channel-f", new List<string>{"retroarch"}},
+            {"vmu", new List<string>{"retroarch"}},
+            {"visual-memory-unit-slash-visual-memory-system", new List<string>{"retroarch"}},
+            {"creativision", new List<string>{"retroarch"}},
+            {"thomson-mo5", new List<string>{"retroarch"}},
+            {"thomson-to", new List<string>{"retroarch"}},
+            {"x1", new List<string>{"retroarch"}},
+            {"enterprise", new List<string>{"retroarch"}},
+            {"tvc", new List<string>{"retroarch"}},
+            {"uzebox", new List<string>{"retroarch"}},
+            {"tic-80", new List<string>{"retroarch"}},
+            {"wasm-4", new List<string>{"retroarch"}},
+            {"arduboy", new List<string>{"retroarch"}},
+            {"lowresnx", new List<string>{"retroarch"}},
+            {"vircon32", new List<string>{"retroarch"}}
         };
     }
 

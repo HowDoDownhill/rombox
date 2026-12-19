@@ -313,6 +313,24 @@ All of them are on the libretro build server for Windows, Linux, Mac (Intel and 
 | Satellaview | `satellaview` | Snes9x | `BS-X.bin`, optional | `saves/<game>.srm` |
 | PC booter games | `pc-booter` | DOSBox Pure | none | Save states only |
 | IBM PCjr | `pc-jr` | DOSBox Pure | none | As MS-DOS |
+| Pokémon Mini | `pokemon-mini` | PokeMini | `bios.min`, optional | `saves/<game>.eep` |
+| Game & Watch | `g-and-w` | GW | none | The core keeps no saves |
+| Watara Supervision | `supervision` | Potator | none | The console has no save memory |
+| Mega Duck / Cougar Boy | `mega-duck-slash-cougar-boy` | SameDuck | none | `saves/<game>.srm`, for a game with save memory |
+| Fairchild Channel F | `fairchild-channel-f` | FreeChaF | `sl31253.bin` and `sl31254.bin`. `sl90025.bin` is used in place of `sl31253.bin` when it is there | The console has no save memory |
+| Dreamcast VMU | `vmu`, `visual-memory-unit-slash-visual-memory-system` | VeMUlator | none | The core keeps no saves |
+| CreatiVision | `creativision` | JollyCV | `bioscv.rom` | The console has no save memory |
+| Thomson MO5 | `thomson-mo5` | Theodore | none | Save states only |
+| Thomson TO7, TO8 and TO9 | `thomson-to` | Theodore | none | Save states only |
+| Sharp X1 | `x1` | X Millennium | `IPLROM.X1` and `IPLROM.X1T`, optional, in `system/xmil` | Inside the disk image |
+| Enterprise 64/128 | `enterprise` | ep128emu | none | Save states only |
+| Videoton TVC | `tvc` | ep128emu | none | Save states only |
+| Uzebox | `uzebox` | Uzem | none | `saves/<game>.srm` |
+| TIC-80 | `tic-80` | TIC-80 | none | `saves/<game>.srm` |
+| WASM-4 | `wasm-4` | WASM-4 | none | `saves/<game>.srm` |
+| Arduboy | `arduboy` | Ardens | none | `saves/<game>.srm` and `saves/ardens_<game id>.save` |
+| LowRes NX | `lowresnx` | LowRes NX | none | `saves/<game>.srm` |
+| Vircon32 | `vircon32` | Vircon32 | none. `Vircon32Bios.v32` is used in place of the built-in BIOS when it is there | `saves/<game>.memc` |
 
 `3ds` plays in Azahar exactly as `new-nintendo-3ds` does, with the same saves.
 
@@ -324,9 +342,9 @@ RomM's slugs `tg16`, `pc-fx`, `sg1000`, `gamegear` and `virtualboy` play exactly
 `pce`, `pcfx`, `sg-1000`, `game-gear` and `virtual-boy` do, with the same cores and saves. The
 older slugs still work for local libraries and saved settings.
 
-**Saves inside a disk image.** Hatari, Atari800, VICE, PX68k and Neko Project II kai write a
-game's saves into the disk image itself, in RomBox's copy of the game. Those saves stay on this
-computer and do not reach RomM. Save states work as usual. The X68000's settings memory,
+**Saves inside a disk image.** Hatari, Atari800, VICE, PX68k, X Millennium and Neko Project II
+kai write a game's saves into the disk image itself, in RomBox's copy of the game. Those saves stay
+on this computer and do not reach RomM. Save states work as usual. The X68000's settings memory,
 `system/keropi/sram.dat`, is shared by every game and stays on this computer too.
 
 **Shared files.** Hatari keeps the ST's settings memory in `saves/hatari.nvram`, shared by every
@@ -346,6 +364,13 @@ the choice for every game on that core, so change it back before you play the ot
 | Timex Sinclair 2068 | Model | `Timex TS2068` |
 | IBM PCjr | Emulated Graphics Chip | `PCjr` |
 | Amstrad GX4000 | Model | `6128+`, when a `.cpr` cartridge does not start |
+
+**Thomson.** Theodore picks the model from the game's path. A game in a folder named `thomson-mo5`
+or `mo5` starts as an MO5, and a file name holding `to7`, `to770`, `to8`, `to8d`, `to9`, `to9p`,
+`mo6` or `pc128` starts as that model. Every other game starts as a TO8. The Thomson model core
+option overrides this.
+
+**CreatiVision.** JollyCV knows CreatiVision games by checksum, from `.rom` and `.bin` files.
 
 **ST-V.** Keep each game as its MAME `.zip`. Kronos needs OpenGL 4.3 and is built for Windows and
 Linux only.

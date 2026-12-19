@@ -44,7 +44,8 @@
     "naomi2": "dc",
     "naomigd": "dc",
     "stv": "kronos",
-    "pc-8000": "quasi88"
+    "pc-8000": "quasi88",
+    "x1": "xmil"
   },
   "relative_save_path": {
     "default": "saves"
@@ -607,6 +608,63 @@
     ],
     "pc-jr": [
       "dosbox_pure"
+    ],
+    "pokemon-mini": [
+      "pokemini"
+    ],
+    "g-and-w": [
+      "gw"
+    ],
+    "supervision": [
+      "potator"
+    ],
+    "mega-duck-slash-cougar-boy": [
+      "sameduck"
+    ],
+    "fairchild-channel-f": [
+      "freechaf"
+    ],
+    "vmu": [
+      "vemulator"
+    ],
+    "visual-memory-unit-slash-visual-memory-system": [
+      "vemulator"
+    ],
+    "creativision": [
+      "jollycv"
+    ],
+    "thomson-mo5": [
+      "theodore"
+    ],
+    "thomson-to": [
+      "theodore"
+    ],
+    "x1": [
+      "x1"
+    ],
+    "enterprise": [
+      "ep128emu_core"
+    ],
+    "tvc": [
+      "ep128emu_core"
+    ],
+    "uzebox": [
+      "uzem"
+    ],
+    "tic-80": [
+      "tic80"
+    ],
+    "wasm-4": [
+      "wasm4"
+    ],
+    "arduboy": [
+      "ardens"
+    ],
+    "lowresnx": [
+      "lowresnx"
+    ],
+    "vircon32": [
+      "vircon32"
     ]
   },
   "core_display_names": {
@@ -672,7 +730,23 @@
     "px68k": "Sharp - X68000 (PX68k)",
     "quasi88": "NEC - PC-8000 / PC-8800 series (QUASI88)",
     "np2kai": "NEC - PC-98 (Neko Project II Kai)",
-    "vice_xplus4": "Commodore - PLUS/4 (VICE xplus4)"
+    "vice_xplus4": "Commodore - PLUS/4 (VICE xplus4)",
+    "pokemini": "Nintendo - Pokemon Mini (PokeMini)",
+    "gw": "Handheld Electronic (GW)",
+    "potator": "Watara - Supervision (Potator)",
+    "sameduck": "Mega Duck / Cougar Boy (SameDuck)",
+    "freechaf": "Fairchild - ChannelF (FreeChaF)",
+    "vemulator": "VeMUlator",
+    "jollycv": "ColecoVision/CreatiVision/My Vision (JollyCV)",
+    "theodore": "Thomson - MO/TO (Theodore)",
+    "x1": "Sharp X1 (X Millennium)",
+    "ep128emu_core": "Enterprise - 64/128 (ep128emu)",
+    "uzem": "Uzebox (Uzem)",
+    "tic80": "TIC-80",
+    "wasm4": "WASM-4",
+    "ardens": "Arduboy (Ardens)",
+    "lowresnx": "LowRes NX",
+    "vircon32": "Vircon32"
   },
   "core_directory": {
     "windows": "cores",

@@ -214,7 +214,25 @@ public static class LocalLibraryScanner
         ("sega-pico", "Sega Pico", new[] { "segapico", "sega-pico" }),
         ("satellaview", "Satellaview", new[] { "satellaview" }),
         ("pc-booter", "PC Booter", new[] { "pcbooter", "pc-booter" }),
-        ("pc-jr", "IBM PCjr", new[] { "pcjr", "pc-jr" })
+        ("pc-jr", "IBM PCjr", new[] { "pcjr", "pc-jr" }),
+        ("pokemon-mini", "Pokémon Mini", new[] { "pokemini", "pokemon-mini" }),
+        ("g-and-w", "Game & Watch", new[] { "gameandwatch", "gw", "g-and-w" }),
+        ("supervision", "Watara Supervision", new[] { "supervision" }),
+        ("mega-duck-slash-cougar-boy", "Mega Duck", new[] { "megaduck", "mega-duck-slash-cougar-boy" }),
+        ("fairchild-channel-f", "Fairchild Channel F", new[] { "channelf", "fairchild-channel-f" }),
+        ("vmu", "Dreamcast VMU", new[] { "vmu", "visual-memory-unit-slash-visual-memory-system" }),
+        ("creativision", "CreatiVision", new[] { "crvision", "creativision" }),
+        ("thomson-mo5", "Thomson MO5", new[] { "mo5", "thomson-mo5" }),
+        ("thomson-to", "Thomson TO", new[] { "moto", "thomson", "thomson-to" }),
+        ("x1", "Sharp X1", new[] { "x1", "sharpx1" }),
+        ("enterprise", "Enterprise", new[] { "enterprise", "ep128" }),
+        ("tvc", "Videoton TVC", new[] { "tvc" }),
+        ("uzebox", "Uzebox", new[] { "uzebox" }),
+        ("tic-80", "TIC-80", new[] { "tic80", "tic-80" }),
+        ("wasm-4", "WASM-4", new[] { "wasm4", "wasm-4" }),
+        ("arduboy", "Arduboy", new[] { "arduboy" }),
+        ("lowresnx", "LowRes NX", new[] { "lowresnx" }),
+        ("vircon32", "Vircon32", new[] { "vircon32" })
     };
 
     // Files that sit beside games but are not games. .md stays out of this list: it is a Mega Drive ROM.

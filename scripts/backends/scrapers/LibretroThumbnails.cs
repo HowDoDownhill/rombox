@@ -123,7 +123,20 @@ public sealed class LibretroThumbnails : IArtworkScraper
         { "sega-pico", "Sega - PICO" },
         { "satellaview", "Nintendo - Satellaview" },
         { "pc-booter", "DOS" },
-        { "pc-jr", "DOS" }
+        { "pc-jr", "DOS" },
+        { "pokemon-mini", "Nintendo - Pokemon Mini" },
+        { "g-and-w", "Handheld Electronic Game" },
+        { "supervision", "Watara - Supervision" },
+        { "fairchild-channel-f", "Fairchild - Channel F" },
+        { "creativision", "VTech - CreatiVision" },
+        { "thomson-mo5", "Thomson - MOTO" },
+        { "thomson-to", "Thomson - MOTO" },
+        { "x1", "Sharp - X1" },
+        { "tic-80", "TIC-80" },
+        { "wasm-4", "WASM-4" },
+        { "arduboy", "Arduboy Inc - Arduboy" },
+        { "lowresnx", "LowRes NX" },
+        { "vircon32", "Vircon32" }
     };
 
     private readonly ConcurrentDictionary<string, Lazy<Task<LibretroThumbnailMatcher.Index>>> indexes = new();
