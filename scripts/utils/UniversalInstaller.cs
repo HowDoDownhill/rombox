@@ -17,6 +17,8 @@ public static class UniversalInstaller
 
     private static readonly System.Net.Http.HttpClient sharedHttpClient;
 
+    private const string GithubApiRoot = "https://api.github.com";
+
     static UniversalInstaller()
     {
         sharedHttpClient = new System.Net.Http.HttpClient(HttpHandlers.Create()) { Timeout = System.Threading.Timeout.InfiniteTimeSpan };
@@ -194,7 +196,7 @@ public static class UniversalInstaller
 
         ReportStage(appInstance, installTransfer, "Finishing the install...");
 
-        CopyDefaultConfigurations(appInstance, emulatorName, emulatorTargetDirectory);
+        CopyDefaultConfigurations(appInstance, emulatorName, emulatorTargetDirectory, emulatorMetadata.DefaultConfigKeepsExisting);
         SaveStore.LinkEmulatorSaveDirectories(appInstance, emulatorName, emulatorMetadata, currentOperatingSystem, null);
         WriteInstalledVersion(emulatorTargetDirectory, selectedRelease.VersionLabel);
 
@@ -429,7 +431,16 @@ public static class UniversalInstaller
         switch (installRecipe.Type)
         {
             case "github_release":
-                return await ListGithubReleases(installRecipe.Repo, HostPlatform.ApplyArchitecture(installRecipe.AssetRegex), installRecipe.LatestReleaseOnly);
+                return await ListGithubReleases(GithubApiRoot, installRecipe.Repo, HostPlatform.ApplyArchitecture(installRecipe.AssetRegex), installRecipe.LatestReleaseOnly);
+
+            case "forgejo_release":
+                if (string.IsNullOrEmpty(installRecipe.Host))
+                {
+                    GD.PrintErr("forgejo_release recipe needs host, such as git.example.org.");
+                    return new List<ReleaseOption>();
+                }
+
+                return await ListGithubReleases($"https://{installRecipe.Host}/api/v1", installRecipe.Repo, HostPlatform.ApplyArchitecture(installRecipe.AssetRegex), installRecipe.LatestReleaseOnly);
 
             case "github_tags":
                 return await ListGithubTagReleases(installRecipe.Repo, installRecipe.TagRegex, HostPlatform.ApplyArchitecture(installRecipe.UrlTemplate));
@@ -460,13 +471,16 @@ public static class UniversalInstaller
     // tags every build on one old commit, as RPCS3's build repositories do, comes back in tag-name
     // order, so its first page holds builds from any year. latestReleaseOnly asks GitHub for the
     // newest release by name instead.
-    private static async Task<List<ReleaseOption>> ListGithubReleases(string repositorySlug, string assetNameRegexPattern, bool latestReleaseOnly = false)
+    //
+    // A Forgejo or Gitea server answers the same two addresses with the same fields, so a project
+    // that hosts its own releases is read the same way from its own API root.
+    private static async Task<List<ReleaseOption>> ListGithubReleases(string apiRoot, string repositorySlug, string assetNameRegexPattern, bool latestReleaseOnly = false)
     {
         var stableReleaseOptions = new List<ReleaseOption>();
         var prereleaseOptions = new List<ReleaseOption>();
         string githubApiUrl = latestReleaseOnly
-            ? $"https://api.github.com/repos/{repositorySlug}/releases/latest"
-            : $"https://api.github.com/repos/{repositorySlug}/releases?per_page=30";
+            ? $"{apiRoot}/repos/{repositorySlug}/releases/latest"
+            : $"{apiRoot}/repos/{repositorySlug}/releases?per_page=30";
 
         try
         {
@@ -524,7 +538,7 @@ public static class UniversalInstaller
 
         catch (Exception exception)
         {
-            GD.PrintErr($"Github API error: {exception.Message}");
+            GD.PrintErr($"Release list error for {githubApiUrl}: {exception.Message}");
         }
 
         return stableReleaseOptions.Count > 0 ? stableReleaseOptions : prereleaseOptions;
@@ -822,7 +836,9 @@ public static class UniversalInstaller
         return extractionTaskCompletionSource.Task;
     }
 
-    private static void CopyDefaultConfigurations(AppInstance appInstance, string emulatorName, string emulatorTargetDirectory)
+    // keepExisting leaves a file that is already in the install as it is, for an emulator whose
+    // shipped files are a starting point the player then changes inside the emulator.
+    private static void CopyDefaultConfigurations(AppInstance appInstance, string emulatorName, string emulatorTargetDirectory, bool keepExisting)
     {
         string defaultConfigDirectory = Path.Combine(appInstance.configManager.InstallScriptsPath, emulatorName, "default_config");
 
@@ -830,13 +846,13 @@ public static class UniversalInstaller
         {
             try
             {
-                CopyDirectoryRecursively(defaultConfigDirectory, emulatorTargetDirectory, OperatingSystemConfigFolderNames);
+                CopyDirectoryRecursively(defaultConfigDirectory, emulatorTargetDirectory, OperatingSystemConfigFolderNames, !keepExisting);
 
                 string operatingSystemConfigDirectory = Path.Combine(defaultConfigDirectory, OS.GetName().ToLower());
 
                 if (Directory.Exists(operatingSystemConfigDirectory))
                 {
-                    CopyDirectoryRecursively(operatingSystemConfigDirectory, emulatorTargetDirectory);
+                    CopyDirectoryRecursively(operatingSystemConfigDirectory, emulatorTargetDirectory, null, !keepExisting);
                 }
 
                 GD.Print($"Copied default configurations for {emulatorName}");
@@ -925,7 +941,7 @@ public static class UniversalInstaller
         }
     }
 
-    private static void CopyDirectoryRecursively(string sourceDirectory, string targetDirectory, IEnumerable<string> excludedDirectoryNames = null)
+    private static void CopyDirectoryRecursively(string sourceDirectory, string targetDirectory, IEnumerable<string> excludedDirectoryNames = null, bool overwrite = true)
     {
         if (!Directory.Exists(targetDirectory))
         {
@@ -938,7 +954,12 @@ public static class UniversalInstaller
 
         foreach (string filePath in Directory.GetFiles(sourceDirectory))
         {
-            File.Copy(filePath, Path.Combine(targetDirectory, Path.GetFileName(filePath)), true);
+            string targetFilePath = Path.Combine(targetDirectory, Path.GetFileName(filePath));
+
+            if (overwrite || !File.Exists(targetFilePath))
+            {
+                File.Copy(filePath, targetFilePath, true);
+            }
         }
 
         foreach (string subdirectoryPath in Directory.GetDirectories(sourceDirectory))
@@ -955,7 +976,7 @@ public static class UniversalInstaller
                 continue;
             }
 
-            CopyDirectoryRecursively(subdirectoryPath, Path.Combine(targetDirectory, subdirectoryName));
+            CopyDirectoryRecursively(subdirectoryPath, Path.Combine(targetDirectory, subdirectoryName), null, overwrite);
         }
     }
 

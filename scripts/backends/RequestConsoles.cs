@@ -36,6 +36,7 @@ public static class RequestConsoles
         ("ngc", "Nintendo GameCube", "Nintendo GameCube", new[] { "Nintendo GameCube", "GameCube" }),
         ("wii", "Wii", "Wii", new[] { "Wii", "Nintendo Wii" }),
         ("wiiu", "Wii U", "Wii U", new[] { "Wii U", "Nintendo Wii U" }),
+        ("switch", "Nintendo Switch", "Nintendo Switch", new[] { "Nintendo Switch", "Switch" }),
         ("virtual-boy", "Virtual Boy", "Virtual Boy", new[] { "Virtual Boy" }),
         ("psx", "PlayStation", "PlayStation", new[] { "PlayStation", "PlayStation 1", "Sony PlayStation" }),
         ("ps2", "PlayStation 2", "PlayStation 2", new[] { "PlayStation 2" }),

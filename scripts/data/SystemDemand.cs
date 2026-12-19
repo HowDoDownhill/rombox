@@ -138,7 +138,8 @@ public static class SystemDemand
 
         { "ps3", Level.VeryDemanding },
         { "xbox360", Level.VeryDemanding },
-        { "ps4", Level.VeryDemanding }
+        { "ps4", Level.VeryDemanding },
+        { "switch", Level.VeryDemanding }
     };
 
     public static string DescribeSystem(string systemSlug)

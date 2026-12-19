@@ -20,7 +20,7 @@ This repository contains the source code for a frontend application interacting 
 
 ## Default Emulator Platform Mappings
 The application ships with default mappings for 19 platforms:
-- **Nintendo**: NGC, Wii (Dolphin), Wii U (Cemu), SNES (Snes9x), N64 (Gopher64), NES (Nestopia), GB/GBA (mGBA), NDS (melonDS)
+- **Nintendo**: NGC, Wii (Dolphin), Wii U (Cemu), Switch (Eden), SNES (Snes9x), N64 (Gopher64), NES (Nestopia), GB/GBA (mGBA), NDS (melonDS)
 - **PlayStation**: PSX (DuckStation), PS2 (PCSX2), PS3 (RPCS3), PS4 (shadPS4), PSP (PPSSPP)
 - **Sega**: Sega 32X, Sega CD, SMS, Genesis (Ares), Dreamcast (Flycast)
 

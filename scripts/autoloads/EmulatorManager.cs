@@ -542,10 +542,24 @@ public class EmulatorMeta
             : null;
     }
 
-    // A file name, such as xboxdash.xbe. A zip in the system's firmware folder that holds this file
-    // is unpacked into emulator_bios_path, folders included.
+    // A file name, such as xboxdash.xbe, or a pattern, such as *.nca. A zip in the system's
+    // firmware folder that holds a matching file is unpacked into emulator_bios_path, folders
+    // included.
     [JsonPropertyName("emulator_bios_archive")]
     public string EmulatorBiosArchive { get; set; }
+
+    // More zips of the same kind, each with a folder of its own to unpack into, as Eden keeps
+    // firmware apart from its keys.
+    [JsonPropertyName("emulator_bios_archives")]
+    public List<BiosArchiveSpec> EmulatorBiosArchives { get; set; }
+
+    // True for an emulator whose default_config files are a starting point the player changes
+    // inside the emulator. A file already in the install is kept when the emulator is updated.
+    [JsonPropertyName("default_config_keeps_existing")]
+    public bool DefaultConfigKeepsExisting { get; set; }
+
+    [JsonPropertyName("game_folder_config")]
+    public GameFolderConfigSpec GameFolderConfig { get; set; }
 
     public static bool MatchesFilePattern(string fileName, string filePattern)
     {
@@ -959,10 +973,43 @@ public class FirmwareFileConfigEntry
     public List<long> SizeBytes { get; set; }
 }
 
+// A zip in the system's firmware folder that holds a file matching file, a name or a pattern such
+// as *.nca. It is unpacked into path, a folder inside the install per operating system.
+public class BiosArchiveSpec
+{
+    [JsonPropertyName("file")]
+    public string File { get; set; }
+
+    [JsonPropertyName("path")]
+    public Dictionary<string, string> Path { get; set; }
+}
+
+// Settings an emulator needs to find the files beside a game, written before each game starts.
+// A game with a folder of its own gets with_folder, where {game_folder} is that folder. Any other
+// game gets without_folder. Each is a set of keys and values for config_section.
+public class GameFolderConfigSpec
+{
+    [JsonPropertyName("config_file_relative_path")]
+    public JsonElement ConfigFileRelativePath { get; set; }
+
+    [JsonPropertyName("config_section")]
+    public string ConfigSection { get; set; }
+
+    [JsonPropertyName("with_folder")]
+    public Dictionary<string, string> WithFolder { get; set; }
+
+    [JsonPropertyName("without_folder")]
+    public Dictionary<string, string> WithoutFolder { get; set; }
+}
+
 public class InstallRecipe
 {
     [JsonPropertyName("type")]
     public string Type { get; set; }
+
+    // The server a forgejo_release recipe reads, such as git.example.org.
+    [JsonPropertyName("host")]
+    public string Host { get; set; }
 
     [JsonPropertyName("url")]
     public string Url { get; set; }
@@ -1946,6 +1993,44 @@ public partial class EmulatorManager : Node
             .FirstOrDefault();
     }
 
+    // Tells the emulator where the files beside the game are, such as a Switch game's update and
+    // add-on content, so it loads them with the game.
+    private void ApplyGameFolderConfig(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string operatingSystem, Game game)
+    {
+        GameFolderConfigSpec spec = emulatorMetadata.GameFolderConfig;
+        string configFileRelativePath = spec == null ? null : EmulatorSettingField.ResolveOsScopedValue(spec.ConfigFileRelativePath, operatingSystem);
+
+        if (string.IsNullOrEmpty(configFileRelativePath) || string.IsNullOrEmpty(spec.ConfigSection))
+        {
+            return;
+        }
+
+        try
+        {
+            string configFilePath = Path.Combine(Path.GetFullPath(emulatorInstallDirectory), configFileRelativePath);
+            string gameFolder = RomLocation.GameFolder(appInstance.configManager, game);
+            Dictionary<string, string> entries = gameFolder != null ? spec.WithFolder : spec.WithoutFolder;
+
+            if (entries == null)
+            {
+                return;
+            }
+
+            var iniUpdater = new IniConfigurationUpdater();
+
+            foreach (var entry in entries)
+            {
+                string value = entry.Value.Replace("{game_folder}", gameFolder?.Replace('\\', '/') ?? "");
+                iniUpdater.UpdateValue(configFilePath, spec.ConfigSection, entry.Key, value, value);
+            }
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Launch] could not write the game's folder into {emulatorMetadata.Name}'s settings: {exception.Message}");
+        }
+    }
+
     private void SignInXeniaProfile(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory)
     {
         if (emulatorMetadata.XeniaProfile)
@@ -2492,29 +2577,47 @@ public partial class EmulatorManager : Node
 
     private static async Task UnpackBiosArchive(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string firmwarePath, string currentOperatingSystem)
     {
-        if (string.IsNullOrEmpty(emulatorMetadata.EmulatorBiosArchive)
-            || string.IsNullOrEmpty(firmwarePath)
-            || emulatorMetadata.EmulatorBiosPath == null
-            || !emulatorMetadata.EmulatorBiosPath.TryGetValue(currentOperatingSystem, out string biosRelativePath))
+        if (string.IsNullOrEmpty(firmwarePath))
         {
             return;
         }
 
-        string biosSourceDirectoryPath = Path.GetDirectoryName(firmwarePath);
-        string emulatorBiosDirectoryPath = Path.GetFullPath(Path.Combine(emulatorInstallDirectory, biosRelativePath));
+        var archives = new List<(string File, string RelativePath)>();
 
-        try
+        if (!string.IsNullOrEmpty(emulatorMetadata.EmulatorBiosArchive)
+            && emulatorMetadata.EmulatorBiosPath != null
+            && emulatorMetadata.EmulatorBiosPath.TryGetValue(currentOperatingSystem, out string biosRelativePath))
         {
-            string unpackedFrom = await Task.Run(() => BiosArchive.Unpack(biosSourceDirectoryPath, emulatorBiosDirectoryPath, emulatorMetadata.EmulatorBiosArchive));
+            archives.Add((emulatorMetadata.EmulatorBiosArchive, biosRelativePath));
+        }
 
-            if (unpackedFrom != null)
+        foreach (BiosArchiveSpec archive in emulatorMetadata.EmulatorBiosArchives ?? new List<BiosArchiveSpec>())
+        {
+            if (!string.IsNullOrEmpty(archive.File) && archive.Path != null && archive.Path.TryGetValue(currentOperatingSystem, out string archiveRelativePath))
             {
-                GD.Print($"[Firmware] {Path.GetFileName(unpackedFrom)} is unpacked in {emulatorBiosDirectoryPath}.");
+                archives.Add((archive.File, archiveRelativePath));
             }
         }
-        catch (Exception exception)
+
+        string biosSourceDirectoryPath = Path.GetDirectoryName(firmwarePath);
+
+        foreach ((string file, string relativePath) in archives)
         {
-            GD.PrintErr($"[Firmware] could not unpack the firmware zip for {emulatorMetadata.Name}: {exception.Message}");
+            string destinationDirectoryPath = Path.GetFullPath(Path.Combine(emulatorInstallDirectory, relativePath));
+
+            try
+            {
+                string unpackedFrom = await Task.Run(() => BiosArchive.Unpack(biosSourceDirectoryPath, destinationDirectoryPath, file));
+
+                if (unpackedFrom != null)
+                {
+                    GD.Print($"[Firmware] {Path.GetFileName(unpackedFrom)} is unpacked in {destinationDirectoryPath}.");
+                }
+            }
+            catch (Exception exception)
+            {
+                GD.PrintErr($"[Firmware] could not unpack the firmware zip for {emulatorMetadata.Name}: {exception.Message}");
+            }
         }
     }
 
@@ -3422,6 +3525,8 @@ public partial class EmulatorManager : Node
                 .Replace("{emulator_dir}", PathForEmulator(emulatorMetadata, Path.GetFullPath(emulatorInstallDirectory)));
             launchArguments = ResolveSystemPlaceholder(launchArguments, emulatorMetadata, game.System.Slug);
 
+            ApplyGameFolderConfig(emulatorMetadata, emulatorInstallDirectory, currentOperatingSystem, game);
+
             string firmwarePath = ResolveFirmwarePath(game.System);
             await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem);
             await UnpackBiosArchive(emulatorMetadata, emulatorInstallDirectory, firmwarePath, currentOperatingSystem);
@@ -3780,6 +3885,7 @@ public partial class EmulatorManager : Node
             {"ngc", new List<string>{"dolphin"}},
             {"wii", new List<string>{"dolphin"}},
             {"wiiu", new List<string>{"cemu"}},
+            {"switch", new List<string>{"eden"}},
             {"snes", new List<string>{"retroarch", "snes9x"}},
             {"sfam", new List<string>{"retroarch", "snes9x"}},
             {"n64", new List<string>{"gopher64", "retroarch"}},

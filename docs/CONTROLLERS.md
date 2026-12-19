@@ -100,6 +100,7 @@ menu (**Start > Launch Current Emulator** opens it without a game); settings liv
 | PPSSPP | **Settings > Controls > Control mapping** |
 | RPCS3 | **Pads**: pick a handler and a device for each player. On Windows it starts out on Xbox-style controllers for players 1 to 4 |
 | shadPS4 | `input_config/default.ini` in shadPS4's folder, a text file of bindings. Xbox and PlayStation controllers work with no setup |
+| Eden | **Emulation > Configure > Controls**: pick your controller under **Input Device** for each player and Eden fills in every button. It starts out with player 1 on the keyboard |
 | Cemu | **Options > Input settings**: pick the emulated controller, the controller API and a device for each player. On Windows it starts out with the first Xbox-style controller as the Wii U GamePad |
 | Azahar | **Emulation > Configure > Controls** |
 | ares | **Settings > Input** |

@@ -10,6 +10,7 @@ here can be left alone in normal use.
 - [Controller bindings](#controller-bindings)
 - [PlayStation 3 (RPCS3)](#playstation-3-rpcs3)
 - [PlayStation 4 (shadPS4)](#playstation-4-shadps4)
+- [Nintendo Switch (Eden)](#nintendo-switch-eden)
 - [Wii U (Cemu)](#wii-u-cemu)
 - [Custom themes](#custom-themes)
 
@@ -87,6 +88,7 @@ default. It is created on first run:
 | Famicom Disk System, PC Engine CD, SuperGrafx, Neo Geo CD, CD-i, CD32, Odyssey 2, MS-DOS, the home computers and every other console in [Consoles RetroArch plays](#consoles-retroarch-plays) | RetroArch | |
 | GameCube, Wii | Dolphin | |
 | Wii U | Cemu | |
+| Nintendo Switch | Eden | |
 | N64 | gopher64 | RetroArch |
 | 3DS (`3ds` and `new-nintendo-3ds`) | Azahar | |
 | PS2 / PS3 / PS4 | PCSX2 / RPCS3 / shadPS4 | |
@@ -155,7 +157,10 @@ Each emulator is a folder under `install_scripts/` with a `meta.json`, and optio
 | `emulator_bios_path` | Where the chosen BIOS is copied inside the install |
 | `emulator_bios_include` | File name patterns, such as `*.dkey`. Only matching files from the system's BIOS folder are copied. Without it every file is copied. |
 | `emulator_bios_subfolder` | A folder inside `emulator_bios_path` per system slug, for an emulator that looks for one system's BIOS files in a folder of their own, such as `"neo-geo-cd": "neocd"` for RetroArch |
-| `emulator_bios_archive` | A file name, such as `xboxdash.xbe`. A zip in the system's BIOS folder that holds this file is unpacked into `emulator_bios_path`, folders included. Files already there are kept. |
+| `emulator_bios_archive` | A file name, such as `xboxdash.xbe`, or a pattern, such as `*.nca`. A zip in the system's BIOS folder that holds a matching file is unpacked into `emulator_bios_path`, folders included. Files already there are kept. |
+| `emulator_bios_archives` | More zips of the same kind, for an emulator that keeps them in separate folders. Each entry has `file`, a name or pattern as above, and `path`, the folder inside the install per OS that its zip is unpacked into. Eden uses one entry for the keys zip and one for the firmware zip. |
+| `default_config_keeps_existing` | `true` for an emulator whose `default_config` files are a starting point the player changes inside the emulator. A file already in the install is kept when the emulator is updated. Without it the shipped files replace the installed ones on every update. |
+| `game_folder_config` | For an emulator that loads extra files from the game's folder. `config_file_relative_path` is the config file, per OS, and `config_section` its section. Before a game starts, the keys and values in `with_folder` are written for a game that has a folder of its own, with `{game_folder}` as that folder, and those in `without_folder` for a game that is one file. |
 | `relative_save_path` | Save folder inside the install, per system slug or `default`. A string or an array; `{system_slug}` is replaced. Either can also be an object keyed by OS with a `default` entry, for an emulator that keeps saves somewhere else on one OS. |
 | `sync_save_path` | The folder whose items are uploaded as a game's saves, per system slug, when it is narrower than `relative_save_path`. `*` and `?` match folder names. A folder named outright, with no `*` or `?`, is made before the game starts, so a save from RomM can be put there on the game's first launch. |
 | `preserve_on_reinstall` | Files kept when the emulator is reinstalled or updated |
@@ -187,6 +192,7 @@ a launch argument, a portable marker in `default_config/`, or `launch_env` setti
 | Type | Fields | Use for |
 |---|---|---|
 | `github_release` | `repo`, `asset_regex`, optional `latest_release_only` | Projects attaching builds to GitHub releases. Set `latest_release_only` for a repository whose release list is out of date order, such as RPCS3's; only the newest build is offered. |
+| `forgejo_release` | `host`, `repo`, `asset_regex`, optional `latest_release_only` | Projects attaching builds to releases on their own Forgejo or Gitea server, such as `"host": "git.eden-emu.dev"` |
 | `github_tags` | `repo`, `tag_regex`, `url_template` with `{version}` | Projects that tag releases without assets |
 | `web_scrape` | `list_url`, then `version_regex` with `url_template`, or `link_regex` | Projects hosting builds on their own site |
 | `direct_url` | `url` | A fixed link |
@@ -462,6 +468,66 @@ the same name.
 in the PS4 controller's positions. The Back or Share button is the touchpad click. Bindings live
 in a text file, `input_config/default.ini` in shadPS4's folder, which shadPS4 writes the first
 time a game starts. **Start > Launch Current Emulator** opens shadPS4's Big Picture screen.
+
+## Nintendo Switch (Eden)
+
+Switch games (RomM slug `switch`) start in [Eden](https://eden-emu.dev). RomBox installs Eden's
+latest release from Eden's own server, `git.eden-emu.dev`: the Windows build that runs on any
+64-bit processor, and the Linux AppImage for AMD Ryzen and 4th-generation Intel processors or
+newer, which a Steam Deck runs too. Switch emulation needs a fast computer.
+
+**Games.** Eden plays `.nsp` and `.xci` files. A game can be one file, or a folder holding the
+base game with its update and add-on files, side by side or in folders such as `update` and `dlc`.
+The folder lists as one game and Eden is handed the base game file. RomBox finds the base game by
+the title ID in the file name, where a base game's ID ends in `000` and an update's in `800`. A
+name with no ID counts as an update or add-on when it says so: `[UPD]`, `(Update 1.2)`, `DLC`, or
+a version tag above zero such as `[v65536]`. A cartridge image is taken before an eShop file, and
+a larger file before a smaller one.
+
+**Updates and add-on content.** Before a game starts, RomBox gives Eden the game's folder as an
+external content folder, so Eden loads the update and add-on files in it with the game. Nothing is
+installed and nothing is copied. A game that is a single file has no folder of its own, so its
+update goes in by hand: open Eden from **Start > Launch Current Emulator** and choose **File >
+Install Files to NAND**. In a local library, update and add-on files that sit loose among other
+games stay out of the game list.
+
+**Keys and firmware.** Eden needs `prod.keys` from your own console to open any game, and most
+games need the console's firmware, a set of `.nca` files. With a RomM library, add them to the
+Nintendo Switch platform's firmware in RomM. With a local library, put them in `bios/switch/`.
+RomBox takes them in these shapes:
+
+| File | Goes to |
+|---|---|
+| A zip holding `prod.keys`, with `title.keys` beside it if you have one | Eden's `keys` folder |
+| `prod.keys` and `title.keys` as loose files | Eden's `keys` folder |
+| A zip holding the firmware's `.nca` files, at its top or in one folder | `nand/system/Contents/registered` |
+
+RomBox puts them in place before a Switch game starts. A file already in place is kept. To change
+keys or firmware, delete Eden's `keys` folder or its `nand/system/Contents/registered` folder,
+replace the zip in your library and start a game. With no keys Eden asks for them when it opens,
+and with no firmware it warns before a game that needs it.
+
+**Where Eden keeps its files.** On Windows everything is in `emulators/eden/user`, which is Eden's
+portable folder. On Linux RomBox points Eden's data, settings and cache at `data`, `config` and
+`cache` inside `emulators/eden`. Settings, keys, firmware and shader caches survive an Eden
+update, and so do changes you make to the settings and profile RomBox ships.
+
+**Saves.** Eden keeps each game's saves in a folder named after the game's title ID, inside a
+folder named after the player profile, in `nand/user/save/0000000000000000`. Eden arrives with one
+profile, `Eden`, whose folder is `6F3DF968861FC3C4497DCD7CAB3FEA07` on every computer. RomBox
+uploads the title folder that changed while a game was running as that game's save, and puts a
+save from RomM back under the same name. Saves made under a profile you add yourself stay on this
+computer. So do the saves of the few games that keep them for the console as a whole, such as
+Animal Crossing: New Horizons, which Eden puts in the folder named with 32 zeros.
+
+**Controllers.** Eden starts with player 1 on the keyboard. Set a controller up once: open Eden
+from **Start > Launch Current Emulator**, go to **Emulation > Configure > Controls**, and pick
+your controller under **Input Device** for player 1. Eden fills in every button. The setting
+survives Eden updates. On a Steam Deck, pick **Steam Virtual Gamepad 0**.
+
+**Display.** On Linux RomBox starts Eden through X11, which Eden recommends over Wayland. Eden's
+own update check is off, and Eden closes with no question when a game is running. Both are
+settings in the `qt-config.ini` RomBox ships.
 
 ## Wii U (Cemu)
 

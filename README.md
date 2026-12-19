@@ -165,6 +165,7 @@ RomBox installs the emulator a system needs the first time you play one of its g
 | Nintendo 64 | gopher64 | RetroArch |
 | GameCube, Wii | Dolphin | |
 | Wii U | Cemu | |
+| Nintendo Switch | Eden | |
 | 3DS | Azahar | |
 | PlayStation 2 | PCSX2 | |
 | PlayStation 3 | RPCS3 | |
@@ -186,6 +187,12 @@ which kinds of PS3 game copy work.
 Wii U games play best as `.wua` archives, which need no keys. Disc images need a `keys.txt`.
 [Advanced configuration](docs/ADVANCED.md#wii-u-cemu) explains where to put it and which kinds of
 Wii U game copy work.
+
+Nintendo Switch games start in Eden. Eden needs your console's keys and system files: add the
+keys and the firmware to the Nintendo Switch platform's firmware in RomM, each as a zip or as loose
+files. Update and add-on files kept in the game's folder load with the game.
+[Advanced configuration](docs/ADVANCED.md#nintendo-switch-eden) explains the files, saves and
+controllers.
 
 PlayStation 4 games start in shadPS4, an early emulator that runs a limited set of games. Each
 game is an extracted game folder; shadPS4 has no way to open a `.pkg` file.

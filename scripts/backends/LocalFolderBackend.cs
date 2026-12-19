@@ -141,6 +141,7 @@ public static class LocalLibraryScanner
         ("ngc", "Nintendo GameCube", new[] { "gc", "gamecube", "ngc" }),
         ("wii", "Wii", new[] { "wii" }),
         ("wiiu", "Wii U", new[] { "wiiu" }),
+        ("switch", "Nintendo Switch", new[] { "switch", "nswitch", "ns" }),
         ("virtual-boy", "Virtual Boy", new[] { "virtualboy", "vb", "virtual-boy" }),
         ("psx", "PlayStation", new[] { "psx", "ps1", "playstation" }),
         ("ps2", "PlayStation 2", new[] { "ps2", "playstation2" }),
@@ -383,6 +384,12 @@ public static class LocalLibraryScanner
                 continue;
             }
 
+            // A Switch update or add-on file belongs to a game. It stays out of the list.
+            if (system.Slug == SwitchSlug && IsSwitchGameFile(file) && IsSwitchAddOnFile(fileName))
+            {
+                continue;
+            }
+
             string relativePath = Path.GetRelativePath(rootPath, file);
             int id = StableId(relativePath.Replace('\\', '/').ToLowerInvariant());
 
@@ -453,13 +460,18 @@ public static class LocalLibraryScanner
 
     private const string WiiUSlug = "wiiu";
 
+    private const string SwitchSlug = "switch";
+
     // The ending a folder game's name carries in place of a file extension, per console.
-    private static string FolderGameExtensionFor(string systemSlug)
+    public static string FolderGameExtensionFor(string systemSlug)
     {
         switch (systemSlug)
         {
             case WiiUSlug:
                 return ".wiiu";
+
+            case SwitchSlug:
+                return ".switch";
 
             case PlayStation4Slug:
                 return ".ps4";
@@ -470,11 +482,15 @@ public static class LocalLibraryScanner
     }
 
     // The program inside a game that is a folder of its own, or null when the folder holds loose
-    // games. PS3, PS4 and Wii U are the consoles whose games come as folders.
+    // games. PS3, PS4 and Wii U are the consoles whose games come as folders. A Switch game is a
+    // folder when its update and add-on files sit with it.
     public static string FindFolderGameBootFile(string systemSlug, string folder)
     {
         switch (systemSlug)
         {
+            case SwitchSlug:
+                return FindSwitchBootFile(folder);
+
             case PlayStation3Slug:
                 return FindPlayStation3BootFile(folder);
 
@@ -501,6 +517,123 @@ public static class LocalLibraryScanner
         };
 
         return candidates.FirstOrDefault(File.Exists);
+    }
+
+    // True for a console whose game of several files keeps a folder of its own when it downloads,
+    // even with the files side by side. A Switch game does: Eden is pointed at that folder and
+    // loads the update and add-on files in it.
+    public static bool KeepsDownloadedGameFolder(string systemSlug)
+    {
+        return systemSlug == SwitchSlug;
+    }
+
+    // The file to start in a downloaded game's folder. The library says the folder is one game,
+    // so a Switch folder gives its most likely base game file.
+    public static string FindDownloadedGameBootFile(string systemSlug, string folder)
+    {
+        return systemSlug == SwitchSlug ? FindSwitchBaseFile(folder) : FindFolderGameBootFile(systemSlug, folder);
+    }
+
+    // A Switch title ID is 16 hex digits starting 01. A base game's ID ends in 000, its update's
+    // in 800, and each add-on has an ID of its own. Dumping tools write the ID into the file name.
+    private static readonly Regex SwitchTitleId = new Regex(@"(?<![0-9A-Fa-f])01[0-9A-Fa-f]{14}(?![0-9A-Fa-f])", RegexOptions.Compiled);
+
+    // Names that mark an update or add-on file when the name carries no title ID: a tag such as
+    // [UPD], (Update 1.2) or [DLC], the words update or DLC, or a version tag above zero such as
+    // [v65536].
+    private static readonly Regex SwitchAddOnMarker = new Regex(
+        @"[\[\(]\s*(upd|update|dlc|patch)\b[^\]\)]*[\]\)]|(?<![A-Za-z])(update|dlc)(?![A-Za-z])|[\[\(]v[1-9][0-9]*[\]\)]",
+        RegexOptions.Compiled | RegexOptions.IgnoreCase);
+
+    private static bool IsSwitchGameFile(string file)
+    {
+        string extension = Path.GetExtension(file);
+        return string.Equals(extension, ".nsp", StringComparison.OrdinalIgnoreCase) || string.Equals(extension, ".xci", StringComparison.OrdinalIgnoreCase);
+    }
+
+    // True for a Switch update or add-on file, going by the title ID in its name, or by its name
+    // when it has no ID.
+    public static bool IsSwitchAddOnFile(string fileName)
+    {
+        Match titleId = SwitchTitleId.Match(fileName);
+
+        if (titleId.Success)
+        {
+            return !titleId.Value.EndsWith("000", StringComparison.Ordinal);
+        }
+
+        return SwitchAddOnMarker.IsMatch(fileName);
+    }
+
+    private static string[] SwitchGameFilesIn(string folder, bool withSubfolders)
+    {
+        try
+        {
+            return Directory.GetFiles(folder, "*", withSubfolders ? SearchOption.AllDirectories : SearchOption.TopDirectoryOnly)
+                .Where(IsSwitchGameFile)
+                .ToArray();
+        }
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            return Array.Empty<string>();
+        }
+    }
+
+    private static long SafeFileLength(string file)
+    {
+        try
+        {
+            return new FileInfo(file).Length;
+        }
+        catch (IOException)
+        {
+            return 0;
+        }
+    }
+
+    // The base game among the .nsp and .xci files of one Switch game's folder: a file that is no
+    // update or add-on, a cartridge image before an eShop file, then the largest. Files at the
+    // top of the folder come first, and folders below it are searched when the top holds none.
+    public static string FindSwitchBaseFile(string folder)
+    {
+        if (!Directory.Exists(folder))
+        {
+            return null;
+        }
+
+        string[] files = SwitchGameFilesIn(folder, false);
+
+        if (files.Length == 0)
+        {
+            files = SwitchGameFilesIn(folder, true);
+        }
+
+        return files
+            .Where(file => !IsSwitchAddOnFile(Path.GetFileName(file)))
+            .OrderByDescending(file => string.Equals(Path.GetExtension(file), ".xci", StringComparison.OrdinalIgnoreCase))
+            .ThenByDescending(SafeFileLength)
+            .ThenBy(file => file, StringComparer.OrdinalIgnoreCase)
+            .FirstOrDefault();
+    }
+
+    // A local Switch folder is one game when it holds one base game file with update or add-on
+    // files beside it or in folders below it. A folder holding several base games holds loose
+    // games, and each lists by itself.
+    public static string FindSwitchBootFile(string folder)
+    {
+        if (!Directory.Exists(folder))
+        {
+            return null;
+        }
+
+        string[] baseFiles = SwitchGameFilesIn(folder, true).Where(file => !IsSwitchAddOnFile(Path.GetFileName(file))).ToArray();
+
+        if (baseFiles.Length != 1 || Path.GetDirectoryName(Path.GetFullPath(baseFiles[0])) != Path.GetFullPath(Path.TrimEndingDirectorySeparator(folder)))
+        {
+            return null;
+        }
+
+        return SwitchGameFilesIn(folder, true).Length > 1 ? baseFiles[0] : null;
     }
 
     // An extracted PS4 game is a folder holding eboot.bin, its program, beside sce_sys. The folder

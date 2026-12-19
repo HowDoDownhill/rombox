@@ -3,13 +3,14 @@ using System.IO;
 using System.IO.Compression;
 using System.Linq;
 
-// Firmware that is a folder of files, such as the Xbox dashboard. A library server's firmware area
-// holds single files, so the folder arrives as a zip.
+// Firmware that is a folder of files, such as the Xbox dashboard or the Switch system files. A
+// library server's firmware area holds single files, so the folder arrives as a zip.
 public static class BiosArchive
 {
-    // Unpacks the first zip in biosDirectory that holds markerFileName. The marker's own folder
-    // inside the zip becomes the top of destinationDirectory. Files already there are kept.
-    // Returns the zip's path, or null when no zip holds the marker.
+    // Unpacks the first zip in biosDirectory that holds markerFileName, which is a file name or a
+    // pattern such as *.nca. The marker's own folder inside the zip becomes the top of
+    // destinationDirectory. Files already there are kept. Returns the zip's path, or null when no
+    // zip holds the marker.
     public static string Unpack(string biosDirectory, string destinationDirectory, string markerFileName)
     {
         if (!Directory.Exists(biosDirectory))
@@ -34,7 +35,7 @@ public static class BiosArchive
 
         string markerEntryName = archive.Entries
             .Select(entry => EntryName(entry))
-            .Where(name => string.Equals(name.Split('/')[^1], markerFileName, StringComparison.OrdinalIgnoreCase))
+            .Where(name => !name.EndsWith('/') && EmulatorMeta.MatchesFilePattern(name.Split('/')[^1], markerFileName))
             .OrderBy(name => name.Count(character => character == '/'))
             .FirstOrDefault();
 
@@ -43,7 +44,7 @@ public static class BiosArchive
             return false;
         }
 
-        string topFolder = markerEntryName.Substring(0, markerEntryName.Length - markerFileName.Length);
+        string topFolder = markerEntryName.Substring(0, markerEntryName.LastIndexOf('/') + 1);
         string destinationRoot = Path.GetFullPath(destinationDirectory).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
 
         foreach (ZipArchiveEntry entry in archive.Entries)

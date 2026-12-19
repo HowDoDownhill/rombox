@@ -1,0 +1,107 @@
+{
+  "name": "Eden",
+  "executable_name": {
+    "windows": "eden.exe"
+  },
+  "executable_regex": {
+    "linux": "Eden-Linux-.*-amd64-clang-pgo\\.AppImage$"
+  },
+  "emulator_dir_name": {
+    "windows": "eden",
+    "linux": "eden"
+  },
+  "emulator_bios_path": {
+    "windows": "user/keys",
+    "linux": "data/eden/keys"
+  },
+  "emulator_bios_include": ["prod.keys", "title.keys", "key_retail.bin"],
+  "emulator_bios_archives": [
+    {
+      "file": "prod.keys",
+      "path": {
+        "windows": "user/keys",
+        "linux": "data/eden/keys"
+      }
+    },
+    {
+      "file": "*.nca",
+      "path": {
+        "windows": "user/nand/system/Contents/registered",
+        "linux": "data/eden/nand/system/Contents/registered"
+      }
+    }
+  ],
+  "default_config_keeps_existing": true,
+  "launch_env": {
+    "linux": {
+      "XDG_DATA_HOME": "{emulator_dir}/data",
+      "XDG_CONFIG_HOME": "{emulator_dir}/config",
+      "XDG_CACHE_HOME": "{emulator_dir}/cache",
+      "QT_QPA_PLATFORM": "xcb"
+    }
+  },
+  "relative_save_path": {
+    "switch": {
+      "default": "user/nand/user/save",
+      "linux": "data/eden/nand/user/save"
+    }
+  },
+  "sync_save_path": {
+    "switch": {
+      "default": "user/nand/user/save/0000000000000000/6F3DF968861FC3C4497DCD7CAB3FEA07",
+      "linux": "data/eden/nand/user/save/0000000000000000/6F3DF968861FC3C4497DCD7CAB3FEA07"
+    }
+  },
+  "sync_include": [
+    "????????????????"
+  ],
+  "preserve_on_reinstall": [
+    "user",
+    "data",
+    "config",
+    "cache"
+  ],
+  "game_folder_config": {
+    "config_file_relative_path": {
+      "default": "user/config/qt-config.ini",
+      "linux": "config/eden/qt-config.ini"
+    },
+    "config_section": "UI",
+    "with_folder": {
+      "Paths\\external_content_dirs\\size": "1",
+      "Paths\\external_content_dirs\\1\\path": "{game_folder}"
+    },
+    "without_folder": {
+      "Paths\\external_content_dirs\\size": "0"
+    }
+  },
+  "launch_args_with_game": "-g \"{rom_path}\"",
+  "launch_args_without_game": "",
+  "install_recipe": {
+    "windows": {
+      "type": "forgejo_release",
+      "host": "git.eden-emu.dev",
+      "repo": "eden-emu/eden",
+      "asset_regex": "^Eden-Windows-v[\\d.]+-amd64-msvc-standard\\.zip$",
+      "extract": true
+    },
+    "linux": {
+      "type": "forgejo_release",
+      "host": "git.eden-emu.dev",
+      "repo": "eden-emu/eden",
+      "asset_regex": "^Eden-Linux-v[\\d.]+-amd64-clang-pgo\\.AppImage$",
+      "extract": false
+    }
+  },
+  "settings_fields": [
+    {
+      "id": "fullscreen",
+      "category": "Display",
+      "label": "Start in Fullscreen",
+      "type": "boolean",
+      "default_value_bool": true,
+      "launch_arg_true": "-f",
+      "launch_arg_false": ""
+    }
+  ]
+}

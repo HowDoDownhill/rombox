@@ -3,8 +3,8 @@ using System.Linq;
 
 // Where a game's file sits on this machine. A local library game carries its own path. A RomM
 // game downloads to RomsPath/<system slug>/<file name>, or, when it is a folder of its own (a PS3,
-// PS4 or Wii U folder copy, an extracted disc), to RomsPath/<system slug>/<folder name> with its
-// folders kept.
+// PS4 or Wii U folder copy, an extracted disc, a Switch game with its update and add-on files), to
+// RomsPath/<system slug>/<folder name> with its folders kept.
 public static class RomLocation
 {
     public static string For(ConfigManager configManager, Game game)
@@ -31,8 +31,8 @@ public static class RomLocation
             string folder = FolderFor(configManager, game);
 
             // RPCS3, shadPS4 and Cemu are handed the program inside a PS3, PS4 or Wii U folder
-            // copy, as the local library does.
-            return LocalLibraryScanner.FindFolderGameBootFile(systemSlug, folder) ?? folder;
+            // copy, as the local library does. Eden is handed the base game file of a Switch folder.
+            return LocalLibraryScanner.FindDownloadedGameBootFile(systemSlug, folder) ?? folder;
         }
 
         return Path.GetFullPath(Path.Combine(configManager.RomsPath, systemSlug, game.Files[0].FileName));
@@ -40,12 +40,18 @@ public static class RomLocation
 
     // True for a game whose files sit in folders below its own, which must keep that layout. A
     // game of several files side by side, such as a .cue and its .bin files, isn't one: those
-    // stay in the system's folder as before.
+    // stay in the system's folder as before. A Switch game of several files is one either way, so
+    // its update and add-on files stay together in a folder Eden can be pointed at.
     public static bool IsFolderGame(Game game)
     {
         if (game?.Files == null || game.Files.Count < 2 || string.IsNullOrEmpty(game.RomFullPath) || string.IsNullOrEmpty(game.LocalFilename))
         {
             return false;
+        }
+
+        if (LocalLibraryScanner.KeepsDownloadedGameFolder(game.System?.Slug ?? game.PlatformSlug))
+        {
+            return true;
         }
 
         string gameFolder = Normalized(game.RomFullPath);
@@ -57,6 +63,41 @@ public static class RomLocation
     {
         string systemSlug = game.System?.Slug ?? game.PlatformSlug;
         return Path.GetFullPath(Path.Combine(configManager.RomsPath, systemSlug, game.LocalFilename));
+    }
+
+    // The folder that is the game's own, or null for a game that is one file among the system's
+    // other games. For a local library's folder game it is the folder the game is named after,
+    // found above the file that starts it.
+    public static string GameFolder(ConfigManager configManager, Game game)
+    {
+        if (game == null)
+        {
+            return null;
+        }
+
+        if (string.IsNullOrEmpty(game.LocalPath))
+        {
+            return IsFolderGame(game) ? FolderFor(configManager, game) : null;
+        }
+
+        string folderGameExtension = LocalLibraryScanner.FolderGameExtensionFor(game.System?.Slug ?? game.PlatformSlug);
+
+        if (string.IsNullOrEmpty(game.LocalFilename) || !game.LocalFilename.EndsWith(folderGameExtension, System.StringComparison.OrdinalIgnoreCase))
+        {
+            return null;
+        }
+
+        string folderName = game.LocalFilename.Substring(0, game.LocalFilename.Length - folderGameExtension.Length);
+        DirectoryInfo folder = Directory.GetParent(game.LocalPath);
+
+        while (folder != null
+            && !string.Equals(folder.Name, folderName, System.StringComparison.OrdinalIgnoreCase)
+            && !string.Equals(folder.Name, game.LocalFilename, System.StringComparison.OrdinalIgnoreCase))
+        {
+            folder = folder.Parent;
+        }
+
+        return folder?.FullName;
     }
 
     // True when the game's file, or its folder, is on this machine.
