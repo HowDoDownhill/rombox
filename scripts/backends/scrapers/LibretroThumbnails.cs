@@ -43,6 +43,7 @@ public sealed class LibretroThumbnails : IArtworkScraper
         { "3ds", "Nintendo - Nintendo 3DS" },
         { "ngc", "Nintendo - GameCube" },
         { "wii", "Nintendo - Wii" },
+        { "wiiu", "Nintendo - Wii U" },
         { "virtual-boy", "Nintendo - Virtual Boy" },
         { "virtualboy", "Nintendo - Virtual Boy" },
         { "psx", "Sony - PlayStation" },

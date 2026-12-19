@@ -9,6 +9,7 @@ here can be left alone in normal use.
 - [Emulator settings](#emulator-settings)
 - [Controller bindings](#controller-bindings)
 - [PlayStation 3 (RPCS3)](#playstation-3-rpcs3)
+- [Wii U (Cemu)](#wii-u-cemu)
 - [Custom themes](#custom-themes)
 
 ## config.cfg
@@ -84,6 +85,7 @@ default. It is created on first run:
 | Saturn, Arcade, Neo Geo, Atari, PC Engine, MSX, C64, Amiga, WonderSwan, 3DO and more | RetroArch | |
 | Famicom Disk System, PC Engine CD, SuperGrafx, Neo Geo CD, CD-i, CD32, Odyssey 2, MS-DOS, the home computers and every other console in [Consoles RetroArch plays](#consoles-retroarch-plays) | RetroArch | |
 | GameCube, Wii | Dolphin | |
+| Wii U | Cemu | |
 | N64 | gopher64 | RetroArch |
 | 3DS (`3ds` and `new-nintendo-3ds`) | Azahar | |
 | PS2 / PS3 / PS4 | PCSX2 / RPCS3 / shadPS4 | |
@@ -412,6 +414,43 @@ the installed game then plays from RPCS3's own list.
 the order Windows numbers them. With Steam Input, every controller reaches RPCS3 that way. For a
 PlayStation controller used without Steam, or on Linux and Mac, open RPCS3 from **Start > Launch
 Current Emulator** and set each player in **Pads**.
+
+## Wii U (Cemu)
+
+**Games.** Cemu plays four kinds of copy:
+
+| Copy | Needs |
+|---|---|
+| Wii U archive, a `.wua` | Nothing more. One file holds the game with its update and add-on content |
+| Disc image, a `.wud` or `.wux` | The disc's key in `keys.txt` |
+| Extracted folder, holding `code`, `content` and `meta` | Nothing more |
+| eShop folder, holding `title.tmd`, `title.tik` and `.app` files | Nothing more |
+
+Keep each game as a `.wua` when you can. Cemu makes one from an installed game under **Tools >
+Title Manager**. A game folder lists as one game, named after the folder, and Cemu is handed the
+`.rpx` program in `code`, or `title.tmd`.
+
+**Disc keys.** `keys.txt` holds one disc key per line, 32 hex characters each. With a RomM library,
+add it to the Wii U platform's firmware in RomM. With a local library, put it in `bios/wiiu/`.
+RomBox copies it into Cemu before a Wii U game starts, when Cemu has no `keys.txt` yet. Cemu
+writes an example `keys.txt` of its own the first time it opens a disc image without one. To bring
+in yours after that, delete `emulators/cemu/portable/keys.txt` (on Linux,
+`emulators/cemu/data/Cemu/keys.txt`) and start the game again.
+
+**Where Cemu keeps its files.** On Windows everything is in `emulators/cemu/portable`, which is
+Cemu's portable mode. On Linux RomBox points Cemu's settings, data and cache at `config`, `data`
+and `cache` inside `emulators/cemu`. Settings, installed updates and shader caches survive a Cemu
+update.
+
+**Saves.** Cemu keeps each game's saves in a folder named after the game's title ID, in
+`mlc01/usr/save/00050000`. RomBox uploads the folder that changed while a game was running as that
+game's save, and puts a save from RomM back under the same name.
+
+**Controllers.** On Windows, Cemu comes set up with the first Xbox-style controller as the Wii U
+GamePad, with buttons in the same positions as on the GamePad. With Steam Input, your controller
+reaches Cemu that way. For a PlayStation controller used without Steam, for more players, or on
+Linux, open Cemu from **Start > Launch Current Emulator** and set each player in **Options > Input
+settings**. Hold Tab on a keyboard to see the GamePad's screen.
 
 ## Xbox
 

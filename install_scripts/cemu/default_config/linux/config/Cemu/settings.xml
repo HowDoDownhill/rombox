@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<content>
+    <check_update>false</check_update>
+    <receive_untested_updates>false</receive_untested_updates>
+    <use_discord_presence>false</use_discord_presence>
+    <fullscreen_menubar>false</fullscreen_menubar>
+    <gp_download>true</gp_download>
+    <vk_warning>true</vk_warning>
+    <Graphic>
+        <api>1</api>
+        <UpscaleFilter>1</UpscaleFilter>
+        <AsyncCompile>true</AsyncCompile>
+        <Notification>
+            <ControllerBattery>false</ControllerBattery>
+        </Notification>
+    </Graphic>
+    <Audio>
+        <TVVolume>50</TVVolume>
+        <InputVolume>50</InputVolume>
+    </Audio>
+</content>

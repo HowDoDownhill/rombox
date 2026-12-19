@@ -134,6 +134,7 @@ public static class SystemDemand
         { "new-nintendo-3ds", Level.Demanding },
         { "3ds", Level.Demanding },
         { "xbox", Level.Demanding },
+        { "wiiu", Level.Demanding },
 
         { "ps3", Level.VeryDemanding },
         { "xbox360", Level.VeryDemanding },

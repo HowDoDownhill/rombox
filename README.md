@@ -164,6 +164,7 @@ RomBox installs the emulator a system needs the first time you play one of its g
 | Saturn, Arcade, Neo Geo, Atari, PC Engine, MSX, C64, Amiga, WonderSwan, 3DO and more | RetroArch | |
 | Nintendo 64 | gopher64 | RetroArch |
 | GameCube, Wii | Dolphin | |
+| Wii U | Cemu | |
 | 3DS | Azahar | |
 | PlayStation 2 | PCSX2 | |
 | PlayStation 3 | RPCS3 | |
@@ -180,6 +181,10 @@ PlayStation 3 needs Sony's system software file and, for encrypted disc images, 
 installs both for you once they are in your library.
 [Advanced configuration](docs/ADVANCED.md#playstation-3-rpcs3) explains where to put them and
 which kinds of PS3 game copy work.
+
+Wii U games play best as `.wua` archives, which need no keys. Disc images need a `keys.txt`.
+[Advanced configuration](docs/ADVANCED.md#wii-u-cemu) explains where to put it and which kinds of
+Wii U game copy work.
 
 Xbox games start in xbased, which needs no BIOS files, and their saves sync with RomM. xemu is the
 alternative and needs two files from a console; it keeps every save in one disk image, so those

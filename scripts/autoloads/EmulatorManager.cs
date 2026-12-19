@@ -3779,6 +3779,7 @@ public partial class EmulatorManager : Node
         {
             {"ngc", new List<string>{"dolphin"}},
             {"wii", new List<string>{"dolphin"}},
+            {"wiiu", new List<string>{"cemu"}},
             {"snes", new List<string>{"retroarch", "snes9x"}},
             {"sfam", new List<string>{"retroarch", "snes9x"}},
             {"n64", new List<string>{"gopher64", "retroarch"}},

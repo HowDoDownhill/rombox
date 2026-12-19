@@ -140,6 +140,7 @@ public static class LocalLibraryScanner
         ("new-nintendo-3ds", "Nintendo 3DS", new[] { "3ds", "n3ds", "new-nintendo-3ds" }),
         ("ngc", "Nintendo GameCube", new[] { "gc", "gamecube", "ngc" }),
         ("wii", "Wii", new[] { "wii" }),
+        ("wiiu", "Wii U", new[] { "wiiu" }),
         ("virtual-boy", "Virtual Boy", new[] { "virtualboy", "vb", "virtual-boy" }),
         ("psx", "PlayStation", new[] { "psx", "ps1", "playstation" }),
         ("ps2", "PlayStation 2", new[] { "ps2", "playstation2" }),
@@ -428,7 +429,7 @@ public static class LocalLibraryScanner
                 continue;
             }
 
-            string folderGameBootFile = system.Slug == PlayStation3Slug ? FindPlayStation3BootFile(subfolder) : null;
+            string folderGameBootFile = FindFolderGameBootFile(system.Slug, subfolder);
 
             if (folderGameBootFile != null)
             {
@@ -442,7 +443,30 @@ public static class LocalLibraryScanner
 
     private const string PlayStation3Slug = "ps3";
 
-    private const string FolderGameExtension = ".ps3";
+    private const string WiiUSlug = "wiiu";
+
+    // The ending a folder game's name carries in place of a file extension, per console.
+    private static string FolderGameExtensionFor(string systemSlug)
+    {
+        return systemSlug == WiiUSlug ? ".wiiu" : ".ps3";
+    }
+
+    // The program inside a game that is a folder of its own, or null when the folder holds loose
+    // games. PS3 and Wii U are the consoles whose games come as folders.
+    public static string FindFolderGameBootFile(string systemSlug, string folder)
+    {
+        switch (systemSlug)
+        {
+            case PlayStation3Slug:
+                return FindPlayStation3BootFile(folder);
+
+            case WiiUSlug:
+                return FindWiiUBootFile(folder);
+
+            default:
+                return null;
+        }
+    }
 
     // A PS3 game is often a folder: a disc copy keeps its program in PS3_GAME/USRDIR, and a game
     // from the PlayStation Store keeps it in USRDIR. The folder lists as one game, and RPCS3 is
@@ -458,13 +482,40 @@ public static class LocalLibraryScanner
         return candidates.FirstOrDefault(File.Exists);
     }
 
+    // An extracted Wii U game is a folder holding code, content and meta. Its program is the .rpx
+    // file in code. A game kept as the eShop delivers it is a folder of .app files beside
+    // title.tmd, and title.tmd is what Cemu opens. Either folder lists as one game.
+    public static string FindWiiUBootFile(string folder)
+    {
+        string codeFolder = Path.Combine(folder, "code");
+
+        if (Directory.Exists(codeFolder) && Directory.Exists(Path.Combine(folder, "content")) && Directory.Exists(Path.Combine(folder, "meta")))
+        {
+            string program = SafeFiles(codeFolder)
+                .Where(file => string.Equals(Path.GetExtension(file), ".rpx", StringComparison.OrdinalIgnoreCase))
+                .OrderBy(file => file, StringComparer.OrdinalIgnoreCase)
+                .FirstOrDefault();
+
+            if (program != null)
+            {
+                return program;
+            }
+        }
+
+        string titleIndex = Path.Combine(folder, "title.tmd");
+
+        return File.Exists(titleIndex) ? titleIndex : null;
+    }
+
     private static Game BuildFolderGame(string folder, string bootFile, string rootPath, GameSystem system, HashSet<int> usedGameIds)
     {
-        // ES-DE names these folders "Game.ps3". The name is kept in that form so the code that
-        // reads a title out of a file name treats a folder the way it treats a file.
+        // ES-DE names PS3 folders "Game.ps3". The name is kept in that form, with the console's own
+        // ending, so the code that reads a title out of a file name treats a folder the way it
+        // treats a file.
+        string folderGameExtension = FolderGameExtensionFor(system.Slug);
         string folderName = Path.GetFileName(Path.TrimEndingDirectorySeparator(folder));
-        string title = folderName.EndsWith(FolderGameExtension, StringComparison.OrdinalIgnoreCase)
-            ? folderName.Substring(0, folderName.Length - FolderGameExtension.Length)
+        string title = folderName.EndsWith(folderGameExtension, StringComparison.OrdinalIgnoreCase)
+            ? folderName.Substring(0, folderName.Length - folderGameExtension.Length)
             : folderName;
         string relativePath = Path.GetRelativePath(rootPath, folder);
         int id = StableId(relativePath.Replace('\\', '/').ToLowerInvariant());
@@ -478,12 +529,12 @@ public static class LocalLibraryScanner
         {
             Id = id,
             Name = CleanName(title),
-            LocalFilename = title + FolderGameExtension,
+            LocalFilename = title + folderGameExtension,
             LocalPath = Path.GetFullPath(bootFile),
             PlatformId = system.Id,
             PlatformSlug = system.Slug,
             PlatformDisplayName = system.Name,
-            Files = new List<RomFile> { new RomFile { Id = id, FileName = title + FolderGameExtension, FullPath = Path.GetFullPath(bootFile) } },
+            Files = new List<RomFile> { new RomFile { Id = id, FileName = title + folderGameExtension, FullPath = Path.GetFullPath(bootFile) } },
             System = system
         };
     }

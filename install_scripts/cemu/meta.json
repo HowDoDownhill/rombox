@@ -1,0 +1,74 @@
+{
+  "name": "Cemu",
+  "executable_name": {
+    "windows": "Cemu.exe"
+  },
+  "executable_regex": {
+    "linux": "Cemu-.*-x86_64\\.AppImage$"
+  },
+  "emulator_dir_name": {
+    "windows": "cemu",
+    "linux": "cemu"
+  },
+  "emulator_bios_path": {
+    "windows": "portable",
+    "linux": "data/Cemu"
+  },
+  "emulator_bios_include": ["keys.txt"],
+  "launch_env": {
+    "linux": {
+      "XDG_CONFIG_HOME": "{emulator_dir}/config",
+      "XDG_DATA_HOME": "{emulator_dir}/data",
+      "XDG_CACHE_HOME": "{emulator_dir}/cache"
+    }
+  },
+  "relative_save_path": {
+    "wiiu": {
+      "default": "portable/mlc01/usr/save",
+      "linux": "data/Cemu/mlc01/usr/save"
+    }
+  },
+  "sync_save_path": {
+    "wiiu": {
+      "default": "portable/mlc01/usr/save/00050000",
+      "linux": "data/Cemu/mlc01/usr/save/00050000"
+    }
+  },
+  "sync_include": [
+    "????????"
+  ],
+  "preserve_on_reinstall": [
+    "portable",
+    "config",
+    "data",
+    "cache"
+  ],
+  "launch_args_with_game": "-g \"{rom_path}\"",
+  "launch_args_without_game": "",
+  "install_recipe": {
+    "windows": {
+      "type": "github_release",
+      "repo": "cemu-project/Cemu",
+      "asset_regex": "^cemu-.*-windows-x64\\.zip$",
+      "extract": true,
+      "extract_folder_regex": "Cemu_*"
+    },
+    "linux": {
+      "type": "github_release",
+      "repo": "cemu-project/Cemu",
+      "asset_regex": "^Cemu-.*-x86_64\\.AppImage$",
+      "extract": false
+    }
+  },
+  "settings_fields": [
+    {
+      "id": "fullscreen",
+      "category": "Display",
+      "label": "Start in Fullscreen",
+      "type": "boolean",
+      "default_value_bool": true,
+      "launch_arg_true": "-f",
+      "launch_arg_false": ""
+    }
+  ]
+}

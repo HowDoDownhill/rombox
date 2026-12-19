@@ -2,8 +2,8 @@ using System.IO;
 using System.Linq;
 
 // Where a game's file sits on this machine. A local library game carries its own path. A RomM
-// game downloads to RomsPath/<system slug>/<file name>, or, when it is a folder of its own (a PS3
-// or PS4 folder copy, an extracted disc), to RomsPath/<system slug>/<folder name> with its
+// game downloads to RomsPath/<system slug>/<file name>, or, when it is a folder of its own (a PS3,
+// PS4 or Wii U folder copy, an extracted disc), to RomsPath/<system slug>/<folder name> with its
 // folders kept.
 public static class RomLocation
 {
@@ -30,8 +30,9 @@ public static class RomLocation
         {
             string folder = FolderFor(configManager, game);
 
-            // RPCS3 is handed the program inside a PS3 folder copy, as the local library does.
-            return systemSlug == "ps3" ? LocalLibraryScanner.FindPlayStation3BootFile(folder) ?? folder : folder;
+            // RPCS3 and Cemu are handed the program inside a PS3 or Wii U folder copy, as the
+            // local library does.
+            return LocalLibraryScanner.FindFolderGameBootFile(systemSlug, folder) ?? folder;
         }
 
         return Path.GetFullPath(Path.Combine(configManager.RomsPath, systemSlug, game.Files[0].FileName));

@@ -35,6 +35,7 @@ public static class RequestConsoles
         ("new-nintendo-3ds", "Nintendo 3DS", "Nintendo 3DS", new[] { "Nintendo 3DS", "New Nintendo 3DS" }),
         ("ngc", "Nintendo GameCube", "Nintendo GameCube", new[] { "Nintendo GameCube", "GameCube" }),
         ("wii", "Wii", "Wii", new[] { "Wii", "Nintendo Wii" }),
+        ("wiiu", "Wii U", "Wii U", new[] { "Wii U", "Nintendo Wii U" }),
         ("virtual-boy", "Virtual Boy", "Virtual Boy", new[] { "Virtual Boy" }),
         ("psx", "PlayStation", "PlayStation", new[] { "PlayStation", "PlayStation 1", "Sony PlayStation" }),
         ("ps2", "PlayStation 2", "PlayStation 2", new[] { "PlayStation 2" }),
