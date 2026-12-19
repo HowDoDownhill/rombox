@@ -168,6 +168,7 @@ RomBox installs the emulator a system needs the first time you play one of its g
 | 3DS | Azahar | |
 | PlayStation 2 | PCSX2 | |
 | PlayStation 3 | RPCS3 | |
+| PlayStation 4 | shadPS4 | |
 | Xbox | xbased | xemu |
 | Xbox 360 | Xenia Canary | Xenia Canary through Proton (Linux) |
 | PC games | none needed | |
@@ -185,6 +186,11 @@ which kinds of PS3 game copy work.
 Wii U games play best as `.wua` archives, which need no keys. Disc images need a `keys.txt`.
 [Advanced configuration](docs/ADVANCED.md#wii-u-cemu) explains where to put it and which kinds of
 Wii U game copy work.
+
+PlayStation 4 games start in shadPS4, an early emulator that runs a limited set of games. Each
+game is an extracted game folder; shadPS4 has no way to open a `.pkg` file.
+[Advanced configuration](docs/ADVANCED.md#playstation-4-shadps4) explains the game format, the
+system files some games need and where saves go.
 
 Xbox games start in xbased, which needs no BIOS files, and their saves sync with RomM. xemu is the
 alternative and needs two files from a console; it keeps every save in one disk image, so those

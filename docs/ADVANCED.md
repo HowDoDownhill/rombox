@@ -9,6 +9,7 @@ here can be left alone in normal use.
 - [Emulator settings](#emulator-settings)
 - [Controller bindings](#controller-bindings)
 - [PlayStation 3 (RPCS3)](#playstation-3-rpcs3)
+- [PlayStation 4 (shadPS4)](#playstation-4-shadps4)
 - [Wii U (Cemu)](#wii-u-cemu)
 - [Custom themes](#custom-themes)
 
@@ -414,6 +415,53 @@ the installed game then plays from RPCS3's own list.
 the order Windows numbers them. With Steam Input, every controller reaches RPCS3 that way. For a
 PlayStation controller used without Steam, or on Linux and Mac, open RPCS3 from **Start > Launch
 Current Emulator** and set each player in **Pads**.
+
+## PlayStation 4 (shadPS4)
+
+shadPS4 is an early emulator. It runs a limited set of PS4 games, and many of those have glitches
+or slow spots. Check a game on the
+[shadPS4 compatibility list](https://github.com/shadps4-compatibility/shadps4-game-compatibility)
+before you set it up. PS4 emulation needs a fast computer. RomBox installs shadPS4's latest
+release for Windows and Linux.
+
+**Games.** shadPS4 plays two kinds of copy:
+
+| Copy | Works from |
+|---|---|
+| Extracted game folder, holding `eboot.bin` and `sce_sys` | RomM and a local library |
+| Game archive, a `.zar` made from that folder | RomM and a local library |
+
+A game folder lists as one game, named after the folder, and shadPS4 is handed the `eboot.bin`
+inside it. A game's update goes in a folder beside the game with `-UPDATE` or `-patch` added to
+the game folder's name, and mods go in one ending in `-mods`: `Game`, `Game-UPDATE`, `Game-mods`.
+shadPS4 lays those over the game when it starts. A local library keeps them out of the game list.
+
+**`.pkg` files do not play.** shadPS4 has no package installer and cannot open a `.pkg`. RomBox
+still lists and downloads a `.pkg`, and starting one opens shadPS4, which closes straight away.
+Extract the package to a game folder on a computer first, with a PS4 package extraction tool, or
+dump the game as a folder from your own console, and add that folder to your library.
+
+**System files.** Some games need PS4 system modules, `.sprx` files dumped from your own console.
+shadPS4's README lists the ones it can load. With a RomM library, add them to the PlayStation 4
+platform's firmware in RomM. With a local library, put them in `bios/ps4/`. RomBox copies them
+into shadPS4's `sys_modules` folder before a PS4 game starts. A file already there is kept.
+System fonts go in by hand: copy the console's `font` and `font2` folders into shadPS4's `fonts`
+folder. A game missing them can show blank text.
+
+**Where shadPS4 keeps its files.** On Windows everything is in `emulators/shadPS4/user`, which is
+shadPS4's portable folder. On Linux RomBox points shadPS4's data at
+`emulators/shadPS4/data/shadPS4`. Settings, system files and shader caches survive a shadPS4
+update.
+
+**Saves.** shadPS4 keeps each game's saves in a folder named after the game's title ID, such as
+`CUSA00900`, in `home/1000/savedata`. `1000` is shadPS4's first user. RomBox uploads the folder
+that changed while a game was running as that game's save, and puts a save from RomM back under
+the same name.
+
+**Controllers.** Xbox and PlayStation controllers work as soon as they are connected, with buttons
+in the PS4 controller's positions. The Back or Share button is the touchpad click. Bindings live
+in a text file, `input_config/default.ini` in shadPS4's folder, which shadPS4 writes the first
+time a game starts. **Start > Launch Current Emulator** opens shadPS4's Big Picture screen.
 
 ## Wii U (Cemu)
 

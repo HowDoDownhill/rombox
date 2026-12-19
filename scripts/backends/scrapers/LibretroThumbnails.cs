@@ -49,6 +49,7 @@ public sealed class LibretroThumbnails : IArtworkScraper
         { "psx", "Sony - PlayStation" },
         { "ps2", "Sony - PlayStation 2" },
         { "ps3", "Sony - PlayStation 3" },
+        { "ps4", "Sony - PlayStation 4" },
         { "psp", "Sony - PlayStation Portable" },
         { "xbox", "Microsoft - Xbox" },
         { "xbox360", "Microsoft - Xbox 360" },

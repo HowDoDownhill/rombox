@@ -30,8 +30,8 @@ public static class RomLocation
         {
             string folder = FolderFor(configManager, game);
 
-            // RPCS3 and Cemu are handed the program inside a PS3 or Wii U folder copy, as the
-            // local library does.
+            // RPCS3, shadPS4 and Cemu are handed the program inside a PS3, PS4 or Wii U folder
+            // copy, as the local library does.
             return LocalLibraryScanner.FindFolderGameBootFile(systemSlug, folder) ?? folder;
         }
 

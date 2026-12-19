@@ -1,0 +1,61 @@
+{
+  "name": "shadPS4",
+  "executable_name": {
+    "windows": "shadPS4.exe",
+    "linux": "Shadps4-sdl.AppImage"
+  },
+  "emulator_dir_name": {
+    "windows": "shadPS4",
+    "linux": "shadPS4"
+  },
+  "emulator_bios_path": {
+    "windows": "user/sys_modules",
+    "linux": "data/shadPS4/sys_modules"
+  },
+  "emulator_bios_include": ["*.sprx", "*.prx"],
+  "launch_env": {
+    "linux": {
+      "XDG_DATA_HOME": "{emulator_dir}/data"
+    }
+  },
+  "relative_save_path": {
+    "ps4": {
+      "default": "user/home/1000/savedata",
+      "linux": "data/shadPS4/home/1000/savedata"
+    }
+  },
+  "sync_include": [
+    "?????????"
+  ],
+  "preserve_on_reinstall": [
+    "user",
+    "data"
+  ],
+  "launch_args_with_game": "-g \"{rom_path}\"",
+  "launch_args_without_game": "-b",
+  "install_recipe": {
+    "windows": {
+      "type": "github_release",
+      "repo": "shadps4-emu/shadPS4",
+      "asset_regex": "^shadps4-win64-sdl-.*\\.zip$",
+      "extract": true
+    },
+    "linux": {
+      "type": "github_release",
+      "repo": "shadps4-emu/shadPS4",
+      "asset_regex": "^shadps4-linux-sdl-.*\\.zip$",
+      "extract": true
+    }
+  },
+  "settings_fields": [
+    {
+      "id": "fullscreen",
+      "category": "Display",
+      "label": "Start in Fullscreen",
+      "type": "boolean",
+      "default_value_bool": true,
+      "launch_arg_true": "-f true",
+      "launch_arg_false": "-f false"
+    }
+  ]
+}

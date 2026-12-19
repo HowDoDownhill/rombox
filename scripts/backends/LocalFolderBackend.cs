@@ -145,6 +145,7 @@ public static class LocalLibraryScanner
         ("psx", "PlayStation", new[] { "psx", "ps1", "playstation" }),
         ("ps2", "PlayStation 2", new[] { "ps2", "playstation2" }),
         ("ps3", "PlayStation 3", new[] { "ps3", "playstation3" }),
+        ("ps4", "PlayStation 4", new[] { "ps4", "playstation4" }),
         ("psp", "PlayStation Portable", new[] { "psp" }),
         ("xbox", "Xbox", new[] { "xbox" }),
         ("xbox360", "Xbox 360", new[] { "xbox360", "x360" }),
@@ -429,6 +430,11 @@ public static class LocalLibraryScanner
                 continue;
             }
 
+            if (IsFolderGameCompanion(system.Slug, subfolder))
+            {
+                continue;
+            }
+
             string folderGameBootFile = FindFolderGameBootFile(system.Slug, subfolder);
 
             if (folderGameBootFile != null)
@@ -443,22 +449,37 @@ public static class LocalLibraryScanner
 
     private const string PlayStation3Slug = "ps3";
 
+    private const string PlayStation4Slug = "ps4";
+
     private const string WiiUSlug = "wiiu";
 
     // The ending a folder game's name carries in place of a file extension, per console.
     private static string FolderGameExtensionFor(string systemSlug)
     {
-        return systemSlug == WiiUSlug ? ".wiiu" : ".ps3";
+        switch (systemSlug)
+        {
+            case WiiUSlug:
+                return ".wiiu";
+
+            case PlayStation4Slug:
+                return ".ps4";
+
+            default:
+                return ".ps3";
+        }
     }
 
     // The program inside a game that is a folder of its own, or null when the folder holds loose
-    // games. PS3 and Wii U are the consoles whose games come as folders.
+    // games. PS3, PS4 and Wii U are the consoles whose games come as folders.
     public static string FindFolderGameBootFile(string systemSlug, string folder)
     {
         switch (systemSlug)
         {
             case PlayStation3Slug:
                 return FindPlayStation3BootFile(folder);
+
+            case PlayStation4Slug:
+                return FindPlayStation4BootFile(folder);
 
             case WiiUSlug:
                 return FindWiiUBootFile(folder);
@@ -480,6 +501,46 @@ public static class LocalLibraryScanner
         };
 
         return candidates.FirstOrDefault(File.Exists);
+    }
+
+    // An extracted PS4 game is a folder holding eboot.bin, its program, beside sce_sys. The folder
+    // lists as one game, and shadPS4 is handed the program inside it.
+    public static string FindPlayStation4BootFile(string folder)
+    {
+        if (!Directory.Exists(folder))
+        {
+            return null;
+        }
+
+        return SafeFiles(folder)
+            .FirstOrDefault(file => string.Equals(Path.GetFileName(file), "eboot.bin", StringComparison.OrdinalIgnoreCase));
+    }
+
+    // The endings shadPS4 looks for beside a game's folder: "Game-UPDATE" or "Game-patch" holds the
+    // game's update and "Game-mods" its mods. shadPS4 lays them over the game by itself.
+    private static readonly string[] PlayStation4CompanionEndings = { "-UPDATE", "-patch", "-mods" };
+
+    // True for a folder that belongs to the game folder beside it, such as a PS4 game's update.
+    // It stays out of the list, and the game it belongs to is the one entry.
+    private static bool IsFolderGameCompanion(string systemSlug, string folder)
+    {
+        if (systemSlug != PlayStation4Slug)
+        {
+            return false;
+        }
+
+        string trimmedFolder = Path.TrimEndingDirectorySeparator(folder);
+
+        foreach (string ending in PlayStation4CompanionEndings)
+        {
+            if (trimmedFolder.EndsWith(ending, StringComparison.Ordinal)
+                && FindPlayStation4BootFile(trimmedFolder.Substring(0, trimmedFolder.Length - ending.Length)) != null)
+            {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     // An extracted Wii U game is a folder holding code, content and meta. Its program is the .rpx
