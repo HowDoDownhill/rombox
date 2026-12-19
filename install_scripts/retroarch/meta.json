@@ -35,8 +35,18 @@
     "linux": "RetroArch-Linux-x86_64.AppImage.home/.config/retroarch/system",
     "macos": "system"
   },
+  "emulator_bios_subfolder": {
+    "neo-geo-cd": "neocd",
+    "philips-cd-i": "same_cdi/bios",
+    "sharp-x68000": "keropi",
+    "pc-8800-series": "quasi88",
+    "pc-9800-series": "np2kai"
+  },
   "relative_save_path": {
     "default": "saves"
+  },
+  "sync_save_path": {
+    "philips-cd-i": "saves/same_cdi/nvram"
   },
   "preserve_on_reinstall": [
     "retroarch.cfg",
@@ -106,11 +116,26 @@
     "unsupported_systems": [
       "n64",
       "dc",
-      "psp"
+      "psp",
+      "philips-cd-i"
     ]
   },
   "launch_args_without_game": "--config retroarch.cfg",
   "settings_fields": [
+    {
+      "id": "neocd_saves_per_game",
+      "label": "Neo Geo CD Saves Per Game",
+      "type": "hidden",
+      "apply_on_launch": true,
+      "create_missing_file": true,
+      "default_value_string": "\"On\"",
+      "config_file_relative_path": {
+        "windows": "config/NeoCD/NeoCD.opt",
+        "linux": "RetroArch-Linux-x86_64.AppImage.home/.config/retroarch/config/NeoCD/NeoCD.opt",
+        "macos": "{home}/Library/Application Support/RetroArch/config/NeoCD/NeoCD.opt"
+      },
+      "config_key": "neocd_per_content_saves"
+    },
     {
       "id": "quit_without_confirming",
       "label": "Quit Without Confirming",
@@ -329,14 +354,27 @@
     "game-gear": [
       "genesis_plus_gx"
     ],
+    "gamegear": [
+      "genesis_plus_gx"
+    ],
     "sg-1000": [
+      "genesis_plus_gx"
+    ],
+    "sg1000": [
       "genesis_plus_gx"
     ],
     "pce": [
       "mednafen_pce",
       "mednafen_pce_fast"
     ],
+    "tg16": [
+      "mednafen_pce",
+      "mednafen_pce_fast"
+    ],
     "pcfx": [
+      "mednafen_pcfx"
+    ],
+    "pc-fx": [
       "mednafen_pcfx"
     ],
     "neogeoaes": [
@@ -401,6 +439,9 @@
     "virtual-boy": [
       "mednafen_vb"
     ],
+    "virtualboy": [
+      "mednafen_vb"
+    ],
     "3do": [
       "opera"
     ],
@@ -431,6 +472,81 @@
     "nintendo-dsi": [
       "melonds",
       "melondsds"
+    ],
+    "famicom": [
+      "mesen",
+      "nestopia"
+    ],
+    "sfam": [
+      "snes9x",
+      "bsnes_mercury_balanced",
+      "mesen-s"
+    ],
+    "fds": [
+      "mesen",
+      "fceumm"
+    ],
+    "turbografx-cd": [
+      "mednafen_pce",
+      "mednafen_pce_fast"
+    ],
+    "supergrafx": [
+      "mednafen_supergrafx",
+      "mednafen_pce"
+    ],
+    "neo-geo-cd": [
+      "neocd"
+    ],
+    "philips-cd-i": [
+      "same_cdi"
+    ],
+    "amiga-cd32": [
+      "puae"
+    ],
+    "odyssey-2": [
+      "o2em"
+    ],
+    "videopac-g7400": [
+      "o2em"
+    ],
+    "dos": [
+      "dosbox_pure"
+    ],
+    "atari-st": [
+      "hatari"
+    ],
+    "atari8bit": [
+      "atari800"
+    ],
+    "atari800": [
+      "atari800"
+    ],
+    "zxs": [
+      "fuse"
+    ],
+    "zx81": [
+      "81"
+    ],
+    "acpc": [
+      "cap32"
+    ],
+    "c128": [
+      "vice_x128"
+    ],
+    "vic-20": [
+      "vice_xvic"
+    ],
+    "cpet": [
+      "vice_xpet"
+    ],
+    "sharp-x68000": [
+      "px68k"
+    ],
+    "pc-8800-series": [
+      "quasi88"
+    ],
+    "pc-9800-series": [
+      "np2kai"
     ]
   },
   "core_display_names": {
@@ -479,7 +595,23 @@
     "vecx": "GCE - Vectrex (vecx)",
     "vice_x64": "Commodore - C64 (VICE x64, fast)",
     "virtualjaguar": "Atari - Jaguar (Virtual Jaguar)",
-    "yabasanshiro": "Sega - Saturn (YabaSanshiro)"
+    "yabasanshiro": "Sega - Saturn (YabaSanshiro)",
+    "fceumm": "Nintendo - NES / Famicom (FCEUmm)",
+    "mednafen_supergrafx": "NEC - PC Engine SuperGrafx (Beetle SuperGrafx)",
+    "neocd": "SNK - Neo Geo CD (NeoCD)",
+    "same_cdi": "Philips - CDi (SAME CDi)",
+    "o2em": "Magnavox - Odyssey2 / Philips Videopac+ (O2EM)",
+    "dosbox_pure": "DOS (DOSBox-Pure)",
+    "hatari": "Atari - ST/STE/TT/Falcon (Hatari)",
+    "fuse": "Sinclair - ZX Spectrum (Fuse)",
+    "81": "Sinclair - ZX 81 (EightyOne)",
+    "cap32": "Amstrad - CPC/GX4000 (Caprice32)",
+    "vice_x128": "Commodore - C128 (VICE x128)",
+    "vice_xvic": "Commodore - VIC-20 (VICE xvic)",
+    "vice_xpet": "Commodore - PET (VICE xpet)",
+    "px68k": "Sharp - X68000 (PX68k)",
+    "quasi88": "NEC - PC-8000 / PC-8800 series (QUASI88)",
+    "np2kai": "NEC - PC-98 (Neko Project II Kai)"
   },
   "core_directory": {
     "windows": "cores",

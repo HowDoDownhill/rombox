@@ -82,9 +82,10 @@ default. It is created on first run:
 |---|---|---|
 | NES, SNES, Game Boy, GBC, GBA, DS, PS1, Genesis, Master System, Sega CD, 32X | RetroArch | the standalone emulator |
 | Saturn, Arcade, Neo Geo, Atari, PC Engine, MSX, C64, Amiga, WonderSwan, 3DO and more | RetroArch | |
+| Famicom Disk System, PC Engine CD, SuperGrafx, Neo Geo CD, CD-i, CD32, Odyssey 2, MS-DOS and the home computers in [Consoles RetroArch plays](#consoles-retroarch-plays) | RetroArch | |
 | GameCube, Wii | Dolphin | |
 | N64 | gopher64 | RetroArch |
-| 3DS | Azahar | |
+| 3DS (`3ds` and `new-nintendo-3ds`) | Azahar | |
 | PS2 / PS3 / PS4 | PCSX2 / RPCS3 / shadPS4 | |
 | Xbox | xbased | xemu |
 | Xbox 360 | Xenia Canary | Xenia Canary through Proton (Linux) |
@@ -150,8 +151,10 @@ Each emulator is a folder under `install_scripts/` with a `meta.json`, and optio
 | `emulator_dir_name` | Install folder per OS, under `emulators/` |
 | `emulator_bios_path` | Where the chosen BIOS is copied inside the install |
 | `emulator_bios_include` | File name patterns, such as `*.dkey`. Only matching files from the system's BIOS folder are copied. Without it every file is copied. |
+| `emulator_bios_subfolder` | A folder inside `emulator_bios_path` per system slug, for an emulator that looks for one system's BIOS files in a folder of their own, such as `"neo-geo-cd": "neocd"` for RetroArch |
 | `emulator_bios_archive` | A file name, such as `xboxdash.xbe`. A zip in the system's BIOS folder that holds this file is unpacked into `emulator_bios_path`, folders included. Files already there are kept. |
 | `relative_save_path` | Save folder inside the install, per system slug or `default`. A string or an array; `{system_slug}` is replaced. Either can also be an object keyed by OS with a `default` entry, for an emulator that keeps saves somewhere else on one OS. |
+| `sync_save_path` | The folder whose items are uploaded as a game's saves, per system slug, when it is narrower than `relative_save_path`. `*` and `?` match folder names. A folder named outright, with no `*` or `?`, is made before the game starts, so a save from RomM can be put there on the game's first launch. |
 | `preserve_on_reinstall` | Files kept when the emulator is reinstalled or updated |
 | `launch_args_with_game` | Arguments with `{rom_path}`, `{bios_path}`, `{system}` and `{settings}` |
 | `launch_args_without_game` | Arguments when opened from the start menu without a game |
@@ -211,10 +214,11 @@ applied as a launch argument or written into the emulator's config file.
 | `default_value_bool`, `default_value_string` | Defaults; strings accept macros such as `{game_id}` |
 | `launch_arg_true`, `launch_arg_false` | Arguments for a boolean |
 | `launch_arg_format` | Argument for a dropdown, such as `-res {value}` |
-| `config_file_relative_path` | Config file inside the install; may be keyed by OS, with a `default` entry for the rest |
+| `config_file_relative_path` | Config file inside the install; may be keyed by OS, with a `default` entry for the rest. `{home}` is the user's home folder, for a file the emulator keeps there. |
 | `config_section`, `config_key` | Where to write; nest sections with `/` or `.` for JSON and BML |
 | `operating_systems` | Only show the setting on these OSes. Without it a setting shows everywhere except Android, which needs `android` listed. |
 | `apply_on_launch` | Rewrite the value before every launch, in case the emulator changed it |
+| `create_missing_file` | With `apply_on_launch`, start the config file and its folder when they are missing, such as a RetroArch core's options file before that core has ever run |
 
 Supported config formats: INI, CFG and TOML, JSON, BML, and YAML (`.yml`, one section deep).
 
@@ -260,6 +264,62 @@ Set the adapter up once before turning it on:
 Dolphin's [Bluetooth Passthrough guide](https://wiki.dolphin-emu.org/index.php?title=Bluetooth_Passthrough)
 has the steps for both. To pair a remote, open Dolphin with **Start > Launch Current Emulator**,
 open **Controllers**, press **Sync**, then press the red button on the remote.
+
+## Consoles RetroArch plays
+
+These consoles play in RetroArch. Keys are RomM's platform slugs. ROMarr files some of them under
+other names, given in brackets; RomBox reads RomM's slug, so those games play once RomM lists them
+under its own slug.
+
+BIOS files go in the platform's firmware on RomM, or in `bios/<slug>/` for a local library. RomBox
+copies them into RetroArch's `system` folder before each launch, or into the folder named below.
+The cores themselves come with RetroArch on Windows and Linux and download on first use on a Mac.
+All of them are on the libretro build server for Windows, Linux, Mac (Intel and Apple) and Android.
+
+| Console | Slug | Core | BIOS files | Saves |
+|---|---|---|---|---|
+| Famicom | `famicom` | Mesen | none | As the NES |
+| Super Famicom | `sfam` | Snes9x | none | As the SNES |
+| Famicom Disk System | `fds` | Mesen, or FCEUmm | `disksys.rom` | `saves/<game>.ips`, the changes to the disk |
+| PC Engine CD / TurboGrafx-CD | `turbografx-cd` (ROMarr: `turbografx-16-slash-pc-engine-cd`) | Beetle PCE | `syscard3.pce` | `saves/<game>.srm` |
+| PC Engine SuperGrafx | `supergrafx` | Beetle SuperGrafx | `syscard3.pce` for CD games | Cards save nothing. CD games: `saves/<game>.srm` |
+| Neo Geo CD | `neo-geo-cd` | NeoCD | A Neo Geo CD BIOS such as `neocd_f.rom`, and `000-lo.lo` or `ng-lo.rom`, in `system/neocd` | `saves/<game file>.srm`, such as `Game.chd.srm` |
+| Philips CD-i | `philips-cd-i` | SAME CDi | `cdimono1.zip`, kept zipped, in `system/same_cdi/bios` | `saves/same_cdi/nvram/<game>/` |
+| Amiga CD32 | `amiga-cd32` | PUAE | `kick40060.CD32` and `kick40060.CD32.ext` | `saves/<game>.nvr` |
+| Odyssey 2 / Videopac | `odyssey-2` (ROMarr: `odyssey-2-slash-videopac-g7000`), `videopac-g7400` | O2EM | `o2rom.bin`. Videopac+ games need `g7400.bin`, chosen in the core's options in RetroArch | The console has no save memory |
+| MS-DOS | `dos` | DOSBox Pure | none | `saves/<game>.pure.zip`, every file the game changed |
+| Atari ST | `atari-st` | Hatari | `tos.img` | Inside the floppy image |
+| Atari 8-bit | `atari8bit`, `atari800` | Atari800 | none; `ATARIXL.ROM` and `ATARIBAS.ROM` help a few games | Inside the disk image |
+| ZX Spectrum | `zxs` | Fuse | none | Save states only |
+| ZX81 | `zx81` (ROMarr: `sinclair-zx81`) | EightyOne | none | Save states only |
+| Amstrad CPC | `acpc` | Caprice32 | none | `saves/<disk>.sav`, the changes to each disk |
+| Commodore 128 | `c128` | VICE x128 | none | Inside the disk image |
+| Commodore VIC-20 | `vic-20` | VICE xvic | none | Inside the disk image |
+| Commodore PET | `cpet` | VICE xpet | none | Inside the disk image |
+| Sharp X68000 | `sharp-x68000` | PX68k | `iplrom.dat` and `cgrom.dat` in `system/keropi` | Inside the disk image |
+| NEC PC-88 | `pc-8800-series` | QUASI88 | `n88.rom` and `n88_0.rom`, with the optional others, in `system/quasi88` | `saves/<disk>.srm`, the changes to each disk |
+| NEC PC-98 | `pc-9800-series` | Neko Project II kai | `bios.rom`, `font.bmp` and the others in `system/np2kai`. It starts without them, and most games want them | Inside the disk image |
+
+`3ds` plays in Azahar exactly as `new-nintendo-3ds` does, with the same saves.
+
+RomM's slugs `tg16`, `pc-fx`, `sg1000`, `gamegear` and `virtualboy` play exactly as RomBox's older
+`pce`, `pcfx`, `sg-1000`, `game-gear` and `virtual-boy` do, with the same cores and saves. The
+older slugs still work for local libraries and saved settings.
+
+**Saves inside a disk image.** Hatari, Atari800, VICE, PX68k and Neko Project II kai write a
+game's saves into the disk image itself, in RomBox's copy of the game. Those saves stay on this
+computer and do not reach RomM. Save states work as usual. The X68000's settings memory,
+`system/keropi/sram.dat`, is shared by every game and stays on this computer too.
+
+**Shared files.** Hatari keeps the ST's settings memory in `saves/hatari.nvram`, shared by every
+ST game. It goes up to RomM with the saves of the ST game you played last.
+
+**Neo Geo CD.** NeoCD keeps one save file for every game unless its Per-Game Saves option is on.
+RomBox turns it on before each launch, so each game's save is its own file.
+
+**MS-DOS.** Keep each game as a `.zip` or `.dosz` of its folder. DOSBox Pure keeps the game's
+changes beside it in `saves`. A game started from a bare `.exe` or `.bat` writes into the game's own
+folder, and those changes do not reach RomM.
 
 ## PlayStation 3 (RPCS3)
 

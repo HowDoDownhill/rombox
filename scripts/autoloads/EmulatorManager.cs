@@ -530,6 +530,18 @@ public class EmulatorMeta
     [JsonPropertyName("emulator_bios_include")]
     public List<string> EmulatorBiosInclude { get; set; }
 
+    // A folder inside emulator_bios_path per system slug, for an emulator that looks for one system's
+    // BIOS files in a folder of their own, such as RetroArch's NeoCD core in system/neocd.
+    [JsonPropertyName("emulator_bios_subfolder")]
+    public Dictionary<string, string> EmulatorBiosSubfolder { get; set; }
+
+    public string ResolveBiosSubfolder(string systemSlug)
+    {
+        return EmulatorBiosSubfolder != null && !string.IsNullOrEmpty(systemSlug) && EmulatorBiosSubfolder.TryGetValue(systemSlug, out string subfolder)
+            ? subfolder
+            : null;
+    }
+
     // A file name, such as xboxdash.xbe. A zip in the system's firmware folder that holds this file
     // is unpacked into emulator_bios_path, folders included.
     [JsonPropertyName("emulator_bios_archive")]
@@ -857,6 +869,11 @@ public class EmulatorSettingField
     [JsonPropertyName("apply_on_launch")]
     public bool ApplyOnLaunch { get; set; }
 
+    // Start the config file, and its folder, when it is missing, such as a RetroArch core's options
+    // file before that core has ever run.
+    [JsonPropertyName("create_missing_file")]
+    public bool CreateMissingFile { get; set; }
+
     [JsonPropertyName("operating_systems")]
     public List<string> OperatingSystems { get; set; }
 
@@ -864,7 +881,17 @@ public class EmulatorSettingField
         ? operatingSystem != "android"
         : OperatingSystems.Contains(operatingSystem);
 
-    public string ResolveConfigFileRelativePath(string operatingSystem) => ResolveOsScopedValue(ConfigFileRelativePath, operatingSystem);
+    private const string HomeMacro = "{home}";
+
+    // {home} is the user's home folder, for an emulator that keeps a file there whatever its install folder.
+    public string ResolveConfigFileRelativePath(string operatingSystem)
+    {
+        string configFileRelativePath = ResolveOsScopedValue(ConfigFileRelativePath, operatingSystem);
+
+        return configFileRelativePath != null && configFileRelativePath.Contains(HomeMacro)
+            ? configFileRelativePath.Replace(HomeMacro, System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile))
+            : configFileRelativePath;
+    }
 
     public string ResolveConfigSection(string operatingSystem) => ResolveOsScopedValue(ConfigSection, operatingSystem);
 
@@ -1949,6 +1976,22 @@ public partial class EmulatorManager : Node
             }
 
             string configurationFilePath = Path.Combine(emulatorInstallDirectory, configFileRelativePath);
+
+            if (settingField.CreateMissingFile && !System.IO.File.Exists(configurationFilePath))
+            {
+                try
+                {
+                    System.IO.Directory.CreateDirectory(Path.GetDirectoryName(configurationFilePath));
+                    System.IO.File.WriteAllText(configurationFilePath, "");
+                }
+
+                catch (Exception exception)
+                {
+                    GD.PrintErr($"Could not start {configFileRelativePath} for {emulatorName}: {exception.Message}");
+                    continue;
+                }
+            }
+
             WriteSettingToConfigFile(configurationFilePath, settingField.ResolveConfigSection(operatingSystem), configKey, stringValue, stringValue);
             GD.Print($"Applied {emulatorName} setting {settingField.Id} = {stringValue} to {configFileRelativePath}.");
         }
@@ -2616,7 +2659,7 @@ public partial class EmulatorManager : Node
         return string.Join(" ", settingsArgumentParts);
     }
 
-    private string ApplyBiosArgumentsAndCopyFiles(string launchArguments, string firmwarePath, string emulatorInstallDirectory, EmulatorMeta emulatorMetadata, string currentOperatingSystem)
+    private string ApplyBiosArgumentsAndCopyFiles(string launchArguments, string firmwarePath, string emulatorInstallDirectory, EmulatorMeta emulatorMetadata, string currentOperatingSystem, string systemSlug)
     {
         if (!string.IsNullOrEmpty(firmwarePath))
         {
@@ -2629,6 +2672,13 @@ public partial class EmulatorManager : Node
             {
                 string biosSourceDirectoryPath = Path.GetDirectoryName(firmwarePath);
                 string emulatorBiosDirectoryPath = Path.GetFullPath(Path.Combine(emulatorInstallDirectory, emulatorMetadata.EmulatorBiosPath[currentOperatingSystem]));
+                string biosSubfolder = emulatorMetadata.ResolveBiosSubfolder(systemSlug);
+
+                if (!string.IsNullOrEmpty(biosSubfolder))
+                {
+                    emulatorBiosDirectoryPath = Path.GetFullPath(Path.Combine(emulatorBiosDirectoryPath, biosSubfolder));
+                }
+
                 CopyBiosFilesToEmulatorDirectory(biosSourceDirectoryPath, emulatorBiosDirectoryPath, emulatorMetadata.EmulatorBiosInclude);
             }
         }
@@ -3347,7 +3397,7 @@ public partial class EmulatorManager : Node
             string firmwarePath = ResolveFirmwarePath(game.System);
             await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem);
             await UnpackBiosArchive(emulatorMetadata, emulatorInstallDirectory, firmwarePath, currentOperatingSystem);
-            launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem);
+            launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem, game.System.Slug);
             launchArguments = AppendDynamicSettingsToArguments(launchArguments, mappedEmulatorName, emulatorMetadata);
             launchArguments = ApplyNetplayArguments(launchArguments, emulatorMetadata, game.System.Slug);
 
@@ -3655,7 +3705,7 @@ public partial class EmulatorManager : Node
                 string firmwarePath = ResolveFirmwarePath(currentGameSystem);
                 await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem);
                 await UnpackBiosArchive(emulatorMetadata, emulatorInstallDirectory, firmwarePath, currentOperatingSystem);
-                launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem);
+                launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem, currentGameSystem.Slug);
             }
 
             launchArguments = AppendDynamicSettingsToArguments(launchArguments, emulatorName, emulatorMetadata);
@@ -3702,13 +3752,16 @@ public partial class EmulatorManager : Node
             {"ngc", new List<string>{"dolphin"}},
             {"wii", new List<string>{"dolphin"}},
             {"snes", new List<string>{"retroarch", "snes9x"}},
+            {"sfam", new List<string>{"retroarch", "snes9x"}},
             {"n64", new List<string>{"gopher64", "retroarch"}},
             {"nes", new List<string>{"retroarch", "ares"}},
+            {"famicom", new List<string>{"retroarch", "ares"}},
             {"gb", new List<string>{"retroarch", "mGBA"}},
             {"gbc", new List<string>{"retroarch", "mGBA"}},
             {"gba", new List<string>{"retroarch", "mGBA"}},
             {"nds", new List<string>{"retroarch", "melonDS"}},
             {"new-nintendo-3ds", new List<string>{"azahar"}},
+            {"3ds", new List<string>{"azahar"}},
             {"psx", new List<string>{"retroarch", "duckstation"}},
             {"ps2", new List<string>{"pcsx2"}},
             {"ps3", new List<string>{"rpcs3"}},
@@ -3723,9 +3776,13 @@ public partial class EmulatorManager : Node
             {"dc", new List<string>{"flycast", "retroarch"}},
             {"saturn", new List<string>{"retroarch"}},
             {"game-gear", new List<string>{"retroarch"}},
+            {"gamegear", new List<string>{"retroarch"}},
             {"sg-1000", new List<string>{"retroarch"}},
+            {"sg1000", new List<string>{"retroarch"}},
             {"pce", new List<string>{"retroarch"}},
+            {"tg16", new List<string>{"retroarch"}},
             {"pcfx", new List<string>{"retroarch"}},
+            {"pc-fx", new List<string>{"retroarch"}},
             {"neogeoaes", new List<string>{"retroarch"}},
             {"neogeomvs", new List<string>{"retroarch"}},
             {"arcade", new List<string>{"retroarch"}},
@@ -3745,6 +3802,7 @@ public partial class EmulatorManager : Node
             {"wonderswan", new List<string>{"retroarch"}},
             {"wonderswan-color", new List<string>{"retroarch"}},
             {"virtual-boy", new List<string>{"retroarch"}},
+            {"virtualboy", new List<string>{"retroarch"}},
             {"3do", new List<string>{"retroarch"}},
             {"colecovision", new List<string>{"retroarch"}},
             {"intellivision", new List<string>{"retroarch"}},
@@ -3753,7 +3811,28 @@ public partial class EmulatorManager : Node
             {"c64", new List<string>{"retroarch"}},
             {"amiga", new List<string>{"retroarch"}},
             {"vectrex", new List<string>{"retroarch"}},
-            {"nintendo-dsi", new List<string>{"retroarch"}}
+            {"nintendo-dsi", new List<string>{"retroarch"}},
+            {"fds", new List<string>{"retroarch"}},
+            {"turbografx-cd", new List<string>{"retroarch"}},
+            {"supergrafx", new List<string>{"retroarch"}},
+            {"neo-geo-cd", new List<string>{"retroarch"}},
+            {"philips-cd-i", new List<string>{"retroarch"}},
+            {"amiga-cd32", new List<string>{"retroarch"}},
+            {"odyssey-2", new List<string>{"retroarch"}},
+            {"videopac-g7400", new List<string>{"retroarch"}},
+            {"dos", new List<string>{"retroarch"}},
+            {"atari-st", new List<string>{"retroarch"}},
+            {"atari8bit", new List<string>{"retroarch"}},
+            {"atari800", new List<string>{"retroarch"}},
+            {"zxs", new List<string>{"retroarch"}},
+            {"zx81", new List<string>{"retroarch"}},
+            {"acpc", new List<string>{"retroarch"}},
+            {"c128", new List<string>{"retroarch"}},
+            {"vic-20", new List<string>{"retroarch"}},
+            {"cpet", new List<string>{"retroarch"}},
+            {"sharp-x68000", new List<string>{"retroarch"}},
+            {"pc-8800-series", new List<string>{"retroarch"}},
+            {"pc-9800-series", new List<string>{"retroarch"}}
         };
     }
 

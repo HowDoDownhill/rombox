@@ -19,6 +19,7 @@
   },
   "relative_save_path": {
     "nes": "saves/Famicom",
+    "famicom": "saves/Famicom",
     "genesis": "saves/Mega Drive",
     "segacd": "saves/Mega CD",
     "sms": "saves/Master System",
@@ -53,6 +54,7 @@
   "launch_args_without_game": "--settings-file settings.bml --setting Paths/Saves=saves/",
   "system_flags": {
     "nes": "--system \"Famicom\"",
+    "famicom": "--system \"Famicom\"",
     "genesis": "--system \"Mega Drive\"",
     "segacd": "--system \"Mega CD\" --setting MegaCD/Firmware/BIOS.US=bios/bios_CD_U.bin --setting MegaCD/Firmware/BIOS.Japan=bios/bios_CD_J.bin --setting MegaCD/Firmware/BIOS.Europe=bios/bios_CD_E.bin",
     "sms": "--system \"Master System\"",

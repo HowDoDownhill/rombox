@@ -157,7 +157,7 @@ public static class LocalLibraryScanner
         ("dc", "Dreamcast", new[] { "dreamcast", "dc" }),
         ("sg-1000", "SG-1000", new[] { "sg-1000", "sg1000" }),
         ("pce", "TurboGrafx-16/PC Engine", new[] { "pcengine", "tg16", "turbografx16", "pce" }),
-        ("pcfx", "PC-FX", new[] { "pcfx" }),
+        ("pcfx", "PC-FX", new[] { "pcfx", "pc-fx" }),
         ("arcade", "Arcade", new[] { "arcade", "mame", "fbneo", "fba" }),
         ("neogeomvs", "Neo Geo", new[] { "neogeo", "neogeomvs" }),
         ("neo-geo-pocket", "Neo Geo Pocket", new[] { "ngp", "neo-geo-pocket" }),
@@ -176,7 +176,27 @@ public static class LocalLibraryScanner
         ("msx2", "MSX2", new[] { "msx2" }),
         ("c64", "Commodore 64", new[] { "c64" }),
         ("amiga", "Amiga", new[] { "amiga" }),
-        ("vectrex", "Vectrex", new[] { "vectrex" })
+        ("vectrex", "Vectrex", new[] { "vectrex" }),
+        ("fds", "Famicom Disk System", new[] { "fds", "famicomdisk" }),
+        ("turbografx-cd", "TurboGrafx-CD/PC Engine CD", new[] { "pcenginecd", "tg-cd", "tgcd", "turbografx-cd" }),
+        ("supergrafx", "PC Engine SuperGrafx", new[] { "supergrafx", "sgx" }),
+        ("neo-geo-cd", "Neo Geo CD", new[] { "neogeocd", "neo-geo-cd" }),
+        ("philips-cd-i", "Philips CD-i", new[] { "cdimono1", "cdi", "philips-cd-i" }),
+        ("amiga-cd32", "Amiga CD32", new[] { "amigacd32", "cd32", "amiga-cd32" }),
+        ("odyssey-2", "Odyssey 2/Videopac G7000", new[] { "odyssey2", "videopac", "odyssey-2" }),
+        ("videopac-g7400", "Videopac+ G7400", new[] { "videopacplus", "videopac-g7400" }),
+        ("dos", "MS-DOS", new[] { "dos", "msdos" }),
+        ("atari-st", "Atari ST", new[] { "atarist", "atari-st" }),
+        ("atari8bit", "Atari 8-bit", new[] { "atari800", "atarixe", "atari8bit" }),
+        ("zxs", "ZX Spectrum", new[] { "zxspectrum", "zxs", "spectrum" }),
+        ("zx81", "ZX81", new[] { "zx81" }),
+        ("acpc", "Amstrad CPC", new[] { "amstradcpc", "cpc", "acpc" }),
+        ("c128", "Commodore 128", new[] { "c128" }),
+        ("vic-20", "Commodore VIC-20", new[] { "vic20", "c20", "vic-20" }),
+        ("cpet", "Commodore PET", new[] { "pet", "cpet" }),
+        ("sharp-x68000", "Sharp X68000", new[] { "x68000", "sharp-x68000" }),
+        ("pc-8800-series", "NEC PC-8801", new[] { "pc88", "pc-8800-series" }),
+        ("pc-9800-series", "NEC PC-9801", new[] { "pc98", "pc-9800-series" })
     };
 
     // Files that sit beside games but are not games. .md stays out of this list: it is a Mega Drive ROM.
