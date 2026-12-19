@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "phoenixd123/sh3-pc",
   "name": "sh3-pc",
-  "game": "Silent Hill 3: Windows platform layer",
-  "origin": null,
+  "game": "Silent Hill 3",
+  "origin": "ps2",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "igdb_name": null,
     "flags": []
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

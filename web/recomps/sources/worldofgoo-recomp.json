@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "NoxiousGit/WorldOfGoo-Recomp",
+  "name": "WorldOfGoo-Recomp",
+  "game": "Android ARM64",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Android ARM64 static recompilation and portable builder for World of Goo.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "WorldOfGoo-Recomp-Builder-1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

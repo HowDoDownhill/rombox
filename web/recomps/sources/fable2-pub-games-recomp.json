@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Uplinkpro/fable2-pub-games-recomp",
+  "name": "fable2-pub-games-recomp",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Fable II Pub Games (XBLA) to PC with ReXGlue. No game files included.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "FablePubRecomp-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

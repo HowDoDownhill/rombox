@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "timftw21/nintendogs-recompilation",
+  "name": "nintendogs-recompilation",
+  "game": "Nintendogs: Best Friends",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "recompilation in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "A static recompilation of Nintendogs: Best Friends for the Nintendo DS.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "KennelSetup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "rules"
+}

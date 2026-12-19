@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "vini1264/TheDarkness-XEXRecomp",
+  "name": "TheDarkness-XEXRecomp",
+  "game": "Darkness",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "An unofficial PC port of The Darkness via static recompilation.",
+    "license": "MIT",
+    "stars": 13,
+    "release": "TheDarkness-XEXRecomp-V1",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "TheDarkness-XEXRecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

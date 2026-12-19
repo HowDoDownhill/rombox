@@ -1,0 +1,25 @@
+{
+  "status": "new",
+  "repo": "DraftmanCorp/Fairytale-Fights-Recomp.",
+  "name": "Fairytale-Fights-Recomp.",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "An unofficial native PC recompilation project for Fairytale Fights (2009), originally released for Xbox 360.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "0.2.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "FairyTale.Fight.Recomp.Launcher.0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

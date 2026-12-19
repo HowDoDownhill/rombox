@@ -1551,6 +1551,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "aardappelding/mcpe-0.7.6-pc-port": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "aaric/lvgl_port_pc": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -2599,6 +2603,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "acortes085/faceoff-port-pc": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "acosta3/image-decompressor": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -2733,6 +2741,10 @@
  },
  "adamcollinsytt-ops/decompiler": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "adamcolquhoun/creatures-2-decompilation": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "adamgcraig/greedyvectordecomposition": {
@@ -3087,6 +3099,10 @@
   "checked": "2026-12-18",
   "why": "no build"
  },
+ "aditya-fhz/recomposeplayground": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "aditya-ja1n/file-compression-and-decompression-repository": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -3221,6 +3237,10 @@
  },
  "adnan-sgits/file-compression-decompression-by-using-huffman-coding-algorithm": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "adnan-sgits/file-compression-decompression-tool-using-huffman-coding-algorithm": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "adnanhair-lgtm/mw2-recompiled-ios": {
@@ -3873,6 +3893,10 @@
  },
  "ahmad-nayfeh/frequency-decomposition-explorer": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "ahmadaccino/docuflare": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "ahmadalmazloum/emg_crosstalk_decomposition_workshop": {
@@ -6129,6 +6153,10 @@
  },
  "aligaettr/pc-build-portfolio": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "alihamed17/decomposition-and-analysis-of-spectral-data-using-deep-learning": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "aliibrahim123/recomputed": {
@@ -8945,6 +8973,10 @@
  },
  "ansgariusviando/34-days-body-recomposition": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "ansh200516/parallel-k-truss-decomposition-for-large-scale-network-analysis": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "ansh27ika/time-series-using-decomposition-technique-by-x-11-and-x-13-seasonality-adjustment-arima-model": {
@@ -12067,6 +12099,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "audrey-cn/hod-port": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "audrey-cn/srwog-md-android": {
   "checked": "2026-12-18",
   "why": "no build"
@@ -12727,6 +12763,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "ayusaniatussholihah/smic-smart-image-compressor-menggunakan-singular-value-decomposition": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "ayush-singh05/compressor-and-decompressor": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -13259,6 +13299,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "bandmo/dolphin-mister-native": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "bandoridatabase/decompress-pvrtc-python": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -13553,6 +13597,10 @@
  },
  "basilgrande/music-decompositon-to-play-on-coils": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "basiliskgravise/gta6-pc-version-port": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "basillmao/3dashdecompproject": {
@@ -14363,6 +14411,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "bennetscorn-star/framegenmagisk": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "benny-dreamly/city-folk-decomp": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -14437,6 +14489,10 @@
  },
  "berger-stefan/singularvaluedecomposition": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "berharapkerja-xd/sa-mp-pc-port": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "berightback0/thalium": {
@@ -14625,6 +14681,10 @@
  },
  "bfloat16/wasm_decompile_ida": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "bfmvjordy-droid/ssss-decomp": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "bfox9900/recompiler": {
@@ -15457,6 +15517,10 @@
  },
  "bizzaro10/oot-remake-rupee-trainer": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "bizzerowasnotavailable/cars2-nx": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "bizzerowasnotavailable/fnia-nx": {
@@ -18555,6 +18619,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "ccwav/vermillion3ds": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "cd3vane/thug2-recomp": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -18833,6 +18901,10 @@
  },
  "cenexusasia/pinoy-body-recomp": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "ceno/kanji-decomposition": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "centaurtailorsense/kingdom-guard": {
@@ -20223,6 +20295,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "chrisasma103/learn-with-pokemon-typing-adventure-recompilation": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "chrisc06/nfs-the-run-android-recomp": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -21041,6 +21117,10 @@
  },
  "cm-upadhyay/semantic-depth-decomposition": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "cm586x/re1-remake-recomp-android": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "cmaclell/cholesky_decomposer": {
@@ -22555,6 +22635,14 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "cradleum/interdomain-qos-routing-decomposition": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cradleum/online-qos-routing-decomposition": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "craft0421/arkgrid_gem_decompose_suggestion_system": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -23279,6 +23367,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "cullerecomp/pepsimanrecomp-android": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "cultofblue/mktrilogyn64recomp": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -23507,8 +23599,44 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "cyberbonzo/64th-street-native-ally": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/auto-modellista-ally": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/cadillacs-dinosaurs-build-kit": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "cyberbonzo/capcom-vs-snk2-eo-ally": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "cyberbonzo/daytona-usa-2-ally": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/dirt-devils-native": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/gt-advance-3-ally": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/jeremy-mcgrath-offroad-ally": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/karate-champ-native": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/metamorphic-force-native-ally": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "cyberbonzo/midnight-run-native": {
@@ -23517,6 +23645,46 @@
  },
  "cyberbonzo/rally-cross-ally": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "cyberbonzo/ridge-racer-type-4-ds": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/robocop2-native-ally": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/sega-rally-2-ally": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/sega-rally-netlink-ally": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/shox-rally-reinvented": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/sky-alert-hd": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/super-mario-3d-land-ally": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/vrally3-gba-ally": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/winning-run-collection": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "cyberbonzo/zero-team-native-ally": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "cybercentrecanada/assemblyline-service-dotnet-decompiler": {
@@ -24487,6 +24655,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "dankzonestudios/cv64recomp-vita": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "danlior/lu_decomposition": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -24501,6 +24673,10 @@
  },
  "danmarsden/moodle-local_recompletion": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "danmat10/top-gear-rally-2-decomp": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "danniygamdev/godot4-runtime-csv-localization": {
@@ -25747,6 +25923,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "debil-inks/strange-journey-recomp": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "debjyoti1995/compressor-decompressor": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -26711,6 +26891,10 @@
   "checked": "2026-12-18",
   "why": "no build"
  },
+ "derbeldumm/gnns-for-stabiliserdecomps": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "dereckfault99/actividad1decompu": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -26959,6 +27143,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "developwithahsan/apk-decomplier-online": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "developwithishfaq/decompiler": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -27025,6 +27213,10 @@
  },
  "devlify-marketplace/devlify-decompiler": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "devlify-software/devlify-decompiler": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "devlonnos/pam1_jetpack_recomposition": {
@@ -27561,6 +27753,10 @@
  },
  "didengren/task-decomposer": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "didge316/asura-rocknix": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "dieforice/vae_compression_decompression": {
@@ -28661,6 +28857,10 @@
  },
  "dodikibmi/ibmi-modernization-showcase": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "dodontommy/rose-garden": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "dogamedev5/recompose-restart": {
@@ -30195,6 +30395,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "dyuha322rus/fxc-decompl": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "dyutibhaba/java-decompilers": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -31159,6 +31363,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "ej-sanmartin/crystal-maze-decomp": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "ejajmahmud/agent-dynamic-subgoal-decomposer": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -31311,12 +31519,20 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "elderlich/ds2-decomp": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "elderlich/duel-links-decomp": {
   "checked": "2026-12-13",
   "why": "no build"
  },
  "eldonchen/stanford-oval-storm-cursor": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "eldoscomik-dev/text-compressor-decompressor": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "eldrago12/huffman_compress_decompress": {
@@ -33691,6 +33907,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "exgg199-dotcom/so-decompiler-android": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "exini/dicom-decompress": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -33889,6 +34109,10 @@
  },
  "faatthy/compression-and-decompression-image": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "fabegalo/native-projects": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "fabegalo/xone-native": {
@@ -34621,6 +34845,10 @@
  },
  "fcmartins/bpmn-decomposition": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "fdehonor/recomp-food-data": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "fdehonor/recomp-site": {
@@ -37351,6 +37579,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "gamerecomp/homm3recomp": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "gamerecomp/sackedrecomp": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -40049,6 +40281,10 @@
  },
  "gogo2464/realtek-firmware-decompilation": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "gogurtprime/sonic-2-recompiled": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "goilup/marioparty4pc": {
@@ -61639,6 +61875,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "liquidsnailstring/gta-6-pc-port-launcher": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "liquidspu/ape_escape_decomp": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -66143,6 +66383,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "mariomemes/sm64-pc-port-web": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "mariomui/angular-tour-of-heroes-with-mvp": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -69923,6 +70167,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "mitch030504/mariokartdx-decomp": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "mitch030504/tabletroopers-decomp": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -70417,6 +70665,10 @@
  },
  "moattic/abudecomp64": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "moattic/battletanxdecomp": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "moattic/ragewarsdecomp": {
@@ -72769,6 +73021,10 @@
  },
  "mysu-org/encore": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "myu-unix/myu-unix-phantasy-star-nova-macos-arm64": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "myunghoonjeon/dicomcleaner_decompile": {
@@ -76227,6 +76483,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "norther85/commandos-ammo-pack-recompilation-win11-mac": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "norther85/discworld-noir-recompilation": {
   "checked": "2026-12-18",
   "why": "no build"
@@ -76825,6 +77085,10 @@
  },
  "nvd123-yt/hitandrunrecomp": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "nvd123-yt/switch-recomp": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "nvd123-yt/switchrecomp-launcher": {
@@ -77827,6 +78091,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "otavix010/moh-european-assault-pc": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "otavix010/onimusha-3-pc": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -77841,6 +78109,10 @@
  },
  "outlineteamcreator-eng/pc-portabel": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "ovurrsl/recompdeck": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "owaissseeee/godhand-android-port": {
@@ -78131,6 +78403,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "peepums-de/dqm-dwm-recomp": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "peiyi-c/pch-portfolio": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -78243,6 +78519,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "pietrondo/trivarda": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "pipeknight/dirt3-apple-silicon-launcher": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -78253,6 +78533,10 @@
  },
  "pizzaklank/dreadout-2-recompiled-port": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "plastiquewind/batmanarkhamasylumrecomp": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "plastiquewind/batmanarkhamcityrecomp": {
@@ -78657,6 +78941,10 @@
  },
  "razielgod777/easy-ps1-decomp-recomp-": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "rcostanza/uprising-pc": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "rebelancap/goldeneye-recomp-ios": {
@@ -79607,6 +79895,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "sirwinstonchurchillthefirst/mario-and-sonic-london-2012-native": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "sirwinstonchurchillthefirst/mario-and-sonic-olympic-games-native": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -79617,6 +79909,10 @@
  },
  "sirwinstonchurchillthefirst/mario-kart-wii-native": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "sirwinstonchurchillthefirst/mario-party-8-native": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "sirwinstonchurchillthefirst/mario-party-9-native": {
@@ -79643,6 +79939,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "sirwinstonchurchillthefirst/pokemon-alpha-sapphire-native": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "sirwinstonchurchillthefirst/pokemon-ultra-moon-native": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -79653,6 +79953,10 @@
  },
  "sirwinstonchurchillthefirst/pokemon-x-native": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "sirwinstonchurchillthefirst/pokemon-y-native": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "sirwinstonchurchillthefirst/super-mario-all-stars-wii-native": {
@@ -80267,6 +80571,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "stoneexpertbend/cookie-run-kingdom": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "stranger0071/pcap-port-scan-analyzer": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -80579,6 +80887,30 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "thebabyhippo303/batallion-wars-recomp": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "thebabyhippo303/bionicle-heros-recomp": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "thebabyhippo303/cars-recomp-gc-bringup": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "thebabyhippo303/darkened-sky-recomp-bring-up": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "thebabyhippo303/finding-nemo-recomp-bringup": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
+ "thebabyhippo303/harvest-moon-awl-gc-recomp": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "thebabyhippo303/tnrps-declassified-recomp-survival-guide": {
   "checked": "2026-12-18",
   "why": "no build"
@@ -80855,6 +81187,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "truezardfadilah/gta6-pc-port": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "tryjumping1993/recomp-launcher": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -80885,6 +81221,10 @@
  },
  "twist84/ps2-web-recomp-old": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "tyfaly/gt5p-native-port": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "tylerl567/harry-potter-legacy-recompiled": {
@@ -80951,6 +81291,10 @@
   "checked": "2026-12-13",
   "why": "no build"
  },
+ "unbalanced69/kungfufightingrecomp": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "undecuple/paatii-neko": {
   "checked": "2026-12-13",
   "why": "no build"
@@ -80985,6 +81329,10 @@
  },
  "usrndee/pcc_portfolio": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "uswer1/enclaverecomp": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "uvindusl/nfsprostreet_online": {
@@ -81041,6 +81389,10 @@
  },
  "vamidi/scars-n64recomp": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "vamidi/tales-of-legendia-ps2recomp": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "vanshaj-online/pcb_portfolio": {
@@ -81141,6 +81493,10 @@
  },
  "victordmor/cm0102mac": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "victorgbd/mc3-remix-recomp": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "victorgbd/nfsmw-be-recomp": {
@@ -81933,6 +82289,10 @@
  },
  "zexyen/armoredcorerecomp": {
   "checked": "2026-12-13",
+  "why": "no build"
+ },
+ "zexyen/layered": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "zhangoneone/pcport": {

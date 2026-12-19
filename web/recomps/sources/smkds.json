@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "DerrickGold/SMKDS",
+  "name": "SMKDS",
+  "game": "Super Mario Kart",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "\"recompiled\" in:description"
+    ],
+    "description": "Super Mario Kart (SNES) Recompiled for OG NDS",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.2.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "SMKDS-v0.2.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

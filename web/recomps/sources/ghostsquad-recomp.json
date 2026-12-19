@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "KG2G/ghostsquad-recomp",
+  "name": "ghostsquad-recomp",
+  "game": "Ghost Squad",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Static recompilation of Ghost Squad (Sega Chihiro arcade) to native Windows and Linux. Features: widescreen · up to 8x resolution · Vulkan / OpenGL · IC cards · lightguns, Wiimotes and gamepads · DualSense adaptive triggers · recoil outputs · cheats. No game data included.",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "release": "v0.1.2",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "GhostSquad-recomp-windows-x64.exe",
+      "linux": "GhostSquad-recomp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

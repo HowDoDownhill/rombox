@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Cardas26/nx-pop2",
+  "name": "nx-pop2",
+  "game": null,
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:static-recompilation"
+    ],
+    "description": "Prince of Persia 2: The Shadow and the Flame (DOS) on the Nintendo Switch",
+    "license": "MIT",
+    "stars": 2,
+    "release": "v1.0.0",
+    "released": "2026-10-23",
+    "files": {
+      "windows": "nx-pop2-diagnostics.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "waiting": "not clearly a recomp or port"
+}

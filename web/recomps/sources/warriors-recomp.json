@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "neck0l/warriors-recomp",
+  "name": "warriors-recomp",
+  "game": "Warriors",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:pc-port",
+      "recomp in:name"
+    ],
+    "description": "Native Windows recompilation of The Warriors (original Xbox, EUR) with keyboard + mouse controls and on-screen PC prompts. Bring your own disc.",
+    "license": "MIT",
+    "stars": 1,
+    "release": "v0.2.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "Warriors-v0.2.0-host.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

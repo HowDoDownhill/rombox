@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/psx-vagrant-story",
+  "name": "psx-vagrant-story",
+  "game": "Vagrant Story",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"native port\" in:description"
+    ],
+    "description": "PC-native port of Vagrant Story (PS1, SLUS_010.40) built on psxport — vendors the CC0 rood-reverse decomp",
+    "license": "MIT",
+    "stars": 5,
+    "release": "v0.2.1",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Vagrant_Story_Revamped-v0.2.1-windows-x86_64.zip",
+      "linux": "Vagrant_Story_Revamped-v0.2.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "MoAttic/MonkeyWars",
+  "name": "MonkeyWars",
+  "game": "Turok: Rage Wars",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json",
+      "topic:recompilation"
+    ],
+    "description": "Turok: Rage Wars (1999) for the Nintendo 64, restored, modernized, and upscaled targeting Windows, Linux, and Android. Built from the decompilation.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "release": "v1.0.40",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "MonkeyWars-1.0.40-windows-x64.zip",
+      "linux": "MonkeyWars-1.0.40-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

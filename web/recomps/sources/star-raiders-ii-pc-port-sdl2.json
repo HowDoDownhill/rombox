@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "WildCatKnA/Star-Raiders-II-PC-Port-SDL2",
+  "name": "Star-Raiders-II-PC-Port-SDL2",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "Star Raiders II (ZX Spectrum) — разбор и PC-порт на SDL2",
+    "license": null,
+    "stars": 0,
+    "release": "initial",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "StarRaiders2_win_x86-64.zip",
+      "linux": "StarRaiders2_linux_x86-64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "q8fft/YuYu-Hakusho-Recomp",
+  "name": "YuYu-Hakusho-Recomp",
+  "game": null,
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Yu Yu Hakusho (Super Famicom, 1993) as a native Windows program by static recompilation, with its own engine and a modding studio. Bring your own cartridge.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v1.3",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "YuYu-Hakusho-1.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

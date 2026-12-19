@@ -1,0 +1,32 @@
+{
+  "status": "new",
+  "repo": "WeslieDE/AnotherLetsGoRecomp",
+  "name": "AnotherLetsGoRecomp",
+  "game": "Pokémon Let's Go Eevee/Pikachu by static",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "topic:recomp",
+      "recomp in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Hard fork of Let's Go Recomp: native PC port of Pokémon Let's Go Eevee/Pikachu by static recompilation (Windows + Linux AppImage)",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "v0.8.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "AnotherLetsGoRecomp-0.8.0-Windows-x64.zip",
+      "linux": "AnotherLetsGoRecomp-0.8.0-Linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

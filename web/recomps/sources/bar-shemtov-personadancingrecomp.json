@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "bar-shemtov/PersonaDancingRecomp",
+  "name": "PersonaDancingRecomp",
+  "game": "Apple Silicon",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Apple Silicon static recompilation tools for Persona 3: Dancing in Moonlight. Requires your own decrypted PS4 game files.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "release": "nightly",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "PersonaDancingRecomp-0.1.0-nightly-20261219-90bbf65.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "rules"
+}

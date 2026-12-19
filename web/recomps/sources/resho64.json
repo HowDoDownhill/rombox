@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "QuietClubGames/ReSho64",
+  "name": "ReSho64",
+  "game": "Samurai Shodown 64",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:.recomp.json",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Samurai Shodown 64 (SNK, 1997, Hyper Neo Geo 64) rebuilt for Windows: a static recompilation with widescreen, enhanced 3D and online play. Bring your own ROMs.",
+    "license": "NOASSERTION",
+    "stars": 23,
+    "release": "v0.1.6",
+    "released": "2026-12-05",
+    "files": {
+      "windows": "ReSho64-Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "rules"
+}

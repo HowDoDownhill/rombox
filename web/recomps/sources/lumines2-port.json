@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "AliGothenburg/Lumines2-Port",
+  "name": "Lumines2-Port",
+  "game": "Lumines II",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json"
+    ],
+    "description": "Native Windows port of Lumines II (PSP): interpreter and static recompiler in C++20. Bring your own disc. English / Turkish.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "release": "v0.1.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Lumines2-Port-0.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

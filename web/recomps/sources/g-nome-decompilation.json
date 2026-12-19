@@ -1,0 +1,26 @@
+{
+  "status": "new",
+  "repo": "rages4calm/g-nome-decompilation",
+  "name": "g-nome-decompilation",
+  "game": "G-NOME",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "decomp in:name",
+      "decompilation in:name"
+    ],
+    "description": "Static decompilation of G-NOME (7th Level, 1997): Ghidra 12.2 + REA pseudocode for 7th Level's 5 modules, the Rt script VM and resources. 98.327% executable-byte coverage; all 2,569 primary functions. Source only: no game binaries, CD image or third-party libraries.",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "g-nome-decompilation-v1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "console unknown"
+}

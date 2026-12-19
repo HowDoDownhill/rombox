@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "Dworr21/mkw-recomp-crashdump",
+  "name": "mkw-recomp-crashdump",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomp in:name"
+    ],
+    "description": "Crash dump for adriadam10/mkw-recomp#1299 (MKW Recomp 0.1.26, Intel Arc 140V, heap corruption 0xc0000374)",
+    "license": null,
+    "stars": 0,
+    "release": "v1",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "mkw.exe.3388.dmp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

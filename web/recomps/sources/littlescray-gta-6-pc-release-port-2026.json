@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "littlescray/GTA-6-PC-RELEASE-PORT-2026",
+  "name": "GTA-6-PC-RELEASE-PORT-2026",
+  "game": "GTA 6",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description"
+    ],
+    "description": "GTA 6 PC Port package for GTA6 and GTA VI — graphics presets, input mapping and portable structure. GTA 6, GTA6, GTA VI. Updated package.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "release": "December",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "gta6.setup.x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "rules"
+}

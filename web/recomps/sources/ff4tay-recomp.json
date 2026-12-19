@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ff4tay-pixel/ff4tay-recomp",
+  "name": "ff4tay-recomp",
+  "game": "Final Fantasy IV: The After Years",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recomp",
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "A native Windows version of Final Fantasy IV: The After Years (WiiWare), made by recompiling the game's code to run on a PC, with no emulator. It uses your own copy of the game: nothing of the game is included here or in the download.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "release": "v2026.12.18",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "FF4-The-After-Years-PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

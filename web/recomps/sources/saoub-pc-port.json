@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "jonathanhsa/saoub-pc-port",
+  "name": "saoub-pc-port",
+  "game": "Sword Art Online: Unleash Blading",
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "pc-port in:name",
+      "\"pc port\" in:name,description",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native Windows PC port of Sword Art Online: Unleash Blading (SAOUB:FORGE) via ARM64 static recompilation, with custom Rust launcher, spatial upscaling,   and offline bridge",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "SAOUB-Launcher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "console unknown"
+}

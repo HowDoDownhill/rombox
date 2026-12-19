@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Rockso85/Soulbrandt",
+  "name": "Soulbrandt",
+  "game": "Demon's Souls",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "filename:.recomp.json"
+    ],
+    "description": "Native UWP/Xbox port of Demon's Souls, built on Soulbrandt and ps3recomp",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "release": "v1.0.8.83",
+    "released": "2026-12-06",
+    "files": {
+      "windows": "Soulbrandt-Tool.exe"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

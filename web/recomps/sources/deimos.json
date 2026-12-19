@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Zexyen/Deimos",
+  "name": "Deimos",
+  "game": "Armored Core 2: Another Age",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "filename:recomplauncher.json",
+      "\"static recompilation\" in:description"
+    ],
+    "description": "Native PC static recompilation of Armored Core 2: Another Age (PS2, NTSC-U, SLUS-20249)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.3",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "AC2AA-PC-0.3-windows-x64.zip",
+      "linux": "AC2AA-PC-0.3-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "Neguchads/cpor-nds-recomp",
+  "name": "cpor-nds-recomp",
+  "game": "Castlevania: Portrait of Ruin for Nintendo DS,",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "topic:recompilation",
+      "recomp in:name",
+      "\"recompiled\" in:description"
+    ],
+    "description": "Castlevania: Portrait of Ruin for Nintendo DS, recompiled for Windows",
+    "license": null,
+    "stars": 2,
+    "release": "v0.1.0-alpha.1",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "CPOR-v0.1.0-alpha.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "rules"
+}
