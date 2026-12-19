@@ -35,6 +35,10 @@ RomBox never talks to ROMarr: ROMarr's key gives full control of it.
   those names into RomM slugs, for every console in the emulator map, and holds the name each
   console is sent under. "Nintendo 3DS" and "New Nintendo 3DS" both count as RomBox's
   `new-nintendo-3ds`. "TurboGrafx-16/PC Engine" is sent as "TurboGrafx-16", the name ROMarr knows.
+  The consoles RetroArch gained later (Famicom Disk System, PC Engine CD, SuperGrafx, Neo Geo CD,
+  CD-i, Amiga CD32, Odyssey 2, Videopac G7400, MS-DOS and the home computers) are sent under
+  IGDB's own name for each. Commodore 128 games come from IGDB as "Commodore C64/128/MAX" and are
+  requested as Commodore 64 games.
 - Status badges: green for "In your library" and "Added to the library", yellow for "Waiting for
   approval", indigo for "Approved, being found", red for "Turned down", grey for "Cancelled". A
   game shows "In your library" when the library has a game with the same IGDB id, or when the

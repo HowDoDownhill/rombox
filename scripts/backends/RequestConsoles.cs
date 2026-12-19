@@ -12,6 +12,10 @@ public static class RequestConsoles
 
     // Slug, the name RomBox shows, the name sent with a request, then every IGDB name for it.
     // The sent name is one ROMarr files into the matching console's folder.
+    // The emulator map also holds second slugs for consoles listed here: famicom, sfam, 3ds, gamegear,
+    // sg1000, tg16, pc-fx, virtualboy, atari800, and mame, mame-advmame, fbneo and fba for Arcade.
+    // Each plays whenever its listed twin plays, so one row covers both.
+    // IGDB lists Commodore 128 games under "Commodore C64/128/MAX", which is the c64 row.
     private static readonly (string Slug, string Name, string SendAs, string[] IgdbNames)[] Table =
     {
         ("nes", "Nintendo Entertainment System", "Nintendo Entertainment System", new[] { "Nintendo Entertainment System", "Family Computer", "NES", "Famicom" }),
@@ -66,7 +70,26 @@ public static class RequestConsoles
         ("msx2", "MSX2", "MSX2", new[] { "MSX2" }),
         ("c64", "Commodore 64", "Commodore C64/128/MAX", new[] { "Commodore C64/128/MAX", "Commodore 64" }),
         ("amiga", "Amiga", "Amiga", new[] { "Amiga", "Commodore Amiga" }),
-        ("vectrex", "Vectrex", "Vectrex", new[] { "Vectrex" })
+        ("vectrex", "Vectrex", "Vectrex", new[] { "Vectrex" }),
+        ("fds", "Famicom Disk System", "Family Computer Disk System", new[] { "Family Computer Disk System", "Famicom Disk System" }),
+        ("turbografx-cd", "TurboGrafx-CD", "Turbografx-16/PC Engine CD", new[] { "Turbografx-16/PC Engine CD", "TurboGrafx-CD", "PC Engine CD" }),
+        ("supergrafx", "PC Engine SuperGrafx", "PC Engine SuperGrafx", new[] { "PC Engine SuperGrafx", "SuperGrafx" }),
+        ("neo-geo-cd", "Neo Geo CD", "Neo Geo CD", new[] { "Neo Geo CD" }),
+        ("philips-cd-i", "Philips CD-i", "Philips CD-i", new[] { "Philips CD-i", "CD-i" }),
+        ("amiga-cd32", "Amiga CD32", "Amiga CD32", new[] { "Amiga CD32" }),
+        ("odyssey-2", "Odyssey 2", "Odyssey 2 / Videopac G7000", new[] { "Odyssey 2 / Videopac G7000", "Odyssey 2", "Videopac G7000" }),
+        ("videopac-g7400", "Videopac G7400", "Videopac G7400", new[] { "Videopac G7400", "Philips Videopac G7400" }),
+        ("dos", "MS-DOS", "DOS", new[] { "DOS", "MS-DOS" }),
+        ("atari-st", "Atari ST", "Atari ST/STE", new[] { "Atari ST/STE", "Atari ST" }),
+        ("atari8bit", "Atari 8-bit", "Atari 8-bit", new[] { "Atari 8-bit", "Atari 800" }),
+        ("zxs", "ZX Spectrum", "ZX Spectrum", new[] { "ZX Spectrum", "Sinclair ZX Spectrum" }),
+        ("zx81", "ZX81", "Sinclair ZX81", new[] { "Sinclair ZX81", "ZX81" }),
+        ("acpc", "Amstrad CPC", "Amstrad CPC", new[] { "Amstrad CPC" }),
+        ("vic-20", "Commodore VIC-20", "Commodore VIC-20", new[] { "Commodore VIC-20", "VIC-20" }),
+        ("cpet", "Commodore PET", "Commodore PET", new[] { "Commodore PET" }),
+        ("sharp-x68000", "Sharp X68000", "Sharp X68000", new[] { "Sharp X68000" }),
+        ("pc-8800-series", "NEC PC-88", "PC-8800 Series", new[] { "PC-8800 Series", "NEC PC-8800 Series", "PC-88" }),
+        ("pc-9800-series", "NEC PC-98", "PC-9800 Series", new[] { "PC-9800 Series", "NEC PC-9800 Series", "PC-98" })
     };
 
     private static readonly Regex Punctuation = new Regex("[^a-z0-9]+", RegexOptions.Compiled);
