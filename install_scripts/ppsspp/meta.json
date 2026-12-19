@@ -34,6 +34,13 @@
         "memstick/ppsspp/PSP/SAVEDATA"
       ],
       "macos": "home/.config/ppsspp/PSP/SAVEDATA"
+    },
+    "psp-minis": {
+      "default": [
+        "memstick/PSP/SAVEDATA",
+        "memstick/ppsspp/PSP/SAVEDATA"
+      ],
+      "macos": "home/.config/ppsspp/PSP/SAVEDATA"
     }
   },
   "launch_args_with_game": "--pause-menu-exit --escape-exit \"{rom_path}\"",

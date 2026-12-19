@@ -196,7 +196,25 @@ public static class LocalLibraryScanner
         ("cpet", "Commodore PET", new[] { "pet", "cpet" }),
         ("sharp-x68000", "Sharp X68000", new[] { "x68000", "sharp-x68000" }),
         ("pc-8800-series", "NEC PC-8801", new[] { "pc88", "pc-8800-series" }),
-        ("pc-9800-series", "NEC PC-9801", new[] { "pc98", "pc-9800-series" })
+        ("pc-9800-series", "NEC PC-9801", new[] { "pc98", "pc-9800-series" }),
+        ("psp-minis", "PlayStation Minis", new[] { "pspminis", "psp-minis" }),
+        ("naomi2", "Sega NAOMI 2", new[] { "naomi2" }),
+        ("naomigd", "Sega NAOMI GD-ROM", new[] { "naomigd" }),
+        ("stv", "Sega Titan Video", new[] { "stv" }),
+        ("swancrystal", "SwanCrystal", new[] { "swancrystal" }),
+        ("pocket-challenge-v2", "Pocket Challenge V2", new[] { "pcv2", "pocket-challenge-v2" }),
+        ("atari-xegs", "Atari XEGS", new[] { "xegs", "atarixegs", "atari-xegs" }),
+        ("amstrad-gx4000", "Amstrad GX4000", new[] { "gx4000", "amstrad-gx4000" }),
+        ("c16", "Commodore 16", new[] { "c16" }),
+        ("c-plus-4", "Commodore Plus/4", new[] { "plus4", "c-plus-4" }),
+        ("commodore-cdtv", "Commodore CDTV", new[] { "cdtv", "amigacdtv", "commodore-cdtv" }),
+        ("pc-8000", "NEC PC-8001", new[] { "pc80", "pc8000", "pc-8000" }),
+        ("timex-sinclair-2068", "Timex Sinclair 2068", new[] { "ts2068", "timex-sinclair-2068" }),
+        ("segacd32", "Sega CD 32X", new[] { "segacd32", "segacd32x" }),
+        ("sega-pico", "Sega Pico", new[] { "segapico", "sega-pico" }),
+        ("satellaview", "Satellaview", new[] { "satellaview" }),
+        ("pc-booter", "PC Booter", new[] { "pcbooter", "pc-booter" }),
+        ("pc-jr", "IBM PCjr", new[] { "pcjr", "pc-jr" })
     };
 
     // Files that sit beside games but are not games. .md stays out of this list: it is a Mega Drive ROM.

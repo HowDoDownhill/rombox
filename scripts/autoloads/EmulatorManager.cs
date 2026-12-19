@@ -3860,7 +3860,25 @@ public partial class EmulatorManager : Node
             {"cpet", new List<string>{"retroarch"}},
             {"sharp-x68000", new List<string>{"retroarch"}},
             {"pc-8800-series", new List<string>{"retroarch"}},
-            {"pc-9800-series", new List<string>{"retroarch"}}
+            {"pc-9800-series", new List<string>{"retroarch"}},
+            {"psp-minis", new List<string>{"ppsspp", "retroarch"}},
+            {"naomi2", new List<string>{"flycast", "retroarch"}},
+            {"naomigd", new List<string>{"flycast", "retroarch"}},
+            {"stv", new List<string>{"retroarch"}},
+            {"swancrystal", new List<string>{"retroarch"}},
+            {"pocket-challenge-v2", new List<string>{"retroarch"}},
+            {"atari-xegs", new List<string>{"retroarch"}},
+            {"amstrad-gx4000", new List<string>{"retroarch"}},
+            {"c16", new List<string>{"retroarch"}},
+            {"c-plus-4", new List<string>{"retroarch"}},
+            {"commodore-cdtv", new List<string>{"retroarch"}},
+            {"pc-8000", new List<string>{"retroarch"}},
+            {"timex-sinclair-2068", new List<string>{"retroarch"}},
+            {"segacd32", new List<string>{"retroarch"}},
+            {"sega-pico", new List<string>{"retroarch"}},
+            {"satellaview", new List<string>{"retroarch"}},
+            {"pc-booter", new List<string>{"retroarch"}},
+            {"pc-jr", new List<string>{"retroarch"}}
         };
     }
 

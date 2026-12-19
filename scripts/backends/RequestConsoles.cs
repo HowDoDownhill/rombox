@@ -16,6 +16,8 @@ public static class RequestConsoles
     // sg1000, tg16, pc-fx, virtualboy, atari800, and mame, mame-advmame, fbneo and fba for Arcade.
     // Each plays whenever its listed twin plays, so one row covers both.
     // IGDB lists Commodore 128 games under "Commodore C64/128/MAX", which is the c64 row.
+    // IGDB has no platform for psp-minis, naomi2, naomigd, stv, pocket-challenge-v2, atari-xegs, pc-8000,
+    // timex-sinclair-2068, pc-booter or pc-jr, so those consoles have no row and cannot be requested.
     private static readonly (string Slug, string Name, string SendAs, string[] IgdbNames)[] Table =
     {
         ("nes", "Nintendo Entertainment System", "Nintendo Entertainment System", new[] { "Nintendo Entertainment System", "Family Computer", "NES", "Famicom" }),
@@ -89,7 +91,15 @@ public static class RequestConsoles
         ("cpet", "Commodore PET", "Commodore PET", new[] { "Commodore PET" }),
         ("sharp-x68000", "Sharp X68000", "Sharp X68000", new[] { "Sharp X68000" }),
         ("pc-8800-series", "NEC PC-88", "PC-8800 Series", new[] { "PC-8800 Series", "NEC PC-8800 Series", "PC-88" }),
-        ("pc-9800-series", "NEC PC-98", "PC-9800 Series", new[] { "PC-9800 Series", "NEC PC-9800 Series", "PC-98" })
+        ("pc-9800-series", "NEC PC-98", "PC-9800 Series", new[] { "PC-9800 Series", "NEC PC-9800 Series", "PC-98" }),
+        ("swancrystal", "SwanCrystal", "SwanCrystal", new[] { "SwanCrystal" }),
+        ("amstrad-gx4000", "Amstrad GX4000", "Amstrad GX4000", new[] { "Amstrad GX4000", "GX4000" }),
+        ("c16", "Commodore 16", "Commodore 16", new[] { "Commodore 16", "C16" }),
+        ("c-plus-4", "Commodore Plus/4", "Commodore Plus/4", new[] { "Commodore Plus/4", "Plus/4" }),
+        ("commodore-cdtv", "Commodore CDTV", "Commodore CDTV", new[] { "Commodore CDTV", "CDTV" }),
+        ("segacd32", "Sega CD 32X", "Sega CD 32X", new[] { "Sega CD 32X", "Sega Mega-CD 32X" }),
+        ("sega-pico", "Sega Pico", "Sega Pico", new[] { "Sega Pico" }),
+        ("satellaview", "Satellaview", "Satellaview", new[] { "Satellaview" })
     };
 
     private static readonly Regex Punctuation = new Regex("[^a-z0-9]+", RegexOptions.Compiled);

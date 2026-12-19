@@ -82,7 +82,7 @@ default. It is created on first run:
 |---|---|---|
 | NES, SNES, Game Boy, GBC, GBA, DS, PS1, Genesis, Master System, Sega CD, 32X | RetroArch | the standalone emulator |
 | Saturn, Arcade, Neo Geo, Atari, PC Engine, MSX, C64, Amiga, WonderSwan, 3DO and more | RetroArch | |
-| Famicom Disk System, PC Engine CD, SuperGrafx, Neo Geo CD, CD-i, CD32, Odyssey 2, MS-DOS and the home computers in [Consoles RetroArch plays](#consoles-retroarch-plays) | RetroArch | |
+| Famicom Disk System, PC Engine CD, SuperGrafx, Neo Geo CD, CD-i, CD32, Odyssey 2, MS-DOS, the home computers and every other console in [Consoles RetroArch plays](#consoles-retroarch-plays) | RetroArch | |
 | GameCube, Wii | Dolphin | |
 | N64 | gopher64 | RetroArch |
 | 3DS (`3ds` and `new-nintendo-3ds`) | Azahar | |
@@ -90,8 +90,8 @@ default. It is created on first run:
 | Xbox | xbased | xemu |
 | Xbox 360 | Xenia Canary | Xenia Canary through Proton (Linux) |
 | PC (Windows) | none: games run directly, or through Proton on Linux | |
-| PSP | PPSSPP | RetroArch |
-| Dreamcast | Flycast | RetroArch |
+| PSP, PSP minis | PPSSPP | RetroArch |
+| Dreamcast, NAOMI, NAOMI 2, NAOMI GD-ROM, Atomiswave | Flycast | RetroArch |
 
 Keys are RomM platform slugs and values are emulator folder names under `install_scripts/`:
 
@@ -299,8 +299,26 @@ All of them are on the libretro build server for Windows, Linux, Mac (Intel and 
 | Sharp X68000 | `sharp-x68000` | PX68k | `iplrom.dat` and `cgrom.dat` in `system/keropi` | Inside the disk image |
 | NEC PC-88 | `pc-8800-series` | QUASI88 | `n88.rom` and `n88_0.rom`, with the optional others, in `system/quasi88` | `saves/<disk>.srm`, the changes to each disk |
 | NEC PC-98 | `pc-9800-series` | Neko Project II kai | `bios.rom`, `font.bmp` and the others in `system/np2kai`. It starts without them, and most games want them | Inside the disk image |
+| Sega Titan Video (ST-V) | `stv` | Kronos | `stvbios.zip`, kept zipped, in `system/kronos` | `saves/kronos/stv/<game>.ram` |
+| SwanCrystal | `swancrystal` | Beetle WonderSwan | none | `saves/<game>.srm` |
+| Pocket Challenge V2 | `pocket-challenge-v2` | Beetle WonderSwan | none | `saves/<game>.srm` |
+| Atari XEGS | `atari-xegs` | Atari800 | none; `ATARIXL.ROM` and `ATARIBAS.ROM` help a few games | Inside the disk image |
+| Amstrad GX4000 | `amstrad-gx4000` | Caprice32 | none | The console has no save memory |
+| Commodore 16 and Plus/4 | `c16`, `c-plus-4` | VICE xplus4 | none | Inside the disk image |
+| Commodore CDTV | `commodore-cdtv` | PUAE | `kick34005.A500` and `kick34005.CDTV` | `saves/<game>.nvr` |
+| NEC PC-8001 | `pc-8000` | QUASI88 | `n88n.rom`, with the PC-88 files, in `system/quasi88` | `saves/<disk>.srm`, the changes to each disk |
+| Timex Sinclair 2068 | `timex-sinclair-2068` | Fuse | none | Save states only |
+| Sega CD 32X | `segacd32` | PicoDrive | `bios_CD_U.bin`, `bios_CD_E.bin` or `bios_CD_J.bin`, for the game's region | `saves/<game>.srm` |
+| Sega Pico | `sega-pico` | PicoDrive | none | The console has no save memory |
+| Satellaview | `satellaview` | Snes9x | `BS-X.bin`, optional | `saves/<game>.srm` |
+| PC booter games | `pc-booter` | DOSBox Pure | none | Save states only |
+| IBM PCjr | `pc-jr` | DOSBox Pure | none | As MS-DOS |
 
 `3ds` plays in Azahar exactly as `new-nintendo-3ds` does, with the same saves.
+
+`psp-minis` plays in PPSSPP exactly as `psp` does, with the same saves. `naomi2` and `naomigd`
+play in Flycast exactly as `naomi` does. NAOMI 2 games need `naomi2.zip` and GD-ROM games need
+`naomi.zip` in the platform's firmware. In RetroArch both files go in `system/dc`.
 
 RomM's slugs `tg16`, `pc-fx`, `sg1000`, `gamegear` and `virtualboy` play exactly as RomBox's older
 `pce`, `pcfx`, `sg-1000`, `game-gear` and `virtual-boy` do, with the same cores and saves. The
@@ -316,6 +334,24 @@ ST game. It goes up to RomM with the saves of the ST game you played last.
 
 **Neo Geo CD.** NeoCD keeps one save file for every game unless its Per-Game Saves option is on.
 RomBox turns it on before each launch, so each game's save is its own file.
+
+**Choosing the machine.** A few consoles share a core with a bigger one, and the core starts as the
+bigger one. Open RetroArch's Quick Menu, then Core Options, and choose the machine. RetroArch keeps
+the choice for every game on that core, so change it back before you play the other console.
+
+| Console | Core option | Choose |
+|---|---|---|
+| Commodore CDTV | Model | `CDTV`. A game whose file name holds `CDTV` starts as a CDTV on its own; every other CD starts as a CD32 |
+| NEC PC-8001 | Basic mode | `N` |
+| Timex Sinclair 2068 | Model | `Timex TS2068` |
+| IBM PCjr | Emulated Graphics Chip | `PCjr` |
+| Amstrad GX4000 | Model | `6128+`, when a `.cpr` cartridge does not start |
+
+**ST-V.** Keep each game as its MAME `.zip`. Kronos needs OpenGL 4.3 and is built for Windows and
+Linux only.
+
+**PC booter games.** DOSBox Pure opens its start menu for a disk image. Choose `[BOOT IMAGE FILE]`
+there, then the graphics card the game expects.
 
 **MS-DOS.** Keep each game as a `.zip` or `.dosz` of its folder. DOSBox Pure keeps the game's
 changes beside it in `saves`. A game started from a bare `.exe` or `.bat` writes into the game's own

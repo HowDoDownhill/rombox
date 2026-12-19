@@ -40,13 +40,18 @@
     "philips-cd-i": "same_cdi/bios",
     "sharp-x68000": "keropi",
     "pc-8800-series": "quasi88",
-    "pc-9800-series": "np2kai"
+    "pc-9800-series": "np2kai",
+    "naomi2": "dc",
+    "naomigd": "dc",
+    "stv": "kronos",
+    "pc-8000": "quasi88"
   },
   "relative_save_path": {
     "default": "saves"
   },
   "sync_save_path": {
-    "philips-cd-i": "saves/same_cdi/nvram"
+    "philips-cd-i": "saves/same_cdi/nvram",
+    "stv": "saves/kronos/stv"
   },
   "preserve_on_reinstall": [
     "retroarch.cfg",
@@ -117,7 +122,8 @@
       "n64",
       "dc",
       "psp",
-      "philips-cd-i"
+      "philips-cd-i",
+      "psp-minis"
     ]
   },
   "launch_args_without_game": "--config retroarch.cfg",
@@ -547,6 +553,60 @@
     ],
     "pc-9800-series": [
       "np2kai"
+    ],
+    "psp-minis": [
+      "ppsspp"
+    ],
+    "naomi2": [
+      "flycast"
+    ],
+    "naomigd": [
+      "flycast"
+    ],
+    "stv": [
+      "kronos"
+    ],
+    "swancrystal": [
+      "mednafen_wswan"
+    ],
+    "pocket-challenge-v2": [
+      "mednafen_wswan"
+    ],
+    "atari-xegs": [
+      "atari800"
+    ],
+    "amstrad-gx4000": [
+      "cap32"
+    ],
+    "c16": [
+      "vice_xplus4"
+    ],
+    "c-plus-4": [
+      "vice_xplus4"
+    ],
+    "commodore-cdtv": [
+      "puae"
+    ],
+    "pc-8000": [
+      "quasi88"
+    ],
+    "timex-sinclair-2068": [
+      "fuse"
+    ],
+    "segacd32": [
+      "picodrive"
+    ],
+    "sega-pico": [
+      "picodrive"
+    ],
+    "satellaview": [
+      "snes9x"
+    ],
+    "pc-booter": [
+      "dosbox_pure"
+    ],
+    "pc-jr": [
+      "dosbox_pure"
     ]
   },
   "core_display_names": {
@@ -611,7 +671,8 @@
     "vice_xpet": "Commodore - PET (VICE xpet)",
     "px68k": "Sharp - X68000 (PX68k)",
     "quasi88": "NEC - PC-8000 / PC-8800 series (QUASI88)",
-    "np2kai": "NEC - PC-98 (Neko Project II Kai)"
+    "np2kai": "NEC - PC-98 (Neko Project II Kai)",
+    "vice_xplus4": "Commodore - PLUS/4 (VICE xplus4)"
   },
   "core_directory": {
     "windows": "cores",
