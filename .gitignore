@@ -86,6 +86,7 @@ AGENTS.md
 fetch.ps1
 scratch_*.json
 assets/local/
+assets/requests/
 
 recomplauncher/
 /recomps/

@@ -102,6 +102,7 @@ public partial class MainScene : Control
     public SystemJumpPopup systemJumpPopup;
     public ReleasePickerPopup releasePickerPopup;
     private ReleasePickerPopup recompPickerPopup;
+    private GameRequestPanel gameRequestPanel;
     public UiPanelStack panelStack = new UiPanelStack();
 
     // FishUI's overlays: questions, the quick panel and the radial menu. It reads its own input.
@@ -169,6 +170,17 @@ public partial class MainScene : Control
         recompPickerPopup.ReleaseChosen += OnRecompChosen;
         recompPickerPopup.Closed += OnReleasePickerClosed;
         panelStack.Register(recompPickerPopup);
+
+        gameRequestPanel = new GameRequestPanel
+        {
+            ClientFactory = () => GameRequestsClient.FromConfig(appInstance.configManager),
+            IsInLibrary = IsIgdbGameInLibrary,
+            LibraryCoverPath = LibraryCoverPath,
+            PlayableSystems = appInstance.emulatorManager.GetPlayableSystems,
+            ArtDirectory = appInstance.configManager.RequestArtPath
+        };
+        AddChild(gameRequestPanel);
+        panelStack.Register(gameRequestPanel);
 
         systemJumpPopup = new SystemJumpPopup();
         AddChild(systemJumpPopup);
@@ -240,6 +252,13 @@ public partial class MainScene : Control
                 startMenuPanel.getRecompButton.Pressed += OnGetRecompPressed;
                 startMenuPanel.AboutToOpen += UpdateRecompMenuOptions;
                 UpdateRecompMenuOptions();
+            }
+
+            if (startMenuPanel.requestGameButton != null)
+            {
+                startMenuPanel.requestGameButton.Pressed += OnRequestGamePressed;
+                startMenuPanel.AboutToOpen += UpdateRequestGameMenuOption;
+                UpdateRequestGameMenuOption();
             }
 
             if (startMenuPanel.choosePcProgramButton != null)
@@ -681,6 +700,20 @@ public partial class MainScene : Control
                 break;
             case "downloads": SectionHandler.ShowSection(MainSceneSectionHandler.Section.Downloads, false); break;
             case "start": ToggleStartMenu(); break;
+            case "requests": gameRequestPanel.OpenDiscover(); break;
+            case "my-requests": gameRequestPanel.OpenMyRequests(); break;
+            case "requests-search":
+            case "requests-detail":
+            case "requests-platform":
+                // --ui-capture-query=<words> is what the search types.
+                gameRequestPanel.OpenDiscover();
+                await ToSignal(GetTree().CreateTimer(1.5), SceneTreeTimer.SignalName.Timeout);
+                string requestQuery = CaptureArgument("--ui-capture-query=") ?? "chrono";
+
+                if (viewArgument.EndsWith("search")) await gameRequestPanel.CaptureSearchAsync(requestQuery);
+                else await gameRequestPanel.CaptureDetailAsync(requestQuery, viewArgument.EndsWith("platform"));
+
+                break;
             case "confirm": PopupHandler.OnUninstallEmulatorPressed(true); break;
             case "ring": ToggleQuickActions(); break;
             case "ring-chord":
@@ -762,6 +795,25 @@ public partial class MainScene : Control
         if (userArguments.Contains(LayoutCaptureControllerArgument))
         {
             SimulateControllerInput();
+        }
+
+        // --ui-capture-presses=ui_down,ui_accept presses those input actions in order, a moment apart.
+        if (CaptureArgument("--ui-capture-presses=") is string presses)
+        {
+            IsAutomatedInputRunning = true;
+
+            foreach (string action in presses.Split(',', StringSplitOptions.RemoveEmptyEntries))
+            {
+                await ToSignal(GetTree().CreateTimer(0.5), SceneTreeTimer.SignalName.Timeout);
+                SimulateAction(action.Trim());
+                await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
+                Control focusNow = GetViewport().GuiGetFocusOwner();
+                GD.Print($"[Capture] {action.Trim()} -> {focusNow?.GetType().Name} '{(focusNow as Button)?.Text}'");
+            }
+
+            await ToSignal(GetTree().CreateTimer(1.5), SceneTreeTimer.SignalName.Timeout);
+            Control focusOwner = GetViewport().GuiGetFocusOwner();
+            GD.Print($"[Capture] after presses focus is on {focusOwner?.GetType().Name} '{(focusOwner as Button)?.Text}' at {focusOwner?.GetPath()}");
         }
 
         await ToSignal(GetTree().CreateTimer(LayoutCaptureSettleSeconds - LayoutCaptureViewDelaySeconds), SceneTreeTimer.SignalName.Timeout);
@@ -1319,6 +1371,49 @@ public partial class MainScene : Control
                 OpenRecompPicker(RecompPickerPurpose.PlayWith);
                 return;
         }
+    }
+
+    // Request a Game shows once there is a request server and a login for it. With no address in
+    // Settings, the RomM server is asked for one, and the entry appears when it answers.
+    private async void UpdateRequestGameMenuOption()
+    {
+        ConfigManager config = appInstance.configManager;
+        startMenuPanel.requestGameButton.Visible = GameRequestsClient.IsConfigured(config);
+        await GameRequestsClient.DiscoverAsync(config);
+
+        if (IsInstanceValid(startMenuPanel) && IsInstanceValid(startMenuPanel.requestGameButton))
+        {
+            startMenuPanel.requestGameButton.Visible = GameRequestsClient.IsConfigured(config);
+        }
+    }
+
+    private void OnRequestGamePressed()
+    {
+        startMenuPanel?.Close();
+        gameRequestPanel.OpenDiscover();
+    }
+
+    // A RomM game's cover already on this machine, by its RomM id. A local library numbers its
+    // games differently, so it has none to offer.
+    private string LibraryCoverPath(long rommId)
+    {
+        if (appInstance.configManager.LibrarySource != LibrarySources.RomM || rommId <= 0 || rommId > int.MaxValue)
+        {
+            return null;
+        }
+
+        return GameListHandler?.ResolveExistingCoverPath((int)rommId);
+    }
+
+    // Whether a game with this IGDB id is in the library, on any console.
+    private bool IsIgdbGameInLibrary(string igdbId)
+    {
+        if (!long.TryParse(igdbId, out long id) || appInstance?.dataBus?.gameCache == null)
+        {
+            return false;
+        }
+
+        return appInstance.dataBus.gameCache.Values.Any(games => games != null && games.Any(game => game.IgdbId == id));
     }
 
     private void UpdateRecompMenuOptions()

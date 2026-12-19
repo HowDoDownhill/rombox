@@ -1,0 +1,118 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text.RegularExpressions;
+
+// The request server names consoles the way IGDB does ("Super Nintendo Entertainment System").
+// RomBox names them by RomM slug ("snes"). This table joins the two, for every console in the
+// emulator map, so the request screens only offer consoles RomBox can play.
+public static class RequestConsoles
+{
+    public sealed record Console(string Slug, string Name, string SendAs);
+
+    // Slug, the name RomBox shows, the name sent with a request, then every IGDB name for it.
+    // The sent name is one ROMarr files into the matching console's folder.
+    private static readonly (string Slug, string Name, string SendAs, string[] IgdbNames)[] Table =
+    {
+        ("nes", "Nintendo Entertainment System", "Nintendo Entertainment System", new[] { "Nintendo Entertainment System", "Family Computer", "NES", "Famicom" }),
+        ("snes", "Super Nintendo", "Super Nintendo Entertainment System", new[] { "Super Nintendo Entertainment System", "Super Famicom", "SNES" }),
+        ("n64", "Nintendo 64", "Nintendo 64", new[] { "Nintendo 64" }),
+        ("gb", "Game Boy", "Game Boy", new[] { "Game Boy" }),
+        ("gbc", "Game Boy Color", "Game Boy Color", new[] { "Game Boy Color" }),
+        ("gba", "Game Boy Advance", "Game Boy Advance", new[] { "Game Boy Advance" }),
+        ("nds", "Nintendo DS", "Nintendo DS", new[] { "Nintendo DS" }),
+        ("nintendo-dsi", "Nintendo DSi", "Nintendo DSi", new[] { "Nintendo DSi" }),
+        // RomBox plays every 3DS game through the New Nintendo 3DS console.
+        ("new-nintendo-3ds", "Nintendo 3DS", "Nintendo 3DS", new[] { "Nintendo 3DS", "New Nintendo 3DS" }),
+        ("ngc", "Nintendo GameCube", "Nintendo GameCube", new[] { "Nintendo GameCube", "GameCube" }),
+        ("wii", "Wii", "Wii", new[] { "Wii", "Nintendo Wii" }),
+        ("virtual-boy", "Virtual Boy", "Virtual Boy", new[] { "Virtual Boy" }),
+        ("psx", "PlayStation", "PlayStation", new[] { "PlayStation", "PlayStation 1", "Sony PlayStation" }),
+        ("ps2", "PlayStation 2", "PlayStation 2", new[] { "PlayStation 2" }),
+        ("ps3", "PlayStation 3", "PlayStation 3", new[] { "PlayStation 3" }),
+        ("ps4", "PlayStation 4", "PlayStation 4", new[] { "PlayStation 4" }),
+        ("psp", "PlayStation Portable", "PlayStation Portable", new[] { "PlayStation Portable", "PSP" }),
+        ("xbox", "Xbox", "Xbox", new[] { "Xbox" }),
+        ("xbox360", "Xbox 360", "Xbox 360", new[] { "Xbox 360" }),
+        ("genesis", "Sega Genesis", "Sega Mega Drive/Genesis", new[] { "Sega Mega Drive/Genesis", "Sega Genesis", "Sega Mega Drive" }),
+        ("sms", "Sega Master System", "Sega Master System/Mark III", new[] { "Sega Master System/Mark III", "Sega Master System" }),
+        ("game-gear", "Sega Game Gear", "Sega Game Gear", new[] { "Sega Game Gear", "Game Gear" }),
+        ("segacd", "Sega CD", "Sega CD", new[] { "Sega CD", "Sega Mega-CD" }),
+        ("sega32", "Sega 32X", "Sega 32X", new[] { "Sega 32X" }),
+        ("saturn", "Sega Saturn", "Sega Saturn", new[] { "Sega Saturn" }),
+        ("dc", "Dreamcast", "Dreamcast", new[] { "Dreamcast", "Sega Dreamcast" }),
+        ("sg-1000", "SG-1000", "SG-1000", new[] { "SG-1000" }),
+        // ROMarr knows this console as "TurboGrafx-16". IGDB's longer name reaches it as an unknown console.
+        ("pce", "TurboGrafx-16", "TurboGrafx-16", new[] { "TurboGrafx-16/PC Engine", "TurboGrafx-16", "PC Engine" }),
+        ("pcfx", "PC-FX", "PC-FX", new[] { "PC-FX" }),
+        ("neogeoaes", "Neo Geo AES", "Neo Geo AES", new[] { "Neo Geo AES" }),
+        ("neogeomvs", "Neo Geo MVS", "Neo Geo MVS", new[] { "Neo Geo MVS" }),
+        ("arcade", "Arcade", "Arcade", new[] { "Arcade" }),
+        ("naomi", "Sega NAOMI", "Sega NAOMI", new[] { "Sega NAOMI", "NAOMI" }),
+        ("atomiswave", "Atomiswave", "Atomiswave", new[] { "Atomiswave" }),
+        ("neo-geo-pocket", "Neo Geo Pocket", "Neo Geo Pocket", new[] { "Neo Geo Pocket" }),
+        ("neo-geo-pocket-color", "Neo Geo Pocket Color", "Neo Geo Pocket Color", new[] { "Neo Geo Pocket Color" }),
+        ("atari2600", "Atari 2600", "Atari 2600", new[] { "Atari 2600" }),
+        ("atari5200", "Atari 5200", "Atari 5200", new[] { "Atari 5200" }),
+        ("atari7800", "Atari 7800", "Atari 7800", new[] { "Atari 7800" }),
+        ("lynx", "Atari Lynx", "Atari Lynx", new[] { "Atari Lynx" }),
+        ("jaguar", "Atari Jaguar", "Atari Jaguar", new[] { "Atari Jaguar" }),
+        ("wonderswan", "WonderSwan", "WonderSwan", new[] { "WonderSwan" }),
+        ("wonderswan-color", "WonderSwan Color", "WonderSwan Color", new[] { "WonderSwan Color" }),
+        ("3do", "3DO", "3DO Interactive Multiplayer", new[] { "3DO Interactive Multiplayer", "3DO" }),
+        ("colecovision", "ColecoVision", "ColecoVision", new[] { "ColecoVision" }),
+        ("intellivision", "Intellivision", "Intellivision", new[] { "Intellivision" }),
+        ("msx", "MSX", "MSX", new[] { "MSX" }),
+        ("msx2", "MSX2", "MSX2", new[] { "MSX2" }),
+        ("c64", "Commodore 64", "Commodore C64/128/MAX", new[] { "Commodore C64/128/MAX", "Commodore 64" }),
+        ("amiga", "Amiga", "Amiga", new[] { "Amiga", "Commodore Amiga" }),
+        ("vectrex", "Vectrex", "Vectrex", new[] { "Vectrex" })
+    };
+
+    private static readonly Regex Punctuation = new Regex("[^a-z0-9]+", RegexOptions.Compiled);
+
+    private static readonly Dictionary<string, Console> ByName = BuildByName();
+
+    private static Dictionary<string, Console> BuildByName()
+    {
+        var byName = new Dictionary<string, Console>();
+
+        foreach (var entry in Table)
+        {
+            var console = new Console(entry.Slug, entry.Name, entry.SendAs);
+            byName.TryAdd(Fold(entry.Slug), console);
+            foreach (string name in entry.IgdbNames) byName.TryAdd(Fold(name), console);
+        }
+
+        return byName;
+    }
+
+    private static string Fold(string text) => Punctuation.Replace((text ?? "").Trim().ToLowerInvariant(), " ").Trim();
+
+    // Every slug the table covers.
+    public static IEnumerable<string> Slugs => Table.Select(entry => entry.Slug);
+
+    // The RomBox console for a platform name from the request server, or null when there is none.
+    public static Console Find(string platformName)
+    {
+        return string.IsNullOrWhiteSpace(platformName) ? null : ByName.GetValueOrDefault(Fold(platformName));
+    }
+
+    // The consoles RomBox can play this game on, in the order the server lists them, each once.
+    public static List<Console> Playable(IEnumerable<string> platformNames, ISet<string> playableSlugs)
+    {
+        var consoles = new List<Console>();
+        if (platformNames == null || playableSlugs == null) return consoles;
+
+        foreach (string name in platformNames)
+        {
+            Console console = Find(name);
+            if (console != null && playableSlugs.Contains(console.Slug) && consoles.All(known => known.Slug != console.Slug))
+            {
+                consoles.Add(console);
+            }
+        }
+
+        return consoles;
+    }
+}

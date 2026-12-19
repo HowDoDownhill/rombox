@@ -1062,7 +1062,7 @@ public partial class MainSceneGameListHandler
         });
     }
 
-    private string ResolveExistingCoverPath(int gameId)
+    public string ResolveExistingCoverPath(int gameId)
     {
         if (System.IO.File.Exists(CoverTwoDimensionalAssetPath(gameId)))
         {
