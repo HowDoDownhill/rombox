@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Loquendero-Dev/SH2-Remember-Edition",
   "name": "SH2-Remember-Edition",
-  "game": null,
+  "game": "Silent Hill 2",
   "origin": "vita",
   "igdb": null,
   "found": {
@@ -21,7 +21,18 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "fan-project",
+      "homebrew",
+      "port",
+      "ps-vita",
+      "psvita",
+      "silent-hill",
+      "silent-hill-2",
+      "unity",
+      "vita-homebrew"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

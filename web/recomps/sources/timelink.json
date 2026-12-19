@@ -23,6 +23,14 @@
     "flags": [
       "newest release is a pre-release",
       "console still on sale"
+    ],
+    "topics": [
+      "gpl-3-0",
+      "linux",
+      "static-recompilation",
+      "switch",
+      "vulkan",
+      "windows"
     ]
   },
   "prerelease": true,

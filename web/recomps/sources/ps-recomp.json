@@ -24,6 +24,19 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "emulation",
+      "odin",
+      "playstation",
+      "playstation2",
+      "ps1",
+      "ps2",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "webassembly",
+      "webgl"
     ]
   },
   "prerelease": true,

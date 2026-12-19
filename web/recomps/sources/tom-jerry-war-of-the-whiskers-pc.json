@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "osamalvzx/tom-jerry-war-of-the-whiskers-pc",
   "name": "tom-jerry-war-of-the-whiskers-pc",
-  "game": "Modern",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,7 +23,18 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "c-plus-plus",
+      "classic-games",
+      "dll-injection",
+      "game-modding",
+      "mods",
+      "pc-port",
+      "reverse-engineering",
+      "stability-patch",
+      "widescreen-fix"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

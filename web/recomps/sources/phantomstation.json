@@ -21,6 +21,16 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "nes",
+      "nintendo-64",
+      "playstation",
+      "playstation-2",
+      "recompilation",
+      "retro-gaming",
+      "super-nintendo",
+      "windows"
     ]
   },
   "prerelease": true,

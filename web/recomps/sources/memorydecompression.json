@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "aleksost/MemoryDecompression",
   "name": "MemoryDecompression",
   "game": null,
@@ -21,8 +21,9 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

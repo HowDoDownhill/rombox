@@ -22,7 +22,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "asterix",
+      "obelix",
+      "recomp",
+      "recompilation",
+      "rust",
+      "static",
+      "windows"
+    ]
   },
   "waiting": "console unknown"
 }

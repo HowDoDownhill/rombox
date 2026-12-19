@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "notquite28/gravity-rush-recomp",
   "name": "gravity-rush-recomp",
-  "game": null,
+  "game": "Gravity Rush",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

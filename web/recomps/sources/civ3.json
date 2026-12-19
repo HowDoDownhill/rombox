@@ -3,7 +3,7 @@
   "repo": "sp00nznet/civ3",
   "name": "civ3",
   "game": "Sid Meier's Civilization III: Conquests",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -25,7 +25,16 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "civilization",
+      "pcrecomp",
+      "preservation",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "win32"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

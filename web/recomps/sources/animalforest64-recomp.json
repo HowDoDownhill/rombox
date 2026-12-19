@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "luispolis124/AnimalForest64-Recomp",
   "name": "AnimalForest64-Recomp",
-  "game": null,
+  "game": "Animal Forest",
   "origin": "n64",
   "igdb": null,
   "found": {
@@ -21,7 +21,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "animal-crossing",
+      "animal-forest",
+      "decompilation",
+      "n64",
+      "nintendo-64",
+      "recompilation",
+      "splat"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

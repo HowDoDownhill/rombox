@@ -23,6 +23,18 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "android",
+      "back-to-nature",
+      "game-port",
+      "harvest-moon",
+      "linux",
+      "native-port",
+      "playstation",
+      "psx",
+      "static-recompilation",
+      "windows"
     ]
   },
   "waiting": "game unknown"

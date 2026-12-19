@@ -20,7 +20,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "recompilation",
+      "sonic-robo-blast-2",
+      "spanish",
+      "srb2",
+      "translation",
+      "espanol-ingles",
+      "espanol-latino"
+    ]
   },
   "waiting": "game unknown"
 }

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "lokus77/RedThreeVR",
   "name": "RedThreeVR",
-  "game": null,
+  "game": "PCVR Star Wars: Rogue Squadron III – Rebel Strike",
   "origin": "gc",
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": true,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
   "waiting": "not clearly a recomp or port"
 }

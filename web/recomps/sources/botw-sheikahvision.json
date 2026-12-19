@@ -23,6 +23,15 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "apple-vision-pro",
+      "botw",
+      "breath-of-the-wild",
+      "psvr2-controllers",
+      "static-recompilation",
+      "visionos",
+      "zelda"
     ]
   },
   "waiting": "game unknown"

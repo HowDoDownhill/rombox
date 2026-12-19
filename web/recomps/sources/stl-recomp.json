@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "cpressland/stl-recomp",
   "name": "stl-recomp",
-  "game": null,
+  "game": "Star Trek: Legacy",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

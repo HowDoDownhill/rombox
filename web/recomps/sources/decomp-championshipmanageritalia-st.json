@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "GRHOnline/Decomp_ChampionshipManagerItalia_ST",
   "name": "Decomp_ChampionshipManagerItalia_ST",
-  "game": "Atari ST game Championship Manager Italia",
+  "game": "Championship Manager Italia",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "assembly",
+      "atari-st",
+      "decompilation",
+      "m68k",
+      "football-manager",
+      "m68000"
+    ]
   },
   "waiting": "console unknown"
 }

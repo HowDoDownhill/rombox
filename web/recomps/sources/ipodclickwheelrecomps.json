@@ -22,7 +22,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "emulation",
+      "ipod",
+      "ipod-classic",
+      "recompilation"
+    ]
   },
   "waiting": "game unknown"
 }

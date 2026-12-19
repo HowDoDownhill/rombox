@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "danyboy666/DW7-recomp",
   "name": "DW7Recomp",
-  "game": null,
+  "game": "Dragon Warrior Vii",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

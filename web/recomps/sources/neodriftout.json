@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "sp00nznet/neodriftout",
   "name": "neodriftout",
   "game": "Neo Drift Out",
-  "origin": null,
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -25,7 +25,14 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "m68k",
+      "neo-geo",
+      "recompilation",
+      "static-recompilation",
+      "neo-drift-out"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Claude-Rays/agy-rays-decompiler-ghidra",
   "name": "agy-rays-decompiler-ghidra",
   "game": null,
@@ -21,8 +21,17 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "antigravity",
+      "claude",
+      "decompiler",
+      "gemini",
+      "ghidra",
+      "ghidra-extension",
+      "reverse-engineering"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "JKUL-png/decomposing-the-gain",
   "name": "decomposing-the-gain",
   "game": null,
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

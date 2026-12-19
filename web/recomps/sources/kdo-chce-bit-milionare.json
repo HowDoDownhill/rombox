@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "007hacky007/kdo-chce-bit-milionare",
   "name": "kdo-chce-bit-milionare",
-  "game": "Czech game Kdo chce bít milionáře",
+  "game": "Kdo chce bít milionáře",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

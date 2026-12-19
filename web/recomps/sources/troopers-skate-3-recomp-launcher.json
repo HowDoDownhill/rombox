@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Trooper-code/Troopers-Skate-3-Recomp-Launcher",
   "name": "Troopers-Skate-3-Recomp-Launcher",
   "game": null,
@@ -21,7 +21,20 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "csharp",
+      "dotnet-framework",
+      "game-launcher-software",
+      "launcher",
+      "modding-tools",
+      "recomp",
+      "settings-editor",
+      "skate3",
+      "skate3recomp",
+      "windows",
+      "winforms"
+    ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

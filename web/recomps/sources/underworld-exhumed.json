@@ -20,7 +20,18 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "dos",
+      "game-preservation",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "source-port",
+      "ultima",
+      "ultima-underworld"
+    ]
   },
   "waiting": "game unknown"
 }

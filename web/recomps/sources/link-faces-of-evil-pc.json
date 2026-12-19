@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "ByteDecompiler/link-faces-of-evil-pc",
   "name": "link-faces-of-evil-pc",
   "game": "Link: The Faces of Evil",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,14 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "cdi",
+      "link",
+      "reverse-engineering",
+      "decompilation",
+      "zelda"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

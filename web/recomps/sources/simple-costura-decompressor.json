@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "dr4k0nia/Simple-Costura-Decompressor",
   "name": "Simple-Costura-Decompressor",
   "game": null,
@@ -19,7 +19,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "costura-decompressor",
+      "csharp",
+      "costura",
+      "decompress-resources",
+      "fody-costura"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

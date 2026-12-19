@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "HerobrineTV/atlas-recomp",
   "name": "atlas-recomp",
-  "game": null,
+  "game": "Atlas",
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
   "waiting": "might be a launcher"
 }

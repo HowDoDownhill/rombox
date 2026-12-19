@@ -22,7 +22,13 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "recompilation",
+      "skate3",
+      "skateboarding",
+      "windows"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

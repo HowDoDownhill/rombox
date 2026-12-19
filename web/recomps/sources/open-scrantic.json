@@ -19,7 +19,29 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "disassembly",
+      "dynamix",
+      "johnny-castaway",
+      "nostalgia",
+      "reimplementation",
+      "retro",
+      "reverse-engineering",
+      "rust",
+      "screen-antics",
+      "screensaver",
+      "sierra",
+      "claude-code",
+      "rea",
+      "reverse-engineer-anything",
+      "rea-tools",
+      "game-preservation",
+      "linux",
+      "macos",
+      "retro-gaming",
+      "windows"
+    ]
   },
   "waiting": "console unknown"
 }

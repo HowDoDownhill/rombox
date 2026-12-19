@@ -19,7 +19,17 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "actionscript",
+      "avm1",
+      "decompilation",
+      "flash",
+      "flutter",
+      "game-preservation",
+      "reverse-engineering",
+      "swf"
+    ]
   },
   "waiting": "game unknown"
 }

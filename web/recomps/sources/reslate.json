@@ -22,6 +22,26 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "aot",
+      "clean-room",
+      "decomp",
+      "decompilation",
+      "dotnet",
+      "ghidra",
+      "mips",
+      "recomp",
+      "retrogaming",
+      "sdl3",
+      "static-recompilation",
+      "csharp",
+      "opengl",
+      "r3000a",
+      "vulkan",
+      "windows",
+      "gte",
+      "ryujit"
     ]
   },
   "prerelease": true,

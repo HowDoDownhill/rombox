@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Shy/BoktaiRecomp",
   "name": "BoktaiRecomp",
-  "game": "Boktai: The Sun Is in Your Hand,",
+  "game": "Boktai: The Sun Is in Your Hand",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

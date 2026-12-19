@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mstan/CDiMenuRecomp",
   "name": "CDiMenuRecomp",
-  "game": null,
-  "origin": null,
+  "game": "CD-i Menu",
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -21,8 +21,9 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

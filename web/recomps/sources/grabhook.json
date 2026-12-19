@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "diegolix29/Grabhook",
   "name": "Grabhook",
-  "game": "Fork of OOTR",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,8 +23,9 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

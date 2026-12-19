@@ -20,6 +20,29 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
-  }
+    "flags": [],
+    "topics": [
+      "fps",
+      "idtech4",
+      "quake",
+      "quake4",
+      "source-port",
+      "idtech",
+      "opengl",
+      "quake-engine",
+      "quake-game",
+      "vulkan",
+      "game-engine",
+      "steam-deck",
+      "sdl3",
+      "doom3",
+      "first-person-shooter",
+      "fps-game",
+      "id-software",
+      "linux-gaming",
+      "macos-gaming",
+      "retro-gaming"
+    ]
+  },
+  "waiting": "game unknown"
 }

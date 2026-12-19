@@ -21,6 +21,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "cpp",
+      "game-engine",
+      "reimplementation",
+      "reverse-engineering",
+      "rom-extraction",
+      "secret-of-evermore",
+      "snes",
+      "windows",
+      "retro-games"
     ]
   },
   "waiting": "not clearly a recomp or port"

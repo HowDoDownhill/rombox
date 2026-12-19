@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "marsinator358/luajit-decompiler-v2",
   "name": "luajit-decompiler-v2",
   "game": null,
@@ -21,7 +21,12 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "decompiler",
+      "lua",
+      "luajit"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

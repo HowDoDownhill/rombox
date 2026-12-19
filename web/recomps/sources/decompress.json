@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "lx0758/Decompress",
   "name": "Decompress",
   "game": null,
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

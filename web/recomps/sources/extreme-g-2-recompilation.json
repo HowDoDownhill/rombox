@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Darkluiside305/Extreme-G-2-Recompilation",
   "name": "Extreme-G-2-Recompilation",
-  "game": null,
+  "game": "Extreme-G 2",
   "origin": "n64",
   "igdb": null,
   "found": {
@@ -23,7 +23,8 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
   "waiting": "might be a launcher"

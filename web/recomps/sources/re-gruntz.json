@@ -21,6 +21,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "cpp",
+      "game-engine",
+      "gruntz",
+      "reimplementation",
+      "retro-gaming",
+      "reverse-engineering",
+      "wap32",
+      "windows-xp",
+      "retro-games"
     ]
   },
   "waiting": "not clearly a recomp or port"

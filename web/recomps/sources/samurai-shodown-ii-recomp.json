@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/Samurai-Shodown-II-Recomp",
   "name": "Samurai-Shodown-II-Recomp",
-  "game": null,
-  "origin": null,
+  "game": "Samurai Shodown II / Shin Samurai Spirits",
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

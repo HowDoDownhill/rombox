@@ -25,6 +25,18 @@
       "no license",
       "console still on sale",
       "only installers"
+    ],
+    "topics": [
+      "game-preservation",
+      "native-port",
+      "nintendo-switch",
+      "pc-port",
+      "pokemon-legends-arceus",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "vulkan",
+      "windows"
     ]
   },
   "waiting": "game unknown"

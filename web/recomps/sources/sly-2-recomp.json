@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "menaman123/Sly-2-Recomp",
   "name": "Sly-2-Recomp",
-  "game": "Sly Cooper 2 done through",
+  "game": "Sly Cooper 2",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
   "waiting": "console unknown"

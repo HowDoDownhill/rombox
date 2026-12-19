@@ -23,7 +23,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

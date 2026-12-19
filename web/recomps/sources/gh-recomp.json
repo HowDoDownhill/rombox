@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "GHRecomp/GH-Recomp",
   "name": "GH-Recomp",
-  "game": null,
+  "game": "Guitar Hero III, Metallica and Warriors of Rock",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

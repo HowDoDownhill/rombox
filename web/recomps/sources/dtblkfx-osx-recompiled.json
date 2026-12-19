@@ -20,7 +20,24 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "audio-plugin",
+      "auv2",
+      "cpp",
+      "fft",
+      "macos",
+      "spectral-processing",
+      "vst3",
+      "apple-silicon",
+      "audio-unit",
+      "dtblkfx",
+      "free-vst",
+      "frequency-shifter",
+      "intel-mac",
+      "macos-audio",
+      "vocoder"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

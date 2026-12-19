@@ -20,7 +20,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "game-preservation",
+      "recompilation",
+      "retro-gaming",
+      "sdl3",
+      "static-recompiler"
+    ]
   },
   "waiting": "game unknown"
 }

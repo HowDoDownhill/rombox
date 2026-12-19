@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "fearkov/zakuro",
   "name": "zakuro",
   "game": null,
@@ -20,7 +20,17 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "3ds",
+      "aot",
+      "emulator",
+      "hle",
+      "nintendo-3ds",
+      "recompilation",
+      "rust",
+      "vulkan"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

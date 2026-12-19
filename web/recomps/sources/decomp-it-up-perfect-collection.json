@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "bmbelo87/decomp-it-up-Perfect-Collection",
   "name": "decomp-it-up-Perfect-Collection",
-  "game": null,
+  "game": "Pump It Up Perfect Collection",
   "origin": "dos",
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "port of a PC game"
 }

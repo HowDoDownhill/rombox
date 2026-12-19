@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "22570994-creator/visual-aesthetic-decomposer",
   "name": "visual-aesthetic-decomposer",
   "game": null,
@@ -19,7 +19,13 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "ai-image-generation",
+      "codex",
+      "prompt-engineering",
+      "visual-aesthetics"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

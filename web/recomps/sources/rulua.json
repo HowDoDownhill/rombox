@@ -22,7 +22,16 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "lua",
+      "lua-language",
+      "lua-programming",
+      "lualang",
+      "rust",
+      "rust-lang",
+      "programming"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

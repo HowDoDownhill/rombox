@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "SilvioDiaz/mua3-pc-recomp",
   "name": "mua3-pc-recomp",
-  "game": null,
+  "game": "Marvel Ultimate Alliance 3",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

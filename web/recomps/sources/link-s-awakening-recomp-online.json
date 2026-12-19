@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "LegendarySavageGamer/Link-s-Awakening-Recomp-Online",
   "name": "Link-s-Awakening-Recomp-Online",
-  "game": null,
+  "game": "Link's Awakening",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

@@ -19,7 +19,29 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "compatibility-layer",
+      "direct3d-12",
+      "frame-pacing",
+      "leonida",
+      "leonida-gta6",
+      "portwatch",
+      "rdna4",
+      "rtx-dlss",
+      "rust-cli",
+      "shader-translator",
+      "static-recompilation",
+      "unified-memory",
+      "leonida-recomp",
+      "leonida-vulkan",
+      "recomp-launcher",
+      "victory-lineage",
+      "vram-budget",
+      "vulkan-translation",
+      "x86-64-runtime",
+      "leonida-pc-gta6"
+    ]
   },
   "waiting": "console unknown"
 }

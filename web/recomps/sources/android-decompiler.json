@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "j4ckson4800/android-decompiler",
   "name": "android-decompiler",
   "game": null,
@@ -20,7 +20,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "android",
+      "go",
+      "golang",
+      "protobuf",
+      "reverse-engineering"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

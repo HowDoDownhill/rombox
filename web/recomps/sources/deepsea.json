@@ -22,6 +22,14 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "decompilation",
+      "dolphin-emulator",
+      "gamecube",
+      "pc-port",
+      "static-recompilation",
+      "wind-waker"
     ]
   },
   "prerelease": true,

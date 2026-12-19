@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "chivien99999/Dark-Emblem",
   "name": "Dark-Emblem",
-  "game": "Dark Emblem —",
+  "game": "Dark Emblem",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,6 +21,15 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "dlss",
+      "fsr",
+      "recompiler",
+      "vulkan",
+      "windows",
+      "x86-64",
+      "dark-emblem"
     ]
   },
   "waiting": "console unknown"

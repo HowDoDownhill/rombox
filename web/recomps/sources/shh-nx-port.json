@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "gerisson1996/SHH-NX-PORT",
   "name": "SHH-NX-PORT",
-  "game": null,
+  "game": "Silent Hill: Homecoming",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

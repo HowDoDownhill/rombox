@@ -3,7 +3,7 @@
   "repo": "sp00nznet/civnet-recomp",
   "name": "civnet-recomp",
   "game": "Sid Meier's CivNet",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,15 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "civilization",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "win16"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

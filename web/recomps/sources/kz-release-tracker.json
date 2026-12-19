@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "kingpinzero/kz-release-tracker",
   "name": "kz-release-tracker",
   "game": null,
@@ -19,7 +19,13 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "recompilation",
+      "release",
+      "tracker"
+    ]
   },
-  "waiting": "not clearly a recomp or port"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

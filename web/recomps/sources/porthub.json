@@ -20,7 +20,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "game-launcher",
+      "launcher",
+      "linux",
+      "pc-ports",
+      "ship-of-harkinian",
+      "steam-deck",
+      "tauri",
+      "windows",
+      "zelda"
+    ]
   },
   "waiting": "game unknown"
 }

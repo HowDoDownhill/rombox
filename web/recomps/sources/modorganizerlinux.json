@@ -19,7 +19,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "linux",
+      "mod-organizer-2",
+      "modding",
+      "proton",
+      "steam"
+    ]
   },
   "waiting": "game unknown"
 }

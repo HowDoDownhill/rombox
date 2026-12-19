@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "omegakatana92/GundamBattleAssault2Recomp",
   "name": "GundamBattleAssault2Recomp",
-  "game": null,
+  "game": "Gundam Battle Assault 2",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

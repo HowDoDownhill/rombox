@@ -19,7 +19,18 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "android",
+      "halo",
+      "openxr",
+      "quest",
+      "virtual-reality",
+      "halo-ce",
+      "meta-quest",
+      "opence",
+      "sidequest"
+    ]
   },
   "waiting": "game unknown"
 }

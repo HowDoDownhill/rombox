@@ -20,7 +20,19 @@
     },
     "has_recomplauncher_json": true,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "animal-crossing",
+      "animal-crossing-new-horizons",
+      "dlss",
+      "fsr3",
+      "launcher",
+      "pc-port",
+      "recomplauncher",
+      "sdl3",
+      "vulkan",
+      "windows-x64"
+    ]
   },
   "waiting": "not clearly a recomp or port"
 }

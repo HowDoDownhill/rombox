@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "davidptrssvea/HOTD-Scarlet-Dawn-recomp",
   "name": "HOTD-Scarlet-Dawn-recomp",
-  "game": null,
+  "game": "House of The Dead Scarlet Dawn",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

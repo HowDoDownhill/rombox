@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "bonemeld/El1xr",
   "name": "El1xr",
-  "game": null,
+  "game": "El1xr: GTA VI",
   "origin": "xseries",
   "igdb": null,
   "found": {
@@ -21,6 +21,18 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "d3d12",
+      "emulator",
+      "gta-vi",
+      "gta6",
+      "rdna2",
+      "recompilation",
+      "rust",
+      "shader-translation",
+      "victory",
+      "xbox-series"
     ]
   },
   "waiting": "not clearly a recomp or port"

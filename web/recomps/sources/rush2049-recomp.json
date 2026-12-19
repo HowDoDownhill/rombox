@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Cris9870/rush2049-recomp",
   "name": "rush2049-recomp",
-  "game": null,
+  "game": "San Francisco Rush 2049",
   "origin": "dc",
   "igdb": null,
   "found": {
@@ -20,7 +20,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "android",
+      "dreamcast",
+      "game-port",
+      "recompilation",
+      "rush-2049",
+      "sdl3",
+      "sh4",
+      "static-recompilation",
+      "vulkan",
+      "san-francisco-rush"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

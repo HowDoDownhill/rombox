@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "jangviktor-web/FreeHand-Windows",
   "name": "FreeHand-Windows",
   "game": "microsoft/FreeHand AI agent. freehand.exe CLI + Electron desktop app",
@@ -21,8 +21,30 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "agent-harness",
+      "ai-agent",
+      "chinese",
+      "cli",
+      "desktop-app",
+      "electron",
+      "freehand",
+      "llm",
+      "pyinstaller",
+      "terminal",
+      "unofficial-port",
+      "windows",
+      "windows-x64",
+      "microsoft-freehand",
+      "bash",
+      "coding-agent",
+      "mcp",
+      "portable",
+      "python",
+      "simplified-chinese"
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "reason": "It's a program that was never a game. Only recomps of games are listed."
 }

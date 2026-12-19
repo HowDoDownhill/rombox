@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "JYRS20/foxhollow-uwp",
   "name": "foxhollow-uwp",
-  "game": null,
+  "game": "Star Fox Adventures",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

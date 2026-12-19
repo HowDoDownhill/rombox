@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "geralcinoj-ctrl/Celeste64-portmaster",
   "name": "Celeste64-portmaster",
-  "game": "Celeste 64 for PortMaster",
+  "game": "Celeste 64",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

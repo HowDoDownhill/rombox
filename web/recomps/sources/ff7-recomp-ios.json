@@ -3,7 +3,7 @@
   "repo": "eepykith/ff7-recomp-ios",
   "name": "ff7-recomp-ios",
   "game": "FF7Recomp",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -20,7 +20,18 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "ff7",
+      "ffnx",
+      "final-fantasy-vii",
+      "ios",
+      "iphone",
+      "iphone-duo",
+      "metal",
+      "recompilation",
+      "static-recompilation"
+    ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

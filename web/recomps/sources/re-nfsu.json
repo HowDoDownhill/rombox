@@ -3,7 +3,7 @@
   "repo": "maluramichael/re-nfsu",
   "name": "re-nfsu",
   "game": "Need for Speed: Underground",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -21,6 +21,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "cpp",
+      "directx9",
+      "game-engine",
+      "need-for-speed",
+      "racing-game",
+      "reimplementation",
+      "reverse-engineering",
+      "windows-xp",
+      "retro-games"
     ]
   },
   "waiting": "not clearly a recomp or port"

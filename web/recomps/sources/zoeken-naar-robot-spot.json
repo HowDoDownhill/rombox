@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Nostalgia_Realm/Zoeken-naar-Robot-Spot",
   "host": "gitlab.com",
   "name": "Zoeken-naar-Robot-Spot",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "reason": "It's a copy of github.com/NostalgiaRealm/Zoeken-naar-Robot-Spot, which has its own listing."
 }

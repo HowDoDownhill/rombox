@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "thebigredder/lm3-recomp",
   "name": "lm3-recomp",
-  "game": "Independent research into",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

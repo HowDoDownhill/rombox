@@ -3,7 +3,7 @@
   "repo": "NostalgiaRealm/Zoeken-naar-Robot-Spot",
   "name": "Zoeken-naar-Robot-Spot",
   "game": "Zoeken naar Robot Spot",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

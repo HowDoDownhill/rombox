@@ -22,6 +22,15 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "dlss",
+      "ocarina-of-time",
+      "rust",
+      "static-recompilation",
+      "vulkan",
+      "vulkan-1-4",
+      "mastersword"
     ]
   },
   "waiting": "console unknown"

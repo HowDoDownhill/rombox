@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "finalpantasy/ffx-rust",
   "name": "ffx-rust",
-  "game": "FFX HD Remaster rebuilt from the original game",
-  "origin": null,
+  "game": "FFX HD Remaster",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,8 +22,29 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "ffx",
+      "final-fantasy-x",
+      "game-modding",
+      "modding",
+      "reimplementation",
+      "reverse-engineering",
+      "rust",
+      "steam",
+      "decompilation",
+      "final-fantasy",
+      "fps-unlock",
+      "game-port",
+      "game-preservation",
+      "pc-port",
+      "rust-lang",
+      "static-recompilation",
+      "vr",
+      "windows",
+      "ffx-hd-remaster"
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

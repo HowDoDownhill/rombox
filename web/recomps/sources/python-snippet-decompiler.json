@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "extremecoders-re/python-snippet-decompiler",
   "name": "python-snippet-decompiler",
   "game": "Python bytecode",
@@ -19,7 +19,12 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompiler",
+      "python",
+      "python3"
+    ]
   },
-  "waiting": "console unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

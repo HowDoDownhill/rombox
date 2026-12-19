@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "OpenGP-dev/opengp-launcher",
   "name": "opengp-launcher",
   "game": null,
@@ -21,7 +21,22 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "cpp",
+      "launcher",
+      "mario-kart",
+      "mario-kart-arcade-gp",
+      "qt-quick",
+      "qt6",
+      "game-launcher",
+      "linux",
+      "macos",
+      "mario-kart-arcade-gp-2",
+      "recomp",
+      "static-recompilation",
+      "windows"
+    ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "aurelioochoa/re4mepc",
   "name": "re4mepc",
-  "game": "Android game",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -24,8 +24,22 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "emulation",
+      "linux",
+      "python",
+      "resident-evil",
+      "sdl2",
+      "unicorn-engine",
+      "reverse-engineering",
+      "android",
+      "game-preservation",
+      "mobile-game",
+      "pc-port",
+      "resident-evil-4-mobile"
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

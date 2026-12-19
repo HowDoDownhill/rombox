@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Elgeryy1/ocaso",
   "name": "ocaso",
   "game": null,
@@ -22,8 +22,19 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
+    ],
+    "topics": [
+      "gta-vi",
+      "gta6",
+      "larpcity",
+      "launcher",
+      "mod-manager",
+      "react",
+      "rust",
+      "tauri",
+      "windows"
     ]
   },
   "prerelease": true,
-  "waiting": "might be a launcher"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

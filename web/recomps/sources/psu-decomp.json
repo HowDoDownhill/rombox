@@ -23,7 +23,8 @@
       "no license",
       "newest release is a pre-release",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
   "waiting": "game unknown"

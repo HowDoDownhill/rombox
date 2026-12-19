@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kingzmanh/donkey-kong-country-pc-native",
   "name": "donkey-kong-country-pc-native",
-  "game": null,
-  "origin": "nes",
+  "game": "Donkey Kong Country",
+  "origin": "snes",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

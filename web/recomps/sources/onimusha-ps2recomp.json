@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
   "waiting": "game unknown"

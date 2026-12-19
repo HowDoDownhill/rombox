@@ -21,7 +21,23 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "3x-ui",
+      "cloudflare-pages",
+      "cloudflare-workers",
+      "durable-objects",
+      "pasarguard",
+      "solidlayer",
+      "sqlite",
+      "subflow",
+      "subscription-management",
+      "telegram-bot",
+      "telegram-mini-app",
+      "typescript",
+      "vpn-panel",
+      "subflow-cf"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

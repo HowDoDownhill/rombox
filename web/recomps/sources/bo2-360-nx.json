@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "AlvaroEPena/bo2-360-nx",
   "name": "bo2-360-nx",
-  "game": null,
+  "game": "Black Ops II",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -19,7 +19,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "black-ops-2",
+      "nintendo-switch",
+      "static-recompilation",
+      "switch-homebrew",
+      "xbox-360",
+      "zombies"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

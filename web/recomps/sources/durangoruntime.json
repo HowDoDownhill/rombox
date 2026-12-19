@@ -21,6 +21,13 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "halo-5",
+      "pc-port",
+      "windows",
+      "xbox-one",
+      "compatibility-layer"
     ]
   },
   "prerelease": true,

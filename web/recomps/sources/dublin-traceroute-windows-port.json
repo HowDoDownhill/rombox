@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "alkurdy/dublin-traceroute-windows-port",
   "name": "dublin-traceroute-windows-port",
   "game": null,
@@ -19,7 +19,20 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "ecmp",
+      "golang",
+      "mtr",
+      "multipath",
+      "network-diagnostics",
+      "networking",
+      "npcap",
+      "packet-crafting",
+      "traceroute",
+      "windows",
+      "nat-aware"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

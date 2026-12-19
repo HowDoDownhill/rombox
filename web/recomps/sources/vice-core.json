@@ -20,7 +20,18 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "amd-fsr",
+      "dx12",
+      "emulator",
+      "gta-6",
+      "gta-vi",
+      "low-vram",
+      "port",
+      "recomp",
+      "rust"
+    ]
   },
   "waiting": "game unknown"
 }

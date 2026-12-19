@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "oenderg/AltverZ-Darwin",
   "name": "AltverZ-Darwin",
-  "game": null,
+  "game": "PvZ2: Alternative UniverZ",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "ios",
+      "macos",
+      "plants-vs-zombies",
+      "plants-vs-zombies-2",
+      "pvz",
+      "pvz2",
+      "recomp",
+      "recompilation",
+      "windows",
+      "pvz-altverz"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

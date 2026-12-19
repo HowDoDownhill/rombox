@@ -3,7 +3,7 @@
   "repo": "DayvuJoness/nfs-undercover-mac",
   "name": "nfs-undercover-mac",
   "game": "Need for Speed: Undercover",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

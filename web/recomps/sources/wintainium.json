@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Ay1man2/Wintainium",
   "name": "Wintainium",
   "game": null,
@@ -19,7 +19,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "emudeck",
+      "emulation",
+      "github-releases",
+      "obtainium",
+      "obtainium-apps",
+      "powershell",
+      "powershell-script",
+      "updater-script",
+      "updater-tool",
+      "windows"
+    ]
   },
-  "waiting": "not clearly a recomp or port"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

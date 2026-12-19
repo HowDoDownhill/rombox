@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "agrofubris/conker-3d-stereo",
   "name": "conker-3d-stereo",
-  "game": null,
+  "game": "Conker's Bad Fur Day",
   "origin": "n64",
   "igdb": null,
   "found": {
@@ -19,7 +19,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "conker",
+      "leia-sr",
+      "n64",
+      "n64recomp",
+      "rt64",
+      "stereo-3d",
+      "stereoscopic-3d"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -22,6 +22,28 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "bloodborne",
+      "console-ui",
+      "controller-support",
+      "decompilation",
+      "emulation",
+      "game-launcher",
+      "game-library",
+      "game-ports",
+      "gamecube",
+      "god-of-war",
+      "n64recomp",
+      "nintendo-64",
+      "pc-ports",
+      "ps4",
+      "recompilation",
+      "retro-gaming",
+      "static-recompilation",
+      "windows",
+      "xbox-360",
+      "zelda"
     ]
   },
   "waiting": "game unknown"

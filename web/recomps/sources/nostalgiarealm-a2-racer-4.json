@@ -22,6 +22,16 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "decompilation",
+      "game-port",
+      "preservation",
+      "racing-game",
+      "reverse-engineering",
+      "threejs",
+      "webassembly",
+      "webgl"
     ]
   },
   "waiting": "console unknown"

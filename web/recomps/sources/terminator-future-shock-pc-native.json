@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "kingzmanh/terminator-future-shock-pc-native",
   "name": "terminator-future-shock-pc-native",
-  "game": "Terminator: Future Shock",
+  "game": "The Terminator: Future Shock",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

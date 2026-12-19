@@ -3,7 +3,7 @@
   "repo": "sp00nznet/win2000",
   "name": "win2000",
   "game": null,
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,6 +22,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "decompilation",
+      "linux",
+      "operating-system",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows",
+      "windows-2000"
     ]
   },
   "waiting": "game unknown"

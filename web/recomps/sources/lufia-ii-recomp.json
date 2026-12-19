@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aitorcachero/Lufia-II-Recomp",
   "name": "Lufia-II-Recomp",
-  "game": null,
+  "game": "Lufia II: Rise of the Sinistrals",
   "origin": "snes",
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kingzmanh/mortal-kombat-2-snes-pc-native",
   "name": "mortal-kombat-2-snes-pc-native",
-  "game": null,
+  "game": "Mortal Kombat II",
   "origin": "snes",
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

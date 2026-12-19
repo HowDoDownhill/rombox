@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "nxoblivion/NXOblivion",
   "name": "NXOblivion",
-  "game": null,
+  "game": "The Elder Scrolls IV: Oblivion",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -23,8 +23,16 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
+    ],
+    "topics": [
+      "homebrew",
+      "nintendo-switch",
+      "oblivion",
+      "rexglue",
+      "static-recompilation",
+      "xbox360"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

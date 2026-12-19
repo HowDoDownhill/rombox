@@ -22,6 +22,20 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "cpp",
+      "decompilation",
+      "game-port",
+      "gameloft",
+      "j2me",
+      "java-me",
+      "pc-port",
+      "prince-of-persia",
+      "remaster",
+      "reverse-engineering",
+      "widescreen",
+      "windows"
     ]
   },
   "waiting": "console unknown"

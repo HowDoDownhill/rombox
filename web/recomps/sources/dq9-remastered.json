@@ -23,6 +23,19 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "decompilation",
+      "godot",
+      "nintendo-ds",
+      "sdl2",
+      "static-recompilation",
+      "cpp",
+      "dq9",
+      "dqix",
+      "dragon-quest",
+      "reverse-engineering",
+      "dragon-quest-ix"
     ]
   },
   "prerelease": true,

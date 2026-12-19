@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "jessetbh/AkiLauncher",
   "name": "AkiLauncher",
   "game": null,
@@ -20,7 +20,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "game-preservation",
+      "launcher",
+      "n64",
+      "n64recomp",
+      "static-recompilation",
+      "windows",
+      "wrestling"
+    ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

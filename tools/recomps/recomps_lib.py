@@ -30,10 +30,15 @@ RECOMPLAUNCHER_LIST = "https://recomplauncher.com/pc-catalog.json"
 ORIGINS = {
     "n64", "x360", "xbox", "xone", "ps1", "ps2", "ps3", "ps4", "psp", "vita", "gc", "wii", "wiiu",
     "snes", "nes", "gb", "gbc", "gba", "ds", "3ds", "genesis", "segacd", "saturn", "dc", "arcade",
-    "pc", "dos", "sms", "gg", "pce", "neogeo", "atari2600", "jaguar", "3do", "switch", "switch2", "ps5", "xseries",
+    "pc", "dos", "sms", "gg", "pce", "neogeo", "neogeocd", "atari2600", "jaguar", "3do", "switch", "switch2", "ps5", "xseries",
     # RecompLauncher's list uses these too; mobile and other match no console in a library.
     "s32x", "vb", "cdi", "amiga", "mobile", "other",
 }
+
+# Listings RomBox leaves out on purpose (see "Left out until they change" in docs/RECOMPS-DESIGN.md).
+# They stay rejected whatever the rules or RecompLauncher's list say, and the review page never
+# shows them.
+LEFT_OUT = {"black-xberecomp", "sms-launcher", "infamousreborn", "super-mario-bros-remastered-public", "nx2navi"}
 
 
 def token():
@@ -124,6 +129,33 @@ class GitHub:
 
     def raw(self, url):
         return self._request(url, accept="application/octet-stream", raw=True)
+
+    def topics(self, repos):
+        """{repository: its topics, or None when it is gone} for many repositories, 100 a request
+        (GraphQL). A repository whose answer couldn't be read is left out."""
+        result = {}
+        repos = [repo for repo in repos if re.fullmatch(r"[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+", repo)]
+        for start in range(0, len(repos), 100):
+            chunk = repos[start:start + 100]
+            fields = "\n".join(
+                f'r{index}: repository(owner: {json.dumps(repo.split("/")[0])}, name: {json.dumps(repo.split("/")[1])}) '
+                "{ repositoryTopics(first: 20) { nodes { topic { name } } } }"
+                for index, repo in enumerate(chunk))
+            request = urllib.request.Request(
+                "https://api.github.com/graphql", data=json.dumps({"query": "query {" + fields + "}"}).encode(),
+                headers={"User-Agent": USER_AGENT, "Authorization": f"Bearer {self.token}"})
+            with urllib.request.urlopen(request, timeout=60) as response:
+                answer = json.load(response)
+            data = answer.get("data") or {}
+            gone = {error["path"][0] for error in answer.get("errors") or []
+                    if error.get("type") == "NOT_FOUND" and error.get("path")}
+            for index, repo in enumerate(chunk):
+                found = data.get(f"r{index}")
+                if found:
+                    result[repo] = [node["topic"]["name"] for node in found["repositoryTopics"]["nodes"]]
+                elif f"r{index}" in gone:
+                    result[repo] = None
+        return result
 
     def search(self, kind, query, limit=1000):
         """Yields search results. kind is code, repositories or issues."""
@@ -329,6 +361,13 @@ def repo_key(repo, host=None):
     """How a repository is told apart from others: its path, with the host unless it is GitHub."""
     host = (host or "github.com").lower()
     return repo.lower() if host == "github.com" else f"{host}/{repo.lower()}"
+
+
+def loose_key(repo):
+    """A repository's path with the punctuation taken out of its owner's name, to spot the same
+    project published on two hosts: "Nostalgia_Realm/KAO" and "NostalgiaRealm/KAO" give one key."""
+    owner, _, name = repo.lower().rpartition("/")
+    return f"{re.sub(r'[^a-z0-9]', '', owner)}/{name}"
 
 
 # ---- Source files ----

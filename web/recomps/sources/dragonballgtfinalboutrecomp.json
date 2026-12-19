@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mstan/DragonBallGTFinalBoutRecomp",
   "name": "DragonBallGTFinalBoutRecomp",
-  "game": null,
+  "game": "Dragon Ball GT: Final Bout",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

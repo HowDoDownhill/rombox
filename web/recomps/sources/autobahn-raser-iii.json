@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Nostalgia_Realm/Autobahn-Raser-III",
   "host": "gitlab.com",
   "name": "Autobahn-Raser-III",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "reason": "It's a copy of github.com/NostalgiaRealm/Autobahn-Raser-III, which has its own listing."
 }

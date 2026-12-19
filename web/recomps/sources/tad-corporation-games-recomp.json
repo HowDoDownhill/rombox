@@ -20,7 +20,28 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "arcade",
+      "emulation",
+      "game-modding-utility",
+      "level-editor",
+      "libretro",
+      "m68k",
+      "motorola-68000",
+      "recompiler",
+      "retro-gaming",
+      "romhacking",
+      "sprite-editor",
+      "static-recompilation",
+      "z80",
+      "cabal",
+      "toki",
+      "bloodbros",
+      "tad-corporation",
+      "multiplayer",
+      "netplay"
+    ]
   },
   "waiting": "game unknown"
 }

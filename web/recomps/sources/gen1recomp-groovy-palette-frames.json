@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "MadeinTaly/gen1recomp-groovy-palette-frames",
   "name": "gen1recomp-groovy-palette-frames",
   "game": null,
@@ -21,8 +21,18 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "game-mod",
+      "gameboy",
+      "gen1recomp",
+      "love2d",
+      "lua",
+      "mod",
+      "palette",
+      "pokemon"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "reason": "It's an add-on for another port (a mod, fix, patch, translation or installer). It has no game build of its own."
 }

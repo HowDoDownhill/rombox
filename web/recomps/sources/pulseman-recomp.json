@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "erikgaspar/pulseman-recomp",
   "name": "pulseman-recomp",
-  "game": null,
+  "game": "Pulseman",
   "origin": "genesis",
   "igdb": null,
   "found": {
@@ -23,7 +23,16 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "game-freak",
+      "mega-drive",
+      "pc-port",
+      "sega-genesis",
+      "static-recompilation",
+      "widescreen",
+      "pulseman"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

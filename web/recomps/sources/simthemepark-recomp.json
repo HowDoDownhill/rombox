@@ -3,7 +3,7 @@
   "repo": "sp00nznet/simthemepark-recomp",
   "name": "simthemepark-recomp",
   "game": "Sim Theme Park / Theme Park World",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "bullfrog",
+      "electronic-arts",
+      "game-preservation",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "theme-park-world",
+      "windows"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

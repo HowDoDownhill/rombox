@@ -21,6 +21,20 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "decompilation",
+      "electron",
+      "javascript",
+      "lunar-for-roblox",
+      "moonsworth",
+      "overwolf",
+      "reverse-engineering",
+      "roblox",
+      "lunar",
+      "lunarclient",
+      "lunarclient-launcher",
+      "robloxclient"
     ]
   },
   "waiting": "game unknown"

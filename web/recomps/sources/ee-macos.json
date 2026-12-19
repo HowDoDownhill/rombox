@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "maxgraf96/ee-macos",
   "name": "ee-macos",
-  "game": "your own GOG copy",
-  "origin": null,
+  "game": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -20,7 +20,13 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "apple-silicon",
+      "empire-earth",
+      "macos",
+      "static-recompilation"
+    ]
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

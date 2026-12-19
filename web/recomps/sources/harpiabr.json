@@ -22,6 +22,14 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "game-recompilation",
+      "gpl",
+      "hookshot",
+      "static-recompilation",
+      "vulkan",
+      "windows"
     ]
   },
   "waiting": "game unknown"

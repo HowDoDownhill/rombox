@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/Metal-Slug-3-Recomp",
   "name": "Metal-Slug-3-Recomp",
   "game": "Metal Slug 3",
-  "origin": null,
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

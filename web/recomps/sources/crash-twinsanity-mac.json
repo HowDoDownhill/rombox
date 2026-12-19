@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "HAB3X/Crash-Twinsanity-Mac",
   "name": "Crash-Twinsanity-Mac",
-  "game": null,
+  "game": "Crash Twinsanity",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -21,7 +21,21 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "apple-silicon",
+      "crash-bandicoot",
+      "crash-twinsanity",
+      "decompilation",
+      "game-preservation",
+      "mac-port",
+      "macos",
+      "native-port",
+      "pc-port",
+      "playstation2",
+      "ps2",
+      "twinsanity"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

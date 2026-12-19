@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "hillkahill/Source-Code-Decompiler",
   "name": "Source-Code-Decompiler",
   "game": null,
@@ -21,7 +21,16 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "code",
+      "decompiler",
+      "files",
+      "open",
+      "open-source",
+      "source",
+      "tool"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/Gaia-Crusaders-Recomp",
   "name": "Gaia-Crusaders-Recomp",
-  "game": null,
+  "game": "Gaia Crusaders",
   "origin": "arcade",
   "igdb": null,
   "found": {
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

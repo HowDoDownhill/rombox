@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "neonportgta/NeonPort",
   "name": "NeonPort",
-  "game": "NEONPORT  GRAND THEFT AUTO VI —",
+  "game": "NEONPORT  GRAND THEFT AUTO VI",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

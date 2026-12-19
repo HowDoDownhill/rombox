@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "SirL0LL0/TotalChaosAGA711Recomp",
   "name": "TotalChaosAGA711Recomp",
   "game": "Total Chaos AGA 7.11",
-  "origin": null,
+  "origin": "amiga",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

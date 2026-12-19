@@ -25,6 +25,13 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "3ds",
+      "paper",
+      "papermario",
+      "recompilation",
+      "xy-project"
     ]
   },
   "waiting": "game unknown"

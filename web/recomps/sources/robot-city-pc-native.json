@@ -3,7 +3,7 @@
   "repo": "kingzmanh/robot-city-pc-native",
   "name": "robot-city-pc-native",
   "game": "Isaac Asimov's Robot City",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

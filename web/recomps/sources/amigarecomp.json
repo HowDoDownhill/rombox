@@ -3,7 +3,7 @@
   "repo": "moechofe/AmigaRecomp",
   "name": "AmigaRecomp",
   "game": null,
-  "origin": null,
+  "origin": "amiga",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "amiga",
+      "games",
+      "recomp",
+      "retro-gaming",
+      "ai-coding"
+    ]
   },
   "waiting": "game unknown"
 }

@@ -20,7 +20,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "gamecube",
+      "modding",
+      "native-port",
+      "pc-port",
+      "pokemon-colosseum",
+      "windows"
+    ]
   },
   "waiting": "game unknown"
 }

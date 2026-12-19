@@ -21,6 +21,16 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "apple-silicon",
+      "game-launcher",
+      "homebrew",
+      "macos",
+      "metal",
+      "nxnative",
+      "recompilation",
+      "swiftui"
     ]
   },
   "waiting": "game unknown"

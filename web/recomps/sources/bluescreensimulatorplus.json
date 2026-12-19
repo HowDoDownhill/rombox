@@ -19,7 +19,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "bluescreen",
+      "bsod",
+      "prank",
+      "simulator",
+      "windows"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

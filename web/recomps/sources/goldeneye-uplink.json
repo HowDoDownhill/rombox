@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Joshspeakman/goldeneye-uplink",
   "name": "goldeneye-uplink",
-  "game": null,
+  "game": "GoldenEye 007",
   "origin": "n64",
   "igdb": null,
   "found": {
@@ -21,7 +21,21 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "co-op",
+      "decompilation",
+      "goldeneye-007",
+      "linux",
+      "macos",
+      "n64",
+      "netplay",
+      "nintendo-64",
+      "online-multiplayer",
+      "pc-port",
+      "split-screen",
+      "windows"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "HunterOn20/GBA-Launcher",
   "name": "GBA-Launcher",
   "game": null,
@@ -21,7 +21,14 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "gba",
+      "jogos",
+      "linux",
+      "recompilation",
+      "windows"
     ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

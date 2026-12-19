@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "DesignWithTommy/i95-GTA6-PC-Launcher",
   "name": "i95-GTA6-PC-Launcher",
   "game": null,
@@ -19,7 +19,29 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "compatibility-layer",
+      "d3d12",
+      "directx12",
+      "grand-theft-auto-vi",
+      "gta-6-pc",
+      "gta-vi",
+      "gta6",
+      "rust",
+      "windows",
+      "xbox-series-x",
+      "xbox-series-s",
+      "gta-6",
+      "gta6-pc",
+      "game-launcher",
+      "grand-theft-auto-6",
+      "gta-vi-pc",
+      "gta6-launcher",
+      "gta6-pc-port",
+      "xbox-emulator",
+      "xbox-to-pc"
+    ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

@@ -23,6 +23,15 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "abandonware",
+      "decompilation",
+      "recompilation",
+      "reverse-engineering",
+      "uprising-join-or-die",
+      "retro-game",
+      "retrogaming"
     ]
   },
   "waiting": "game unknown"

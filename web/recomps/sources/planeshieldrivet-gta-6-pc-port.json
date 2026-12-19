@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "PlaneShieldRivet/gta-6-pc-port",
   "name": "gta-6-pc-port",
   "game": "GTA 6 Vice City",
@@ -22,8 +22,9 @@
     "has_recomplauncher_json": false,
     "igdb_name": null,
     "flags": [
-      "only installers"
+      "only installers",
+      "repository gone"
     ]
   },
-  "waiting": "console unknown"
+  "reason": "Its repository is no longer on GitHub."
 }

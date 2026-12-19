@@ -3,7 +3,7 @@
   "repo": "ps4star/WeissRecomp",
   "name": "WeissRecomp",
   "game": null,
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "game unknown"
 }

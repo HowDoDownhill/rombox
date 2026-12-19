@@ -23,7 +23,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "densha-de-go",
+      "denshadego",
+      "r36h",
+      "r36s",
+      "recompilation",
+      "static-recompilation"
+    ]
   },
   "waiting": "console unknown"
 }

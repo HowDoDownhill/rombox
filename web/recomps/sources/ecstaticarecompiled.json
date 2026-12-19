@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "spacefarergames/EcstaticaRecompiled",
   "name": "EcstaticaRecompiled",
-  "game": "Ecstatica 1 and Ecstatica 2 that runs",
+  "game": "Ecstatica 1 and Ecstatica 2",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,6 +23,12 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "decompilation",
+      "recompilation",
+      "retrogaming",
+      "ecstatica"
     ]
   },
   "prerelease": true,

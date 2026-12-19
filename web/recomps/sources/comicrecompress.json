@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "maxpiva/ComicRecompress",
   "name": "ComicRecompress",
   "game": null,
@@ -19,7 +19,17 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "ai",
+      "chainner",
+      "jpeg-xl",
+      "recompression",
+      "jpeg-artifact-removal",
+      "comics",
+      "manga",
+      "manhwa"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

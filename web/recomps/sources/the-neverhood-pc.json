@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "kingzmanh/the-neverhood-pc",
   "name": "the-neverhood-pc",
-  "game": null,
+  "game": "The Neverhood",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,8 +23,9 @@
       "no license",
       "newest release is a pre-release",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

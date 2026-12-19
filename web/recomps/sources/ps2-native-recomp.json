@@ -20,7 +20,22 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "playstation-2",
+      "ps2",
+      "recompilation",
+      "static-recompilation",
+      "wgpu",
+      "windows",
+      "cpp",
+      "emulation",
+      "linux",
+      "playstation2",
+      "recompiler",
+      "retro-gaming",
+      "webgpu"
+    ]
   },
   "waiting": "game unknown"
 }

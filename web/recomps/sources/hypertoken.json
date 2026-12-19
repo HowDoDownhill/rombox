@@ -24,6 +24,20 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "cpp",
+      "emulation",
+      "linux",
+      "playstation-2",
+      "playstation2",
+      "ps2",
+      "recomp",
+      "recompilation",
+      "recompiler",
+      "retro-gaming",
+      "static-recompilation",
+      "windows"
     ]
   },
   "waiting": "game unknown"

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "icey9527/ProjectSylpheedRecomp",
   "name": "ProjectSylpheedRecomp",
-  "game": null,
+  "game": "Project Sylpheed",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -21,7 +21,13 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "rexglue",
+      "rexglue-recomp",
+      "static-recomp",
+      "xbox360"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

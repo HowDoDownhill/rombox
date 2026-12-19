@@ -19,7 +19,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "dpi",
+      "flatpak",
+      "gaming-mouse",
+      "linux",
+      "pyside6",
+      "redragon",
+      "reverse-engineering",
+      "rgb",
+      "cobra-m711",
+      "paw3327"
+    ]
   },
   "waiting": "game unknown"
 }

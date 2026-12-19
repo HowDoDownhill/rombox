@@ -23,6 +23,26 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "blam-engine",
+      "engine-development",
+      "halo",
+      "halo-2",
+      "recompilation",
+      "linux",
+      "macos",
+      "original-xbox",
+      "reverse-engineering",
+      "rust",
+      "static-recompilation",
+      "wgpu",
+      "xbox-live",
+      "halo-3",
+      "halo-combat-evolved",
+      "modding-tools",
+      "openxr",
+      "virtual-reality"
     ]
   },
   "prerelease": true,

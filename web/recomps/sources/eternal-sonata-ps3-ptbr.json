@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "dhverso/eternal-sonata-ps3-ptbr",
   "name": "eternal-sonata-ps3-ptbr",
   "game": null,
@@ -21,7 +21,18 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "mod",
+      "portuguese",
+      "ps3",
+      "pt-br",
+      "recomp",
+      "romhacking",
+      "traducao",
+      "translation",
+      "eternal-sonata"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "It's an add-on for another port (a mod, fix, patch, translation or installer). It has no game build of its own."
 }

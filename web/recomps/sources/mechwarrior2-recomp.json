@@ -3,7 +3,7 @@
   "repo": "sp00nznet/mechwarrior2-recomp",
   "name": "mechwarrior2-recomp",
   "game": "MechWarrior 2",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "direct3d",
+      "mechwarrior",
+      "mechwarrior2",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows95"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

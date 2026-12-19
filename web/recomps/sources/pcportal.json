@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Vitorvzp/PcPortal",
   "name": "PcPortal",
   "game": null,
@@ -23,7 +23,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "not clearly a recomp or port"
+  "reason": "It's a program that was never a game. Only recomps of games are listed."
 }

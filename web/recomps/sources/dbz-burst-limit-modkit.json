@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "iExplosiveRage/DBZ-Burst-Limit-ModKit",
   "name": "DBZ-Burst-Limit-ModKit",
   "game": "Modder kit for DBZ Burst Limit",
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "reason": "It's an add-on for another port (a mod, fix, patch, translation or installer). It has no game build of its own."
 }

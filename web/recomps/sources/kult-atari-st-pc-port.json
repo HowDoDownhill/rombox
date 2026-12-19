@@ -24,6 +24,19 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "atari-st",
+      "game-port",
+      "kult",
+      "linux",
+      "pc-port",
+      "reverse-enginnering",
+      "sdl3",
+      "spanish",
+      "windows",
+      "catalan",
+      "mac"
     ]
   },
   "waiting": "console unknown"

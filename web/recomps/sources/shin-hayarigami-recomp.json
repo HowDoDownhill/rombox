@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "ACGNnsj/shin-hayarigami-recomp",
   "name": "shin-hayarigami-recomp",
-  "game": null,
+  "game": "Hayarigami 1+2 Pack",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

@@ -3,7 +3,7 @@
   "repo": "sp00nznet/hover",
   "name": "hover",
   "game": "Microsoft Hover!",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -25,8 +25,16 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
+    ],
+    "topics": [
+      "game-preservation",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows-95"
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

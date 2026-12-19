@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "MikeTheSavage/chili-con-carnage-pc",
   "name": "chili-con-carnage-pc",
-  "game": null,
+  "game": "Chili Con Carnage",
   "origin": "psp",
   "igdb": null,
   "found": {
@@ -22,8 +22,9 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

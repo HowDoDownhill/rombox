@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Ch-Kumar-Kartik/P.T.-PC-Port",
   "name": "P.T.-PC-Port",
-  "game": null,
+  "game": "P.T.",
   "origin": "ps4",
   "igdb": null,
   "found": {
@@ -23,7 +23,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

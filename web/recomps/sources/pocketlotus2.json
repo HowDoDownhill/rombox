@@ -20,7 +20,13 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "analogue-pocket",
+      "openfpga",
+      "static-recompilation",
+      "openfpgaos"
+    ]
   },
   "waiting": "console unknown"
 }

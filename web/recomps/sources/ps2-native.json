@@ -22,6 +22,17 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "aot",
+      "cpp",
+      "game-preservation",
+      "linux",
+      "macos",
+      "playstation2",
+      "ps2",
+      "static-recompilation",
+      "windows"
     ]
   },
   "prerelease": true,

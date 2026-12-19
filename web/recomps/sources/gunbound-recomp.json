@@ -21,6 +21,18 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "artillery-game",
+      "game-development",
+      "gdscript",
+      "godot",
+      "godot4",
+      "gunbound",
+      "macos",
+      "offline-game",
+      "reverse-engineering",
+      "turn-based"
     ]
   },
   "waiting": "game unknown"

@@ -19,7 +19,12 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "fan-project",
+      "playtest",
+      "ratchet-and-clank"
+    ]
   },
   "waiting": "game unknown"
 }

@@ -19,7 +19,10 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "lithtech"
+    ]
   },
   "waiting": "game unknown"
 }

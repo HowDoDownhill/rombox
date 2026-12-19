@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "aplaino/darksouls-mac",
   "name": "darksouls-mac",
-  "game": null,
+  "game": "Dark Souls: Prepare to Die Edition",
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "apple-silicon",
+      "dark-souls",
+      "macos",
+      "metal",
+      "reverse-engineering",
+      "sdl3",
+      "static-recompilation"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "agrofubris/SpaceAnimalsRecomp-3D",
   "name": "SpaceAnimalsRecomp-3D",
-  "game": null,
+  "game": "Star Fox",
   "origin": "switch2",
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

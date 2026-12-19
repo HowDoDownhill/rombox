@@ -3,7 +3,7 @@
   "repo": "goodjoeth/gj-materia",
   "name": "gj-materia",
   "game": "FF7Recomp",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,14 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "ff7",
+      "final-fantasy-vii",
+      "macos",
+      "modding",
+      "static-recompilation"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

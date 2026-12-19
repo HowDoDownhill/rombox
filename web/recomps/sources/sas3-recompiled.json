@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "EECREME97/SAS3-Recompiled",
   "name": "SAS3-Recompiled",
-  "game": "Swords and Sandals III for retro handhelds",
+  "game": "Swords and Sandals III",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "might not run on a PC"
 }

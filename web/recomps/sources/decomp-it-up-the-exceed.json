@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "bmbelo87/decomp-it-up-the-exceed",
   "name": "ExceedReconstructed",
-  "game": null,
+  "game": "Pump It Up Exceed",
   "origin": "arcade",
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

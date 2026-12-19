@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Masterllgod/naruto-rise-of-a-ninja-port-nativo",
   "name": "naruto-rise-of-a-ninja-port-nativo",
-  "game": null,
+  "game": "Naruto: Rise of a Ninja",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -21,7 +21,15 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "android",
+      "naruto",
+      "port",
+      "static-recompilation",
+      "vulkan",
+      "xbox360"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

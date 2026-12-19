@@ -21,6 +21,22 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "ram",
+      "ram-viewer",
+      "memory",
+      "memory-viewer",
+      "hex-viewer",
+      "text-user-interface",
+      "tui",
+      "dos",
+      "ms-dos",
+      "dosbox",
+      "retrocomputing",
+      "retroprogramming",
+      "cpp",
+      "borland-cpp"
     ]
   },
   "prerelease": true,

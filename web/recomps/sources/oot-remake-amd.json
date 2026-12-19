@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "gokmenceylann/OOT-REMAKE-AMD",
   "name": "OOT-REMAKE-AMD",
-  "game": "Open-source Zelda: Ocarina of Time",
+  "game": "Zelda: Ocarina of Time",
   "origin": null,
   "igdb": null,
   "found": {
@@ -24,8 +24,26 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
+    ],
+    "topics": [
+      "aarch64",
+      "amd",
+      "fsr",
+      "mako",
+      "ocarina-of-time",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "pc-port",
+      "recomp",
+      "zelda",
+      "open-source",
+      "amd-fsr",
+      "oot",
+      "oot-recomp",
+      "recompilation"
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

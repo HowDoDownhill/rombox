@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/Ninja-Masters-Recomp",
   "name": "Ninja-Masters-Recomp",
-  "game": "SNK's Ninja Master's: Haoh-Ninpo-Cho",
-  "origin": null,
+  "game": "Ninja Master's: Haoh-Ninpo-Cho",
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "brandonkthomas/elgato-wave-link-linux-recomp",
   "name": "elgato-wave-link-linux-recomp",
-  "game": null,
+  "game": "Elgato Wave Link REA-assisted",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,11 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "elgato-wave-link",
+      "recompilation"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

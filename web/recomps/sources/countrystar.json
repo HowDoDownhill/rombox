@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "joemirf/CountryStar",
   "name": "CountryStar",
-  "game": "Repo from my 2014 Android game, CountryStar (and the",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "archived"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

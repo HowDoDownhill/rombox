@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mstan/SonicTheHedgehogSMSRecomp",
   "name": "SonicTheHedgehogSMSRecomp",
   "game": "Sonic the Hedgehog",
-  "origin": null,
+  "origin": "sms",
   "igdb": null,
   "found": {
     "where": [
@@ -22,8 +22,9 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

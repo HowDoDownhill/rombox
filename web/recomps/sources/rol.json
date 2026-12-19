@@ -3,7 +3,7 @@
   "repo": "sp00nznet/rol",
   "name": "rol",
   "game": "Rise of Nations: Rise of Legends",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,8 +24,16 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
+    ],
+    "topics": [
+      "game-preservation",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "x86",
+      "rise-of-legends"
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

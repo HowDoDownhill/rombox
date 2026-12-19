@@ -3,7 +3,7 @@
   "repo": "sp00nznet/earthsiege2-recomp",
   "name": "earthsiege2-recomp",
   "game": "Earth Siege 2",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,16 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "earthsiege",
+      "pcrecomp",
+      "static-recompilation",
+      "dynamix",
+      "recompilation",
+      "win32",
+      "earth-siege-2"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

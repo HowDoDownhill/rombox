@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "L0nkC/arkham-origins-mac",
   "name": "arkham-origins-mac",
-  "game": null,
-  "origin": null,
+  "game": "Batman: Arkham Origins",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

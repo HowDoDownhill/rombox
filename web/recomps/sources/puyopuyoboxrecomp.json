@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "kirby1237/PuyoPuyoBoxRecomp",
   "name": "PuyoPuyoBoxRecomp",
-  "game": "Puyo Puyo Box made with PSXrecomp",
+  "game": "Puyo Puyo Box",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "TalhaMudo/NFSU2Recomp",
   "name": "NFSU2Recomp",
-  "game": "PC game",
-  "origin": null,
+  "game": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,29 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "arm64",
+      "binary-translation",
+      "direct3d9",
+      "macos",
+      "metal",
+      "recompilation",
+      "static-recompilation",
+      "x86",
+      "apple-silicon",
+      "game-port",
+      "m1",
+      "mac-gaming",
+      "need-for-speed",
+      "need-for-speed-underground-2",
+      "nfs-underground-2",
+      "nfsu2",
+      "pc-port",
+      "retro-gaming",
+      "reverse-engineering",
+      "wine-alternative"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

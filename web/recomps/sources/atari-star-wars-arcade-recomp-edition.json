@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "zerdarker/ATARI-STAR-WARS-Arcade-RECOMP-edition",
   "name": "ATARI-STAR-WARS-Arcade-RECOMP-edition",
-  "game": null,
+  "game": "ATARI Star Wars Arcade",
   "origin": "arcade",
   "igdb": null,
   "found": {
@@ -20,7 +20,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "arcade",
+      "atari",
+      "empire-strikes-back",
+      "emulation",
+      "recompilation",
+      "retro-gaming",
+      "star-wars",
+      "vector-graphics",
+      "widescreen",
+      "windows"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -3,7 +3,7 @@
   "repo": "nvd123-YT/Atari2600Recomp",
   "name": "Atari2600Recomp",
   "game": null,
-  "origin": null,
+  "origin": "atari2600",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "game unknown"
 }

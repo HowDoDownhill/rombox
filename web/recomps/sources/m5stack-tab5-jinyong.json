@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Octo-o-o-o/m5stack_tab5_jinyong",
   "name": "m5stack_tab5_jinyong",
-  "game": null,
+  "game": "金庸群侠传》原生移植到 M5Stack Tab5 / ESP32-P4",
   "origin": "dos",
   "igdb": null,
   "found": {
@@ -19,7 +19,26 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "esp-idf",
+      "esp32-p4",
+      "game-port",
+      "jinyong",
+      "m5stack",
+      "retro-gaming",
+      "tab5",
+      "dos-games",
+      "embedded",
+      "esp32",
+      "homebrew",
+      "m5stack-tab5",
+      "psram",
+      "riscv",
+      "rpg",
+      "wuxia",
+      "heroes-of-jin-yong"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "port of a PC game"
 }

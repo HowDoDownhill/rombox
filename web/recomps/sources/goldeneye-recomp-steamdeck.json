@@ -22,6 +22,18 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "goldeneye",
+      "linux-gaming",
+      "linux-gaming-setup",
+      "native",
+      "recompilation",
+      "steam-deck",
+      "steamos",
+      "vulkan",
+      "xbox-360",
+      "goldeneye-007"
     ]
   },
   "waiting": "game unknown"

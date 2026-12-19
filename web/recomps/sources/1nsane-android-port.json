@@ -3,7 +3,7 @@
   "repo": "afrowebster/1nsane-Android-port",
   "name": "1nsane-Android-port",
   "game": "1nsane",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

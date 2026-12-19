@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aitorcachero/DKC-3-Recomp",
   "name": "DKC-3-Recomp",
-  "game": null,
+  "game": "Donkey Kong Country 3",
   "origin": "snes",
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

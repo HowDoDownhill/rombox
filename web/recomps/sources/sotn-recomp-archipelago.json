@@ -22,6 +22,15 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "apworld",
+      "archipelago",
+      "castlevania",
+      "multiworld",
+      "randomizer",
+      "symphony-of-the-night",
+      "symphonyrecomp"
     ]
   },
   "prerelease": true,

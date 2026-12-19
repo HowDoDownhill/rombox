@@ -22,6 +22,15 @@
     "flags": [
       "newest release is a pre-release",
       "console still on sale"
+    ],
+    "topics": [
+      "fan-port",
+      "game-preservation",
+      "game-preservation-reverse-engineering",
+      "pc-port",
+      "the-show",
+      "the-show-26-pc",
+      "ps5"
     ]
   },
   "prerelease": true,

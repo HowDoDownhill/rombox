@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "wigwoo1/Grand-Theft-Auto-Advance-PC-Portq",
   "name": "Grand-Theft-Auto-Advance-PC-Portq",
-  "game": "GTA Advance with enhanced FOV",
+  "game": "GTA Advance",
   "origin": null,
   "igdb": null,
   "found": {
@@ -24,7 +24,8 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
   "waiting": "console unknown"

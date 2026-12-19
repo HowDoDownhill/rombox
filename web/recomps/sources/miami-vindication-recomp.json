@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "aidencantcode/Miami-Vindication-RECOMP",
   "name": "Miami-Vindication-RECOMP",
-  "game": "Gameloft's Gangstar: Miami Vindication",
+  "game": "Gangstar: Miami Vindication",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

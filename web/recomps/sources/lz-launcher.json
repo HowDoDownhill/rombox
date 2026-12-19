@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "LagazYT/lz-launcher",
   "name": "lz-launcher",
   "game": null,
@@ -21,7 +21,24 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "epic-games",
+      "game-launcher",
+      "game-library",
+      "launcher",
+      "pc-games",
+      "pc-port",
+      "playtime-tracker",
+      "portugues",
+      "ps3",
+      "ps4",
+      "pywebview",
+      "steam",
+      "windows",
+      "xbox",
+      "recompiled-games"
     ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

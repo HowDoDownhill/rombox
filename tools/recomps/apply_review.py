@@ -5,7 +5,8 @@
 Each decision is {"status": "listed" or "rejected", "game", "origin", "reason"}, keyed by the
 listing's id. A listed one needs a game and a console. A rejected one keeps its reason, or says a
 person turned it down. Decisions for listings a person already decided, or that are gone, are
-reported and left alone.
+reported and left alone. So are decisions for the repositories RomBox leaves out on purpose (LEFT_OUT in
+recomps_lib.py).
 """
 
 import argparse
@@ -14,7 +15,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from recomps_lib import ORIGINS, read_sources, write_source  # noqa: E402
+from recomps_lib import LEFT_OUT, ORIGINS, read_sources, write_source  # noqa: E402
 
 
 def main():
@@ -31,6 +32,10 @@ def main():
         source = sources.get(recomp_id)
         status = decision.get("status")
         undecided = source is not None and (source.get("status") == "new" or source.get("listed_by") == "rules")
+        if recomp_id in LEFT_OUT:
+            print(f"skipped {recomp_id}: RomBox leaves it out")
+            counts["skipped"] += 1
+            continue
         if not undecided or status not in ("listed", "rejected"):
             print(f"skipped {recomp_id}: {'not found' if source is None else 'already decided by a person' if not undecided else 'no decision'}")
             counts["skipped"] += 1

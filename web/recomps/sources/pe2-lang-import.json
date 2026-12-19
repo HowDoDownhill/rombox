@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "JasonHababou/pe2-lang-import",
   "name": "pe2-lang-import",
-  "game": "Play PE2PC (Parasite Eve II's",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

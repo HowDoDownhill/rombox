@@ -3,7 +3,7 @@
   "repo": "sp00nznet/periodictable-recomp",
   "name": "periodictable-recomp",
   "game": "Periodic Table 2002",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,14 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "visual-basic-6",
+      "win32"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

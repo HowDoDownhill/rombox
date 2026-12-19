@@ -9,10 +9,14 @@ ones review.py listed on its own, so a wrong name or console can be put right. W
 list can't be read, the page leaves out only the listings the sync made and the output says so.
 
 Each row has the project's link, its description, the best guess at its game and console, and
-buttons to list or reject it. With --library (a tab-separated export of a RomM library: platform
-slug in column 2, game name in column 3), the games in that library come first. Decisions stay in
-the browser, keyed by listing id, until "Save decisions" downloads them as recomp-decisions.json,
-which apply_review.py writes into the listings.
+buttons to list or reject it. The page opens on the rows whose game is known, most stars first.
+The other groups are one click away: rows with no game name, PC games, the ones review.py has a
+doubt about, and the ones it listed on its own. With --library (a tab-separated export of a RomM
+library: platform slug in column 2, game name in column 3), the games in that library get a group
+too. Decisions stay in the browser, keyed by listing id, until "Save decisions" downloads them as
+recomp-decisions.json, which apply_review.py writes into the listings.
+
+The repositories RomBox leaves out on purpose (LEFT_OUT in recomps_lib.py) never show up.
 """
 
 import argparse
@@ -24,15 +28,19 @@ import unicodedata
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from recomps_lib import BUILD, ORIGINS, RECOMPLAUNCHER_LIST, USER_AGENT, fetch, read_sources, repo_key  # noqa: E402
+from recomps_lib import BUILD, LEFT_OUT, ORIGINS, RECOMPLAUNCHER_LIST, USER_AGENT, fetch, read_sources, repo_key  # noqa: E402
 
-# RomM platform slugs for each console id the listings use.
+# RomM platform slugs for each console id the listings use, as in scripts/backends/RecompLibrary.cs.
 SLUGS_BY_ORIGIN = {
-    "n64": {"n64"}, "x360": {"xbox360"}, "xbox": {"xbox"}, "ps1": {"psx"}, "ps2": {"ps2"}, "ps3": {"ps3"},
-    "ps4": {"ps4"}, "psp": {"psp"}, "gc": {"ngc"}, "wii": {"wii"}, "wiiu": {"wiiu"}, "switch": {"switch"},
-    "switch2": {"switch-2"}, "snes": {"snes"}, "nes": {"nes"}, "gb": {"gb"}, "gbc": {"gbc"}, "gba": {"gba"},
-    "ds": {"nds"}, "3ds": {"new-nintendo-3ds", "3ds", "n3ds"}, "genesis": {"genesis"}, "segacd": {"segacd"},
-    "dc": {"dc"}, "sms": {"sms"}, "saturn": {"saturn"},
+    "n64": {"n64"}, "x360": {"xbox360", "x360"}, "xbox": {"xbox"}, "xseries": {"series-x-s", "xboxseries"},
+    "ps1": {"psx", "ps", "ps1"}, "ps2": {"ps2"}, "ps3": {"ps3"}, "ps4": {"ps4", "ps4--1"}, "ps5": {"ps5"}, "psp": {"psp"},
+    "gc": {"ngc", "gc", "gamecube"}, "wii": {"wii"}, "wiiu": {"wiiu"}, "switch": {"switch"}, "switch2": {"switch-2", "switch2"},
+    "nes": {"nes", "famicom"}, "snes": {"snes", "sfam"}, "gb": {"gb"}, "gbc": {"gbc"}, "gba": {"gba"}, "ds": {"nds", "ds"},
+    "3ds": {"3ds", "n3ds", "new-nintendo-3ds"}, "vb": {"virtualboy", "vb"}, "dc": {"dc", "dreamcast"}, "saturn": {"saturn"},
+    "genesis": {"genesis", "genesis-slash-megadrive", "megadrive"}, "segacd": {"segacd", "sega-cd"},
+    "sms": {"sms", "mastersystem"}, "s32x": {"sega32", "sega32x"}, "gg": {"gamegear", "gg"}, "arcade": {"arcade"},
+    "cdi": {"philips-cd-i", "cdi"}, "amiga": {"amiga"}, "pc": {"win", "pc"}, "dos": {"dos"},
+    "neogeo": {"neogeomvs", "neogeoaes"}, "neogeocd": {"neo-geo-cd"},
 }
 ORIGIN_BY_SLUG = {slug: origin for origin, slugs in SLUGS_BY_ORIGIN.items() for slug in slugs}
 
@@ -92,7 +100,7 @@ def rows(library, theirs):
     RecompLauncher's list, which the sync lists, so they are left out."""
     result = []
     for recomp_id, source in read_sources().items():
-        if source.get("listed_by") == "recomplauncher":
+        if recomp_id in LEFT_OUT or source.get("listed_by") == "recomplauncher":
             continue
         if repo_key(source["repo"], source.get("host")) in theirs:
             continue
@@ -114,7 +122,7 @@ def rows(library, theirs):
             "why": "listed by the rules" if listed_by_rules else source.get("waiting") or "",
             "library": in_library(game, origin, library),
         })
-    result.sort(key=lambda row: (not row["library"], -row["stars"]))
+    result.sort(key=lambda row: (-row["stars"], row["repo"].lower()))
     return result
 
 
@@ -140,7 +148,7 @@ main{padding:8px 16px}
 <div class="bar" id="tabs"></div>
 <div class="bar" style="margin-top:6px">
 <input id="q" placeholder="Search" size="30"><span id="count"></span>
-<button id="save">Save decisions</button><span class="meta">Saved in this browser as you go. Save decisions downloads them for apply_review.py.</span>
+<button id="save">Save decisions</button><span class="meta">Most stars first. Saved in this browser as you go. Save decisions downloads them for apply_review.py.</span>
 </div></header>
 <main id="list"></main>
 <script>
@@ -148,17 +156,30 @@ const ROWS = __ROWS__;
 const ORIGINS = __ORIGINS__;
 const KEY = "recomp-review-decisions";
 const dec = JSON.parse(localStorage.getItem(KEY) || "{}");
+const DOUBTS = {
+  "game unknown": "No game name found",
+  "console unknown": "Console not known yet",
+  "port of a PC game": "Started as a PC game",
+  "might be a launcher": "Might be a launcher",
+  "not clearly a recomp or port": "Might not be a recomp",
+  "not clearly a game": "Might not be a game",
+  "might not run on a PC": "Might not run on a PC",
+  "listed by the rules": "Listed by the rules",
+};
+const known = r => r.game && (r.why === "console unknown" || r.why === "port of a PC game");
 const TABS = [
+  ["known", "Game known", known],
   ["library", "In your library", r => r.library.length > 0],
-  ["auto", "Listed by the rules", r => r.why === "listed by the rules"],
-  ["game", "Game unknown", r => r.why === "game unknown"],
-  ["console", "Console unknown", r => r.why === "console unknown"],
+  ["game", "No game name", r => r.why === "game unknown"],
   ["pc", "PC games", r => r.why === "port of a PC game"],
   ["launcher", "Might be a launcher", r => r.why === "might be a launcher"],
-  ["unclear", "Not clearly a recomp", r => r.why === "not clearly a recomp or port"],
-  ["all", "All", r => true],
+  ["unclear", "Might not be a recomp", r => r.why === "not clearly a recomp or port"],
+  ["notgame", "Might not be a game", r => r.why === "not clearly a game"],
+  ["elsewhere", "Might not run on a PC", r => r.why === "might not run on a PC"],
+  ["auto", "Listed by the rules", r => r.why === "listed by the rules"],
+  ["all", "Everything", r => true],
 ];
-let tab = "library", query = "";
+let tab = "known", query = "";
 const keep = () => localStorage.setItem(KEY, JSON.stringify(dec));
 function el(tag, props, ...kids) { const e = Object.assign(document.createElement(tag), props); kids.forEach(k => e.append(k)); return e; }
 function drawTabs() {
@@ -196,7 +217,7 @@ function row(r) {
     el("div", {className: "repo"}, el("a", {href: r.url, target: "_blank", textContent: r.repo}), el("span", {className: "meta", textContent: `  ★${r.stars}  ${r.id}`})),
     el("div", {className: "desc", textContent: r.description || "(no description)"}),
     el("div", {className: "meta", textContent: (r.files ? "Files: " + r.files : "") + (r.flags ? "   Flags: " + r.flags : "")}),
-    el("div", {className: "why", textContent: r.why}),
+    el("div", {className: "why", textContent: DOUBTS[r.why] || r.why}),
     r.library.length ? el("div", {className: "lib", textContent: "In your library: " + r.library.join(", ")}) : "");
   const listBtn = el("button", {className: "list" + (d.status === "listed" ? " on" : ""), textContent: r.why === "listed by the rules" ? "Keep listed" : "List", onclick: () => set("listed")});
   const rejectBtn = el("button", {className: "reject" + (d.status === "rejected" ? " on" : ""), textContent: "Reject", onclick: () => set("rejected")});

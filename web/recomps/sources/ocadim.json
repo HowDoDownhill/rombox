@@ -22,6 +22,19 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "cpp",
+      "fidelityfx",
+      "frame-generation",
+      "fsr",
+      "longshot",
+      "ocarina-of-time",
+      "recompilation",
+      "vulkan",
+      "windows",
+      "zelda",
+      "ocadim"
     ]
   },
   "waiting": "game unknown"

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "allogic/Nippon",
   "name": "Nippon",
   "game": null,
@@ -19,7 +19,29 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "okami",
+      "ps2",
+      "2006",
+      "amaterasu",
+      "capcom",
+      "clover",
+      "editor",
+      "engineering",
+      "hd",
+      "map",
+      "mod",
+      "modding",
+      "nippon",
+      "pc",
+      "playstation",
+      "port",
+      "reverse",
+      "studio",
+      "assets",
+      "criware"
+    ]
   },
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

@@ -21,7 +21,17 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "pc-port",
+      "silent-hill-3",
+      "static-recompilation",
+      "appimage",
+      "discord",
+      "linux",
+      "silent-hill",
+      "silent-hill-3-pc"
+    ]
   },
   "waiting": "console unknown"
 }

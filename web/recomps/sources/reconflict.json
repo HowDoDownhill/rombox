@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "rzrbld/ReConflict",
   "name": "ReConflict",
-  "game": "Community ARM64",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,8 +22,24 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "airecompilation",
+      "arm64",
+      "game",
+      "game-dev",
+      "game-development",
+      "gameport",
+      "games",
+      "portmaster",
+      "recompilation",
+      "recompile",
+      "recompiled",
+      "shooter",
+      "static-recompilation",
+      "tactical-shooter"
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

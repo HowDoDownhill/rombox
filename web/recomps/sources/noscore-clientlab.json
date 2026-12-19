@@ -21,7 +21,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "noscore",
+      "nostale",
+      "reverse-engineering",
+      "static-recompilation",
+      "webassembly"
+    ]
   },
   "waiting": "console unknown"
 }

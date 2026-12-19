@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "labbej27/tuxracer",
   "name": "tuxracer",
-  "game": null,
+  "game": "Tux Racer 0.61",
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "game",
+      "linux",
+      "opengl",
+      "retro",
+      "sdl2",
+      "tuxracer"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kingzmanh/sewer-shark-pc-native",
   "name": "sewer-shark-pc-native",
-  "game": null,
-  "origin": null,
+  "game": "Sewer Shark",
+  "origin": "3do",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

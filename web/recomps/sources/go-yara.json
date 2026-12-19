@@ -20,7 +20,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "golang",
+      "malware-detection",
+      "pattern-matching",
+      "pure-go",
+      "yara",
+      "yara-rules"
+    ]
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

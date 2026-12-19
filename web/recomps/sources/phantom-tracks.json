@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "dguillot-gh/phantom-tracks",
   "name": "phantom-tracks",
-  "game": "Legend of Zelda: Phantom Hourglass by static",
+  "game": "The Legend of Zelda: Phantom Hourglass",
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
   "waiting": "console unknown"
 }

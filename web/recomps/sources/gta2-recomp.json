@@ -3,7 +3,7 @@
   "repo": "sp00nznet/gta2-recomp",
   "name": "gta2-recomp",
   "game": "Grand Theft Auto 2",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,16 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "game-preservation",
+      "grand-theft-auto",
+      "gta2",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

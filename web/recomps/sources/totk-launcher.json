@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "FurkanAnc/totk-launcher",
   "name": "totk-launcher",
   "game": null,
@@ -20,7 +20,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "achievements",
+      "keyboard-and-mouse",
+      "launcher",
+      "pc-port",
+      "pywebview",
+      "recomp",
+      "tears-of-the-kingdom",
+      "totk",
+      "windows",
+      "zelda"
+    ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "kingzmanh/alien-vs-predator-capcom-arcade",
   "name": "alien-vs-predator-capcom-arcade",
-  "game": null,
+  "game": "Alien vs. Predator",
   "origin": "arcade",
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

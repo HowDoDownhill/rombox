@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "omegakatana92/The-King-of-Fighters-98-Recomp",
   "name": "The-King-of-Fighters-98-Recomp",
-  "game": "King of Fighters '98",
-  "origin": null,
+  "game": "The King of Fighters '98",
+  "origin": "neogeo",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,14 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "neogeo",
+      "sdl2",
+      "static-recompilation",
+      "steam-deck",
+      "kof98"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

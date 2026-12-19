@@ -3,7 +3,7 @@
   "repo": "sp00nznet/sof-recomp",
   "name": "sof-recomp",
   "game": "Soldier of Fortune",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

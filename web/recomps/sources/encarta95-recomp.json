@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "albatrossSKY/encarta95-recomp",
   "name": "encarta95-recomp",
-  "game": null,
+  "game": "Microsoft Encarta '95",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,18 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "cpp20",
+      "direct2d",
+      "encarta",
+      "retrocomputing",
+      "reverse-engineering",
+      "software-preservation",
+      "win16",
+      "windows11",
+      "mindmaze"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "dotnexus/mk1-decomp-web",
   "name": "mk1-decomp-web",
-  "game": null,
+  "game": "MK 1",
   "origin": "arcade",
   "igdb": null,
   "found": {
@@ -22,7 +22,21 @@
     "flags": [
       "no license",
       "archived"
+    ],
+    "topics": [
+      "arcade",
+      "browser-game",
+      "cpp20",
+      "emscripten",
+      "emulator",
+      "midway",
+      "mortal-kombat",
+      "retro-gaming",
+      "sdl2",
+      "tms34010",
+      "webassembly",
+      "webgl"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

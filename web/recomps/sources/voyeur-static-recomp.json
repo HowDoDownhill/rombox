@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/voyeur-static-recomp",
   "name": "voyeur-static-recomp",
-  "game": "Philips CD-i game Voyeur",
-  "origin": null,
+  "game": "Voyeur",
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,12 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "cd-i",
+      "recompilation",
+      "philips-cdi"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

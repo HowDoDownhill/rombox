@@ -21,6 +21,11 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "decompilation",
+      "msvc6",
+      "ragnarok-online"
     ]
   },
   "waiting": "game unknown"

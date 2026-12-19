@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "andreoka-debug/ssf2xj-recomp",
   "name": "ssf2xj-recomp",
-  "game": null,
+  "game": "Super Street Fighter II X",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,8 +22,9 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

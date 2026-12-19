@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "BidiZar/kingdom-hearts-darkroad-offline-pc-port",
   "name": "kingdom-hearts-darkroad-offline-pc-port",
   "game": null,
@@ -22,7 +22,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "english",
+      "german",
+      "german-language",
+      "german-translation",
+      "kingdom-hearts",
+      "native",
+      "pc",
+      "kingdom-hearts-x"
     ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's an add-on for another port (a mod, fix, patch, translation or installer). It has no game build of its own."
 }

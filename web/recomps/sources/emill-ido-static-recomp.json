@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Emill/ido-static-recomp",
   "name": "ido-static-recomp",
-  "game": null,
+  "game": "IDO",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

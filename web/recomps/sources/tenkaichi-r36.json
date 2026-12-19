@@ -19,7 +19,18 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "arkos",
+      "budokai-tenkaichi",
+      "budokai-tenkaichi-3",
+      "darkos",
+      "dragon-ball-z",
+      "ports",
+      "r36h",
+      "r36s",
+      "retro-handhelds"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

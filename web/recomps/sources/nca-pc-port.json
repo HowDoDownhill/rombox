@@ -22,6 +22,14 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "monogame",
+      "cats",
+      "games",
+      "platformer",
+      "xna",
+      "nyan-cat-adventure"
     ]
   },
   "waiting": "console unknown"

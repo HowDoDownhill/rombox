@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "LuckyHead11/ViceLauncher",
   "name": "ViceLauncher",
   "game": "Launcher for GTA VI",
@@ -20,7 +20,13 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "csharp",
+      "emulator",
+      "gta6-reverse-engineering",
+      "launcher"
+    ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

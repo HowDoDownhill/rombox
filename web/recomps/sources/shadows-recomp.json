@@ -3,7 +3,7 @@
   "repo": "sp00nznet/shadows-recomp",
   "name": "shadows-recomp",
   "game": "Star Wars: Shadows of the Empire,",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,8 +24,9 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

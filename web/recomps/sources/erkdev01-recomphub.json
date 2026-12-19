@@ -20,7 +20,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decompilation",
+      "game-launcher",
+      "portuguese",
+      "recomp",
+      "recompilation",
+      "windows",
+      "wpf"
+    ]
   },
   "waiting": "might be a launcher"
 }

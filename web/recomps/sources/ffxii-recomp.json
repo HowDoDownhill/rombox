@@ -25,6 +25,28 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "binary-translation",
+      "cpp",
+      "decompilation",
+      "ffxii",
+      "final-fantasy",
+      "final-fantasy-xii",
+      "modding",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "vulkan",
+      "x86-64",
+      "zodiac-age",
+      "game-modding",
+      "game-preservation",
+      "high-fps",
+      "luau",
+      "webassembly"
     ]
   },
   "prerelease": true,

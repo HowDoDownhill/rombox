@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "gage-marshall/newscc",
   "name": "newscc",
   "game": "Sony NEWS-OS MIPS compilers 2.11",
@@ -22,7 +22,19 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "compiler-fingerprinting",
+      "cross-compiler",
+      "ecoff",
+      "mips",
+      "news-os",
+      "retrocomputing",
+      "reverse-engineering",
+      "sony-news",
+      "static-recompilation",
+      "toolchain"
     ]
   },
-  "waiting": "console unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

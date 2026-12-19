@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "harvestwhisperer/hm64-decomp",
   "name": "hm64-decomp",
-  "game": null,
+  "game": "Harvest Moon 64",
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

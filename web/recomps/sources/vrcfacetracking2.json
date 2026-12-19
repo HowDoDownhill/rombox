@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "AetherFoxpaw/VRCFaceTracking2",
   "name": "VRCFaceTracking2",
-  "game": "Cleaned-up,",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "gb92/ProjectRecomp",
   "name": "ProjectRecomp",
-  "game": null,
+  "game": "TH Project 8",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,8 +23,9 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

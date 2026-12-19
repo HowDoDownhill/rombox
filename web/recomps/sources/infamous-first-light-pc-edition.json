@@ -21,6 +21,18 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "avx",
+      "gcn",
+      "infamous-first-light",
+      "pc-port",
+      "ps4",
+      "reverse-engineering",
+      "shadps4",
+      "spir-v",
+      "vulkan",
+      "windows"
     ]
   },
   "waiting": "not clearly a recomp or port"

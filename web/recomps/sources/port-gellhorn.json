@@ -21,6 +21,28 @@
     "igdb_name": null,
     "flags": [
       "console still on sale"
+    ],
+    "topics": [
+      "benchmark",
+      "compatibility-layer",
+      "direct3d12",
+      "gta-vi",
+      "radeon",
+      "rust",
+      "revictory",
+      "xbox-series",
+      "amd",
+      "egui",
+      "frame-generation",
+      "fsr",
+      "gta6",
+      "launcher",
+      "low-end-pc",
+      "pc-port",
+      "performance",
+      "windows",
+      "rx-7600",
+      "xeon"
     ]
   },
   "waiting": "game unknown"

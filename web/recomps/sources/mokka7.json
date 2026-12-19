@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "comtel2000/mokka7",
   "name": "mokka7",
-  "game": "Snap7 core in pure Java",
+  "game": "Snap7 core",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,8 +22,18 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
+    ],
+    "topics": [
+      "java",
+      "s7-protocol",
+      "plc",
+      "java8",
+      "snap7",
+      "moka7",
+      "mokka7",
+      "siemens"
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

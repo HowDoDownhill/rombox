@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "omegakatana92/Mushihimesama-Recomp",
   "name": "Mushihimesama-Recomp",
-  "game": "CAVE's Mushihimesama and its sequel",
+  "game": "Mushihimesama",
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
   "waiting": "console unknown"
 }

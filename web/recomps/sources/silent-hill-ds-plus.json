@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "aumVilohm/silent-hill-ds-plus",
   "name": "silent-hill-ds-plus",
-  "game": null,
+  "game": "Silent Hill",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -19,7 +19,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "anbernic",
+      "dual-screen",
+      "ps1",
+      "rg-ds-plus",
+      "rocknix",
+      "silent-hill"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

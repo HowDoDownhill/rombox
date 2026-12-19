@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "atsb/DETH-431",
   "name": "DETH-431",
-  "game": "DETH with new features",
+  "game": "DETH",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

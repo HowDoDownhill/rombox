@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "coccofresco/mgsone-recomp",
   "name": "mgsone-recomp",
-  "game": null,
+  "game": "Midnight Ghost Stone",
   "origin": "ps1",
   "igdb": null,
   "found": {
@@ -24,8 +24,17 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "linux",
+      "metal-gear-solid",
+      "playstation",
+      "recompilation",
+      "steamos",
+      "vulkan",
+      "windows"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

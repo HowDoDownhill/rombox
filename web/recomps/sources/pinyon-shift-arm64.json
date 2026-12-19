@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Ken5998/pinyon-shift-arm64",
   "name": "pinyon-shift-arm64",
-  "game": null,
+  "game": "Pinyon Shift",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -20,7 +20,14 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "arm64",
+      "armadaos",
+      "linux",
+      "recompilation",
+      "retroid-pocket-6"
+    ]
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

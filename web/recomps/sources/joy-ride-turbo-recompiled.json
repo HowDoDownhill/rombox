@@ -25,6 +25,14 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "pc-port",
+      "rexglue",
+      "static-recompilation",
+      "xbox-360",
+      "360sona",
+      "joy-ride-turbo"
     ]
   },
   "prerelease": true,

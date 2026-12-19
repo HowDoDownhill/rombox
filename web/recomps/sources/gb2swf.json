@@ -20,7 +20,22 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "flash",
+      "game-boy",
+      "gameboy-color",
+      "haxe",
+      "homebrew",
+      "recompiler",
+      "ruffle",
+      "static-recompilation",
+      "swf",
+      "emulator",
+      "emulator-programming",
+      "emulator-software",
+      "emulatorjs"
+    ]
   },
   "waiting": "game unknown"
 }

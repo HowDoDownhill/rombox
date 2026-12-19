@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "byaydenrx/sticky-ninja-academy-miyoomini",
   "name": "sticky-ninja-academy-miyoomini",
-  "game": null,
+  "game": "Sticky Ninja Academy",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,7 +23,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

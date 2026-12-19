@@ -20,7 +20,20 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "deko3d",
+      "game-port",
+      "homebrew",
+      "nintendo-switch",
+      "rexglue",
+      "static-recompilation",
+      "switch-homebrew",
+      "unreal-engine-3",
+      "wolverine",
+      "x-men",
+      "xbox-360"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

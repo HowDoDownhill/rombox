@@ -3,7 +3,7 @@
   "repo": "sp00nznet/shogo-recomp",
   "name": "shogo-recomp",
   "game": "Shogo: Mobile Armor Division 2.2",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,16 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "lithtech",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "shogo",
+      "static-recompilation",
+      "win32"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

@@ -21,6 +21,13 @@
     "igdb_name": null,
     "flags": [
       "archived"
+    ],
+    "topics": [
+      "decompilation",
+      "ds-decomp-studio",
+      "nintendo-ds",
+      "matching-decompilation",
+      "reverse-engineering"
     ]
   },
   "waiting": "game unknown"

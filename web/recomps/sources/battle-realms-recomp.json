@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "eendor/battle-realms-recomp",
   "name": "battle-realms-recomp",
   "game": "Battle Realms: Zen Edition for ARM64 Android",
@@ -20,7 +20,9 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [
+      "repository gone"
+    ]
   },
-  "waiting": "console unknown"
+  "reason": "Its repository is no longer on GitHub."
 }

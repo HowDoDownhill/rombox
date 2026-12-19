@@ -20,7 +20,10 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "mmbn"
+    ]
   },
   "waiting": "game unknown"
 }

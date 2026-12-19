@@ -22,6 +22,20 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "cpp",
+      "decompilation",
+      "elder-scrolls",
+      "game-port",
+      "n-gage",
+      "pc-port",
+      "remaster",
+      "reverse-engineering",
+      "shadowkey",
+      "symbian",
+      "widescreen",
+      "windows"
     ]
   },
   "waiting": "console unknown"

@@ -3,7 +3,7 @@
   "repo": "sp00nznet/kotor-recomp",
   "name": "kotor-recomp",
   "game": "Star Wars: Knights of the Old Republic",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,15 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "kotor",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "win32"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

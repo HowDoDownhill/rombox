@@ -22,8 +22,19 @@
     "flags": [
       "archived",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "automation",
+      "c-plus-plus",
+      "hotkeys",
+      "lua",
+      "lua-scripting",
+      "macro",
+      "scripting",
+      "winapi",
+      "windows"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

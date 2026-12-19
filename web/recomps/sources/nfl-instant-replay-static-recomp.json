@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/nfl-instant-replay-static-recomp",
   "name": "nfl-instant-replay-static-recomp",
   "game": "NFL Instant Replay",
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,12 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "cdi",
+      "philips-cdi",
+      "recompilation"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

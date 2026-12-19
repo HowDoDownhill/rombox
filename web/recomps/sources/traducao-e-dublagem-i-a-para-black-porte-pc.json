@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "MrGeeH/Traducao-e-Dublagem-I.A-para-BLACK-Porte-PC",
   "name": "Traducao-e-Dublagem-I.A-para-BLACK-Porte-PC",
   "game": null,
@@ -21,7 +21,13 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "traducao",
+      "traducao-ingles-para-portugues",
+      "traducaoportuguesbrasil",
+      "black"
     ]
   },
-  "waiting": "not clearly a recomp or port"
+  "reason": "It's an add-on for another port (a mod, fix, patch, translation or installer). It has no game build of its own."
 }

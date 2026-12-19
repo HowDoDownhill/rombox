@@ -20,7 +20,15 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "boinc",
+      "cpp",
+      "distributed-computing",
+      "linux",
+      "wxwidgets",
+      "boinctasks"
+    ]
   },
-  "waiting": "console unknown"
+  "waiting": "not clearly a game"
 }

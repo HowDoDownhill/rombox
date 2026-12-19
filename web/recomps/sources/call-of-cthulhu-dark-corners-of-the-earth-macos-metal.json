@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Alyx-ML/Call-of-Cthulhu-Dark-Corners-of-the-Earth-MacOS-Metal",
   "name": "Call-of-Cthulhu-Dark-Corners-of-the-Earth-MacOS-Metal",
-  "game": null,
+  "game": "Call of Cthulhu: Dark Corners of the Earth",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "might not run on a PC"
 }

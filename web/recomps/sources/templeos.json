@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "sp00nznet/templeos",
   "name": "templeos",
-  "game": "TempleOS by Terry A. Davis,",
-  "origin": null,
+  "game": "TempleOS by Terry A. Davis",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,19 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "holyc",
+      "linux",
+      "operating-system",
+      "pcrecomp",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "templeos",
+      "windows",
+      "x86-64"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

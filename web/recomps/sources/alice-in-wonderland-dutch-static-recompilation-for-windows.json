@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "domol2/alice-in-wonderland-dutch-static-recompilation-for-Windows",
   "name": "alice-in-wonderland-dutch-static-recompilation-for-Windows",
-  "game": "Philips CD-i game alice in wonderland",
-  "origin": null,
+  "game": "alice in wonderland",
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

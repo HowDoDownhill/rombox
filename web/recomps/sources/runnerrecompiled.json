@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "singlemate/RunnerRecompiled",
   "name": "RunnerRecompiled",
-  "game": "Mirror's Edge",
-  "origin": null,
+  "game": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

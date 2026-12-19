@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "JosueMora918/peggle360-decomp",
   "name": "peggle360-decomp",
-  "game": null,
+  "game": "Peggle",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

@@ -23,6 +23,14 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "monogame",
+      "xna",
+      "cats",
+      "games",
+      "music",
+      "techno-kitten-adventure"
     ]
   },
   "prerelease": true,

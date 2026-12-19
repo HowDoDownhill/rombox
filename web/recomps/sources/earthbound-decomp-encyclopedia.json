@@ -22,7 +22,8 @@
     "flags": [
       "archived",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "game unknown"
 }

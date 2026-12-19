@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "cpressland/jpog-recomp",
   "name": "jpog-recomp",
-  "game": null,
-  "origin": "genesis",
+  "game": "Jurassic Park: Operation Genesis",
+  "origin": null,
   "igdb": null,
   "found": {
     "where": [
@@ -20,7 +20,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

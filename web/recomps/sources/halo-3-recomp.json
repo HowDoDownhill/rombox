@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "george0815/halo-3-recomp",
   "name": "halo-3-recomp",
-  "game": null,
+  "game": "Halo 3",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

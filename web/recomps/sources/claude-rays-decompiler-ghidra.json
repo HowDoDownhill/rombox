@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Claude-Rays/claude-rays-decompiler-ghidra",
   "name": "claude-rays-decompiler-ghidra",
   "game": null,
@@ -21,8 +21,20 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "binary-analysis",
+      "claude",
+      "decompiler",
+      "ghidra",
+      "ghidra-extension",
+      "ghidra-plugin",
+      "java",
+      "llm",
+      "reverse-engineering",
+      "vulnerability-research"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

@@ -21,7 +21,16 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "android",
+      "arm64",
+      "armv6",
+      "ghidra",
+      "llvm",
+      "reverse-engineering",
+      "static-recompilation"
+    ]
   },
   "waiting": "game unknown"
 }

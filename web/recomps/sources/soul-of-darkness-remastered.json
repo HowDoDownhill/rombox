@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "samioan/soul-of-darkness-remastered",
   "name": "soul-of-darkness-remastered",
-  "game": "Gameloft's 2010 J2ME action platformer",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,22 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "cpp",
+      "decompilation",
+      "game-port",
+      "gameloft",
+      "j2me",
+      "java",
+      "pc-port",
+      "platformer",
+      "remaster",
+      "reverse-engineering",
+      "widescreen",
+      "windows",
+      "soul-of-darkness"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

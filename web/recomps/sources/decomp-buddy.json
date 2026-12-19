@@ -23,7 +23,29 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "decomp",
+      "decompilation",
+      "electron",
+      "emulation",
+      "game-installer",
+      "game-launcher",
+      "linux",
+      "macos",
+      "n64",
+      "nintendo-64",
+      "open-source",
+      "pc-port",
+      "playstation",
+      "recomp",
+      "recompilation",
+      "retro-gaming",
+      "static-recompilation",
+      "steam-deck",
+      "windows",
+      "xbox-360"
+    ]
   },
   "waiting": "game unknown"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "min-jason-001/gta-6-pc-release-port-v2",
   "name": "gta-6-pc-release-port-v2",
   "game": null,
@@ -21,8 +21,9 @@
     "igdb_name": null,
     "flags": [
       "no license",
-      "only installers"
+      "only installers",
+      "repository gone"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "Its repository is no longer on GitHub."
 }

@@ -21,7 +21,20 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "dlss",
+      "emulation",
+      "frame-generation",
+      "fsr",
+      "game-launcher",
+      "rust",
+      "static-recompilation",
+      "svelte",
+      "tauri",
+      "vulkan",
+      "online-multiplayer"
+    ]
   },
   "waiting": "game unknown"
 }

@@ -3,7 +3,7 @@
   "repo": "sp00nznet/mechcommander2-recomp",
   "name": "mechcommander2-recomp",
   "game": "MechCommander 2",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,14 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "mechcommander",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "win32"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

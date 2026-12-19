@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "madkils/FIFA-World-Cup-2010-PC-Port",
   "name": "FIFA-World-Cup-2010-PC-Port",
-  "game": "FIFA World Cup 2010 —",
+  "game": "FIFA World Cup 2010",
   "origin": null,
   "igdb": null,
   "found": {
@@ -23,7 +23,8 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
-    ]
+    ],
+    "topics": []
   },
   "prerelease": true,
   "waiting": "console unknown"

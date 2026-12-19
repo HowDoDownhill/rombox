@@ -21,7 +21,18 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "compilers",
+      "cuda",
+      "cuda-cpp",
+      "cuda-programming",
+      "gpu",
+      "gpu-acceleration",
+      "gpu-computing",
+      "gpu-programming",
+      "programming-languages"
     ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

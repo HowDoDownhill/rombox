@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "hi2010/Part-decomposition-for-additive-manufacturing",
   "name": "Part-decomposition-for-additive-manufacturing",
   "game": null,
@@ -21,7 +21,13 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "3d-decomposition",
+      "3d-printing",
+      "3dprinting",
+      "additive-manufacturing"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

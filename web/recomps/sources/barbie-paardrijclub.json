@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Nostalgia_Realm/Barbie-Paardrijclub",
   "host": "gitlab.com",
   "name": "Barbie-Paardrijclub",
@@ -25,5 +25,5 @@
       "no license"
     ]
   },
-  "waiting": "console unknown"
+  "reason": "It's a copy of github.com/NostalgiaRealm/Barbie-Paardrijclub, which has its own listing."
 }

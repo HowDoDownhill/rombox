@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "ch3mic4l/mega_man_legends_1_decompiled",
   "name": "mega_man_legends_1_decompiled",
-  "game": null,
+  "game": "Mega Man Legends 1",
   "origin": null,
   "igdb": null,
   "found": {
@@ -19,7 +19,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "waiting": "console unknown"
 }

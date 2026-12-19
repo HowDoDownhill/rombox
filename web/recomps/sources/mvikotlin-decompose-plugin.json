@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "makeevrserg/MVIKotlin-Decompose-Plugin",
   "name": "MVIKotlin-Decompose-Plugin",
   "game": null,
@@ -21,7 +21,14 @@
     "igdb_name": null,
     "flags": [
       "archived"
+    ],
+    "topics": [
+      "decompose",
+      "ide",
+      "kotlin",
+      "mvikotlin",
+      "plugin"
     ]
   },
-  "waiting": "game unknown"
+  "reason": "The search found it by a word in its name (decompress, decompose, recompress). It has nothing to do with game recomps."
 }

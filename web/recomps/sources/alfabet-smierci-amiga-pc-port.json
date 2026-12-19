@@ -2,8 +2,8 @@
   "status": "new",
   "repo": "pete-roman/alfabet-smierci_amiga-pc_port",
   "name": "alfabet-smierci_amiga-pc_port",
-  "game": "1996 Polish Amiga adventure",
-  "origin": null,
+  "game": null,
+  "origin": "amiga",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,19 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "abandonware",
+      "adventure-game",
+      "amiga",
+      "amiga-aga",
+      "libopenmpt",
+      "point-and-click",
+      "polish",
+      "port",
+      "retro-gaming",
+      "sdl3"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

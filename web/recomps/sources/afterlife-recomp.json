@@ -3,7 +3,7 @@
   "repo": "sp00nznet/afterlife-recomp",
   "name": "afterlife-recomp",
   "game": "Afterlife",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,17 @@
     "igdb_name": null,
     "flags": [
       "only installers"
+    ],
+    "topics": [
+      "afterlife",
+      "city-builder",
+      "game-preservation",
+      "lucasarts",
+      "pcrecomp",
+      "recompilation",
+      "static-recompilation",
+      "windows"
     ]
   },
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

@@ -3,7 +3,7 @@
   "repo": "jlagedo/dreams-to-reality-re",
   "name": "Dreams to Reality, recompiled",
   "game": "Dreams to Reality",
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -24,8 +24,22 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "game-preservation",
+      "ghidra",
+      "retrocomputing",
+      "reverse-engineering",
+      "watcom",
+      "cryo-interactive",
+      "pcrecomp",
+      "recompilation",
+      "sdl3",
+      "static-recompilation",
+      "webassembly",
+      "dreams-to-reality"
     ]
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "waiting": "port of a PC game"
 }

@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "linkzenic/Zelda64Recomp-Fork",
   "name": "Zelda64Recomp-Fork",
-  "game": "Linkzenic desktop fork of Zelda 64",
+  "game": null,
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": []
   },
-  "waiting": "console unknown"
+  "waiting": "game unknown"
 }

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "Edunknown/native-hub",
   "name": "native-hub",
   "game": null,
@@ -22,7 +22,13 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "launcher",
+      "recompilation",
+      "rust",
+      "tauri"
     ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "gouthwut/PORT",
   "name": "PORT",
   "game": null,
@@ -24,8 +24,20 @@
     "flags": [
       "newest release is a pre-release",
       "only installers"
+    ],
+    "topics": [
+      "game-launcher",
+      "react",
+      "rust",
+      "tauri",
+      "windows",
+      "catalog",
+      "decompilation",
+      "download-manager",
+      "pc-port",
+      "recompilation"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

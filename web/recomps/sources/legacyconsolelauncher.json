@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "davi-x86/LegacyConsoleLauncher",
   "name": "LegacyConsoleLauncher",
   "game": null,
@@ -22,7 +22,18 @@
     "flags": [
       "archived",
       "only installers"
+    ],
+    "topics": [
+      "csharp",
+      "game-launcher",
+      "legacy-console-edition",
+      "minecraft",
+      "minecraftlauncher",
+      "minecraftlce",
+      "windows",
+      "winforms",
+      "minecraft-pc-port"
     ]
   },
-  "waiting": "might be a launcher"
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
 }

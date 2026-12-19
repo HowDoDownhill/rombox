@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "tools81/7th-guest-static-recomp",
   "name": "7th-guest-static-recomp",
-  "game": "7th Guest",
-  "origin": null,
+  "game": "The 7th Guest",
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -24,7 +24,12 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "cdi",
+      "philips-cdi",
+      "recompilation"
     ]
   },
-  "waiting": "console unknown"
+  "listed_by": "rules"
 }

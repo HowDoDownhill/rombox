@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Ptraaah/godhand-recompiled-android",
   "name": "godhand-recompiled-android",
-  "game": null,
+  "game": "God Hand",
   "origin": "ps2",
   "igdb": null,
   "found": {
@@ -23,8 +23,15 @@
     "igdb_name": null,
     "flags": [
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "android",
+      "god-hand",
+      "native",
+      "ps2",
+      "recompilation"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

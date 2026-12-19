@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "oenderg/Reflourished-Darwin",
   "name": "Reflourished-Darwin",
-  "game": null,
+  "game": "PvZ2: Reflourished",
   "origin": null,
   "igdb": null,
   "found": {
@@ -20,7 +20,19 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "ios",
+      "macos",
+      "plants-vs-zombies",
+      "plants-vs-zombies-2",
+      "pvz",
+      "pvz2",
+      "pvz-reflourished",
+      "recomp",
+      "recompilation",
+      "windows"
+    ]
   },
-  "waiting": "game unknown"
+  "waiting": "not clearly a game"
 }

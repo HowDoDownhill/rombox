@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "flugeru/OrbisExtract",
   "name": "OrbisExtract",
   "game": null,
@@ -20,7 +20,26 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "extractor",
+      "homebrew",
+      "pkg",
+      "ps4",
+      "gow3",
+      "port",
+      "recomp",
+      "android",
+      "avalonia",
+      "cross-platform",
+      "csharp",
+      "dotnet",
+      "linux",
+      "pkg-extractor",
+      "playstation-4",
+      "ps4-pkg",
+      "windows"
+    ]
   },
-  "waiting": "not clearly a recomp or port"
+  "reason": "It's a tool for programmers or modders (a decompiler, recompiler, toolkit, SDK, library, editor, emulator or runtime). It has no game to play."
 }

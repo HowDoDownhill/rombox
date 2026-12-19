@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "Decomp-And-Recomp/Samurai-Vs-Zombies",
   "name": "Samurai-Vs-Zombies",
-  "game": "Samurai Vs Zombies by Glu",
+  "game": "Samurai Vs Zombies",
   "origin": null,
   "igdb": null,
   "found": {
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "console unknown"
 }

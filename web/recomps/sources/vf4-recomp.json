@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mr-finster/vf4-recomp",
   "name": "vf4-recomp",
-  "game": null,
+  "game": "Virtua Fighter 4",
   "origin": "arcade",
   "igdb": null,
   "found": {
@@ -26,8 +26,20 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "arcade",
+      "fighting-game",
+      "recompilation",
+      "sega",
+      "static-recompilation",
+      "steam-deck",
+      "virtua-fighter",
+      "widescreen",
+      "naomi-2",
+      "virtua-fighter-4"
     ]
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

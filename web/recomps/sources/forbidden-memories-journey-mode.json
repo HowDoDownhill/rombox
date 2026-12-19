@@ -22,6 +22,18 @@
     "flags": [
       "no license",
       "newest release is a pre-release"
+    ],
+    "topics": [
+      "decompilation",
+      "fan-game",
+      "forbidden-memories",
+      "game-development",
+      "mod",
+      "open-source",
+      "ps1",
+      "rpg",
+      "sprites",
+      "yugioh"
     ]
   },
   "prerelease": true,

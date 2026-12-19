@@ -21,6 +21,11 @@
     "igdb_name": null,
     "flags": [
       "no license"
+    ],
+    "topics": [
+      "pc",
+      "port",
+      "megaman-x-command-mission"
     ]
   },
   "waiting": "console unknown"

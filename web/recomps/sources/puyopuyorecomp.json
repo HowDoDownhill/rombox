@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mstan/PuyoPuyoRecomp",
   "name": "PuyoPuyoRecomp",
-  "game": null,
+  "game": "Puyo Puyo",
   "origin": "genesis",
   "igdb": null,
   "found": {
@@ -21,7 +21,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "rules"
 }

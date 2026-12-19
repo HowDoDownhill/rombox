@@ -24,6 +24,11 @@
     "flags": [
       "no license",
       "only installers"
+    ],
+    "topics": [
+      "decompilation",
+      "port",
+      "sakura-wars"
     ]
   },
   "waiting": "console unknown"

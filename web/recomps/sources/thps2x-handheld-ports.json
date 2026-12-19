@@ -1,5 +1,5 @@
 {
-  "status": "new",
+  "status": "rejected",
   "repo": "GASQBDUV/thps2x-handheld-ports",
   "name": "thps2x-handheld-ports",
   "game": "THPS 2X",
@@ -19,7 +19,9 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [
+      "repository gone"
+    ]
   },
-  "waiting": "console unknown"
+  "reason": "Its repository is no longer on GitHub."
 }

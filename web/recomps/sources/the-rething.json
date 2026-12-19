@@ -2,7 +2,7 @@
   "status": "new",
   "repo": "rzrbld/The-ReThing",
   "name": "The-ReThing",
-  "game": "Thing",
+  "game": "The Thing",
   "origin": null,
   "igdb": null,
   "found": {
@@ -21,7 +21,23 @@
     },
     "has_recomplauncher_json": false,
     "igdb_name": null,
-    "flags": []
+    "flags": [],
+    "topics": [
+      "airecompilation",
+      "arm64",
+      "game",
+      "game-dev",
+      "game-development",
+      "gameport",
+      "games",
+      "horror",
+      "portmaster",
+      "recompilation",
+      "recompile",
+      "recompiled",
+      "static-recompilation",
+      "survival-horror"
+    ]
   },
   "waiting": "console unknown"
 }

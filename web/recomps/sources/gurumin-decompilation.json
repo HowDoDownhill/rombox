@@ -3,7 +3,7 @@
   "repo": "Tenome/Gurumin-Decompilation",
   "name": "Gurumin-Decompilation",
   "game": null,
-  "origin": null,
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -22,7 +22,8 @@
     "igdb_name": null,
     "flags": [
       "no license"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "game unknown"
 }

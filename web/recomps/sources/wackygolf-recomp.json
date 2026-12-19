@@ -3,7 +3,7 @@
   "repo": "tools81/wackygolf-recomp",
   "name": "wackygolf-recomp",
   "game": null,
-  "origin": null,
+  "origin": "cdi",
   "igdb": null,
   "found": {
     "where": [
@@ -23,7 +23,8 @@
     "flags": [
       "no license",
       "only installers"
-    ]
+    ],
+    "topics": []
   },
   "waiting": "game unknown"
 }
