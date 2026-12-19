@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "kelvin-quida/mlb-16-recomp",
+  "name": "mlb-16-recomp",
+  "game": "MLB The Show 16",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "BSD-3-Clause",
+    "stars": 1,
+    "release": "0.3.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "MLB16Recomp-0.3.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

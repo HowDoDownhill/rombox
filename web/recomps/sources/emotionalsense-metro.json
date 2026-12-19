@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "burnermanx/emotionalsense-metro",
+  "name": "emotionalsense-metro",
+  "game": "DJMax Portable: Clazziquai Edition",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of DJMAX Portable Clazziquai Edition & Black Square (PSP)",
+    "license": "MIT",
+    "stars": 0,
+    "release": "v0.1.0-rc3",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "EmotionalSense-Metro-0.1.0-windows-x86_64.zip",
+      "linux": "EmotionalSense-Metro-0.1.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

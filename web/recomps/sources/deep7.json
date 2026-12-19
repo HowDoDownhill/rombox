@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Arkana-Mechanika-Studios/deep7",
+  "name": "deep7",
+  "game": "Wizards & Warriors",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Deep7 is an enhanced C# rewrite of Wizards & Warriors (2000). Play solo or try experimental LAN co-op for 2–6 players with shared campaigns. Requires your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "release": "v1.2.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Deep7-1.2.0-win-x64.zip",
+      "linux": "Deep7-1.2.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

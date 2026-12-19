@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Shabbypenguin/FSAE-Recomp",
+  "name": "Four Swords Recomp",
+  "game": "The Legend of Zelda: Four Swords - Anniversary Edition",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Four Swords anniversary edition recompilation project.",
+    "license": "GPL-3.0",
+    "stars": 23,
+    "release": "v1.0.2",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "FourSwordsRecomp-1.0.2-windows-x64.zip",
+      "linux": "FourSwordsRecomp-1.0.2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

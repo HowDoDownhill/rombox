@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ElGuslml/GHWoR-Ultimate-Edition",
+  "name": "GHWoR-Ultimate-Edition",
+  "game": "Guitar Hero: Warriors of Rock",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Guitar Hero: Warriors of Rock (Xbox 360) recompiled to run natively on PC. Xbox 360 guitars, up to 240 FPS, ultrawide, achievements, DLC read from your own folder, and a launcher that installs the game from your own ISO.",
+    "license": "NOASSERTION",
+    "stars": 82,
+    "release": "v2.0.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "GHWoR-Ultimate-Edition-v2.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

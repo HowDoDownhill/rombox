@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "koksikELO/crash-psp-recomp",
+  "name": "crash-psp-recomp",
+  "game": "Crash of the Titans",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "release": "crash",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "idgaf.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}
