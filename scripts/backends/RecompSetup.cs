@@ -21,6 +21,11 @@ public class RecompRun
     // The file name of the game's own program, when the program started is a launcher that starts
     // it and exits. RomBox then tracks that one, to know when play ends and to close it.
     public string Follow { get; set; }
+
+    // The programs that are the game, when it closes and starts itself again as a new process,
+    // as a game does that changes mode from its own menus. RomBox carries on with the new process
+    // as the same play session.
+    public List<string> RelaunchPrograms { get; } = new List<string>();
 }
 
 // Everything RomBox does to start one installed recomp for one game, worked out from its setup
@@ -41,6 +46,25 @@ public class RecompLaunchPlan
 
     // Written to the install record once the setup step has finished, so it doesn't run again.
     public string PrepareStamp { get; set; }
+
+    // What the setup step's own exit codes mean, in words for the player.
+    public Dictionary<int, string> PrepareExitMessages { get; } = new Dictionary<int, string>();
+
+    // For a setup step that prints the stage it is at (a build kit): what to call each stage on
+    // the screen. Null for a step that prints no stages.
+    public Dictionary<string, string> PrepareStageLabels { get; set; }
+
+    // What the player is told, and agrees to, before the setup step runs. Null when it just runs.
+    public string PrepareConfirm { get; set; }
+
+    // False for a long setup step: once it has finished RomBox says the game is ready, and the
+    // player presses Play to start it.
+    public bool StartAfterPrepare { get; set; } = true;
+
+    // The ways to start the game that its build lists, such as Zombies and Campaign, and the one
+    // this plan starts. Empty for a recomp with one way in.
+    public List<RecompMode> Modes { get; } = new List<RecompMode>();
+    public string ModeId { get; set; }
 
     public RecompRun Start { get; set; }
 
@@ -82,11 +106,35 @@ public class RecompResolvedInput
 //     the title update in the game's own folder, under update
 //   inputs [{ "id": "addons", "role": "dlc" }]  the dlc folder in the game's own folder
 //   {game_folder}  the game's own folder
+//   {tools}  the folder every build kit keeps its downloaded build tools in
+//   {release}  the installed release's tag
+//   prepare.requires  [texts with placeholders]: the step runs only once each can be filled
+//   prepare.exit_codes  what the step's own exit codes mean
+//   prepare.stages  { stage name: text }, for a step that prints ">> stage 2/6 tools: ..." lines
+//   prepare.confirm  what the player is told and agrees to before the step runs
+//   prepare.start_after  false: say the game is ready once the step ends, and wait for Play
+//   start.manifest  the result file the setup step writes (recomp.json), which names the programs
 //
 // Every path it writes and every program it runs must be inside the recomp's own folder.
 public static class RecompSetup
 {
     private const int DefaultPrepareTimeoutSeconds = 3600;
+
+    // Where every build kit keeps the build tools it downloads, so a second kit downloads nothing
+    // twice. It sits beside the recomps, outside any one of them, and goes when the last recomp
+    // that uses it is removed.
+    public const string SharedToolsFolderName = "_tools";
+
+    public static string SharedToolsFolder(ConfigManager configManager)
+    {
+        return Path.GetFullPath(Path.Combine(RecompCatalog.RecompInstallDirectory(configManager), SharedToolsFolderName));
+    }
+
+    // True when the recomp's setup hands a program the shared build tools folder.
+    public static bool UsesSharedTools(CatalogRecomp entry)
+    {
+        return RecompRecipes.Resolve(entry, out _).ToJsonString().Contains("{tools}");
+    }
 
     // Ids a manifest gives the input that is the game itself.
     private static readonly HashSet<string> GameInputIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { "game", "rom", "disc", "disc1", "base", "iso" };
@@ -104,7 +152,7 @@ public static class RecompSetup
     // release has several that could.
     public static bool NeedsProgramChoice(ConfigManager configManager, RecompInstallRecord record, CatalogRecomp entry)
     {
-        if (record == null || record.ProgramChosen || SetupProgram(configManager, record, entry) != null)
+        if (record == null || record.ProgramChosen || SetupProgram(configManager, record, entry) != null || StartsFromManifest(entry))
         {
             return false;
         }
@@ -158,6 +206,18 @@ public static class RecompSetup
         RecompInstaller.WriteRecord(configManager, record);
     }
 
+    // True when the setup step writes a result file that names the programs, so nobody picks one.
+    private static bool StartsFromManifest(CatalogRecomp entry)
+    {
+        return RecompRecipes.Resolve(entry, out _)["start"] is JsonObject start && TextOf(start["manifest"]) != null;
+    }
+
+    public static void RememberMode(ConfigManager configManager, RecompInstallRecord record, string modeId)
+    {
+        record.Mode = modeId;
+        RecompInstaller.WriteRecord(configManager, record);
+    }
+
     // The program the setup's start block names, when it names one that is there.
     private static string SetupProgram(ConfigManager configManager, RecompInstallRecord record, CatalogRecomp entry)
     {
@@ -184,6 +244,8 @@ public static class RecompSetup
             RomPath = romPath ?? RomLocation.For(configManager, game),
             GameFolder = romPath == null ? RomLocation.GameFolder(configManager, game) : FolderOfStandIn(romPath),
             WindowsPaths = record.ThroughProton,
+            ToolsFolder = SharedToolsFolder(configManager),
+            ReleaseTag = record.ReleaseTag,
             Vars = vars
         };
 
@@ -230,8 +292,44 @@ public static class RecompSetup
 
         JsonObject start = setup["start"] as JsonObject ?? new JsonObject();
         string programPath = PickProgram(start["program"], installFolder, record.ThroughProton);
+        string manifestSetting = TextOf(start["manifest"]);
+        RecompBuildManifest manifest = null;
+        RecompMode mode = null;
 
-        if (programPath == null && !string.IsNullOrEmpty(record.Program))
+        // The setup step writes a result file that names the programs. It is read once the step
+        // has run; until then the start is left open.
+        if (manifestSetting != null)
+        {
+            string manifestPath = InsideFolder(installFolder, FillPath(manifestSetting, context));
+
+            if (manifestPath == null)
+            {
+                failure = "Its setup names a file outside the recomp's own folder.";
+                return null;
+            }
+
+            if (plan.Prepare != null)
+            {
+                return plan;
+            }
+
+            string problem = "it is missing";
+            manifest = File.Exists(manifestPath) ? RecompBuildManifest.Read(manifestPath, installFolder, out problem) : null;
+
+            if (manifest == null)
+            {
+                Godot.GD.PrintErr($"[Recomps] {record.Id}: {manifestPath} can't be used: {problem}.");
+                failure = $"RomBox couldn't read what {record.ProjectName}'s build made. Remove the recomp and install it again.";
+                return null;
+            }
+
+            mode = manifest.ModeFor(record.Mode);
+            programPath = mode.Program;
+            plan.Modes.AddRange(manifest.Modes);
+            plan.ModeId = mode.Id;
+        }
+
+        else if (programPath == null && !string.IsNullOrEmpty(record.Program))
         {
             string recordedProgram = InsideFolder(installFolder, Path.Combine(installFolder, record.Program));
             programPath = recordedProgram != null && File.Exists(recordedProgram) ? recordedProgram : null;
@@ -250,6 +348,11 @@ public static class RecompSetup
         }
 
         var startArguments = new List<JsonNode>();
+
+        if (mode != null)
+        {
+            startArguments.AddRange(mode.Arguments.Select(argument => (JsonNode)JsonValue.Create(argument)));
+        }
 
         if (start["args"] is JsonArray startArgs)
         {
@@ -284,6 +387,19 @@ public static class RecompSetup
         {
             string follow = TextOf(start["follow"]);
             plan.Start.Follow = follow != null && follow.IndexOfAny(new[] { '/', '\\' }) < 0 ? follow : null;
+
+            if (mode != null)
+            {
+                if (start["cwd"] == null)
+                {
+                    plan.Start.WorkingDirectory = mode.WorkingDirectory;
+                }
+
+                if (manifest.Relaunches)
+                {
+                    plan.Start.RelaunchPrograms.AddRange(manifest.Programs);
+                }
+            }
         }
 
         return plan.Start == null ? null : plan;
@@ -307,6 +423,13 @@ public static class RecompSetup
         // Without done files, the step counts as finished once it has run for this release. With a
         // version, it runs again when the version changes.
         string version = TextOf(prepare["version"]);
+
+        if (version != null)
+        {
+            string filledVersion = Fill(version, context, out FillOutcome versionOutcome, out _);
+            version = versionOutcome == FillOutcome.Filled ? filledVersion : version;
+        }
+
         string wantedStamp = version ?? (plan.PrepareDoneFiles.Count == 0 ? record.ReleaseTag : null);
         bool doneFilesThere = plan.PrepareDoneFiles.All(path => File.Exists(path) || Directory.Exists(path));
 
@@ -320,6 +443,21 @@ public static class RecompSetup
         if (programPath == null)
         {
             return $"RomBox couldn't find the program that sets up {record.ProjectName}.";
+        }
+
+        // What the step can't run without, such as the game and its title update. Each is checked
+        // here, so the player hears what is missing before a long step starts.
+        if (prepare["requires"] is JsonArray requirements)
+        {
+            foreach (JsonNode requirement in requirements)
+            {
+                Fill(TextOf(requirement), context, out FillOutcome requirementOutcome, out string requirementReason);
+
+                if (requirementOutcome == FillOutcome.Fails)
+                {
+                    return requirementReason;
+                }
+            }
         }
 
         var arguments = new List<JsonNode>();
@@ -354,6 +492,22 @@ public static class RecompSetup
         }
 
         plan.PrepareLabel = TextOf(prepare["label"]);
+        plan.PrepareConfirm = TextOf(prepare["confirm"]);
+        plan.StartAfterPrepare = !(prepare["start_after"] is JsonValue startAfter && startAfter.TryGetValue(out bool startsAfter) && !startsAfter);
+        ReadExitMessages(prepare["exit_codes"], plan.PrepareExitMessages);
+
+        if (prepare["stages"] is JsonObject stages)
+        {
+            plan.PrepareStageLabels = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+
+            foreach (var (stageName, stageLabel) in stages)
+            {
+                if (TextOf(stageLabel) != null)
+                {
+                    plan.PrepareStageLabels[stageName] = TextOf(stageLabel);
+                }
+            }
+        }
         plan.PrepareStamp = wantedStamp ?? "done";
         plan.PrepareTimeout = TimeSpan.FromSeconds(prepare["timeout"] is JsonValue timeout && timeout.TryGetValue(out int seconds) && seconds > 0 ? seconds : DefaultPrepareTimeoutSeconds);
         return null;
@@ -513,6 +667,32 @@ public static class RecompSetup
             }
 
             System.Threading.Thread.Sleep(500);
+        }
+
+        return null;
+    }
+
+    // A running process of one of these programs, by full path, or null. For a game that closes
+    // and starts itself again: its next process.
+    public static System.Diagnostics.Process FindRunningProgram(IReadOnlyCollection<string> programPaths)
+    {
+        foreach (string programPath in programPaths)
+        {
+            foreach (System.Diagnostics.Process candidate in System.Diagnostics.Process.GetProcessesByName(Path.GetFileNameWithoutExtension(programPath)))
+            {
+                try
+                {
+                    if (!candidate.HasExited && string.Equals(candidate.MainModule?.FileName, programPath, StringComparison.OrdinalIgnoreCase))
+                    {
+                        return candidate;
+                    }
+                }
+
+                catch (Exception exception) when (exception is System.ComponentModel.Win32Exception || exception is InvalidOperationException)
+                {
+                    // A process that ended meanwhile, or one RomBox can't read.
+                }
+            }
         }
 
         return null;
@@ -1146,6 +1326,14 @@ public static class RecompSetup
             }
         }
 
+        // A built game's result file names its save folder.
+        string manifestPath = setup["start"] is JsonObject start ? InsideFolder(installFolder, FillPath(TextOf(start["manifest"]), context)) : null;
+
+        if (manifestPath != null && File.Exists(manifestPath) && RecompBuildManifest.Read(manifestPath, installFolder, out _)?.SavesFolder is string savesFolder)
+        {
+            paths.Add(savesFolder);
+        }
+
         return paths;
     }
 
@@ -1178,7 +1366,9 @@ public static class RecompSetup
 
     // Runs the one-time setup step and waits for it. Returns why it failed, in words for the
     // player, or null once it has finished.
-    public static async Task<string> RunPrepareAsync(ConfigManager configManager, RecompLaunchPlan plan)
+    // report is given what the step is doing each time that changes, for a step that prints its
+    // stages. It is called away from the main thread.
+    public static async Task<string> RunPrepareAsync(ConfigManager configManager, RecompLaunchPlan plan, Action<string> report = null)
     {
         RecompRun prepare = plan.Prepare;
         ProcessStartInfo startInfo = ToStartInfo(configManager, plan.Record, prepare, true);
@@ -1190,6 +1380,7 @@ public static class RecompSetup
 
         Godot.GD.Print($"[Recomps] setting up {plan.Record.Id}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
         string lastLine = null;
+        RecompBuildProgress progress = plan.PrepareStageLabels != null && report != null ? new RecompBuildProgress(plan.PrepareStageLabels) : null;
 
         try
         {
@@ -1206,6 +1397,11 @@ public static class RecompSetup
                 {
                     lastLine = line.Trim();
                     Godot.GD.Print($"[Recomps] {plan.Record.Id} setup: {lastLine}");
+
+                    if (progress?.Read(lastLine) is string doing)
+                    {
+                        report(doing);
+                    }
                 }
             }
 
@@ -1234,7 +1430,7 @@ public static class RecompSetup
             if (exitCode != 0 || !doneFilesThere)
             {
                 Godot.GD.PrintErr($"[Recomps] {plan.Record.Id}'s setup ended with code {exitCode}{(doneFilesThere ? "" : " without making the files it should")}. Last line: {lastLine}");
-                return plan.ExitMessages.TryGetValue(exitCode, out string message) && exitCode != 0
+                return exitCode != 0 && (plan.PrepareExitMessages.TryGetValue(exitCode, out string message) || plan.ExitMessages.TryGetValue(exitCode, out message))
                     ? message
                     : $"{plan.Record.ProjectName}'s setup didn't finish.";
             }
@@ -1318,6 +1514,10 @@ public static class RecompSetup
         // The folder that is the game's own, or null for a game that is one file.
         public string GameFolder;
         public bool WindowsPaths;
+
+        // The folder build kits share for their downloaded tools, and the installed release's tag.
+        public string ToolsFolder;
+        public string ReleaseTag;
         public Dictionary<string, string> Vars;
         public Dictionary<string, UpdateInput> UpdateInputs = new Dictionary<string, UpdateInput>(StringComparer.OrdinalIgnoreCase);
         public HashSet<string> AddOnInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
@@ -1405,6 +1605,8 @@ public static class RecompSetup
                 case "install": return context.Shown(context.InstallFolder);
                 case "data": return context.Shown(context.DataFolder);
                 case "pad": return "xbox";
+                case "tools" when context.ToolsFolder != null: return context.Shown(context.ToolsFolder);
+                case "release" when context.ReleaseTag != null: return context.ReleaseTag;
                 case "home": return context.Shown(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile));
                 case "documents": return context.Shown(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments));
                 case "local": return context.Shown(OperatingSystem.IsWindows() ? Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData) : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "share"));

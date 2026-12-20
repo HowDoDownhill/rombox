@@ -1,0 +1,29 @@
+{
+  "family": "build-kit",
+  "inputs": [
+    {
+      "id": "game",
+      "role": "game"
+    },
+    {
+      "id": "tu",
+      "role": "update",
+      "name": "tu*"
+    },
+    {
+      "id": "addons",
+      "role": "dlc"
+    }
+  ],
+  "prepare": {
+    "requires": ["{input:game}", "{input:tu}"],
+    "exit_codes": {
+      "10": "The build couldn't find Black Ops II. It needs your Xbox 360 disc image of the game, or the folder extracted from one.",
+      "11": "Your copy of Black Ops II or its title update is a different version from the one this recomp is built from. It needs the Xbox 360 game with Title Update 18.",
+      "12": "The build couldn't find Title Update 18. Put the file tu00000002_00000000 in a folder named update beside the game in your library."
+    }
+  },
+  "rating": "gold",
+  "rating_note": "The first Play builds the game on your PC, which takes 10 to 30 minutes and downloads build tools. After that Play asks for Zombies, Multiplayer or Campaign and goes straight in.",
+  "notes": "The fork HowDoDownhill/bo2-360-nx, branch unattended-windows, read at its docs/unattended.md of 2026-12-20; the catalog still lists the upstream AlvaroEPena/bo2-360-nx, whose kit has no 'Unattended build.cmd'. Tested from RomBox on 2026-12-20 with the kit copied in by hand (no release of the fork yet). Inputs: the game folder in the library holds the disc image, update/tu00000002_00000000 (Title Update 18) and optionally dlc/; the whole folder is handed over as --game-files, which the kit searches in any layout. requires stops the start with RomBox's own messages when the game or the update is missing, before the build is offered. The update input takes any file named tu*; the kit checks that it is TU18 (exit code 11 or 12). The result file lists zm, mp and cp; bo2zm.exe plays Zombies and Multiplayer and bo2cp.exe the Campaign, and changing mode in the game's menus ends the process and starts the other program (process.relaunches), which RomBox follows as one session. Saves: build/windows/bo2zm/user, from the result file. Each program raises a Windows Firewall question the first time it runs from a new path; the game runs on behind it and Cancel keeps it working on one PC. Measured on the fork's test PC: all three modes build in 26 minutes after 2 minutes of downloads; the work folder peaks at 13.5 GB, the built game is 10.4 GB and the shared tools 5.1 GB."
+}

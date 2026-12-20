@@ -96,9 +96,33 @@ def check_setup(name, setup, allowed, errors):
             relative = re.sub(r"^\{install\}/", "", program)
             if ".." in relative.split("/") or relative.startswith("/") or re.match(r"^[A-Za-z]:", relative) or "{" in relative:
                 errors.append(f"{name}: {block}.program must be a path inside the release ({program})")
+        manifest = setup.get(block, {}).get("manifest")
+        if manifest is not None and (block != "start" or not isinstance(manifest, str) or not OWN_FOLDER.match(manifest)):
+            errors.append(f"{name}: manifest belongs in start and must start with {{install}} or {{data}}")
         cwd = setup.get(block, {}).get("cwd")
         if cwd is not None and not OWN_FOLDER.match(cwd):
             errors.append(f"{name}: {block}.cwd must start with {{install}} or {{data}}")
+
+    prepare = setup.get("prepare", {})
+    for done in prepare.get("done", []):
+        if not OWN_FOLDER.match(done):
+            errors.append(f"{name}: prepare.done[] must start with {{install}} or {{data}}")
+    for key in ("exit_codes", "stages"):
+        table = prepare.get(key, {})
+        if not isinstance(table, dict) or not all(isinstance(text, str) and text.strip() for text in table.values()):
+            errors.append(f"{name}: prepare.{key} must map each code or stage name to a text")
+    if not all(re.fullmatch(r"-?\d+", code) for code in prepare.get("exit_codes", {})):
+        errors.append(f"{name}: prepare.exit_codes keys must be exit codes")
+    if "confirm" in prepare and not (isinstance(prepare["confirm"], str) and prepare["confirm"].strip()):
+        errors.append(f"{name}: prepare.confirm must be the text the player agrees to")
+    if not isinstance(prepare.get("start_after", True), bool):
+        errors.append(f"{name}: prepare.start_after must be true or false")
+    if not isinstance(prepare.get("requires", []), list) or not all(isinstance(text, str) for text in prepare.get("requires", [])):
+        errors.append(f"{name}: prepare.requires must be a list of texts")
+    # The tools folder is shared by every kit, so a recipe only ever passes it to its build.
+    for key, value in setup.items():
+        if key != "notes" and any("{tools}" in text for text in strings(value)) and not (key == "prepare" and all("{tools}" not in text for text in strings({k: v for k, v in value.items() if k != "args"}))):
+            errors.append(f"{name}: {{tools}} may only be an argument of prepare")
 
     fullscreen = setup.get("fullscreen")
     if isinstance(fullscreen, dict):

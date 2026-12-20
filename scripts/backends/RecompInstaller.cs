@@ -39,6 +39,10 @@ public class RecompInstallRecord
 
     // Set once the recomp's one-time setup step has finished, to the version of the step that ran.
     [JsonPropertyName("prepared")] public string PreparedStamp { get; set; }
+
+    // The way into the game the player picked last, such as zm for Zombies, for a built game
+    // whose result file lists several.
+    [JsonPropertyName("mode")] public string Mode { get; set; }
 }
 
 // Installs, updates, removes and starts recomps from their GitHub releases, without RecompLauncher.
@@ -322,6 +326,7 @@ public static class RecompInstaller
             }
 
             record.PreparedStamp = previous?.PreparedStamp;
+            record.Mode = previous?.Mode;
             WriteRecord(configManager, record);
             GD.Print($"[Recomps] installed {recomp.Id} {recomp.ReleaseTag}: {releaseFiles.Count} file(s), starts {record.Program ?? "from its manifest"}{(throughProton ? " through Proton" : "")}.");
             succeeded = true;
@@ -627,6 +632,7 @@ public static class RecompInstaller
 
             TryDelete(RecordPath(configManager, recompId));
             DeleteFolder(ProtonPrefixFolder(configManager, recompId));
+            RemoveSharedToolsIfUnused(configManager);
             GD.Print($"[Recomps] removed {recompId}; kept {string.Join(", ", kept.Where(path => File.Exists(path) || Directory.Exists(path)).Select(path => Path.GetRelativePath(installFolder, path)))}.");
             return true;
         }
@@ -638,6 +644,26 @@ public static class RecompInstaller
                 : exception.Message;
             GD.PrintErr($"[Recomps] removing {recompId} failed: {exception.Message}");
             return false;
+        }
+    }
+
+    // The build tools every build kit shares are removed with the last recomp that uses them.
+    private static void RemoveSharedToolsIfUnused(ConfigManager configManager)
+    {
+        string toolsFolder = RecompSetup.SharedToolsFolder(configManager);
+
+        if (!Directory.Exists(toolsFolder))
+        {
+            return;
+        }
+
+        bool stillUsed = ReadInstalled(configManager).Any(record =>
+            RecompSetup.UsesSharedTools(RecompCatalog.Entries.FirstOrDefault(candidate => string.Equals(candidate.Id, record.Id, StringComparison.OrdinalIgnoreCase))));
+
+        if (!stillUsed)
+        {
+            DeleteFolder(toolsFolder);
+            GD.Print("[Recomps] removed the shared build tools: no installed recomp uses them.");
         }
     }
 

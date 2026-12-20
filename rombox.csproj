@@ -9,6 +9,8 @@
     <EnableTrimAnalyzer>false</EnableTrimAnalyzer>
     <SuppressTrimAnalysisWarnings>true</SuppressTrimAnalysisWarnings>
     <PublishAot>false</PublishAot>
+    <!-- Installed recomps bring their own source files: a build kit's tools hold .cs files. -->
+    <DefaultItemExcludes>$(DefaultItemExcludes);recomps/**</DefaultItemExcludes>
   </PropertyGroup>
   <ItemGroup>
     <Content Include="assets\platforms\1292-advanced-programmable-video-system.ico" />

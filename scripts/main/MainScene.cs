@@ -460,7 +460,9 @@ public partial class MainScene : Control
     // a recomp from the catalog, --recomp-uninstall=<id> removes one, and --recomp-plan=<id> works
     // out how an installed one would start, writes its files and prints its commands without
     // running them (--recomp-game=<part of a name> picks the game, --recomp-rom=<path> the copy).
-    // RomBox then quits.
+    // --recomp-play=<id> does what Play does for the library game --recomp-game names, with no
+    // questions asked: it runs the setup step if it is due, or starts the game and waits for it to
+    // close (--recomp-mode=<id> picks the way in, such as zm). RomBox then quits.
     private bool PrintRecompPlan(string recompId, string gameNamePart, string romPath)
     {
         RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
@@ -491,6 +493,7 @@ public partial class MainScene : Control
 
         failure = RecompSetup.WriteFiles(plan);
         GD.Print($"[Recomps] plan {recompId}: files written: {failure ?? "ok"}");
+        GD.Print($"[Recomps] plan {recompId}: the game's file, which its emulator would open: {romPath ?? RomLocation.For(appInstance.configManager, game) ?? "none"}");
         GD.Print($"[Recomps] plan {recompId}: game folder: {plan.GameFolder ?? "none, the game is one file"}");
 
         foreach (RecompResolvedInput input in plan.ResolvedInputs)
@@ -514,7 +517,27 @@ public partial class MainScene : Control
             {
                 GD.Print($"[Recomps]   follows: {run.Follow}");
             }
+
+            if (run.RelaunchPrograms.Count > 0)
+            {
+                GD.Print($"[Recomps]   starts itself again as: {string.Join(" | ", run.RelaunchPrograms)}");
+            }
             GD.Print($"[Recomps]   env: {string.Join(", ", run.Environment.Select(variable => variable.Key + "=" + variable.Value))}");
+        }
+
+        if (plan.Prepare != null && plan.PrepareConfirm != null)
+        {
+            GD.Print($"[Recomps] plan {recompId}: asks first: {plan.PrepareConfirm}");
+        }
+
+        if (plan.Prepare != null && plan.PrepareStageLabels != null)
+        {
+            GD.Print($"[Recomps] plan {recompId}: shows the stages {string.Join(", ", plan.PrepareStageLabels.Keys)}; setup exit messages for codes {string.Join(", ", plan.PrepareExitMessages.Keys)}; starts the game afterwards: {plan.StartAfterPrepare}");
+        }
+
+        if (plan.Modes.Count > 0)
+        {
+            GD.Print($"[Recomps] plan {recompId}: modes: {string.Join(", ", plan.Modes.Select(mode => $"{mode.Id} ({mode.Name})"))}; starting {plan.ModeId}");
         }
 
         if (plan.Prepare != null)
@@ -527,13 +550,47 @@ public partial class MainScene : Control
         return failure == null;
     }
 
+    private async System.Threading.Tasks.Task<bool> PlayRecompFromCommandLine(string recompId, string gameNamePart, string modeId)
+    {
+        RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
+        Game game = gameNamePart == null
+            ? null
+            : appInstance.dataBus?.gameCache?.Values.SelectMany(games => games)
+                .Where(candidate => candidate.System != null && candidate.Name?.Contains(gameNamePart, StringComparison.OrdinalIgnoreCase) == true)
+                .OrderBy(candidate => candidate.Name.Length)
+                .FirstOrDefault();
+
+        if (record == null || game == null)
+        {
+            GD.PrintErr($"[Recomps] play {recompId}: {(record == null ? "not installed by RomBox" : "no library game matches --recomp-game")}.");
+            return false;
+        }
+
+        if (modeId != null)
+        {
+            RecompSetup.RememberMode(appInstance.configManager, record, modeId);
+        }
+
+        GD.Print($"[Recomps] play {recompId} for {game.Name}.");
+        appInstance.emulatorManager.LaunchEmulatorWithGame(game, recompId);
+
+        while (appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.HasActiveSession)
+        {
+            await ToSignal(GetTree().CreateTimer(0.5), "timeout");
+        }
+
+        GD.Print($"[Recomps] play {recompId}: over.");
+        return true;
+    }
+
     private async void RunRecompCommandIfRequested()
     {
         string installId = CaptureArgument("--recomp-install=");
         string uninstallId = CaptureArgument("--recomp-uninstall=");
         string planId = CaptureArgument("--recomp-plan=");
+        string playId = CaptureArgument("--recomp-play=");
 
-        if (installId == null && uninstallId == null && planId == null)
+        if (installId == null && uninstallId == null && planId == null && playId == null)
         {
             return;
         }
@@ -541,7 +598,12 @@ public partial class MainScene : Control
         int exitCode = 1;
         RecompCatalog.LoadFromDisk(appInstance.configManager);
 
-        if (planId != null)
+        if (playId != null)
+        {
+            exitCode = await PlayRecompFromCommandLine(playId, CaptureArgument("--recomp-game="), CaptureArgument("--recomp-mode=")) ? 0 : 1;
+        }
+
+        else if (planId != null)
         {
             exitCode = PrintRecompPlan(planId, CaptureArgument("--recomp-game="), CaptureArgument("--recomp-rom=")) ? 0 : 1;
         }
@@ -2027,8 +2089,60 @@ public partial class MainScene : Control
         recompWaitingForProgramChoice = null;
         gameWaitingForRecompProgram = null;
         recompProgramPickerPopup.Close();
+        StartRecomp(game, record.Id);
+    }
+
+    private bool isAskingBeforeRecompStart;
+
+    // Starts a recomp RomBox installed. One that is built on this PC first says what the build
+    // takes and waits for a yes. One whose build made several ways in, such as Zombies and
+    // Campaign, asks which, with the one played last on top.
+    private async void StartRecomp(Game game, string recompId)
+    {
+        if (isAskingBeforeRecompStart || game == null)
+        {
+            return;
+        }
+
+        RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
+        CatalogRecomp entry = RecompLibrary.FindCatalogEntry(recompId);
+        RecompLaunchPlan plan = record == null ? null : RecompSetup.Plan(appInstance.configManager, record, entry, game, out _);
+
+        isAskingBeforeRecompStart = true;
+
+        try
+        {
+            if (plan?.Prepare != null && plan.PrepareConfirm != null)
+            {
+                int answer = await overlays.ChooseAsync($"Build {record.ProjectName} on this PC?", new List<string> { "Build It", "Not Now" }, plan.PrepareConfirm);
+
+                if (answer != 0)
+                {
+                    return;
+                }
+            }
+
+            else if (plan?.Start != null && plan.Modes.Count > 1)
+            {
+                List<RecompMode> modes = plan.Modes.OrderBy(mode => mode.Id == plan.ModeId ? 0 : 1).ToList();
+                int answer = await overlays.ChooseAsync($"Play {game.Name}", modes.Select(mode => mode.Name).ToList());
+
+                if (answer < 0)
+                {
+                    return;
+                }
+
+                RecompSetup.RememberMode(appInstance.configManager, record, modes[answer].Id);
+            }
+        }
+
+        finally
+        {
+            isAskingBeforeRecompStart = false;
+        }
+
         gameStartedAsRecomp = game;
-        appInstance.emulatorManager.LaunchEmulatorWithGame(game, record.Id);
+        appInstance.emulatorManager.LaunchEmulatorWithGame(game, recompId);
     }
 
     private void LaunchSelectedGame(string recompId = null)
@@ -2039,8 +2153,7 @@ public partial class MainScene : Control
         {
             if (EnsureRecompProgramChosen(selectedGame, recompId))
             {
-                gameStartedAsRecomp = selectedGame;
-                appInstance.emulatorManager.LaunchEmulatorWithGame(selectedGame, recompId);
+                StartRecomp(selectedGame, recompId);
             }
 
             return;

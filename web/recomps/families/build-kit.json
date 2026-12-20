@@ -1,0 +1,52 @@
+{
+  "notes": "Recomps whose release is a build kit: a zip that builds the game on the player's PC from the player's own game files, following the unattended standard first written for HowDoDownhill/bo2-360-nx (docs/unattended.md on its unattended-windows branch). The kit's root holds 'Unattended build.cmd'. It reads no input, fetches the build tools it lacks into --tools, builds into --work and --out, prints '>> stage N/M name: text' at each stage and '>> result: ...' at the end, ends with the exit codes listed under prepare.exit_codes, and writes <out>/recomp.json (schema version 1), which names each mode's program and arguments, the save folder, and the programs to watch when the game starts itself again. RomBox reads the start from that file (start.manifest), so a recipe names no program. A recipe on this family gives its inputs, prepare.requires for the inputs the build can't do without, and may reword single exit codes. --tools is {tools}, one folder shared by every kit and removed with the last recomp that uses it. --work and --out are the kit's own defaults inside the install folder, so removing the recomp removes them; the save folder the result file names is kept. --portable-only makes every PC build with the same pinned tools, whatever is installed. --accept-msvc-license is passed because prepare.confirm tells the player and waits for a yes. No --modes: the default builds every mode. The step is stamped with the release tag, so a new kit builds again. PYTHONUNBUFFERED makes each stage line arrive as it is printed. Fullscreen: each mode's args in recomp.json are the kit's arguments for full-screen play with a controller.",
+  "prepare": {
+    "program": "Unattended build.cmd",
+    "args": [
+      "--game-files",
+      "{game_folder}",
+      "--work",
+      "{install}/work",
+      "--out",
+      "{install}/build",
+      "--tools",
+      "{tools}",
+      "--accept-msvc-license",
+      "--portable-only"
+    ],
+    "cwd": "{install}",
+    "env": {
+      "PYTHONUNBUFFERED": "1"
+    },
+    "label": "Building the game on this PC",
+    "timeout": 14400,
+    "done": ["{install}/build/recomp.json"],
+    "version": "{release}",
+    "keeps_copy": true,
+    "start_after": false,
+    "confirm": "RomBox builds this game on your PC from your own copy. That takes 10 to 30 minutes and about 25 GB of disk space, and it happens once. The build downloads Microsoft's compiler tools. By choosing Build It you accept Microsoft's licence terms for them.",
+    "stages": {
+      "game-files": "Checking your game files",
+      "tools": "Downloading the build tools",
+      "check": "Checking the build tools",
+      "disk-space": "Checking the free disk space",
+      "build": "Building the game. This is the long step",
+      "manifest": "Finishing"
+    },
+    "exit_codes": {
+      "1": "The build stopped with an error. Press Play to try again.",
+      "2": "The build couldn't start. Move RomBox to a folder with no spaces in its path, then press Play again.",
+      "10": "The build couldn't find the game. It needs your disc image of the game, or the folder extracted from one.",
+      "11": "Your copy of the game is a different version from the one this recomp is built from, so the build can't use it.",
+      "12": "The build couldn't find the game's title update. Put it in a folder named update beside the game in your library.",
+      "20": "A tool the build needs is missing and couldn't be downloaded. Check your internet connection and press Play again.",
+      "21": "A download for the build failed. Check your internet connection and press Play again. Finished downloads are kept.",
+      "30": "The build failed partway. Press Play to try again. It carries on from where it stopped.",
+      "40": "There isn't enough free disk space to build the game. Free up about 25 GB and press Play again."
+    }
+  },
+  "start": {
+    "manifest": "{install}/build/recomp.json"
+  },
+  "fullscreen": "Each mode in the kit's recomp.json carries the arguments for full-screen play."
+}

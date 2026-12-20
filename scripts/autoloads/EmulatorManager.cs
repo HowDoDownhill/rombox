@@ -1322,7 +1322,7 @@ public partial class EmulatorManager : Node
 
     public override void _Process(double delta)
     {
-        if (activeEmulatorProcess == null || !HasActiveEmulatorExited(delta))
+        if (activeEmulatorProcess == null || !HasActiveEmulatorExited(delta) || IsRecompRelaunching(delta))
         {
             return;
         }
@@ -1363,6 +1363,7 @@ public partial class EmulatorManager : Node
         }
 
         activeRecompExitMessages = null;
+        activeRecompRelaunchPrograms = null;
         CloseLingeringLauncherProcess(activeEmulatorProcess);
 
         activeEmulatorProcess = null;
@@ -3177,18 +3178,30 @@ public partial class EmulatorManager : Node
 
             if (failure == null && plan.Prepare != null)
             {
-                SetRecompSetupStatus(string.IsNullOrEmpty(plan.PrepareLabel)
-                    ? $"Setting up {record.ProjectName}. This only happens once."
-                    : $"Setting up {record.ProjectName}: {plan.PrepareLabel.TrimEnd('.')}. This only happens once.");
+                string setupTitle = string.IsNullOrEmpty(plan.PrepareLabel)
+                    ? $"Setting up {record.ProjectName}."
+                    : $"Setting up {record.ProjectName}: {plan.PrepareLabel.TrimEnd('.')}.";
+                SetRecompSetupStatus($"{setupTitle} This only happens once.");
 
                 try
                 {
-                    failure = await RecompSetup.RunPrepareAsync(appInstance.configManager, plan);
+                    // A build kit says which stage it is at. Its lines arrive on another thread.
+                    failure = await RecompSetup.RunPrepareAsync(appInstance.configManager, plan,
+                        doing => Callable.From(() => ShowRecompSetupProgress($"{setupTitle} {doing}")).CallDeferred());
                 }
 
                 finally
                 {
+                    isRecompSetupRunning = false;
                     SetRecompSetupStatus(null);
+                }
+
+                // After a long build the player may be away, so the game waits for Play.
+                if (failure == null && !plan.StartAfterPrepare)
+                {
+                    LastRecompStartFailure = $"{record.ProjectName} is ready. Press Play to start it.";
+                    GD.Print($"[Recomps] {record.Id} is built; it starts at the next Play.");
+                    return;
                 }
 
                 // The setup step can make the program that starts the game, so the start is
@@ -3245,6 +3258,9 @@ public partial class EmulatorManager : Node
             activeGame = null;
             activeSessionIsRecomp = true;
             activeRecompExitMessages = plan.ExitMessages;
+            activeRecompRelaunchPrograms = plan.Start.RelaunchPrograms.Count > 0 ? plan.Start.RelaunchPrograms : null;
+            activeRecompCloseRequested = false;
+            secondsWaitingForRelaunch = 0.0;
             activeSessionStart = DateTime.UtcNow;
             BeginEmulatorLivenessGrace();
             SetFrontendBackgrounded(true);
@@ -3260,10 +3276,71 @@ public partial class EmulatorManager : Node
     // What the recomp being set up is doing, for the screen, while its one-time setup step runs.
     public string RecompSetupStatus { get; private set; }
 
+    private bool isRecompSetupRunning;
+
     private void SetRecompSetupStatus(string status)
     {
+        isRecompSetupRunning = status != null;
         RecompSetupStatus = status;
         EmitSignal(SignalName.EmulatorLaunchStateChanged);
+    }
+
+    // A progress line that arrives after the setup step has ended is dropped.
+    private void ShowRecompSetupProgress(string status)
+    {
+        if (isRecompSetupRunning)
+        {
+            SetRecompSetupStatus(status);
+        }
+    }
+
+    // The programs that are the running recomp, when it closes and starts itself again as a new
+    // process (a game that changes mode from its own menus). Null for every other recomp.
+    private List<string> activeRecompRelaunchPrograms;
+    private bool activeRecompCloseRequested;
+    private double secondsWaitingForRelaunch;
+    private double secondsSinceRelaunchCheck;
+
+    // How long RomBox looks for the game's next process after one ends, before the session is over.
+    private const double RecompRelaunchWaitSeconds = 6.0;
+
+    // True while a recomp that starts itself again is between two processes, or has just moved to
+    // its next one. The play session carries on.
+    private bool IsRecompRelaunching(double delta)
+    {
+        if (!activeSessionIsRecomp || activeRecompRelaunchPrograms == null || activeRecompCloseRequested || !activeEmulatorProcess.HasExited)
+        {
+            return false;
+        }
+
+        if (secondsWaitingForRelaunch > 0.0)
+        {
+            secondsWaitingForRelaunch += delta;
+            secondsSinceRelaunchCheck += delta;
+
+            if (secondsSinceRelaunchCheck < 0.5)
+            {
+                return true;
+            }
+        }
+
+        else
+        {
+            secondsWaitingForRelaunch = delta > 0.0 ? delta : 0.001;
+        }
+
+        secondsSinceRelaunchCheck = 0.0;
+        Process next = RecompSetup.FindRunningProgram(activeRecompRelaunchPrograms);
+
+        if (next != null)
+        {
+            GD.Print($"[Recomps] the game started itself again as {Path.GetFileName(next.MainModule?.FileName ?? "a new process")} (process {next.Id}); the session carries on.");
+            activeEmulatorProcess = next;
+            secondsWaitingForRelaunch = 0.0;
+            return true;
+        }
+
+        return secondsWaitingForRelaunch < RecompRelaunchWaitSeconds;
     }
 
     // What the running recomp's exit codes mean, from its setup.
@@ -3769,6 +3846,8 @@ public partial class EmulatorManager : Node
 
         if (activeSessionIsRecomp)
         {
+            activeRecompCloseRequested = true;
+
             // RecompLauncher owns the game. Ending this process tree leaves any other copy of the launcher alone.
             try
             {

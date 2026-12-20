@@ -118,7 +118,8 @@ missing or always), `place` (link or copy an input to a path, `convert: z64`),
 `start.cwd`/`prepare.cwd`, `start.follow` (the game's own program name, when `start` runs a
 launcher that starts it and exits; RomBox tracks that process for up to 90 s of looking),
 conditional arguments (`{"args": [...], "if_missing": path}` or `"if_exists"`, a path in the
-recomp's folder, checked at each start), `fullscreen` (see below) and `vars` (extra placeholders).
+recomp's folder, checked at each start), `fullscreen` (see below), `vars` (extra placeholders) and
+the build-kit fields under "Build kits" below.
 A recipe adds `family`, `hide`, `accepted_dumps`, `rating`, `rating_note` and `notes` (for
 reviewers, left out of the built file). A recipe holding only `accepted_dumps` and `notes` leaves
 the setup alone and needs no `fullscreen`. Objects merge key by key; other values replace; a `null`
@@ -169,6 +170,68 @@ stops with a message saying the game needs a folder of its own.
 A role must be written out. An input named `update` with no role keeps its old meaning.
 `--recomp-plan=<id>` prints the game's folder and what each `update` and `dlc` input stands for.
 With `--recomp-rom=<path>`, the folder holding that file counts as the game's folder.
+
+### Build kits (2026-12-20)
+
+A build kit is a fork's release that builds the game on the player's PC from the player's own game
+files, with a controller alone. `bo2-360-nx` is the first. The family `families/build-kit.json`
+holds everything the kits share, so a new kit's recipe is its family, its `inputs`, and
+`prepare.requires`.
+
+**The standard, as RomBox uses it.** It is written out in the fork's `docs/unattended.md`.
+
+- The release is one zip. Its root, or one folder below it, holds `Unattended build.cmd`.
+- RomBox runs `"Unattended build.cmd" --game-files <game folder> --work <install>/work --out
+  <install>/build --tools <shared tools> --accept-msvc-license --portable-only`, hidden, and reads
+  what it prints. The kit reads no input and downloads the tools it lacks.
+- It prints `>> stage N/M <name>: <text>` at each stage (`game-files`, `tools`, `check`,
+  `disk-space`, `build`, `manifest`), `[n/m] <text>` for each part of the build, and percent lines
+  during downloads and long parts. RomBox shows them in the setup box as "Step 5 of 6: Building
+  the game. Part 6 of 11: build the shader library. 40 %".
+- Exit codes: 0 done, 1 unexpected error, 2 wrong command line, 10 game missing, 11 wrong game
+  files, 12 title update missing, 20 tool missing, 21 download failed, 30 build failed, 40 too
+  little disk space. The family gives each a sentence that says what happened and what to do.
+- It writes `<out>/recomp.json`, schema version 1: `modes` (id, name, program, working folder and
+  arguments, with paths relative to the file), `default_mode`, `saves.path`, and `process`
+  (`relaunches`, `programs`). `RecompBuildManifest.cs` reads it and refuses any path outside the
+  recomp's own folder.
+
+**Recipe fields added for kits.** Each works in any recipe.
+
+| Field | Meaning |
+| --- | --- |
+| `start.manifest` | The result file the setup step writes. The start program, its arguments and working folder come from the mode picked there, so the recipe names no program. `start.args` and `fullscreen.args` are added after the mode's own. |
+| `prepare.requires` | Texts with placeholders. The step runs only when each can be filled, so a missing game or title update gives RomBox's own message before a long build is offered. |
+| `prepare.exit_codes` | What the step's own exit codes mean. `exit_codes` at the top stays for the game's. |
+| `prepare.stages` | Stage name to the text shown for it. Turns on reading of the stage, part and percent lines. |
+| `prepare.confirm` | What the player is told before the step runs. Play shows it with Build It and Not Now. The Microsoft licence line lives here, and `--accept-msvc-license` is passed because the player chose Build It. |
+| `prepare.start_after` | `false`: when the step ends RomBox says "<name> is ready. Press Play to start it." A player who left during a half-hour build comes back to RomBox. |
+| `prepare.version` | Now takes placeholders. The family uses `{release}`, so a new release of the kit builds again. |
+| `{tools}` | `recomps/_tools`, one folder for the build tools of every kit (5.1 GB for the first). Allowed only as an argument of `prepare`. Removing a recomp deletes it when no other installed recomp's setup uses `{tools}`. |
+| `{release}` | The installed release's tag. |
+
+**Modes.** When the result file lists several modes, Play asks which one (Zombies, Multiplayer,
+Campaign), with the one played last on top, and remembers it in the install record (`mode`).
+
+**One session across a relaunch.** With `process.relaunches`, the game ends its process and starts
+another of `process.programs` when the player changes mode in its own menus. When the followed
+process ends, RomBox looks for a running one of those programs for six seconds and carries on with
+it: the overlay, the close hotkey and the session's start time stay. Closing the game from RomBox
+skips the wait. Leaving the game from its own menu is noticed six seconds later.
+
+**Saves.** `saves.path` from the result file joins the recipe's `saves` list: removing the recomp
+keeps that folder. `saves.exclude` is read and waits for step 7.
+
+**Where things live.** `recomps/<id>/` holds the kit, `work/` (13.5 GB at its peak for Black Ops
+II) and `build/` (10.4 GB). Removing the recomp deletes all three and keeps the save folder. The
+work folder stays after a build, so a kit update builds again from a warm folder.
+
+**Installing a kit.** The catalog's Windows file must be the kit zip. The listing therefore points
+at the fork, and the fork publishes a release with that zip.
+
+**Limits.** A running build can't be cancelled from RomBox; quitting RomBox leaves it running.
+When no Python 3.11 is installed, `Unattended build.cmd` puts its own Python in `tools/` inside
+the kit, outside the shared folder (13 MB).
 
 `format` is the recipe format version. A RomBox that does not know the format ignores the file and
 falls back to the catalog's manifest, so a newer format never breaks an older app.
@@ -470,7 +533,8 @@ Four drafts remain in `web/recomps/drafts/` (not built), each waiting on a decis
 
 1. GoW Native and OpenSmash build the game on the player's PC, downloading build tools (40-75
    min). sms-launcher is hidden for the same reason, while Wind Waker HD's recipe (a pinned,
-   SHA-256-checked compiler) is listed: one policy for all four.
+   SHA-256-checked compiler) is listed: one policy for all four. From 2026-12-20 a fork that
+   follows the build-kit standard (see "Build kits") is the way in for these.
 2. Nebula on Windows ships only a setup .exe, which RomBox refuses to install.
 3. iss-pc can only be set to fullscreen in a file under `%APPDATA%`, outside its folder.
 4. OpenSmash also needs key files, a Build Tools license answered in RomBox, and a different
