@@ -241,6 +241,9 @@ public class Game
 
     [JsonIgnore]
     public bool HasAvailableRecomp => AvailableRecomps != null && AvailableRecomps.Count > 0;
+
+    [JsonIgnore]
+    public bool HasRecomp => HasInstalledRecomp || HasAvailableRecomp;
 }
 
 public class RomMetadatum

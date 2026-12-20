@@ -42,6 +42,7 @@ public sealed class GameDetailsLayout
     private readonly VBoxContainer boxFacts;
     private readonly Label metaStatus;
     private readonly Label metaDetails;
+    private readonly Label note;
     private readonly TextureRect logo;
     private readonly Label title;
     private readonly RichTextLabel description;
@@ -100,6 +101,14 @@ public sealed class GameDetailsLayout
             TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis
         };
 
+        note = new Label
+        {
+            ThemeTypeVariation = "DetailValueLabel",
+            AutowrapMode = TextServer.AutowrapMode.WordSmart,
+            Visible = false
+        };
+        note.AddThemeFontSizeOverride("font_size", FactFontSize);
+
         heroImage = NewImage(TextureRect.StretchModeEnum.KeepAspectCovered);
         heroBackdrop = NewPlaceholder();
         heroTree = BuildHeroTree(out heroLogoSlot, out heroDescriptionSlot, out heroStripSlot);
@@ -135,6 +144,7 @@ public sealed class GameDetailsLayout
 
         Move(logo, isHero ? heroLogoSlot : boxLogoSlot);
         Move(title, isHero ? heroLogoSlot : boxLogoSlot);
+        Move(note, isHero ? heroDescriptionSlot : boxDescriptionSlot);
         Move(description, isHero ? heroDescriptionSlot : boxDescriptionSlot);
         Move(strip, isHero ? heroStripSlot : boxStripSlot);
 
@@ -346,6 +356,14 @@ public sealed class GameDetailsLayout
         {
             thumbnails[position].Ring.Visible = position == index;
         }
+    }
+
+    // A sentence above the description, for something the player needs to know about this game.
+    // Null or empty hides it.
+    public void SetNote(string text)
+    {
+        note.Text = text ?? "";
+        note.Visible = !string.IsNullOrEmpty(text);
     }
 
     // One line under the hero image, or a list of rows beside the box. Empty facts are left out.
