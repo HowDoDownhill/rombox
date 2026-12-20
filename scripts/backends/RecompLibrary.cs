@@ -13,6 +13,7 @@ public static class RecompLibrary
         { "n64", new[] { "n64" } },
         { "x360", new[] { "xbox360", "x360" } },
         { "xbox", new[] { "xbox" } },
+        { "xone", new[] { "xboxone", "xone" } },
         { "xseries", new[] { "series-x-s", "xboxseries" } },
         { "ps1", new[] { "psx", "ps", "ps1" } },
         { "ps2", new[] { "ps2" } },
@@ -20,6 +21,7 @@ public static class RecompLibrary
         { "ps4", new[] { "ps4", "ps4--1" } },
         { "ps5", new[] { "ps5" } },
         { "psp", new[] { "psp" } },
+        { "vita", new[] { "psvita", "vita" } },
         { "gc", new[] { "ngc", "gc", "gamecube" } },
         { "wii", new[] { "wii" } },
         { "wiiu", new[] { "wiiu" } },
@@ -46,6 +48,9 @@ public static class RecompLibrary
         { "neogeocd", new[] { "neo-geo-cd" } },
         { "cdi", new[] { "philips-cd-i", "cdi" } },
         { "amiga", new[] { "amiga" } },
+        { "atari2600", new[] { "atari2600" } },
+        { "jaguar", new[] { "jaguar" } },
+        { "3do", new[] { "3do" } },
         { "pc", new[] { "win", "pc", "dos" } }
     };
 

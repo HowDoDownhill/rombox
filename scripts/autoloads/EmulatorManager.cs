@@ -1671,6 +1671,25 @@ public partial class EmulatorManager : Node
         return null;
     }
 
+    // Whether RomBox can run this console's games itself: PC games directly, every other console
+    // in an emulator it knows how to install. A console with no emulator shows only through the
+    // recomps of its games. The library, the game's details and the Play button all ask here.
+    public bool HasEmulatorFor(string systemSlug)
+    {
+        if (string.Equals(systemSlug, PcGames.SystemSlug, StringComparison.OrdinalIgnoreCase))
+        {
+            return OperatingSystem.IsWindows() || OperatingSystem.IsLinux();
+        }
+
+        string mappedEmulator = GetMappedEmulator(systemSlug);
+        return !string.IsNullOrEmpty(mappedEmulator) && LoadEmulatorMetadataFromDisk(mappedEmulator) != null;
+    }
+
+    public bool HasEmulatorFor(Game game)
+    {
+        return HasEmulatorFor(game?.System?.Slug ?? game?.PlatformSlug);
+    }
+
     private bool HasAndroidBuild(string emulatorName)
     {
         return !string.IsNullOrEmpty(LoadEmulatorMetadataFromDisk(emulatorName)?.AndroidPackage);

@@ -53,7 +53,7 @@ always does and the data lands in the store.
 | `UiSounds` | `true` plays interface sounds |
 | `InterfaceSize` | `Auto`, `85%`, `100%`, `115%`, `130%`, `150%` |
 | `HideGamesWithoutBoxArt` | `true` or `false` |
-| `ShowAllSystems` | `true` shows systems with no games |
+| `ShowAllSystems` | `true` also lists the consoles RomBox has no emulator for, with every game on them |
 
 ### `[Library]` and `[Setup]`
 
@@ -684,6 +684,13 @@ and checked every hour, and its own setup recipe for each one. Both are publishe
   Downloads while it installs. The download is checked against the checksum in RomBox's list
   first, and only releases whose files passed a VirusTotal check are offered. On Linux, a recomp with only a
   Windows version runs through Proton.
+- A console RomBox has no emulator for (Switch 2, PS5, Xbox One, Xbox Series, PS Vita and any
+  other console your library holds) is listed when a game on it has a recomp, and it lists those
+  games only. The details say "RomBox has no emulator for <console> yet." The button says
+  **Get a Recomp** until one is installed. After that **Play** starts the recomp, and asks which
+  one when several are installed. **Show All Systems** in Settings lists the console's other games
+  too; their button says **No Emulator For This System**. This needs a RomM library: a local
+  folder library only reads the folders of consoles RomBox can play.
 - Some recomps take the game as a folder (PS4 folder copies, extracted discs). RomBox downloads
   such a game from RomM with its folders kept, into `roms/<system>/<game folder>`.
 - Recomps always start fullscreen. If you switch one to a window in its own menu, it goes back to

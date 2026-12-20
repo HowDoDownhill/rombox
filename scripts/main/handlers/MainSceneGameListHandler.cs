@@ -12,6 +12,9 @@ public partial class MainSceneGameListHandler
     public Dictionary<int, List<Game>> games { get; set; } = new Dictionary<int, List<Game>>();
     public List<Game> currentlyShownGames = null;
     public bool showOnlyInstalledGames = false;
+
+    // False when a console with no emulator lists only its games that have a recomp.
+    public bool listsEveryGame = true;
     public int currentGameSystemIndex;
     public Game currentlySelectedGame;
     public bool isTransitioningSystem = false;
@@ -88,8 +91,10 @@ public partial class MainSceneGameListHandler
     private void UpdateDetailsFacts(Game game)
     {
         string status = null;
+        bool hasEmulator = PcGames.IsPcGame(game) || appInstance.emulatorManager.HasEmulatorFor(game);
+        DetailsLayout.SetNote(hasEmulator ? null : NoEmulatorNote(game));
 
-        if (appInstance.Library.Has(LibraryFeatures.Downloads) || PcGames.IsPcGame(game))
+        if (hasEmulator && (appInstance.Library.Has(LibraryFeatures.Downloads) || PcGames.IsPcGame(game)))
         {
             status = CheckIfGameIsDownloaded(game) ? "Installed" : "Not Installed";
         }
@@ -111,10 +116,26 @@ public partial class MainSceneGameListHandler
             ("Released", game.ReleaseYear),
             ("Company", game.Company),
             ("Size", sizeIsMeaningful ? DownloadProgressDisplay.FormatBytes(game.FileSizeBytes) : null),
-            ("Emulator", string.IsNullOrEmpty(mappedEmulator) ? null : appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator)),
+            ("Emulator", !hasEmulator || string.IsNullOrEmpty(mappedEmulator) ? null : appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator)),
             ("Recomp", game.HasInstalledRecomp ? string.Join(", ", game.InstalledRecomps.Select(recomp => recomp.ProjectName)) : null),
             ("Recomp Available", game.HasAvailableRecomp ? string.Join(", ", game.AvailableRecomps.Take(3).Select(recomp => recomp.ProjectName)) : null)
         });
+    }
+
+    // What the details say about a game whose console RomBox cannot play.
+    private static string NoEmulatorNote(Game game)
+    {
+        string console = game.PlatformDisplayName ?? game.System?.Name ?? "this console";
+        string noEmulator = $"RomBox has no emulator for {console} yet.";
+
+        if (game.HasInstalledRecomp)
+        {
+            return $"{noEmulator} Play starts the recomp, a version of this game made for PC.";
+        }
+
+        return game.HasAvailableRecomp
+            ? $"{noEmulator} Get a recomp to play a version of this game made for PC."
+            : noEmulator;
     }
 
     private void OnAssetDownloaded(int gameId, string assetType)
@@ -494,6 +515,12 @@ public partial class MainSceneGameListHandler
             else
             {
                 currentlyShownGames = cachedGames;
+            }
+
+            // On a console with no emulator, a game shows when it has a recomp to play it with.
+            if (!listsEveryGame && !system.IsCollection && !appInstance.emulatorManager.HasEmulatorFor(system.Slug))
+            {
+                currentlyShownGames = currentlyShownGames.Where(g => g.HasRecomp).ToList();
             }
 
             // A game whose file is gone from the server can't be downloaded. It shows only when a
@@ -1582,16 +1609,24 @@ public partial class MainSceneGameListHandler
             return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Play", Disabled = true };
         }
 
+        bool hasEmulator = appInstance.emulatorManager.HasEmulatorFor(game);
+
         if (game.HasInstalledRecomp && !ignoreRecomps)
         {
             InstalledRecomp chosenRecomp = ChosenRecomp(game, out bool hasChoice);
+
+            // With no emulator to pick, a game's only recomp starts without a question.
+            if (chosenRecomp == null && !hasEmulator && game.InstalledRecomps.Count == 1)
+            {
+                chosenRecomp = game.InstalledRecomps[0];
+            }
 
             if (chosenRecomp != null)
             {
                 return ResolveRecompAction(chosenRecomp);
             }
 
-            if (!hasChoice)
+            if (!hasChoice || !hasEmulator)
             {
                 return appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.IsEmulatorRunning
                     ? ResolveRecompAction(game.InstalledRecomps[0])
@@ -1599,18 +1634,24 @@ public partial class MainSceneGameListHandler
             }
         }
 
+        // The game's own file has nothing to run it, so it is never offered for download. A recomp
+        // of the game is.
+        if (!hasEmulator && game.HasAvailableRecomp && !ignoreRecomps)
+        {
+            return new GameActionState { Kind = GameActionKind.GetRecomp, Label = "Get a Recomp", Disabled = false };
+        }
+
         if (PcGames.IsPcGame(game))
         {
             return ResolvePcGameAction(game);
         }
 
-        string mappedEmulator = appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
-
-        if (string.IsNullOrEmpty(mappedEmulator))
+        if (!hasEmulator)
         {
             return new GameActionState { Kind = GameActionKind.Unavailable, Label = "No Emulator For This System", Disabled = true };
         }
 
+        string mappedEmulator = appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
         string emulatorDisplayName = appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator);
 
         if (appInstance.emulatorManager.IsEmulatorInstalling(mappedEmulator))
@@ -1879,7 +1920,10 @@ public enum GameActionKind
     LaunchGame,
 
     // The game has an installed recomp and Play has not been told yet what to start.
-    ChoosePlayWith
+    ChoosePlayWith,
+
+    // The game's console has no emulator, and a recomp of the game can be installed.
+    GetRecomp
 }
 
 public class GameActionState

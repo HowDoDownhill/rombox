@@ -1071,41 +1071,48 @@ public partial class MainScene : Control
             return;
         }
 
-        if (appInstance.configManager.ShowAllSystems)
-        {
-            GameListHandler.gameSystems = appInstance.dataBus.systems;
-        }
-        else
-        {
-            GameListHandler.gameSystems = new List<GameSystem>();
-            foreach(var sys in appInstance.dataBus.systems)
-            {
-                // PC games run without an emulator, on Windows directly and on Linux through Proton.
-                if (sys.Slug == PcGames.SystemSlug && (OperatingSystem.IsWindows() || OperatingSystem.IsLinux()))
-                {
-                    GameListHandler.gameSystems.Add(sys);
-                    continue;
-                }
-
-                string mappedEmulator = appInstance.emulatorManager.GetMappedEmulator(sys.Slug);
-                if (!string.IsNullOrEmpty(mappedEmulator) && appInstance.emulatorManager.LoadEmulatorMetadataFromDisk(mappedEmulator) != null)
-                {
-                    GameListHandler.gameSystems.Add(sys);
-                }
-            }
-
-            if (GameListHandler.gameSystems.Count == 0)
-            {
-                GameListHandler.gameSystems = appInstance.dataBus.systems;
-            }
-        }
-        GameListHandler.gameSystems = FilterSystemsForNetplayHost(GameListHandler.gameSystems);
+        GameListHandler.gameSystems = FilterSystemsForNetplayHost(SystemsToList(out bool listsEveryGame));
+        GameListHandler.listsEveryGame = listsEveryGame;
 
         GameListHandler.games = appInstance.dataBus.gameCache;
         if (systemCarousel != null)
         {
             systemCarousel.Populate(GameListHandler.gameSystems, GameListHandler.currentGameSystemIndex >= 0 ? GameListHandler.currentGameSystemIndex : 0);
         }
+    }
+
+    // The consoles RomBox can play, and each console with no emulator that has a game with a
+    // recomp. Show All Systems lists every console and every game. So does a library where this
+    // would leave nothing to show.
+    private List<GameSystem> SystemsToList(out bool listsEveryGame)
+    {
+        List<GameSystem> everySystem = appInstance.dataBus.systems;
+        listsEveryGame = true;
+
+        if (appInstance.configManager.ShowAllSystems)
+        {
+            return everySystem;
+        }
+
+        List<GameSystem> listed = everySystem
+            .Where(system => appInstance.emulatorManager.HasEmulatorFor(system.Slug) || HasGameWithRecomp(system))
+            .ToList();
+
+        if (listed.Count == 0)
+        {
+            return everySystem;
+        }
+
+        listsEveryGame = false;
+        return listed;
+    }
+
+    private bool HasGameWithRecomp(GameSystem system)
+    {
+        return appInstance.dataBus.gameCache != null
+            && appInstance.dataBus.gameCache.TryGetValue(system.Id, out List<Game> systemGames)
+            && systemGames != null
+            && systemGames.Any(game => game.HasRecomp);
     }
 
     private List<GameSystem> FilterSystemsForNetplayHost(List<GameSystem> candidateSystems)
@@ -1370,6 +1377,10 @@ public partial class MainScene : Control
             case GameActionKind.ChoosePlayWith:
                 OpenRecompPicker(RecompPickerPurpose.PlayWith);
                 return;
+
+            case GameActionKind.GetRecomp:
+                OpenRecompPicker(RecompPickerPurpose.GetRecomp);
+                return;
         }
     }
 
@@ -1483,7 +1494,7 @@ public partial class MainScene : Control
                 if (!selectedGame.HasInstalledRecomp) return;
                 installedRecompChoices = selectedGame.InstalledRecomps.ToList();
                 string mappedEmulator = appInstance.emulatorManager.GetMappedEmulator(selectedGame.PlatformSlug);
-                playWithListsEmulator = !string.IsNullOrEmpty(mappedEmulator);
+                playWithListsEmulator = !string.IsNullOrEmpty(mappedEmulator) && appInstance.emulatorManager.HasEmulatorFor(selectedGame);
 
                 if (playWithListsEmulator)
                 {
@@ -1640,6 +1651,13 @@ public partial class MainScene : Control
     {
         if (GameListHandler == null || appInstance?.dataBus == null || !RecompLibrary.Merge(appInstance))
         {
+            return;
+        }
+
+        // A console with no emulator joins the list with its first recomp and leaves with its last.
+        if (!IsBrowsingCollections && !SystemsToList(out _).SequenceEqual(GameListHandler.gameSystems ?? new List<GameSystem>()))
+        {
+            ShowLibraryAgain();
             return;
         }
 

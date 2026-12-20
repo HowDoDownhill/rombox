@@ -36,6 +36,20 @@ close hotkey, and the window loses the controller under Steam Input.
 - **One card per game.** The card carries a Recomp badge. Play With... lists the emulator and every
   installed recomp of that game by project name; Play uses the last one picked. Recomps not yet
   installed are offered under Get a Recomp.
+- **Consoles with no emulator (2026-12-19).** `EmulatorManager.HasEmulatorFor` is the one test for
+  "RomBox can play this console": PC games on Windows and Linux, and every console whose mapped
+  emulator has a recipe in `install_scripts`. The library, the details panel and the Play button
+  all ask it. A console that fails it is listed when one of its games has a recomp, installed or
+  to install, and shows those games only. Such a game's button is Get a Recomp, then Play once a
+  recomp is installed (straight into the recomp when there is one, Play With when there are
+  several). The details carry one sentence: "RomBox has no emulator for <console> yet." followed
+  by what the button does. The game's file is never offered for download to play; a recomp that
+  needs the game as its input still fetches it during its own setup. Show All Systems keeps its
+  old meaning and lists every console and every game. Game requests stay limited to consoles
+  RomBox can play. Origins `xone` and `vita` map to RomM's `xboxone` and `psvita` from this date;
+  `switch2`, `ps5` and `xseries` already had their slugs. `atari2600`, `jaguar` and `3do` gained
+  their slugs too. `mobile` and `other` still match nothing, and `dos` recomps still match
+  nothing because a `dos` library folder is matched to the `pc` origin.
 - **Recipes are downloaded.** RomBox's own setup for each recomp comes from a file it downloads
   from gh-pages, kept up to date by the daily pass. Nothing about a recomp's setup ships with the app.
 - **Installs live in `recomps/<id>/`** inside RomBox's folder, with a portable marker where the

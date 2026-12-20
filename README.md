@@ -278,6 +278,9 @@ Star Fox 64 Recompiled. RomBox finds, installs, sets up and updates them.
   N64 recomps get a link to your ROM file, which takes no extra space.
 - **Start > Get a Recomp** offers updates, and **Start > Remove a Recomp** removes one. Both keep
   the recomp's saves and settings.
+- A game on a console RomBox has no emulator for yet, such as the Switch 2 or the PS5, is listed
+  when it has a recomp. Its button says **Get a Recomp**, and once one is installed, **Play**
+  starts it. The game's own file is never downloaded to play.
 
 Recomp saves stay on this computer for now. A recomp needs a copy of its game in your library.
 
