@@ -13,6 +13,7 @@ public partial class StartMenuPanel : UiPanel
     [Export] public Button updateEmulatorButton;
     [Export] public Button uninstallEmulatorButton;
     [Export] public Button selectBiosButton;
+    [Export] public Button updateBiosButton;
     [Export] public Button favoriteGameButton;
     [Export] public Button hostNetplayButton;
     [Export] public Button joinNetplayButton;

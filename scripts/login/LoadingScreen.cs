@@ -305,10 +305,7 @@ public partial class LoadingScreen : Control
                 string downloadUrl = appInstance.rommApi.GetFirmwareDownloadUrl(fw);
 
                 await DownloadFirmwareWrapperAsync(downloadUrl, savePath, authHeaders);
-
-                string configPath = Path.Combine(systemBiosDir, $"{Path.GetFileNameWithoutExtension(fw.FileName)}.config.json");
-                string localConfig = "{ \"loaded\": true, \"path\": \"./" + fw.FileName + "\" }";
-                await File.WriteAllTextAsync(configPath, localConfig);
+                await BiosUpdate.WriteConfigFileAsync(systemBiosDir, fw.FileName);
             }
 
             processed++;
@@ -338,33 +335,13 @@ public partial class LoadingScreen : Control
     {
         var firmwareByPlatform = await GetFirmwareByPlatformAsync();
 
+        // An empty list can also mean the server did not answer, so it says nothing about any console.
+        appInstance.dataBus.platformsWithServerFirmware = firmwareByPlatform.Count > 0 ? new HashSet<int>(firmwareByPlatform.Keys) : null;
+
         foreach (var system in appInstance.dataBus.systems)
         {
-            var firmwareDir = appInstance.configManager.BiosPath.PathJoin(system.Slug);
-
-            if (DirAccess.DirExistsAbsolute(firmwareDir))
-            {
-                var firmwaresFromApi = firmwareByPlatform.TryGetValue(system.Id, out List<Firmware> platformFirmware) ? platformFirmware : new List<Firmware>();
-                var localFiles = DirAccess.GetFilesAt(firmwareDir);
-
-                var availableFirmwares = new List<Firmware>();
-
-                foreach (var fw in firmwaresFromApi)
-                {
-                    if (localFiles.Contains(fw.FileName))
-                    {
-                        fw.FullPath = firmwareDir.PathJoin(fw.FileName);
-                        availableFirmwares.Add(fw);
-                    }
-                }
-
-                system.AvailableFirmwares = availableFirmwares;
-
-                if (!EmulatorManager.IsUsableFirmwarePath(system.PrefferedFirmware) && system.AvailableFirmwares.Any())
-                {
-                    system.PrefferedFirmware = system.AvailableFirmwares.First().FullPath;
-                }
-            }
+            firmwareByPlatform.TryGetValue(system.Id, out List<Firmware> platformFirmware);
+            BiosUpdate.ShowAvailable(system, platformFirmware, appInstance.configManager.BiosPath.PathJoin(system.Slug));
         }
     }
     

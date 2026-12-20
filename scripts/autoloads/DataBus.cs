@@ -18,6 +18,9 @@ public partial class DataBus : Node
     // server for changes once it is up.
     public bool libraryCheckIsDue { get; set; }
 
+    // The consoles the server holds BIOS files for, as last read. Null until that is known.
+    public HashSet<int> platformsWithServerFirmware { get; set; }
+
     public bool HasFavoriteCollection => favoriteCollectionId > 0;
 
     public bool IsFavorite(int romId) => favoriteRomIds.Contains(romId);

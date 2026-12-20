@@ -215,6 +215,7 @@ public partial class MainScene : Control
             if (startMenuPanel.hostNetplayButton != null) startMenuPanel.hostNetplayButton.Pressed += PopupHandler.OnHostNetplayPressed;
             if (startMenuPanel.joinNetplayButton != null) startMenuPanel.joinNetplayButton.Pressed += PopupHandler.OnJoinNetplayPressed;
             if (startMenuPanel.selectBiosButton != null) startMenuPanel.selectBiosButton.Pressed += PopupHandler.OnSelectBiosMenuPressed;
+            if (startMenuPanel.updateBiosButton != null) startMenuPanel.updateBiosButton.Pressed += PopupHandler.OnUpdateBiosPressed;
             if (startMenuPanel.assignControllersButton != null) startMenuPanel.assignControllersButton.Pressed += InputHandler.BeginControllerAssignment;
             startMenuPanel.AboutToOpen += InputHandler.UpdateControllerAssignmentPrompt;
             if (startMenuPanel.settingsButton != null) startMenuPanel.settingsButton.Pressed += PopupHandler.OnSettingsMenuPressed;
@@ -327,6 +328,7 @@ public partial class MainScene : Control
         CaptureLayoutIfRequested();
         RunRecompCommandIfRequested();
         RunSaveSyncIfRequested();
+        RunBiosUpdateIfRequested();
         RunBenchmarkIfRequested();
         RunRedrawProbeIfRequested();
         WriteControllerReportIfRequested();
@@ -616,6 +618,44 @@ public partial class MainScene : Control
 
         GetTree().Quit(exitCode);
     }
+
+    // For testing Update BIOS Files: --bios-update=<system slug> runs it for that system as the
+    // menu option does. --bios-update-apply then puts the files into the folder of the system's
+    // emulator, as that emulator's next launch does. RomBox then quits.
+    private async void RunBiosUpdateIfRequested()
+    {
+        string systemSlug = CaptureArgument(BiosUpdateArgumentPrefix);
+
+        if (systemSlug == null)
+        {
+            return;
+        }
+
+        int exitCode = 1;
+        GameSystem system = appInstance.dataBus?.systems?.FirstOrDefault(candidate => candidate.Slug == systemSlug);
+
+        if (system == null)
+        {
+            GD.PrintErr($"[Firmware] test update: no system has the slug {systemSlug}.");
+        }
+
+        else
+        {
+            string resultLine = await PopupHandler.UpdateBiosAsync(system);
+            GD.Print($"[Firmware] test update for {systemSlug}: {resultLine ?? "did not run"}");
+
+            if (OS.GetCmdlineUserArgs().Contains("--bios-update-apply"))
+            {
+                await appInstance.emulatorManager.ApplyBiosFilesWithoutLaunch(system);
+            }
+
+            exitCode = resultLine == null ? 1 : 0;
+        }
+
+        GetTree().Quit(exitCode);
+    }
+
+    public const string BiosUpdateArgumentPrefix = "--bios-update=";
 
     private static string CaptureArgument(string prefix)
     {

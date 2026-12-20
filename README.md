@@ -145,7 +145,8 @@ To leave a game, hold **View** for two seconds. You can change this combination 
 
 The **Start** menu slides in from the right with everything else, under four headings:
 
-- **Emulator**: launch, update or uninstall the current system's emulator, and choose its BIOS.
+- **Emulator**: launch, update or uninstall the current system's emulator, choose its BIOS, and
+  download the system's BIOS files from RomM again.
 - **Library**: favorites, a random game, refreshing your library, **Open ROMs Folder**, and
   recomps.
 - **Play Together**: host or join a session, and assign controllers to players.
@@ -224,7 +225,9 @@ GBA, DS, Mega Drive, Master System, 32X and others).
 
 **BIOS files** are downloaded from RomM's firmware section. With a local library, put them in the
 `bios` folder under the system's name. If a system has more than one, choose it from
-**Start > Select Bios For Emulator**.
+**Start > Select Bios For Emulator**. After a BIOS file changes on RomM, choose
+**Start > Update BIOS Files** on that system to download it again. Games use the new files the
+next time they start.
 
 ## Play together
 

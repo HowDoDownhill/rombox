@@ -94,6 +94,10 @@ public partial class LoginScreen : Control
         }
     }
 
+    // The BIOS update's test run signs in with the key alone, as the library check's does, so
+    // that it sends nothing but GET requests.
+    private static bool SignsInWithKeyOnly => OS.GetCmdlineUserArgs().Any(argument => argument.StartsWith(MainScene.BiosUpdateArgumentPrefix));
+
     private async void OnLoginButtonPressed()
     {
         if (errorLabel != null)
@@ -110,7 +114,7 @@ public partial class LoginScreen : Control
         string password = rommPasswordInput.Text;
         string apiKey = rommApiKeyInput.Text;
         StartupTimeline.Mark("auth start");
-        result = await appInstance.rommApi.AuthenticateAsync(username, password, host, apiKey, checkPassword: !MainSceneLibraryHandler.IsReportRequested);
+        result = await appInstance.rommApi.AuthenticateAsync(username, password, host, apiKey, checkPassword: !MainSceneLibraryHandler.IsReportRequested && !SignsInWithKeyOnly);
         StartupTimeline.Mark("auth done");
         GD.Print($"[Login] sign-in {(result.isSuccess ? "succeeded." : "failed: " + result.errorMessage)}");
 

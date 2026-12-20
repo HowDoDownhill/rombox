@@ -156,7 +156,7 @@ Each emulator is a folder under `install_scripts/` with a `meta.json`, and optio
 | `emulator_dir_name` | Install folder per OS, under `emulators/` |
 | `emulator_bios_path` | Where the chosen BIOS is copied inside the install |
 | `emulator_bios_include` | File name patterns, such as `*.dkey`. Only matching files from the system's BIOS folder are copied. Without it every file is copied. |
-| `emulator_bios_refresh` | File name patterns, such as `keys.txt`. A file the emulator already has is normally kept. A matching file is copied again before each launch whenever the copy in the system's BIOS folder differs from the emulator's. Cemu uses it for `keys.txt`. |
+| `emulator_bios_refresh` | File name patterns, such as `keys.txt`. A file the emulator already has is normally kept. A matching file is copied again before each launch whenever the copy in the system's BIOS folder differs from the emulator's. Cemu uses it for `keys.txt`. After **Update BIOS Files**, every file is treated this way once. |
 | `emulator_bios_subfolder` | A folder inside `emulator_bios_path` per system slug, for an emulator that looks for one system's BIOS files in a folder of their own, such as `"neo-geo-cd": "neocd"` for RetroArch |
 | `emulator_bios_archive` | A file name, such as `xboxdash.xbe`, or a pattern, such as `*.nca`. A zip in the system's BIOS folder that holds a matching file is unpacked into `emulator_bios_path`, folders included. Files already there are kept. |
 | `emulator_bios_archives` | More zips of the same kind, for an emulator that keeps them in separate folders. Each entry has `file`, a name or pattern as above, and `path`, the folder inside the install per OS that its zip is unpacked into. Eden uses one entry for the keys zip and one for the firmware zip. |
@@ -171,6 +171,33 @@ Each emulator is a folder under `install_scripts/` with a `meta.json`, and optio
 | `firmware_install` | For an emulator that unpacks firmware into its own folder. `args` is the command line, with `{bios_path}` as the system's firmware file. `installed_marker` is a file inside the install, per OS, that exists once firmware is in place. The command runs before a launch while that file is missing. `file_pattern`, such as `*.pup`, picks the firmware out of a BIOS folder that holds other files too. |
 | `firmware_file_config` | For an emulator whose config names firmware files by full path. `config_file_relative_path` is the config file, and each of `entries` writes one path to `config_section` and `config_key` before every launch: either `value`, with `{emulator_dir}` replaced, or the first file in the emulator's BIOS folder matching `file_pattern` and, when given, one of `size_bytes`. |
 | `system_flags` | Text substituted for `{system}` per system slug, so one emulator can pick a core or machine per system. A missing slug removes `{system}`. |
+
+### Updating BIOS files
+
+When RomBox starts with a RomM library, it downloads each firmware file it has no file of that
+name for yet. A file that changed on the server under the same name stays as it was on the device.
+
+**Start > Update BIOS Files** fetches the current system's files again. It asks RomM for that
+platform's firmware list and downloads each file into `bios/<slug>/` over the copy there. A
+download that fails leaves the old file in place. Files under 1 MB are always downloaded. A larger
+file is kept when its size and MD5 match RomM's record, so a firmware of several hundred megabytes
+is fetched only when it changed. RomM updates that record when it scans, so scan the platform after
+replacing a large file on the server.
+
+The option is disabled while a game is open, and when RomM holds no firmware for the system. A
+local library has no such option, because its `bios/<slug>/` folders are where you put the files.
+
+After an update, the next launch of each of the system's emulators brings the emulator's own folder
+in line:
+
+- every file copied into `emulator_bios_path` is replaced when it differs from the copy in the
+  BIOS folder, with or without `emulator_bios_refresh`;
+- zips named by `emulator_bios_archive` and `emulator_bios_archives` are unpacked again over the
+  files already there;
+- `firmware_install` runs again when the firmware file itself changed.
+
+RomBox keeps its notes for this in `bios/<slug>/.update/`: `request.txt` for the latest update,
+and one `applied-<emulator>.txt` per emulator that has taken it in.
 
 ### Install recipes
 
@@ -562,9 +589,9 @@ typed by hand into Cemu's own `keys.txt` (`emulators/cemu/portable/keys.txt`, on
 replaced. The example `keys.txt` Cemu writes when it has none is replaced the same way.
 
 Cemu's "Could not decrypt title" message means the game's key is missing from the `keys.txt`
-RomBox holds. Add the key to the server's `keys.txt`. RomBox downloads a firmware file only when
-it has no file of that name yet, so after changing `keys.txt` on the server, delete
-`bios/wiiu/keys.txt` on the device and restart RomBox to fetch the new one.
+RomBox holds. Add the key to the server's `keys.txt`, then choose **Start > Update BIOS Files**
+on Wii U. RomBox downloads the new `keys.txt` and Cemu gets it at the next launch. See
+[Updating BIOS files](#updating-bios-files).
 
 **Where Cemu keeps its files.** On Windows everything is in `emulators/cemu/portable`, which is
 Cemu's portable mode. On Linux RomBox points Cemu's settings, data and cache at `config`, `data`

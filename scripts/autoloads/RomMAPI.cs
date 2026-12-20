@@ -414,6 +414,13 @@ public partial class RomMAPI : Node
 
     public async Task<List<Firmware>> GetFirmwareAsync(int? platformId = null)
     {
+        return await TryGetFirmwareAsync(platformId) ?? new List<Firmware>();
+    }
+
+    // The server's firmware files, for one console when platformId is given. Null when the
+    // server could not be asked or gave no usable answer.
+    public async Task<List<Firmware>> TryGetFirmwareAsync(int? platformId = null)
+    {
         try
         {
             string firmwareRequestUrl = $"{apiHostUrl}/api/firmware";
@@ -454,7 +461,7 @@ public partial class RomMAPI : Node
             GD.PrintErr($"An unexpected error occurred: {exception.Message}");
         }
 
-        return new List<Firmware>();
+        return null;
     }
 
     public async Task<Firmware> GetFirmwareByIdAsync(int firmwareId)
@@ -507,7 +514,9 @@ public partial class RomMAPI : Node
         return $"{apiHostUrl}/api/firmware/{firmware.Id}/content/{urlEncodedFileName}";
     }
 
-    public async Task<bool> DownloadAssetAsync(string assetUrl, string destinationFilePath, string displayName = null)
+    // onProgress receives the bytes received so far and the file's size, which is 0 when the
+    // server does not say.
+    public async Task<bool> DownloadAssetAsync(string assetUrl, string destinationFilePath, string displayName = null, Action<long, long> onProgress = null)
     {
         var externalTransfer = string.IsNullOrEmpty(displayName) ? null : appInstance?.downloadManager?.BeginExternalTransfer(displayName);
         string partialFilePath = $"{destinationFilePath}.{Guid.NewGuid():N}.part";
@@ -538,6 +547,7 @@ public partial class RomMAPI : Node
                         await destinationFileStream.WriteAsync(transferBuffer, 0, bytesRead);
                         bytesTransferred += bytesRead;
                         appInstance?.downloadManager?.ReportExternalTransferProgress(externalTransfer, bytesTransferred, totalBytes);
+                        onProgress?.Invoke(bytesTransferred, totalBytes);
                     }
                 }
 

@@ -9,9 +9,9 @@ public static class BiosArchive
 {
     // Unpacks the first zip in biosDirectory that holds markerFileName, which is a file name or a
     // pattern such as *.nca. The marker's own folder inside the zip becomes the top of
-    // destinationDirectory. Files already there are kept. Returns the zip's path, or null when no
-    // zip holds the marker.
-    public static string Unpack(string biosDirectory, string destinationDirectory, string markerFileName)
+    // destinationDirectory. Files already there are kept, or replaced when replaceExisting is set.
+    // Returns the zip's path, or null when no zip holds the marker.
+    public static string Unpack(string biosDirectory, string destinationDirectory, string markerFileName, bool replaceExisting = false)
     {
         if (!Directory.Exists(biosDirectory))
         {
@@ -20,7 +20,7 @@ public static class BiosArchive
 
         foreach (string zipPath in Directory.GetFiles(biosDirectory, "*.zip").OrderBy(path => path, StringComparer.OrdinalIgnoreCase))
         {
-            if (UnpackFrom(zipPath, destinationDirectory, markerFileName))
+            if (UnpackFrom(zipPath, destinationDirectory, markerFileName, replaceExisting))
             {
                 return zipPath;
             }
@@ -29,7 +29,7 @@ public static class BiosArchive
         return null;
     }
 
-    private static bool UnpackFrom(string zipPath, string destinationDirectory, string markerFileName)
+    private static bool UnpackFrom(string zipPath, string destinationDirectory, string markerFileName, bool replaceExisting)
     {
         using ZipArchive archive = ZipFile.OpenRead(zipPath);
 
@@ -58,7 +58,7 @@ public static class BiosArchive
 
             string destinationPath = Path.GetFullPath(Path.Combine(destinationRoot, entryName.Substring(topFolder.Length)));
 
-            if (!destinationPath.StartsWith(destinationRoot, StringComparison.Ordinal) || File.Exists(destinationPath))
+            if (!destinationPath.StartsWith(destinationRoot, StringComparison.Ordinal) || (File.Exists(destinationPath) && !replaceExisting))
             {
                 continue;
             }
@@ -68,7 +68,7 @@ public static class BiosArchive
             // A file gets its real name once it is whole, so an interrupted unpack finishes next time.
             string partialPath = destinationPath + ".partial";
             entry.ExtractToFile(partialPath, true);
-            File.Move(partialPath, destinationPath);
+            File.Move(partialPath, destinationPath, replaceExisting);
         }
 
         return true;

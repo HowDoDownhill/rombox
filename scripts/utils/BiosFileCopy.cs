@@ -5,7 +5,8 @@ using System.IO;
 public static class BiosFileCopy
 {
     // A file the emulator does not have yet is always copied. A file the emulator already has is
-    // copied again only when the recipe lists it in emulator_bios_refresh and the two files differ.
+    // copied again only when the two files differ and either the recipe lists it in
+    // emulator_bios_refresh or the player has pressed Update BIOS Files for the system.
     public static bool ShouldCopy(string sourceFilePath, string destinationFilePath, bool refreshWhenDifferent)
     {
         if (!File.Exists(destinationFilePath))

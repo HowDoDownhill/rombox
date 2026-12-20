@@ -160,8 +160,160 @@ public class MainScenePopupHandler
             uninstallBtn.Text = string.IsNullOrEmpty(emulatorLabelName) ? "Uninstall Emulator" : $"Uninstall {emulatorLabelName}";
         }
 
+        RefreshUpdateBiosMenuOption(showsEmulatorGroup, isLaunching || isRunning);
         RefreshFavoriteMenuOption();
         RefreshNetplayMenuOption();
+    }
+
+    private bool isUpdatingBios;
+
+    private const float BiosUpdateResultSeconds = 3.5f;
+
+    // Update BIOS Files shows for every console of a RomM library. A local library's BIOS folder
+    // is the source itself, so there is nothing to download.
+    private void RefreshUpdateBiosMenuOption(bool showsEmulatorGroup, bool gameIsOpen)
+    {
+        Button updateBiosBtn = mainScene.startMenuPanel?.updateBiosButton;
+
+        if (updateBiosBtn == null)
+        {
+            return;
+        }
+
+        GameSystem system = GetCurrentPlatformSystem();
+        updateBiosBtn.Visible = showsEmulatorGroup && system != null && system.Slug != PcGames.SystemSlug && appInstance.Library.Has(LibraryFeatures.Firmware);
+
+        var platformsWithFirmware = appInstance.dataBus.platformsWithServerFirmware;
+        bool serverHasNone = system != null && platformsWithFirmware != null && !platformsWithFirmware.Contains(system.Id);
+
+        updateBiosBtn.Disabled = isUpdatingBios || gameIsOpen || serverHasNone;
+
+        if (isUpdatingBios)
+        {
+            updateBiosBtn.Text = "Updating BIOS Files...";
+        }
+
+        else if (serverHasNone)
+        {
+            updateBiosBtn.Text = "No BIOS Files on RomM";
+        }
+
+        else if (gameIsOpen)
+        {
+            updateBiosBtn.Text = "Update BIOS Files (Close the Game First)";
+        }
+
+        else
+        {
+            updateBiosBtn.Text = "Update BIOS Files";
+        }
+    }
+
+    public async void OnUpdateBiosPressed()
+    {
+        GameSystem system = GetCurrentPlatformSystem();
+
+        if (system == null)
+        {
+            return;
+        }
+
+        mainScene.startMenuPanel?.Close();
+        await UpdateBiosAsync(system);
+        mainScene.gameList?.GrabFocus();
+    }
+
+    // Downloads the system's BIOS files from RomM again and shows how it went. Returns the line
+    // shown at the end, or null when the update did not run.
+    public async System.Threading.Tasks.Task<string> UpdateBiosAsync(GameSystem system)
+    {
+        if (system == null || isUpdatingBios || !appInstance.Library.Has(LibraryFeatures.Firmware))
+        {
+            return null;
+        }
+
+        string resultLine;
+
+        // An emulator reads its BIOS files while a game runs, so they stay as they are until it closes.
+        if (appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.IsEmulatorRunning)
+        {
+            resultLine = "Close the game first, then update the BIOS files.";
+            mainScene.progressPanel?.ShowStatus(resultLine);
+        }
+
+        else
+        {
+            isUpdatingBios = true;
+            mainScene.progressPanel?.ShowStatus($"Checking RomM for {system.Name} BIOS files...");
+
+            try
+            {
+                BiosUpdateResult result = await BiosUpdate.RunAsync(appInstance, system, (status, percent) =>
+                {
+                    mainScene.progressPanel?.SetStatus(status);
+                    mainScene.progressPanel?.SetProgress(percent);
+                });
+
+                if (result.ReachedServer && appInstance.dataBus.platformsWithServerFirmware != null)
+                {
+                    if (result.ServerFileCount > 0) appInstance.dataBus.platformsWithServerFirmware.Add(system.Id);
+                    else appInstance.dataBus.platformsWithServerFirmware.Remove(system.Id);
+                }
+
+                resultLine = DescribeBiosUpdate(system, result);
+            }
+
+            catch (Exception exception)
+            {
+                GD.PrintErr($"[Firmware] the BIOS update for {system.Slug} stopped: {exception}");
+                resultLine = $"The {system.Name} BIOS files couldn't be updated. The files you had are still there.";
+            }
+
+            isUpdatingBios = false;
+        }
+
+        GD.Print($"[Firmware] {resultLine}");
+        mainScene.progressPanel?.SetProgress(100);
+        mainScene.progressPanel?.SetStatus(resultLine);
+
+        await mainScene.ToSignal(mainScene.GetTree().CreateTimer(BiosUpdateResultSeconds), "timeout");
+
+        mainScene.progressPanel?.Close();
+        return resultLine;
+    }
+
+    private static string DescribeBiosUpdate(GameSystem system, BiosUpdateResult result)
+    {
+        if (!result.ReachedServer)
+        {
+            return "Couldn't reach RomM. Your BIOS files are unchanged.";
+        }
+
+        if (result.ServerFileCount == 0)
+        {
+            return $"RomM has no BIOS files for {system.Name}.";
+        }
+
+        int changedCount = result.ChangedFiles.Count;
+        string changedFiles = changedCount == 1 ? "1 BIOS file" : $"{changedCount} BIOS files";
+        string failedFiles = result.FailedCount == 1 ? "1 file" : $"{result.FailedCount} files";
+
+        if (result.FailedCount > 0 && changedCount == 0)
+        {
+            return $"Couldn't download {failedFiles} for {system.Name}. The files you had are still there.";
+        }
+
+        if (result.FailedCount > 0)
+        {
+            return $"Updated {changedFiles} for {system.Name}. {failedFiles} couldn't be downloaded, so try again later.";
+        }
+
+        if (changedCount == 0)
+        {
+            return $"{system.Name} already has the latest BIOS files.";
+        }
+
+        return $"Updated {changedFiles} for {system.Name}. Games use {(changedCount == 1 ? "it" : "them")} the next time they start.";
     }
 
     public void RefreshNetplayMenuOption()

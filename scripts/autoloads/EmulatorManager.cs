@@ -2550,7 +2550,8 @@ public partial class EmulatorManager : Node
         return null;
     }
 
-    private void CopyBiosFilesToEmulatorDirectory(string biosSourceDirectoryPath, string emulatorBiosDirectoryPath, List<string> includedFilePatterns, List<string> refreshedFilePatterns)
+    // With a BIOS update pending, every file that differs from the BIOS folder's copy is replaced.
+    private void CopyBiosFilesToEmulatorDirectory(string biosSourceDirectoryPath, string emulatorBiosDirectoryPath, List<string> includedFilePatterns, List<string> refreshedFilePatterns, BiosUpdatePending biosUpdate)
     {
         if (!DirAccess.DirExistsAbsolute(biosSourceDirectoryPath))
         {
@@ -2574,7 +2575,8 @@ public partial class EmulatorManager : Node
             string sourceFilePath = Path.Combine(biosSourceDirectoryPath, biosFileName);
             string destinationFilePath = Path.Combine(emulatorBiosDirectoryPath, biosFileName);
 
-            bool refreshWhenDifferent = refreshedFilePatterns != null && refreshedFilePatterns.Any(filePattern => EmulatorMeta.MatchesFilePattern(biosFileName, filePattern));
+            bool refreshWhenDifferent = biosUpdate != null
+                || (refreshedFilePatterns != null && refreshedFilePatterns.Any(filePattern => EmulatorMeta.MatchesFilePattern(biosFileName, filePattern)));
 
             try
             {
@@ -2594,11 +2596,17 @@ public partial class EmulatorManager : Node
             {
                 // The emulator may still hold the file open. The game starts with the file it has.
                 GD.PrintErr($"[Firmware] could not refresh {biosFileName} in {emulatorBiosDirectoryPath}: {exception.Message}");
+
+                if (biosUpdate != null)
+                {
+                    biosUpdate.HasFailure = true;
+                }
             }
         }
     }
 
-    private static async Task UnpackBiosArchive(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string firmwarePath, string currentOperatingSystem)
+    // With a BIOS update pending, the zips are unpacked over the files already in place.
+    private static async Task UnpackBiosArchive(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string firmwarePath, string currentOperatingSystem, BiosUpdatePending biosUpdate)
     {
         if (string.IsNullOrEmpty(firmwarePath))
         {
@@ -2630,7 +2638,7 @@ public partial class EmulatorManager : Node
 
             try
             {
-                string unpackedFrom = await Task.Run(() => BiosArchive.Unpack(biosSourceDirectoryPath, destinationDirectoryPath, file));
+                string unpackedFrom = await Task.Run(() => BiosArchive.Unpack(biosSourceDirectoryPath, destinationDirectoryPath, file, biosUpdate != null));
 
                 if (unpackedFrom != null)
                 {
@@ -2640,8 +2648,43 @@ public partial class EmulatorManager : Node
             catch (Exception exception)
             {
                 GD.PrintErr($"[Firmware] could not unpack the firmware zip for {emulatorMetadata.Name}: {exception.Message}");
+
+                if (biosUpdate != null)
+                {
+                    biosUpdate.HasFailure = true;
+                }
             }
         }
+    }
+
+    // Puts a system's BIOS files into its emulator's folder as a launch does, and starts nothing.
+    // For the --bios-update test run. Firmware an emulator installs itself is left to a real
+    // launch, so an update that waits on one stays pending.
+    public async Task ApplyBiosFilesWithoutLaunch(GameSystem system)
+    {
+        string emulatorName = GetMappedEmulator(system.Slug);
+        EmulatorMeta emulatorMetadata = string.IsNullOrEmpty(emulatorName) ? null : LoadEmulatorMetadataFromDisk(emulatorName);
+        string currentOperatingSystem = OS.GetName().ToLower();
+
+        if (emulatorMetadata?.EmulatorDirName == null || !emulatorMetadata.EmulatorDirName.ContainsKey(currentOperatingSystem))
+        {
+            GD.PrintErr($"[Firmware] no emulator recipe for {system.Slug} on {currentOperatingSystem}.");
+            return;
+        }
+
+        string emulatorInstallDirectory = appInstance.configManager.EmulatorsPath + emulatorMetadata.EmulatorDirName[currentOperatingSystem];
+        string firmwarePath = ResolveFirmwarePath(system);
+        BiosUpdatePending biosUpdate = BiosUpdate.PendingFor(firmwarePath, emulatorName);
+        GD.Print($"[Firmware] {emulatorName} for {system.Slug}: a BIOS update is {(biosUpdate == null ? "not pending" : "pending")}.");
+
+        if (biosUpdate != null && emulatorMetadata.FirmwareInstall != null)
+        {
+            biosUpdate.HasFailure = true;
+        }
+
+        await UnpackBiosArchive(emulatorMetadata, emulatorInstallDirectory, firmwarePath, currentOperatingSystem, biosUpdate);
+        ApplyBiosArgumentsAndCopyFiles("", firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem, system.Slug, biosUpdate);
+        BiosUpdate.MarkApplied(biosUpdate);
     }
 
     private string StripBiosPathPlaceholderFromArguments(string launchArguments)
@@ -2813,7 +2856,7 @@ public partial class EmulatorManager : Node
         return string.Join(" ", settingsArgumentParts);
     }
 
-    private string ApplyBiosArgumentsAndCopyFiles(string launchArguments, string firmwarePath, string emulatorInstallDirectory, EmulatorMeta emulatorMetadata, string currentOperatingSystem, string systemSlug)
+    private string ApplyBiosArgumentsAndCopyFiles(string launchArguments, string firmwarePath, string emulatorInstallDirectory, EmulatorMeta emulatorMetadata, string currentOperatingSystem, string systemSlug, BiosUpdatePending biosUpdate)
     {
         if (!string.IsNullOrEmpty(firmwarePath))
         {
@@ -2833,7 +2876,7 @@ public partial class EmulatorManager : Node
                     emulatorBiosDirectoryPath = Path.GetFullPath(Path.Combine(emulatorBiosDirectoryPath, biosSubfolder));
                 }
 
-                CopyBiosFilesToEmulatorDirectory(biosSourceDirectoryPath, emulatorBiosDirectoryPath, emulatorMetadata.EmulatorBiosInclude, emulatorMetadata.EmulatorBiosRefresh);
+                CopyBiosFilesToEmulatorDirectory(biosSourceDirectoryPath, emulatorBiosDirectoryPath, emulatorMetadata.EmulatorBiosInclude, emulatorMetadata.EmulatorBiosRefresh, biosUpdate);
             }
         }
 
@@ -2868,7 +2911,9 @@ public partial class EmulatorManager : Node
             : null;
     }
 
-    private async Task EnsureFirmwareInstalled(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string executablePath, string firmwarePath, string currentOperatingSystem)
+    // Firmware the emulator has already installed is installed again when a BIOS update changed
+    // the firmware file.
+    private async Task EnsureFirmwareInstalled(EmulatorMeta emulatorMetadata, string emulatorInstallDirectory, string executablePath, string firmwarePath, string currentOperatingSystem, BiosUpdatePending biosUpdate)
     {
         FirmwareInstallSpec firmwareInstall = emulatorMetadata.FirmwareInstall;
 
@@ -2882,12 +2927,13 @@ public partial class EmulatorManager : Node
             ? null
             : Path.GetFullPath(Path.Combine(emulatorInstallDirectory, markerRelativePath));
 
-        if (markerPath != null && System.IO.File.Exists(markerPath))
+        firmwarePath = ResolveInstallableFirmwarePath(firmwareInstall, firmwarePath);
+        bool firmwareWasUpdated = biosUpdate != null && !string.IsNullOrEmpty(firmwarePath) && biosUpdate.ChangedFiles.Contains(Path.GetFileName(firmwarePath));
+
+        if (markerPath != null && System.IO.File.Exists(markerPath) && !firmwareWasUpdated)
         {
             return;
         }
-
-        firmwarePath = ResolveInstallableFirmwarePath(firmwareInstall, firmwarePath);
 
         if (string.IsNullOrEmpty(firmwarePath))
         {
@@ -2936,6 +2982,11 @@ public partial class EmulatorManager : Node
         if (!installationSucceeded)
         {
             GD.PrintErr($"{emulatorMetadata.Name} did not install the firmware at {firmwarePath}.");
+
+            if (biosUpdate != null)
+            {
+                biosUpdate.HasFailure = true;
+            }
         }
 
         appInstance.downloadManager?.CompleteExternalTransfer(firmwareTransfer, installationSucceeded);
@@ -3551,9 +3602,11 @@ public partial class EmulatorManager : Node
             ApplyGameFolderConfig(emulatorMetadata, emulatorInstallDirectory, currentOperatingSystem, game);
 
             string firmwarePath = ResolveFirmwarePath(game.System);
-            await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem);
-            await UnpackBiosArchive(emulatorMetadata, emulatorInstallDirectory, firmwarePath, currentOperatingSystem);
-            launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem, game.System.Slug);
+            BiosUpdatePending biosUpdate = BiosUpdate.PendingFor(firmwarePath, mappedEmulatorName);
+            await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem, biosUpdate);
+            await UnpackBiosArchive(emulatorMetadata, emulatorInstallDirectory, firmwarePath, currentOperatingSystem, biosUpdate);
+            launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem, game.System.Slug, biosUpdate);
+            BiosUpdate.MarkApplied(biosUpdate);
             launchArguments = AppendDynamicSettingsToArguments(launchArguments, mappedEmulatorName, emulatorMetadata);
             launchArguments = ApplyNetplayArguments(launchArguments, emulatorMetadata, game.System.Slug);
 
@@ -3859,9 +3912,11 @@ public partial class EmulatorManager : Node
             if (currentGameSystem != null)
             {
                 string firmwarePath = ResolveFirmwarePath(currentGameSystem);
-                await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem);
-                await UnpackBiosArchive(emulatorMetadata, emulatorInstallDirectory, firmwarePath, currentOperatingSystem);
-                launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem, currentGameSystem.Slug);
+                BiosUpdatePending biosUpdate = BiosUpdate.PendingFor(firmwarePath, emulatorName);
+                await EnsureFirmwareInstalled(emulatorMetadata, emulatorInstallDirectory, fullExecutablePath, firmwarePath, currentOperatingSystem, biosUpdate);
+                await UnpackBiosArchive(emulatorMetadata, emulatorInstallDirectory, firmwarePath, currentOperatingSystem, biosUpdate);
+                launchArguments = ApplyBiosArgumentsAndCopyFiles(launchArguments, firmwarePath, emulatorInstallDirectory, emulatorMetadata, currentOperatingSystem, currentGameSystem.Slug, biosUpdate);
+                BiosUpdate.MarkApplied(biosUpdate);
             }
 
             launchArguments = AppendDynamicSettingsToArguments(launchArguments, emulatorName, emulatorMetadata);
