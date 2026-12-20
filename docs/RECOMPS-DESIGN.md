@@ -116,6 +116,52 @@ reviewers, left out of the built file). A recipe holding only `accepted_dumps` a
 the setup alone and needs no `fullscreen`. Objects merge key by key; other values replace; a `null`
 removes what a lower layer said.
 
+### Title updates and add-on content
+
+A game the library keeps as a folder can hold its title update and add-on content beside it:
+
+```
+roms/xbox360/Call of Duty - Black Ops II (World)/
+  Call of Duty - Black Ops II (World).iso
+  update/tu00000002_00000000
+  dlc/...
+```
+
+The whole folder downloads with its layout kept. A recipe reaches those files through `inputs`:
+
+```json
+"inputs": [
+  { "id": "game", "role": "game" },
+  { "id": "tu", "role": "update", "name": "tu*", "sha256": ["..."] },
+  { "id": "addons", "role": "dlc" }
+]
+```
+
+| Role | `{input:<id>}` stands for |
+| --- | --- |
+| `game` | The game itself: its file, or the file that starts it in its folder. |
+| `update` | The title update in `<game folder>/update`. |
+| `dlc` | The folder `<game folder>/dlc`. |
+
+An `update` input may narrow the choice with `name`, a pattern for the file name with `*` and
+`?`, and with `sha256` or `sha1`, each one checksum or a list. A file fits when its name fits the
+pattern and one of the listed checksums is its own. The first fitting file by name is used. With
+no `name` and no checksums, the one file under `update` is used, and when `update` holds several
+files the input stands for the `update` folder itself. Folders below `update` are searched too.
+
+An `update` input is required unless it says `"optional": true`. When the game has no title
+update the start stops with "It needs the game's title update, and your library doesn't have one
+beside the game." When `update` holds files and none fits, the message says the update beside
+the game is a version the recomp can't use. A `dlc` input is optional unless it says `"optional": false`. An
+optional input the game lacks drops its argument, as other optional inputs do.
+
+`{game_folder}` stands for the game's own folder. A game kept as one file has none, and the start
+stops with a message saying the game needs a folder of its own.
+
+A role must be written out. An input named `update` with no role keeps its old meaning.
+`--recomp-plan=<id>` prints the game's folder and what each `update` and `dlc` input stands for.
+With `--recomp-rom=<path>`, the folder holding that file counts as the game's folder.
+
 `format` is the recipe format version. A RomBox that does not know the format ignores the file and
 falls back to the catalog's manifest, so a newer format never breaks an older app.
 
@@ -152,6 +198,8 @@ recomp's own folder. It cannot name a URL to download or a program outside the i
    `prepare` runs once (default options on, `timeout`, `done` files, `version`; the finish is
    stamped in the install record), then `start`. Optional inputs RomBox lacks drop their arguments;
    required ones, and game inputs with `extract`/`into`, stop the start with a message.
+   Inputs with the role `update` or `dlc` stand for the title update and the add-on folder in the
+   game's own folder, and `{game_folder}` for that folder.
    Multi-game recomps pick their `games` entry by name. `exit_codes` become the message shown when
    the recomp closes with that code. Writes and programs outside `recomps/<id>/` are refused.
    Remove keeps `recompdata` and every save folder the setup lists inside the install. With no
