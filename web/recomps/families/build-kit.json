@@ -18,7 +18,7 @@
     "env": {
       "PYTHONUNBUFFERED": "1"
     },
-    "label": "Building the game on this PC",
+    "label": "This takes 10 to 30 minutes",
     "timeout": 14400,
     "done": ["{install}/build/recomp.json"],
     "version": "{release}",

@@ -305,7 +305,19 @@ public static class RecompInstaller
 
             string installFolder = InstallFolder(configManager, recomp.Id);
             RecompInstallRecord previous = ReadRecord(configManager, recomp.Id);
+            // Folders the release ships empty are part of it: a build kit's source tree marks each
+            // bundled library with an empty folder its build looks for.
+            var emptyFolders = Directory.EnumerateDirectories(unpackedRoot, "*", SearchOption.AllDirectories)
+                .Where(folder => !Directory.EnumerateFileSystemEntries(folder).Any())
+                .Select(folder => Path.GetRelativePath(unpackedRoot, folder))
+                .ToList();
+
             await Task.Run(() => ReplaceReleaseFiles(unpackedRoot, installFolder, releaseFiles, previous?.Files ?? new List<string>(), Path.Combine(StagingFolder(configManager), recomp.Id + ".previous")));
+
+            foreach (string emptyFolder in emptyFolders)
+            {
+                Directory.CreateDirectory(Path.Combine(installFolder, emptyFolder));
+            }
             Directory.CreateDirectory(DataFolder(configManager, recomp.Id));
 
             var record = new RecompInstallRecord
@@ -615,7 +627,29 @@ public static class RecompInstaller
         }
 
         DeleteFolder(previousFolder);
-        RemoveEmptyFolders(installFolder);
+
+        // Folders the old release's files left empty go. Folders the game or its build made are
+        // not looked at: some are empty on purpose.
+        var newFolders = new HashSet<string>(newFiles.SelectMany(FoldersAbove), StringComparer.OrdinalIgnoreCase);
+
+        foreach (string folder in movedAside.SelectMany(FoldersAbove).Distinct(StringComparer.OrdinalIgnoreCase).Where(folder => !newFolders.Contains(folder)).OrderByDescending(folder => folder.Length))
+        {
+            string folderPath = Path.Combine(installFolder, folder);
+
+            if (Directory.Exists(folderPath) && !Directory.EnumerateFileSystemEntries(folderPath).Any())
+            {
+                Directory.Delete(folderPath);
+            }
+        }
+    }
+
+    // Every folder a release file sits in, from its own up to the top: "a/b/c.txt" gives a/b and a.
+    private static IEnumerable<string> FoldersAbove(string relativePath)
+    {
+        for (int slash = relativePath.LastIndexOf('/'); slash > 0; slash = relativePath.LastIndexOf('/', slash - 1))
+        {
+            yield return relativePath.Substring(0, slash);
+        }
     }
 
     // Removes the recomp's program files. Its recompdata folder, with the game's saves and
@@ -800,19 +834,6 @@ public static class RecompInstaller
         using Process process = Process.Start(startInfo);
         process.WaitForExit();
         return process.ExitCode;
-    }
-
-    private static void RemoveEmptyFolders(string folder)
-    {
-        foreach (string subfolder in Directory.GetDirectories(folder))
-        {
-            RemoveEmptyFolders(subfolder);
-
-            if (!Directory.EnumerateFileSystemEntries(subfolder).Any())
-            {
-                Directory.Delete(subfolder);
-            }
-        }
     }
 
     private static void DeleteFolder(string folder)
