@@ -54,6 +54,9 @@ public class RecompLaunchPlan
     // the screen. Null for a step that prints no stages.
     public Dictionary<string, string> PrepareStageLabels { get; set; }
 
+    // What to call each step of the build stage, by the step name on the kit's progress lines.
+    public Dictionary<string, string> PrepareStepLabels { get; } = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
+
     // What the player is told, and agrees to, before the setup step runs. Null when it just runs.
     public string PrepareConfirm { get; set; }
 
@@ -111,6 +114,7 @@ public class RecompResolvedInput
 //   prepare.requires  [texts with placeholders]: the step runs only once each can be filled
 //   prepare.exit_codes  what the step's own exit codes mean
 //   prepare.stages  { stage name: text }, for a step that prints ">> stage 2/6 tools: ..." lines
+//   prepare.steps  { step name: text }, for its ">> progress 45 build shaders" lines
 //   prepare.confirm  what the player is told and agrees to before the step runs
 //   prepare.start_after  false: say the game is ready once the step ends, and wait for Play
 //   start.manifest  the result file the setup step writes (recomp.json), which names the programs
@@ -495,6 +499,17 @@ public static class RecompSetup
         plan.PrepareConfirm = TextOf(prepare["confirm"]);
         plan.StartAfterPrepare = !(prepare["start_after"] is JsonValue startAfter && startAfter.TryGetValue(out bool startsAfter) && !startsAfter);
         ReadExitMessages(prepare["exit_codes"], plan.PrepareExitMessages);
+
+        if (prepare["steps"] is JsonObject steps)
+        {
+            foreach (var (stepName, stepLabel) in steps)
+            {
+                if (TextOf(stepLabel) != null)
+                {
+                    plan.PrepareStepLabels[stepName] = TextOf(stepLabel);
+                }
+            }
+        }
 
         if (prepare["stages"] is JsonObject stages)
         {
@@ -1366,9 +1381,10 @@ public static class RecompSetup
 
     // Runs the one-time setup step and waits for it. Returns why it failed, in words for the
     // player, or null once it has finished.
-    // report is given what the step is doing each time that changes, for a step that prints its
-    // stages. It is called away from the main thread.
-    public static async Task<string> RunPrepareAsync(ConfigManager configManager, RecompLaunchPlan plan, Action<string> report = null)
+    // report is given what the step is doing each time that changes, and how far the whole run is
+    // from 0 to 100 (-1 while unknown), for a step that prints its stages. It is called away from
+    // the main thread.
+    public static async Task<string> RunPrepareAsync(ConfigManager configManager, RecompLaunchPlan plan, Action<string, int> report = null)
     {
         RecompRun prepare = plan.Prepare;
         ProcessStartInfo startInfo = ToStartInfo(configManager, plan.Record, prepare, true);
@@ -1380,7 +1396,7 @@ public static class RecompSetup
 
         Godot.GD.Print($"[Recomps] setting up {plan.Record.Id}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
         string lastLine = null;
-        RecompBuildProgress progress = plan.PrepareStageLabels != null && report != null ? new RecompBuildProgress(plan.PrepareStageLabels) : null;
+        RecompBuildProgress progress = plan.PrepareStageLabels != null && report != null ? new RecompBuildProgress(plan.PrepareStageLabels, plan.PrepareStepLabels) : null;
 
         try
         {
@@ -1400,7 +1416,7 @@ public static class RecompSetup
 
                     if (progress?.Read(lastLine) is string doing)
                     {
-                        report(doing);
+                        report(doing, progress.Percent);
                     }
                 }
             }

@@ -233,7 +233,8 @@ public static class RecompInstaller
     // place. Over an installed copy this is the update: files the old release had and the new one
     // doesn't are removed, and everything the game wrote stays. The old files come back if anything
     // fails partway.
-    public static async Task<bool> InstallAsync(AppInstance appInstance, CatalogRecomp recomp)
+    // localFile, for testing, stands in for the download; it is checked like one.
+    public static async Task<bool> InstallAsync(AppInstance appInstance, CatalogRecomp recomp, string localFile = null)
     {
         ConfigManager configManager = appInstance.configManager;
         string why = WhyNotInstallable(recomp);
@@ -262,7 +263,13 @@ public static class RecompInstaller
                 : $"https://github.com/{recomp.Repository}/releases/download/{Uri.EscapeDataString(recomp.ReleaseTag)}/{Uri.EscapeDataString(releaseFile.FileName)}";
             GD.Print($"[Recomps] downloading {recomp.Id} {recomp.ReleaseTag}: {downloadUrl}");
 
-            if (!await UniversalInstaller.DownloadIntoTransferAsync(appInstance, downloadUrl, downloadPath, transfer))
+            if (localFile != null)
+            {
+                GD.Print($"[Recomps] using {localFile} as the download.");
+                File.Copy(localFile, downloadPath, true);
+            }
+
+            else if (!await UniversalInstaller.DownloadIntoTransferAsync(appInstance, downloadUrl, downloadPath, transfer))
             {
                 return false;
             }

@@ -185,15 +185,21 @@ holds everything the kits share, so a new kit's recipe is its family, its `input
   <install>/build --tools <shared tools> --accept-msvc-license --portable-only`, hidden, and reads
   what it prints. The kit reads no input and downloads the tools it lacks.
 - It prints `>> stage N/M <name>: <text>` at each stage (`game-files`, `tools`, `check`,
-  `disk-space`, `build`, `manifest`), `[n/m] <text>` for each part of the build, and percent lines
-  during downloads and long parts. RomBox shows them in the setup box as "Step 5 of 6: Building
-  the game. Part 6 of 11: build the shader library. 40 %".
+  `disk-space`, `build`, `manifest`) and `>> progress <percent> <stage> <step>` each time the
+  percentage of the whole run, the stage or the build step changes. RomBox shows them in the setup
+  box as "Step 5 of 6: Building the game. Preparing the graphics." with the percentage on the
+  bar. A kit from before the progress lines prints `[n/m] <text>` parts and percent lines, which
+  RomBox reads until the first progress line arrives. The kit's `--progress-file` is unused: the
+  lines carry the same.
 - Exit codes: 0 done, 1 unexpected error, 2 wrong command line, 10 game missing, 11 wrong game
   files, 12 title update missing, 20 tool missing, 21 download failed, 30 build failed, 40 too
   little disk space. The family gives each a sentence that says what happened and what to do.
 - It writes `<out>/recomp.json`, schema version 1: `modes` (id, name, program, working folder and
-  arguments, with paths relative to the file), `default_mode`, `saves.path`, and `process`
-  (`relaunches`, `programs`). `RecompBuildManifest.cs` reads it and refuses any path outside the
+  arguments, with paths relative to the file), `default_mode`, `saves.path`, `network`, and
+  `process` (`relaunches`, `programs`). RomBox starts a mode with exactly its `args`. For Black
+  Ops II they hold `--net_lan=false`, which keeps the game's sockets on this PC, so Windows
+  Firewall asks nothing; network play is off until RomBox offers a start without it
+  (`network.solo_arg`). `RecompBuildManifest.cs` reads it and refuses any path outside the
   recomp's own folder.
 
 **Recipe fields added for kits.** Each works in any recipe.
@@ -203,7 +209,8 @@ holds everything the kits share, so a new kit's recipe is its family, its `input
 | `start.manifest` | The result file the setup step writes. The start program, its arguments and working folder come from the mode picked there, so the recipe names no program. `start.args` and `fullscreen.args` are added after the mode's own. |
 | `prepare.requires` | Texts with placeholders. The step runs only when each can be filled, so a missing game or title update gives RomBox's own message before a long build is offered. |
 | `prepare.exit_codes` | What the step's own exit codes mean. `exit_codes` at the top stays for the game's. |
-| `prepare.stages` | Stage name to the text shown for it. Turns on reading of the stage, part and percent lines. |
+| `prepare.stages` | Stage name to the text shown for it. Turns on reading of the stage and progress lines. |
+| `prepare.steps` | Build step name, from the progress lines, to the text shown for it. |
 | `prepare.confirm` | What the player is told before the step runs. Play shows it with Build It and Not Now. The Microsoft licence line lives here, and `--accept-msvc-license` is passed because the player chose Build It. |
 | `prepare.start_after` | `false`: when the step ends RomBox says "<name> is ready. Press Play to start it." A player who left during a half-hour build comes back to RomBox. |
 | `prepare.version` | Now takes placeholders. The family uses `{release}`, so a new release of the kit builds again. |
@@ -230,6 +237,10 @@ work folder stays after a build, so a kit update builds again from a warm folder
 at the fork, and the fork publishes a release with that zip.
 
 **Limits.** A running build can't be cancelled from RomBox; quitting RomBox leaves it running.
+The kit unpacks Microsoft's SDK with `msiexec`, which refuses a tools folder reached through a
+junction or symbolic link (exit code 21), so `recomps/` must be a real folder.
+`--recomp-install-file=<zip>` with `--recomp-install=<id>` installs from a local file in place of
+the download, with the catalog's checksum still checked.
 When no Python 3.11 is installed, `Unattended build.cmd` puts its own Python in `tools/` inside
 the kit, outside the shared folder (13 MB).
 

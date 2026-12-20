@@ -107,10 +107,10 @@ def check_setup(name, setup, allowed, errors):
     for done in prepare.get("done", []):
         if not OWN_FOLDER.match(done):
             errors.append(f"{name}: prepare.done[] must start with {{install}} or {{data}}")
-    for key in ("exit_codes", "stages"):
+    for key in ("exit_codes", "stages", "steps"):
         table = prepare.get(key, {})
         if not isinstance(table, dict) or not all(isinstance(text, str) and text.strip() for text in table.values()):
-            errors.append(f"{name}: prepare.{key} must map each code or stage name to a text")
+            errors.append(f"{name}: prepare.{key} must map each code, stage or step name to a text")
     if not all(re.fullmatch(r"-?\d+", code) for code in prepare.get("exit_codes", {})):
         errors.append(f"{name}: prepare.exit_codes keys must be exit codes")
     if "confirm" in prepare and not (isinstance(prepare["confirm"], str) and prepare["confirm"].strip()):

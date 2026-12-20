@@ -457,7 +457,8 @@ public partial class MainScene : Control
     }
 
     // For testing and for the daily check of the recipes: --recomp-install=<id> installs or updates
-    // a recomp from the catalog, --recomp-uninstall=<id> removes one, and --recomp-plan=<id> works
+    // a recomp from the catalog (--recomp-install-file=<path> uses that file as the download, and
+    // it must still match the catalog's checksum), --recomp-uninstall=<id> removes one, and --recomp-plan=<id> works
     // out how an installed one would start, writes its files and prints its commands without
     // running them (--recomp-game=<part of a name> picks the game, --recomp-rom=<path> the copy).
     // --recomp-play=<id> does what Play does for the library game --recomp-game names, with no
@@ -588,6 +589,7 @@ public partial class MainScene : Control
         string installId = CaptureArgument("--recomp-install=");
         string uninstallId = CaptureArgument("--recomp-uninstall=");
         string planId = CaptureArgument("--recomp-plan=");
+        string installFile = CaptureArgument("--recomp-install-file=");
         string playId = CaptureArgument("--recomp-play=");
 
         if (installId == null && uninstallId == null && planId == null && playId == null)
@@ -625,7 +627,7 @@ public partial class MainScene : Control
 
             else
             {
-                exitCode = await System.Threading.Tasks.Task.Run(() => RecompInstaller.InstallAsync(appInstance, entry)) ? 0 : 1;
+                exitCode = await System.Threading.Tasks.Task.Run(() => RecompInstaller.InstallAsync(appInstance, entry, installFile)) ? 0 : 1;
                 GD.Print($"[Recomps] install {installId}: {(exitCode == 0 ? "done" : "failed")}");
             }
         }
@@ -1803,7 +1805,7 @@ public partial class MainScene : Control
         if (setupStatus != null)
         {
             showingRecompSetupStatus = true;
-            progressPanel?.ShowStatus(setupStatus);
+            progressPanel?.ShowStatus(setupStatus, appInstance.emulatorManager.RecompSetupPercent);
         }
 
         else if (showingRecompSetupStatus)

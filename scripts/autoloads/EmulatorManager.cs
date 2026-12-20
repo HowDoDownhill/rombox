@@ -3187,7 +3187,7 @@ public partial class EmulatorManager : Node
                 {
                     // A build kit says which stage it is at. Its lines arrive on another thread.
                     failure = await RecompSetup.RunPrepareAsync(appInstance.configManager, plan,
-                        doing => Callable.From(() => ShowRecompSetupProgress($"{setupTitle} {doing}")).CallDeferred());
+                        (doing, percent) => Callable.From(() => ShowRecompSetupProgress($"{setupTitle} {doing}", percent)).CallDeferred());
                 }
 
                 finally
@@ -3278,19 +3278,24 @@ public partial class EmulatorManager : Node
 
     private bool isRecompSetupRunning;
 
-    private void SetRecompSetupStatus(string status)
+    // How far the setup step is, from 0 to 100, when it says. 0 for a step that doesn't.
+    public int RecompSetupPercent { get; private set; }
+
+    private void SetRecompSetupStatus(string status, int percent = 0)
     {
         isRecompSetupRunning = status != null;
         RecompSetupStatus = status;
+        RecompSetupPercent = Math.Clamp(percent, 0, 100);
         EmitSignal(SignalName.EmulatorLaunchStateChanged);
     }
 
     // A progress line that arrives after the setup step has ended is dropped.
-    private void ShowRecompSetupProgress(string status)
+    private void ShowRecompSetupProgress(string status, int percent)
     {
-        if (isRecompSetupRunning)
+        if (isRecompSetupRunning && (status != RecompSetupStatus || Math.Max(percent, 0) != RecompSetupPercent))
         {
-            SetRecompSetupStatus(status);
+            GD.Print($"[Recomps] on screen: {status}{(percent >= 0 ? $" ({percent} %)" : "")}");
+            SetRecompSetupStatus(status, percent);
         }
     }
 

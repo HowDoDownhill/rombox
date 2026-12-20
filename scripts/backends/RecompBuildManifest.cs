@@ -160,23 +160,36 @@ public class RecompBuildManifest
 }
 
 // Reads the lines a build kit prints while it works and turns them into the text the player sees.
-// A kit prints ">> stage 2/6 tools: ..." at the start of each stage, "[3/11] ..." for each part
-// of its build stage, and lines such as "llvm: 40 % of 940 MB" while a download or a long part
-// moves on.
+// A kit prints ">> stage 2/6 tools: ..." at the start of each stage and ">> progress 45 build
+// shaders" each time the percentage of the whole run, the stage or the build step changes. A kit
+// from before the progress lines prints "[3/11] ..." for each part of its build stage and lines
+// such as "llvm: 40 % of 940 MB"; those are read until the first progress line arrives.
 public class RecompBuildProgress
 {
     private static readonly Regex StageLine = new Regex(@"^>> stage (\d+)/(\d+) ([A-Za-z0-9_-]+)\b", RegexOptions.Compiled);
+    private static readonly Regex ProgressLine = new Regex(@"^>> progress (\d+) (\S+) (\S+)$", RegexOptions.Compiled);
     private static readonly Regex PartLine = new Regex(@"^\[(\d+)/(\d+)\] (.+)$", RegexOptions.Compiled);
     private static readonly Regex PercentLine = new Regex(@"^[^%]{0,40}\b\d{1,3} %[^%]{0,24}$", RegexOptions.Compiled);
     private const int LongestPartText = 70;
 
     private readonly Dictionary<string, string> stageLabels;
+    private readonly Dictionary<string, string> stepLabels;
+    private bool hasProgressLines;
+
+    // How far the whole run is, from 0 to 100, or -1 while the kit hasn't said.
+    public int Percent { get; private set; } = -1;
+
     private string stage;
     private string part;
 
-    public RecompBuildProgress(Dictionary<string, string> stageLabels)
+    // How many parts the kit's build has, from its first part line. A "[n/m]" line with another
+    // total comes from a tool inside a part, such as the compiler counting its files.
+    private string partTotal;
+
+    public RecompBuildProgress(Dictionary<string, string> stageLabels, Dictionary<string, string> stepLabels = null)
     {
         this.stageLabels = stageLabels;
+        this.stepLabels = stepLabels ?? new Dictionary<string, string>();
     }
 
     // What the build is doing now, when this line changes it. Null for every other line.
@@ -189,10 +202,26 @@ public class RecompBuildProgress
             string label = stageLabels.TryGetValue(stageMatch.Groups[3].Value, out string known) ? known.TrimEnd('.') : null;
             stage = $"Step {stageMatch.Groups[1].Value} of {stageMatch.Groups[2].Value}" + (label == null ? "." : $": {label}.");
             part = null;
+            partTotal = null;
             return stage;
         }
 
         if (stage == null)
+        {
+            return null;
+        }
+
+        Match progressMatch = ProgressLine.Match(line);
+
+        if (progressMatch.Success)
+        {
+            hasProgressLines = true;
+            Percent = Math.Clamp(int.Parse(progressMatch.Groups[1].Value), Math.Max(Percent, 0), 100);
+            part = stepLabels.TryGetValue(progressMatch.Groups[3].Value, out string step) ? step.TrimEnd('.') + "." : null;
+            return stage + (part == null ? "" : " " + part);
+        }
+
+        if (hasProgressLines)
         {
             return null;
         }
@@ -207,6 +236,15 @@ public class RecompBuildProgress
         if (!partMatch.Success)
         {
             return null;
+        }
+
+        partTotal ??= partMatch.Groups[2].Value;
+
+        if (partMatch.Groups[2].Value != partTotal)
+        {
+            return long.TryParse(partMatch.Groups[1].Value, out long done) && long.TryParse(partMatch.Groups[2].Value, out long total) && total > 0 && done <= total
+                ? stage + (part == null ? " " : " " + part + " ") + $"{done * 100 / total} %."
+                : null;
         }
 
         string text = partMatch.Groups[3].Value.Trim();
