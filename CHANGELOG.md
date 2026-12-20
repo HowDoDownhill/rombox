@@ -1,3 +1,31 @@
+RomBox - Version 1.6.0 Changelog
+
+✨ New Features
+
+    Game Requests: Request a Game in the menu searches for a game and asks the server for it. It works with a GG Requestz site beside your RomM. RomBox finds the site by itself when the server announces it, and signs in with your RomM name and password. Only consoles RomBox can play are offered. My Requests shows what you asked for and where each request stands.
+    Nintendo Switch (Eden): RomBox installs Eden and starts .nsp and .xci games. Upload your keys zip and firmware zip to the Switch firmware folder of your library and RomBox unpacks both. A game kept in a folder with its update and DLC files beside it shows as one game, and Eden loads the extras from that folder.
+    Wii U (Cemu): RomBox installs Cemu and starts .wua, .wux, .wud and extracted games. Disc keys go in keys.txt in the Wii U firmware folder of your library.
+    PlayStation 4 (shadPS4): RomBox installs shadPS4 and starts extracted game folders. A folder shows under the game's own title, and an update folder beside it is used by itself. shadPS4 runs a limited set of games.
+    More Consoles: More than 50 further consoles and computers can be played, most through RetroArch cores. They include Sega's ST-V and NAOMI 2 arcade boards, PSP minis, WonderSwan Crystal, Pokemon Mini, Game and Watch, Watara Supervision, Fairchild Channel F, Commodore 16 and Plus/4, CDTV, Thomson MO5 and TO, Sharp X1, TIC-80, WASM-4, Arduboy and Uzebox.
+    Update BIOS Files: Each console's menu has Update BIOS Files under Emulator. It downloads that console's BIOS files from RomM again and the emulator uses them the next time a game starts.
+    Recomps for Consoles Without an Emulator: A game on a console RomBox can't play yet, such as the Switch 2, now shows when it has a recomp. Its button says Get a Recomp, and Play starts it once installed.
+    Mobile Recomps: Recomps of mobile games are offered on Android and iOS games in your library.
+    Library Stays in Step: RomBox checks the server for added and removed games when it starts, without reading the whole library again.
+    System Jump Scrolls: The jump grid scrolls when there are more consoles than fit on the screen.
+
+🐛 Fixes
+
+    Black Screen With the In-Game Menu (AMD): On some AMD graphics cards the screen went black when a game started and stayed black until the menu was opened and closed. The menu's window is now one row shorter than the screen, which keeps the driver from treating it as a fullscreen program.
+    In-Game Note Left Behind: The note shown when a game starts sometimes stayed faintly on screen. It is now cleared before the menu's window is put away.
+    Wii U Keys: When Cemu wrote its own example keys.txt, the keys from your library never replaced it. They do now.
+
+⚠️ Known Limits
+
+    Switch, Wii U and PlayStation 4 were tested on Windows up to a game's title screen. Saves moving between devices, controllers and Linux haven't been tested for them yet.
+    Eden needs its controller set up once, under Emulation > Configure > Controls.
+    Most of the newly added small consoles haven't been tried with a real game.
+    The AMD fix hasn't been confirmed on an AMD card yet.
+
 RomBox - Version 1.5.2 Changelog
 
 ✨ New Features
