@@ -311,6 +311,42 @@ public partial class GameOverlay : Node
         }
 
         appInstance.emulatorManager?.SetOverlayShowing(false);
+
+        if (!immediately)
+        {
+            KeepTheGameInFront(conceal);
+        }
+    }
+
+    // Hiding the overlay window can make Windows put RomBox's main window in front of the game.
+    // For a moment after the overlay is put away, the game gets the front back whenever RomBox
+    // holds it. Another program in front is left alone.
+    private const int FramesToWatchTheFront = 30;
+
+    private async void KeepTheGameInFront(int conceal)
+    {
+        for (int frame = 0; frame < FramesToWatchTheFront; frame++)
+        {
+            await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
+
+            if (conceal != revealCount || !gameWasRunning || MenuIsOpen || isQuitting)
+            {
+                return;
+            }
+
+            if (!GameWindowBounds.RomBoxIsInFront())
+            {
+                continue;
+            }
+
+            IntPtr gameWindow = GameWindowBounds.Find(appInstance.emulatorManager?.ActiveEmulatorProcess)?.Handle ?? gameWindowHandle;
+
+            if (gameWindow != IntPtr.Zero)
+            {
+                GameWindowBounds.GiveFocusTo(gameWindow);
+                GD.Print($"[Overlay] RomBox came to the front after the overlay was put away; the game has it back (in front now: {GameWindowBounds.HasFocus(gameWindow)}).");
+            }
+        }
     }
 
     // A see-through window that covers a screen exactly is taken for a fullscreen program by some

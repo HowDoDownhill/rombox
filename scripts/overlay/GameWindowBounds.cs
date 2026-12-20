@@ -120,6 +120,25 @@ public static class GameWindowBounds
         }
     }
 
+    // True when the window in front belongs to RomBox itself.
+    public static bool RomBoxIsInFront()
+    {
+        if (!OperatingSystem.IsWindows())
+        {
+            return false;
+        }
+
+        IntPtr front = GetForegroundWindow();
+
+        if (front == IntPtr.Zero)
+        {
+            return false;
+        }
+
+        GetWindowThreadProcessId(front, out uint processId);
+        return processId == (uint)System.Environment.ProcessId;
+    }
+
     public static bool HasFocus(IntPtr window)
     {
         return OperatingSystem.IsWindows() && window != IntPtr.Zero && GetForegroundWindow() == window;
