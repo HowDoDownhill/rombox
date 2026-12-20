@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "desmou/VOCTRecomp",
+  "name": "VOCTRecomp",
+  "game": "Cyber Troopers Virtual-On",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Virtual On: Cyber Troopers (Sega Saturn) running natively on PC, built from your own disc. Windows and Linux.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Virtual-On-Cyber-Troopers-Recomp-v0.1.1-Windows-x64.zip",
+      "linux": "Virtual-On-Cyber-Troopers-Recomp-v0.1.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

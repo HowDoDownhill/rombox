@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "DarkMatter-Productions/openQ4",
   "name": "openQ4",
-  "game": null,
-  "origin": null,
+  "game": "Quake 4",
+  "origin": "pc",
   "igdb": null,
   "found": {
     "where": [
@@ -44,5 +44,5 @@
       "retro-gaming"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "recomplauncher"
 }

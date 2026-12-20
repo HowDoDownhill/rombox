@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "CorrieDivitt/Ultimate-Sky-Odyssey-recomp",
+  "name": "Ultimate-Sky-Odyssey-recomp",
+  "game": "Sky Odyssey",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Sky Odyssey (PS2) as a native PC port with full stereo VR. Bring your own disc.",
+    "license": "MIT",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.2.1-beta",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "SkyOdysseyBeta-v0.2.1-beta.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

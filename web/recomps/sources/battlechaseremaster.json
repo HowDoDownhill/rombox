@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "MrBrentSke/BattleChaseRemaster",
+  "name": "BattleChaseRemaster",
+  "game": "Mega Man Battle & Chase",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial HD remaster of Mega Man: Battle & Chase (PS1) for Windows. Bring your own disc. Made possible by MrBrentSke.",
+    "license": null,
+    "stars": 2,
+    "topics": [],
+    "release": "V0.2.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "BattleChaseRemaster-v0.2.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

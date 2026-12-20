@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "LUCKYnWILD/Arabian-Fight-Static-Recompilation",
+  "name": "Arabian-Fight-Static-Recompilation",
+  "game": "Arabian Fight",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of the 1992 Sega arcade beat 'em up \"Arabian Fight\" ported to Windows as a native application.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.2.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "ArabianFight-v0.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

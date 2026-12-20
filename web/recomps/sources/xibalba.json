@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "miasimbilir/xibalba",
+  "name": "xibalba",
+  "game": "Pitfall: The Mayan Adventure",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Pitfall: The Mayan Adventure (Windows 95) statically recompiled to native 64-bit: widescreen, CRT filter, controllers, continue, 5 languages. Bring your own CD.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "Xibalba-0.1.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

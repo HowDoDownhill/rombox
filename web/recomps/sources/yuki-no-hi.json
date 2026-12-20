@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "Recompost/Yuki-no-Hi",
+  "name": "Yuki-no-Hi",
+  "game": "D2",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of D2 (Dreamcast, USA) for Windows. Bring your own discs.",
+    "license": "MIT",
+    "stars": 4,
+    "topics": [
+      "d2",
+      "dreamcast",
+      "static-recompilation",
+      "windows"
+    ],
+    "release": "v1.0.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "Yuki-no-Hi-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "hooxielooxie/Rekarina",
+  "name": "Rekarina",
+  "game": "The Legend of Zelda: Ocarina of Time",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Rekarina: a native PC port made by static recompilation",
+    "license": "GPL-3.0",
+    "stars": 6,
+    "topics": [],
+    "release": "v2.0.11",
+    "released": "2026-12-16",
+    "files": {
+      "windows": "Rekarina-2.0.11-windows-x64.zip",
+      "linux": "Rekarina-2.0.11-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

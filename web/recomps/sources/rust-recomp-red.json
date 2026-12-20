@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "albertoha94/Rust.Recomp.RED",
+  "name": "Rust.Recomp.RED",
+  "game": "Resident Evil: Degeneration",
+  "origin": "mobile",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Resident Evil: Degeneration (iOS), recompiled from your own copy of the game. No game files included.",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "Rust.Recomp.RED-v1.0.0-windows-x64.zip",
+      "linux": "Rust.Recomp.RED-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

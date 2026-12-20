@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Metalzinhooo/dbz-infinite-world-online",
+  "name": "dbz-infinite-world-online",
+  "game": "Dragon Ball Z: Infinite World",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "DBZ Infinite World Online",
+    "license": "AGPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v1.4",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "DBZ-Infinite-World-Online-PC-v1.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

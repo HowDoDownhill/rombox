@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "pierpa86/PuzzleRecomp",
+  "name": "PuzzleRecomp",
+  "game": "Super Puzzle Fighter II Turbo",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v2.7.0-fork.4",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "PuzzleRecomp-v2.7.0-fork.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

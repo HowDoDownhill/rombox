@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "cupa/DeadSpaceSabatogeR",
+  "name": "DeadSpaceSabatogeR",
+  "game": "Dead Space",
+  "origin": "mobile",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A Windows, Linux, Mac Port of the Dead Space Mobile with Enhancements rebuilt in Unity",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "topics": [],
+    "release": "v1.1.1",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "DeadSpaceSabatogeR-v1.1.1-Windows-x64.zip",
+      "linux": "DeadSpaceSabatogeR-v1.1.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}
