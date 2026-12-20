@@ -164,7 +164,7 @@ public partial class GameOverlay : Node
             quitting.Visible = false;
             isQuitting = false;
             window.Unfocusable = true;
-            Conceal();
+            Conceal(immediately: true);
             window.Visible = false;
         }
     }
@@ -257,9 +257,27 @@ public partial class GameOverlay : Node
         }
     }
 
-    private void Conceal()
+    // RomBox stops drawing once the overlay is put away, so whatever the window showed last stays in
+    // it. The last frame of the hint's fade is still faintly visible, and on some systems it stayed on
+    // the screen. The window is drawn empty first, then moved away.
+    private async void Conceal(bool immediately = false)
     {
-        revealCount++;
+        int conceal = ++revealCount;
+
+        if (!immediately && isOnScreen && window.Visible)
+        {
+            for (int frame = 0; frame < 2; frame++)
+            {
+                await ToSignal(RenderingServer.Singleton, RenderingServer.SignalName.FramePostDraw);
+            }
+
+            // The overlay was asked for again, or the game ended, while the empty frames were drawn.
+            if (conceal != revealCount || hint.Visible || menu.Visible || quitting.Visible)
+            {
+                return;
+            }
+        }
+
         isOnScreen = false;
 
         if (window.Visible)
