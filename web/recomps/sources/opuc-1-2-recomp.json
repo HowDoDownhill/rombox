@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "DoriftoSan/OPUC_1-2_Recomp",
+  "name": "OPUC_1-2_Recomp",
+  "game": "One Piece: Unlimited Cruise 1 - The Treasure Beneath the Waves",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of One Piece Unlimited Cruise 1 & 2 (Wii) With save link between games — bring your own disc",
+    "license": null,
+    "stars": 0,
+    "release": "v1.0.1",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "OPUC-v1.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

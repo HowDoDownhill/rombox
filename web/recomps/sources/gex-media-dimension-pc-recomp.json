@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Vorlain/Gex-Media-Dimension-PC-Recomp",
+  "name": "Gex-Media-Dimension-PC-Recomp",
+  "game": "Gex 64: Enter the Gecko",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native N64 static recompilation of Gex 64: Enter the Gecko and Gex 3: Deep Cover Gecko for Windows PC (Direct3D 11, HLE Audio, Widescreen, Unified Launcher)",
+    "license": null,
+    "stars": 2,
+    "release": "v1.0.5",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Gex_Media_Dimension_PC_Recomp_Release_v1.0.5.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

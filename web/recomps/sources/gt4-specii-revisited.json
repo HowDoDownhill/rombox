@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sxdot/GT4-SpecII-Revisited",
+  "name": "GT4-SpecII-Revisited",
+  "game": "Gran Turismo 4: Spec II",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Gran Turismo 4 Spec II support built on GT4 Revisited.",
+    "license": "MIT",
+    "stars": 45,
+    "release": "v1.0.0-rc2",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "gt4r-specii-windows-x64-vr.zip",
+      "linux": "gt4r-specii-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

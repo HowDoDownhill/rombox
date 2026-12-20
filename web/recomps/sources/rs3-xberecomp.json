@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "PepperBelly01/RS3-XBERecomp",
+  "name": "RS3-XBERecomp",
+  "game": "Tom Clancy's Rainbow Six 3",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC ports of the Xbox versions of Rainbow Six 3 and Black Arrow, built with Xbox XBE Recomp",
+    "license": "MIT",
+    "stars": 25,
+    "release": "v0.9",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "RS3Recomp-0.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

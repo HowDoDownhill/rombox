@@ -31,6 +31,10 @@
   "checked": "2026-12-17",
   "why": "no build"
  },
+ "alountk/muramasa-mac": {
+  "checked": "2026-12-19",
+  "why": "no build"
+ },
  "alountk/opencrown-mac": {
   "checked": "2026-12-17",
   "why": "no build"
@@ -137,6 +141,10 @@
  },
  "erikomis/pes2013-recomp": {
   "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "erikomis/punisher-recomp": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "erikomis/resistance-recomp": {
@@ -293,6 +301,10 @@
  },
  "popeyep1ay/dead-island-riptide-recompiled": {
   "checked": "2026-12-17",
+  "why": "no build"
+ },
+ "puddz/aionios-native": {
+  "checked": "2026-12-19",
   "why": "no build"
  },
  "pushbackgames/cat-in-the-hat-mac-port": {

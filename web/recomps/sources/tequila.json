@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "recompdev/tequila",
+  "name": "tequila",
+  "game": "Grand Theft Auto VI",
+  "origin": "xseries",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tequila  —  Visual-parity & stability fork of VODKA for Windows (NVIDIA RTX) — flagship ray tracing, refined shaders, smooth frame pacing, and a custom desktop launcher.",
+    "license": "GPL-3.0",
+    "stars": 229,
+    "release": "v0.4.3",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "tequila-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

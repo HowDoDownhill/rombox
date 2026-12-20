@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Mcm190/Superman64Unfortunately",
+  "name": "Superman64Unfortunately",
+  "game": "Superman: The New Superman Adventures",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Superman 64, recompiled for Windows and Linux. It's still Superman 64.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "release": "v1.0.0",
+    "released": "2026-12-17",
+    "files": {
+      "windows": "Superman64Recompiled-1.0.0-windows-x64.zip",
+      "linux": "Superman64Recompiled-1.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

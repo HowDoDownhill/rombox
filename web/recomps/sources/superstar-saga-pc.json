@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "meandmydawgcoco-collab/superstar-saga-pc",
+  "name": "superstar-saga-pc",
+  "game": "Mario & Luigi: Superstar Saga + Bowser's Minions",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mario & Luigi: Superstar Saga + Bowser's Minions (3DS) running natively on Windows via static recompilation. Bring your own game: no game files here. Request features you'd like to see in Issues: we'll try to add them to all the games.",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "release": "v0.1.5",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "SuperstarSagaPC-v0.1.5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

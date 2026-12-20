@@ -1,0 +1,25 @@
+{
+  "status": "listed",
+  "repo": "meandmydawgcoco-collab/manhunt-pc",
+  "name": "manhunt-pc",
+  "game": "Manhunt",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Manhunt (Xbox, Europe) using XboxXBERecomp. Bring your own disc image.",
+    "license": "MIT",
+    "stars": 8,
+    "release": "v0.1.2",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "Manhunt.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

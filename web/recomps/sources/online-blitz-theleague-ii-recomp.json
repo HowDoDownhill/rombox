@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "isothetwink/Online-Blitz-TheLeague-II-Recomp",
+  "name": "Online-Blitz-TheLeague-II-Recomp",
+  "game": "Blitz: The League II",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "This is a fork of a Blitz 2 Recomp, I've added LAN play through the original Xbox LIVE menus and fun cheats/save editing",
+    "license": "MIT",
+    "stars": 1,
+    "release": "Release",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Online-Blitz-TheLeague-II-1.2.10-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of nacholuver1/Blitz-TheLeague-II-Recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

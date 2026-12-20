@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "BTr-RJ/HDRemixEnhanced",
+  "name": "HD Remix Enhanced",
+  "game": "Super Street Fighter II Turbo HD Remix",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "HD Remix Enhanced for Windows, Linux and Android",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "release": "v0.52.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "HDRemixEnhanced-v0.52.0-windows-x64-bootstrap.zip",
+      "linux": "HDRemixEnhanced-v0.52.0-linux-x64-bootstrap.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
