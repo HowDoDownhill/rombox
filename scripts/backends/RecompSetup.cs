@@ -50,6 +50,22 @@ public class RecompLaunchPlan
     // Files written before the setup step and before each start: marker files, the game's copy put
     // where the recomp looks for it, and settings files.
     internal List<Func<string>> FileSteps { get; } = new List<Func<string>>();
+
+    // The folder that is the game's own, or null for a game that is one file.
+    public string GameFolder { get; set; }
+
+    // What each update and dlc input stands for with this game, for the test command to print.
+    public List<RecompResolvedInput> ResolvedInputs { get; } = new List<RecompResolvedInput>();
+}
+
+// One update or dlc input and the path it stands for with one game. Path is null when the game
+// has none.
+public class RecompResolvedInput
+{
+    public string Id { get; set; }
+    public string Role { get; set; }
+    public bool Optional { get; set; }
+    public string Path { get; set; }
 }
 
 // RomBox's recipe engine. It reads a recomp's setup and turns it into a launch plan: which program
@@ -62,6 +78,10 @@ public class RecompLaunchPlan
 //   start.follow  the game's own program name, when start runs a launcher that exits at once
 //   args [..., { "args": [...], "if_missing": "{install}/x" | "if_exists": "{install}/x" }]
 //   fullscreen  { "config": [...], "args": [...], "env": {...} }, or a text saying none is needed
+//   inputs [{ "id": "tu", "role": "update", "name": "tu*", "sha256": [...], "sha1": [...] }]
+//     the title update in the game's own folder, under update
+//   inputs [{ "id": "addons", "role": "dlc" }]  the dlc folder in the game's own folder
+//   {game_folder}  the game's own folder
 //
 // Every path it writes and every program it runs must be inside the recomp's own folder.
 public static class RecompSetup
@@ -73,6 +93,10 @@ public static class RecompSetup
 
     public const string NeedsGameFilesMessage = "It needs more of the game's files than RomBox can give it yet.";
     public const string NeedsDownloadMessage = "Download the game first. The recomp reads your copy each time it starts.";
+    public const string NeedsUpdateMessage = "It needs the game's title update, and your library doesn't have one beside the game.";
+    public const string WrongUpdateMessage = "The title update beside the game in your library is a version it can't use.";
+    public const string NeedsAddOnsMessage = "It needs the game's add-on content, and your library doesn't have any beside the game.";
+    public const string NeedsGameFolderMessage = "It needs the game kept in a folder of its own in your library.";
 
     // ---- The program, when nothing says which one starts the game ----
 
@@ -158,6 +182,7 @@ public static class RecompSetup
             InstallFolder = installFolder,
             DataFolder = dataFolder,
             RomPath = romPath ?? RomLocation.For(configManager, game),
+            GameFolder = romPath == null ? RomLocation.GameFolder(configManager, game) : FolderOfStandIn(romPath),
             WindowsPaths = record.ThroughProton,
             Vars = vars
         };
@@ -170,8 +195,9 @@ public static class RecompSetup
             return null;
         }
 
-        var plan = new RecompLaunchPlan { Record = record, InstallFolder = installFolder, DataFolder = dataFolder };
+        var plan = new RecompLaunchPlan { Record = record, InstallFolder = installFolder, DataFolder = dataFolder, GameFolder = context.GameFolder };
         ReadExitMessages(setup["exit_codes"], plan.ExitMessages);
+        ListResolvedInputs(context, plan);
 
         if (setup["prepare"] is JsonObject prepare && (failure = PlanPrepare(prepare, context, record, plan)) != null)
         {
@@ -494,6 +520,189 @@ public static class RecompSetup
 
     // ---- Inputs: what the player provides ----
 
+    // The folder a stand-in copy counts as the game's own: the copy itself when it is a folder,
+    // or the folder it sits in.
+    private static string FolderOfStandIn(string romPath)
+    {
+        try
+        {
+            string fullPath = Path.GetFullPath(romPath);
+            return Directory.Exists(fullPath) ? fullPath : Path.GetDirectoryName(fullPath);
+        }
+
+        catch (Exception)
+        {
+            return null;
+        }
+    }
+
+    private const string UpdateRole = "update";
+    private const string AddOnRole = "dlc";
+
+    // An input with the role update: the title update in the game's own folder. Name and the
+    // checksum lists narrow the choice when that folder holds several files.
+    private class UpdateInput
+    {
+        public string Name;
+        public List<string> Sha256 = new List<string>();
+        public List<string> Sha1 = new List<string>();
+    }
+
+    // A checksum field holds one text or a list of them.
+    private static List<string> ReadTexts(JsonNode node)
+    {
+        IEnumerable<string> texts = node switch
+        {
+            JsonArray list => list.Select(TextOf),
+            JsonValue => new[] { TextOf(node) },
+            _ => Array.Empty<string>()
+        };
+
+        return texts.Where(text => !string.IsNullOrWhiteSpace(text)).Select(text => text.Trim()).ToList();
+    }
+
+    private static void ListResolvedInputs(PlaceholderContext context, RecompLaunchPlan plan)
+    {
+        foreach (var (id, update) in context.UpdateInputs)
+        {
+            plan.ResolvedInputs.Add(new RecompResolvedInput
+            {
+                Id = id,
+                Role = UpdateRole,
+                Optional = context.OptionalInputs.Contains(id),
+                Path = FindGameUpdate(context.GameFolder, update.Name, update.Sha256, update.Sha1, out _)
+            });
+        }
+
+        foreach (string id in context.AddOnInputs)
+        {
+            plan.ResolvedInputs.Add(new RecompResolvedInput
+            {
+                Id = id,
+                Role = AddOnRole,
+                Optional = context.OptionalInputs.Contains(id),
+                Path = FindGameAddOnFolder(context.GameFolder)
+            });
+        }
+    }
+
+    // The folder of this name directly inside the game's own, whatever its letter case, or null.
+    private static string GameSubfolder(string gameFolder, string name)
+    {
+        if (string.IsNullOrEmpty(gameFolder) || !Directory.Exists(gameFolder))
+        {
+            return null;
+        }
+
+        try
+        {
+            return Directory.GetDirectories(gameFolder)
+                .Where(folder => string.Equals(Path.GetFileName(folder), name, StringComparison.OrdinalIgnoreCase))
+                .OrderBy(folder => folder, StringComparer.Ordinal)
+                .FirstOrDefault();
+        }
+
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            return null;
+        }
+    }
+
+    // The dlc folder in the game's own folder, or null when the game has none.
+    public static string FindGameAddOnFolder(string gameFolder)
+    {
+        return GameSubfolder(gameFolder, LocalLibraryScanner.GameAddOnFolderName);
+    }
+
+    // The title update in the game's own folder, under update. With a name pattern or checksums,
+    // it is the first file by name that fits them all. With neither, it is the one file there, or
+    // the update folder itself when it holds several. Null when the game has no update, or none
+    // that fits; hasOtherUpdates then says the folder holds updates that were turned down.
+    public static string FindGameUpdate(string gameFolder, string namePattern, IReadOnlyCollection<string> sha256, IReadOnlyCollection<string> sha1, out bool hasOtherUpdates)
+    {
+        hasOtherUpdates = false;
+        string updateFolder = GameSubfolder(gameFolder, LocalLibraryScanner.GameUpdateFolderName);
+
+        if (updateFolder == null)
+        {
+            return null;
+        }
+
+        List<string> files;
+
+        try
+        {
+            files = Directory.GetFiles(updateFolder, "*", SearchOption.AllDirectories)
+                .Where(file => !Path.GetFileName(file).StartsWith("."))
+                .OrderBy(file => file, StringComparer.OrdinalIgnoreCase)
+                .ToList();
+        }
+
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            return null;
+        }
+
+        if (files.Count == 0)
+        {
+            return null;
+        }
+
+        bool hasName = !string.IsNullOrEmpty(namePattern);
+        bool hasSha256 = sha256 != null && sha256.Count > 0;
+        bool hasSha1 = sha1 != null && sha1.Count > 0;
+
+        if (!hasName && !hasSha256 && !hasSha1)
+        {
+            return files.Count == 1 ? files[0] : updateFolder;
+        }
+
+        IEnumerable<string> fitting = files;
+
+        if (hasName)
+        {
+            var pattern = new Regex("^" + Regex.Escape(namePattern).Replace("\\*", ".*").Replace("\\?", ".") + "$", RegexOptions.IgnoreCase);
+            fitting = fitting.Where(file => pattern.IsMatch(Path.GetFileName(file)));
+        }
+
+        // A file fits the checksums when either list names it.
+        if (hasSha256 || hasSha1)
+        {
+            fitting = fitting.Where(file =>
+                (hasSha256 && sha256.Contains(FileChecksum(file, true), StringComparer.OrdinalIgnoreCase))
+                || (hasSha1 && sha1.Contains(FileChecksum(file, false), StringComparer.OrdinalIgnoreCase)));
+        }
+
+        string chosen = fitting.FirstOrDefault();
+        hasOtherUpdates = chosen == null;
+        return chosen;
+    }
+
+    // Checksums already worked out, by file, size, date and kind, so a plan made again reads no
+    // file twice.
+    private static readonly System.Collections.Concurrent.ConcurrentDictionary<string, string> KnownChecksums = new System.Collections.Concurrent.ConcurrentDictionary<string, string>();
+
+    private static string FileChecksum(string file, bool sha256)
+    {
+        try
+        {
+            var info = new FileInfo(file);
+            string key = $"{(sha256 ? "sha256" : "sha1")}|{info.FullName}|{info.Length}|{info.LastWriteTimeUtc.Ticks}";
+
+            return KnownChecksums.GetOrAdd(key, _ =>
+            {
+                using FileStream stream = File.OpenRead(file);
+                byte[] hash = sha256 ? System.Security.Cryptography.SHA256.HashData(stream) : System.Security.Cryptography.SHA1.HashData(stream);
+                return Convert.ToHexString(hash);
+            });
+        }
+
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            return null;
+        }
+    }
+
     private static void ReadInputs(JsonObject setup, PlaceholderContext context)
     {
         if (setup["game"] is JsonObject gameInput)
@@ -520,8 +729,28 @@ public static class RecompSetup
                 continue;
             }
 
-            bool optional = input["optional"] is JsonValue optionalValue && optionalValue.TryGetValue(out bool isOptional) && isOptional;
-            bool isGame = TextOf(input["role"]) == "game" || (TextOf(input["role"]) == null && GameInputIds.Contains(id));
+            bool isOptional = false;
+            bool saysOptional = input["optional"] is JsonValue optionalValue && optionalValue.TryGetValue(out isOptional);
+            bool optional = saysOptional && isOptional;
+            string role = TextOf(input["role"]);
+            bool isGame = role == "game" || (role == null && GameInputIds.Contains(id));
+
+            // Add-on content is optional unless the input says "optional": false.
+            if (role == AddOnRole)
+            {
+                context.AddOnInputs.Add(id);
+                optional = !saysOptional || isOptional;
+            }
+
+            if (role == UpdateRole)
+            {
+                context.UpdateInputs[id] = new UpdateInput
+                {
+                    Name = TextOf(input["name"]),
+                    Sha256 = ReadTexts(input["sha256"]),
+                    Sha1 = ReadTexts(input["sha1"])
+                };
+            }
 
             if (optional)
             {
@@ -543,7 +772,8 @@ public static class RecompSetup
         // A manifest with inputs but none marked as the game: the first required one is the game.
         if (context.GameInputs.Count == 0)
         {
-            string firstRequired = inputs.Select(input => TextOf(input?["id"])).FirstOrDefault(id => id != null && !context.OptionalInputs.Contains(id));
+            string firstRequired = inputs.Select(input => TextOf(input?["id"]))
+                .FirstOrDefault(id => id != null && !context.OptionalInputs.Contains(id) && !context.UpdateInputs.ContainsKey(id) && !context.AddOnInputs.Contains(id));
 
             if (firstRequired != null)
             {
@@ -1084,8 +1314,13 @@ public static class RecompSetup
         public string InstallFolder;
         public string DataFolder;
         public string RomPath;
+
+        // The folder that is the game's own, or null for a game that is one file.
+        public string GameFolder;
         public bool WindowsPaths;
         public Dictionary<string, string> Vars;
+        public Dictionary<string, UpdateInput> UpdateInputs = new Dictionary<string, UpdateInput>(StringComparer.OrdinalIgnoreCase);
+        public HashSet<string> AddOnInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public HashSet<string> GameInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public HashSet<string> OptionalInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public HashSet<string> UnpackedInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
@@ -1176,9 +1411,59 @@ public static class RecompSetup
                 case "config": return context.Shown(OperatingSystem.IsWindows() ? Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData) : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".config"));
                 case "appdata": return context.Shown(OperatingSystem.IsWindows() ? Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData) : Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), ".local", "share"));
 
+                case "game_folder":
+                    if (!context.HasGame)
+                    {
+                        Mark(context.GameNotNeeded ? FillOutcome.LeaveOut : FillOutcome.Fails, NeedsDownloadMessage);
+                        return match.Value;
+                    }
+
+                    if (string.IsNullOrEmpty(context.GameFolder) || !Directory.Exists(context.GameFolder))
+                    {
+                        Mark(FillOutcome.Fails, NeedsGameFolderMessage);
+                        return match.Value;
+                    }
+
+                    return context.Shown(context.GameFolder);
+
                 case "game":
                 case "input":
                     string id = name == "game" ? "game" : inputId;
+
+                    // The title update and the add-on content sit in the game's own folder.
+                    if (name == "input" && (context.UpdateInputs.ContainsKey(id) || context.AddOnInputs.Contains(id)))
+                    {
+                        bool canLeaveOut = context.OptionalInputs.Contains(id) || context.GameNotNeeded;
+
+                        if (!context.HasGame)
+                        {
+                            Mark(canLeaveOut ? FillOutcome.LeaveOut : FillOutcome.Fails, NeedsDownloadMessage);
+                            return match.Value;
+                        }
+
+                        bool hasOtherUpdates = false;
+                        string missingMessage = NeedsAddOnsMessage;
+                        string found;
+
+                        if (context.UpdateInputs.TryGetValue(id, out UpdateInput update))
+                        {
+                            found = FindGameUpdate(context.GameFolder, update.Name, update.Sha256, update.Sha1, out hasOtherUpdates);
+                            missingMessage = hasOtherUpdates ? WrongUpdateMessage : NeedsUpdateMessage;
+                        }
+
+                        else
+                        {
+                            found = FindGameAddOnFolder(context.GameFolder);
+                        }
+
+                        if (found == null)
+                        {
+                            Mark(canLeaveOut ? FillOutcome.LeaveOut : FillOutcome.Fails, missingMessage);
+                            return match.Value;
+                        }
+
+                        return context.Shown(found);
+                    }
 
                     if (context.GameInputs.Contains(id))
                     {

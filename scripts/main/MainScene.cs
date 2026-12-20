@@ -491,6 +491,12 @@ public partial class MainScene : Control
 
         failure = RecompSetup.WriteFiles(plan);
         GD.Print($"[Recomps] plan {recompId}: files written: {failure ?? "ok"}");
+        GD.Print($"[Recomps] plan {recompId}: game folder: {plan.GameFolder ?? "none, the game is one file"}");
+
+        foreach (RecompResolvedInput input in plan.ResolvedInputs)
+        {
+            GD.Print($"[Recomps] plan {recompId}: {input.Role} input {input.Id}{(input.Optional ? " (optional)" : "")}: {input.Path ?? "none beside the game"}");
+        }
 
         void Show(string label, RecompRun run)
         {
