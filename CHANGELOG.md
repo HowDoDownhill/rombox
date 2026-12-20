@@ -16,7 +16,7 @@ RomBox - Version 1.6.0 Changelog
 🐛 Fixes
 
     Black Screen With the In-Game Menu (AMD): On some AMD graphics cards the screen went black when a game started and stayed black until the menu was opened and closed. The menu's window is now one row shorter than the screen, which keeps the driver from treating it as a fullscreen program.
-    In-Game Note Left Behind: The note shown when a game starts sometimes stayed faintly on screen. It is now cleared before the menu's window is put away.
+    In-Game Menu Left Behind: The note shown when a game starts sometimes stayed faintly on screen, and the menu sometimes stayed as a still picture over the running game after Back to Game. The menu's window is now cleared and hidden after each use.
     Wii U Keys: When Cemu wrote its own example keys.txt, the keys from your library never replaced it. They do now.
 
 ⚠️ Known Limits
