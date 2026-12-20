@@ -27,6 +27,7 @@ public static class RecompLibrary
         { "wiiu", new[] { "wiiu" } },
         { "switch", new[] { "switch" } },
         { "switch2", new[] { "switch-2", "switch2" } },
+        { "mobile", new[] { "android", "ios" } },
         { "nes", new[] { "nes", "famicom" } },
         { "snes", new[] { "snes", "sfam" } },
         { "gb", new[] { "gb" } },

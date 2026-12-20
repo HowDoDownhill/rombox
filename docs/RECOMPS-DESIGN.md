@@ -48,7 +48,7 @@ close hotkey, and the window loses the controller under Steam Input.
   old meaning and lists every console and every game. Game requests stay limited to consoles
   RomBox can play. Origins `xone` and `vita` map to RomM's `xboxone` and `psvita` from this date;
   `switch2`, `ps5` and `xseries` already had their slugs. `atari2600`, `jaguar` and `3do` gained
-  their slugs too. `mobile` and `other` still match nothing, and `dos` recomps still match
+  their slugs too. `mobile` matches Android and iOS games. `other` still matches nothing, and `dos` recomps still match
   nothing because a `dos` library folder is matched to the `pc` origin.
 - **Recipes are downloaded.** RomBox's own setup for each recomp comes from a file it downloads
   from gh-pages, kept up to date by the daily pass. Nothing about a recomp's setup ships with the app.
