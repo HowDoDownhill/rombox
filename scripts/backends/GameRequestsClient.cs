@@ -302,7 +302,7 @@ public class GameRequestsClient
         }
     }
 
-    // "192.168.1.12:12142" and "requests.example.com" work as typed. A host without a scheme is
+    // "192.168.1.20:3000" and "requests.example.com" work as typed. A host without a scheme is
     // taken as http on a private address and https anywhere else.
     public static string NormaliseHost(string host)
     {

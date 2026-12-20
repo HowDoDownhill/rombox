@@ -147,25 +147,16 @@ For screenshots: `--ui-capture-view=requests`, `my-requests`, `requests-search`,
 and `requests-platform`, with `--ui-capture-query=<words>` for the search. `--ui-capture-presses=
 ui_down,ui_accept` presses input actions after the view opens and logs where focus went.
 
-## The trial server
+## Setting up a server
 
-On the home server, `~/.docker/requests-test` (its own compose project, apart from the media stack):
+GG Requestz and ROMarr run beside RomM, each as its own service.
 
-| Service | Address | Notes |
-| --- | --- | --- |
-| GG Requestz | `http://192.168.1.12:12142` | Admin account `admin`; passwords in `.env` |
-| ROMarr | `http://192.168.1.12:12141` | Imports into `/mnt/pool/romarr-test`, outside the RomM library |
-
-- Ports are bound to the LAN address only.
-- ROMarr uses Prowlarr (all its indexers), qBittorrent and SABnzbd, under the `romarr-test`
-  category.
+- ROMarr needs an indexer and a download client. Give its downloads their own category.
 - GG Requestz reads RomM with a read-only token to mark games already owned, and sends approved
   requests to ROMarr's webhook.
-- `NODE_ENV` is `staging`, because `production` marks the sign-in cookie Secure and browsers drop
-  it on plain http. Set it back to `production` once the server is behind HTTPS.
-- Sign-up is off. To add a player, turn it on (`system.registration_enabled` in
-  `ggr_system_settings`), have them register, and turn it off again.
-- Search needs IGDB keys (`IGDB_CLIENT_ID`, `IGDB_CLIENT_SECRET` in `.env`).
+- On plain http, run GG Requestz with `NODE_ENV` set to `staging`: `production` marks the sign-in
+  cookie Secure and browsers drop it. Use `production` once the site is behind HTTPS.
+- Search needs IGDB keys (`IGDB_CLIENT_ID`, `IGDB_CLIENT_SECRET`).
 
 ## Later
 

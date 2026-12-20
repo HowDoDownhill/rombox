@@ -361,7 +361,7 @@ public class MainSceneSettingsHandler
     {
         if (config.LibrarySource != LibrarySources.RomM)
         {
-            return "192.168.1.12:12142";
+            return "192.168.1.20:3000";
         }
 
         string discovered = GameRequestsClient.DiscoveredHostFor(config);
