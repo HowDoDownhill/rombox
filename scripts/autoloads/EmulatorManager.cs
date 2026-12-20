@@ -530,6 +530,12 @@ public class EmulatorMeta
     [JsonPropertyName("emulator_bios_include")]
     public List<string> EmulatorBiosInclude { get; set; }
 
+    // File name patterns, such as keys.txt. A matching file is copied into the emulator again
+    // whenever the copy in the system's BIOS folder differs from the one the emulator has. Use it
+    // for a file the emulator writes a placeholder for, or one that gains content over time.
+    [JsonPropertyName("emulator_bios_refresh")]
+    public List<string> EmulatorBiosRefresh { get; set; }
+
     // A folder inside emulator_bios_path per system slug, for an emulator that looks for one system's
     // BIOS files in a folder of their own, such as RetroArch's NeoCD core in system/neocd.
     [JsonPropertyName("emulator_bios_subfolder")]
@@ -2544,7 +2550,7 @@ public partial class EmulatorManager : Node
         return null;
     }
 
-    private void CopyBiosFilesToEmulatorDirectory(string biosSourceDirectoryPath, string emulatorBiosDirectoryPath, List<string> includedFilePatterns)
+    private void CopyBiosFilesToEmulatorDirectory(string biosSourceDirectoryPath, string emulatorBiosDirectoryPath, List<string> includedFilePatterns, List<string> refreshedFilePatterns)
     {
         if (!DirAccess.DirExistsAbsolute(biosSourceDirectoryPath))
         {
@@ -2568,9 +2574,26 @@ public partial class EmulatorManager : Node
             string sourceFilePath = Path.Combine(biosSourceDirectoryPath, biosFileName);
             string destinationFilePath = Path.Combine(emulatorBiosDirectoryPath, biosFileName);
 
-            if (!Godot.FileAccess.FileExists(destinationFilePath))
+            bool refreshWhenDifferent = refreshedFilePatterns != null && refreshedFilePatterns.Any(filePattern => EmulatorMeta.MatchesFilePattern(biosFileName, filePattern));
+
+            try
             {
-                System.IO.File.Copy(sourceFilePath, destinationFilePath, true);
+                bool emulatorHadTheFile = System.IO.File.Exists(destinationFilePath);
+
+                if (BiosFileCopy.ShouldCopy(sourceFilePath, destinationFilePath, refreshWhenDifferent))
+                {
+                    System.IO.File.Copy(sourceFilePath, destinationFilePath, true);
+
+                    if (emulatorHadTheFile)
+                    {
+                        GD.Print($"[Firmware] {biosFileName} in {emulatorBiosDirectoryPath} differed from the BIOS folder's copy and is replaced.");
+                    }
+                }
+            }
+            catch (Exception exception) when (refreshWhenDifferent)
+            {
+                // The emulator may still hold the file open. The game starts with the file it has.
+                GD.PrintErr($"[Firmware] could not refresh {biosFileName} in {emulatorBiosDirectoryPath}: {exception.Message}");
             }
         }
     }
@@ -2810,7 +2833,7 @@ public partial class EmulatorManager : Node
                     emulatorBiosDirectoryPath = Path.GetFullPath(Path.Combine(emulatorBiosDirectoryPath, biosSubfolder));
                 }
 
-                CopyBiosFilesToEmulatorDirectory(biosSourceDirectoryPath, emulatorBiosDirectoryPath, emulatorMetadata.EmulatorBiosInclude);
+                CopyBiosFilesToEmulatorDirectory(biosSourceDirectoryPath, emulatorBiosDirectoryPath, emulatorMetadata.EmulatorBiosInclude, emulatorMetadata.EmulatorBiosRefresh);
             }
         }
 

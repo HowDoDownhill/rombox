@@ -15,6 +15,7 @@
     "linux": "data/Cemu"
   },
   "emulator_bios_include": ["keys.txt"],
+  "emulator_bios_refresh": ["keys.txt"],
   "launch_env": {
     "linux": {
       "XDG_CONFIG_HOME": "{emulator_dir}/config",

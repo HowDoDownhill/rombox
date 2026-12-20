@@ -156,6 +156,7 @@ Each emulator is a folder under `install_scripts/` with a `meta.json`, and optio
 | `emulator_dir_name` | Install folder per OS, under `emulators/` |
 | `emulator_bios_path` | Where the chosen BIOS is copied inside the install |
 | `emulator_bios_include` | File name patterns, such as `*.dkey`. Only matching files from the system's BIOS folder are copied. Without it every file is copied. |
+| `emulator_bios_refresh` | File name patterns, such as `keys.txt`. A file the emulator already has is normally kept. A matching file is copied again before each launch whenever the copy in the system's BIOS folder differs from the emulator's. Cemu uses it for `keys.txt`. |
 | `emulator_bios_subfolder` | A folder inside `emulator_bios_path` per system slug, for an emulator that looks for one system's BIOS files in a folder of their own, such as `"neo-geo-cd": "neocd"` for RetroArch |
 | `emulator_bios_archive` | A file name, such as `xboxdash.xbe`, or a pattern, such as `*.nca`. A zip in the system's BIOS folder that holds a matching file is unpacked into `emulator_bios_path`, folders included. Files already there are kept. |
 | `emulator_bios_archives` | More zips of the same kind, for an emulator that keeps them in separate folders. Each entry has `file`, a name or pattern as above, and `path`, the folder inside the install per OS that its zip is unpacked into. Eden uses one entry for the keys zip and one for the firmware zip. |
@@ -554,10 +555,16 @@ Title Manager**. A game folder lists as one game, named after the folder, and Ce
 
 **Disc keys.** `keys.txt` holds one disc key per line, 32 hex characters each. With a RomM library,
 add it to the Wii U platform's firmware in RomM. With a local library, put it in `bios/wiiu/`.
-RomBox copies it into Cemu before a Wii U game starts, when Cemu has no `keys.txt` yet. Cemu
-writes an example `keys.txt` of its own the first time it opens a disc image without one. To bring
-in yours after that, delete `emulators/cemu/portable/keys.txt` (on Linux,
-`emulators/cemu/data/Cemu/keys.txt`) and start the game again.
+RomBox downloads the server's `keys.txt` into `bios/wiiu/` when it starts, and copies it into Cemu
+before every Wii U game whenever Cemu's copy differs. Keep every disc key in that one file. A key
+typed by hand into Cemu's own `keys.txt` (`emulators/cemu/portable/keys.txt`, on Linux
+`emulators/cemu/data/Cemu/keys.txt`) is lost at the next launch, because the whole file is
+replaced. The example `keys.txt` Cemu writes when it has none is replaced the same way.
+
+Cemu's "Could not decrypt title" message means the game's key is missing from the `keys.txt`
+RomBox holds. Add the key to the server's `keys.txt`. RomBox downloads a firmware file only when
+it has no file of that name yet, so after changing `keys.txt` on the server, delete
+`bios/wiiu/keys.txt` on the device and restart RomBox to fetch the new one.
 
 **Where Cemu keeps its files.** On Windows everything is in `emulators/cemu/portable`, which is
 Cemu's portable mode. On Linux RomBox points Cemu's settings, data and cache at `config`, `data`
