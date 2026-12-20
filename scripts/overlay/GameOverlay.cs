@@ -61,6 +61,8 @@ public partial class GameOverlay : Node
 
     // --overlay-test opens the menu a few seconds into a game, so it can be checked without a controller.
     private bool openMenuForTest;
+    private double resumeForTestAt;
+    private double reopenForTestAt;
     private bool freezeWhileMenuIsOpen;
 
     public override void _Ready()
@@ -103,7 +105,27 @@ public partial class GameOverlay : Node
         if (openMenuForTest && hintShownThisGame && !MenuIsOpen && secondsSinceGameStarted > 8.0)
         {
             openMenuForTest = false;
+            resumeForTestAt = secondsSinceGameStarted + 4.0;
             GD.Print("[Overlay] --overlay-test: opening the menu.");
+            OpenMenu();
+        }
+
+        // The test goes back to the game, then opens the menu once more, so putting the window away
+        // and bringing it back are both seen.
+        if (resumeForTestAt > 0.0 && secondsSinceGameStarted > resumeForTestAt && MenuIsOpen && afterButtonsReleased == null)
+        {
+            bool secondTime = reopenForTestAt < 0.0;
+            resumeForTestAt = 0.0;
+            reopenForTestAt = secondTime ? 0.0 : secondsSinceGameStarted + 4.0;
+            GD.Print("[Overlay] --overlay-test: back to the game.");
+            Resume();
+        }
+
+        if (reopenForTestAt > 0.0 && secondsSinceGameStarted > reopenForTestAt && !MenuIsOpen)
+        {
+            reopenForTestAt = -1.0;
+            resumeForTestAt = secondsSinceGameStarted + 4.0;
+            GD.Print($"[Overlay] --overlay-test: opening the menu again (window hidden in between: {!window.Visible}).");
             OpenMenu();
         }
 
@@ -212,8 +234,8 @@ public partial class GameOverlay : Node
     }
 
     // The overlay window is never put on screen before RomBox has drawn into it, or it shows as a
-    // black frame for a moment. It opens off-screen, is drawn there, then moves over the game. Between
-    // uses it waits off-screen, already drawn, until the game ends.
+    // black frame for a moment. It opens off-screen, is drawn there, then moves over the game. After
+    // each use it is drawn empty and hidden.
     private static readonly Vector2I OffScreen = new Vector2I(-32000, -32000);
     private bool isOnScreen;
     private int revealCount;
@@ -280,9 +302,12 @@ public partial class GameOverlay : Node
 
         isOnScreen = false;
 
+        // Hidden, the window is gone from the screen for certain. Moved away, it came back on some
+        // systems and sat over the game as a still picture of the menu.
         if (window.Visible)
         {
             window.Position = OffScreen;
+            window.Visible = false;
         }
 
         appInstance.emulatorManager?.SetOverlayShowing(false);
