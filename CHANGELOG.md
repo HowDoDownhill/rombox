@@ -1,3 +1,9 @@
+RomBox - Version 1.6.3 Changelog
+
+🐛 Fixes
+
+    Requests the Server Can Fill: The console list in a request now offers only consoles the server can fetch games for. Windows PC, PlayStation 5, Mac and PlayStation Vita can be requested. Consoles the server has no source for, such as Xbox One, are left out, and a game with no other console is tagged Can't request yet.
+
 RomBox - Version 1.6.2 Changelog
 
 ✨ New Features

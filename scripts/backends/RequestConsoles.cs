@@ -164,18 +164,49 @@ public static class RequestConsoles
         return consoles;
     }
 
-    // Every console the server lists for the game, each once: the ones RomBox can play first,
-    // then the rest. A console outside the table is sent under the server's own name for it.
+    // The console names ROMarr 1.30 can search for and file. A request under any other name is
+    // approved and then never arrives, so only these are offered.
+    private static readonly HashSet<string> Fetchable = new HashSet<string>(new[]
+    {
+        "3DO Interactive Multiplayer", "Amiga", "Amiga CD32", "Amstrad CPC", "Apple II", "Arcade",
+        "Atari 2600", "Atari 5200", "Atari 7800", "Atari 8-bit", "Atari Jaguar", "Atari Jaguar CD",
+        "Atari Lynx", "Atari ST/STE", "ColecoVision", "Commodore C64/128/MAX", "Commodore PET",
+        "Commodore VIC-20", "DOS", "Dreamcast", "Family Computer", "Family Computer Disk System", "Game Boy",
+        "Game Boy Advance", "Game Boy Color", "Intellivision", "MSX", "MSX2", "Mac", "Neo Geo AES",
+        "Neo Geo CD", "Neo Geo MVS", "Neo Geo Pocket", "Neo Geo Pocket Color", "New Nintendo 3DS",
+        "Nintendo 3DS", "Nintendo 64", "Nintendo DS", "Nintendo DSi", "Nintendo Entertainment System",
+        "Nintendo GameCube", "Nintendo Switch", "Nintendo Switch 2", "Odyssey 2 / Videopac G7000",
+        "PC Engine SuperGrafx", "PC-8800 Series", "PC-9800 Series", "PC-FX", "Palm OS", "Philips CD-i",
+        "PlayStation", "PlayStation 2", "PlayStation 3", "PlayStation 4", "PlayStation 5",
+        "PlayStation Portable", "PlayStation Vita", "SG-1000", "Sega 32X", "Sega CD", "Sega Game Gear",
+        "Sega Master System/Mark III", "Sega Mega Drive/Genesis", "Sega Saturn", "Sharp X68000",
+        "Sinclair ZX81", "Super Famicom", "Super Nintendo Entertainment System",
+        "Turbografx-16/PC Engine CD", "Vectrex", "Virtual Boy", "Wii", "Wii U", "Windows", "WonderSwan",
+        "WonderSwan Color", "Xbox", "Xbox 360", "ZX Spectrum"
+    }.Select(Fold));
+
+    // IGDB names ROMarr knows under another name.
+    private static readonly Dictionary<string, string> FetchableAs = new Dictionary<string, string>
+    {
+        { Fold("PC (Microsoft Windows)"), "Windows" }
+    };
+
+    public static bool CanBeFetched(Console console) => console != null && Fetchable.Contains(Fold(console.SendAs));
+
+    // Every console of the game a request can name, each once: the ones RomBox can play first,
+    // then the rest. A console the server can't fetch is left out. A console outside the table
+    // is sent under the server's own name for it.
     public static List<Console> Requestable(IEnumerable<string> platformNames, ISet<string> playableSlugs)
     {
-        List<Console> consoles = Playable(platformNames, playableSlugs);
+        List<Console> consoles = Playable(platformNames, playableSlugs).Where(CanBeFetched).ToList();
         if (platformNames == null) return consoles;
 
         foreach (string name in platformNames)
         {
             if (string.IsNullOrWhiteSpace(name)) continue;
-            Console console = Find(name) ?? new Console(null, name.Trim(), name.Trim());
-            if (consoles.All(known => known.SendAs != console.SendAs)) consoles.Add(console);
+            string sendAs = FetchableAs.GetValueOrDefault(Fold(name), name.Trim());
+            Console console = Find(name) ?? new Console(null, name.Trim(), sendAs);
+            if (CanBeFetched(console) && consoles.All(known => known.SendAs != console.SendAs)) consoles.Add(console);
         }
 
         return consoles;

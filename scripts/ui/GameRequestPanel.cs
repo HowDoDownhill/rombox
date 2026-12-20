@@ -520,6 +520,9 @@ public partial class GameRequestPanel : UiPanel
 
     public bool IsPlayable(RequestConsoles.Console console) => RequestConsoles.IsPlayable(console, playableSlugs);
 
+    // Whether the server can fetch the game for at least one of its consoles.
+    public bool CanBeRequested(RequestableGame game) => RequestableConsolesFor(game).Count > 0;
+
     // Whether RomBox can play the game: it's in the library, or it came out on a console RomBox plays.
     public bool CanPlay(RequestableGame game)
     {
@@ -715,7 +718,7 @@ public partial class GameRequestPanel : UiPanel
     {
         var card = new RequestPosterCard(game, RowCoverWidth, StateOf(game));
         card.SetCoverSource(() => Art.GetCoverAsync(game, RowCoverWidth * 2));
-        if (!CanPlay(game)) card.MarkUnplayable();
+        if (!CanPlay(game)) card.MarkUnplayable(CanBeRequested(game));
         return card;
     }
 
@@ -839,7 +842,7 @@ public partial class GameRequestPanel : UiPanel
         {
             var card = new RequestPosterCard(game, GridCoverWidth, StateOf(game));
             card.SetCoverSource(() => Art.GetCoverAsync(game, GridCoverWidth * 2));
-            if (!CanPlay(game)) card.MarkUnplayable();
+            if (!CanPlay(game)) card.MarkUnplayable(CanBeRequested(game));
             searchResults.Add(card, OnCardPressed);
         }
 

@@ -87,8 +87,9 @@ public partial class RequestPosterCard : Card
         }
     }
 
-    // Tags the cover of a game RomBox has no emulator for. It can still be requested.
-    public void MarkUnplayable()
+    // Tags the cover of a game RomBox has no emulator for. One the server can't fetch either is
+    // dimmed as well.
+    public void MarkUnplayable(bool canBeRequested = true)
     {
         if (unplayableShade != null || dot == null) return;
         Control body = GetChild<Control>(0);
@@ -99,11 +100,11 @@ public partial class RequestPosterCard : Card
             Size = imageSize,
             MouseFilter = MouseFilterEnum.Ignore
         };
-        unplayableShade.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0, 0, 0, 0), 6));
+        unplayableShade.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0.05f, 0.05f, 0.07f, canBeRequested ? 0f : 0.62f), 6));
         body.AddChild(unplayableShade);
         body.MoveChild(unplayableShade, caption.GetIndex());
 
-        var tag = new Label { Text = "Can't play yet", MouseFilter = MouseFilterEnum.Ignore };
+        var tag = new Label { Text = canBeRequested ? "Can't play yet" : "Can't request yet", MouseFilter = MouseFilterEnum.Ignore };
         tag.AddThemeFontSizeOverride("font_size", 15);
         tag.AddThemeColorOverride("font_color", Colors.White);
         tag.AddThemeStyleboxOverride("normal", Ui.Box(new Color(0.1f, 0.1f, 0.12f, 0.9f), 10, padX: 10, padY: 3));
@@ -112,7 +113,7 @@ public partial class RequestPosterCard : Card
 
         if (State == RequestState.None)
         {
-            statusLabel.Text = "RomBox can't play it yet";
+            statusLabel.Text = canBeRequested ? "RomBox can't play it yet" : "The server can't fetch it yet";
             statusLabel.AddThemeColorOverride("font_color", new Color(1, 1, 1, 0.75f));
             statusLabel.Visible = true;
         }
