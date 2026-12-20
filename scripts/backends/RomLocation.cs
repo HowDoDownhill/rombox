@@ -3,8 +3,9 @@ using System.Linq;
 
 // Where a game's file sits on this machine. A local library game carries its own path. A RomM
 // game downloads to RomsPath/<system slug>/<file name>, or, when it is a folder of its own (a PS3,
-// PS4 or Wii U folder copy, an extracted disc, a Switch game with its update and add-on files), to
-// RomsPath/<system slug>/<folder name> with its folders kept.
+// PS4 or Wii U folder copy, an extracted disc, a Switch game with its update and add-on files, an
+// Xbox 360 game with its title update), to RomsPath/<system slug>/<folder name> with its folders
+// kept.
 public static class RomLocation
 {
     public static string For(ConfigManager configManager, Game game)
@@ -31,7 +32,8 @@ public static class RomLocation
             string folder = FolderFor(configManager, game);
 
             // RPCS3, shadPS4 and Cemu are handed the program inside a PS3, PS4 or Wii U folder
-            // copy, as the local library does. Eden is handed the base game file of a Switch folder.
+            // copy, as the local library does. Eden is handed the base game file of a Switch folder,
+            // and Xenia the disc image or program of an Xbox 360 folder.
             return LocalLibraryScanner.FindDownloadedGameBootFile(systemSlug, folder) ?? folder;
         }
 
@@ -41,7 +43,9 @@ public static class RomLocation
     // True for a game whose files sit in folders below its own, which must keep that layout. A
     // game of several files side by side, such as a .cue and its .bin files, isn't one: those
     // stay in the system's folder as before. A Switch game of several files is one either way, so
-    // its update and add-on files stay together in a folder Eden can be pointed at.
+    // its update and add-on files stay together in a folder Eden can be pointed at. An Xbox 360
+    // game is one when its title update or add-on content sits in an update or dlc folder below
+    // it. Its discs side by side stay in the system's folder.
     public static bool IsFolderGame(Game game)
     {
         if (game?.Files == null || game.Files.Count < 2 || string.IsNullOrEmpty(game.RomFullPath) || string.IsNullOrEmpty(game.LocalFilename))

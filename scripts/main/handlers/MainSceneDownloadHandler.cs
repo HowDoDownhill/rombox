@@ -170,7 +170,7 @@ public class MainSceneDownloadHandler
     }
 
     // A game that is a folder of its own (a PS3 or PS4 folder copy, an extracted disc, a Switch
-    // game with its update and add-on files) keeps its folders: it is unpacked whole beside the system's games, then its folder is moved into place
+    // game with its update and add-on files, an Xbox 360 game with its title update) keeps its folders: it is unpacked whole beside the system's games, then its folder is moved into place
     // as <system folder>/<game folder>. The zip names each file by its path in the library.
     private bool ExtractFolderGame(string sevenZipPath, string globalTempZip, string globalFinalDir, string gameFolderInZip, string gameFolderName, bool isLinux)
     {
