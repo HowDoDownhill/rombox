@@ -39,7 +39,7 @@ from recomps_lib import (BUILD, ORIGINS, RELEASE_FIELDS, SYSTEMS, WEB, asset_pat
                          cleared_hashes, forge, promote, read_sources, release_ready)
 from build_recipes import collect_recipes  # noqa: E402
 
-PUBLISHED_INDEX = "https://howdodownhill.github.io/rombox/recomps/index.json"
+PUBLISHED_INDEX = "https://howdodownhill.github.io/rombox/recomps/index-full.json"
 
 
 def load_previous(location):

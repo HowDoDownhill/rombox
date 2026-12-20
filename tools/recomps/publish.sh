@@ -11,7 +11,13 @@ git worktree add "$pages" origin/gh-pages
 cd "$pages"
 git checkout -B gh-pages
 mkdir -p recomps/request
-cp "$GITHUB_WORKSPACE/build/recomps/index.json" recomps/index.json
+# index-full.json holds every recomp with its files and virus check results. index.json is the
+# list RomBox downloads: only finished forks keep their download files there.
+cp "$GITHUB_WORKSPACE/build/recomps/index.json" recomps/index-full.json
+python3 "$GITHUB_WORKSPACE/tools/recomps/offer.py" \
+  --full recomps/index-full.json \
+  --offered "$GITHUB_WORKSPACE/web/recomps/offered.json" \
+  --out recomps/index.json
 if [ -f "$GITHUB_WORKSPACE/build/recomps/recipes.json" ]; then
   cp "$GITHUB_WORKSPACE/build/recomps/recipes.json" recomps/recipes.json
 fi

@@ -16,6 +16,14 @@ close hotkey, and the window loses the controller under Steam Input.
 
 ## Decisions
 
+- **Finished forks only (2026-12-20).** RomBox offers a recomp once its fork installs and starts
+  with a controller alone and carries its own dependencies. `web/recomps/offered.json` names
+  those recomps. `tools/recomps/offer.py` writes the list RomBox downloads, `recomps/index.json`,
+  from the full list: every other recomp stays listed without its download files, so nothing
+  offers it, and a copy already installed keeps its entry and setup recipe. The full list, with
+  every file and virus check result, is published as `recomps/index-full.json`; the build and
+  scan jobs read that one. Forks are worked in the order Xbox 360, Xbox, PS3, Wii U, Switch,
+  Switch 2, and by game sales within each.
 - **Catalog.** From 1.5.0 RomBox reads only its own list (see "RomBox's own list" below),
   `https://howdodownhill.github.io/rombox/recomps/index.json`, because RecompLauncher's catalog
   states no license. RomBox asks for it at most once an hour with `If-None-Match`, so an unchanged
