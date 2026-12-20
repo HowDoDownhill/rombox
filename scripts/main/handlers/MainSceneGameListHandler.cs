@@ -1613,6 +1613,12 @@ public partial class MainSceneGameListHandler
 
         if (game.HasInstalledRecomp && !ignoreRecomps)
         {
+            // A recomp that reads the game's file waits for the file to arrive.
+            if (appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
+            {
+                return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Downloading...", Disabled = true };
+            }
+
             InstalledRecomp chosenRecomp = ChosenRecomp(game, out bool hasChoice);
 
             // With no emulator to pick, a game's only recomp starts without a question.
@@ -1634,8 +1640,8 @@ public partial class MainSceneGameListHandler
             }
         }
 
-        // The game's own file has nothing to run it, so it is never offered for download. A recomp
-        // of the game is.
+        // The game's own file has nothing to run it, so the main button offers a recomp of the
+        // game. The file is downloaded when an installed recomp asks for it.
         if (!hasEmulator && game.HasAvailableRecomp && !ignoreRecomps)
         {
             return new GameActionState { Kind = GameActionKind.GetRecomp, Label = "Get a Recomp", Disabled = false };

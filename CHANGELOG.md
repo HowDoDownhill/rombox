@@ -1,3 +1,9 @@
+RomBox - Version 1.6.1 Changelog
+
+🐛 Fixes
+
+    Recomps That Need Your Game: A recomp that reads your copy of the game could not start on a console with no emulator, because nothing offered the game for download. Pressing Play on the recomp now downloads the game, and Play starts it once the download finishes. The same happens on any console when the game isn't on the device yet.
+
 RomBox - Version 1.6.0 Changelog
 
 ✨ New Features

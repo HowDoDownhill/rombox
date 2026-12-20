@@ -1706,6 +1706,27 @@ public partial class MainScene : Control
     }
 
     private bool showingRecompSetupStatus;
+    private Game gameStartedAsRecomp;
+
+    // A recomp that reads the player's copy of the game can't start without it. The copy is
+    // downloaded here, on any console, with or without an emulator for it.
+    private bool DownloadGameForRecomp(string recompFailure)
+    {
+        Game game = gameStartedAsRecomp;
+
+        if (game == null || !recompFailure.Contains(RecompSetup.NeedsDownloadMessage)
+            || !appInstance.Library.Has(LibraryFeatures.Downloads)
+            || game.Files == null || !game.Files.Any()
+            || GameListHandler.CheckIfGameIsDownloaded(game)
+            || appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
+        {
+            return false;
+        }
+
+        DownloadHandler.DownloadGame(game);
+        ShowBriefMessage($"The recomp reads your copy of {game.Name}, so it is downloading now. Press Play when it finishes.");
+        return true;
+    }
 
     private void OnEmulatorLaunchStateChanged()
     {
@@ -1728,7 +1749,7 @@ public partial class MainScene : Control
             RefreshRecomps();
             string recompFailure = appInstance.emulatorManager.TakeRecompStartFailure();
 
-            if (recompFailure != null)
+            if (recompFailure != null && !DownloadGameForRecomp(recompFailure))
             {
                 ShowBriefMessage(recompFailure);
             }
@@ -2000,6 +2021,7 @@ public partial class MainScene : Control
         recompWaitingForProgramChoice = null;
         gameWaitingForRecompProgram = null;
         recompProgramPickerPopup.Close();
+        gameStartedAsRecomp = game;
         appInstance.emulatorManager.LaunchEmulatorWithGame(game, record.Id);
     }
 
@@ -2011,6 +2033,7 @@ public partial class MainScene : Control
         {
             if (EnsureRecompProgramChosen(selectedGame, recompId))
             {
+                gameStartedAsRecomp = selectedGame;
                 appInstance.emulatorManager.LaunchEmulatorWithGame(selectedGame, recompId);
             }
 
