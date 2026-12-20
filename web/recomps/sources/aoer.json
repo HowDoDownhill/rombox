@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Mcm190/AoEr",
+  "name": "AoEr",
+  "game": "The Adventures of Elliot: The Millennium Tales",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "AoEr-Setup-1.0.0-windows.exe",
+      "linux": "AoEr-Setup-1.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

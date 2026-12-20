@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "verdite-project/verdite2",
   "name": "verdite2",
   "game": "King's Field",
-  "origin": null,
+  "origin": "ps1",
   "igdb": null,
   "found": {
     "where": [
@@ -23,5 +23,5 @@
     "flags": [],
     "topics": []
   },
-  "waiting": "not clearly a game"
+  "listed_by": "recomplauncher"
 }

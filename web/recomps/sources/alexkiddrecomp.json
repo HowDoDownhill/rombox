@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "thomasgroch/AlexKiddRecomp",
+  "name": "AlexKiddRecomp",
+  "game": "Alex Kidd in Miracle World DX",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Alex Kidd Recomp para Android, fork do port experimental de CowKillers via nx2android.",
+    "license": null,
+    "stars": 0,
+    "topics": [],
+    "release": "linux-v0.5.0",
+    "released": "2026-12-20",
+    "files": {
+      "linux": "AlexKiddRecomp-v0.5.0-Linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of CowKillers/alex-kidd-in-miracle-world-dx-nx2android",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

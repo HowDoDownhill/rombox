@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "SeventySixx/Wargstone",
+  "name": "Wargstone",
+  "game": "Puzzle Quest: Challenge of the Warlords",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Puzzle Quest",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.7.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "Wargstone-0.7.0-8c73d9d-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

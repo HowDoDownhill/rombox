@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "rages4calm/g-nome-recomp",
   "name": "g-nome-recomp",
-  "game": "G-Nome natively",
+  "game": "G-Nome",
   "origin": "pc",
   "igdb": null,
   "found": {
@@ -36,5 +36,5 @@
       "g-nome"
     ]
   },
-  "waiting": "port of a PC game"
+  "listed_by": "recomplauncher"
 }

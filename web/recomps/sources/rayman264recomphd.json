@@ -1,0 +1,34 @@
+{
+  "status": "listed",
+  "repo": "spacefarergames/Rayman264RecompHD",
+  "name": "Rayman 2: Recompiled",
+  "game": "Rayman 2: The Great Escape",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Rayman 2 HD Recomp 1.0 — automatic Upscayl Lite textures, reactive foliage and enhanced environments. Unofficial PC fork.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "topics": [
+      "n64",
+      "n64recomp",
+      "rayman",
+      "rayman-2",
+      "recomp",
+      "recompilation",
+      "recompiled"
+    ],
+    "release": "v1.0.6",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "Rayman264RecompHD-1.0.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

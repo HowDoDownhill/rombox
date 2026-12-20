@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "MobiusRJ/XRabbids",
+  "name": "XRabbids",
+  "game": "Mario + Rabbids Kingdom Battle",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows x64 recompilation of Mario + Rabbids Kingdom Battle (1.9.589692), based on TOTK Recomp/Vulkan. Seeking help investigating a menu camera bug after Versus/DK DLC. No game data included.",
+    "license": "MIT",
+    "stars": 5,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "XRabbids-0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
