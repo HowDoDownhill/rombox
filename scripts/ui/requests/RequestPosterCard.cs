@@ -87,7 +87,7 @@ public partial class RequestPosterCard : Card
         }
     }
 
-    // Dims the cover and tags it for a game RomBox has no console for.
+    // Tags the cover of a game RomBox has no emulator for. It can still be requested.
     public void MarkUnplayable()
     {
         if (unplayableShade != null || dot == null) return;
@@ -99,7 +99,7 @@ public partial class RequestPosterCard : Card
             Size = imageSize,
             MouseFilter = MouseFilterEnum.Ignore
         };
-        unplayableShade.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0.05f, 0.05f, 0.07f, 0.62f), 6));
+        unplayableShade.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0, 0, 0, 0), 6));
         body.AddChild(unplayableShade);
         body.MoveChild(unplayableShade, caption.GetIndex());
 

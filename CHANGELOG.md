@@ -1,3 +1,9 @@
+RomBox - Version 1.6.2 Changelog
+
+✨ New Features
+
+    Request Any Game: A game on a console RomBox has no emulator for can now be requested. The console list shows the consoles RomBox can play first, then the others marked "no emulator yet". Search and Discover show these games with a Can't play yet tag.
+
 RomBox - Version 1.6.1 Changelog
 
 🐛 Fixes

@@ -26,11 +26,11 @@ RomBox never talks to ROMarr: ROMarr's key gives full control of it.
   year, consoles, genres, a summary, a box of facts and a **Request** button. Request asks which
   console, then sends it. A game in the library, or one already waiting or approved, has no
   Request button. A request that was turned down or cancelled can be sent again.
-- Only consoles RomBox can play are offered. A console counts when the emulator map names an
-  emulator for it that installs on this computer (and, for RetroArch, has a core for it). The
-  request box lists only those consoles. A game with none of them still shows in Search, dimmed
-  and tagged "Can't play yet", and its page says RomBox can't play it on any of its consoles yet,
-  with no Request button. Popular and New Releases leave such games out.
+- Every console the server lists for a game can be requested. A console is playable when the
+  emulator map names an emulator for it that installs on this computer (and, for RetroArch, has
+  a core for it). The request box lists playable consoles first, then the others marked "(no
+  emulator yet)". A game with no playable console shows in Search, Popular and New Releases
+  tagged "Can't play yet", and its page says it can still be requested.
 - The request server names consoles the way IGDB does. `scripts/backends/RequestConsoles.cs` turns
   those names into RomM slugs, for every console in the emulator map, and holds the name each
   console is sent under. "Nintendo 3DS" and "New Nintendo 3DS" both count as RomBox's

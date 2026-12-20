@@ -506,11 +506,19 @@ public partial class GameRequestPanel : UiPanel
         return request == null ? RequestState.None : RequestStatus.FromServer(request.Status);
     }
 
-    // The consoles RomBox can play this game on. Only these are offered in a request.
+    // The consoles RomBox can play this game on.
     public List<RequestConsoles.Console> ConsolesFor(RequestableGame game)
     {
         return RequestConsoles.Playable(game?.Platforms, playableSlugs);
     }
+
+    // Every console a request can name for this game: the playable ones first, then the rest.
+    public List<RequestConsoles.Console> RequestableConsolesFor(RequestableGame game)
+    {
+        return RequestConsoles.Requestable(game?.Platforms, playableSlugs);
+    }
+
+    public bool IsPlayable(RequestConsoles.Console console) => RequestConsoles.IsPlayable(console, playableSlugs);
 
     // Whether RomBox can play the game: it's in the library, or it came out on a console RomBox plays.
     public bool CanPlay(RequestableGame game)
@@ -662,9 +670,8 @@ public partial class GameRequestPanel : UiPanel
 
         discoverRows.Clear();
         List<GameRequestRecord> records = Succeeded(requests);
-        // Popular and New Releases leave out games RomBox can't play.
-        List<RequestableGame> popularGames = (Succeeded(popular) ?? new List<RequestableGame>()).Where(CanPlay).ToList();
-        List<RequestableGame> newGames = (Succeeded(newReleases) ?? new List<RequestableGame>()).Where(CanPlay).ToList();
+        List<RequestableGame> popularGames = Succeeded(popular) ?? new List<RequestableGame>();
+        List<RequestableGame> newGames = Succeeded(newReleases) ?? new List<RequestableGame>();
         List<RequestableGame> addedGames = Succeeded(recentlyAdded) ?? new List<RequestableGame>();
         Remember(popularGames.Concat(newGames).Concat(addedGames));
 
@@ -849,7 +856,7 @@ public partial class GameRequestPanel : UiPanel
 
     public void OpenPlatformDialog(RequestableGame game)
     {
-        if (game == null || Client == null || ConsolesFor(game).Count == 0) return;
+        if (game == null || Client == null || RequestableConsolesFor(game).Count == 0) return;
         platformDialog.Open(game);
     }
 

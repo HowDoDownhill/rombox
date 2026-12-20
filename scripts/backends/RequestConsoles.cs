@@ -5,7 +5,7 @@ using System.Text.RegularExpressions;
 
 // The request server names consoles the way IGDB does ("Super Nintendo Entertainment System").
 // RomBox names them by RomM slug ("snes"). This table joins the two, for every console in the
-// emulator map, so the request screens only offer consoles RomBox can play.
+// emulator map, so the request screens know which consoles RomBox can play.
 public static class RequestConsoles
 {
     public sealed record Console(string Slug, string Name, string SendAs);
@@ -162,5 +162,27 @@ public static class RequestConsoles
         }
 
         return consoles;
+    }
+
+    // Every console the server lists for the game, each once: the ones RomBox can play first,
+    // then the rest. A console outside the table is sent under the server's own name for it.
+    public static List<Console> Requestable(IEnumerable<string> platformNames, ISet<string> playableSlugs)
+    {
+        List<Console> consoles = Playable(platformNames, playableSlugs);
+        if (platformNames == null) return consoles;
+
+        foreach (string name in platformNames)
+        {
+            if (string.IsNullOrWhiteSpace(name)) continue;
+            Console console = Find(name) ?? new Console(null, name.Trim(), name.Trim());
+            if (consoles.All(known => known.SendAs != console.SendAs)) consoles.Add(console);
+        }
+
+        return consoles;
+    }
+
+    public static bool IsPlayable(Console console, ISet<string> playableSlugs)
+    {
+        return console?.Slug != null && playableSlugs != null && playableSlugs.Contains(console.Slug);
     }
 }

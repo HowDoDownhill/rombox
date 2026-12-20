@@ -152,16 +152,13 @@ public partial class GameRequestPlatformDialog : Control
         }
 
         rows.Clear();
-        // Only consoles RomBox can play are offered. Each is sent under the name the server files it by.
-        List<RequestConsoles.Console> consoles = panel.ConsolesFor(game);
-        bool someLeftOut = game.Platforms.Count > consoles.Count;
-        promptLabel.Text = consoles.Count == 1
-            ? (someLeftOut ? "RomBox plays it on one of its consoles." : "It came out on one console.")
-            : (someLeftOut ? "Which console do you want it on? Only consoles RomBox can play are listed." : "Which console do you want it on?");
+        // Consoles RomBox can play come first. Each is sent under the name the server files it by.
+        List<RequestConsoles.Console> consoles = panel.RequestableConsolesFor(game);
+        promptLabel.Text = consoles.Count == 1 ? "It came out on one console." : "Which console do you want it on?";
 
         foreach (RequestConsoles.Console console in consoles)
         {
-            AddRow(console.Name, console.SendAs);
+            AddRow(panel.IsPlayable(console) ? console.Name : console.Name + " (no emulator yet)", console.SendAs);
         }
 
         platformScroll.CustomMinimumSize = new Vector2(0, Math.Min(rows.Count, VisibleRows) * (RowHeight + 4) + 12);
