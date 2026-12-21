@@ -240,9 +240,13 @@ public partial class GameRequestDetailPage : Control
                 ? "The request server doesn't say which consoles this game came out on, so it can't be requested."
                 : "The server can't fetch games for this game's consoles yet, so it can't be requested.";
 
-        bool canRequest = hasConsole && GameRequestPanel.CanRequest(state) && !string.IsNullOrEmpty(game.IgdbId);
+        // A game in the library can still be requested for a console it isn't there on.
+        bool inLibrary = state == RequestState.InLibrary;
+        bool hasOpenRequest = panel.RequestFor(game) is GameRequestRecord request && !GameRequestPanel.CanRequest(RequestStatus.FromServer(request.Status));
+        bool canRequest = !string.IsNullOrEmpty(game.IgdbId)
+            && (inLibrary ? !hasOpenRequest && panel.ConsolesToRequest(game).Count > 0 : hasConsole && GameRequestPanel.CanRequest(state));
         requestButton.Visible = canRequest;
-        requestButton.Text = state == RequestState.TurnedDown || state == RequestState.Cancelled ? "Request Again" : "Request";
+        requestButton.Text = state == RequestState.TurnedDown || state == RequestState.Cancelled ? "Request Again" : inLibrary ? "Request for Another Console" : "Request";
 
         FillFacts(game, state);
     }
@@ -255,7 +259,7 @@ public partial class GameRequestDetailPage : Control
             child.QueueFree();
         }
 
-        AddFact("Status", state == RequestState.None ? "Not requested yet" : RequestStatus.Describe(state), state == RequestState.None ? null : RequestStatus.ColorOf(state).Lightened(0.35f));
+        AddFact("Status", state == RequestState.None ? "Not requested yet" : state == RequestState.InLibrary ? panel.DescribeInLibrary(game) : RequestStatus.Describe(state), state == RequestState.None ? null : RequestStatus.ColorOf(state).Lightened(0.35f));
 
         GameRequestRecord request = panel.RequestFor(game);
         if (request?.CreatedAt != null) AddFact("Requested", request.CreatedAt.Value.ToLocalTime().ToString("MMMM d, yyyy"));

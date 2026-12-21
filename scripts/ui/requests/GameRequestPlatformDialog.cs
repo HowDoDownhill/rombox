@@ -153,8 +153,11 @@ public partial class GameRequestPlatformDialog : Control
 
         rows.Clear();
         // Consoles RomBox can play come first. Each is sent under the name the server files it by.
-        List<RequestConsoles.Console> consoles = panel.RequestableConsolesFor(game);
-        promptLabel.Text = consoles.Count == 1 ? "It came out on one console." : "Which console do you want it on?";
+        // Consoles the library already has the game on are left out.
+        List<RequestConsoles.Console> consoles = panel.ConsolesToRequest(game);
+        bool inLibrary = panel.StateOf(game) == RequestState.InLibrary;
+        promptLabel.Text = (inLibrary ? panel.DescribeInLibrary(game) + ". " : "")
+            + (consoles.Count > 1 ? "Which console do you want it on?" : inLibrary ? "You can request it for one more console." : "It came out on one console.");
 
         foreach (RequestConsoles.Console console in consoles)
         {

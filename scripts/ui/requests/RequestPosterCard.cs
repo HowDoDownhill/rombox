@@ -87,6 +87,22 @@ public partial class RequestPosterCard : Card
         }
     }
 
+    // Puts a green tag on the cover of a game that is already in the library, in place of the small
+    // round badge, and says which consoles it is there on while the card has focus.
+    public void MarkInLibrary(string description)
+    {
+        if (dot == null) return;
+        dot.Visible = false;
+        statusLabel.Text = description;
+        statusLabel.AutowrapMode = TextServer.AutowrapMode.WordSmart;
+        statusLabel.ClipText = false;
+        statusLabel.MaxLinesVisible = 3;
+
+        PanelContainer tag = RequestStatus.Pill(RequestState.InLibrary, 17, solid: true);
+        tag.Position = new Vector2(CardPadding + 8, CardPadding + 8);
+        GetChild<Control>(0).AddChild(tag);
+    }
+
     // Tags the cover of a game RomBox has no emulator for. One the server can't fetch either is
     // dimmed as well.
     public void MarkUnplayable(bool canBeRequested = true)

@@ -7,6 +7,7 @@ RomBox - Version 1.6.5 Changelog
 
 🐛 Fixes
 
+    Requests Show What You Have: Game Requests now puts an In Your Library tag on every game your library holds and says which console it is on. Before, it missed any game your server hadn't linked to the IGDB game database. You can still request one of those games for a console you don't have it on. Recently added games show their covers.
     Missing Recomps: Some games didn't show their recomp because your server names the game a little differently, such as Black Ops 2 for Black Ops II. RomBox now also checks the name of the game's file.
     Games Changed on the Server: A download failed when the game's files had been moved or replaced on the server since RomBox last read them. RomBox now gets the current list of files before each download.
     Failed Downloads: RomBox now tells you when a game didn't finish downloading, so you can try it again.

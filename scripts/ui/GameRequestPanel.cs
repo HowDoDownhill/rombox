@@ -26,8 +26,9 @@ public partial class GameRequestPanel : UiPanel
 
     // Set by the main scene before opening.
     public Func<GameRequestsClient> ClientFactory;
-    public Func<string, bool> IsInLibrary;
-    public Func<long, string> LibraryCoverPath;
+    // What the library holds now. Read each time the panel opens.
+    public Func<LibraryGameIndex> Library;
+    public Func<long, Task<string>> LibraryCoverPath;
     // RomM slugs of the consoles RomBox can play on this computer.
     public Func<HashSet<string>> PlayableSystems;
     public string ArtDirectory;
@@ -386,6 +387,7 @@ public partial class GameRequestPanel : UiPanel
     {
         Client = ClientFactory?.Invoke();
         playableSlugs = PlayableSystems?.Invoke() ?? new HashSet<string>();
+        library = Library?.Invoke();
         Art ??= new RequestArt(ArtDirectory) { LibraryCoverPath = LibraryCoverPath };
         Art.Client = Client;
         Art.TrimDisk();
@@ -501,9 +503,30 @@ public partial class GameRequestPanel : UiPanel
     public RequestState StateOf(RequestableGame game)
     {
         if (game == null) return RequestState.None;
-        if (game.InLibrary || IsInLibrary?.Invoke(game.IgdbId) == true) return RequestState.InLibrary;
+        if (game.InLibrary || LibraryConsolesFor(game).Count > 0) return RequestState.InLibrary;
         GameRequestRecord request = RequestFor(game);
         return request == null ? RequestState.None : RequestStatus.FromServer(request.Status);
+    }
+
+    private LibraryGameIndex library;
+
+    // The consoles this game is already in the library on.
+    public List<GameSystem> LibraryConsolesFor(RequestableGame game) => library?.ConsolesWith(game) ?? new List<GameSystem>();
+
+    // "In your library on Xbox 360", or on no named console when only the server says it's there.
+    public string DescribeInLibrary(RequestableGame game)
+    {
+        List<string> names = LibraryConsolesFor(game).Select(system => system.Name).ToList();
+        return names.Count == 0 ? "In your library" : $"In your library on {string.Join(", ", names)}";
+    }
+
+    // The consoles a request can still name: every one the library doesn't hold the game on. When
+    // only the server says the game is there, the console isn't known, so there is nothing to ask for.
+    public List<RequestConsoles.Console> ConsolesToRequest(RequestableGame game)
+    {
+        List<GameSystem> held = LibraryConsolesFor(game);
+        if (held.Count == 0 && game?.InLibrary == true) return new List<RequestConsoles.Console>();
+        return RequestableConsolesFor(game).Where(console => !held.Any(system => LibraryGameIndex.IsSameConsole(system, console.SendAs))).ToList();
     }
 
     // The consoles RomBox can play this game on.
@@ -717,6 +740,7 @@ public partial class GameRequestPanel : UiPanel
     private Card GameCardFor(RequestableGame game)
     {
         var card = new RequestPosterCard(game, RowCoverWidth, StateOf(game));
+        if (card.State == RequestState.InLibrary) card.MarkInLibrary(DescribeInLibrary(game));
         card.SetCoverSource(() => Art.GetCoverAsync(game, RowCoverWidth * 2));
         if (!CanPlay(game)) card.MarkUnplayable(CanBeRequested(game));
         return card;
@@ -841,6 +865,7 @@ public partial class GameRequestPanel : UiPanel
         foreach (RequestableGame game in results)
         {
             var card = new RequestPosterCard(game, GridCoverWidth, StateOf(game));
+            if (card.State == RequestState.InLibrary) card.MarkInLibrary(DescribeInLibrary(game));
             card.SetCoverSource(() => Art.GetCoverAsync(game, GridCoverWidth * 2));
             if (!CanPlay(game)) card.MarkUnplayable(CanBeRequested(game));
             searchResults.Add(card, OnCardPressed);
@@ -859,7 +884,7 @@ public partial class GameRequestPanel : UiPanel
 
     public void OpenPlatformDialog(RequestableGame game)
     {
-        if (game == null || Client == null || RequestableConsolesFor(game).Count == 0) return;
+        if (game == null || Client == null || ConsolesToRequest(game).Count == 0) return;
         platformDialog.Open(game);
     }
 
@@ -1303,6 +1328,11 @@ public partial class GameRequestPanel : UiPanel
         for (int frame = 0; frame < 600 && searchedQuery == null; frame++)
         {
             await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
+        }
+
+        foreach (RequestableGame game in searchResults.Cards.Select(card => card.Payload).OfType<RequestableGame>())
+        {
+            GD.Print($"[Requests] {game.Title} ({game.Year}, id {game.IgdbId}; {string.Join(", ", game.Platforms)}): {(StateOf(game) == RequestState.InLibrary ? DescribeInLibrary(game) : StateOf(game).ToString())}");
         }
     }
 

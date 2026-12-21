@@ -257,6 +257,12 @@ public static class RecompLibrary
 
     private static readonly Dictionary<string, string> matchNamesByGameName = new Dictionary<string, string>();
 
+    // A game's file name without its ending. A folder's name has none and stays as it is.
+    public static string WithoutFileExtension(string fileName)
+    {
+        return System.Text.RegularExpressions.Regex.Replace(fileName ?? "", @"\.[A-Za-z0-9]{2,4}$", "");
+    }
+
     // Lower case, no accents, no tags in brackets, no punctuation, and a trailing ", The" moved
     // to the front, so "Legend of Zelda, The - Majora's Mask (USA)" matches the catalog's name.
     // Roman numerals of two letters or more become digits, so "Black Ops II" matches "Black Ops 2".
@@ -355,7 +361,7 @@ public static class RecompLibrary
             else
             {
                 found = FindByName(game.Name)
-                    ?? FindByName(System.Text.RegularExpressions.Regex.Replace(game.LocalFilename ?? "", @"\.[A-Za-z0-9]{2,4}$", ""))
+                    ?? FindByName(WithoutFileExtension(game.LocalFilename))
                     ?? new List<CatalogRecomp>();
             }
 

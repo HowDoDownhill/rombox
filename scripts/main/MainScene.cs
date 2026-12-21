@@ -174,8 +174,8 @@ public partial class MainScene : Control
         gameRequestPanel = new GameRequestPanel
         {
             ClientFactory = () => GameRequestsClient.FromConfig(appInstance.configManager),
-            IsInLibrary = IsIgdbGameInLibrary,
-            LibraryCoverPath = LibraryCoverPath,
+            Library = () => new LibraryGameIndex(appInstance.dataBus?.systems, appInstance.dataBus?.gameCache),
+            LibraryCoverPath = LibraryCoverPathAsync,
             PlayableSystems = appInstance.emulatorManager.GetPlayableSystems,
             ArtDirectory = appInstance.configManager.RequestArtPath
         };
@@ -1545,26 +1545,35 @@ public partial class MainScene : Control
 
     // A RomM game's cover already on this machine, by its RomM id. A local library numbers its
     // games differently, so it has none to offer.
-    private string LibraryCoverPath(long rommId)
+    private async System.Threading.Tasks.Task<string> LibraryCoverPathAsync(long rommId)
     {
         if (appInstance.configManager.LibrarySource != LibrarySources.RomM || rommId <= 0 || rommId > int.MaxValue)
         {
             return null;
         }
 
-        return GameListHandler?.ResolveExistingCoverPath((int)rommId);
-    }
+        string coverPath = GameListHandler?.ResolveExistingCoverPath((int)rommId);
+        Game game = coverPath != null ? null : appInstance.dataBus?.gameCache?.Values
+            .Where(games => games != null).SelectMany(games => games).FirstOrDefault(candidate => candidate.Id == rommId);
 
-    // Whether a game with this IGDB id is in the library, on any console.
-    private bool IsIgdbGameInLibrary(string igdbId)
-    {
-        if (!long.TryParse(igdbId, out long id) || appInstance?.dataBus?.gameCache == null)
+        if (game == null)
         {
-            return false;
+            return coverPath;
         }
 
-        return appInstance.dataBus.gameCache.Values.Any(games => games != null && games.Any(game => game.IgdbId == id));
+        // The game's console hasn't been opened on this device yet, so its cover isn't here.
+        appInstance.assetManager.RequestGameAssets(game);
+
+        for (int check = 0; check < LibraryCoverChecks && coverPath == null; check++)
+        {
+            await ToSignal(GetTree().CreateTimer(0.25), SceneTreeTimer.SignalName.Timeout);
+            coverPath = GameListHandler?.ResolveExistingCoverPath(game.Id);
+        }
+
+        return coverPath;
     }
+
+    private const int LibraryCoverChecks = 60;
 
     private void UpdateRecompMenuOptions()
     {

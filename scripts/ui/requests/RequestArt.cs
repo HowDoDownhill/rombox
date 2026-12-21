@@ -26,7 +26,7 @@ public class RequestArt
     public GameRequestsClient Client { get; set; }
 
     // A cover already on this machine for a game in the RomM library, by its RomM id.
-    public Func<long, string> LibraryCoverPath { get; set; }
+    public Func<long, Task<string>> LibraryCoverPath { get; set; }
 
     public RequestArt(string directory)
     {
@@ -55,7 +55,7 @@ public class RequestArt
 
         Texture2D texture = await GetAsync(game.CoverUrl, maximumWidth);
 
-        if (texture == null && game.LibraryId.HasValue && LibraryCoverPath?.Invoke(game.LibraryId.Value) is string path && File.Exists(path))
+        if (texture == null && game.LibraryId.HasValue && LibraryCoverPath != null && await LibraryCoverPath(game.LibraryId.Value) is string path && File.Exists(path))
         {
             texture = await GetCachedAsync("file:" + path, maximumWidth, false);
         }

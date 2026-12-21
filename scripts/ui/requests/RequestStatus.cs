@@ -62,14 +62,14 @@ public static class RequestStatus
     }
 
     // A rounded pill with the state in words, for detail pages and request cards.
-    public static PanelContainer Pill(RequestState state, int fontSize = 18)
+    public static PanelContainer Pill(RequestState state, int fontSize = 18, bool solid = false)
     {
         var pill = new PanelContainer { MouseFilter = Control.MouseFilterEnum.Ignore, SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, SizeFlagsHorizontal = Control.SizeFlags.ShrinkBegin };
-        SetPill(pill, state, fontSize);
+        SetPill(pill, state, fontSize, solid);
         return pill;
     }
 
-    public static void SetPill(PanelContainer pill, RequestState state, int fontSize = 18)
+    public static void SetPill(PanelContainer pill, RequestState state, int fontSize = 18, bool solid = false)
     {
         foreach (Node child in pill.GetChildren())
         {
@@ -78,7 +78,7 @@ public static class RequestStatus
         }
 
         Color color = ColorOf(state);
-        var style = new StyleBoxFlat { BgColor = new Color(color, 0.8f), BorderColor = color.Lightened(0.25f), AntiAliasing = true };
+        var style = new StyleBoxFlat { BgColor = solid ? color.Darkened(0.2f) : new Color(color, 0.8f), BorderColor = color.Lightened(0.25f), AntiAliasing = true };
         style.SetCornerRadiusAll(fontSize + 8);
         style.SetBorderWidthAll(1);
         style.ContentMarginLeft = fontSize * 0.75f;
