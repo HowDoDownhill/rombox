@@ -39,11 +39,17 @@ public class RecompBuildManifest
     // The programs that are the game: it is running while any of them runs.
     public List<string> Programs { get; } = new List<string>();
 
+    // The mode with exactly this id, or null.
+    public RecompMode ModeWithId(string modeId)
+    {
+        return Modes.FirstOrDefault(mode => string.Equals(mode.Id, modeId, StringComparison.OrdinalIgnoreCase));
+    }
+
     // The mode with this id, or the default one, or the first.
     public RecompMode ModeFor(string modeId)
     {
-        return Modes.FirstOrDefault(mode => string.Equals(mode.Id, modeId, StringComparison.OrdinalIgnoreCase))
-            ?? Modes.FirstOrDefault(mode => string.Equals(mode.Id, DefaultModeId, StringComparison.OrdinalIgnoreCase))
+        return ModeWithId(modeId)
+            ?? ModeWithId(DefaultModeId)
             ?? Modes.FirstOrDefault();
     }
 

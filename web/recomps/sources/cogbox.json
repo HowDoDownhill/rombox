@@ -1,6 +1,6 @@
 {
   "status": "listed",
-  "repo": "shagg88/cogbox",
+  "repo": "HowDoDownhill/cogbox",
   "host": "gitlab.com",
   "name": "COGBox",
   "game": "Gears of War collection",
@@ -38,5 +38,11 @@
       "games still sold by Microsoft through Xbox backward compatibility",
       "IGDB ids not set"
     ]
-  }
+  },
+  "files": {
+    "windows": "cogbox-unattended*.zip"
+  },
+  "blurb": "The four Xbox 360 Gears of War games running on your PC without an emulator, set up from your own copies",
+  "needs": "Your own copy of the Gears of War game for Xbox 360, with its title update",
+  "upstream": "gitlab.com/shagg88/cogbox"
 }

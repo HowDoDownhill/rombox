@@ -257,7 +257,7 @@ public static class RecompRecipes
         }
     }
 
-    private static void MergeInto(JsonObject target, JsonObject layer, HashSet<string> skippedKeys)
+    public static void MergeInto(JsonObject target, JsonObject layer, HashSet<string> skippedKeys)
     {
         foreach (var (key, value) in layer.ToList())
         {

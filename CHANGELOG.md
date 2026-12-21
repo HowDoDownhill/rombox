@@ -1,3 +1,13 @@
+RomBox - Version 1.6.6 Changelog
+
+✨ New Features
+
+    One Recomp for Several Games: Some recomps play more than one game, such as COGBox with the four Xbox 360 Gears of War games. RomBox now sets up each game the first time you press Play on it, and starts the game you picked. The games you already set up keep working. RomBox can use COGBox once it shows up under Get a Recomp.
+
+🐛 Fixes
+
+    Setting Up a Recomp With a Controller: When you picked a recomp under Play With and it had to be set up first, the controller could not reach the buttons in the question that followed. It can now.
+
 RomBox - Version 1.6.5 Changelog
 
 🐛 Fixes

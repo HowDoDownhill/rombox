@@ -28,6 +28,16 @@ public class RecompRun
     public List<string> RelaunchPrograms { get; } = new List<string>();
 }
 
+// A part of a game that can be built on its own, such as its Zombies.
+public class RecompPart
+{
+    public string Id { get; set; }
+    public string Name { get; set; }
+
+    // What building it takes, such as "about 10 minutes".
+    public string Note { get; set; }
+}
+
 // Everything RomBox does to start one installed recomp for one game, worked out from its setup
 // (family, manifest and recipe) before anything runs.
 public class RecompLaunchPlan
@@ -59,6 +69,24 @@ public class RecompLaunchPlan
 
     // What the player is told, and agrees to, before the setup step runs. Null when it just runs.
     public string PrepareConfirm { get; set; }
+
+    // The question above that text and the button that says yes. Null for the wording of a build.
+    public string PrepareConfirmTitle { get; set; }
+    public string PrepareConfirmButton { get; set; }
+
+    // The parts of the game that can be built on their own, and the ones this plan is for: null
+    // for all of them. Empty for a recomp that is only built whole.
+    public List<RecompPart> Parts { get; } = new List<RecompPart>();
+    public List<string> ChosenParts { get; set; }
+    public string AllPartsNote { get; set; }
+
+    // The parts the finished build lacks.
+    public List<RecompPart> MissingParts => ChosenParts == null ? new List<RecompPart>() : Parts.Where(part => !ChosenParts.Contains(part.Id)).ToList();
+
+    // For a recomp of several games: the player's game, as its setup's result file names it, and
+    // that file. The setup step has done its work once the file lists this game. Null for others.
+    public string GameModeId { get; set; }
+    public string ResultFilePath { get; set; }
 
     // False for a long setup step: once it has finished RomBox says the game is ready, and the
     // player presses Play to start it.
@@ -119,8 +147,12 @@ public class RecompResolvedInput
 //   prepare.stages  { stage name: text }, for a step that prints ">> stage 2/6 tools: ..." lines
 //   prepare.steps  { step name: text }, for its ">> progress 45 build shaders" lines
 //   prepare.confirm  what the player is told and agrees to before the step runs
+//   prepare.confirm_title, prepare.confirm_button  the question above that text, and its yes
 //   prepare.start_after  false: say the game is ready once the step ends, and wait for Play
 //   start.manifest  the result file the setup step writes (recomp.json), which names the programs
+//   games[].mode  the entry of that file's modes which is this game. It starts with no question,
+//     and the setup step runs until the file lists it, so each game is set up at its first Play.
+//   games[].prepare  what this game changes in prepare, such as its own confirm text
 //
 // Every path it writes and every program it runs must be inside the recomp's own folder.
 public static class RecompSetup
@@ -225,6 +257,13 @@ public static class RecompSetup
         RecompInstaller.WriteRecord(configManager, record);
     }
 
+    // True when this file, at the top of the release, is the program the recomp's setup step runs.
+    public static bool IsSetupStepProgram(CatalogRecomp entry, string fileName)
+    {
+        JsonNode program = RecompRecipes.Resolve(entry, out _)["prepare"]?["program"];
+        return ReadTexts(program).Any(name => string.Equals(name.Replace("{install}/", ""), fileName, StringComparison.OrdinalIgnoreCase));
+    }
+
     // The program the setup's start block names, when it names one that is there.
     private static string SetupProgram(ConfigManager configManager, RecompInstallRecord record, CatalogRecomp entry)
     {
@@ -267,6 +306,18 @@ public static class RecompSetup
         var plan = new RecompLaunchPlan { Record = record, InstallFolder = installFolder, DataFolder = dataFolder, GameFolder = context.GameFolder };
         ReadExitMessages(setup["exit_codes"], plan.ExitMessages);
         ListResolvedInputs(context, plan);
+
+        plan.GameModeId = TextOf(chosenGame?["mode"]);
+
+        if (plan.GameModeId != null)
+        {
+            plan.ResultFilePath = InsideFolder(installFolder, FillPath(TextOf(setup["start"]?["manifest"]), context));
+        }
+
+        if (setup["prepare"] is JsonObject sharedPrepare && chosenGame?["prepare"] is JsonObject gamePrepare)
+        {
+            RecompRecipes.MergeInto(sharedPrepare, gamePrepare, null);
+        }
 
         if (setup["prepare"] is JsonObject prepare && (failure = PlanPrepare(prepare, context, record, plan)) != null)
         {
@@ -330,9 +381,25 @@ public static class RecompSetup
                 return null;
             }
 
-            mode = manifest.ModeFor(record.Mode);
+            if (plan.GameModeId != null)
+            {
+                // Each mode is a game of its own, and the player has already picked the game.
+                mode = manifest.ModeWithId(plan.GameModeId);
+
+                if (mode == null)
+                {
+                    failure = $"{record.ProjectName} isn't set up for {game?.Name}. Remove the recomp and install it again.";
+                    return null;
+                }
+            }
+
+            else
+            {
+                mode = manifest.ModeFor(record.Mode);
+                plan.Modes.AddRange(manifest.Modes);
+            }
+
             programPath = mode.Program;
-            plan.Modes.AddRange(manifest.Modes);
             plan.ModeId = mode.Id;
         }
 
@@ -412,6 +479,62 @@ public static class RecompSetup
         return plan.Start == null ? null : plan;
     }
 
+    // True when the setup step has nothing left to do for the player's game. For a recomp of several
+    // games its result file must list that game; every other recomp is ready with its done files.
+    private static bool GameIsSetUp(RecompLaunchPlan plan)
+    {
+        return plan.GameModeId == null
+            || (plan.ResultFilePath != null && File.Exists(plan.ResultFilePath)
+                && RecompBuildManifest.Read(plan.ResultFilePath, plan.InstallFolder, out _)?.ModeWithId(plan.GameModeId) != null);
+    }
+
+    // The parts the player picked for a recomp's next build, by recomp id. They go into the
+    // install record once that build has finished, so a build that fails changes nothing.
+    private static readonly Dictionary<string, List<string>> partsPicked = new Dictionary<string, List<string>>(StringComparer.OrdinalIgnoreCase);
+
+    // Null picks the whole game.
+    public static void PickParts(string recompId, List<string> partIds) => partsPicked[recompId] = partIds;
+
+    public static void ForgetPickedParts(string recompId) => partsPicked.Remove(recompId);
+
+    // Reads the parts a build can be made of and the ones wanted now, and returns the arguments
+    // that ask the setup step for them. A build of every part takes no argument.
+    private static List<string> ReadParts(JsonObject parts, RecompInstallRecord record, RecompLaunchPlan plan)
+    {
+        var arguments = new List<string>();
+
+        if (parts?["list"] is not JsonArray list)
+        {
+            return arguments;
+        }
+
+        foreach (JsonNode part in list)
+        {
+            if (TextOf(part?["id"]) is string id && TextOf(part["name"]) is string name)
+            {
+                plan.Parts.Add(new RecompPart { Id = id, Name = name, Note = TextOf(part["note"]) });
+            }
+        }
+
+        plan.AllPartsNote = TextOf(parts["all_note"]);
+        List<string> wanted = partsPicked.TryGetValue(record.Id, out List<string> picked) ? picked : record.Parts;
+        List<string> chosen = plan.Parts.Where(part => wanted != null && wanted.Contains(part.Id)).Select(part => part.Id).ToList();
+
+        if (chosen.Count == 0 || chosen.Count == plan.Parts.Count)
+        {
+            return arguments;
+        }
+
+        plan.ChosenParts = chosen;
+
+        foreach (string argument in ReadTexts(parts["args"]))
+        {
+            arguments.Add(argument.Replace("{parts}", string.Join(",", chosen)));
+        }
+
+        return arguments;
+    }
+
     private static string PlanPrepare(JsonObject prepare, PlaceholderContext context, RecompInstallRecord record, RecompLaunchPlan plan)
     {
         if (prepare["done"] is JsonArray done)
@@ -440,7 +563,15 @@ public static class RecompSetup
         string wantedStamp = version ?? (plan.PrepareDoneFiles.Count == 0 ? record.ReleaseTag : null);
         bool doneFilesThere = plan.PrepareDoneFiles.All(path => File.Exists(path) || Directory.Exists(path));
 
-        if (doneFilesThere && (wantedStamp == null || record.PreparedStamp == wantedStamp))
+        List<string> partArguments = ReadParts(prepare["parts"] as JsonObject, record, plan);
+
+        // A build of some parts has a stamp of its own, so adding a part builds again.
+        if (plan.ChosenParts != null)
+        {
+            wantedStamp = $"{wantedStamp ?? "done"}+{string.Join("+", plan.ChosenParts)}";
+        }
+
+        if (doneFilesThere && (wantedStamp == null || record.PreparedStamp == wantedStamp) && GameIsSetUp(plan))
         {
             return null;
         }
@@ -474,6 +605,8 @@ public static class RecompSetup
             arguments.AddRange(prepareArgs);
         }
 
+        arguments.AddRange(partArguments.Select(argument => (JsonNode)JsonValue.Create(argument)));
+
         // The setup step's own options, as their defaults set them.
         if (prepare["options"] is JsonArray options)
         {
@@ -500,6 +633,8 @@ public static class RecompSetup
 
         plan.PrepareLabel = TextOf(prepare["label"]);
         plan.PrepareConfirm = TextOf(prepare["confirm"]);
+        plan.PrepareConfirmTitle = TextOf(prepare["confirm_title"]);
+        plan.PrepareConfirmButton = TextOf(prepare["confirm_button"]);
         plan.StartAfterPrepare = !(prepare["start_after"] is JsonValue startAfter && startAfter.TryGetValue(out bool startsAfter) && !startsAfter);
         ReadExitMessages(prepare["exit_codes"], plan.PrepareExitMessages);
 
@@ -1474,10 +1609,14 @@ public static class RecompSetup
             int exitCode = process.ExitCode;
             bool doneFilesThere = plan.PrepareDoneFiles.All(path => File.Exists(path) || Directory.Exists(path));
 
-            if (exitCode != 0 || !doneFilesThere)
+            // A setup of several games ends with 0 when any of them is ready. Code 0's message is for
+            // the player's own game being left out.
+            bool gameIsSetUp = GameIsSetUp(plan);
+
+            if (exitCode != 0 || !doneFilesThere || !gameIsSetUp)
             {
-                Godot.GD.PrintErr($"[Recomps] {plan.Record.Id}'s setup ended with code {exitCode}{(doneFilesThere ? "" : " without making the files it should")}. Last line: {lastLine}");
-                return exitCode != 0 && (plan.PrepareExitMessages.TryGetValue(exitCode, out string message) || plan.ExitMessages.TryGetValue(exitCode, out message))
+                Godot.GD.PrintErr($"[Recomps] {plan.Record.Id}'s setup ended with code {exitCode}{(doneFilesThere ? "" : " without making the files it should")}{(gameIsSetUp ? "" : $" without {plan.GameModeId} in its result")}. Last line: {lastLine}");
+                return plan.PrepareExitMessages.TryGetValue(exitCode, out string message) || (exitCode != 0 && plan.ExitMessages.TryGetValue(exitCode, out message))
                     ? message
                     : $"{plan.Record.ProjectName}'s setup didn't finish.";
             }
@@ -1492,6 +1631,7 @@ public static class RecompSetup
         finally
         {
             runningPrepare = null;
+            ForgetPickedParts(plan.Record.Id);
 
             lock (logGate)
             {
@@ -1501,6 +1641,7 @@ public static class RecompSetup
         }
 
         plan.Record.PreparedStamp = plan.PrepareStamp;
+        plan.Record.Parts = plan.ChosenParts;
         RecompInstaller.WriteRecord(configManager, plan.Record);
         Godot.GD.Print($"[Recomps] {plan.Record.Id} is set up.");
         return null;
