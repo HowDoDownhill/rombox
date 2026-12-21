@@ -306,7 +306,10 @@
     ]
    },
    "rating": "gold",
-   "rating_note": "The first Play builds the game on your PC, which takes 10 to 40 minutes and downloads build tools. After that Play asks for Zombies, Multiplayer or Campaign and goes straight in."
+   "rating_note": "The first Play builds the game on your PC, which takes 10 to 40 minutes and downloads build tools. After that Play asks for Zombies, Multiplayer or Campaign and goes straight in.",
+   "saves": [
+    "{install}/build/windows/bo2zm/user"
+   ]
   },
   "cbfd-recompiled": {
    "config": [
