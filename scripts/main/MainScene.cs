@@ -249,6 +249,11 @@ public partial class MainScene : Control
                 startMenuPanel.removeRecompButton.Pressed += OnRemoveRecompPressed;
             }
 
+            if (startMenuPanel.recompSettingsButton != null)
+            {
+                startMenuPanel.recompSettingsButton.Pressed += OnRecompSettingsPressed;
+            }
+
             if (startMenuPanel.getRecompButton != null)
             {
                 startMenuPanel.getRecompButton.Pressed += OnGetRecompPressed;
@@ -1630,6 +1635,70 @@ public partial class MainScene : Control
         {
             startMenuPanel.removeRecompButton.Visible = selectedGame != null && selectedGame.HasInstalledRecomp;
         }
+
+        if (startMenuPanel.recompSettingsButton != null)
+        {
+            startMenuPanel.recompSettingsButton.Visible = FindRecompWithSettings(selectedGame) != null;
+        }
+    }
+
+    // The game's installed recomp that has settings, once it is set up. Null when there is none.
+    private RecompInstallRecord FindRecompWithSettings(Game game)
+    {
+        foreach (InstalledRecomp installed in game?.InstalledRecomps ?? new List<InstalledRecomp>())
+        {
+            RecompInstallRecord record = installed.InstalledByRomBox ? RecompInstaller.ReadRecord(appInstance.configManager, installed.Id) : null;
+
+            if (record != null && RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(record.Id), game, out _)?.HasOnlinePlay == true)
+            {
+                return record;
+            }
+        }
+
+        return null;
+    }
+
+    // The settings of a recomp, as a list of its options with their present values. Picking one
+    // changes it, and the list comes back until the player is done.
+    private async void OnRecompSettingsPressed()
+    {
+        Game game = GameListHandler?.currentlySelectedGame;
+        RecompInstallRecord record = FindRecompWithSettings(game);
+
+        if (record == null)
+        {
+            return;
+        }
+
+        startMenuPanel.Close();
+
+        while (true)
+        {
+            string onlineChoice = $"Online Play: {(record.OnlinePlay ? "On" : "Off")}";
+            int answer = await overlays.ChooseAsync($"{record.ProjectName} Settings", new List<string> { onlineChoice, "Done" });
+
+            if (answer != 0)
+            {
+                break;
+            }
+
+            if (record.OnlinePlay || await AgreesToOnlinePlay(game))
+            {
+                RecompSetup.SetOnlinePlay(appInstance.configManager, record, !record.OnlinePlay);
+                GD.Print($"[Recomps] online play for {record.Id}: {(record.OnlinePlay ? "on" : "off")}");
+            }
+        }
+
+        gameList?.GrabFocus();
+    }
+
+    private async System.Threading.Tasks.Task<bool> AgreesToOnlinePlay(Game game)
+    {
+        string firewall = OperatingSystem.IsWindows()
+            ? "The next time the game starts, Windows Firewall asks whether it may use the network. Choose Allow. That takes a mouse or keyboard, once for each of the game's programs."
+            : "The game can then use your network.";
+
+        return await overlays.ChooseAsync("Turn on online play?", new List<string> { "Turn On", "Not Now" }, $"{game.Name} can then connect to other players. {firewall}") == 0;
     }
 
 
@@ -2931,6 +3000,12 @@ public partial class MainScene : Control
 
     private void ReturnFocusToGameList()
     {
+        // A question opened from the menu keeps the focus while the menu finishes closing.
+        if (overlays.HasOverlay)
+        {
+            return;
+        }
+
         if (IsAnyMenuOpen())
         {
             return;

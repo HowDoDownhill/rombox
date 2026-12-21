@@ -193,6 +193,10 @@ holds everything the kits share, so a new kit's recipe is its family, its `input
   bar. A kit from before the progress lines prints `[n/m] <text>` parts and percent lines, which
   RomBox reads until the first progress line arrives. The kit's `--progress-file` is unused: the
   lines carry the same.
+- `network` in recomp.json names what keeps the game's network on this PC: `solo_arg`, an argument
+  the modes carry, or `solo_env`, variables to set. RomBox starts the game with it, so Windows
+  Firewall asks nothing, and shows Online Play under Options, Recomp Settings. On, the game starts
+  without it. The choice is kept in the install record. A game with no online play has neither key.
 - Exit codes: 0 done, 1 unexpected error, 2 wrong command line, 10 game missing, 11 wrong game
   files, 12 title update missing, 20 tool missing, 21 download failed, 30 build failed, 40 too
   little disk space. The family gives each a sentence that says what happened and what to do.

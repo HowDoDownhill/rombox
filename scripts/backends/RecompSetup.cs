@@ -83,6 +83,9 @@ public class RecompLaunchPlan
     // The parts the finished build lacks.
     public List<RecompPart> MissingParts => ChosenParts == null ? new List<RecompPart>() : Parts.Where(part => !ChosenParts.Contains(part.Id)).ToList();
 
+    // The game has online play the player can turn on and off.
+    public bool HasOnlinePlay { get; set; }
+
     // For a recomp of several games: the player's game, as its setup's result file names it, and
     // that file. The setup step has done its work once the file lists this game. Null for others.
     public string GameModeId { get; set; }
@@ -257,6 +260,12 @@ public static class RecompSetup
         RecompInstaller.WriteRecord(configManager, record);
     }
 
+    public static void SetOnlinePlay(ConfigManager configManager, RecompInstallRecord record, bool on)
+    {
+        record.OnlinePlay = on;
+        RecompInstaller.WriteRecord(configManager, record);
+    }
+
     // True when this file, at the top of the release, is the program the recomp's setup step runs.
     public static bool IsSetupStepProgram(CatalogRecomp entry, string fileName)
     {
@@ -425,7 +434,9 @@ public static class RecompSetup
 
         if (mode != null)
         {
-            startArguments.AddRange(mode.Arguments.Select(argument => (JsonNode)JsonValue.Create(argument)));
+            startArguments.AddRange(mode.Arguments
+                .Where(argument => !record.OnlinePlay || argument != manifest.SoloArgument)
+                .Select(argument => (JsonNode)JsonValue.Create(argument)));
         }
 
         if (start["args"] is JsonArray startArgs)
@@ -455,6 +466,17 @@ public static class RecompSetup
             }
         }
 
+        if (manifest != null && !record.OnlinePlay && manifest.SoloEnvironment.Count > 0)
+        {
+            startEnvironment = (JsonObject)(startEnvironment?.DeepClone() ?? new JsonObject());
+
+            foreach (var variable in manifest.SoloEnvironment)
+            {
+                startEnvironment[variable.Key] = variable.Value;
+            }
+        }
+
+        plan.HasOnlinePlay = manifest?.HasOnlinePlay == true;
         plan.Start = BuildRun(programPath, startArguments, startEnvironment, start["cwd"], context, out failure);
 
         if (plan.Start != null)

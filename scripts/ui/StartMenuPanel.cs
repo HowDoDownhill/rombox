@@ -32,6 +32,7 @@ public partial class StartMenuPanel : UiPanel
     [Export] public Button requestGameButton;
     [Export] public Button playWithButton;
     [Export] public Button removeRecompButton;
+    [Export] public Button recompSettingsButton;
     [Export] public Button quitButton;
 
     private Control focusBeforeBiosView;

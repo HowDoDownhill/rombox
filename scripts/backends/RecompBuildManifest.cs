@@ -39,6 +39,12 @@ public class RecompBuildManifest
     // The programs that are the game: it is running while any of them runs.
     public List<string> Programs { get; } = new List<string>();
 
+    // What keeps the game's network on this PC: an argument its modes carry, or variables set for
+    // it. Without either, the game has no online play to turn on.
+    public string SoloArgument { get; set; }
+    public Dictionary<string, string> SoloEnvironment { get; } = new Dictionary<string, string>();
+    public bool HasOnlinePlay => SoloArgument != null || SoloEnvironment.Count > 0;
+
     // The mode with exactly this id, or null.
     public RecompMode ModeWithId(string modeId)
     {
@@ -128,6 +134,19 @@ public class RecompBuildManifest
                 manifest.Programs.AddRange((process["programs"] as JsonArray ?? new JsonArray())
                     .Select(node => Inside(installFolder, baseFolder, TextOf(node)))
                     .Where(path => path != null));
+            }
+
+            if (root["network"] is JsonObject network)
+            {
+                manifest.SoloArgument = TextOf(network["solo_arg"]);
+
+                foreach (var variable in network["solo_env"] as JsonObject ?? new JsonObject())
+                {
+                    if (TextOf(variable.Value) is string value)
+                    {
+                        manifest.SoloEnvironment[variable.Key] = value;
+                    }
+                }
             }
 
             foreach (RecompMode mode in manifest.Modes.Where(mode => !manifest.Programs.Contains(mode.Program, StringComparer.OrdinalIgnoreCase)))

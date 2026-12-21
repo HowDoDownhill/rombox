@@ -47,6 +47,10 @@ public class RecompInstallRecord
     // The way into the game the player picked last, such as zm for Zombies, for a built game
     // whose result file lists several.
     [JsonPropertyName("mode")] public string Mode { get; set; }
+
+    // The player turned the game's online play on. Off, its network stays on this PC, and Windows
+    // Firewall asks nothing.
+    [JsonPropertyName("online")] public bool OnlinePlay { get; set; }
 }
 
 // Installs, updates, removes and starts recomps from their GitHub releases, without RecompLauncher.
@@ -350,6 +354,7 @@ public static class RecompInstaller
 
             record.PreparedStamp = previous?.PreparedStamp;
             record.Parts = previous?.Parts;
+            record.OnlinePlay = previous?.OnlinePlay ?? false;
             record.Mode = previous?.Mode;
             WriteRecord(configManager, record);
             GD.Print($"[Recomps] installed {recomp.Id} {recomp.ReleaseTag}: {releaseFiles.Count} file(s), starts {record.Program ?? "from its manifest"}{(throughProton ? " through Proton" : "")}.");
