@@ -18,33 +18,33 @@
     "env": {
       "PYTHONUNBUFFERED": "1"
     },
-    "label": "This takes 10 to 30 minutes",
+    "label": "This takes 10 to 40 minutes",
     "timeout": 14400,
     "done": ["{install}/build/recomp.json"],
     "version": "{release}",
     "keeps_copy": true,
     "start_after": false,
-    "confirm": "RomBox builds this game on your PC from your own copy. That takes 10 to 30 minutes and about 25 GB of disk space, and it happens once. The build downloads Microsoft's compiler tools. By choosing Build It you accept Microsoft's licence terms for them.",
+    "confirm": "RomBox builds this game on your PC from your own copy. That takes 10 to 40 minutes and about 25 GB of disk space, and it happens once. The build downloads Microsoft's compiler tools. By choosing Build It you accept Microsoft's licence terms for them.",
     "stages": {
-      "game-files": "Checking your game files",
-      "tools": "Downloading the build tools",
-      "check": "Checking the build tools",
-      "disk-space": "Checking the free disk space",
-      "build": "Building the game",
-      "manifest": "Finishing"
+      "game-files": "Checking game files",
+      "tools": "Downloading build tools",
+      "check": "Verifying build tools",
+      "disk-space": "Checking disk space",
+      "build": "Building",
+      "manifest": "Writing recomp.json"
     },
     "steps": {
-      "source": "Copying the source",
-      "game": "Unpacking your game",
-      "decrypt": "Checking your game",
-      "codegen": "Turning the game's code into C++",
-      "codegen-campaign": "Turning the campaign's code into C++",
-      "shaders": "Preparing the graphics",
-      "shaders-campaign": "Preparing the campaign's graphics",
-      "icons": "Making the icons",
-      "build-windows": "Compiling the game",
-      "build-windows-campaign": "Compiling the campaign",
-      "layout-windows": "Putting the game together"
+      "source": "Copying source tree",
+      "game": "Extracting game files",
+      "decrypt": "Decrypting executables",
+      "codegen": "Recompiling PowerPC code to C++",
+      "codegen-campaign": "Recompiling campaign PowerPC code to C++",
+      "shaders": "Compiling shaders",
+      "shaders-campaign": "Compiling campaign shaders",
+      "icons": "Generating icons",
+      "build-windows": "Compiling executable",
+      "build-windows-campaign": "Compiling campaign executable",
+      "layout-windows": "Assembling game folder"
     },
     "exit_codes": {
       "1": "The build stopped with an error. Press Play to try again.",

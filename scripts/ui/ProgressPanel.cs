@@ -1,3 +1,4 @@
+using FishUI;
 using Godot;
 
 [GlobalClass]
@@ -8,6 +9,10 @@ public partial class ProgressPanel : UiPanel
 
     // The panel's size in the scene, which fits one line of text.
     private Vector2 oneLineMinimumSize;
+
+    // Takes the label's place for a message with a button's picture in it.
+    private RichTextLabel pictureLabel;
+    private const int PictureSize = 34;
 
     public override void _Ready()
     {
@@ -26,6 +31,59 @@ public partial class ProgressPanel : UiPanel
         SetProgress(percent);
         Open();
         MeasureAgainOnceLaidOut(status);
+    }
+
+    // A message with a button's picture in the middle of it.
+    public void ShowStatusWithButton(string before, string buttonPicturePath, string after, float percent = 0f)
+    {
+        if (statusLabel == null)
+        {
+            return;
+        }
+
+        if (pictureLabel == null)
+        {
+            pictureLabel = new RichTextLabel
+            {
+                BbcodeEnabled = true,
+                FitContent = true,
+                ScrollActive = false,
+                AutowrapMode = TextServer.AutowrapMode.WordSmart,
+                SizeFlagsVertical = SizeFlags.ExpandFill,
+                MouseFilter = MouseFilterEnum.Ignore
+            };
+            pictureLabel.AddThemeFontSizeOverride("normal_font_size", statusLabel.GetThemeFontSize("font_size"));
+            pictureLabel.AddThemeFontOverride("normal_font", statusLabel.GetThemeFont("font"));
+            statusLabel.GetParent().AddChild(pictureLabel);
+        }
+
+        string text = $"{Escaped(before)} [img={PictureSize} color=#{Appearance.IconTint.ToHtml()}]{buttonPicturePath}[/img] {Escaped(after)}";
+        SetProgress(percent);
+
+        if (!pictureLabel.Visible || pictureLabel.Text != text)
+        {
+            statusLabel.Text = "";
+            statusLabel.Visible = false;
+            pictureLabel.AddThemeColorOverride("default_color", statusLabel.GetThemeColor("font_color"));
+            pictureLabel.Text = text;
+            pictureLabel.Visible = true;
+        }
+
+        Open();
+        FitPictureLabelOnceLaidOut();
+    }
+
+    private static string Escaped(string text) => text.Replace("[", "[lb]");
+
+    private async void FitPictureLabelOnceLaidOut()
+    {
+        await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
+
+        if (IsInstanceValid(this) && pictureLabel.Visible)
+        {
+            float extraHeight = Mathf.Max(0, pictureLabel.GetContentHeight() - statusLabel.GetLineHeight());
+            CustomMinimumSize = new Vector2(oneLineMinimumSize.X, oneLineMinimumSize.Y + extraHeight);
+        }
     }
 
     // A box that has never been shown has no width yet, so its label counts far too many lines
@@ -49,6 +107,12 @@ public partial class ProgressPanel : UiPanel
             return;
         }
 
+        if (pictureLabel != null)
+        {
+            pictureLabel.Visible = false;
+        }
+
+        statusLabel.Visible = true;
         statusLabel.Text = status;
         int extraLines = Mathf.Max(0, statusLabel.GetLineCount() - 1);
         CustomMinimumSize = new Vector2(oneLineMinimumSize.X, oneLineMinimumSize.Y + extraLines * statusLabel.GetLineHeight());
