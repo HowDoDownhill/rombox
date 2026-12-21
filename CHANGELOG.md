@@ -1,3 +1,10 @@
+RomBox - Version 1.6.4 Changelog
+
+🐛 Fixes
+
+    Large Downloads: A large game could download completely and then vanish, because RomBox tried to unpack the download while it was still being closed. RomBox now downloads a game's files as they are and moves them into place, with no unpacking step. A download needs half the free space it did before. If RomBox closes partway through, the next download of that game clears away what was left.
+    Xbox 360 Games With Updates: An Xbox 360 game kept in RomM as a folder with its title update beside it now starts from its disc image. A copy downloaded before the update was added still shows as downloaded and still starts.
+
 RomBox - Version 1.6.3 Changelog
 
 🐛 Fixes

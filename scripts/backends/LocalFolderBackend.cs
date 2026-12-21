@@ -471,6 +471,8 @@ public static class LocalLibraryScanner
 
     private const string SwitchSlug = "switch";
 
+    private const string Xbox360Slug = "xbox360";
+
     // The ending a folder game's name carries in place of a file extension, per console.
     public static string FolderGameExtensionFor(string systemSlug)
     {
@@ -485,6 +487,9 @@ public static class LocalLibraryScanner
             case PlayStation4Slug:
                 return ".ps4";
 
+            case Xbox360Slug:
+                return ".xbox360";
+
             default:
                 return ".ps3";
         }
@@ -492,7 +497,8 @@ public static class LocalLibraryScanner
 
     // The program inside a game that is a folder of its own, or null when the folder holds loose
     // games. PS3, PS4 and Wii U are the consoles whose games come as folders. A Switch game is a
-    // folder when its update and add-on files sit with it.
+    // folder when its update and add-on files sit with it. An Xbox 360 game is a folder when it is
+    // extracted, or when its disc image has an update or dlc folder beside it.
     public static string FindFolderGameBootFile(string systemSlug, string folder)
     {
         switch (systemSlug)
@@ -508,6 +514,9 @@ public static class LocalLibraryScanner
 
             case WiiUSlug:
                 return FindWiiUBootFile(folder);
+
+            case Xbox360Slug:
+                return FindXbox360BootFile(folder);
 
             default:
                 return null;
@@ -537,10 +546,152 @@ public static class LocalLibraryScanner
     }
 
     // The file to start in a downloaded game's folder. The library says the folder is one game,
-    // so a Switch folder gives its most likely base game file.
+    // so a Switch folder gives its most likely base game file, and an Xbox 360 folder gives its
+    // disc image, its program or its Games on Demand file.
     public static string FindDownloadedGameBootFile(string systemSlug, string folder)
     {
-        return systemSlug == SwitchSlug ? FindSwitchBaseFile(folder) : FindFolderGameBootFile(systemSlug, folder);
+        switch (systemSlug)
+        {
+            case SwitchSlug:
+                return FindSwitchBaseFile(folder);
+
+            case Xbox360Slug:
+                return FindXbox360GameFile(folder);
+
+            default:
+                return FindFolderGameBootFile(systemSlug, folder);
+        }
+    }
+
+    // The folders of an Xbox 360 game's own folder that hold its title update and its add-on
+    // content. Nothing in them starts the game.
+    public const string GameUpdateFolderName = "update";
+
+    public const string GameAddOnFolderName = "dlc";
+
+    private static readonly HashSet<string> Xbox360DiscImageExtensions = new HashSet<string>(StringComparer.OrdinalIgnoreCase)
+    {
+        ".iso", ".zar"
+    };
+
+    private const string Xbox360ProgramName = "default.xex";
+
+    // Folders below a downloaded Xbox 360 game's own that are searched for the game: enough for a
+    // Games on Demand copy, kept as <title ID>/00007000/<file>.
+    private const int Xbox360SearchDepth = 4;
+
+    private static bool IsXbox360AddOnFolder(string folder)
+    {
+        string name = Path.GetFileName(Path.TrimEndingDirectorySeparator(folder));
+        return string.Equals(name, GameUpdateFolderName, StringComparison.OrdinalIgnoreCase)
+            || string.Equals(name, GameAddOnFolderName, StringComparison.OrdinalIgnoreCase);
+    }
+
+    // The game among one folder's own files: default.xex, the program of an extracted game, then
+    // the first disc image by name, which is disc 1 of a game on several discs.
+    private static string Xbox360GameFileAmong(string[] files)
+    {
+        return files.FirstOrDefault(file => string.Equals(Path.GetFileName(file), Xbox360ProgramName, StringComparison.OrdinalIgnoreCase))
+            ?? files
+                .Where(file => Xbox360DiscImageExtensions.Contains(Path.GetExtension(file)))
+                .OrderBy(file => file, StringComparer.OrdinalIgnoreCase)
+                .FirstOrDefault();
+    }
+
+    // A local Xbox 360 folder is one game when it holds default.xex, the program of an extracted
+    // game, or one disc image with an update or dlc folder beside it. A folder of several disc
+    // images, or of one image alone, holds loose games, and each lists by itself.
+    public static string FindXbox360BootFile(string folder)
+    {
+        if (!Directory.Exists(folder))
+        {
+            return null;
+        }
+
+        string[] files = SafeFiles(folder);
+        string gameFile = Xbox360GameFileAmong(files);
+
+        if (gameFile == null || string.Equals(Path.GetFileName(gameFile), Xbox360ProgramName, StringComparison.OrdinalIgnoreCase))
+        {
+            return gameFile;
+        }
+
+        bool isOnlyDiscImage = files.Count(file => Xbox360DiscImageExtensions.Contains(Path.GetExtension(file))) == 1;
+        return isOnlyDiscImage && SafeDirectories(folder).Any(IsXbox360AddOnFolder) ? gameFile : null;
+    }
+
+    // The file Xenia opens in a downloaded Xbox 360 game's folder: the disc image or default.xex
+    // nearest the top, or a Games on Demand file, which has no extension and starts with LIVE,
+    // PIRS or CON. The update and dlc folders at the top hold title updates and add-on content,
+    // and are left unsearched. Null when the folder holds none of these.
+    public static string FindXbox360GameFile(string folder)
+    {
+        if (!Directory.Exists(folder))
+        {
+            return null;
+        }
+
+        var level = new List<string> { folder };
+        var searched = new List<string>();
+
+        for (int depth = 0; depth <= Xbox360SearchDepth && level.Count > 0; depth++)
+        {
+            var next = new List<string>();
+
+            foreach (string current in level.OrderBy(path => path, StringComparer.OrdinalIgnoreCase))
+            {
+                string gameFile = Xbox360GameFileAmong(SafeFiles(current));
+
+                if (gameFile != null)
+                {
+                    return gameFile;
+                }
+
+                searched.Add(current);
+
+                // A Games on Demand file keeps its data in a folder named after it, ending .data.
+                next.AddRange(SafeDirectories(current).Where(subfolder =>
+                    !(depth == 0 && IsXbox360AddOnFolder(subfolder))
+                    && !subfolder.EndsWith(".data", StringComparison.OrdinalIgnoreCase)));
+            }
+
+            level = next;
+        }
+
+        return searched
+            .SelectMany(SafeFiles)
+            .Where(IsXbox360Package)
+            .OrderByDescending(file => Directory.Exists(file + ".data"))
+            .ThenBy(file => file, StringComparer.OrdinalIgnoreCase)
+            .FirstOrDefault();
+    }
+
+    // True for an Xbox 360 package file: no extension, and one of the three package signatures in
+    // its first four bytes.
+    private static bool IsXbox360Package(string file)
+    {
+        if (!string.IsNullOrEmpty(Path.GetExtension(file)))
+        {
+            return false;
+        }
+
+        try
+        {
+            using FileStream stream = File.OpenRead(file);
+            var signature = new byte[4];
+
+            if (stream.Read(signature, 0, 4) != 4)
+            {
+                return false;
+            }
+
+            string text = System.Text.Encoding.ASCII.GetString(signature);
+            return text == "LIVE" || text == "PIRS" || text == "CON ";
+        }
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            return false;
+        }
     }
 
     // A Switch title ID is 16 hex digits starting 01. A base game's ID ends in 000, its update's

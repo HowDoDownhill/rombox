@@ -39,246 +39,138 @@ public class MainSceneDownloadHandler
             return;
         }
 
-        string downloadUrl = appInstance.rommApi.GetRomDownloadUrl(game);
+        string systemFolder = System.IO.Path.GetFullPath(ProjectSettings.GlobalizePath(appInstance.configManager.RomsPath.PathJoin(game.System.Slug)));
+        string stagingFolder = System.IO.Path.Combine(systemFolder, StagingFolderPrefix(game) + System.Guid.NewGuid().ToString("N"));
+        var parts = new System.Collections.Generic.List<DownloadManager.DownloadPart>();
 
-        if (string.IsNullOrEmpty(downloadUrl))
+        try
         {
-            GD.PrintErr($"Could not get download URL for game: {game.Name}");
+            System.IO.Directory.CreateDirectory(systemFolder);
+            RemoveAbandonedDownloads(systemFolder, game);
+
+            foreach (RomFile file in game.Files)
+            {
+                string destinationPath = System.IO.Path.GetFullPath(System.IO.Path.Combine(stagingFolder, PathInsideGame(game, file)));
+
+                if (!destinationPath.StartsWith(stagingFolder + System.IO.Path.DirectorySeparatorChar, System.StringComparison.Ordinal))
+                {
+                    GD.PrintErr($"{game.Name} was not downloaded: {file.FileName} would be written outside its folder.");
+                    return;
+                }
+
+                System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(destinationPath));
+                parts.Add(new DownloadManager.DownloadPart { Url = appInstance.rommApi.GetRomFileContentUrl(game, file), DestinationPath = destinationPath });
+            }
+        }
+
+        catch (System.Exception folderException)
+        {
+            GD.PrintErr($"{game.Name} was not downloaded: {folderException.Message}");
             return;
         }
 
-        string tempZipName = game.Files[0].FileName + ".zip";
-        string tempZipPath = appInstance.configManager.DownloadsPath.PathJoin(tempZipName);
+        string entryName = game.Files[0].FileName + ".part";
 
-        string baseDir = tempZipPath.GetBaseDir();
+        GD.Print($"Starting download for {game.Name}: {parts.Count} file(s) to {stagingFolder}");
 
-        if (!DirAccess.DirExistsAbsolute(baseDir))
-        {
-            DirAccess.MakeDirRecursiveAbsolute(baseDir);
-        }
-
-        GD.Print($"Starting download for {game.Name} from {downloadUrl} to temporary file {tempZipPath}");
-
-        appInstance.downloadManager.DownloadFile(
-            downloadUrl,
-            tempZipPath,
+        appInstance.downloadManager.DownloadFiles(
+            entryName,
+            parts,
+            stagingFolder,
             appInstance.rommApi.GetAuthHeaders(),
-            (path) => HandleRomDownloadCompletion(path, game),
+            (_) => HandleRomDownloadCompletion(entryName, stagingFolder, systemFolder, game),
             game.Id.ToString(),
-            game.FileSizeBytes,
-            true);
+            game.FileSizeBytes);
 
         mainScene.GameListHandler.UpdateDetailsPanelButtons(game);
     }
 
-    private void HandleRomDownloadCompletion(string tempZipPath, Game game)
+    // The files arrive in a folder beside the system's games and are moved into place once all of
+    // them are there. They stay on one drive, so the move takes no time and no extra space.
+    private static string StagingFolderPrefix(Game game)
     {
-        appInstance.downloadManager.ReportDownloadStage(tempZipPath.GetFile(), "Extracting...");
-
-        GD.Print($"Download complete. Starting extraction for: {tempZipPath}");
-
-        string finalDir = appInstance.configManager.RomsPath.PathJoin(game.System.Slug);
-
-        if (!DirAccess.DirExistsAbsolute(finalDir))
-        {
-            DirAccess.MakeDirRecursiveAbsolute(finalDir);
-        }
-
-        string toolsDir = appInstance.configManager.ToolsPath;
-        string sevenZipPath = OS.HasFeature("windows")
-            ? System.IO.Path.Combine(toolsDir, "7zip", "windows", "7za.exe")
-            : System.IO.Path.Combine(toolsDir, "7zip", "linux", "7zz");
-
-        string globalTempZip = ProjectSettings.GlobalizePath(tempZipPath);
-        string globalFinalDir = ProjectSettings.GlobalizePath(finalDir);
-        bool isLinux = OS.HasFeature("linux") || OS.GetName() == "Linux" || OS.GetName() == "X11" || OS.GetName() == "Wayland";
-
-        bool isFolderGame = RomLocation.IsFolderGame(game);
-        string gameFolderInZip = isFolderGame ? RomLocation.Normalized(game.RomFullPath) : null;
-        string gameFolderName = game.LocalFilename;
-
-        System.Threading.Tasks.Task.Run(() =>
-        {
-            bool extractionSucceeded = isFolderGame
-                ? ExtractFolderGame(sevenZipPath, globalTempZip, globalFinalDir, gameFolderInZip, gameFolderName, isLinux)
-                : ExtractDownloadedRom(sevenZipPath, globalTempZip, globalFinalDir, isLinux);
-
-            Callable.From(() => HandleExtractionFinished(tempZipPath, game, extractionSucceeded)).CallDeferred();
-        });
+        return $".downloading-{game.Id}-";
     }
 
-    private const string ArchiveRomsFolder = "roms/";
-
-    private static bool ExtractDownloadedRomWithoutTools(string globalTempZip, string globalFinalDir)
+    // What a closed or crashed RomBox left of an earlier download of this game.
+    private static void RemoveAbandonedDownloads(string systemFolder, Game game)
     {
-        using var archive = System.IO.Compression.ZipFile.OpenRead(globalTempZip);
-        int extractedCount = 0;
-
-        foreach (var entry in archive.Entries)
+        foreach (string abandonedFolder in System.IO.Directory.GetDirectories(systemFolder, StagingFolderPrefix(game) + "*"))
         {
-            if (string.IsNullOrEmpty(entry.Name) || !entry.FullName.StartsWith(ArchiveRomsFolder, System.StringComparison.OrdinalIgnoreCase))
+            try
             {
-                continue;
+                System.IO.Directory.Delete(abandonedFolder, true);
             }
 
-            System.IO.Compression.ZipFileExtensions.ExtractToFile(entry, System.IO.Path.Combine(globalFinalDir, entry.Name), true);
-            extractedCount++;
-        }
-
-        GD.Print($"Extracted {extractedCount} files from {globalTempZip} to {globalFinalDir}");
-        return extractedCount > 0;
-    }
-
-    private bool ExtractDownloadedRom(string sevenZipPath, string globalTempZip, string globalFinalDir, bool isLinux)
-    {
-        try
-        {
-            if (OS.HasFeature("android") || OS.HasFeature("macos"))
+            catch (System.Exception deleteException)
             {
-                return ExtractDownloadedRomWithoutTools(globalTempZip, globalFinalDir);
+                GD.PrintErr($"Could not remove {abandonedFolder}: {deleteException.Message}");
             }
-
-            if (isLinux)
-            {
-                RunProcessToCompletion("chmod", new string[] { "+x", sevenZipPath });
-            }
-
-            string[] arguments = { "e", globalTempZip, $"-o{globalFinalDir}", "roms/*", "-r", "-y" };
-
-            int exitCode = RunProcessToCompletion(sevenZipPath, arguments);
-
-            if (exitCode != 0)
-            {
-                GD.PrintErr($"Failed to extract zip file. 7zip exit code: {exitCode}");
-                return false;
-            }
-
-            GD.Print($"Successfully extracted {globalTempZip} to {globalFinalDir}");
-
-            if (isLinux)
-            {
-                RunProcessToCompletion("chmod", new string[] { "-R", "a+rwx", globalFinalDir });
-            }
-
-            return true;
-        }
-        catch (System.Exception extractionException)
-        {
-            GD.PrintErr($"Error extracting zip file: {extractionException.Message}");
-            return false;
         }
     }
 
     // A game that is a folder of its own (a PS3 or PS4 folder copy, an extracted disc, a Switch
-    // game with its update and add-on files) keeps its folders: it is unpacked whole beside the system's games, then its folder is moved into place
-    // as <system folder>/<game folder>. The zip names each file by its path in the library.
-    private bool ExtractFolderGame(string sevenZipPath, string globalTempZip, string globalFinalDir, string gameFolderInZip, string gameFolderName, bool isLinux)
+    // game with its update and add-on files) keeps its folders. Any other game's files sit side by side.
+    private static string PathInsideGame(Game game, RomFile file)
     {
-        string stagingFolder = System.IO.Path.Combine(globalFinalDir, ".unpacking-" + gameFolderName);
-        string targetFolder = System.IO.Path.Combine(globalFinalDir, gameFolderName);
+        if (!RomLocation.IsFolderGame(game) || string.IsNullOrEmpty(file.FilePath))
+        {
+            return file.FileName;
+        }
 
+        string gameFolder = RomLocation.Normalized(game.RomFullPath) + "/";
+        string fileFolder = RomLocation.Normalized(file.FilePath) + "/";
+
+        return fileFolder.StartsWith(gameFolder, System.StringComparison.Ordinal)
+            ? System.IO.Path.Combine(fileFolder.Substring(gameFolder.Length), file.FileName)
+            : file.FileName;
+    }
+
+    private void HandleRomDownloadCompletion(string entryName, string stagingFolder, string systemFolder, Game game)
+    {
+        bool isFolderGame = RomLocation.IsFolderGame(game);
+        string gameFolder = isFolderGame ? RomLocation.FolderFor(appInstance.configManager, game) : null;
+
+        System.Threading.Tasks.Task.Run(() =>
+        {
+            bool movedIntoPlace = MoveDownloadIntoPlace(stagingFolder, systemFolder, gameFolder);
+
+            Callable.From(() => HandleGameInPlace(entryName, game, movedIntoPlace)).CallDeferred();
+        });
+    }
+
+    private static bool MoveDownloadIntoPlace(string stagingFolder, string systemFolder, string gameFolder)
+    {
         try
         {
-            if (System.IO.Directory.Exists(stagingFolder))
+            if (gameFolder != null)
             {
-                System.IO.Directory.Delete(stagingFolder, true);
-            }
-
-            System.IO.Directory.CreateDirectory(stagingFolder);
-
-            if (OS.HasFeature("android") || OS.HasFeature("macos"))
-            {
-                System.IO.Compression.ZipFile.ExtractToDirectory(globalTempZip, stagingFolder, true);
-            }
-
-            else
-            {
-                if (isLinux)
+                if (System.IO.Directory.Exists(gameFolder))
                 {
-                    RunProcessToCompletion("chmod", new string[] { "+x", sevenZipPath });
+                    System.IO.Directory.Delete(gameFolder, true);
                 }
 
-                int exitCode = RunProcessToCompletion(sevenZipPath, new[] { "x", globalTempZip, $"-o{stagingFolder}", "-y" });
-
-                if (exitCode != 0)
-                {
-                    GD.PrintErr($"Failed to extract {globalTempZip}. 7zip exit code: {exitCode}");
-                    return false;
-                }
+                System.IO.Directory.Move(stagingFolder, gameFolder);
+                GD.Print($"Downloaded the game folder {gameFolder}");
+                return true;
             }
 
-            string unpackedGameFolder = System.IO.Path.Combine(stagingFolder, gameFolderInZip.Replace('/', System.IO.Path.DirectorySeparatorChar));
-
-            if (!System.IO.Directory.Exists(unpackedGameFolder))
+            foreach (string downloadedFile in System.IO.Directory.GetFiles(stagingFolder))
             {
-                // A library laid out differently: the game's folder by its name, wherever it is.
-                unpackedGameFolder = System.IO.Directory.GetDirectories(stagingFolder, gameFolderName, System.IO.SearchOption.AllDirectories).FirstOrDefault();
+                string finalPath = System.IO.Path.Combine(systemFolder, System.IO.Path.GetFileName(downloadedFile));
+                System.IO.File.Move(downloadedFile, finalPath, true);
+                GD.Print($"Downloaded {finalPath}");
             }
 
-            if (unpackedGameFolder == null)
-            {
-                GD.PrintErr($"{globalTempZip} holds no folder named {gameFolderName}.");
-                return false;
-            }
-
-            if (System.IO.Directory.Exists(targetFolder))
-            {
-                System.IO.Directory.Delete(targetFolder, true);
-            }
-
-            System.IO.Directory.Move(unpackedGameFolder, targetFolder);
-            GD.Print($"Unpacked the game folder {gameFolderName} to {targetFolder}");
-
-            if (isLinux)
-            {
-                RunProcessToCompletion("chmod", new string[] { "-R", "a+rwx", targetFolder });
-            }
-
+            System.IO.Directory.Delete(stagingFolder, true);
             return true;
         }
 
-        catch (System.Exception extractionException)
+        catch (System.Exception moveException)
         {
-            GD.PrintErr($"Error unpacking the game folder {gameFolderName}: {extractionException.Message}");
+            GD.PrintErr($"Could not move the download in {stagingFolder} into place: {moveException.Message}");
             return false;
         }
-
-        finally
-        {
-            try
-            {
-                if (System.IO.Directory.Exists(stagingFolder))
-                {
-                    System.IO.Directory.Delete(stagingFolder, true);
-                }
-            }
-
-            catch (System.Exception cleanupException)
-            {
-                GD.PrintErr($"Could not remove {stagingFolder}: {cleanupException.Message}");
-            }
-        }
-    }
-
-    private static int RunProcessToCompletion(string executablePath, string[] arguments)
-    {
-        var startInfo = new System.Diagnostics.ProcessStartInfo
-        {
-            FileName = executablePath,
-            UseShellExecute = false,
-            CreateNoWindow = true
-        };
-
-        foreach (var argument in arguments)
-        {
-            startInfo.ArgumentList.Add(argument);
-        }
-
-        using var process = System.Diagnostics.Process.Start(startInfo);
-
-        process.WaitForExit();
-
-        return process.ExitCode;
     }
 
     private string SevenZipPath => OS.HasFeature("windows")
@@ -294,13 +186,13 @@ public class MainSceneDownloadHandler
 
     // A PC game's download is the archive of its folder. It is unpacked into the game's own
     // folder and the archive is removed, so the game takes its space once.
-    private void InstallDownloadedPcGame(string tempZipPath, Game game)
+    private void InstallDownloadedPcGame(string entryName, Game game)
     {
         string archivePath = RomLocation.For(appInstance.configManager, game);
         string installFolder = PcGames.InstallFolder(appInstance.configManager, game);
         string sevenZipPath = ProjectSettings.GlobalizePath(SevenZipPath);
 
-        appInstance.downloadManager.ReportDownloadStage(tempZipPath.GetFile(), "Installing...");
+        appInstance.downloadManager.ReportDownloadStage(entryName, "Installing...");
         installingPcGameIds.Add(game.Id);
 
         System.Threading.Tasks.Task.Run(() =>
@@ -325,7 +217,7 @@ public class MainSceneDownloadHandler
             Callable.From(() =>
             {
                 installingPcGameIds.Remove(game.Id);
-                appInstance.downloadManager.CloseDeferredDownload(tempZipPath.GetFile(), installed);
+                appInstance.downloadManager.CloseDeferredDownload(entryName, installed);
                 mainScene.GameListHandler.UpdateDetailsPanelButtons(mainScene.GameListHandler.currentlySelectedGame ?? game);
                 mainScene.GameListHandler.RefreshGameList();
             }).CallDeferred();
@@ -369,21 +261,15 @@ public class MainSceneDownloadHandler
         });
     }
 
-    private void HandleExtractionFinished(string tempZipPath, Game game, bool extractionSucceeded)
+    private void HandleGameInPlace(string entryName, Game game, bool movedIntoPlace)
     {
-        if (Godot.FileAccess.FileExists(tempZipPath))
+        if (movedIntoPlace && PcGames.IsPcGame(game))
         {
-            DirAccess.RemoveAbsolute(tempZipPath);
-            GD.Print($"Deleted temporary file: {tempZipPath}");
-        }
-
-        if (extractionSucceeded && PcGames.IsPcGame(game))
-        {
-            InstallDownloadedPcGame(tempZipPath, game);
+            InstallDownloadedPcGame(entryName, game);
             return;
         }
 
-        appInstance.downloadManager.CloseDeferredDownload(tempZipPath.GetFile(), extractionSucceeded);
+        appInstance.downloadManager.CloseDeferredDownload(entryName, movedIntoPlace);
 
         mainScene.GameListHandler.UpdateDetailsPanelButtons(game);
         mainScene.GameListHandler.RefreshGameList();

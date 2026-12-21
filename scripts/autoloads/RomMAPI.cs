@@ -381,25 +381,16 @@ public partial class RomMAPI : Node
         return null;
     }
 
-    public string GetRomDownloadUrl(Game game)
+    // One file of a game, sent as it is in the library. Asking for several files at once, or for
+    // the whole game, would get them wrapped in a zip.
+    public string GetRomFileContentUrl(Game game, RomFile file)
     {
-        if (game == null)
+        if (game == null || string.IsNullOrEmpty(file?.FileName))
         {
             return null;
         }
 
-        return $"{apiHostUrl}/api/roms/download?rom_ids={game.Id}";
-    }
-
-    // A game made of one file is sent as that file, with no zip around it.
-    public string GetRomFileContentUrl(Game game, string fileName)
-    {
-        if (game == null || string.IsNullOrEmpty(fileName))
-        {
-            return null;
-        }
-
-        return $"{apiHostUrl}/api/roms/{game.Id}/content/{System.Uri.EscapeDataString(fileName)}";
+        return $"{apiHostUrl}/api/roms/{game.Id}/content/{System.Uri.EscapeDataString(file.FileName)}?file_ids={file.Id}";
     }
 
     public string[] GetAuthHeaders()

@@ -820,6 +820,16 @@ public partial class MainScene : Control
                 }
 
                 break;
+            case "download":
+                // Downloads the selected game whatever its button says, then waits --ui-capture-wait=<seconds>.
+                DownloadHandler.DownloadGame(GameListHandler.currentlySelectedGame);
+
+                if (double.TryParse(CaptureArgument("--ui-capture-wait="), out double downloadWaitSeconds))
+                {
+                    await ToSignal(GetTree().CreateTimer(downloadWaitSeconds), SceneTreeTimer.SignalName.Timeout);
+                }
+
+                break;
             case "jump": OpenSystemJumpPopup(); break;
             case "carousel": CaptureGameListView(0, 3); break;
             case "glyphs": SimulateControllerInput(); break;
