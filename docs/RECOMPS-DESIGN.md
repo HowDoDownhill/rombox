@@ -194,9 +194,15 @@ holds everything the kits share, so a new kit's recipe is its family, its `input
   RomBox reads until the first progress line arrives. The kit's `--progress-file` is unused: the
   lines carry the same.
 - `network` in recomp.json names what keeps the game's network on this PC: `solo_arg`, an argument
-  the modes carry, or `solo_env`, variables to set. RomBox starts the game with it, so Windows
-  Firewall asks nothing, and shows Online Play under Options, Recomp Settings. On, the game starts
-  without it. The choice is kept in the install record. A game with no online play has neither key.
+  the modes carry, `solo_env`, variables to set, or `solo_ini`, a settings key with a solo and an
+  online value. RomBox shows Online Play under Options, Recomp Settings. Since 1.6.8 it is on until
+  the player turns it off: the game starts without the solo argument and without the solo
+  variables, also when the mode's own `env` sets them, and the settings key gets its online value.
+  Windows Firewall may then ask once whether the game may use the network. Off, the game starts
+  with them, and Windows Firewall asks nothing. The choice is kept in the install record as
+  `online`; a record without it has online play on. Records from 1.6.6 and 1.6.7 hold `false` from
+  the old default and keep it. `network.enabled` is the kit's default for other launchers, and
+  RomBox ignores it. A game with no online play has none of these keys.
 - Exit codes: 0 done, 1 unexpected error, 2 wrong command line, 10 game missing, 11 wrong game
   files, 12 title update missing, 20 tool missing, 21 download failed, 30 build failed, 40 too
   little disk space. The family gives each a sentence that says what happened and what to do.

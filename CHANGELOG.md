@@ -1,3 +1,9 @@
+RomBox - Version 1.6.8 Changelog
+
+🔧 Changes
+
+    Online Play Starts On: Recomps you install from now on start with Online Play on, so you can join and host games right away. The first time such a game starts, Windows may ask whether it can use your network. Choose Allow to play with other PCs. To keep a game on your own PC, turn Online Play off under Options, Recomp Settings. Games you have already installed keep the setting they have.
+
 RomBox - Version 1.6.7 Changelog
 
 ✨ New Features

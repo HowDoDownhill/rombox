@@ -266,7 +266,7 @@ public static class RecompSetup
 
     public static void SetOnlinePlay(ConfigManager configManager, RecompInstallRecord record, bool on)
     {
-        record.OnlinePlay = on;
+        record.OnlineChoice = on;
         RecompInstaller.WriteRecord(configManager, record);
     }
 
@@ -493,6 +493,18 @@ public static class RecompSetup
             foreach (var variable in modeEnvironment)
             {
                 startEnvironment[variable.Key] = variable.Value;
+            }
+        }
+
+        // With online play on, the variables that keep the game on this PC are left out, also
+        // when the mode itself sets them for launchers that don't read the network block.
+        if (manifest != null && record.OnlinePlay && startEnvironment != null && manifest.SoloEnvironment.Keys.Any(startEnvironment.ContainsKey))
+        {
+            startEnvironment = (JsonObject)startEnvironment.DeepClone();
+
+            foreach (string soloKey in manifest.SoloEnvironment.Keys)
+            {
+                startEnvironment.Remove(soloKey);
             }
         }
 

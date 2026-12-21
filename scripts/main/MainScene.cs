@@ -567,6 +567,11 @@ public partial class MainScene : Control
             Show($"setup step \"{plan.PrepareLabel}\" (timeout {plan.PrepareTimeout.TotalMinutes:0} min, done when {string.Join(", ", plan.PrepareDoneFiles)})", plan.Prepare);
         }
 
+        if (plan.HasOnlinePlay)
+        {
+            GD.Print($"[Recomps] plan {recompId}: online play {(record.OnlinePlay ? "on" : "off")}{(record.OnlineChoice == null ? ", as nobody has changed it" : ", as the player set it")}");
+        }
+
         Show("start", plan.Start);
         GD.Print($"[Recomps] plan {recompId}: exit messages for codes {string.Join(", ", plan.ExitMessages.Keys)}");
         return failure == null;

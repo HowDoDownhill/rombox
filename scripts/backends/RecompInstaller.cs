@@ -48,9 +48,16 @@ public class RecompInstallRecord
     // whose result file lists several.
     [JsonPropertyName("mode")] public string Mode { get; set; }
 
-    // The player turned the game's online play on. Off, its network stays on this PC, and Windows
-    // Firewall asks nothing.
-    [JsonPropertyName("online")] public bool OnlinePlay { get; set; }
+    // The player's choice of online play, or null when they haven't made one. Records written by
+    // 1.6.6 and 1.6.7 always hold true or false, and keep it. A missing value is left out of the
+    // file, so an older RomBox still reads the record.
+    [JsonPropertyName("online")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public bool? OnlineChoice { get; set; }
+
+    // Online play is on unless the player turned it off. Off, the game's network stays on this PC,
+    // and Windows Firewall asks nothing.
+    [JsonIgnore] public bool OnlinePlay => OnlineChoice ?? true;
 }
 
 // Installs, updates, removes and starts recomps from their GitHub releases, without RecompLauncher.
@@ -368,7 +375,7 @@ public static class RecompInstaller
 
             record.PreparedStamp = previous?.PreparedStamp;
             record.Parts = previous?.Parts;
-            record.OnlinePlay = previous?.OnlinePlay ?? false;
+            record.OnlineChoice = previous?.OnlineChoice;
             record.Mode = previous?.Mode;
             WriteRecord(configManager, record);
             GD.Print($"[Recomps] installed {recomp.Id} {recomp.ReleaseTag}: {releaseFiles.Count} file(s), starts {record.Program ?? "from its manifest"}{(throughProton ? " through Proton" : "")}.");
