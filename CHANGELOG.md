@@ -1,14 +1,8 @@
 RomBox - Version 1.6.5 Changelog
 
-✨ New Features
-
-    Black Ops II on PC: RomBox can now build the Black Ops II recomp on your PC from your own Xbox 360 copy of the game and its Title Update 18. Pick Get a Recomp on the game, then press Play. The first Play takes about 35 minutes and needs about 25 GB of free space. After that, Play asks for Zombies, Multiplayer or Campaign. Windows only.
-    Setup Progress: While a recomp is being set up, RomBox shows how far along it is. Press Y to see everything the setup prints.
-
 🐛 Fixes
 
     Requests Show What You Have: Game Requests now puts an In Your Library tag on every game your library holds and says which console it is on. Before, it missed any game your server hadn't linked to the IGDB game database. You can still request one of those games for a console you don't have it on. Recently added games show their covers.
-    Missing Recomps: Some games didn't show their recomp because your server names the game a little differently, such as Black Ops 2 for Black Ops II. RomBox now also checks the name of the game's file.
     Games Changed on the Server: A download failed when the game's files had been moved or replaced on the server since RomBox last read them. RomBox now gets the current list of files before each download.
     Failed Downloads: RomBox now tells you when a game didn't finish downloading, so you can try it again.
 
