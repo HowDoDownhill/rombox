@@ -1,5 +1,73 @@
 {
  "families": {
+  "build-kit": {
+   "fullscreen": "Each mode in the kit's recomp.json carries the arguments for full-screen play.",
+   "prepare": {
+    "args": [
+     "--game-files",
+     "{game_folder}",
+     "--work",
+     "{install}/work",
+     "--out",
+     "{install}/build",
+     "--tools",
+     "{tools}",
+     "--accept-msvc-license",
+     "--portable-only"
+    ],
+    "confirm": "RomBox builds this game on your PC from your own copy. That takes 10 to 30 minutes and about 25 GB of disk space, and it happens once. The build downloads Microsoft's compiler tools. By choosing Build It you accept Microsoft's licence terms for them.",
+    "cwd": "{install}",
+    "done": [
+     "{install}/build/recomp.json"
+    ],
+    "env": {
+     "PYTHONUNBUFFERED": "1"
+    },
+    "exit_codes": {
+     "1": "The build stopped with an error. Press Play to try again.",
+     "10": "The build couldn't find the game. It needs your disc image of the game, or the folder extracted from one.",
+     "11": "Your copy of the game is a different version from the one this recomp is built from, so the build can't use it.",
+     "12": "The build couldn't find the game's title update. Put it in a folder named update beside the game in your library.",
+     "2": "The build couldn't start. Move RomBox to a folder with no spaces in its path, then press Play again.",
+     "20": "A tool the build needs is missing and couldn't be downloaded. Check your internet connection and press Play again.",
+     "21": "A download for the build failed. Check your internet connection and press Play again. Finished downloads are kept.",
+     "30": "The build failed partway. Press Play to try again. It carries on from where it stopped.",
+     "40": "There isn't enough free disk space to build the game. Free up about 25 GB and press Play again.",
+     "50": "The build was stopped. Press Play to carry on from where it stopped.",
+     "51": "The game is already being built in another window. Wait for that to finish, then press Play."
+    },
+    "keeps_copy": true,
+    "label": "This takes 10 to 30 minutes",
+    "program": "Unattended build.cmd",
+    "stages": {
+     "build": "Building the game",
+     "check": "Checking the build tools",
+     "disk-space": "Checking the free disk space",
+     "game-files": "Checking your game files",
+     "manifest": "Finishing",
+     "tools": "Downloading the build tools"
+    },
+    "start_after": false,
+    "steps": {
+     "build-windows": "Compiling the game",
+     "build-windows-campaign": "Compiling the campaign",
+     "codegen": "Turning the game's code into C++",
+     "codegen-campaign": "Turning the campaign's code into C++",
+     "decrypt": "Checking your game",
+     "game": "Unpacking your game",
+     "icons": "Making the icons",
+     "layout-windows": "Putting the game together",
+     "shaders": "Preparing the graphics",
+     "shaders-campaign": "Preparing the campaign's graphics",
+     "source": "Copying the source"
+    },
+    "timeout": 14400,
+    "version": "{release}"
+   },
+   "start": {
+    "manifest": "{install}/build/recomp.json"
+   }
+  },
   "n64recomp": {
    "files": [
     {
@@ -182,6 +250,37 @@
    "vars": {
     "game_id": "bmhero"
    }
+  },
+  "bo2-360-nx": {
+   "family": "build-kit",
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    },
+    {
+     "id": "tu",
+     "name": "tu*",
+     "role": "update"
+    },
+    {
+     "id": "addons",
+     "role": "dlc"
+    }
+   ],
+   "prepare": {
+    "exit_codes": {
+     "10": "The build couldn't find Black Ops II. It needs your Xbox 360 disc image of the game, or the folder extracted from one.",
+     "11": "Your copy of Black Ops II or its title update is a different version from the one this recomp is built from. It needs the Xbox 360 game with Title Update 18.",
+     "12": "The build couldn't find Title Update 18. Put the file tu00000002_00000000 in a folder named update beside the game in your library."
+    },
+    "requires": [
+     "{input:game}",
+     "{input:tu}"
+    ]
+   },
+   "rating": "gold",
+   "rating_note": "The first Play builds the game on your PC, which takes 10 to 30 minutes and downloads build tools. After that Play asks for Zombies, Multiplayer or Campaign and goes straight in."
   },
   "cbfd-recompiled": {
    "config": [
