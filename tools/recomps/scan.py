@@ -5,7 +5,7 @@
 The free tier allows 500 lookups a day at 4 a minute. GitHub starts the hourly run only a few
 times a day, so each run looks up as many checksums as fit in --minutes (default 25), up to what
 VirusTotal says is left of the day, less --keep (default 10) for the list's rebuilds. --max sets a
-fixed number instead. Order:
+fixed number instead. The recomps RomBox offers (offered.json) go ahead of everything. Order:
   1. files never looked up ("pending"): first those RecompLauncher's list says passed its own
      check, as they are the likeliest to become playable; Windows files ahead of the rest; most-
      starred recomps first. RecompLauncher's results only set the order: every file is looked up.
@@ -33,6 +33,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from recomps_lib import (BUILD, FINAL_SCANS, RECOMPLAUNCHER_LIST, SYSTEMS, USER_AGENT, VirusTotal,  # noqa: E402
                          cleared_hashes, fetch, promote, read_sources)
 from build_index import write_index  # noqa: E402
+from offer import offered_ids  # noqa: E402
 
 
 def passed_elsewhere():
@@ -116,7 +117,7 @@ def main():
         print(f"VirusTotal has {'an unknown number of' if left is None else left} lookup(s) left today; this run uses up to {budget}.")
 
     likely_clean = passed_elsewhere() if budget else set()
-    for _, file in files_to_check(index, today.toordinal(), set(args.first), likely_clean)[:budget]:
+    for _, file in files_to_check(index, today.toordinal(), set(args.first) | offered_ids(), likely_clean)[:budget]:
         result = virustotal.scan(file["sha256"])
         if virustotal.out_of_lookups:
             print("VirusTotal refused more lookups; the rest wait for the next run.")

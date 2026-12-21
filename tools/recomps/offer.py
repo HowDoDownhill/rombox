@@ -16,6 +16,7 @@ The build and scan jobs read and write that one.
 import argparse
 import json
 import sys
+from pathlib import Path
 
 # The keys that make a recomp installable. Without them RomBox has nothing to download.
 DOWNLOAD_KEYS = ("files", "next")
@@ -30,6 +31,12 @@ def read_offered(entries):
         else:
             offered[entry] = None
     return offered
+
+
+def offered_ids(path=Path(__file__).resolve().parents[2] / "web" / "recomps" / "offered.json"):
+    """The ids of the recomps RomBox offers. The list asks about these first."""
+    with open(path, encoding="utf-8") as handle:
+        return set(read_offered(json.load(handle).get("offered", [])))
 
 
 def offered_view(full, offered):

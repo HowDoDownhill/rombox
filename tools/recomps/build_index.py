@@ -38,6 +38,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from recomps_lib import (BUILD, ORIGINS, RELEASE_FIELDS, SYSTEMS, WEB, asset_pattern, choose_files,  # noqa: E402
                          cleared_hashes, forge, promote, read_sources, release_ready)
 from build_recipes import collect_recipes  # noqa: E402
+from offer import offered_ids  # noqa: E402
 
 PUBLISHED_INDEX = "https://howdodownhill.github.io/rombox/recomps/index-full.json"
 
@@ -224,11 +225,13 @@ def main():
     if args.only:
         listed = [(recomp_id, source) for recomp_id, source in listed if recomp_id in args.only]
 
-    # New recomps first, then the ones asked about longest ago.
+    # The recomps RomBox offers first, so a new release of one of our forks shows up on the next
+    # run. Then new recomps, then the ones asked about longest ago.
+    offered = offered_ids()
     def same_repo(recomp_id, source):
         app = previous_apps.get(recomp_id)
         return app is not None and app.get("repo") == source["repo"] and app.get("host") == source.get("host")
-    by_age = sorted(listed, key=lambda item: (same_repo(*item), (previous_apps.get(item[0]) or {}).get("checked", "")))
+    by_age = sorted(listed, key=lambda item: (item[0] not in offered, same_repo(*item), (previous_apps.get(item[0]) or {}).get("checked", "")))
     to_check = {recomp_id for recomp_id, _ in (by_age if args.max_checks is None else by_age[:args.max_checks])}
     today = datetime.date.today().isoformat()
 
