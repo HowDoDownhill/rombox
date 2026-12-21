@@ -61,6 +61,21 @@ def strings(value):
             yield from strings(item)
 
 
+def check_prepare_texts(name, prepare, errors):
+    """The parts of a setup step the player reads, in prepare and in a game's own prepare."""
+    for key in ("exit_codes", "stages", "steps"):
+        table = prepare.get(key, {})
+        if not isinstance(table, dict) or not all(isinstance(text, str) and text.strip() for text in table.values()):
+            errors.append(f"{name}: prepare.{key} must map each code, stage or step name to a text")
+    if not all(re.fullmatch(r"-?\d+", code) for code in prepare.get("exit_codes", {})):
+        errors.append(f"{name}: prepare.exit_codes keys must be exit codes")
+    if "confirm" in prepare and not (isinstance(prepare["confirm"], str) and prepare["confirm"].strip()):
+        errors.append(f"{name}: prepare.confirm must be the text the player agrees to")
+    for key in ("confirm_title", "confirm_button"):
+        if key in prepare and not (isinstance(prepare[key], str) and prepare[key].strip()):
+            errors.append(f"{name}: prepare.{key} must be a text")
+
+
 def check_setup(name, setup, allowed, errors):
     for key in setup:
         if key not in allowed:
@@ -107,14 +122,15 @@ def check_setup(name, setup, allowed, errors):
     for done in prepare.get("done", []):
         if not OWN_FOLDER.match(done):
             errors.append(f"{name}: prepare.done[] must start with {{install}} or {{data}}")
-    for key in ("exit_codes", "stages", "steps"):
-        table = prepare.get(key, {})
-        if not isinstance(table, dict) or not all(isinstance(text, str) and text.strip() for text in table.values()):
-            errors.append(f"{name}: prepare.{key} must map each code, stage or step name to a text")
-    if not all(re.fullmatch(r"-?\d+", code) for code in prepare.get("exit_codes", {})):
-        errors.append(f"{name}: prepare.exit_codes keys must be exit codes")
-    if "confirm" in prepare and not (isinstance(prepare["confirm"], str) and prepare["confirm"].strip()):
-        errors.append(f"{name}: prepare.confirm must be the text the player agrees to")
+    check_prepare_texts(name, prepare, errors)
+    for game in setup.get("games", []):
+        game_prepare = game.get("prepare", {})
+        # A game changes the texts of the shared step. What runs stays the same for every game.
+        if set(game_prepare) - {"confirm", "confirm_title", "confirm_button", "label", "exit_codes"}:
+            errors.append(f"{name}: games[].prepare may hold confirm, confirm_title, confirm_button, label and exit_codes")
+        check_prepare_texts(f"{name}: {game.get('name')}", game_prepare, errors)
+        if "mode" in game and not (isinstance(game["mode"], str) and setup.get("start", {}).get("manifest")):
+            errors.append(f"{name}: games[].mode is an entry of the result file, so it needs start.manifest")
     if not isinstance(prepare.get("start_after", True), bool):
         errors.append(f"{name}: prepare.start_after must be true or false")
     if not isinstance(prepare.get("requires", []), list) or not all(isinstance(text, str) for text in prepare.get("requires", [])):

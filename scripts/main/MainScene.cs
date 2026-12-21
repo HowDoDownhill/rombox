@@ -530,6 +530,16 @@ public partial class MainScene : Control
         if (plan.Prepare != null && plan.PrepareConfirm != null)
         {
             GD.Print($"[Recomps] plan {recompId}: asks first: {plan.PrepareConfirm}");
+
+            if (plan.PrepareConfirmTitle != null || plan.PrepareConfirmButton != null)
+            {
+                GD.Print($"[Recomps] plan {recompId}: under the title \"{plan.PrepareConfirmTitle}\", with the button \"{plan.PrepareConfirmButton}\"");
+            }
+        }
+
+        if (plan.GameModeId != null)
+        {
+            GD.Print($"[Recomps] plan {recompId}: this game is {plan.GameModeId} in the result file");
         }
 
         if (plan.Prepare != null && plan.PrepareStageLabels != null)
@@ -1099,7 +1109,12 @@ public partial class MainScene : Control
             GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame);
         }
 
-        gameList?.GrabFocus();
+        // The pick can open a question at once, such as whether to set a recomp up. The picker
+        // finishes closing after that, and the question keeps the focus.
+        if (!overlays.HasOverlay)
+        {
+            gameList?.GrabFocus();
+        }
     }
 
     private void OnEmulatorInstallationCompleted(string emulatorName, bool wasSuccessful)
@@ -2184,7 +2199,7 @@ public partial class MainScene : Control
         {
             if (plan?.Prepare != null && plan.PrepareConfirm != null)
             {
-                int answer = await overlays.ChooseAsync($"Build {record.ProjectName} on this PC?", new List<string> { "Build It", "Not Now" }, plan.PrepareConfirm);
+                int answer = await overlays.ChooseAsync(plan.PrepareConfirmTitle ?? $"Build {record.ProjectName} on this PC?", new List<string> { plan.PrepareConfirmButton ?? "Build It", "Not Now" }, plan.PrepareConfirm);
 
                 if (answer != 0)
                 {

@@ -219,6 +219,8 @@ holds everything the kits share, so a new kit's recipe is its family, its `input
 | `{tools}` | `recomps/_tools`, one folder for the build tools of every kit (5.1 GB for the first). Allowed only as an argument of `prepare`. Removing a recomp deletes it when no other installed recomp's setup uses `{tools}`. |
 | `{release}` | The installed release's tag. |
 
+| `prepare.confirm_title`, `prepare.confirm_button` | The question above the confirm text and the button that says yes. Without them: "Build <name> on this PC?" and Build It. |
+
 **Modes.** When the result file lists several modes, Play asks which one (Zombies, Multiplayer,
 Campaign), with the one played last on top, and remembers it in the install record (`mode`).
 
@@ -279,6 +281,31 @@ Merging a change there builds `recipes.json` and publishes it to gh-pages.
 
 A recipe only ever points at files inside the downloaded, checksum-verified release and the
 recomp's own folder. It cannot name a URL to download or a program outside the install.
+
+### Ready-made packages for several games (2026-12-20)
+
+COGBox plays four Xbox 360 Gears of War games from one install. Its fork's package holds a setup
+program, `CogBoxSetup.exe`, which downloads COGBox's own release and copies each game out of the
+player's disc image. Nothing compiles. The recipe is `recipes/cogbox.json`, and it uses two fields
+of a `games` entry. Both need RomBox 1.6.6.
+
+| Field | Meaning |
+| --- | --- |
+| `games[].mode` | The `id` in the result file's `modes` that is this game. The game the player pressed Play on starts, with no question. The setup step runs until the result file lists that mode, so each game is set up at its own first Play and the earlier ones stay. |
+| `games[].prepare` | What this game changes in `prepare`: `confirm`, `confirm_title`, `confirm_button`, `label` and `exit_codes`, merged key by key. |
+
+- **When the step runs.** `done` and `version` count for the whole recomp, and the mode for one game.
+  A new release of the package runs the step once more, at the next Play of any of its games; that
+  run renews COGBox for all of them.
+- **Exit code 0.** The setup ends with 0 when any game is ready. When the player's own game is
+  missing from the result, RomBox shows the message for code `0` in `prepare.exit_codes`.
+- **Firewall.** `--local-only-runtime` keeps the games' ports on 127.0.0.1. With upstream's own
+  runtime, Gears of War 3 and Judgment open a public port at their start and Windows shows a window
+  that needs a mouse.
+- **Saves.** Each game's `saves` lists its `user` folder and the `user-p2` to `user-p4` folders of
+  split-screen players. Removing COGBox keeps them and `settings.ini`.
+- **Setup programs in a release.** RomBox runs a release whose only program is named like an
+  installer. A program the recipe names in `prepare.program` is left in place for the setup step.
 
 ## Build order
 

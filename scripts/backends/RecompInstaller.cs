@@ -284,7 +284,7 @@ public static class RecompInstaller
             }
 
             appInstance.downloadManager?.ReportExternalTransferStage(transfer, LooksLikeInstaller(releaseFile.FileName) ? "Finish the installer" : "Unpacking");
-            string unpackedRoot = await UnpackAsync(appInstance, downloadPath, releaseFile.FileName, stagingPath);
+            string unpackedRoot = await UnpackAsync(appInstance, recomp, downloadPath, releaseFile.FileName, stagingPath);
 
             if (unpackedRoot == null)
             {
@@ -374,7 +374,7 @@ public static class RecompInstaller
 
     // Unpacks a release into the staging folder and returns the folder that holds its files. One
     // folder on top of everything is unwrapped, so the program lands in the recomp's own folder.
-    private static async Task<string> UnpackAsync(AppInstance appInstance, string downloadPath, string releaseFileName, string stagingPath)
+    private static async Task<string> UnpackAsync(AppInstance appInstance, CatalogRecomp recomp, string downloadPath, string releaseFileName, string stagingPath)
     {
         ReleaseKind kind = KindOf(releaseFileName);
         bool unpacked;
@@ -437,8 +437,10 @@ public static class RecompInstaller
         string root = UnwrapTopFolder(stagingPath);
 
         // Some releases are an archive that holds only an installer. It is run like an installer
-        // that was downloaded on its own.
-        if (kind != ReleaseKind.Installer && OperatingSystem.IsWindows() && InstallerInside(root) is string innerInstaller)
+        // that was downloaded on its own. A program the recomp's setup runs as its own step, such as
+        // CogBoxSetup.exe, stays where it is and runs at the first Play.
+        if (kind != ReleaseKind.Installer && OperatingSystem.IsWindows() && InstallerInside(root) is string innerInstaller
+            && !RecompSetup.IsSetupStepProgram(recomp, Path.GetFileName(innerInstaller)))
         {
             string innerName = Path.GetFileName(innerInstaller);
             string innerCopy = Path.Combine(Path.GetDirectoryName(stagingPath), Path.GetFileName(stagingPath) + "-inner" + Path.GetExtension(innerName));
