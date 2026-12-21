@@ -381,25 +381,33 @@ public partial class RomMAPI : Node
         return null;
     }
 
-    public string GetRomDownloadUrl(Game game)
+    // One game as the server has it now, or null when it couldn't be asked within a few seconds.
+    public async Task<Game> TryGetGameAsync(int gameId)
     {
-        if (game == null)
+        try
         {
-            return null;
+            using var timeout = new CancellationTokenSource(System.TimeSpan.FromSeconds(8));
+            GameResponse answer = (await GetJsonAsync($"/api/roms?rom_ids={gameId}&limit=1&{GameListOptions}", RommJsonContext.Default.GameResponse, timeout.Token)).Value;
+            return answer?.Games?.FirstOrDefault(game => game.Id == gameId);
         }
 
-        return $"{apiHostUrl}/api/roms/download?rom_ids={game.Id}";
+        catch (System.Exception exception)
+        {
+            GD.PrintErr($"Could not ask the server about game {gameId}: {exception.Message}");
+            return null;
+        }
     }
 
-    // A game made of one file is sent as that file, with no zip around it.
-    public string GetRomFileContentUrl(Game game, string fileName)
+    // One file of a game, sent as it is in the library. Asking for several files at once, or for
+    // the whole game, would get them wrapped in a zip.
+    public string GetRomFileContentUrl(Game game, RomFile file)
     {
-        if (game == null || string.IsNullOrEmpty(fileName))
+        if (game == null || string.IsNullOrEmpty(file?.FileName))
         {
             return null;
         }
 
-        return $"{apiHostUrl}/api/roms/{game.Id}/content/{System.Uri.EscapeDataString(fileName)}";
+        return $"{apiHostUrl}/api/roms/{game.Id}/content/{System.Uri.EscapeDataString(file.FileName)}?file_ids={file.Id}";
     }
 
     public string[] GetAuthHeaders()

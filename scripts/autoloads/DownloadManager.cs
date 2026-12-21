@@ -13,6 +13,10 @@ public partial class DownloadManager : Node
     [Signal]
     public delegate void DownloadCompletedEventHandler(string fileName, bool wasSuccessful);
 
+    // A game download that stopped by itself. One the player cancelled doesn't count.
+    [Signal]
+    public delegate void DownloadFailedEventHandler(string fileName);
+
     [Signal]
     public delegate void DownloadStageChangedEventHandler(string fileName, string stageDescription);
 
@@ -45,6 +49,15 @@ public partial class DownloadManager : Node
         public double secondsSinceDiagnosticsLog;
         public long bytesAtLastDiagnosticsLog;
         public bool callerClosesEntry;
+        public List<DownloadPart> parts;
+        public string stagingFolder;
+    }
+
+    // One file of a download: where it comes from and where it is written.
+    public class DownloadPart
+    {
+        public string Url;
+        public string DestinationPath;
     }
 
     private List<ActiveDownloadEntry> activeDownloadEntries = new List<ActiveDownloadEntry>();
@@ -155,76 +168,146 @@ public partial class DownloadManager : Node
 
         GD.Print($"[Download] starting file={downloadEntry.fileName} url={downloadUrl} expectedTotalBytes={expectedTotalBytes}");
 
-        _ = TransferToDestinationAsync(downloadEntry, downloadUrl, requestHeaders);
+        downloadEntry.parts = new List<DownloadPart> { new DownloadPart { Url = downloadUrl, DestinationPath = ProjectSettings.GlobalizePath(destinationFilePath) } };
+
+        _ = TransferToDestinationAsync(downloadEntry, requestHeaders);
     }
 
-    private async Task TransferToDestinationAsync(ActiveDownloadEntry downloadEntry, string downloadUrl, string[] requestHeaders)
+    // Downloads several files as one entry with one progress bar. The files are written below
+    // stagingFolder, which is handed to the callback when all of them are there and is removed
+    // when the download fails or is cancelled. The caller closes the entry with CloseDeferredDownload.
+    public void DownloadFiles(string entryName, List<DownloadPart> parts, string stagingFolder, string[] requestHeaders, System.Action<string> onDownloadComplete, string gameId, long expectedTotalBytes)
     {
-        string globalDestinationPath = ProjectSettings.GlobalizePath(downloadEntry.destinationPath);
+        var downloadEntry = new ActiveDownloadEntry
+        {
+            fileName = entryName,
+            destinationPath = stagingFolder,
+            stagingFolder = stagingFolder,
+            parts = parts,
+            completionCallback = onDownloadComplete,
+            gameId = gameId,
+            cancellationSource = new CancellationTokenSource(),
+            startedAtMilliseconds = Time.GetTicksMsec(),
+            totalBytes = expectedTotalBytes,
+            callerClosesEntry = true
+        };
+
+        activeDownloadEntries.Add(downloadEntry);
+
+        GD.Print($"[Download] starting file={entryName} files={parts.Count} expectedTotalBytes={expectedTotalBytes}");
+
+        _ = TransferToDestinationAsync(downloadEntry, requestHeaders);
+    }
+
+    private async Task TransferToDestinationAsync(ActiveDownloadEntry downloadEntry, string[] requestHeaders)
+    {
         var cancellationToken = downloadEntry.cancellationSource.Token;
 
         try
         {
-            using var requestMessage = new HttpRequestMessage(HttpMethod.Get, downloadUrl);
+            string failureReason = null;
 
-            ApplyRequestHeaders(requestMessage, requestHeaders);
-
-            using var responseMessage = await transferClient
-                .SendAsync(requestMessage, HttpCompletionOption.ResponseHeadersRead, cancellationToken)
-                .ConfigureAwait(false);
-
-            if (!responseMessage.IsSuccessStatusCode)
+            foreach (var part in downloadEntry.parts)
             {
-                MarkDownloadFinished(downloadEntry, false, $"HTTP {(int)responseMessage.StatusCode} {responseMessage.ReasonPhrase}");
-                return;
-            }
+                failureReason = await TransferPartAsync(downloadEntry, part, requestHeaders, cancellationToken).ConfigureAwait(false);
 
-            long declaredContentLength = responseMessage.Content.Headers.ContentLength ?? 0;
-
-            if (declaredContentLength > 0)
-            {
-                Interlocked.Exchange(ref downloadEntry.totalBytes, declaredContentLength);
-            }
-
-            GD.Print($"[Download] responseReceived file={downloadEntry.fileName} status={(int)responseMessage.StatusCode} contentLength={declaredContentLength} contentEncoding={string.Join(",", responseMessage.Content.Headers.ContentEncoding)}");
-
-            using var responseStream = await responseMessage.Content.ReadAsStreamAsync(cancellationToken).ConfigureAwait(false);
-            using var destinationStream = new System.IO.FileStream(globalDestinationPath, System.IO.FileMode.Create, System.IO.FileAccess.Write, System.IO.FileShare.Read, TransferBufferSizeBytes, true);
-
-            var transferBuffer = new byte[TransferBufferSizeBytes];
-            long bytesWritten = 0;
-
-            while (true)
-            {
-                int bytesRead = await responseStream.ReadAsync(transferBuffer, cancellationToken).ConfigureAwait(false);
-
-                if (bytesRead == 0)
+                if (failureReason != null)
                 {
                     break;
                 }
-
-                await destinationStream.WriteAsync(transferBuffer, 0, bytesRead, cancellationToken).ConfigureAwait(false);
-
-                bytesWritten += bytesRead;
-                Interlocked.Exchange(ref downloadEntry.bytesDownloaded, bytesWritten);
             }
 
-            await destinationStream.FlushAsync(cancellationToken).ConfigureAwait(false);
+            if (failureReason != null)
+            {
+                DeleteIncompleteDownload(downloadEntry);
+            }
 
-            long expectedBytes = Interlocked.Read(ref downloadEntry.totalBytes);
-            bool receivedWholeBody = expectedBytes <= 0 || bytesWritten == expectedBytes;
-
-            MarkDownloadFinished(downloadEntry, receivedWholeBody, receivedWholeBody ? null : $"expected {expectedBytes} bytes but received {bytesWritten}");
+            // Every file is closed by now, so whoever is told can open it.
+            MarkDownloadFinished(downloadEntry, failureReason == null, failureReason);
         }
         catch (System.OperationCanceledException)
         {
-            DeleteIncompleteFile(globalDestinationPath);
+            DeleteIncompleteDownload(downloadEntry);
             MarkDownloadFinished(downloadEntry, false, "cancelled");
         }
         catch (System.Exception transferException)
         {
-            DeleteIncompleteFile(globalDestinationPath);
+            DeleteIncompleteDownload(downloadEntry);
             MarkDownloadFinished(downloadEntry, false, transferException.Message);
+        }
+    }
+
+    // Writes one file and closes it. Returns why it failed, or null when the whole file arrived.
+    private static async Task<string> TransferPartAsync(ActiveDownloadEntry downloadEntry, DownloadPart part, string[] requestHeaders, CancellationToken cancellationToken)
+    {
+        using var requestMessage = new HttpRequestMessage(HttpMethod.Get, part.Url);
+
+        ApplyRequestHeaders(requestMessage, requestHeaders);
+
+        using var responseMessage = await transferClient
+            .SendAsync(requestMessage, HttpCompletionOption.ResponseHeadersRead, cancellationToken)
+            .ConfigureAwait(false);
+
+        if (!responseMessage.IsSuccessStatusCode)
+        {
+            return $"HTTP {(int)responseMessage.StatusCode} {responseMessage.ReasonPhrase}";
+        }
+
+        long declaredContentLength = responseMessage.Content.Headers.ContentLength ?? 0;
+        bool isOnlyPart = downloadEntry.parts.Count == 1;
+
+        if (declaredContentLength > 0 && isOnlyPart)
+        {
+            Interlocked.Exchange(ref downloadEntry.totalBytes, declaredContentLength);
+        }
+
+        GD.Print($"[Download] responseReceived file={System.IO.Path.GetFileName(part.DestinationPath)} status={(int)responseMessage.StatusCode} contentLength={declaredContentLength} contentEncoding={string.Join(",", responseMessage.Content.Headers.ContentEncoding)}");
+
+        using var responseStream = await responseMessage.Content.ReadAsStreamAsync(cancellationToken).ConfigureAwait(false);
+        using var destinationStream = new System.IO.FileStream(part.DestinationPath, System.IO.FileMode.Create, System.IO.FileAccess.Write, System.IO.FileShare.Read, TransferBufferSizeBytes, true);
+
+        var transferBuffer = new byte[TransferBufferSizeBytes];
+        long bytesWritten = 0;
+
+        while (true)
+        {
+            int bytesRead = await responseStream.ReadAsync(transferBuffer, cancellationToken).ConfigureAwait(false);
+
+            if (bytesRead == 0)
+            {
+                break;
+            }
+
+            await destinationStream.WriteAsync(transferBuffer, 0, bytesRead, cancellationToken).ConfigureAwait(false);
+
+            bytesWritten += bytesRead;
+            Interlocked.Add(ref downloadEntry.bytesDownloaded, bytesRead);
+        }
+
+        await destinationStream.FlushAsync(cancellationToken).ConfigureAwait(false);
+
+        long expectedBytes = declaredContentLength > 0 || !isOnlyPart ? declaredContentLength : Interlocked.Read(ref downloadEntry.totalBytes);
+
+        return expectedBytes <= 0 || bytesWritten == expectedBytes ? null : $"expected {expectedBytes} bytes but received {bytesWritten}";
+    }
+
+    private static void DeleteIncompleteDownload(ActiveDownloadEntry downloadEntry)
+    {
+        foreach (var part in downloadEntry.parts)
+        {
+            DeleteIncompleteFile(part.DestinationPath);
+        }
+
+        try
+        {
+            if (downloadEntry.stagingFolder != null && System.IO.Directory.Exists(downloadEntry.stagingFolder))
+            {
+                System.IO.Directory.Delete(downloadEntry.stagingFolder, true);
+            }
+        }
+        catch (System.Exception deleteException)
+        {
+            GD.PrintErr($"Could not remove incomplete download {downloadEntry.stagingFolder}: {deleteException.Message}");
         }
     }
 
@@ -317,8 +400,13 @@ public partial class DownloadManager : Node
         if (!downloadEntry.wasSuccessful)
         {
             GD.PrintErr($"Download failed: {downloadEntry.fileName} ({downloadEntry.failureReason}) after {elapsedSeconds:F1}s");
-            DeleteIncompleteFile(ProjectSettings.GlobalizePath(downloadEntry.destinationPath));
             EmitSignal(SignalName.DownloadCompleted, downloadEntry.fileName, false);
+
+            if (!string.IsNullOrEmpty(downloadEntry.gameId))
+            {
+                EmitSignal(SignalName.DownloadFailed, downloadEntry.fileName);
+            }
+
             return;
         }
 

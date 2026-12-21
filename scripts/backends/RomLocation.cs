@@ -34,7 +34,9 @@ public static class RomLocation
             // RPCS3, shadPS4 and Cemu are handed the program inside a PS3, PS4 or Wii U folder
             // copy, as the local library does. Eden is handed the base game file of a Switch folder,
             // and Xenia the disc image or program of an Xbox 360 folder.
-            return LocalLibraryScanner.FindDownloadedGameBootFile(systemSlug, folder) ?? folder;
+            return LocalLibraryScanner.FindDownloadedGameBootFile(systemSlug, folder)
+                ?? (Directory.Exists(folder) ? null : FileFromBeforeTheFolder(configManager, game))
+                ?? folder;
         }
 
         return Path.GetFullPath(Path.Combine(configManager.RomsPath, systemSlug, game.Files[0].FileName));
@@ -60,6 +62,18 @@ public static class RomLocation
 
         string gameFolder = Normalized(game.RomFullPath);
         return game.Files.Any(file => !string.IsNullOrEmpty(file.FilePath) && Normalized(file.FilePath) != gameFolder);
+    }
+
+    // The game's file from a download made while the library kept the game as a single file, before
+    // an update or add-on folder was put beside it. It sits among the system's other games.
+    public static string FileFromBeforeTheFolder(ConfigManager configManager, Game game)
+    {
+        string gameFolder = Normalized(game.RomFullPath);
+
+        return game.Files
+            .Where(file => !string.IsNullOrEmpty(file.FileName) && !string.IsNullOrEmpty(file.FilePath) && Normalized(file.FilePath) == gameFolder)
+            .Select(file => Path.GetFullPath(Path.Combine(configManager.RomsPath, game.System?.Slug ?? game.PlatformSlug, file.FileName)))
+            .FirstOrDefault(File.Exists);
     }
 
     // The folder a folder game is unpacked into.

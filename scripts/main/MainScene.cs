@@ -196,6 +196,7 @@ public partial class MainScene : Control
         };
 
         appInstance.downloadManager.DownloadCompleted += DownloadHandler.OnDownloadCompleted;
+        appInstance.downloadManager.DownloadFailed += DownloadHandler.OnDownloadFailed;
         appInstance.emulatorManager.EmulatorInstallationCompleted += OnEmulatorInstallationCompleted;
         appInstance.emulatorManager.EmulatorLaunchStateChanged += OnEmulatorLaunchStateChanged;
         AddChild(new GameOverlay { Name = "GameOverlay" });
@@ -907,6 +908,16 @@ public partial class MainScene : Control
             case "setup-failed":
                 ShowSetupFailure(CaptureArgument("--ui-capture-text=") ?? "The build failed partway. Press Play to try again. It carries on from where it stopped.");
                 break;
+            case "download":
+                // Downloads the selected game whatever its button says, then waits --ui-capture-wait=<seconds>.
+                DownloadHandler.DownloadGame(GameListHandler.currentlySelectedGame);
+
+                if (double.TryParse(CaptureArgument("--ui-capture-wait="), out double downloadWaitSeconds))
+                {
+                    await ToSignal(GetTree().CreateTimer(downloadWaitSeconds), SceneTreeTimer.SignalName.Timeout);
+                }
+
+                break;
             case "jump": OpenSystemJumpPopup(); break;
             case "carousel": CaptureGameListView(0, 3); break;
             case "glyphs": SimulateControllerInput(); break;
@@ -1019,6 +1030,7 @@ public partial class MainScene : Control
         if (appInstance.downloadManager != null && DownloadHandler != null)
         {
             appInstance.downloadManager.DownloadCompleted -= DownloadHandler.OnDownloadCompleted;
+            appInstance.downloadManager.DownloadFailed -= DownloadHandler.OnDownloadFailed;
         }
 
         if (appInstance.emulatorManager != null)

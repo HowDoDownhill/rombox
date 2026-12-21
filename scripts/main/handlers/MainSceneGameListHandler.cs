@@ -1880,6 +1880,11 @@ public partial class MainSceneGameListHandler
                 System.IO.Directory.Delete(folder, true);
             }
 
+            else if (RomLocation.FileFromBeforeTheFolder(appInstance.configManager, game) is string earlierFile)
+            {
+                System.IO.File.Delete(earlierFile);
+            }
+
             return;
         }
 
