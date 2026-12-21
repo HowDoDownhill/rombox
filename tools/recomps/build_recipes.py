@@ -123,6 +123,13 @@ def check_setup(name, setup, allowed, errors):
         if not OWN_FOLDER.match(done):
             errors.append(f"{name}: prepare.done[] must start with {{install}} or {{data}}")
     check_prepare_texts(name, prepare, errors)
+    parts = prepare.get("parts")
+    if parts is not None:
+        listed = parts.get("list") if isinstance(parts, dict) else None
+        if not isinstance(listed, list) or len(listed) < 2 or not all(isinstance(part, dict) and part.get("id") and part.get("name") for part in listed):
+            errors.append(f"{name}: prepare.parts.list must hold two or more parts, each with an id and a name")
+        elif not any("{parts}" in str(argument) for argument in parts.get("args", [])):
+            errors.append(f"{name}: prepare.parts.args must pass {{parts}} to the setup step")
     for game in setup.get("games", []):
         game_prepare = game.get("prepare", {})
         # A game changes the texts of the shared step. What runs stays the same for every game.

@@ -40,6 +40,10 @@ public class RecompInstallRecord
     // Set once the recomp's one-time setup step has finished, to the version of the step that ran.
     [JsonPropertyName("prepared")] public string PreparedStamp { get; set; }
 
+    // The parts of the game the setup step built, such as zm for Zombies, when the player picked
+    // some of them. Empty when it built the whole game.
+    [JsonPropertyName("parts")] public List<string> Parts { get; set; }
+
     // The way into the game the player picked last, such as zm for Zombies, for a built game
     // whose result file lists several.
     [JsonPropertyName("mode")] public string Mode { get; set; }
@@ -345,6 +349,7 @@ public static class RecompInstaller
             }
 
             record.PreparedStamp = previous?.PreparedStamp;
+            record.Parts = previous?.Parts;
             record.Mode = previous?.Mode;
             WriteRecord(configManager, record);
             GD.Print($"[Recomps] installed {recomp.Id} {recomp.ReleaseTag}: {releaseFiles.Count} file(s), starts {record.Program ?? "from its manifest"}{(throughProton ? " through Proton" : "")}.");

@@ -17,6 +17,16 @@
   ],
   "prepare": {
     "requires": ["{input:game}", "{input:tu}"],
+    "confirm": "RomBox builds Black Ops II on your PC from your own copy, once. You can build everything, or start with one part and add the others later. Everything needs about 25 GB of free disk space, one part about 15 GB. The build downloads Microsoft's compiler tools. By choosing what to build you accept Microsoft's licence terms for them.",
+    "parts": {
+      "args": ["--modes", "{parts}"],
+      "all_note": "about 30 minutes",
+      "list": [
+        { "id": "zm", "name": "Zombies", "note": "about 10 minutes" },
+        { "id": "mp", "name": "Multiplayer", "note": "about 15 minutes" },
+        { "id": "cp", "name": "Campaign", "note": "about 20 minutes" }
+      ]
+    },
     "exit_codes": {
       "10": "The build couldn't find Black Ops II. It needs your Xbox 360 disc image of the game, or the folder extracted from one.",
       "11": "Your copy of Black Ops II or its title update is a different version from the one this recomp is built from. It needs the Xbox 360 game with Title Update 18.",

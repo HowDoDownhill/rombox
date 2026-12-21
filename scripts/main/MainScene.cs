@@ -537,6 +537,11 @@ public partial class MainScene : Control
             }
         }
 
+        if (plan.Parts.Count > 0)
+        {
+            GD.Print($"[Recomps] plan {recompId}: parts: {string.Join(", ", plan.Parts.Select(part => part.Id))}; wanted: {(plan.ChosenParts == null ? "all" : string.Join(", ", plan.ChosenParts))}");
+        }
+
         if (plan.GameModeId != null)
         {
             GD.Print($"[Recomps] plan {recompId}: this game is {plan.GameModeId} in the result file");
@@ -581,6 +586,12 @@ public partial class MainScene : Control
         if (modeId != null)
         {
             RecompSetup.RememberMode(appInstance.configManager, record, modeId);
+        }
+
+        // --recomp-parts=zm,cp builds those parts of a game that comes in several.
+        if (CaptureArgument("--recomp-parts=") is string partIds)
+        {
+            RecompSetup.PickParts(record.Id, partIds.Split(',').ToList());
         }
 
         GD.Print($"[Recomps] play {recompId} for {game.Name}.");
@@ -914,6 +925,10 @@ public partial class MainScene : Control
                     await ToSignal(GetTree().CreateTimer(1.5), SceneTreeTimer.SignalName.Timeout);
                 }
 
+                break;
+            case "recomp-play":
+                // Presses Play on the selected game's recomp, named by --ui-capture-recomp=<id>, to show what it asks.
+                StartRecomp(GameListHandler.currentlySelectedGame, CaptureArgument("--ui-capture-recomp="));
                 break;
             case "setup-message":
                 // The message shown while a recomp is set up. --ui-capture-text=<name> names the recomp.
@@ -2215,7 +2230,23 @@ public partial class MainScene : Control
 
         try
         {
-            if (plan?.Prepare != null && plan.PrepareConfirm != null)
+            if (plan?.Prepare != null && plan.PrepareConfirm != null && plan.Parts.Count > 1 && record.PreparedStamp == null)
+            {
+                // The first build of a game in several parts: all of it, or one part to begin with.
+                var choices = new List<string> { WithNote("Everything", plan.AllPartsNote) };
+                choices.AddRange(plan.Parts.Select(part => WithNote($"{part.Name} only", part.Note)));
+                choices.Add("Not Now");
+                int answer = await overlays.ChooseAsync("What do you want to build?", choices, plan.PrepareConfirm);
+
+                if (answer < 0 || answer > plan.Parts.Count)
+                {
+                    return;
+                }
+
+                RecompSetup.PickParts(record.Id, answer == 0 ? null : new List<string> { plan.Parts[answer - 1].Id });
+            }
+
+            else if (plan?.Prepare != null && plan.PrepareConfirm != null)
             {
                 int answer = await overlays.ChooseAsync(plan.PrepareConfirmTitle ?? $"Build {record.ProjectName} on this PC?", new List<string> { plan.PrepareConfirmButton ?? "Build It", "Not Now" }, plan.PrepareConfirm);
 
@@ -2225,17 +2256,38 @@ public partial class MainScene : Control
                 }
             }
 
-            else if (plan?.Start != null && plan.Modes.Count > 1)
+            else if (plan?.Start != null && plan.Modes.Count + plan.MissingParts.Count > 1)
             {
+                // The built parts to play, then the ones that can still be built.
                 List<RecompMode> modes = plan.Modes.OrderBy(mode => mode.Id == plan.ModeId ? 0 : 1).ToList();
-                int answer = await overlays.ChooseAsync($"Play {game.Name}", modes.Select(mode => mode.Name).ToList());
+                List<RecompPart> missing = plan.MissingParts;
+                List<string> choices = modes.Select(mode => mode.Name).ToList();
+                choices.AddRange(missing.Select(part => $"Build {part.Name}..."));
+                int answer = await overlays.ChooseAsync($"Play {game.Name}", choices);
 
                 if (answer < 0)
                 {
                     return;
                 }
 
-                RecompSetup.RememberMode(appInstance.configManager, record, modes[answer].Id);
+                if (answer < modes.Count)
+                {
+                    RecompSetup.RememberMode(appInstance.configManager, record, modes[answer].Id);
+                }
+
+                else
+                {
+                    RecompPart part = missing[answer - modes.Count];
+                    int sure = await overlays.ChooseAsync($"Build {part.Name}?", new List<string> { "Build It", "Not Now" },
+                        $"This adds {part.Name} to {record.ProjectName} and takes {part.Note ?? "a while"}. What you have built stays.");
+
+                    if (sure != 0)
+                    {
+                        return;
+                    }
+
+                    RecompSetup.PickParts(record.Id, plan.ChosenParts.Append(part.Id).ToList());
+                }
             }
         }
 
@@ -2247,6 +2299,8 @@ public partial class MainScene : Control
         gameStartedAsRecomp = game;
         appInstance.emulatorManager.LaunchEmulatorWithGame(game, recompId);
     }
+
+    private static string WithNote(string name, string note) => string.IsNullOrEmpty(note) ? name : $"{name} ({note})";
 
     private void LaunchSelectedGame(string recompId = null)
     {
