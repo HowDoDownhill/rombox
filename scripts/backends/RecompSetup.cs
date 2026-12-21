@@ -64,6 +64,9 @@ public class RecompLaunchPlan
     // player presses Play to start it.
     public bool StartAfterPrepare { get; set; } = true;
 
+    // Where everything the setup step printed was written, once it has run.
+    public string PrepareLogPath { get; set; }
+
     // The ways to start the game that its build lists, such as Zombies and Campaign, and the one
     // this plan starts. Empty for a recomp with one way in.
     public List<RecompMode> Modes { get; } = new List<RecompMode>();
@@ -1384,7 +1387,9 @@ public static class RecompSetup
     // report is given what the step is doing each time that changes, and how far the whole run is
     // from 0 to 100 (-1 while unknown), for a step that prints its stages. It is called away from
     // the main thread.
-    public static async Task<string> RunPrepareAsync(ConfigManager configManager, RecompLaunchPlan plan, Action<string, int> report = null)
+    // Every line the step prints goes to output, for the screen, and to setup-output.log in the
+    // recomp's data folder.
+    public static async Task<string> RunPrepareAsync(ConfigManager configManager, RecompLaunchPlan plan, Action<string, int> report = null, SetupOutputBuffer output = null)
     {
         RecompRun prepare = plan.Prepare;
         ProcessStartInfo startInfo = ToStartInfo(configManager, plan.Record, prepare, true);
@@ -1398,6 +1403,20 @@ public static class RecompSetup
         string lastLine = null;
         RecompBuildProgress progress = plan.PrepareStageLabels != null && report != null ? new RecompBuildProgress(plan.PrepareStageLabels, plan.PrepareStepLabels) : null;
 
+        StreamWriter logFile = null;
+        var logGate = new object();
+
+        try
+        {
+            plan.PrepareLogPath = Path.Combine(plan.DataFolder, SetupLogFileName);
+            logFile = new StreamWriter(plan.PrepareLogPath, false, new UTF8Encoding(false)) { AutoFlush = true };
+        }
+
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            plan.PrepareLogPath = null;
+        }
+
         try
         {
             using Process process = Process.Start(startInfo);
@@ -1407,8 +1426,20 @@ public static class RecompSetup
                 return $"{plan.Record.ProjectName}'s setup didn't start.";
             }
 
+            runningPrepare = process;
+
             void Log(string line)
             {
+                if (line != null)
+                {
+                    output?.Add(line.TrimEnd());
+
+                    lock (logGate)
+                    {
+                        logFile?.WriteLine(line.TrimEnd());
+                    }
+                }
+
                 if (!string.IsNullOrWhiteSpace(line))
                 {
                     lastLine = line.Trim();
@@ -1458,10 +1489,39 @@ public static class RecompSetup
             return $"{plan.Record.ProjectName}'s setup didn't start.";
         }
 
+        finally
+        {
+            runningPrepare = null;
+
+            lock (logGate)
+            {
+                logFile?.Dispose();
+                logFile = null;
+            }
+        }
+
         plan.Record.PreparedStamp = plan.PrepareStamp;
         RecompInstaller.WriteRecord(configManager, plan.Record);
         Godot.GD.Print($"[Recomps] {plan.Record.Id} is set up.");
         return null;
+    }
+
+    public const string SetupLogFileName = "setup-output.log";
+
+    private static volatile Process runningPrepare;
+
+    // Stops a setup step that is still running, with every program it started. RomBox does this
+    // when it closes; a build kit carries on from where it stopped at the next Play.
+    public static void StopRunningPrepare()
+    {
+        try
+        {
+            runningPrepare?.Kill(true);
+        }
+
+        catch (Exception exception) when (exception is InvalidOperationException || exception is System.ComponentModel.Win32Exception || exception is NotSupportedException)
+        {
+        }
     }
 
     // The process for one run: the program directly, or through Proton for a Windows build on Linux.

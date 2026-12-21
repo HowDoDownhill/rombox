@@ -3186,8 +3186,17 @@ public partial class EmulatorManager : Node
                 try
                 {
                     // A build kit says which stage it is at. Its lines arrive on another thread.
+                    RecompSetupOutput.Clear();
+                    LastRecompSetupFailed = false;
                     failure = await RecompSetup.RunPrepareAsync(appInstance.configManager, plan,
-                        (doing, percent) => Callable.From(() => ShowRecompSetupProgress($"{setupTitle} {doing}", percent)).CallDeferred());
+                        (doing, percent) => Callable.From(() => ShowRecompSetupProgress($"{setupTitle} {doing}", percent)).CallDeferred(),
+                        RecompSetupOutput);
+
+                    if (failure != null)
+                    {
+                        LastRecompSetupFailed = true;
+                        failure += plan.PrepareLogPath == null ? "" : $" Everything it printed is in {plan.PrepareLogPath}.";
+                    }
                 }
 
                 finally
@@ -3277,6 +3286,16 @@ public partial class EmulatorManager : Node
     public string RecompSetupStatus { get; private set; }
 
     private bool isRecompSetupRunning;
+
+    // What the setup step printed, for the readout the player can open while it runs and after it
+    // failed. True below when the last failure came from a setup step, so there is output to show.
+    public SetupOutputBuffer RecompSetupOutput { get; } = new SetupOutputBuffer();
+    public bool LastRecompSetupFailed { get; private set; }
+
+    public override void _ExitTree()
+    {
+        RecompSetup.StopRunningPrepare();
+    }
 
     // How far the setup step is, from 0 to 100, when it says. 0 for a step that doesn't.
     public int RecompSetupPercent { get; private set; }

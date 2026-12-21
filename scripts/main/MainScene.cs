@@ -890,6 +890,23 @@ public partial class MainScene : Control
                 }
 
                 break;
+            case "setup-output":
+                // Starts the selected game's recomp with no questions asked, as --recomp-play
+                // does, waits --ui-capture-wait=<seconds> for its setup step to print, then opens
+                // the readout. --ui-capture-recomp=<id> names the recomp. RomBox stops the step
+                // when it quits after the picture.
+                if (GameListHandler.currentlySelectedGame != null && CaptureArgument("--ui-capture-recomp=") is string captureRecompId)
+                {
+                    appInstance.emulatorManager.LaunchEmulatorWithGame(GameListHandler.currentlySelectedGame, captureRecompId);
+                    await ToSignal(GetTree().CreateTimer(double.TryParse(CaptureArgument("--ui-capture-wait="), out double setupWaitSeconds) ? setupWaitSeconds : 10.0), SceneTreeTimer.SignalName.Timeout);
+                    Input.ParseInputEvent(new InputEventJoypadButton { ButtonIndex = JoyButton.Y, Pressed = true });
+                    await ToSignal(GetTree().CreateTimer(1.5), SceneTreeTimer.SignalName.Timeout);
+                }
+
+                break;
+            case "setup-failed":
+                ShowSetupFailure(CaptureArgument("--ui-capture-text=") ?? "The build failed partway. Press Play to try again. It carries on from where it stopped.");
+                break;
             case "jump": OpenSystemJumpPopup(); break;
             case "carousel": CaptureGameListView(0, 3); break;
             case "glyphs": SimulateControllerInput(); break;
@@ -1805,7 +1822,7 @@ public partial class MainScene : Control
         if (setupStatus != null)
         {
             showingRecompSetupStatus = true;
-            progressPanel?.ShowStatus(setupStatus, appInstance.emulatorManager.RecompSetupPercent);
+            progressPanel?.ShowStatus($"{setupStatus} {SetupOutputHint}", appInstance.emulatorManager.RecompSetupPercent);
         }
 
         else if (showingRecompSetupStatus)
@@ -1819,7 +1836,12 @@ public partial class MainScene : Control
             RefreshRecomps();
             string recompFailure = appInstance.emulatorManager.TakeRecompStartFailure();
 
-            if (recompFailure != null && !DownloadGameForRecomp(recompFailure))
+            if (recompFailure != null && appInstance.emulatorManager.LastRecompSetupFailed)
+            {
+                ShowSetupFailure(recompFailure);
+            }
+
+            else if (recompFailure != null && !DownloadGameForRecomp(recompFailure))
             {
                 ShowBriefMessage(recompFailure);
             }
@@ -1831,6 +1853,31 @@ public partial class MainScene : Control
         }
 
         PopupHandler.RefreshEmulatorMenuOptions();
+    }
+
+    private const string SetupOutputHint = "Press Y to see what it prints.";
+
+    // The readout of a setup step: every line its program prints, under the plain summary.
+    private void OpenSetupOutput()
+    {
+        if (overlays.Top is SetupOutputOverlay)
+        {
+            return;
+        }
+
+        EmulatorManager emulatorManager = appInstance.emulatorManager;
+        overlays.Open(new SetupOutputOverlay(emulatorManager.RecompSetupOutput, () => emulatorManager.RecompSetupStatus, () => emulatorManager.RecompSetupPercent));
+    }
+
+    // A setup step that failed says why, and offers what its program printed.
+    private async void ShowSetupFailure(string failure)
+    {
+        int answer = await overlays.ChooseAsync("The setup didn't finish", new List<string> { "OK", "See What It Printed" }, failure);
+
+        if (answer == 1)
+        {
+            OpenSetupOutput();
+        }
     }
 
     private async void OnDeleteButtonPressed()
@@ -2438,6 +2485,15 @@ public partial class MainScene : Control
             && ActiveGameList is GameListView wheelView)
         {
             wheelView.ScrollStep(wheelEvent.ButtonIndex == MouseButton.WheelDown ? 1 : -1);
+            GetViewport().SetInputAsHandled();
+            return;
+        }
+
+        // While a recomp's setup step runs, Y (or O on a keyboard) opens the readout of its output.
+        if (appInstance.emulatorManager.RecompSetupStatus != null && !overlays.HasOverlay
+            && (@event is InputEventJoypadButton { ButtonIndex: JoyButton.Y, Pressed: true } || @event is InputEventKey { Keycode: Key.O, Pressed: true, Echo: false }))
+        {
+            OpenSetupOutput();
             GetViewport().SetInputAsHandled();
             return;
         }

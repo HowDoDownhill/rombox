@@ -231,16 +231,37 @@ keeps that folder. `saves.exclude` is read and waits for step 7.
 
 **Where things live.** `recomps/<id>/` holds the kit, `work/` (13.5 GB at its peak for Black Ops
 II) and `build/` (10.4 GB). Removing the recomp deletes all three and keeps the save folder. The
-work folder stays after a build, so a kit update builds again from a warm folder.
+work folder stays after a build, so a kit update builds again from a warm folder. One catch found
+on 2026-12-20: the kit's copy step keeps files that are already in the work folder, so a kit
+update that changes a source file builds the old file. Until the fork copies changed files, an
+update of a kit needs its `work/` folder emptied first.
 
 **Installing a kit.** The catalog's Windows file must be the kit zip. The listing therefore points
 at the fork, and the fork publishes a release with that zip.
 
-**Limits.** A running build can't be cancelled from RomBox; quitting RomBox leaves it running.
+**What the setup prints.** Every recipe with a `prepare` step gets this, kits and the older ones
+alike. While the step runs, the status box ends with "Press Y to see what it prints." Y opens a
+readout over the screen: the plain status line and the percentage on top, and below them the
+program's output in a fixed-width font, newest line last. It follows the newest line. Up and Down
+scroll, the readout stays where the player put it, and it follows again once they are back at the
+bottom. B closes it and the step carries on. RomBox keeps the last 2,000 lines in memory
+(`SetupOutputBuffer`) and writes all of them to `setup-output.log` in the recomp's data folder
+(`recompdata/`, which is kept on removal). When the step fails, the message names that file and
+the dialog offers See What It Printed, which opens the same readout.
+
+**Empty folders in a release.** The installer makes the folders a release ships empty. A kit's
+source tree marks each bundled library with an empty `.git` folder and its build stops without
+them. On an update, only folders the old release's files left empty are removed.
+
+**Limits.** A running build can't be cancelled from RomBox. Quitting RomBox stops it, and the next
+Play carries on from the step it had reached.
 The kit unpacks Microsoft's SDK with `msiexec`, which refuses a tools folder reached through a
 junction or symbolic link (exit code 21), so `recomps/` must be a real folder.
 `--recomp-install-file=<zip>` with `--recomp-install=<id>` installs from a local file in place of
 the download, with the catalog's checksum still checked.
+`--ui-capture-view=setup-output --ui-capture-recomp=<id>` starts the selected game's setup step,
+waits `--ui-capture-wait` seconds and pictures the readout; `--ui-capture-view=setup-failed`
+pictures the failure dialog.
 When no Python 3.11 is installed, `Unattended build.cmd` puts its own Python in `tools/` inside
 the kit, outside the shared folder (13 MB).
 
