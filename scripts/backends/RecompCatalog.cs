@@ -82,6 +82,9 @@ public class CatalogRecomp
 
     public string Version { get; set; }
 
+    // Offered by the player's own server, which also holds its files. See ServerRecomps.
+    public bool FromServer { get; set; }
+
     // IGDB ids of the games this recomp plays. Most recomps play one game; a few play several.
     public HashSet<long> IgdbIds { get; set; } = new HashSet<long>();
 
@@ -255,7 +258,7 @@ public static class RecompCatalog
             return false;
         }
 
-        string stamp = StampOf(catalogFilePath);
+        string stamp = StampOf(catalogFilePath) + ServerRecomps.Stamp(configManager);
 
         if (stamp == loadedStamp)
         {
@@ -267,11 +270,12 @@ public static class RecompCatalog
             using FileStream catalogFile = File.OpenRead(catalogFilePath);
             using JsonDocument catalogDocument = JsonDocument.Parse(catalogFile);
             var (parsedEntries, parsedReplacedIds) = Parse(catalogDocument.RootElement);
+            int fromServer = AddServerEntries(configManager, parsedEntries);
 
             entries = parsedEntries;
             replacedIds = parsedReplacedIds;
             loadedStamp = stamp;
-            Godot.GD.Print($"[Recomps] the catalog lists {parsedEntries.Count} recomp(s), {parsedEntries.Count(entry => entry.RunsHere)} with a build for this computer.");
+            Godot.GD.Print($"[Recomps] the catalog lists {parsedEntries.Count} recomp(s), {parsedEntries.Count(entry => entry.RunsHere)} with a build for this computer.{(fromServer > 0 ? $" {fromServer} come from the server." : "")}");
             return true;
         }
 
@@ -282,9 +286,42 @@ public static class RecompCatalog
         }
     }
 
+    // Puts the server's own recomps in the list, each in place of the public one of the same id.
+    private static int AddServerEntries(ConfigManager configManager, List<CatalogRecomp> parsedEntries)
+    {
+        string text = ServerRecomps.ReadText(configManager);
+
+        if (text == null)
+        {
+            return 0;
+        }
+
+        try
+        {
+            using JsonDocument serverDocument = JsonDocument.Parse(text);
+            List<CatalogRecomp> serverEntries = Parse(serverDocument.RootElement).Entries;
+            var serverIds = new HashSet<string>(serverEntries.Select(entry => entry.Id), StringComparer.OrdinalIgnoreCase);
+
+            foreach (CatalogRecomp entry in serverEntries)
+            {
+                entry.FromServer = true;
+            }
+
+            parsedEntries.RemoveAll(entry => serverIds.Contains(entry.Id));
+            parsedEntries.AddRange(serverEntries);
+            return serverEntries.Count;
+        }
+
+        catch (Exception exception)
+        {
+            Godot.GD.PrintErr($"[Recomps] could not read the server's recomps: {exception.Message}");
+            return 0;
+        }
+    }
+
     // Downloads the catalog when the copy on disk is older than an hour, or when forced. Returns true
     // when a different catalog was read. A failed download leaves the copy on disk in use.
-    public static async Task<bool> RefreshAsync(ConfigManager configManager, bool force = false)
+    public static async Task<bool> RefreshAsync(ConfigManager configManager, RomMAPI romMAPI, bool force = false)
     {
         await refreshTurn.WaitAsync();
 
@@ -313,6 +350,7 @@ public static class RecompCatalog
                 Godot.GD.Print("[Recomps] downloaded a new copy of the recomp catalog.");
             }
 
+            await ServerRecomps.RefreshAsync(configManager, romMAPI, RefreshInterval, force);
             bool recipesChanged = await RecompRecipes.RefreshAsync(configManager, httpClient, force);
             return LoadFromDisk(configManager) || recipesChanged;
         }

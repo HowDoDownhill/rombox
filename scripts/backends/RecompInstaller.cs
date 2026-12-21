@@ -269,6 +269,20 @@ public static class RecompInstaller
             string downloadUrl = releaseFile.Url != null && releaseFile.Url.StartsWith("https://", StringComparison.OrdinalIgnoreCase)
                 ? releaseFile.Url
                 : $"https://github.com/{recomp.Repository}/releases/download/{Uri.EscapeDataString(recomp.ReleaseTag)}/{Uri.EscapeDataString(releaseFile.FileName)}";
+            string authorization = null;
+
+            if (recomp.FromServer)
+            {
+                downloadUrl = ServerRecomps.FileUrl(appInstance.rommApi, releaseFile.Url);
+                authorization = ServerRecomps.Authorization(appInstance.rommApi);
+
+                if (localFile == null && (downloadUrl == null || authorization == null))
+                {
+                    GD.PrintErr($"[Recomps] {recomp.Id} is on the server, and RomBox isn't signed in to it.");
+                    return false;
+                }
+            }
+
             GD.Print($"[Recomps] downloading {recomp.Id} {recomp.ReleaseTag}: {downloadUrl}");
 
             if (localFile != null)
@@ -277,7 +291,7 @@ public static class RecompInstaller
                 File.Copy(localFile, downloadPath, true);
             }
 
-            else if (!await UniversalInstaller.DownloadIntoTransferAsync(appInstance, downloadUrl, downloadPath, transfer))
+            else if (!await UniversalInstaller.DownloadIntoTransferAsync(appInstance, downloadUrl, downloadPath, transfer, authorization))
             {
                 return false;
             }
@@ -741,14 +755,35 @@ public static class RecompInstaller
 
             else if (Directory.Exists(entryPath))
             {
-                Directory.Delete(entryPath, true);
+                DeleteWithReadOnlyFiles(entryPath);
             }
 
             else
             {
+                File.SetAttributes(entryPath, FileAttributes.Normal);
                 File.Delete(entryPath);
             }
         }
+    }
+
+    // Windows refuses to delete a read-only file, and Git marks some of the files it fetches so. A
+    // build that downloads its source leaves them behind. What a link points at stays as it is.
+    private static void DeleteWithReadOnlyFiles(string folder)
+    {
+        if (OperatingSystem.IsWindows() && (File.GetAttributes(folder) & FileAttributes.ReparsePoint) == 0)
+        {
+            var everythingButLinks = new EnumerationOptions { RecurseSubdirectories = true, AttributesToSkip = FileAttributes.ReparsePoint, IgnoreInaccessible = true };
+
+            foreach (FileInfo file in new DirectoryInfo(folder).EnumerateFiles("*", everythingButLinks))
+            {
+                if (file.IsReadOnly)
+                {
+                    file.IsReadOnly = false;
+                }
+            }
+        }
+
+        Directory.Delete(folder, true);
     }
 
     // Picks the program that starts the game when the recomp's setup doesn't say. A Windows build
@@ -852,7 +887,7 @@ public static class RecompInstaller
     {
         try
         {
-            if (Directory.Exists(folder)) Directory.Delete(folder, true);
+            if (Directory.Exists(folder)) DeleteWithReadOnlyFiles(folder);
         }
 
         catch (Exception exception)

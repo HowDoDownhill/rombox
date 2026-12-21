@@ -1,0 +1,125 @@
+using System;
+using System.IO;
+using System.Linq;
+using System.Net.Http;
+using System.Text;
+using System.Text.Json.Nodes;
+using System.Threading.Tasks;
+
+// Recomps the player's own RomM server offers beside the public list. The server keeps them under
+// /rombox-recomps/ and answers only to someone signed in to RomM, so RomBox asks with the login it
+// already has. A server without that folder offers none.
+//
+// recomps.json there holds apps (entries like the public list's), and families and recomps (setup
+// like the public recipes'). Each replaces the public one of the same id. An app's file url is
+// relative to the folder. tools/recomps/server_list.py writes it.
+public static class ServerRecomps
+{
+    public const string FolderPath = "/rombox-recomps/";
+
+    // The copy on disk is one server's, so signing in to another server doesn't show the first one's.
+    private static string ListPath(ConfigManager configManager)
+    {
+        string host = configManager.RomMHost;
+
+        if (string.IsNullOrWhiteSpace(host))
+        {
+            return null;
+        }
+
+        int scheme = host.IndexOf("://", StringComparison.Ordinal);
+        string name = (scheme < 0 ? host : host.Substring(scheme + 3)).Trim().TrimEnd('/').ToLowerInvariant();
+        var safeName = new StringBuilder("server-");
+
+        foreach (char character in name)
+        {
+            safeName.Append(char.IsAsciiLetterOrDigit(character) ? character : '-');
+        }
+
+        return Path.Combine(RecompCatalog.CatalogDirectory(configManager), safeName + ".json");
+    }
+
+    // Changes when the copy on disk does, or when RomBox is signed in to another server.
+    public static string Stamp(ConfigManager configManager)
+    {
+        string listPath = ListPath(configManager);
+        return listPath != null && File.Exists(listPath) ? $"{listPath}|{File.GetLastWriteTimeUtc(listPath).Ticks}|{new FileInfo(listPath).Length}" : "";
+    }
+
+    // The text of the copy on disk, or null when the server offers none.
+    public static string ReadText(ConfigManager configManager)
+    {
+        string listPath = ListPath(configManager);
+
+        try
+        {
+            return listPath != null && File.Exists(listPath) ? File.ReadAllText(listPath) : null;
+        }
+
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            Godot.GD.PrintErr($"[Recomps] could not read the server's recomps: {exception.Message}");
+            return null;
+        }
+    }
+
+    // Asks the server for its recomps when the copy on disk is older than maxAge.
+    public static async Task RefreshAsync(ConfigManager configManager, RomMAPI romMAPI, TimeSpan maxAge, bool force)
+    {
+        string listPath = ListPath(configManager);
+        string authorization = Authorization(romMAPI);
+
+        if (listPath == null || authorization == null)
+        {
+            return;
+        }
+
+        using var client = new HttpClient(HttpHandlers.CreateForApi()) { Timeout = TimeSpan.FromMinutes(1) };
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
+        client.DefaultRequestHeaders.TryAddWithoutValidation("Authorization", authorization);
+
+        CachedDownload.Outcome outcome = await CachedDownload.RefreshAsync(
+            client, romMAPI.ApiHost + FolderPath + "recomps.json", listPath, maxAge, force,
+            downloadedPath =>
+            {
+                // RomM answers an address it doesn't know with its web page.
+                string text = File.ReadAllText(downloadedPath);
+
+                if (text.TrimStart().StartsWith('<'))
+                {
+                    throw new InvalidDataException("this server offers no recomps of its own");
+                }
+
+                if (JsonNode.Parse(text) is not JsonObject root || root["apps"] is not JsonArray)
+                {
+                    throw new InvalidDataException("the download has no list of recomps");
+                }
+            },
+            "[Recomps]",
+            optional: true);
+
+        if (outcome == CachedDownload.Outcome.Replaced)
+        {
+            Godot.GD.Print("[Recomps] downloaded a new copy of the server's recomps.");
+        }
+    }
+
+    // The address of a file in the server's folder, or null when the url leads out of it.
+    public static string FileUrl(RomMAPI romMAPI, string relativeUrl)
+    {
+        if (romMAPI?.ApiHost == null || string.IsNullOrEmpty(relativeUrl) || relativeUrl.StartsWith('/') || relativeUrl.Contains(':') || relativeUrl.Contains('\\') || relativeUrl.Split('/').Any(part => part == ".." || part == ""))
+        {
+            return null;
+        }
+
+        return romMAPI.ApiHost + FolderPath + string.Join("/", relativeUrl.Split('/').Select(Uri.EscapeDataString));
+    }
+
+    // The login RomBox sends the server, as "Bearer ...", or null when signed out.
+    public static string Authorization(RomMAPI romMAPI)
+    {
+        const string prefix = "Authorization: ";
+        string header = romMAPI?.GetAuthHeaders().FirstOrDefault();
+        return header != null && header.StartsWith(prefix, StringComparison.Ordinal) ? header.Substring(prefix.Length) : null;
+    }
+}

@@ -71,7 +71,7 @@ public static class RecompRecipes
             return false;
         }
 
-        string stamp = $"{File.GetLastWriteTimeUtc(recipesPath).Ticks}|{new FileInfo(recipesPath).Length}";
+        string stamp = $"{File.GetLastWriteTimeUtc(recipesPath).Ticks}|{new FileInfo(recipesPath).Length}{ServerRecomps.Stamp(configManager)}";
 
         if (stamp == loadedStamp)
         {
@@ -97,8 +97,11 @@ public static class RecompRecipes
                 return true;
             }
 
-            families = ReadObjects(root["families"]);
-            recipes = ReadObjects(root["recomps"]);
+            Dictionary<string, JsonObject> readFamilies = ReadObjects(root["families"]);
+            Dictionary<string, JsonObject> readRecipes = ReadObjects(root["recomps"]);
+            AddServerRecipes(configManager, readFamilies, readRecipes);
+            families = readFamilies;
+            recipes = readRecipes;
             Godot.GD.Print($"[Recomps] read {recipes.Count} recipe(s) in {families.Count} famil{(families.Count == 1 ? "y" : "ies")}.");
             return true;
         }
@@ -107,6 +110,37 @@ public static class RecompRecipes
         {
             Godot.GD.PrintErr($"[Recomps] could not read the recomp recipes: {exception.Message}");
             return false;
+        }
+    }
+
+    // The setup of the server's own recomps, over the public one of the same id.
+    private static void AddServerRecipes(ConfigManager configManager, Dictionary<string, JsonObject> readFamilies, Dictionary<string, JsonObject> readRecipes)
+    {
+        string text = ServerRecomps.ReadText(configManager);
+
+        if (text == null)
+        {
+            return;
+        }
+
+        try
+        {
+            JsonNode serverRoot = JsonNode.Parse(text);
+
+            foreach (var (name, family) in ReadObjects(serverRoot["families"]))
+            {
+                readFamilies[name] = family;
+            }
+
+            foreach (var (name, recipe) in ReadObjects(serverRoot["recomps"]))
+            {
+                readRecipes[name] = recipe;
+            }
+        }
+
+        catch (Exception exception)
+        {
+            Godot.GD.PrintErr($"[Recomps] could not read the setup of the server's recomps: {exception.Message}");
         }
     }
 

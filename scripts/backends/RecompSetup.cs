@@ -1574,13 +1574,42 @@ public static class RecompSetup
         // A built game's result file names its save folder.
         string manifestPath = setup["start"] is JsonObject start ? InsideFolder(installFolder, FillPath(TextOf(start["manifest"]), context)) : null;
 
-        if (manifestPath != null && File.Exists(manifestPath) && RecompBuildManifest.Read(manifestPath, installFolder, out _)?.SavesFolder is string savesFolder)
+        if (manifestPath != null)
         {
-            paths.Add(savesFolder);
+            // A build that hasn't run yet, or stopped partway, has no result file. The save folder an
+            // earlier build named may still hold the player's saves, so its path is kept beside them.
+            string notePath = Path.Combine(context.DataFolder, SavesFolderNoteName);
+            string savesFolder = File.Exists(manifestPath) ? RecompBuildManifest.Read(manifestPath, installFolder, out _)?.SavesFolder : null;
+
+            try
+            {
+                if (savesFolder != null)
+                {
+                    Directory.CreateDirectory(context.DataFolder);
+                    File.WriteAllText(notePath, Path.GetRelativePath(installFolder, savesFolder));
+                }
+
+                else if (File.Exists(notePath))
+                {
+                    savesFolder = InsideFolder(installFolder, Path.Combine(installFolder, File.ReadAllText(notePath).Trim()));
+                }
+            }
+
+            catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException || exception is ArgumentException)
+            {
+                Godot.GD.PrintErr($"[Recomps] {recompId}'s note of its save folder: {exception.Message}");
+            }
+
+            if (savesFolder != null)
+            {
+                paths.Add(savesFolder);
+            }
         }
 
         return paths;
     }
+
+    private const string SavesFolderNoteName = "saves-folder.txt";
 
     // ---- Running ----
 
@@ -1619,6 +1648,10 @@ public static class RecompSetup
     public static async Task<string> RunPrepareAsync(ConfigManager configManager, RecompLaunchPlan plan, Action<string, int> report = null, SetupOutputBuffer output = null)
     {
         RecompRun prepare = plan.Prepare;
+        CatalogRecomp entry = RecompCatalog.Entries.FirstOrDefault(candidate => string.Equals(candidate.Id, plan.Record.Id, StringComparison.OrdinalIgnoreCase));
+
+        // Notes the save folder while the last build's result file is still there.
+        SaveFoldersInside(configManager, plan.Record.Id, entry);
         ProcessStartInfo startInfo = ToStartInfo(configManager, plan.Record, prepare, true);
 
         if (startInfo == null)
@@ -1735,6 +1768,7 @@ public static class RecompSetup
         plan.Record.PreparedStamp = plan.PrepareStamp;
         plan.Record.Parts = plan.ChosenParts;
         RecompInstaller.WriteRecord(configManager, plan.Record);
+        SaveFoldersInside(configManager, plan.Record.Id, entry);
         Godot.GD.Print($"[Recomps] {plan.Record.Id} is set up.");
         return null;
     }
@@ -1755,6 +1789,26 @@ public static class RecompSetup
         catch (Exception exception) when (exception is InvalidOperationException || exception is System.ComponentModel.Win32Exception || exception is NotSupportedException)
         {
         }
+    }
+
+    private static bool IsCommandFile(string path)
+    {
+        string extension = Path.GetExtension(path).ToLowerInvariant();
+        return OperatingSystem.IsWindows() && (extension == ".cmd" || extension == ".bat");
+    }
+
+    // Windows runs a command file through cmd, which cuts the line at a bare & and splits it at
+    // = , ; and brackets. .NET puts quotes only around an argument with a space in it, so here every
+    // argument with any other character than those of a plain option or path gets them.
+    private static string QuoteForCommandFile(string argument)
+    {
+        if (argument.Length > 0 && argument.All(c => char.IsAsciiLetterOrDigit(c) || "-_./:\\".Contains(c)))
+        {
+            return argument;
+        }
+
+        int slashes = argument.Length - argument.TrimEnd('\\').Length;
+        return "\"" + argument.Replace("\"", "\\\"") + new string('\\', slashes) + "\"";
     }
 
     // The process for one run: the program directly, or through Proton for a Windows build on Linux.
@@ -1780,9 +1834,17 @@ public static class RecompSetup
         {
             startInfo = new ProcessStartInfo(run.Program) { WorkingDirectory = run.WorkingDirectory, UseShellExecute = false };
 
-            foreach (string argument in run.Arguments)
+            if (IsCommandFile(run.Program))
             {
-                startInfo.ArgumentList.Add(argument);
+                startInfo.Arguments = string.Join(" ", run.Arguments.Select(QuoteForCommandFile));
+            }
+
+            else
+            {
+                foreach (string argument in run.Arguments)
+                {
+                    startInfo.ArgumentList.Add(argument);
+                }
             }
         }
 

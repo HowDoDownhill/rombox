@@ -1,3 +1,15 @@
+RomBox - Version 1.6.7 Changelog
+
+✨ New Features
+
+    Recomps From Your Server: Your RomM server can now offer recomps of its own to the people signed in to it. They show up under Get a Recomp beside the others, with nothing to set up in RomBox.
+
+🐛 Fixes
+
+    Removing Recomps: Some recomps that build on your PC couldn't be removed, and RomBox asked you to close them although they weren't running. They are removed now.
+    Saves Kept When Removing a Recomp: Removing a recomp keeps its saves. They were deleted if you installed that recomp again and removed it before its setup had finished. They are kept now.
+    Folders With an & in Their Name: Setting up a recomp failed when RomBox was in a folder such as R&D. It works now.
+
 RomBox - Version 1.6.6 Changelog
 
 ✨ New Features

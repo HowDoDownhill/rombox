@@ -24,8 +24,8 @@ public static class CachedDownload
 
     // Downloads url to filePath when the last ask was longer ago than maxAge, or when forced.
     // validate reads the downloaded file and throws when it is unusable, so a bad download never
-    // replaces a good copy.
-    public static async Task<Outcome> RefreshAsync(HttpClient client, string url, string filePath, TimeSpan maxAge, bool force, Action<string> validate, string logPrefix)
+    // replaces a good copy. optional is for a file many servers don't have, which is no error.
+    public static async Task<Outcome> RefreshAsync(HttpClient client, string url, string filePath, TimeSpan maxAge, bool force, Action<string> validate, string logPrefix, bool optional = false)
     {
         string etagFilePath = Path.ChangeExtension(filePath, ".etag");
         string checkedFilePath = Path.ChangeExtension(filePath, ".checked");
@@ -57,7 +57,7 @@ public static class CachedDownload
 
             if (!response.IsSuccessStatusCode)
             {
-                Godot.GD.PrintErr($"{logPrefix} {url} could not be downloaded: {(int)response.StatusCode} {response.ReasonPhrase}");
+                Report($"{logPrefix} {url} could not be downloaded: {(int)response.StatusCode} {response.ReasonPhrase}", optional);
                 Directory.CreateDirectory(Path.GetDirectoryName(filePath));
                 MarkAsked(checkedFilePath);
                 return Outcome.Failed;
@@ -79,6 +79,12 @@ public static class CachedDownload
             catch
             {
                 File.Delete(temporaryFilePath);
+
+                if (optional)
+                {
+                    MarkAsked(checkedFilePath);
+                }
+
                 throw;
             }
 
@@ -100,8 +106,21 @@ public static class CachedDownload
 
         catch (Exception exception)
         {
-            Godot.GD.PrintErr($"{logPrefix} {url} could not be downloaded: {exception.Message}");
+            Report($"{logPrefix} {url} could not be downloaded: {exception.Message}", optional);
             return Outcome.Failed;
+        }
+    }
+
+    private static void Report(string message, bool optional)
+    {
+        if (optional)
+        {
+            Godot.GD.Print(message);
+        }
+
+        else
+        {
+            Godot.GD.PrintErr(message);
         }
     }
 

@@ -1941,7 +1941,7 @@ public partial class MainScene : Control
         }
 
         isRefreshingRecompCatalog = true;
-        bool catalogChanged = await System.Threading.Tasks.Task.Run(() => RecompCatalog.RefreshAsync(appInstance.configManager));
+        bool catalogChanged = await System.Threading.Tasks.Task.Run(() => RecompCatalog.RefreshAsync(appInstance.configManager, appInstance.rommApi));
         isRefreshingRecompCatalog = false;
 
         if (catalogChanged)
