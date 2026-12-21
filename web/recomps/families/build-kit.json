@@ -18,13 +18,13 @@
     "env": {
       "PYTHONUNBUFFERED": "1"
     },
-    "label": "This takes 10 to 30 minutes",
+    "label": "This takes 10 to 40 minutes",
     "timeout": 14400,
     "done": ["{install}/build/recomp.json"],
     "version": "{release}",
     "keeps_copy": true,
     "start_after": false,
-    "confirm": "RomBox builds this game on your PC from your own copy. That takes 10 to 30 minutes and about 25 GB of disk space, and it happens once. The build downloads Microsoft's compiler tools. By choosing Build It you accept Microsoft's licence terms for them.",
+    "confirm": "RomBox builds this game on your PC from your own copy. That takes 10 to 40 minutes and about 25 GB of disk space, and it happens once. The build downloads Microsoft's compiler tools. By choosing Build It you accept Microsoft's licence terms for them.",
     "stages": {
       "game-files": "Checking your game files",
       "tools": "Downloading the build tools",
