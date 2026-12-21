@@ -222,7 +222,6 @@ holds everything the kits share, so a new kit's recipe is its family, its `input
 | `prepare.version` | Now takes placeholders. The family uses `{release}`, so a new release of the kit builds again. |
 | `{tools}` | `recomps/_tools`, one folder for the build tools of every kit (5.1 GB for the first). Allowed only as an argument of `prepare`. Removing a recomp deletes it when no other installed recomp's setup uses `{tools}`. |
 | `{release}` | The installed release's tag. |
-
 | `prepare.parts` | The parts of a game that can be built on their own: `list` (each `id`, `name`, `note` with the time it takes), `all_note`, and `args` with `{parts}` for the chosen ids, added when the player picks some of them. The first Play asks what to build; later the Play question offers the parts still missing. The install record keeps the built parts once a build has finished. |
 | `prepare.confirm_title`, `prepare.confirm_button` | The question above the confirm text and the button that says yes. Without them: "Build <name> on this PC?" and Build It. |
 
