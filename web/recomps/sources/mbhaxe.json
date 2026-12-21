@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "RandomityGuy/MBHaxe",
+  "name": "MBHaxe",
+  "game": "Marble Blast Gold",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An optimized port of Marble Blast Gold, Platinum, Ultra and PlatinumQuest with 99% identical physics and cross platform multiplayer, runs on Windows, Mac, Linux, Web, iOS and Android! Written in Haxe!",
+    "license": "MIT",
+    "stars": 237,
+    "topics": [
+      "cross-platform",
+      "game",
+      "haxe",
+      "heaps",
+      "marble-blast",
+      "marble-game",
+      "multiplayer",
+      "webgl"
+    ],
+    "release": "1.4.2-mbu",
+    "released": "2026-11-26",
+    "files": {
+      "windows": "MBHaxe-Ultra-Win.zip",
+      "linux": "MBHaxe-Ultra-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

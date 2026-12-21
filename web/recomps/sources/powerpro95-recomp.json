@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Wndwsqrrl/powerpro95-recomp",
+  "name": "powerpro95-recomp",
+  "game": "Jikkyou Pawafuru Puroyakyu '95",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The 1994 PlayStation baseball classic as a native PC game, with English menus, names and graphics.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "PowerPro95-recomp-v1.0.0-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

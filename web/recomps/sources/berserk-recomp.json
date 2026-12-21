@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "artem03r/berserk-recomp",
+  "name": "berserk-recomp",
+  "game": "Sword of the Berserk: Guts' Rage",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Clean-room native PC static recompilation of Sword of the Berserk: Guts' Rage (Dreamcast) built with dreamcomp",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "berserk-recomp-v0.1.1-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

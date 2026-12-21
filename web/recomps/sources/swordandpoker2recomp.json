@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "rcerrejon/SwordAndPoker2Recomp",
+  "name": "SwordAndPoker2Recomp",
+  "game": "Sword & Poker 2",
+  "origin": "mobile",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SwordAndPoker2Recomp",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.1.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "SwordAndPokerRecomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

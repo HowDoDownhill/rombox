@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Buyukcaglar/nfshp",
+  "name": "Need for Speed: Hot Pursuit 2 native port (PC, PS3, PS Vita)",
+  "game": "Need for Speed: Hot Pursuit 2",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PS3 / PS Vita port of NFS Hot Pursuit 2 (based on NFSHP2_NativePS2Port)",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "topics": [],
+    "release": "v1.0.1",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "NFSHP2-v1.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

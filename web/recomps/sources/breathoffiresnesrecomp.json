@@ -1,0 +1,38 @@
+{
+  "status": "listed",
+  "repo": "rages4calm/BreathOfFireSNESRecomp",
+  "name": "BreathOfFireSNESRecomp",
+  "game": "Breath of Fire",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Breath of Fire (SNES) recompiled to native PC: widescreen up to 32:9, smooth motion, shaders, randomizer, Archipelago multiworld with key items, Field Guide automap, jukebox, music packs, translations, RetroAchievements, Definitive Edition switches (names, balance, Kaiser Ryu after the ending) and more. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 15,
+    "topics": [
+      "archipelago",
+      "breath-of-fire",
+      "multiworld",
+      "randomizer",
+      "recompilation",
+      "retroachievements",
+      "snes",
+      "static-recompilation",
+      "widescreen"
+    ],
+    "release": "v0.3.8",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "breathoffire-0.3.8-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "760hdz-creator/Project-Gauntlet",
   "name": "Project-Gauntlet",
-  "game": "Project Gauntlet",
-  "origin": null,
+  "game": "Gauntlet Dark Legacy",
+  "origin": "xbox",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
     ],
     "topics": []
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

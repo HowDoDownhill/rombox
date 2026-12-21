@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "GianniGr/RayTogether-Launcher",
+  "name": "RayTogether-Launcher",
+  "game": "Rayman 2: The Great Escape",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "a launcher for my rayman coop mods. ",
+    "license": null,
+    "stars": 2,
+    "topics": [],
+    "release": "v0.1.5",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "RayTogether-v0.1.5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

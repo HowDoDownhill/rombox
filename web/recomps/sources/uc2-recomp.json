@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "ClydeyEXE/uc2-recomp",
+  "name": "uc2-recomp",
+  "game": "Unreal Championship 2: The Liandri Conflict",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Unreal Championship 2 (Xbox) to native Windows.",
+    "license": "MIT",
+    "stars": 36,
+    "topics": [
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "static-recompilation",
+      "unreal-championship-2",
+      "xbox"
+    ],
+    "release": "v0.5.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "UC2Recomp-v0.5.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

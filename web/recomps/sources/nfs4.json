@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Buyukcaglar/nfs4",
+  "name": "Need for Speed: High Stakes native port (NFS4)",
+  "game": "Need for Speed: High Stakes",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Need for Speed: High Stakes native port for PS3, PS Vita and Windows (static recompilation; bring your own game)",
+    "license": "MIT",
+    "stars": 5,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "NFS4-v1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

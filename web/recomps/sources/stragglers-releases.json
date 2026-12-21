@@ -1,0 +1,38 @@
+{
+  "status": "listed",
+  "repo": "tin0-lin0/stragglers-releases",
+  "name": "stragglers-releases",
+  "game": "The Last of Us Remastered",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Stragglers Online client releases and issue tracker for The Last of Us Remastered Factions on PC.",
+    "license": null,
+    "stars": 0,
+    "topics": [
+      "factions",
+      "multiplayer",
+      "pc-gaming",
+      "ps4",
+      "stragglers-online",
+      "the-last-of-us",
+      "the-last-of-us-remastered",
+      "tlou",
+      "tlou-factions"
+    ],
+    "release": "v0.6.6-beta.2",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "Stragglers-Client-0.6.6-beta.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

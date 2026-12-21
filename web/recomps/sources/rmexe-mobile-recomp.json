@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "masuexe/rmexe-mobile-recomp",
   "name": "rmexe-mobile-recomp",
-  "game": null,
-  "origin": null,
+  "game": "Rockman EXE Phantom of Network",
+  "origin": "mobile",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
       "mmbn"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "recomplauncher"
 }

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "All-ENN/ReCasted",
+  "name": "ReCasted",
+  "game": "Ratchet & Clank",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "HLE compatibility layer and native PC loader designed to execute Ratchet & Clank (PS4) directly on host x86-64 hardware without full-system emulation (GitHub mirror to main GitLab repository)",
+    "license": "GPL-2.0",
+    "stars": 27,
+    "topics": [],
+    "release": "v1.1.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "recasted-windows-x86_64.zip",
+      "linux": "recasted-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

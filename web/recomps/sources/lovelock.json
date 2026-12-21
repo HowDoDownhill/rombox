@@ -1,0 +1,34 @@
+{
+  "status": "listed",
+  "repo": "nicholasgower/Lovelock",
+  "name": "Lovelock",
+  "game": "SimEarth: The Living Planet",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Lovelock - native static recompilation of SimEarth: The Living Planet (1990 DOS), with on-device setup/play builds for RecompLauncher",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [
+      "dos",
+      "lovelock",
+      "pcrecomp",
+      "recompilation",
+      "recomplauncher",
+      "simearth"
+    ],
+    "release": "v0.4.1",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "Lovelock-v0.4.1-Windows-x64.zip",
+      "linux": "Lovelock-v0.4.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "Goaisim/Peggle-2-Recomp",
   "name": "Peggle-2-Recomp",
   "game": "Peggle 2",
-  "origin": null,
+  "origin": "x360",
   "igdb": null,
   "found": {
     "where": [
@@ -25,5 +25,5 @@
     "topics": []
   },
   "prerelease": true,
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

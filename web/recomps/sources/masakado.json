@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "K1ngst0m/Masakado",
+  "name": "Masakado",
+  "game": "Shin Megami Tensei IV",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Shin Megami Tensei IV (真・女神転生IV) for Linux, Steam Deck and Windows.",
+    "license": "MIT",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.1.1-preview",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "Masakado-0.1.1-preview-Windows-x64.zip",
+      "linux": "Masakado-0.1.1-preview-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

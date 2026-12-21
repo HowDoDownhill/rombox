@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "albertoha94/Rust.Recomp.REM3D",
+  "name": "Rust.Recomp.REM3D",
+  "game": "Resident Evil: The Mercenaries 3D",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Resident Evil: The Mercenaries 3D (3DS), recompiled from your own copy of the game. No game files included.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "Rust.Recomp.REM3D-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

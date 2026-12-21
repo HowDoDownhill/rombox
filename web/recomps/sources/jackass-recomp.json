@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Neo-Recomp/Jackass-Recomp",
+  "name": "Jackass-Recomp",
+  "game": "Jackass: The Game",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "Jackass-Recomp-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

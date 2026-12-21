@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "fredwurd/NightmareOnElmStreetRecomp",
+  "name": "NightmareOnElmStreetRecomp",
+  "game": "A Nightmare on Elm Street",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native Windows port of A Nightmare on Elm Street (USA) for the NES, made by static recompilation with NESRecomp. No game ROM is included.",
+    "license": "MIT",
+    "stars": 4,
+    "topics": [
+      "nes",
+      "nesrecomp",
+      "nightmare-on-elm-street",
+      "recompilation",
+      "recomplauncher",
+      "static-recompilation"
+    ],
+    "release": "v1.0.2",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "NightmareOnElmStreetRecomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

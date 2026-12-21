@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "somefosterkid/Nitro-Native",
+  "name": "Nitro-Native",
+  "game": "Pokémon Black Version",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Decompiled Nintendo DS games rebuilt as native apps. Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 52,
+    "topics": [],
+    "release": "v0.2.8",
+    "released": "2026-12-13",
+    "files": {
+      "windows": "ntrnative-windows-x64-d7225b430.zip",
+      "linux": "ntrnative-linux-x64-d7225b430.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

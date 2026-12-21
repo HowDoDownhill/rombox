@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "vancevcs/VCSPC",
+  "name": "VCSPC",
+  "game": "Grand Theft Auto: Vice City Stories",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 63,
+    "topics": [],
+    "release": "v2026.10.15",
+    "released": "2026-10-15",
+    "files": {
+      "windows": "GTA.Vice.City.Stories.PC.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

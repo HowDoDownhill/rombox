@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "LuKa-86/polygonizer-arcade-lan",
+  "name": "polygonizer-arcade-lan",
+  "game": "Polygonizer",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Namco's 1990s 3D arcade games (System 21, 22, Super 22, Gorgon, System 23) in real cabinets: one PC per cabinet, linked over a LAN. Fork of namco22-decompile.",
+    "license": "MIT",
+    "stars": 10,
+    "topics": [],
+    "release": "v0.14.0",
+    "released": "2026-12-18",
+    "files": {
+      "windows": "Polygonizer-v0.14.0-windows-x64.zip",
+      "linux": "Polygonizer-v0.14.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of spacestate1/namco22-decompile"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "dodoflump/K2XPC",
+  "name": "K2XPC",
+  "game": "Killzone 2",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 155,
+    "topics": [],
+    "release": "v1.0.3",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "K2XPC-1.0.3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

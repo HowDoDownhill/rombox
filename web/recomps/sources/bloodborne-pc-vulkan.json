@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "lapothecary/bloodborne-pc-vulkan",
   "name": "bloodborne-pc-vulkan",
-  "game": null,
+  "game": "Bloodborne",
   "origin": "ps4",
   "igdb": null,
   "found": {
@@ -47,5 +47,5 @@
       "cooperative"
     ]
   },
-  "waiting": "game unknown"
+  "listed_by": "recomplauncher"
 }

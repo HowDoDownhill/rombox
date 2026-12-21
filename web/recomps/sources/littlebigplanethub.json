@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "MrPinguimBr/LittleBigPlanetHub",
+  "name": "LittleBigPlanetHub",
+  "game": "LittleBigPlanet",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Little big planet hub is a recompilation collection for Little Big Planet 1 / 2 and 3 to be played on your computer without the necessities of the RPCS3 Emulator",
+    "license": null,
+    "stars": 3,
+    "topics": [],
+    "release": "v0.2.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "LittleBigPlanetCollection-v0.2.0-Windows-x64.zip",
+      "linux": "LittleBigPlanetCollection-v0.2.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

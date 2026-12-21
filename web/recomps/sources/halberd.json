@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "JR3DFUL/HALBERD",
+  "name": "HALBERD",
+  "game": "Kirby 64: The Crystal Shards",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of Kirby 64: The Crystal Shards with co-op for up to four players. Recompiled from your own USA ROM; the game is not included.",
+    "license": "GPL-3.0",
+    "stars": 15,
+    "topics": [],
+    "release": "v0.2.2",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "HALBERD-v0.2.2-Windows-x64.zip",
+      "linux": "HALBERD-v0.2.2-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

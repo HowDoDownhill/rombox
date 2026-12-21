@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "meastes/redalert2-modern",
+  "name": "redalert2-modern",
+  "game": "Command & Conquer: Red Alert 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Red Alert 2 ports (Mac, iPhone, Windows) built from the redalert2-decomp rebuild at a pinned commit",
+    "license": "GPL-3.0",
+    "stars": 101,
+    "topics": [],
+    "release": "v0.1.9-preview",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "RA2-windows-x64.zip",
+      "linux": "RA2-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

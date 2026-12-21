@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Azrapha3l/zebes",
+  "name": "zebes",
+  "game": "Metroid Prime: Trilogy",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Metroid Prime Trilogy PC Port",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "topics": [],
+    "release": "v0.2.2",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "Zebes-x64-v0.2.2-Windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

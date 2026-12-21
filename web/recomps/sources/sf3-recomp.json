@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "freeze-man-1/sf3-recomp",
+  "name": "sf3-recomp",
+  "game": "Spectral Force 3",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Spectral Force 3 (Xbox 360) recompiled for Windows and Linux with ReXGlue. No game data: built from your own disc.",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.3",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "SF3Recomp-0.1.3-Windows-x64.zip",
+      "linux": "SF3Recomp-0.1.3-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

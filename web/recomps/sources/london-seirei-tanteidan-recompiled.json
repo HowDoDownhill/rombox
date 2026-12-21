@@ -1,0 +1,40 @@
+{
+  "status": "listed",
+  "repo": "akaboshi2234/London-Seirei-Tanteidan-Recompiled",
+  "name": "London-Seirei-Tanteidan-Recompiled",
+  "game": "London Seirei Tantei-dan",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fan-made native port of London Seirei Tanteidan (PS1, Japan). Bring your own disc: it builds and runs on Windows and Linux (~0.5 GB after the local build), in English, Japanese and Portuguese (pt-BR in progress).",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [
+      "fan-translation",
+      "linux",
+      "native-port",
+      "playstation",
+      "portuguese-brazil",
+      "ps1",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "windows"
+    ],
+    "release": "v0.4.2",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "London-Recompiled-v0.4.2-Windows-x64.zip",
+      "linux": "London-Recompiled-v0.4.2-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

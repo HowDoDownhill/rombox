@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "thespieler11/PrimalPrey-Recomp",
+  "name": "PrimalPrey-Recomp",
+  "game": "Primal Prey",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Primal Prey (PC) recompilation / stability project. No game files.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-15",
+    "files": {
+      "windows": "PrimalPrey-Recomp-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,39 @@
+{
+  "status": "listed",
+  "repo": "almost-drowned-rat/God-of-War-Recompiled",
+  "name": "God of War Recompiled",
+  "game": "God of War",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of God of War (PS2, Europe/PAL) to native PC code with a Vulkan renderer - your own disc is translated on the first start.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [
+      "god-of-war",
+      "linux",
+      "playstation-2",
+      "ps2",
+      "recomp",
+      "retro-gaming",
+      "sdl3",
+      "source-port",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "release": "v0.4.0",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "GoW1-windows-x86_64.zip",
+      "linux": "GoW1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

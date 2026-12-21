@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "DevBummer/DeadBlockRecomp",
+  "name": "DeadBlockRecomp",
+  "game": "Dead Block",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 static recompilation of Dead Block (Xbox 360 / XBLA, Title ID 58410B48) built with ReXGlue SDK. No game files included.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "DeadBlockRecomp-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

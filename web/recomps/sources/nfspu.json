@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Buyukcaglar/nfspu",
+  "name": "Need for Speed: Porsche Unleashed native port (NFSPU)",
+  "game": "Need for Speed: Porsche Unleashed",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Need for Speed: Porsche Unleashed (with Verok's patch v1.0.6) native port for Windows, PS3 and PS Vita (static recompilation; bring your own game)",
+    "license": "MIT",
+    "stars": 5,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "NFSPU-v1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

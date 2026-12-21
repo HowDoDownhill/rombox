@@ -1,0 +1,46 @@
+{
+  "status": "listed",
+  "repo": "yeager/firestaff",
+  "name": "firestaff",
+  "game": "Dungeon Master",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "🔥 Source-faithful Dungeon Master engine — DM1, CSB, DM2, DM Nexus and Theron's Quest on modern hardware. macOS, Windows, Linux, Steam Deck.",
+    "license": "NOASSERTION",
+    "stars": 20,
+    "topics": [
+      "c",
+      "chaos-strikes-back",
+      "cross-platform",
+      "deterministic",
+      "dungeon-master",
+      "ftl-games",
+      "game-engine",
+      "linux",
+      "macos",
+      "open-source",
+      "preservation",
+      "reimplementation",
+      "retro-gaming",
+      "reverse-engineering",
+      "sdl3",
+      "windows"
+    ],
+    "release": "v3.0.600",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "Firestaff-3.0.600-windows.zip",
+      "linux": "Firestaff-3.0.600-steamdeck-x86_64.pkg.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

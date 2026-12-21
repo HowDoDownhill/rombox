@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "RentedRubbery/DW1Godot",
+  "name": "DW1Godot",
+  "game": "Discworld",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A re-implementation of Discworld in the Godot Engine for easier use on modern systems, featuring fixes to the original game.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [
+      "ai-coding",
+      "decompilation",
+      "discworld",
+      "game",
+      "game-engine",
+      "games",
+      "recompilation",
+      "reverse-enginnering"
+    ],
+    "release": "v1.1.0",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "DW1Godot-v1.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
