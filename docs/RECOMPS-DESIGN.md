@@ -189,7 +189,7 @@ holds everything the kits share, so a new kit's recipe is its family, its `input
 - It prints `>> stage N/M <name>: <text>` at each stage (`game-files`, `tools`, `check`,
   `disk-space`, `build`, `manifest`) and `>> progress <percent> <stage> <step>` each time the
   percentage of the whole run, the stage or the build step changes. RomBox shows them in the setup
-  box as "Step 5 of 6: Building the game. Preparing the graphics." with the percentage on the
+  box as "Step 5 of 6: Building. Compiling shaders." with the percentage on the
   bar. A kit from before the progress lines prints `[n/m] <text>` parts and percent lines, which
   RomBox reads until the first progress line arrives. The kit's `--progress-file` is unused: the
   lines carry the same.
