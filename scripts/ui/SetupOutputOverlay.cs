@@ -137,7 +137,7 @@ public partial class SetupOutputOverlay : Overlay
 
         secondsSinceRead = 0.0;
         string running = summary?.Invoke();
-        summaryLabel.Text = running ?? "The setup has ended. This is what it printed.";
+        summaryLabel.Text = running ?? "The setup has ended. This is its build log.";
         progressBar.Visible = running != null;
         progressBar.Value = percent?.Invoke() ?? 0;
         hintLabel.Text = followsNewest

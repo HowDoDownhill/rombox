@@ -905,6 +905,16 @@ public partial class MainScene : Control
                 }
 
                 break;
+            case "setup-message":
+                // The message shown while a recomp is set up. --ui-capture-text=<name> names the recomp.
+                if (userArguments.Contains(LayoutCaptureControllerArgument))
+                {
+                    SimulateControllerInput();
+                    await ToSignal(GetTree().CreateTimer(0.3), SceneTreeTimer.SignalName.Timeout);
+                }
+
+                ShowSetupMessage(CaptureArgument("--ui-capture-text=") ?? "bo2-360-nx", 42);
+                break;
             case "setup-failed":
                 ShowSetupFailure(CaptureArgument("--ui-capture-text=") ?? "The build failed partway. Press Play to try again. It carries on from where it stopped.");
                 break;
@@ -1843,7 +1853,7 @@ public partial class MainScene : Control
         if (setupStatus != null)
         {
             showingRecompSetupStatus = true;
-            progressPanel?.ShowStatus($"{setupStatus} {SetupOutputHint}", appInstance.emulatorManager.RecompSetupPercent);
+            ShowSetupMessage(appInstance.emulatorManager.RecompSetupName, appInstance.emulatorManager.RecompSetupPercent);
         }
 
         else if (showingRecompSetupStatus)
@@ -1876,7 +1886,15 @@ public partial class MainScene : Control
         PopupHandler.RefreshEmulatorMenuOptions();
     }
 
-    private const string SetupOutputHint = "Press Y to see what it prints.";
+    // The buttons that open the build log, as the input check in _Input reads them.
+    private const string NorthButtonPicture = "res://addons/controller_icons/assets/positional/north.png";
+    private const string LetterOPicture = "res://addons/controller_icons/assets/key/o.png";
+
+    private void ShowSetupMessage(string recompName, int percent)
+    {
+        bool usesController = ControllerIcons.CI?.LastInputType == ControllerIcons.EInputType.CONTROLLER;
+        progressPanel?.ShowStatusWithButton($"Setting Up {recompName}, Press", usesController ? NorthButtonPicture : LetterOPicture, "to show build log", percent);
+    }
 
     // The readout of a setup step: every line its program prints, under the plain summary.
     private void OpenSetupOutput()
@@ -1893,7 +1911,7 @@ public partial class MainScene : Control
     // A setup step that failed says why, and offers what its program printed.
     private async void ShowSetupFailure(string failure)
     {
-        int answer = await overlays.ChooseAsync("The setup didn't finish", new List<string> { "OK", "See What It Printed" }, failure);
+        int answer = await overlays.ChooseAsync("The setup didn't finish", new List<string> { "OK", "Show Build Log" }, failure);
 
         if (answer == 1)
         {

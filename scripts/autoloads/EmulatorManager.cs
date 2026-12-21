@@ -3181,6 +3181,7 @@ public partial class EmulatorManager : Node
                 string setupTitle = string.IsNullOrEmpty(plan.PrepareLabel)
                     ? $"Setting up {record.ProjectName}."
                     : $"Setting up {record.ProjectName}: {plan.PrepareLabel.TrimEnd('.')}.";
+                RecompSetupName = record.ProjectName;
                 SetRecompSetupStatus($"{setupTitle} This only happens once.");
 
                 try
@@ -3284,6 +3285,9 @@ public partial class EmulatorManager : Node
 
     // What the recomp being set up is doing, for the screen, while its one-time setup step runs.
     public string RecompSetupStatus { get; private set; }
+
+    // The recomp whose setup step runs, by its project's name.
+    public string RecompSetupName { get; private set; }
 
     private bool isRecompSetupRunning;
 
