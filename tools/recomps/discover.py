@@ -305,6 +305,9 @@ def main():
     igdb = Igdb()
     sources = read_sources()
     known = {repo_key(source.get("repo", ""), source.get("host")) for source in sources.values()}
+    # A listing that points at a fork names the project it came from as "upstream", so the
+    # searches pass that project over as known.
+    known |= {repo_key(source["upstream"]) for source in sources.values() if source.get("upstream")}
     known_loosely = {loose_key(source.get("repo", "")) for source in sources.values() if not source.get("host")}
     checked_file = CHECKED_RECOMPLAUNCHER_FILE if args.recomplauncher_only else CHECKED_FILE
     checked = json.loads(checked_file.read_text(encoding="utf-8")) if checked_file.exists() else {}

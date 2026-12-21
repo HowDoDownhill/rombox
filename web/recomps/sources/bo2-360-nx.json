@@ -1,8 +1,8 @@
 {
   "status": "listed",
-  "repo": "AlvaroEPena/bo2-360-nx",
+  "repo": "HowDoDownhill/bo2-360-nx",
   "name": "bo2-360-nx",
-  "game": "Black Ops II",
+  "game": "Call of Duty: Black Ops II",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -29,5 +29,10 @@
       "zombies"
     ]
   },
-  "listed_by": "rules"
+  "files": {
+    "windows": "*-windows-build-kit.zip"
+  },
+  "blurb": "Black Ops II (Xbox 360) built on your PC from your own copy of the game: Zombies, Multiplayer and Campaign",
+  "needs": "Your own copy of Call of Duty: Black Ops II for Xbox 360, with Title Update 18",
+  "upstream": "AlvaroEPena/bo2-360-nx"
 }
