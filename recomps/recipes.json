@@ -15,7 +15,7 @@
      "--accept-msvc-license",
      "--portable-only"
     ],
-    "confirm": "RomBox builds this game on your PC from your own copy. That takes 10 to 30 minutes and about 25 GB of disk space, and it happens once. The build downloads Microsoft's compiler tools. By choosing Build It you accept Microsoft's licence terms for them.",
+    "confirm": "RomBox builds this game on your PC from your own copy. That takes 10 to 40 minutes and about 25 GB of disk space, and it happens once. The build downloads Microsoft's compiler tools. By choosing Build It you accept Microsoft's licence terms for them.",
     "cwd": "{install}",
     "done": [
      "{install}/build/recomp.json"
@@ -37,36 +37,37 @@
      "51": "The game is already being built in another window. Wait for that to finish, then press Play."
     },
     "keeps_copy": true,
-    "label": "This takes 10 to 30 minutes",
+    "label": "This takes 10 to 40 minutes",
     "program": "Unattended build.cmd",
     "stages": {
-     "build": "Building the game",
-     "check": "Checking the build tools",
-     "disk-space": "Checking the free disk space",
-     "game-files": "Checking your game files",
-     "manifest": "Finishing",
-     "tools": "Downloading the build tools"
+     "build": "Building",
+     "check": "Verifying build tools",
+     "disk-space": "Checking disk space",
+     "game-files": "Checking game files",
+     "manifest": "Writing recomp.json",
+     "tools": "Downloading build tools"
     },
     "start_after": false,
     "steps": {
-     "build-windows": "Compiling the game",
-     "build-windows-campaign": "Compiling the campaign",
-     "codegen": "Turning the game's code into C++",
-     "codegen-campaign": "Turning the campaign's code into C++",
-     "decrypt": "Checking your game",
-     "game": "Unpacking your game",
-     "icons": "Making the icons",
-     "layout-windows": "Putting the game together",
-     "shaders": "Preparing the graphics",
-     "shaders-campaign": "Preparing the campaign's graphics",
-     "source": "Copying the source"
+     "build-windows": "Compiling executable",
+     "build-windows-campaign": "Compiling campaign executable",
+     "codegen": "Recompiling PowerPC code to C++",
+     "codegen-campaign": "Recompiling campaign PowerPC code to C++",
+     "decrypt": "Decrypting executables",
+     "game": "Extracting game files",
+     "icons": "Generating icons",
+     "layout-windows": "Assembling game folder",
+     "shaders": "Compiling shaders",
+     "shaders-campaign": "Compiling campaign shaders",
+     "source": "Copying source tree"
     },
     "timeout": 14400,
     "version": "{release}"
    },
    "start": {
     "manifest": "{install}/build/recomp.json"
-   }
+   },
+   "windows_only": true
   },
   "n64recomp": {
    "files": [
@@ -269,10 +270,35 @@
     }
    ],
    "prepare": {
+    "confirm": "RomBox builds Black Ops II on your PC from your own copy, once. You can build everything, or start with one part and add the others later. Everything needs about 25 GB of free disk space, one part about 15 GB. The build downloads Microsoft's compiler tools. By choosing what to build you accept Microsoft's licence terms for them.",
     "exit_codes": {
      "10": "The build couldn't find Black Ops II. It needs your Xbox 360 disc image of the game, or the folder extracted from one.",
      "11": "Your copy of Black Ops II or its title update is a different version from the one this recomp is built from. It needs the Xbox 360 game with Title Update 18.",
      "12": "The build couldn't find Title Update 18. Put the file tu00000002_00000000 in a folder named update beside the game in your library."
+    },
+    "parts": {
+     "all_note": "about 30 minutes",
+     "args": [
+      "--modes",
+      "{parts}"
+     ],
+     "list": [
+      {
+       "id": "zm",
+       "name": "Zombies",
+       "note": "about 10 minutes"
+      },
+      {
+       "id": "mp",
+       "name": "Multiplayer",
+       "note": "about 15 minutes"
+      },
+      {
+       "id": "cp",
+       "name": "Campaign",
+       "note": "about 20 minutes"
+      }
+     ]
     },
     "requires": [
      "{input:game}",
@@ -280,7 +306,7 @@
     ]
    },
    "rating": "gold",
-   "rating_note": "The first Play builds the game on your PC, which takes 10 to 30 minutes and downloads build tools. After that Play asks for Zombies, Multiplayer or Campaign and goes straight in."
+   "rating_note": "The first Play builds the game on your PC, which takes 10 to 40 minutes and downloads build tools. After that Play asks for Zombies, Multiplayer or Campaign and goes straight in."
   },
   "cbfd-recompiled": {
    "config": [
@@ -298,6 +324,181 @@
    "vars": {
     "game_id": "conker.n64.us.1.0"
    }
+  },
+  "cogbox": {
+   "fullscreen": {
+    "config": [
+     {
+      "always": {
+       "General/Fullscreen": "1"
+      },
+      "file": [
+       {
+        "if": "{install}/COGBox/settings.ini",
+        "path": "{install}/COGBox/settings.ini"
+       }
+      ],
+      "format": "ini"
+     }
+    ]
+   },
+   "games": [
+    {
+     "mode": "gears1",
+     "name": "Gears of War",
+     "prepare": {
+      "confirm": "RomBox copies Gears of War out of the disc image in your library, so it can run on your PC without an emulator. That takes a minute or two and 6.3 GB of disk space, and it happens once. The first Gears of War game you set up also downloads COGBox, the program that runs it, from its page on GitLab: 134 MB, which takes up 0.7 GB.\n\nCOGBox is a free fan project and has no ties to Microsoft, Epic Games or The Coalition. It needs your own legally obtained copy of the game, it doesn't support pirated copies, and how you get and use your games is your responsibility. It comes with no warranty, so you use it at your own risk. By choosing Set It Up you accept COGBox's notice, which says this in full in LEGAL.md on gitlab.com/shagg88/cogbox.",
+      "confirm_title": "Set up Gears of War?",
+      "exit_codes": {
+       "0": "COGBox couldn't set up Gears of War from the files in your library. It needs your Xbox 360 disc image of Gears of War and Title Update 5. The Gears of War games you already set up still work.",
+       "10": "COGBox couldn't find Gears of War in the game's folder in your library. It needs your Xbox 360 disc image of the game.",
+       "11": "The files in your library's folder for Gears of War are for another game, or the title update is for another version of it. COGBox needs the Xbox 360 game with Title Update 5.",
+       "12": "COGBox couldn't find Title Update 5 for Gears of War. Put it in a folder named update beside the game in your library.",
+       "40": "There isn't enough free disk space. Gears of War needs 6.3 GB, and COGBox itself needs about 1 GB the first time. Free up some space and press Play again."
+      }
+     },
+     "saves": [
+      "{install}/COGBox/Gears1/user",
+      "{install}/COGBox/Gears1/user-p2",
+      "{install}/COGBox/Gears1/user-p3",
+      "{install}/COGBox/Gears1/user-p4"
+     ]
+    },
+    {
+     "mode": "gears2",
+     "name": "Gears of War 2",
+     "prepare": {
+      "confirm": "RomBox copies Gears of War 2 out of the disc image in your library, so it can run on your PC without an emulator. That takes a minute or two and 6.3 GB of disk space, and it happens once. The first Gears of War game you set up also downloads COGBox, the program that runs it, from its page on GitLab: 134 MB, which takes up 0.7 GB.\n\nCOGBox is a free fan project and has no ties to Microsoft, Epic Games or The Coalition. It needs your own legally obtained copy of the game, it doesn't support pirated copies, and how you get and use your games is your responsibility. It comes with no warranty, so you use it at your own risk. By choosing Set It Up you accept COGBox's notice, which says this in full in LEGAL.md on gitlab.com/shagg88/cogbox.",
+      "confirm_title": "Set up Gears of War 2?",
+      "exit_codes": {
+       "0": "COGBox couldn't set up Gears of War 2 from the files in your library. It needs your Xbox 360 disc image of Gears of War 2 and Title Update 6. The Gears of War games you already set up still work.",
+       "10": "COGBox couldn't find Gears of War 2 in the game's folder in your library. It needs your Xbox 360 disc image of the game.",
+       "11": "The files in your library's folder for Gears of War 2 are for another game, or the title update is for another version of it. COGBox needs the Xbox 360 game with Title Update 6.",
+       "12": "COGBox couldn't find Title Update 6 for Gears of War 2. Put it in a folder named update beside the game in your library.",
+       "40": "There isn't enough free disk space. Gears of War 2 needs 6.3 GB, and COGBox itself needs about 1 GB the first time. Free up some space and press Play again."
+      }
+     },
+     "saves": [
+      "{install}/COGBox/Gears2/user",
+      "{install}/COGBox/Gears2/user-p2",
+      "{install}/COGBox/Gears2/user-p3",
+      "{install}/COGBox/Gears2/user-p4"
+     ]
+    },
+    {
+     "mode": "gears3",
+     "name": "Gears of War 3",
+     "prepare": {
+      "confirm": "RomBox copies Gears of War 3 out of the disc image in your library, so it can run on your PC without an emulator. That takes a minute or two and 7.4 GB of disk space, and it happens once. The first Gears of War game you set up also downloads COGBox, the program that runs it, from its page on GitLab: 134 MB, which takes up 0.7 GB.\n\nCOGBox is a free fan project and has no ties to Microsoft, Epic Games or The Coalition. It needs your own legally obtained copy of the game, it doesn't support pirated copies, and how you get and use your games is your responsibility. It comes with no warranty, so you use it at your own risk. By choosing Set It Up you accept COGBox's notice, which says this in full in LEGAL.md on gitlab.com/shagg88/cogbox.",
+      "confirm_title": "Set up Gears of War 3?",
+      "exit_codes": {
+       "0": "COGBox couldn't set up Gears of War 3 from the files in your library. It needs your Xbox 360 disc image of Gears of War 3 and Title Update 6. The Gears of War games you already set up still work.",
+       "10": "COGBox couldn't find Gears of War 3 in the game's folder in your library. It needs your Xbox 360 disc image of the game.",
+       "11": "The files in your library's folder for Gears of War 3 are for another game, or the title update is for another version of it. COGBox needs the Xbox 360 game with Title Update 6.",
+       "12": "COGBox couldn't find Title Update 6 for Gears of War 3. Put it in a folder named update beside the game in your library.",
+       "40": "There isn't enough free disk space. Gears of War 3 needs 7.4 GB, and COGBox itself needs about 1 GB the first time. Free up some space and press Play again."
+      }
+     },
+     "saves": [
+      "{install}/COGBox/Gears3/user",
+      "{install}/COGBox/Gears3/user-p2",
+      "{install}/COGBox/Gears3/user-p3",
+      "{install}/COGBox/Gears3/user-p4"
+     ]
+    },
+    {
+     "mode": "judgment",
+     "name": "Gears of War: Judgment",
+     "prepare": {
+      "confirm": "RomBox copies Gears of War: Judgment out of the disc image in your library, so it can run on your PC without an emulator. That takes a minute or two and 7.2 GB of disk space, and it happens once. The first Gears of War game you set up also downloads COGBox, the program that runs it, from its page on GitLab: 134 MB, which takes up 0.7 GB.\n\nCOGBox is a free fan project and has no ties to Microsoft, Epic Games or The Coalition. It needs your own legally obtained copy of the game, it doesn't support pirated copies, and how you get and use your games is your responsibility. It comes with no warranty, so you use it at your own risk. By choosing Set It Up you accept COGBox's notice, which says this in full in LEGAL.md on gitlab.com/shagg88/cogbox.",
+      "confirm_title": "Set up Gears of War: Judgment?",
+      "exit_codes": {
+       "0": "COGBox couldn't set up Gears of War: Judgment from the files in your library. It needs your Xbox 360 disc image of Gears of War: Judgment and Title Update 4. The Gears of War games you already set up still work.",
+       "10": "COGBox couldn't find Gears of War: Judgment in the game's folder in your library. It needs your Xbox 360 disc image of the game.",
+       "11": "The files in your library's folder for Gears of War: Judgment are for another game, or the title update is for another version of it. COGBox needs the Xbox 360 game with Title Update 4.",
+       "12": "COGBox couldn't find Title Update 4 for Gears of War: Judgment. Put it in a folder named update beside the game in your library.",
+       "40": "There isn't enough free disk space. Gears of War: Judgment needs 7.2 GB, and COGBox itself needs about 1 GB the first time. Free up some space and press Play again."
+      }
+     },
+     "saves": [
+      "{install}/COGBox/Judgment/user",
+      "{install}/COGBox/Judgment/user-p2",
+      "{install}/COGBox/Judgment/user-p3",
+      "{install}/COGBox/Judgment/user-p4"
+     ]
+    }
+   ],
+   "inputs": [
+    {
+     "id": "game",
+     "role": "game"
+    },
+    {
+     "id": "tu",
+     "role": "update"
+    }
+   ],
+   "prepare": {
+    "args": [
+     "--game-files",
+     "{game_folder}",
+     "--out",
+     "{install}/COGBox",
+     "--accept-notice",
+     "--local-only-runtime"
+    ],
+    "confirm_button": "Set It Up",
+    "cwd": "{install}",
+    "done": [
+     "{install}/COGBox/recomp.json"
+    ],
+    "exit_codes": {
+     "1": "COGBox's setup stopped with an error. Press Play to try again.",
+     "2": "COGBox's setup couldn't start. Remove COGBox, install it again, then press Play.",
+     "20": "COGBox is missing and wasn't downloaded. Check your internet connection and press Play again.",
+     "21": "COGBox couldn't be downloaded, or the download was damaged. Check your internet connection and press Play again.",
+     "30": "The game couldn't be copied out of your disc image. Close any Gears of War game that is running, then press Play to try again. If it happens again, download the game again."
+    },
+    "keeps_copy": true,
+    "label": "This takes a minute or two",
+    "program": "CogBoxSetup.exe",
+    "requires": [
+     "{input:game}",
+     "{input:tu}"
+    ],
+    "stages": {
+     "disk-space": "Checking disk space",
+     "game-files": "Scanning for disc images and title updates",
+     "import": "Importing game files",
+     "manifest": "Writing recomp.json",
+     "package": "Installing COGBox 0.7.5.2"
+    },
+    "steps": {
+     "download": "Downloading COGBox-0.7.5.2.7z",
+     "gears1-copy": "Extracting Gears of War disc image",
+     "gears1-update": "Extracting Gears of War title update",
+     "gears2-copy": "Extracting Gears of War 2 disc image",
+     "gears2-update": "Extracting Gears of War 2 title update",
+     "gears3-copy": "Extracting Gears of War 3 disc image",
+     "gears3-update": "Extracting Gears of War 3 title update",
+     "judgment-copy": "Extracting Gears of War: Judgment disc image",
+     "judgment-update": "Extracting Gears of War: Judgment title update",
+     "unpack": "Extracting COGBox-0.7.5.2.7z",
+     "unzip": "Extracting zip files",
+     "verify": "Verifying SHA-256"
+    },
+    "timeout": 7200,
+    "version": "{release}"
+   },
+   "rating": "gold",
+   "rating_note": "The first Play of each game copies it out of your disc image, which takes a minute or two. The first one also downloads COGBox (134 MB). After that Play goes straight into the game. Online play and System Link are off.",
+   "saves": [
+    "{install}/COGBox/settings.ini"
+   ],
+   "start": {
+    "manifest": "{install}/COGBox/recomp.json"
+   },
+   "windows_only": true
   },
   "cvlod-recomp": {
    "family": "n64recomp",
