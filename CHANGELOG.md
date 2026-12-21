@@ -2,11 +2,15 @@ RomBox - Version 1.6.6 Changelog
 
 ✨ New Features
 
-    One Recomp for Several Games: Some recomps play more than one game, such as COGBox with the four Xbox 360 Gears of War games. RomBox now sets up each game the first time you press Play on it, and starts the game you picked. The games you already set up keep working. RomBox can use COGBox once it shows up under Get a Recomp.
+    Black Ops II on PC: RomBox can build the Black Ops II recomp on your PC from your own Xbox 360 copy of the game and its Title Update 18. Pick Get a Recomp on the game, then press Play. Build everything, or start with Zombies, Multiplayer or Campaign and add the others later. Everything takes about 30 minutes and 25 GB of free space. Windows only.
+    Gears of War on PC: Gears of War 1, 2, 3 and Judgment can be played through COGBox, from your own Xbox 360 copies and their title updates. Pick Get a Recomp on one of the games, then press Play. One install covers all four, and RomBox sets up each game the first time you play it. Windows only.
+    Recomp Settings: Options now has Recomp Settings for games that support it, starting with Online Play. A recomp starts with its network off, so Windows Firewall asks nothing. Turn Online Play on in Black Ops II for System Link and internet games with a join code.
+    Build Log: While a recomp is set up, RomBox shows how far along it is. Press the top face button, or O on a keyboard, to see the build log.
 
 🐛 Fixes
 
-    Setting Up a Recomp With a Controller: When you picked a recomp under Play With and it had to be set up first, the controller could not reach the buttons in the question that followed. It can now.
+    Missing Recomps: Some games didn't show their recomp because your server names the game a little differently, such as Black Ops 2 for Black Ops II. RomBox now also checks the name of the game's file.
+    Setting Up a Recomp With a Controller: When you picked a recomp under Play With and it had to be set up first, the question on screen didn't answer to the controller. It does now.
 
 RomBox - Version 1.6.5 Changelog
 
