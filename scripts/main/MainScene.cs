@@ -1649,7 +1649,7 @@ public partial class MainScene : Control
         {
             RecompInstallRecord record = installed.InstalledByRomBox ? RecompInstaller.ReadRecord(appInstance.configManager, installed.Id) : null;
 
-            if (record != null && RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(record.Id), game, out _)?.HasOnlinePlay == true)
+            if (record != null && RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(record.Id), game, out _)is RecompLaunchPlan plan && (plan.HasOnlinePlay || plan.Settings.Count > 0))
             {
                 return record;
             }
@@ -1672,17 +1672,32 @@ public partial class MainScene : Control
 
         startMenuPanel.Close();
 
-        while (true)
-        {
-            string onlineChoice = $"Online Play: {(record.OnlinePlay ? "On" : "Off")}";
-            int answer = await overlays.ChooseAsync($"{record.ProjectName} Settings", new List<string> { onlineChoice, "Done" });
+        RecompLaunchPlan plan = RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(record.Id), game, out _);
 
-            if (answer != 0)
+        while (plan != null)
+        {
+            Dictionary<string, string> picks = RecompSettings.ReadPicks(plan.SettingsFolder);
+            var choices = plan.Settings.Select(setting => $"{setting.Name}: {DescribeSetting(setting, picks)}").ToList();
+
+            if (plan.HasOnlinePlay)
+            {
+                choices.Add($"Online Play: {(record.OnlinePlay ? "On" : "Off")}");
+            }
+
+            choices.Add("Done");
+            int answer = await overlays.ChooseAsync($"{record.ProjectName} Settings", choices);
+
+            if (answer < 0 || answer == choices.Count - 1)
             {
                 break;
             }
 
-            if (record.OnlinePlay || await AgreesToOnlinePlay(game))
+            if (answer < plan.Settings.Count)
+            {
+                await ChangeSetting(plan.Settings[answer], plan.SettingsFolder);
+            }
+
+            else if (record.OnlinePlay || await AgreesToOnlinePlay(game))
             {
                 RecompSetup.SetOnlinePlay(appInstance.configManager, record, !record.OnlinePlay);
                 GD.Print($"[Recomps] online play for {record.Id}: {(record.OnlinePlay ? "on" : "off")}");
@@ -1690,6 +1705,38 @@ public partial class MainScene : Control
         }
 
         gameList?.GrabFocus();
+    }
+
+    private const string GamesOwnSetting = "Set in the Game";
+
+    private static string DescribeSetting(RecompSetting setting, Dictionary<string, string> picks)
+    {
+        return picks.TryGetValue(setting.Id, out string pick) ? setting.NameOf(pick)
+            : setting.Default != null ? setting.NameOf(setting.Default)
+            : GamesOwnSetting;
+    }
+
+    // Asks for the value of one setting. A setting the game can also change itself has a choice
+    // that leaves it to the game.
+    private async System.Threading.Tasks.Task ChangeSetting(RecompSetting setting, string folder)
+    {
+        List<string> choices = setting.Choices.Select(choice => choice.Name).ToList();
+
+        if (!setting.SendDefault)
+        {
+            choices.Add(GamesOwnSetting);
+        }
+
+        int answer = await overlays.ChooseAsync(setting.Name, choices);
+
+        if (answer < 0)
+        {
+            return;
+        }
+
+        string value = answer < setting.Choices.Count ? setting.Choices[answer].Value : null;
+        RecompSettings.Pick(folder, setting, value);
+        GD.Print($"[Recomps] {setting.Id} is now {value ?? "left to the game"}");
     }
 
     private async System.Threading.Tasks.Task<bool> AgreesToOnlinePlay(Game game)

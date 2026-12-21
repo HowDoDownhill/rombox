@@ -30,7 +30,7 @@ FORMAT = 1
 ROOT = Path(__file__).resolve().parents[2]
 SOURCE = ROOT / "web" / "recomps"
 
-SETUP_KEYS = {"start", "prepare", "files", "place", "config", "saves", "folders", "inputs", "exit_codes", "games", "game", "fullscreen"}
+SETUP_KEYS = {"start", "prepare", "files", "place", "config", "saves", "folders", "inputs", "exit_codes", "games", "game", "fullscreen", "windows_only"}
 FULLSCREEN_KEYS = {"config", "args", "env"}
 RECIPE_KEYS = SETUP_KEYS | {"family", "vars", "hide", "accepted_dumps", "notes", "rating", "rating_note"}
 FAMILY_KEYS = SETUP_KEYS | {"vars", "notes"}

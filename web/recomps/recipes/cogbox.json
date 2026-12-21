@@ -1,4 +1,5 @@
 {
+  "windows_only": true,
   "inputs": [
     {
       "id": "game",

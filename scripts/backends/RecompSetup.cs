@@ -86,6 +86,10 @@ public class RecompLaunchPlan
     // The game has online play the player can turn on and off.
     public bool HasOnlinePlay { get; set; }
 
+    // The game's settings the player can change, and the folder their picks are kept in.
+    public List<RecompSetting> Settings { get; } = new List<RecompSetting>();
+    public string SettingsFolder { get; set; }
+
     // For a recomp of several games: the player's game, as its setup's result file names it, and
     // that file. The setup step has done its work once the file lists this game. Null for others.
     public string GameModeId { get; set; }
@@ -266,6 +270,13 @@ public static class RecompSetup
         RecompInstaller.WriteRecord(configManager, record);
     }
 
+    // True when the recipe says the recomp's setup works only on Windows itself, so it isn't
+    // offered through Proton.
+    public static bool NeedsWindows(CatalogRecomp entry)
+    {
+        return RecompRecipes.Resolve(entry, out _)["windows_only"] is JsonValue value && value.TryGetValue(out bool needsWindows) && needsWindows;
+    }
+
     // True when this file, at the top of the release, is the program the recomp's setup step runs.
     public static bool IsSetupStepProgram(CatalogRecomp entry, string fileName)
     {
@@ -431,12 +442,13 @@ public static class RecompSetup
         }
 
         var startArguments = new List<JsonNode>();
+        var modeEnvironment = new Dictionary<string, string>(mode?.Environment ?? new Dictionary<string, string>());
 
         if (mode != null)
         {
-            startArguments.AddRange(mode.Arguments
-                .Where(argument => !record.OnlinePlay || argument != manifest.SoloArgument)
-                .Select(argument => (JsonNode)JsonValue.Create(argument)));
+            List<string> modeArguments = mode.Arguments.Where(argument => !record.OnlinePlay || argument != manifest.SoloArgument).ToList();
+            ApplySettings(manifest, modeArguments, modeEnvironment, plan);
+            startArguments.AddRange(modeArguments.Select(argument => (JsonNode)JsonValue.Create(argument)));
         }
 
         if (start["args"] is JsonArray startArgs)
@@ -466,17 +478,33 @@ public static class RecompSetup
             }
         }
 
-        if (manifest != null && !record.OnlinePlay && manifest.SoloEnvironment.Count > 0)
+        if (manifest != null && !record.OnlinePlay)
+        {
+            foreach (var variable in manifest.SoloEnvironment)
+            {
+                modeEnvironment[variable.Key] = variable.Value;
+            }
+        }
+
+        if (modeEnvironment.Count > 0)
         {
             startEnvironment = (JsonObject)(startEnvironment?.DeepClone() ?? new JsonObject());
 
-            foreach (var variable in manifest.SoloEnvironment)
+            foreach (var variable in modeEnvironment)
             {
                 startEnvironment[variable.Key] = variable.Value;
             }
         }
 
+        if (manifest?.SoloIniFile != null)
+        {
+            string section = manifest.SoloIniSections.GetValueOrDefault(mode?.Id ?? "");
+            AddIniStep(plan, manifest.SoloIniFile, section == null ? manifest.SoloIniKey : $"{section}/{manifest.SoloIniKey}", record.OnlinePlay ? manifest.OnlineIniValue : manifest.SoloIniValue);
+        }
+
         plan.HasOnlinePlay = manifest?.HasOnlinePlay == true;
+        plan.Settings.AddRange(manifest?.Settings ?? new List<RecompSetting>());
+        plan.SettingsFolder = manifest?.Folder;
         plan.Start = BuildRun(programPath, startArguments, startEnvironment, start["cwd"], context, out failure);
 
         if (plan.Start != null)
@@ -508,6 +536,48 @@ public static class RecompSetup
         return plan.GameModeId == null
             || (plan.ResultFilePath != null && File.Exists(plan.ResultFilePath)
                 && RecompBuildManifest.Read(plan.ResultFilePath, plan.InstallFolder, out _)?.ModeWithId(plan.GameModeId) != null);
+    }
+
+    // Passes on the settings the player picked, each the way the result file says.
+    private static void ApplySettings(RecompBuildManifest manifest, List<string> arguments, Dictionary<string, string> environment, RecompLaunchPlan plan)
+    {
+        Dictionary<string, string> picks = RecompSettings.ReadPicks(manifest.Folder);
+
+        foreach (RecompSetting setting in manifest.Settings)
+        {
+            if (RecompSettings.ValueToSend(setting, picks) is not string value)
+            {
+                continue;
+            }
+
+            string text = setting.TextFor(value);
+
+            if (setting.Argument != null)
+            {
+                RecompSettings.SetArgument(arguments, setting.Argument.Replace("{value}", text));
+            }
+
+            foreach (var variable in setting.Environment)
+            {
+                environment[variable.Key] = variable.Value.Replace("{value}", text);
+            }
+
+            if (setting.IniFile != null)
+            {
+                AddIniStep(plan, setting.IniFile, setting.IniKey, text);
+            }
+        }
+    }
+
+    private static void AddIniStep(RecompLaunchPlan plan, string path, string key, string value)
+    {
+        plan.FileSteps.Add(() =>
+        {
+            ConfigFiles.IDocument document = ConfigFiles.Open("ini", path);
+            document.Set(key, value, true);
+            document.Save();
+            return null;
+        });
     }
 
     // The parts the player picked for a recomp's next build, by recomp id. They go into the

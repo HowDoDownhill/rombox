@@ -4,7 +4,7 @@ RomBox - Version 1.6.6 Changelog
 
     Black Ops II on PC: RomBox can build the Black Ops II recomp on your PC from your own Xbox 360 copy of the game and its Title Update 18. Pick Get a Recomp on the game, then press Play. Build everything, or start with Zombies, Multiplayer or Campaign and add the others later. Everything takes about 30 minutes and 25 GB of free space. Windows only.
     Gears of War on PC: Gears of War 1, 2, 3 and Judgment can be played through COGBox, from your own Xbox 360 copies and their title updates. Pick Get a Recomp on one of the games, then press Play. One install covers all four, and RomBox sets up each game the first time you play it. Windows only.
-    Recomp Settings: Options now has Recomp Settings for games that support it, starting with Online Play. A recomp starts with its network off, so Windows Firewall asks nothing. Turn Online Play on in Black Ops II for System Link and internet games with a join code.
+    Recomp Settings: Options now has Recomp Settings for games that support it, such as Online Play, with display settings to come as more games are added. A recomp starts with its network off, so Windows Firewall asks nothing. Turn Online Play on in Black Ops II for System Link and internet games with a join code.
     Build Log: While a recomp is set up, RomBox shows how far along it is. Press the top face button, or O on a keyboard, to see the build log.
 
 🐛 Fixes

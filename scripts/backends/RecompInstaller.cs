@@ -140,7 +140,7 @@ public static class RecompInstaller
             return ownFile;
         }
 
-        if (currentOperatingSystem == "linux" && recomp.ReleaseFiles.TryGetValue("windows", out RecompReleaseFile windowsFile) && ProtonRunner.FindProton() != null)
+        if (currentOperatingSystem == "linux" && recomp.ReleaseFiles.TryGetValue("windows", out RecompReleaseFile windowsFile) && !RecompSetup.NeedsWindows(recomp) && ProtonRunner.FindProton() != null)
         {
             throughProton = true;
             return windowsFile;

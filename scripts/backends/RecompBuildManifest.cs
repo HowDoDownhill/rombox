@@ -16,6 +16,7 @@ public class RecompMode
     public string Program { get; set; }
     public string WorkingDirectory { get; set; }
     public List<string> Arguments { get; } = new List<string>();
+    public Dictionary<string, string> Environment { get; } = new Dictionary<string, string>();
 }
 
 // The result file a build kit writes once it has built the game on this PC (recomp.json, schema
@@ -43,7 +44,19 @@ public class RecompBuildManifest
     // it. Without either, the game has no online play to turn on.
     public string SoloArgument { get; set; }
     public Dictionary<string, string> SoloEnvironment { get; } = new Dictionary<string, string>();
-    public bool HasOnlinePlay => SoloArgument != null || SoloEnvironment.Count > 0;
+
+    // Or a key in one of the game's settings files, which holds one value for each state.
+    public string SoloIniFile { get; set; }
+    public string SoloIniKey { get; set; }
+    public string SoloIniValue { get; set; }
+    public string OnlineIniValue { get; set; }
+    public Dictionary<string, string> SoloIniSections { get; } = new Dictionary<string, string>();
+
+    public bool HasOnlinePlay => SoloArgument != null || SoloEnvironment.Count > 0 || SoloIniFile != null;
+
+    // The game's settings the player can change, and the folder their picks are kept in.
+    public List<RecompSetting> Settings { get; private set; } = new List<RecompSetting>();
+    public string Folder { get; private set; }
 
     // The mode with exactly this id, or null.
     public RecompMode ModeWithId(string modeId)
@@ -88,7 +101,8 @@ public class RecompBuildManifest
             }
 
             string baseFolder = Path.GetDirectoryName(Path.GetFullPath(manifestPath));
-            var manifest = new RecompBuildManifest { DefaultModeId = TextOf(root["default_mode"]) };
+            var manifest = new RecompBuildManifest { DefaultModeId = TextOf(root["default_mode"]), Folder = baseFolder };
+            manifest.Settings = RecompSettings.Read(root["settings"] as JsonArray, path => Inside(installFolder, baseFolder, path));
 
             foreach (JsonObject modeNode in (root["modes"] as JsonArray ?? new JsonArray()).OfType<JsonObject>())
             {
@@ -109,6 +123,14 @@ public class RecompBuildManifest
                 };
 
                 mode.Arguments.AddRange((modeNode["args"] as JsonArray ?? new JsonArray()).Select(TextOf).Where(argument => argument != null));
+
+                foreach (var variable in modeNode["env"] as JsonObject ?? new JsonObject())
+                {
+                    if (TextOf(variable.Value) is string value)
+                    {
+                        mode.Environment[variable.Key] = value;
+                    }
+                }
 
                 if (!string.IsNullOrEmpty(mode.Id))
                 {
@@ -139,6 +161,21 @@ public class RecompBuildManifest
             if (root["network"] is JsonObject network)
             {
                 manifest.SoloArgument = TextOf(network["solo_arg"]);
+
+                if (network["solo_ini"] is JsonObject soloIni
+                    && Inside(installFolder, baseFolder, TextOf(soloIni["file"])) is string soloFile
+                    && TextOf(soloIni["key"]) is string soloKey && TextOf(soloIni["solo"]) is string soloValue && TextOf(soloIni["online"]) is string onlineValue)
+                {
+                    manifest.SoloIniFile = soloFile;
+                    manifest.SoloIniKey = soloKey;
+                    manifest.SoloIniValue = soloValue;
+                    manifest.OnlineIniValue = onlineValue;
+
+                    foreach (var section in soloIni["section_by_mode"] as JsonObject ?? new JsonObject())
+                    {
+                        manifest.SoloIniSections[section.Key] = TextOf(section.Value);
+                    }
+                }
 
                 foreach (var variable in network["solo_env"] as JsonObject ?? new JsonObject())
                 {
