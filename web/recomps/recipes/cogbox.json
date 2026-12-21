@@ -33,25 +33,25 @@
     "keeps_copy": true,
     "confirm_button": "Set It Up",
     "stages": {
-      "game-files": "Checking your game files",
-      "package": "Getting COGBox",
-      "disk-space": "Checking the free disk space",
-      "import": "Copying the game out of your disc image",
-      "manifest": "Finishing"
+      "game-files": "Scanning for disc images and title updates",
+      "package": "Installing COGBox 0.7.5.2",
+      "disk-space": "Checking disk space",
+      "import": "Importing game files",
+      "manifest": "Writing recomp.json"
     },
     "steps": {
-      "unzip": "Unpacking your files",
-      "download": "Downloading it",
-      "verify": "Checking the download",
-      "unpack": "Unpacking it",
-      "gears1-copy": "Gears of War",
-      "gears2-copy": "Gears of War 2",
-      "gears3-copy": "Gears of War 3",
-      "judgment-copy": "Gears of War: Judgment",
-      "gears1-update": "Gears of War's title update",
-      "gears2-update": "Gears of War 2's title update",
-      "gears3-update": "Gears of War 3's title update",
-      "judgment-update": "Gears of War: Judgment's title update"
+      "unzip": "Extracting zip files",
+      "download": "Downloading COGBox-0.7.5.2.7z",
+      "verify": "Verifying SHA-256",
+      "unpack": "Extracting COGBox-0.7.5.2.7z",
+      "gears1-copy": "Extracting Gears of War disc image",
+      "gears1-update": "Extracting Gears of War title update",
+      "gears2-copy": "Extracting Gears of War 2 disc image",
+      "gears2-update": "Extracting Gears of War 2 title update",
+      "gears3-copy": "Extracting Gears of War 3 disc image",
+      "gears3-update": "Extracting Gears of War 3 title update",
+      "judgment-copy": "Extracting Gears of War: Judgment disc image",
+      "judgment-update": "Extracting Gears of War: Judgment title update"
     },
     "exit_codes": {
       "1": "COGBox's setup stopped with an error. Press Play to try again.",
@@ -170,5 +170,6 @@
     ]
   },
   "rating": "gold",
-  "rating_note": "The first Play of each game copies it out of your disc image, which takes a minute or two. The first one also downloads COGBox (134 MB). After that Play goes straight into the game. Online play and System Link are off."
+  "rating_note": "The first Play of each game copies it out of your disc image, which takes a minute or two. The first one also downloads COGBox (134 MB). After that Play goes straight into the game. Online play and System Link are off.",
+  "notes": "The fork gitlab.com/HowDoDownhill/cogbox, branch unattended-windows at 400c3b90, package cogbox-unattended.zip, read at its UNATTENDED.md of 2026-12-20. It downloads upstream's COGBox 0.7.5.2 (pinned SHA-256) and copies each game out of the disc image; nothing compiles. One install holds all four games in {install}/COGBox. A run with one game's folder adds that game and keeps the others, so games[].mode has the setup run until recomp.json lists the player's game. Needs RomBox 1.6.6. --local-only-runtime puts the fork's build of COGBox's runtime beside the games, which keeps their UDP port on 127.0.0.1, so Windows Firewall asks nothing; online play and System Link are off with it. --accept-notice is passed because prepare.confirm sums up COGBox's notice (LEGAL.md) and waits for a yes. CogBox.exe starts the game's program and closes with it, so RomBox tracks CogBox.exe and needs no follow. Saves: the games' user folders, and user-p2 to user-p4 for split screen, as upstream's recomplauncher.json lists them; settings.ini holds the player's COGBox settings. General/Fullscreen=1 is borderless full screen. The version in the stage and step names is the one the package pins: change it with the package. Exit codes 1, 2, 11, 20, 21, 30 and 40 have messages from the package's documentation and were not brought about from RomBox."
 }
