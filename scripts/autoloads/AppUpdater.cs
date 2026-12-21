@@ -11,7 +11,7 @@ using System.Linq;
 
 public partial class AppUpdater : Node
 {
-    public const string CurrentVersion = "v1.6.4";
+    public const string CurrentVersion = "v1.6.5";
     private const string RepoOwner = "HowDoDownhill";
     private const string RepoName = "rombox";
     private const int TransferBufferSizeBytes = 1024 * 1024;
@@ -88,6 +88,14 @@ public partial class AppUpdater : Node
 
         string json = await response.Content.ReadAsStringAsync();
         return JsonSerializer.Deserialize(json, RommJsonContext.Default.GithubReleaseInfo);
+    }
+
+    // Whether this RomBox is the given version or a later one. False for text that is no version.
+    public static bool IsAtLeast(string version)
+    {
+        return Version.TryParse(version.TrimStart('v', 'V'), out Version needed)
+            && Version.TryParse(CurrentVersion.TrimStart('v', 'V'), out Version installed)
+            && installed >= needed;
     }
 
     private bool IsNewerVersion(string remoteVersion, string localVersion)

@@ -22,7 +22,8 @@ close hotkey, and the window loses the controller under Steam Input.
   from the full list: every other recomp stays listed without its download files, so nothing
   offers it, and a copy already installed keeps its entry and setup recipe. The full list, with
   every file and virus check result, is published as `recomps/index-full.json`; the build and
-  scan jobs read that one. Forks are worked in the order Xbox 360, Xbox, PS3, Wii U, Switch,
+  scan jobs read that one. An entry with `needs_rombox` has its files under `newer_files`, which
+  versions before 1.6.5 don't read, so a RomBox that can't set the recomp up doesn't offer it. Forks are worked in the order Xbox 360, Xbox, PS3, Wii U, Switch,
   Switch 2, and by game sales within each.
 - **Catalog.** From 1.5.0 RomBox reads only its own list (see "RomBox's own list" below),
   `https://howdodownhill.github.io/rombox/recomps/index.json`, because RecompLauncher's catalog
@@ -34,7 +35,8 @@ close hotkey, and the window loses the controller under Steam Input.
 - **No catalog media.** A recomp shows the art of the game it converts, from the player's library.
 - **Only games the player has.** A recomp is listed only against a game in the library, of the
   console the recomp came from. Matched by IGDB id (`about.igdb` in the catalog, `igdb_id` from
-  RomM), or by name when either side has no id. A recomp whose accepted dumps include the CRC32 of
+  RomM), or by name when either side has no id: the game's name
+  first, then its file's name, with II, III and so on read as digits (from 1.6.5). A recomp whose accepted dumps include the CRC32 of
   the game's copy matches too, whatever the names say (from 2026-12-18). The 3DS matches RomM's
   `new-nintendo-3ds` as well as `3ds` and `n3ds`.
 - **Only copies the recomp accepts.** When the recomp's manifest lists accepted dumps and RomM has a

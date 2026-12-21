@@ -408,7 +408,12 @@ public static class RecompCatalog
             }
         }
 
-        if (appElement.TryGetProperty("files", out JsonElement filesElement) && filesElement.ValueKind == JsonValueKind.Object)
+        // Files a recomp's setup needs a newer RomBox for are listed under newer_files, with the
+        // version they need, so an older RomBox doesn't offer them.
+        string neededVersion = ReadString(appElement, "needs_rombox");
+        string filesKey = neededVersion == null ? "files" : AppUpdater.IsAtLeast(neededVersion) ? "newer_files" : null;
+
+        if (filesKey != null && appElement.TryGetProperty(filesKey, out JsonElement filesElement) && filesElement.ValueKind == JsonValueKind.Object)
         {
             foreach (JsonProperty fileEntry in filesElement.EnumerateObject())
             {

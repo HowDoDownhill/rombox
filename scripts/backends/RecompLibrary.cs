@@ -253,10 +253,14 @@ public static class RecompLibrary
         return RecompCatalog.Entries.FirstOrDefault(entry => string.Equals(entry.Id, currentId, StringComparison.OrdinalIgnoreCase));
     }
 
+    private static readonly string[] RomanNumerals = { "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV", "XVI" };
+
     private static readonly Dictionary<string, string> matchNamesByGameName = new Dictionary<string, string>();
 
     // Lower case, no accents, no tags in brackets, no punctuation, and a trailing ", The" moved
     // to the front, so "Legend of Zelda, The - Majora's Mask (USA)" matches the catalog's name.
+    // Roman numerals of two letters or more become digits, so "Black Ops II" matches "Black Ops 2".
+    // A lone I, V or X is as often a letter ("Mega Man X"), so those stay.
     public static string BuildMatchName(string gameName)
     {
         if (string.IsNullOrEmpty(gameName))
@@ -271,6 +275,9 @@ public static class RecompLibrary
 
         string withoutTags = System.Text.RegularExpressions.Regex.Replace(gameName, @"\s*[\(\[][^\)\]]*[\)\]]", "");
         withoutTags = System.Text.RegularExpressions.Regex.Replace(withoutTags, @"^(.*?), (The|A|An)\b", "$2 $1", System.Text.RegularExpressions.RegexOptions.IgnoreCase);
+
+        withoutTags = System.Text.RegularExpressions.Regex.Replace(withoutTags, @"\b(?:II|III|IV|VI|VII|VIII|IX|XI|XII|XIII|XIV|XV|XVI)\b",
+            numeral => (System.Array.IndexOf(RomanNumerals, numeral.Value) + 1).ToString());
 
         var matchName = new System.Text.StringBuilder();
 
@@ -333,7 +340,8 @@ public static class RecompLibrary
         }
 
         // A game with an IGDB id is matched by it alone, so two games that share a name stay apart.
-        // A game without one, or whose id no recomp names, is matched by name. A recomp that lists
+        // A game without one, or whose id no recomp names, is matched by its name, then by its
+        // file's name, which the server's own naming can differ from. A recomp that lists
         // this exact copy of the game by checksum is a match too, whatever the names say.
         public List<CatalogRecomp> Find(Game game)
         {
@@ -346,10 +354,9 @@ public static class RecompLibrary
 
             else
             {
-                string matchName = BuildMatchName(game.Name);
-                found = matchName.Length > 0 && byMatchName.TryGetValue(matchName, out List<CatalogRecomp> byName)
-                    ? byName
-                    : new List<CatalogRecomp>();
+                found = FindByName(game.Name)
+                    ?? FindByName(System.Text.RegularExpressions.Regex.Replace(game.LocalFilename ?? "", @"\.[A-Za-z0-9]{2,4}$", ""))
+                    ?? new List<CatalogRecomp>();
             }
 
             if (byChecksum.Count == 0)
@@ -367,6 +374,12 @@ public static class RecompLibrary
                 .ToList();
 
             return byFile.Count == 0 ? found : found.Concat(byFile).ToList();
+        }
+
+        private List<CatalogRecomp> FindByName(string gameName)
+        {
+            string matchName = BuildMatchName(gameName);
+            return matchName.Length > 0 && byMatchName.TryGetValue(matchName, out List<CatalogRecomp> recomps) ? recomps : null;
         }
 
         private static void Add<TKey>(Dictionary<TKey, List<CatalogRecomp>> lookup, TKey key, CatalogRecomp recomp)
