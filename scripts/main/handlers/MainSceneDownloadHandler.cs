@@ -31,7 +31,66 @@ public class MainSceneDownloadHandler
         }
     }
 
-    public void DownloadGame(Game game)
+    private readonly System.Collections.Generic.HashSet<int> gamesBeingAskedAbout = new System.Collections.Generic.HashSet<int>();
+
+    public async void DownloadGame(Game game)
+    {
+        if (game == null || !gamesBeingAskedAbout.Add(game.Id))
+        {
+            return;
+        }
+
+        try
+        {
+            await TakeCurrentFilesAsync(game);
+
+            if (GodotObject.IsInstanceValid(mainScene) && mainScene.IsInsideTree())
+            {
+                StartDownload(game);
+            }
+        }
+
+        catch (System.Exception exception)
+        {
+            GD.PrintErr($"{game.Name} was not downloaded: {exception}");
+        }
+
+        finally
+        {
+            gamesBeingAskedAbout.Remove(game.Id);
+        }
+    }
+
+    // RomM gives a file a new id when it is moved, replaced or added, and leaves the game's own
+    // time of change as it was, so the check at start can miss it. The saved list is brought up
+    // to date here. When the server can't be asked, the saved list is used as it is.
+    private async System.Threading.Tasks.Task TakeCurrentFilesAsync(Game game)
+    {
+        Game current = await appInstance.rommApi.TryGetGameAsync(game.Id);
+
+        if (current?.Files == null || current.Files.Count == 0 || (game.RomFullPath == current.RomFullPath && HaveSameFiles(game, current)))
+        {
+            return;
+        }
+
+        GD.Print($"The files of {game.Name} changed on the server; using the new list of {current.Files.Count}.");
+        game.Files = current.Files;
+        game.LocalFilename = current.LocalFilename;
+        game.RomFullPath = current.RomFullPath;
+        game.HasMultipleFiles = current.HasMultipleFiles;
+        game.FileSizeBytes = current.FileSizeBytes;
+        await appInstance.cacheManager.SaveCacheInBackground(appInstance.dataBus.systems, appInstance.dataBus.gameCache);
+    }
+
+    private static bool HaveSameFiles(Game saved, Game current)
+    {
+        return saved.Files != null && saved.Files
+            .Select(file => (file.Id, file.FilePath, file.FileName))
+            .ToHashSet()
+            .SetEquals(current.Files.Select(file => (file.Id, file.FilePath, file.FileName)));
+    }
+
+    private void StartDownload(Game game)
     {
         if (game == null || game.Files == null || !game.Files.Any())
         {
@@ -275,6 +334,11 @@ public class MainSceneDownloadHandler
         mainScene.GameListHandler.RefreshGameList();
         mainScene.NetplayHandler?.WarmRomHashForNetplay(game);
         mainScene.NetplayHandler?.OnLocalRomLibraryChanged();
+    }
+
+    public void OnDownloadFailed(string fileName)
+    {
+        mainScene.LibraryHandler?.ShowNote($"{DownloadProgressDisplay.DescribeEntryName(fileName)} didn't finish downloading. Try it again.");
     }
 
     public void OnDownloadCompleted(string fileName, bool success)

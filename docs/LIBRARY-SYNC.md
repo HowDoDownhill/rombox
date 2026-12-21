@@ -85,6 +85,14 @@ The check reads every console from the top, still in the background, in these ca
 - More than half of the consoles (and more than two) have a different number of games than the
   server says.
 
+### Files that moved since the last check
+
+RomM gives a file a new id when it is moved, replaced or added, and it can leave the game's own
+time of change as it was. The check at start then misses it, and asking for the old id is answered
+with 404. So RomBox asks for the game's current files at the start of every download
+(`GET /api/roms?rom_ids=<id>`, up to 8 seconds) and saves the new list when it differs. When the
+server can't be asked, the saved list is used.
+
 ### What the player sees
 
 A note in the message box for four seconds, such as "3 new games", "2 games removed from your

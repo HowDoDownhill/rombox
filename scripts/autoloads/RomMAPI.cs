@@ -381,6 +381,23 @@ public partial class RomMAPI : Node
         return null;
     }
 
+    // One game as the server has it now, or null when it couldn't be asked within a few seconds.
+    public async Task<Game> TryGetGameAsync(int gameId)
+    {
+        try
+        {
+            using var timeout = new CancellationTokenSource(System.TimeSpan.FromSeconds(8));
+            GameResponse answer = (await GetJsonAsync($"/api/roms?rom_ids={gameId}&limit=1&{GameListOptions}", RommJsonContext.Default.GameResponse, timeout.Token)).Value;
+            return answer?.Games?.FirstOrDefault(game => game.Id == gameId);
+        }
+
+        catch (System.Exception exception)
+        {
+            GD.PrintErr($"Could not ask the server about game {gameId}: {exception.Message}");
+            return null;
+        }
+    }
+
     // One file of a game, sent as it is in the library. Asking for several files at once, or for
     // the whole game, would get them wrapped in a zip.
     public string GetRomFileContentUrl(Game game, RomFile file)

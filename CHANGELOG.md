@@ -1,3 +1,10 @@
+RomBox - Version 1.6.5 Changelog
+
+🐛 Fixes
+
+    Games Changed on the Server: A download failed when the game's files had been moved or replaced on the server since RomBox last read them. RomBox now gets the current list of files before each download.
+    Failed Downloads: RomBox now tells you when a game didn't finish downloading, so you can try it again.
+
 RomBox - Version 1.6.4 Changelog
 
 🐛 Fixes

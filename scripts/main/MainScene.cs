@@ -196,6 +196,7 @@ public partial class MainScene : Control
         };
 
         appInstance.downloadManager.DownloadCompleted += DownloadHandler.OnDownloadCompleted;
+        appInstance.downloadManager.DownloadFailed += DownloadHandler.OnDownloadFailed;
         appInstance.emulatorManager.EmulatorInstallationCompleted += OnEmulatorInstallationCompleted;
         appInstance.emulatorManager.EmulatorLaunchStateChanged += OnEmulatorLaunchStateChanged;
         AddChild(new GameOverlay { Name = "GameOverlay" });
@@ -942,6 +943,7 @@ public partial class MainScene : Control
         if (appInstance.downloadManager != null && DownloadHandler != null)
         {
             appInstance.downloadManager.DownloadCompleted -= DownloadHandler.OnDownloadCompleted;
+            appInstance.downloadManager.DownloadFailed -= DownloadHandler.OnDownloadFailed;
         }
 
         if (appInstance.emulatorManager != null)

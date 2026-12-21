@@ -13,6 +13,10 @@ public partial class DownloadManager : Node
     [Signal]
     public delegate void DownloadCompletedEventHandler(string fileName, bool wasSuccessful);
 
+    // A game download that stopped by itself. One the player cancelled doesn't count.
+    [Signal]
+    public delegate void DownloadFailedEventHandler(string fileName);
+
     [Signal]
     public delegate void DownloadStageChangedEventHandler(string fileName, string stageDescription);
 
@@ -397,6 +401,12 @@ public partial class DownloadManager : Node
         {
             GD.PrintErr($"Download failed: {downloadEntry.fileName} ({downloadEntry.failureReason}) after {elapsedSeconds:F1}s");
             EmitSignal(SignalName.DownloadCompleted, downloadEntry.fileName, false);
+
+            if (!string.IsNullOrEmpty(downloadEntry.gameId))
+            {
+                EmitSignal(SignalName.DownloadFailed, downloadEntry.fileName);
+            }
+
             return;
         }
 

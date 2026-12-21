@@ -147,7 +147,7 @@ public class MainSceneLibraryHandler
 
     // Shows the note in the message box for a few seconds. The box is left alone while something
     // else is using it, and focus stays where it is.
-    private async void ShowNote(string note)
+    public async void ShowNote(string note)
     {
         ProgressPanel messageBox = mainScene.progressPanel;
 
