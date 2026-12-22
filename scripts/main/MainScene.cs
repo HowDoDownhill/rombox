@@ -1546,6 +1546,13 @@ public partial class MainScene : Control
         switch (gameAction.Kind)
         {
             case GameActionKind.InstallEmulator:
+                // A game that also has recomps asks which way to play it. Other games go straight
+                // to their emulator.
+                if (OfferEmulatorOrRecomp(GameListHandler.currentlySelectedGame, gameAction.EmulatorName))
+                {
+                    return;
+                }
+
                 actionBtn.Disabled = true;
                 OpenReleasePicker(gameAction.EmulatorName);
                 return;
@@ -1767,7 +1774,8 @@ public partial class MainScene : Control
     {
         GetRecomp,
         PlayWith,
-        RemoveRecomp
+        RemoveRecomp,
+        EmulatorOrRecomp
     }
 
     private RecompPickerPurpose recompPickerPurpose;
@@ -1781,6 +1789,36 @@ public partial class MainScene : Control
     private void OnPlayWithPressed() => OpenRecompPicker(RecompPickerPurpose.PlayWith);
 
     private void OnRemoveRecompPressed() => OpenRecompPicker(RecompPickerPurpose.RemoveRecomp);
+
+    private string emulatorOfferedBesideRecomps;
+
+    // Opens the list that offers the game's emulator first and then each recomp RomBox can install.
+    // False when the game has no recomp to offer, or already has one installed.
+    private bool OfferEmulatorOrRecomp(Game game, string emulatorName)
+    {
+        if (game == null || game.HasInstalledRecomp || !game.HasAvailableRecomp)
+        {
+            return false;
+        }
+
+        availableRecompChoices = RecompChoicesToGet(game).Where(recomp => !IsRecompUpdate(game, recomp)).ToList();
+
+        if (availableRecompChoices.Count == 0)
+        {
+            return false;
+        }
+
+        var labels = new List<string> { $"Install {appInstance.emulatorManager.GetEmulatorDisplayName(emulatorName)}" };
+        labels.AddRange(availableRecompChoices.Select(recomp => RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName, RecompInstaller.DownloadIsInstaller(recomp))));
+
+        emulatorOfferedBesideRecomps = emulatorName;
+        recompPickerPurpose = RecompPickerPurpose.EmulatorOrRecomp;
+        recompPickerGame = game;
+        startMenuPanel?.Close();
+        recompPickerPopup.Open();
+        recompPickerPopup.PopulateChoices($"Play {game.Name} With", "The emulator plays your copy of the game. A recomp is a version of it made for PC", labels);
+        return true;
+    }
 
     private void OpenRecompPicker(RecompPickerPurpose purpose)
     {
@@ -1851,6 +1889,22 @@ public partial class MainScene : Control
 
         switch (recompPickerPurpose)
         {
+            case RecompPickerPurpose.EmulatorOrRecomp:
+                if (index > availableRecompChoices.Count) return;
+                recompPickerPopup.Close();
+
+                if (index == 0)
+                {
+                    OpenReleasePicker(emulatorOfferedBesideRecomps);
+                }
+
+                else
+                {
+                    await InstallRecomp(game, availableRecompChoices[index - 1]);
+                }
+
+                return;
+
             case RecompPickerPurpose.GetRecomp:
                 if (index >= availableRecompChoices.Count) return;
                 recompPickerPopup.Close();
@@ -2014,11 +2068,13 @@ public partial class MainScene : Control
         if (setupStatus != null && !showingRecompSetupStatus)
         {
             showingRecompSetupStatus = true;
+            GameListHandler.RefreshRecompBadges();
         }
 
         else if (setupStatus == null && showingRecompSetupStatus)
         {
             showingRecompSetupStatus = false;
+            GameListHandler.RefreshRecompBadges();
         }
 
         if (GameListHandler.currentlySelectedGame != null)

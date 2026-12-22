@@ -784,6 +784,39 @@ public partial class MainSceneGameListHandler
         }
     }
 
+    // The tag follows a recomp as it is put in place: the game's own copy downloads, the recomp is
+    // built, and then it is installed.
+    private string RecompBadgeFor(Game game)
+    {
+        if (appInstance.emulatorManager.RecompSetupGameId == game.Id)
+        {
+            return "Recomp Building";
+        }
+
+        if (game.HasInstalledRecomp)
+        {
+            return appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()) ? "ROM Downloading" : "Recomp Installed";
+        }
+
+        return game.HasAvailableRecomp ? "Recomp Available" : null;
+    }
+
+    private readonly HashSet<string> gamesSeenDownloading = new HashSet<string>();
+
+    // Sets the tag again on every card now on screen.
+    public void RefreshRecompBadges()
+    {
+        gamesSeenDownloading.RemoveWhere(gameId => !appInstance.downloadManager.IsDownloadingGame(gameId));
+
+        foreach (KeyValuePair<Control, Game> bound in gameByCard)
+        {
+            if (GodotObject.IsInstanceValid(bound.Key) && bound.Key is IGameListItem item)
+            {
+                item.Badge = RecompBadgeFor(bound.Value);
+            }
+        }
+    }
+
     private void BindCardToGame(Control card, Game game)
     {
         var item = (IGameListItem)card;
@@ -792,7 +825,7 @@ public partial class MainSceneGameListHandler
         cardsWithLoadedCover.Remove(card);
 
         item.Title = game.Name;
-        item.Badge = game.HasInstalledRecomp ? "Recomp Installed" : game.HasAvailableRecomp ? "Recomp Available" : null;
+        item.Badge = RecompBadgeFor(game);
         // Cards are reused, so the second tag is set for every game.
         item.SecondBadge = game.HasInstalledRecomp && game.HasAvailableRecomp ? "Recomp Available" : null;
         item.Selected = currentlySelectedGame != null && currentlySelectedGame.Id == game.Id;
@@ -1423,6 +1456,12 @@ public partial class MainSceneGameListHandler
 
     private void OnDownloadProgressUpdated(string fileName, long currentBytes, long totalBytes, string gameId)
     {
+        // The first word of a game's download turns its card's tag.
+        if (!string.IsNullOrEmpty(gameId) && gamesSeenDownloading.Add(gameId))
+        {
+            RefreshRecompBadges();
+        }
+
         if (currentlySelectedGame != null && currentlySelectedGame.Id.ToString() == gameId)
         {
             if (mainScene.gameDownloadProgressBar != null)

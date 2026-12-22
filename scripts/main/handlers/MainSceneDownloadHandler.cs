@@ -344,6 +344,8 @@ public class MainSceneDownloadHandler
     public void OnDownloadCompleted(string fileName, bool success)
     {
         mainScene.GameListHandler.RefreshGameList();
+        // The finished entry leaves the list a moment after this, and the tags follow it.
+        mainScene.GetTree().CreateTimer(0.5).Timeout += mainScene.GameListHandler.RefreshRecompBadges;
     }
 
 }
