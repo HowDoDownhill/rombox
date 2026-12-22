@@ -2,7 +2,12 @@ using Godot;
 
 public partial class GameCard : Control, ICarouselItem, IGameListItem
 {
-    private const float CardPadding = 12.0f;
+    // The cover fills the card edge to edge.
+    private const float CardPadding = 0.0f;
+
+    // A selected card grows a little and casts a shadow, so it reads as lifted off the row.
+    public const float LiftScale = 1.06f;
+    private const float LiftDuration = 0.12f;
     private const float RevealDuration = 0.18f;
 
     private static readonly ShaderMaterial MicaMaterial =
@@ -54,6 +59,7 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
 
         TitleLabel.Visible = !HasRealCover;
         CaptionLabel.Visible = HasRealCover && CaptionEnabled;
+        ShowBacking();
     }
 
     public void Reveal()
@@ -158,9 +164,15 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         get => selected;
         set
         {
+            bool changed = selected != value;
             selected = value;
             FocusPanel.Visible = value;
-            CardPanel.Material = value ? MicaMaterial : null;
+            ShowBacking();
+
+            if (changed || !value)
+            {
+                Lift(value);
+            }
 
             if (value && !focusStyleChosen)
             {
@@ -175,6 +187,37 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     }
 
     private bool focusStyleChosen;
+
+    // The dark backing shows only behind a card with no cover, where the game's name stands in for the art.
+    private void ShowBacking()
+    {
+        CardPanel.SelfModulate = HasRealCover ? new Color(1, 1, 1, 0) : Colors.White;
+        CardPanel.Material = selected && !HasRealCover ? MicaMaterial : null;
+    }
+
+    private Tween liftTween;
+
+    private void Lift(bool up)
+    {
+        if (liftTween != null && liftTween.IsValid())
+        {
+            liftTween.Kill();
+        }
+        liftTween = null;
+
+        Vector2 target = up ? new Vector2(LiftScale, LiftScale) : Vector2.One;
+        Body.PivotOffset = Body.Size * 0.5f;
+        ZIndex = up ? 1 : 0;
+
+        if (!IsInsideTree() || !Visible || Body.Scale.IsEqualApprox(target))
+        {
+            Body.Scale = target;
+            return;
+        }
+
+        liftTween = CreateTween().SetTrans(Tween.TransitionType.Cubic).SetEase(Tween.EaseType.Out);
+        liftTween.TweenProperty(Body, "scale", target, LiftDuration);
+    }
 
     private const int CardCornerRadius = 2;
     private const int RingWidth = 3;

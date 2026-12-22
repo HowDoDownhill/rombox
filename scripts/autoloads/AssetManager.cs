@@ -189,26 +189,7 @@ public partial class AssetManager : Node
             return items;
         }
 
-        string threeDimensionalCoverPath = Path.Combine(assetsDirectoryPath, "covers_3d", $"{game.Id}.png");
-
-        if (!File.Exists(threeDimensionalCoverPath))
-        {
-            string threeDimensionalCoverUrl;
-
-            if (!string.IsNullOrEmpty(game.PathCover3d))
-            {
-                string relativePath = game.PathCover3d.TrimStart('/');
-                threeDimensionalCoverUrl = game.PathCover3d.StartsWith("http") ? game.PathCover3d : $"{appInstance.rommApi.ApiHost}/{relativePath}";
-            }
-
-            else
-            {
-                threeDimensionalCoverUrl = $"{appInstance.rommApi.ApiHost}/assets/romm/resources/roms/{game.PlatformId}/{game.Id}/box3d/box3d.png";
-            }
-
-            items.Add(new AssetDownloadItem(game.Id, "box3d", threeDimensionalCoverUrl, threeDimensionalCoverPath));
-        }
-
+        // Cards show the flat front cover. The angled 3D box render is left on the server.
         string twoDimensionalCoverPath = Path.Combine(assetsDirectoryPath, "covers_2d", $"{game.Id}.png");
 
         if (!File.Exists(twoDimensionalCoverPath))

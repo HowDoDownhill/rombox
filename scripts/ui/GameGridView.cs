@@ -33,7 +33,8 @@ public partial class GameGridView : ScrollingGameListView
 
     protected override float SelectionHighlightGrow => CellGap * 0.5f;
 
-    protected override float SelectionRingGrow => FocusHighlight.RingGap;
+    // The selected card grows, so the ring sits outside the grown card.
+    protected override float SelectionRingGrow => FocusHighlight.RingGap + Mathf.Max(cellSize.X, cellSize.Y) * (GameCard.LiftScale - 1.0f) * 0.5f;
 
     protected override bool HandleNavigation(InputEvent @event)
     {

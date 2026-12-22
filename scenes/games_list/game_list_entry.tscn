@@ -47,22 +47,22 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_card")
 [node name="Content" type="MarginContainer" parent="Body/CardPanel"]
 layout_mode = 2
 mouse_filter = 2
-theme_override_constants/margin_left = 12
-theme_override_constants/margin_top = 12
-theme_override_constants/margin_right = 12
-theme_override_constants/margin_bottom = 12
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
 
 [node name="Stack" type="VBoxContainer" parent="Body/CardPanel/Content"]
 layout_mode = 2
 mouse_filter = 2
-theme_override_constants/separation = 8
+theme_override_constants/separation = 6
 
 [node name="Cover" type="TextureRect" parent="Body/CardPanel/Content/Stack"]
 layout_mode = 2
 size_flags_vertical = 3
 mouse_filter = 2
 expand_mode = 1
-stretch_mode = 5
+stretch_mode = 6
 
 [node name="Caption" type="Label" parent="Body/CardPanel/Content/Stack"]
 visible = false

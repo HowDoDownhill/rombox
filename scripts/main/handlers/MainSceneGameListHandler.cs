@@ -1098,11 +1098,6 @@ public partial class MainSceneGameListHandler
             return CoverTwoDimensionalAssetPath(gameId);
         }
 
-        if (System.IO.File.Exists(CoverThreeDimensionalAssetPath(gameId)))
-        {
-            return CoverThreeDimensionalAssetPath(gameId);
-        }
-
         return CoverFallbackAssetPaths(gameId).FirstOrDefault(System.IO.File.Exists);
     }
 
