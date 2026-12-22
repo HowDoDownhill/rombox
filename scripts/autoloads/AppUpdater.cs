@@ -244,6 +244,8 @@ public partial class AppUpdater : Node
         {
             string sevenZipPath = System.IO.Path.Combine(toolsDir, "7zip", "windows", "7za.exe");
             string batPath = System.IO.Path.Combine(downloadsPath, "update.bat");
+            // cmd's del reads a forward slash as a switch, so the path gets backslashes.
+            string downloadPathForDel = downloadPath.Replace('/', '\\');
             string batContent = $@"
 @echo off
 echo Waiting for application to close...
@@ -252,7 +254,7 @@ echo Extracting update...
 ""{sevenZipPath}"" x ""{downloadPath}"" -o""{appDir}"" -y
 echo Restarting application...
 if exist ""{renamedAppPath}"" (start """" ""{renamedAppPath}"") else (start """" ""{appPath}"")
-del ""{downloadPath}""
+del ""{downloadPathForDel}""
 del ""%~f0""
 ";
             File.WriteAllText(batPath, batContent);
