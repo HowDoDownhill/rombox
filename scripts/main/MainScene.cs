@@ -1384,13 +1384,19 @@ public partial class MainScene : Control
     // is in use: the footer has no room for one more prompt at 1080p.
     private const float SwitchSystemHintInset = 56.0f;
 
+    private Button[] switchSystemHints = System.Array.Empty<Button>();
+
     private void AddSwitchSystemHint()
     {
         Control header = systemCarousel?.GetParent()?.GetParent() as Control;
         if (header == null) return;
 
-        header.AddChild(SwitchSystemGlyph(PadInput.LB, false));
-        header.AddChild(SwitchSystemGlyph(PadInput.RB, true));
+        switchSystemHints = new[] { SwitchSystemGlyph(PadInput.LB, false), SwitchSystemGlyph(PadInput.RB, true) };
+
+        foreach (Button hint in switchSystemHints)
+        {
+            header.AddChild(hint);
+        }
     }
 
     private static Button SwitchSystemGlyph(PadInput input, bool atRight)
@@ -2267,6 +2273,12 @@ public partial class MainScene : Control
     public void UpdateHeaderLabel()
     {
         if (systemCarousel == null) return;
+
+        // The shoulder buttons switch systems only while the game list is showing.
+        foreach (Button hint in switchSystemHints)
+        {
+            hint.Visible = SectionHandler.CurrentSection == MainSceneSectionHandler.Section.GameList;
+        }
 
         switch (SectionHandler.CurrentSection)
         {

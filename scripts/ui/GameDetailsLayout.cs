@@ -181,7 +181,7 @@ public sealed class GameDetailsLayout
     {
         var placeholder = new Panel { MouseFilter = Control.MouseFilterEnum.Ignore };
         var style = new StyleBoxFlat { BgColor = new Color(0, 0, 0, PlaceholderAlpha) };
-        style.SetCornerRadiusAll(2);
+        style.SetCornerRadiusAll(8);
         placeholder.AddThemeStyleboxOverride("panel", style);
         return placeholder;
     }
