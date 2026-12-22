@@ -67,6 +67,7 @@ public partial class DownloadManager : Node
     public class ExternalTransfer
     {
         public string displayName;
+        public string gameId = "";
         public long bytesTransferred;
         public long totalBytes;
         public string stageDescription;
@@ -77,9 +78,10 @@ public partial class DownloadManager : Node
 
     private readonly System.Collections.Concurrent.ConcurrentDictionary<ExternalTransfer, byte> externalTransfers = new System.Collections.Concurrent.ConcurrentDictionary<ExternalTransfer, byte>();
 
-    public ExternalTransfer BeginExternalTransfer(string displayName)
+    // With a game id, the game's details panel shows the transfer's progress too.
+    public ExternalTransfer BeginExternalTransfer(string displayName, string gameId = "")
     {
-        var externalTransfer = new ExternalTransfer { displayName = displayName };
+        var externalTransfer = new ExternalTransfer { displayName = displayName, gameId = gameId ?? "" };
         externalTransfers.TryAdd(externalTransfer, 0);
         return externalTransfer;
     }
@@ -130,7 +132,7 @@ public partial class DownloadManager : Node
                 continue;
             }
 
-            EmitSignal(SignalName.DownloadProgressUpdated, externalTransfer.displayName, bytesTransferred, totalBytes, "");
+            EmitSignal(SignalName.DownloadProgressUpdated, externalTransfer.displayName, bytesTransferred, totalBytes, externalTransfer.gameId);
 
             PublishExternalTransferStageIfChanged(externalTransfer);
         }

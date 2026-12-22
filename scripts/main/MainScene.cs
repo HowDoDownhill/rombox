@@ -1358,6 +1358,7 @@ public partial class MainScene : Control
         if (navHintBtn != null) navHintBtn.Disabled = true;
 
         AddSwitchSystemHint();
+        AddBuildLogButton();
 
         SetupButton(cancelDownloadBtn, "CancelDownload", "Cancel");
         if (cancelDownloadBtn != null) cancelDownloadBtn.Pressed += DownloadHandler.OnCancelDownloadPressed;
@@ -2035,19 +2036,28 @@ public partial class MainScene : Control
     {
         string setupStatus = appInstance.emulatorManager.RecompSetupStatus;
 
-        if (setupStatus != null)
+        // A setup step runs as an item in the downloads list. It is announced once, and the game's
+        // details panel shows its progress.
+        if (setupStatus != null && !showingRecompSetupStatus)
         {
             showingRecompSetupStatus = true;
-            ShowSetupMessage(appInstance.emulatorManager.RecompSetupName, appInstance.emulatorManager.RecompSetupPercent);
+            ShowBriefMessage($"Setting up {appInstance.emulatorManager.RecompSetupName}. Its progress is in Downloads, and you can keep using RomBox.");
         }
 
-        else if (showingRecompSetupStatus)
+        else if (setupStatus == null && showingRecompSetupStatus)
         {
             showingRecompSetupStatus = false;
-            progressPanel?.Close();
         }
 
-        if (!appInstance.emulatorManager.IsEmulatorLaunching && !appInstance.emulatorManager.IsEmulatorRunning)
+        if (GameListHandler.currentlySelectedGame != null)
+        {
+            GameListHandler.UpdateDetailsDownloadIndicator(GameListHandler.currentlySelectedGame);
+        }
+
+        RefreshBuildLogButton();
+
+        // A running setup reports every step through this signal. The library is read again once it ends.
+        if (setupStatus == null && !appInstance.emulatorManager.IsEmulatorLaunching && !appInstance.emulatorManager.IsEmulatorRunning)
         {
             RefreshRecomps();
             string recompFailure = appInstance.emulatorManager.TakeRecompStartFailure();
@@ -2079,6 +2089,55 @@ public partial class MainScene : Control
     {
         bool usesController = ControllerIcons.CI?.LastInputType == ControllerIcons.EInputType.CONTROLLER;
         progressPanel?.ShowStatusWithButton($"Setting Up {recompName}, Press", usesController ? NorthButtonPicture : LetterOPicture, "to show build log", percent);
+    }
+
+    private Button buildLogBtn;
+
+    private bool SetupIsSelectedInDownloads()
+    {
+        string setupEntry = appInstance.emulatorManager.RecompSetupEntryName;
+        return setupEntry != null && downloadsListContainer != null && downloadsListContainer.IsOpen
+            && downloadProgressUI != null && downloadProgressUI.SelectedEntryName == setupEntry;
+    }
+
+    // The downloads footer offers the build log while a recomp's setup is the selected item.
+    private void AddBuildLogButton()
+    {
+        Node cancelContainer = cancelDownloadBtn?.GetParent();
+
+        if (cancelContainer?.GetParent() is not Control footer)
+        {
+            return;
+        }
+
+        var container = new MarginContainer { Name = "BuildLogContainer" };
+        foreach (string side in new[] { "margin_left", "margin_top", "margin_right", "margin_bottom" })
+        {
+            container.AddThemeConstantOverride(side, 5);
+        }
+
+        buildLogBtn = new Button { Name = "BuildLogButton", FocusMode = FocusModeEnum.None, SizeFlagsVertical = SizeFlags.ShrinkCenter };
+        buildLogBtn.AddThemeConstantOverride("icon_max_width", 48);
+        SetupButton(buildLogBtn, "Select", "Build Log");
+        buildLogBtn.Pressed += OpenSetupOutput;
+        container.AddChild(buildLogBtn);
+        container.Visible = false;
+        footer.AddChild(container);
+        footer.MoveChild(container, cancelContainer.GetIndex());
+
+        if (downloadProgressUI != null)
+        {
+            downloadProgressUI.SelectionChanged += RefreshBuildLogButton;
+        }
+    }
+
+    private void RefreshBuildLogButton()
+    {
+        if (buildLogBtn?.GetParent() is Control container)
+        {
+            string setupEntry = appInstance.emulatorManager.RecompSetupEntryName;
+            container.Visible = setupEntry != null && downloadProgressUI != null && downloadProgressUI.SelectedEntryName == setupEntry;
+        }
     }
 
     // The readout of a setup step: every line its program prints, under the plain summary.
@@ -2752,9 +2811,8 @@ public partial class MainScene : Control
             return;
         }
 
-        // While a recomp's setup step runs, Y (or O on a keyboard) opens the readout of its output.
-        if (appInstance.emulatorManager.RecompSetupStatus != null && !overlays.HasOverlay
-            && (@event is InputEventJoypadButton { ButtonIndex: JoyButton.Y, Pressed: true } || @event is InputEventKey { Keycode: Key.O, Pressed: true, Echo: false }))
+        // With a recomp's setup selected in the downloads list, Select opens the readout of its output.
+        if (SetupIsSelectedInDownloads() && !overlays.HasOverlay && @event.IsActionPressed("Select"))
         {
             OpenSetupOutput();
             GetViewport().SetInputAsHandled();

@@ -3164,9 +3164,17 @@ public partial class EmulatorManager : Node
 
         finally
         {
-            SetEmulatorLaunching(false);
+            // A launch that ended while another game was starting leaves that game's state alone.
+            if (!launchStateBelongsToAnotherGame)
+            {
+                SetEmulatorLaunching(false);
+            }
+
+            launchStateBelongsToAnotherGame = false;
         }
     }
+
+    private bool launchStateBelongsToAnotherGame;
 
     private async Task LaunchRomBoxRecomp(Game game, RecompInstallRecord record)
     {
@@ -3176,13 +3184,27 @@ public partial class EmulatorManager : Node
             RecompLaunchPlan plan = RecompSetup.Plan(appInstance.configManager, record, catalogEntry, game, out string failure);
             failure ??= plan == null ? null : await Task.Run(() => RecompSetup.WriteFiles(plan));
 
+            if (failure == null && plan.Prepare != null && isRecompSetupRunning)
+            {
+                LastRecompStartFailure = $"{RecompSetupName} is still being set up. Its progress is in Downloads.";
+                return;
+            }
+
             if (failure == null && plan.Prepare != null)
             {
                 string setupTitle = string.IsNullOrEmpty(plan.PrepareLabel)
                     ? $"Setting up {record.ProjectName}."
                     : $"Setting up {record.ProjectName}: {plan.PrepareLabel.TrimEnd('.')}.";
                 RecompSetupName = record.ProjectName;
+                RecompSetupGameId = game.Id;
+                RecompSetupEntryName = $"Setting up {record.ProjectName}";
+                recompSetupStopped = false;
+
+                // The setup runs as an item in the downloads list, and the rest of RomBox stays usable.
+                DownloadManager.ExternalTransfer setupTransfer = appInstance.downloadManager?.BeginExternalTransfer(RecompSetupEntryName, game.Id.ToString());
+                appInstance.downloadManager?.ReportExternalTransferProgress(setupTransfer, 0, 100);
                 SetRecompSetupStatus($"{setupTitle} This only happens once.");
+                SetEmulatorLaunching(false);
 
                 try
                 {
@@ -3190,8 +3212,20 @@ public partial class EmulatorManager : Node
                     RecompSetupOutput.Clear();
                     LastRecompSetupFailed = false;
                     failure = await RecompSetup.RunPrepareAsync(appInstance.configManager, plan,
-                        (doing, percent) => Callable.From(() => ShowRecompSetupProgress($"{setupTitle} {doing}", percent)).CallDeferred(),
+                        (doing, percent) =>
+                        {
+                            appInstance.downloadManager?.ReportExternalTransferStage(setupTransfer, doing);
+                            appInstance.downloadManager?.ReportExternalTransferProgress(setupTransfer, Math.Clamp(percent, 0, 100), 100);
+                            Callable.From(() => ShowRecompSetupProgress($"{setupTitle} {doing}", percent)).CallDeferred();
+                        },
                         RecompSetupOutput);
+
+                    if (failure != null && recompSetupStopped)
+                    {
+                        LastRecompStartFailure = $"The setup of {record.ProjectName} was stopped. Press Play to start it again.";
+                        launchStateBelongsToAnotherGame = IsEmulatorLaunching || IsEmulatorRunning;
+                        return;
+                    }
 
                     if (failure != null)
                     {
@@ -3202,8 +3236,28 @@ public partial class EmulatorManager : Node
 
                 finally
                 {
+                    appInstance.downloadManager?.CompleteExternalTransfer(setupTransfer, failure == null);
+                    RecompSetupGameId = -1;
+                    RecompSetupEntryName = null;
                     isRecompSetupRunning = false;
                     SetRecompSetupStatus(null);
+                }
+
+                // The player may have started another game while this one was set up.
+                if (IsEmulatorLaunching || IsEmulatorRunning)
+                {
+                    launchStateBelongsToAnotherGame = true;
+
+                    if (failure == null)
+                    {
+                        GD.Print($"[Recomps] {record.Id} is set up while another game is open; it starts at the next Play.");
+                        return;
+                    }
+                }
+
+                else
+                {
+                    SetEmulatorLaunching(true);
                 }
 
                 // After a long build the player may be away, so the game waits for Play.
@@ -3288,6 +3342,22 @@ public partial class EmulatorManager : Node
 
     // The recomp whose setup step runs, by its project's name.
     public string RecompSetupName { get; private set; }
+
+    // The game whose recomp is being set up, or -1, and the setup's name in the downloads list.
+    public int RecompSetupGameId { get; private set; } = -1;
+    public string RecompSetupEntryName { get; private set; }
+
+    private bool recompSetupStopped;
+
+    // Stops the setup step that runs now. The player asked for it, so no failure is reported.
+    public void StopRecompSetup()
+    {
+        if (isRecompSetupRunning)
+        {
+            recompSetupStopped = true;
+            RecompSetup.StopRunningPrepare();
+        }
+    }
 
     private bool isRecompSetupRunning;
 

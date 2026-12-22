@@ -79,6 +79,12 @@ public partial class DownloadProgressUI : Panel
         OnCancelDownloadButtonPressed();
     }
 
+    // The item under the selection, by the name it shows. Null with an empty list.
+    public string SelectedEntryName => currentlySelectedFile;
+
+    // Raised when the selection moves, so the footer can offer what fits the selected item.
+    public event System.Action SelectionChanged;
+
     public override void _Ready()
     {
         appInstance = GetNode<AppInstance>("/root/AppInstance");
@@ -152,6 +158,8 @@ public partial class DownloadProgressUI : Panel
         {
             newEntry.Highlight();
         }
+
+        SelectionChanged?.Invoke();
     }
 
     private void OnDownloadStageChanged(string fileName, string stageDescription)
@@ -180,15 +188,25 @@ public partial class DownloadProgressUI : Panel
             if (currentlySelectedFile == fileName)
             {
                 currentlySelectedFile = null;
+                SelectionChanged?.Invoke();
             }
         }
     }
 
     private void OnCancelDownloadButtonPressed()
     {
-        if (!string.IsNullOrEmpty(currentlySelectedFile))
+        if (string.IsNullOrEmpty(currentlySelectedFile))
         {
-            appInstance.downloadManager.CancelDownload(currentlySelectedFile);
+            return;
         }
+
+        // A recomp's setup is in the list too. Cancel stops its setup program.
+        if (currentlySelectedFile == appInstance.emulatorManager.RecompSetupEntryName)
+        {
+            appInstance.emulatorManager.StopRecompSetup();
+            return;
+        }
+
+        appInstance.downloadManager.CancelDownload(currentlySelectedFile);
     }
 }

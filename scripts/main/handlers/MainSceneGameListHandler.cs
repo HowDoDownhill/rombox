@@ -1014,11 +1014,13 @@ public partial class MainSceneGameListHandler
         });
     }
 
-    private void UpdateDetailsDownloadIndicator(Game game)
+    public void UpdateDetailsDownloadIndicator(Game game)
     {
         if (mainScene.gameDownloadProgressBar != null)
         {
-            mainScene.gameDownloadProgressBar.Visible = appInstance.downloadManager.IsDownloadingGame(game.Id.ToString());
+            // A game whose recomp is being set up shows that progress here too.
+            mainScene.gameDownloadProgressBar.Visible = appInstance.downloadManager.IsDownloadingGame(game.Id.ToString())
+                || appInstance.emulatorManager.RecompSetupGameId == game.Id;
         }
     }
 
