@@ -10,6 +10,7 @@ public partial class GameListRow : Control, IGameListItem
     private readonly Label titleLabel = new Label();
     private readonly TextureRect installedIcon = new TextureRect { Material = Appearance.LogoMaterial };
     private readonly GameBadge badge = new GameBadge();
+    private readonly GameBadge secondBadge = new GameBadge();
     private bool selected;
 
     public bool ShowsCover => false;
@@ -17,6 +18,11 @@ public partial class GameListRow : Control, IGameListItem
     public string Badge
     {
         set => badge.Text = value;
+    }
+
+    public string SecondBadge
+    {
+        set => secondBadge.Text = value;
     }
 
     public static float HeightForText(float textHeight)
@@ -45,6 +51,7 @@ public partial class GameListRow : Control, IGameListItem
         titleLabel.MouseFilter = MouseFilterEnum.Ignore;
         row.AddChild(titleLabel);
         row.AddChild(badge);
+        row.AddChild(secondBadge);
 
         installedIcon.CustomMinimumSize = new Vector2(IconSize, IconSize);
         installedIcon.SizeFlagsVertical = SizeFlags.ShrinkCenter;

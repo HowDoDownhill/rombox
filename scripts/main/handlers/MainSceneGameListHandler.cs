@@ -793,6 +793,8 @@ public partial class MainSceneGameListHandler
 
         item.Title = game.Name;
         item.Badge = game.HasInstalledRecomp ? "Recomp Installed" : game.HasAvailableRecomp ? "Recomp Available" : null;
+        // Cards are reused, so the second tag is set for every game.
+        item.SecondBadge = game.HasInstalledRecomp && game.HasAvailableRecomp ? "Recomp Available" : null;
         item.Selected = currentlySelectedGame != null && currentlySelectedGame.Id == game.Id;
         item.SetCover(mainScene.placeholderTexture, true);
         item.SetInstalledIcon(null);

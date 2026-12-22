@@ -128,6 +128,29 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         }
     }
 
+    // A game with one recomp installed and others on offer carries two tags, one below the other.
+    private const float SecondBadgeDrop = 26.0f;
+    private GameBadge secondBadge;
+
+    public string SecondBadge
+    {
+        set
+        {
+            if (secondBadge == null)
+            {
+                if (string.IsNullOrEmpty(value))
+                {
+                    return;
+                }
+
+                secondBadge = new GameBadge { Position = new Vector2(CardPadding + BadgeInset, CardPadding + BadgeInset + SecondBadgeDrop) };
+                Body.AddChild(secondBadge);
+            }
+
+            secondBadge.Text = value;
+        }
+    }
+
     private bool selected;
 
     public bool Selected
