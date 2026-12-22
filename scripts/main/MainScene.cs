@@ -941,6 +941,14 @@ public partial class MainScene : Control
                         Input.ParseInputEvent(new InputEventAction { Action = "Select", Pressed = true });
                     }
 
+                    // =cancel presses the list's Cancel button and waits to show the setup stopping.
+                    if (setupShot == "cancel")
+                    {
+                        DownloadHandler.OnCancelDownloadPressed();
+                        await ToSignal(GetTree().CreateTimer(6.0), SceneTreeTimer.SignalName.Timeout);
+                        GD.Print($"[Capture] after Cancel the setup is {(appInstance.emulatorManager.RecompSetupStatus == null ? "stopped" : "still running")}.");
+                    }
+
                     await ToSignal(GetTree().CreateTimer(1.5), SceneTreeTimer.SignalName.Timeout);
                 }
 
