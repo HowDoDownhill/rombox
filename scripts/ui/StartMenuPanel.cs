@@ -65,6 +65,7 @@ public partial class StartMenuPanel : UiPanel
     private const float FocusedOptionMargin = 64.0f;
 
     private ColorRect backdrop;
+    private MarginContainer updateCheckNote;
     private Tween slideTween;
 
     public override void _Ready()
@@ -159,8 +160,31 @@ public partial class StartMenuPanel : UiPanel
         backdrop.Size = new Vector2(windowSize.X + SlideDistance * 2, windowSize.Y);
     }
 
+    // A line under the last option while RomBox doesn't know whether a newer version is out.
+    private void ShowUpdateCheckNote()
+    {
+        bool checkFailed = GetNodeOrNull<AppUpdater>("/root/AppUpdater")?.LastCheckFailed == true;
+
+        if (updateCheckNote == null && checkFailed && optionsList != null)
+        {
+            updateCheckNote = new MarginContainer();
+            updateCheckNote.AddThemeConstantOverride("margin_left", HeadingInset);
+            updateCheckNote.AddThemeConstantOverride("margin_right", HeadingInset);
+            updateCheckNote.AddThemeConstantOverride("margin_top", HeadingGap);
+            updateCheckNote.AddChild(new Label
+            {
+                Text = $"RomBox {AppUpdater.CurrentVersion.TrimStart('v')} couldn't check for updates. It tries again the next time you start it.",
+                AutowrapMode = TextServer.AutowrapMode.WordSmart
+            });
+            optionsList.AddChild(updateCheckNote);
+        }
+
+        if (updateCheckNote != null) updateCheckNote.Visible = checkFailed;
+    }
+
     private void SlideIn()
     {
+        ShowUpdateCheckNote();
         FitPanelToMenu();
 
         float restingLeft = OffsetLeft;

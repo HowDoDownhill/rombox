@@ -2,9 +2,10 @@ using Godot;
 using System;
 using System.IO;
 using System.IO.Compression;
+using System.Net;
 using System.Net.Http;
 using System.Net.Http.Headers;
-using System.Text.Json;
+using System.Text.RegularExpressions;
 using System.Threading;
 using System.Threading.Tasks;
 using System.Linq;
@@ -14,11 +15,19 @@ public partial class AppUpdater : Node
     public const string CurrentVersion = "v1.6.9";
     private const string RepoOwner = "HowDoDownhill";
     private const string RepoName = "rombox";
+    private const string RepoUrl = $"https://github.com/{RepoOwner}/{RepoName}";
+    private const string ReleaseTagPath = "/releases/tag/";
     private const int TransferBufferSizeBytes = 1024 * 1024;
 
     private readonly System.Net.Http.HttpClient httpClient = new System.Net.Http.HttpClient(HttpHandlers.Create()) { Timeout = Timeout.InfiniteTimeSpan };
 
+    private static readonly TimeSpan CheckTimeout = TimeSpan.FromSeconds(20);
+    private static readonly Regex ChangelogHeading = new Regex(@" - Version \S+ Changelog\s*$", RegexOptions.Compiled);
+
     private AppInstance appInstance;
+
+    // True when the newest check for updates got no usable answer.
+    public bool LastCheckFailed { get; private set; }
 
     private long updateBytesDownloaded;
     private long updateTotalBytes;
@@ -57,37 +66,75 @@ public partial class AppUpdater : Node
             return;
         }
 
+        LastCheckFailed = false;
+
         try
         {
-            GithubReleaseInfo releaseInfo = await FindLatestFullReleaseAsync();
-            GD.Print($"[Update] installed {CurrentVersion}; newest release is {releaseInfo?.TagName ?? "unknown"}.");
+            string newestVersion = await FindNewestVersionAsync();
+            GD.Print($"[Update] installed {CurrentVersion}; newest release is {newestVersion}.");
 
-            if (releaseInfo != null && !string.IsNullOrEmpty(releaseInfo.TagName) && IsNewerVersion(releaseInfo.TagName, CurrentVersion))
+            if (IsNewerVersion(newestVersion, CurrentVersion))
             {
-                CallDeferred(MethodName.EmitSignal, SignalName.UpdateAvailable, releaseInfo.TagName, releaseInfo.Body ?? "");
+                string releaseNotes = await ReadReleaseNotesAsync(newestVersion);
+                CallDeferred(MethodName.EmitSignal, SignalName.UpdateAvailable, newestVersion, releaseNotes);
             }
         }
 
         catch (Exception ex)
         {
-            GD.PrintErr($"Exception checking for updates: {ex.Message}");
+            LastCheckFailed = true;
+            GD.PrintErr($"[Update] the check for updates failed: {ex.Message}");
         }
     }
 
-    // GitHub's "latest" is the newest full release; pre-releases are never it.
-    private async Task<GithubReleaseInfo> FindLatestFullReleaseAsync()
+    // GitHub's API allows 60 requests an hour for everyone behind one internet address, so the
+    // updater stays on GitHub's ordinary release links, which have no such allowance. "latest"
+    // leads to the page of the newest full release, and that address ends in its tag.
+    private async Task<string> FindNewestVersionAsync()
     {
-        string url = $"https://api.github.com/repos/{RepoOwner}/{RepoName}/releases/latest";
-        var response = await httpClient.GetAsync(url);
+        using var timeout = new CancellationTokenSource(CheckTimeout);
+        using var request = new HttpRequestMessage(HttpMethod.Head, $"{RepoUrl}/releases/latest");
+        using HttpResponseMessage response = await httpClient.SendAsync(request, timeout.Token);
+        response.EnsureSuccessStatusCode();
 
-        if (!response.IsSuccessStatusCode)
+        string pagePath = response.RequestMessage?.RequestUri?.AbsolutePath ?? "";
+        int tagStart = pagePath.IndexOf(ReleaseTagPath, StringComparison.Ordinal);
+
+        if (tagStart < 0)
         {
-            GD.PrintErr($"Failed to check for updates: {response.StatusCode}");
-            return null;
+            throw new InvalidDataException($"GitHub answered with {pagePath}, which names no release.");
         }
 
-        string json = await response.Content.ReadAsStringAsync();
-        return JsonSerializer.Deserialize(json, RommJsonContext.Default.GithubReleaseInfo);
+        return Uri.UnescapeDataString(pagePath.Substring(tagStart + ReleaseTagPath.Length));
+    }
+
+    // The new version's own section of the changelog. An update is still offered without it.
+    private async Task<string> ReadReleaseNotesAsync(string version)
+    {
+        try
+        {
+            using var timeout = new CancellationTokenSource(CheckTimeout);
+            string changelog = await httpClient.GetStringAsync($"https://raw.githubusercontent.com/{RepoOwner}/{RepoName}/{Uri.EscapeDataString(version)}/CHANGELOG.md", timeout.Token);
+            string heading = $"Version {version.TrimStart('v', 'V')} Changelog";
+
+            string[] section = changelog.Replace("\r", "").Split('\n')
+                .SkipWhile(line => !line.EndsWith(heading, StringComparison.Ordinal))
+                .Skip(1)
+                .TakeWhile(line => !ChangelogHeading.IsMatch(line))
+                .ToArray();
+
+            if (section.Length > 0)
+            {
+                return string.Join("\n", section).Trim();
+            }
+        }
+
+        catch (Exception ex)
+        {
+            GD.PrintErr($"[Update] the release notes could not be read: {ex.Message}");
+        }
+
+        return "The release notes couldn't be loaded.";
     }
 
     // Whether this RomBox is the given version or a later one. False for text that is no version.
@@ -112,47 +159,31 @@ public partial class AppUpdater : Node
         return cleanRemote != cleanLocal;
     }
 
+    // Releases also carry the zip under its romm-frontend name for installs from 1.2.2 and
+    // earlier, which only look for that name. See LegacyNameMigration.
+    private async Task<HttpResponseMessage> RequestReleaseZipAsync(string version)
+    {
+        string releaseFilesUrl = $"{RepoUrl}/releases/download/{Uri.EscapeDataString(version)}";
+        HttpResponseMessage response = await httpClient.GetAsync($"{releaseFilesUrl}/{AppIdentity.ReleaseZipName}", HttpCompletionOption.ResponseHeadersRead);
+
+        if (response.StatusCode == HttpStatusCode.NotFound)
+        {
+            response.Dispose();
+            response = await httpClient.GetAsync($"{releaseFilesUrl}/{AppIdentity.LegacyReleaseZipName}", HttpCompletionOption.ResponseHeadersRead);
+        }
+
+        return response.EnsureSuccessStatusCode();
+    }
+
     public async Task DownloadUpdateAsync(string remoteVersion)
     {
         try
         {
-            string url = $"https://api.github.com/repos/{RepoOwner}/{RepoName}/releases/tags/{remoteVersion}";
-            var response = await httpClient.GetAsync(url);
-
-            if (!response.IsSuccessStatusCode)
-            {
-                CallDeferred(MethodName.EmitSignal, SignalName.UpdateDownloadCompleted, false);
-                return;
-            }
-
-            string json = await response.Content.ReadAsStringAsync();
-            var releaseInfo = JsonSerializer.Deserialize(json, RommJsonContext.Default.GithubReleaseInfo);
-
-            
-            // Releases also carry the zip under its romm-frontend name for installs from 1.2.2 and
-            // earlier, which only look for that name. See LegacyNameMigration.
-            var asset = releaseInfo?.Assets?.FirstOrDefault(a => a.Name.Equals(AppIdentity.ReleaseZipName, StringComparison.OrdinalIgnoreCase))
-                ?? releaseInfo?.Assets?.FirstOrDefault(a => a.Name.Equals(AppIdentity.LegacyReleaseZipName, StringComparison.OrdinalIgnoreCase));
-
-            if (asset == null && !OS.HasFeature("macos"))
-            {
-
-                asset = releaseInfo?.Assets?.FirstOrDefault(a => a.Name.EndsWith(".zip", StringComparison.OrdinalIgnoreCase));
-            }
-
-            if (asset == null)
-            {
-                GD.PrintErr("No suitable zip asset found in the release.");
-                CallDeferred(MethodName.EmitSignal, SignalName.UpdateDownloadCompleted, false);
-                return;
-            }
-
             string downloadsPath = appInstance.configManager.DownloadsPath;
             string downloadPath = System.IO.Path.Combine(downloadsPath, "update.zip");
             
-            using (var downloadResponse = await httpClient.GetAsync(asset.BrowserDownloadUrl, HttpCompletionOption.ResponseHeadersRead))
+            using (var downloadResponse = await RequestReleaseZipAsync(remoteVersion))
             {
-                downloadResponse.EnsureSuccessStatusCode();
                 var totalBytes = downloadResponse.Content.Headers.ContentLength;
                 
                 Interlocked.Exchange(ref updateBytesDownloaded, 0);
