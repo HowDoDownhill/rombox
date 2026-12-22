@@ -607,7 +607,9 @@ public partial class MainScene : Control
         GD.Print($"[Recomps] play {recompId} for {game.Name}.");
         appInstance.emulatorManager.LaunchEmulatorWithGame(game, recompId);
 
-        while (appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.HasActiveSession)
+        // A setup step runs with the launching state released, so it is waited for by its own status.
+        while (appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.HasActiveSession
+            || appInstance.emulatorManager.RecompSetupStatus != null)
         {
             await ToSignal(GetTree().CreateTimer(0.5), "timeout");
         }
@@ -931,7 +933,21 @@ public partial class MainScene : Control
                 {
                     appInstance.emulatorManager.LaunchEmulatorWithGame(GameListHandler.currentlySelectedGame, captureRecompId);
                     await ToSignal(GetTree().CreateTimer(double.TryParse(CaptureArgument("--ui-capture-wait="), out double setupWaitSeconds) ? setupWaitSeconds : 10.0), SceneTreeTimer.SignalName.Timeout);
-                    Input.ParseInputEvent(new InputEventJoypadButton { ButtonIndex = JoyButton.Y, Pressed = true });
+                    // The setup is an item in the downloads list; Select on it opens the readout.
+                    // --ui-capture-setup=details stays on the game, and =downloads stops at the list.
+                    string setupShot = CaptureArgument("--ui-capture-setup=") ?? "log";
+
+                    if (setupShot != "details")
+                    {
+                        SectionHandler.ShowSection(MainSceneSectionHandler.Section.Downloads, false);
+                        await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
+                    }
+
+                    if (setupShot == "log")
+                    {
+                        Input.ParseInputEvent(new InputEventAction { Action = "Select", Pressed = true });
+                    }
+
                     await ToSignal(GetTree().CreateTimer(1.5), SceneTreeTimer.SignalName.Timeout);
                 }
 
