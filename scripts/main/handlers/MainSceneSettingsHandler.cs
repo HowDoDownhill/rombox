@@ -282,19 +282,6 @@ public class MainSceneSettingsHandler
         scrollContainer.AddChild(vbox);
         mainScene.sectionOptionsContainer.AddChild(formContainer);
 
-        var explanation = new Label
-        {
-            Text = "Ask for games your library doesn't have. Once a request is approved, the game is found and added to the library.\n\nYou can leave these boxes empty. RomBox then uses the request server your RomM server points to, and signs you in with your RomM username and password. Fill a box in to use a different address or account.",
-            ThemeTypeVariation = "MutedLabel",
-            AutowrapMode = TextServer.AutowrapMode.WordSmart
-        };
-        var explanationMargin = new MarginContainer();
-        explanationMargin.AddThemeConstantOverride("margin_left", 14);
-        explanationMargin.AddThemeConstantOverride("margin_right", 14);
-        explanationMargin.AddThemeConstantOverride("margin_bottom", 6);
-        explanationMargin.AddChild(explanation);
-        vbox.AddChild(explanationMargin);
-
         var config = appInstance.configManager;
         bool hasRomMLogin = GameRequestsClient.HasRomMLogin(config);
         LineEdit hostField = AddGameRequestsTextRow(vbox, "Request Server", config.GameRequestsHost, GameRequestsHostPlaceholder(config), false);
@@ -681,7 +668,7 @@ public class MainSceneSettingsHandler
 
         ConfigManager config = appInstance.configManager;
 
-        AddSettingsNote(vbox, "When you host. Changes apply to the next game you start.");
+        AddSettingsCategoryHeader(vbox, "Hosting");
 
         // A bitrate set by hand in config.cfg shows as the nearest choice.
         int qualityIndex = 0;
@@ -704,14 +691,10 @@ public class MainSceneSettingsHandler
         AddSettingsChoice(vbox, "Games Wider Than 16:9", new[] { "Send the Middle", "Send the Whole Window" }, config.StreamSendsMiddleOfWideGames ? 0 : 1,
             index => config.SaveStreamSendsMiddleOfWideGames(index == 0));
 
-        AddSettingsNote(vbox, "Higher quality and larger sizes need more upload speed. If guests see stutter, choose a lower quality.");
-
-        AddSettingsNote(vbox, "When you join.");
+        AddSettingsCategoryHeader(vbox, "Joining");
 
         AddSettingsSwitch(vbox, "Smooth Out an Uneven Connection", config.StreamSmoothsArrival, config.SaveStreamSmoothsArrival);
         AddSettingsSwitch(vbox, "Show Connection Details", config.StreamShowsDetails, config.SaveStreamShowsDetails);
-
-        AddSettingsNote(vbox, "Smoothing holds the picture a few milliseconds longer so motion stays even. Turn it off for the shortest delay.");
     }
 
     private void AddSettingsChoice(VBoxContainer vbox, string labelText, string[] choices, int selectedIndex, Action<int> onChosen)
@@ -754,23 +737,6 @@ public class MainSceneSettingsHandler
         var entry = settingsListEntryScene.Instantiate<SettingsListEntry>();
         entry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(fieldBox);
         vbox.AddChild(entry);
-    }
-
-    private static void AddSettingsNote(VBoxContainer vbox, string noteText)
-    {
-        Label note = new Label();
-        note.Text = noteText;
-        note.AutowrapMode = TextServer.AutowrapMode.WordSmart;
-        note.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
-        note.Modulate = new Color(1, 1, 1, 0.7f);
-
-        MarginContainer margin = new MarginContainer();
-        margin.AddThemeConstantOverride("margin_left", 12);
-        margin.AddThemeConstantOverride("margin_right", 12);
-        margin.AddThemeConstantOverride("margin_top", 8);
-        margin.AddThemeConstantOverride("margin_bottom", 4);
-        margin.AddChild(note);
-        vbox.AddChild(margin);
     }
 
     private void GenerateGameListSettingsForm()
@@ -1163,7 +1129,6 @@ public class MainSceneSettingsHandler
         scrollContainer.AddChild(vbox);
         mainScene.sectionOptionsContainer.AddChild(formContainer);
 
-        AddSystemDemandNote(vbox, system.Slug);
 
         // PC games run without an emulator, so there is nothing to choose or set up here.
         if (system.Slug == PcGames.SystemSlug)
@@ -1388,33 +1353,10 @@ public class MainSceneSettingsHandler
         vbox.AddChild(categoryMargin);
     }
 
-    private void AddSystemDemandNote(VBoxContainer vbox, string systemSlug)
-    {
-        string demandDescription = SystemDemand.DescribeSystem(systemSlug);
-
-        if (demandDescription == null)
-        {
-            return;
-        }
-
-        Label demandLabel = new Label();
-        demandLabel.Text = demandDescription;
-        demandLabel.AutowrapMode = TextServer.AutowrapMode.WordSmart;
-        demandLabel.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
-
-        var demandEntry = settingsListEntryScene.Instantiate<SettingsListEntry>();
-        demandEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(demandLabel);
-        vbox.AddChild(demandEntry);
-    }
-
     private void AddSavesStayWithOtherEmulatorWarning(VBoxContainer vbox, string selectedEmulatorDisplayName, List<string> emulatorsHoldingSaves)
     {
         Label warningLabel = new Label();
-        warningLabel.Text = $"{string.Join(" and ", emulatorsHoldingSaves)} already has saves for this system. "
-            + $"{selectedEmulatorDisplayName} keeps its own saves, so those will not carry over."
-            + (appInstance.rommApi != null && appInstance.Library.Has(LibraryFeatures.SaveSync)
-                ? $" Where RomM can convert this system's saves, a game's save on RomM is converted for {selectedEmulatorDisplayName} the first time you play it."
-                : "");
+        warningLabel.Text = $"Saves made with {string.Join(" and ", emulatorsHoldingSaves)} stay there.";
         warningLabel.AutowrapMode = TextServer.AutowrapMode.WordSmart;
         warningLabel.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
         warningLabel.ThemeTypeVariation = "WarningLabel";

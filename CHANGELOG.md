@@ -1,3 +1,9 @@
+RomBox - Version 1.6.13 Changelog
+
+🔧 Changes
+
+    Plain Settings: Settings show their names and values only. The explanations on the Game Requests, Game Streaming, console and recomp settings pages are gone.
+
 RomBox - Version 1.6.12 Changelog
 
 ✨ New Features

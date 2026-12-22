@@ -1808,28 +1808,13 @@ public partial class MainScene : Control
     }
 
     // Lists settings with their present values, then the extra choices. A setting that waits for
-    // another one is dimmed and says which. Gives the position picked, or -1.
+    // another one is dimmed. Gives the position picked, or -1.
     private System.Threading.Tasks.Task<int> ChooseSetting(string title, List<RecompSetting> settings, RecompLaunchPlan plan, List<string> extras, int selected)
     {
         Dictionary<string, string> picks = RecompSettings.ReadPicks(plan.SettingsFolder, plan.ModeId);
         var choices = settings.Select(setting => $"{setting.Name}: {DescribeSetting(setting, picks)}").Concat(extras).ToList();
-        var notes = new List<string>();
-        var waiting = new List<int>();
-
-        foreach (RecompSetting setting in settings)
-        {
-            RecompSetting other = RecompSettings.WaitsFor(setting, plan.Settings, picks);
-
-            if (other != null)
-            {
-                waiting.Add(notes.Count);
-            }
-
-            notes.Add(other == null ? setting.Help : $"Set {other.Name} to {other.NameOf(setting.NeedsValue)} to change this. {setting.Help}".TrimEnd());
-        }
-
-        notes.AddRange(extras.Select(extra => (string)null));
-        return overlays.ChooseAsync(title, choices, null, notes, waiting, Math.Min(selected, choices.Count - 1));
+        List<int> waiting = Enumerable.Range(0, settings.Count).Where(index => RecompSettings.WaitsFor(settings[index], plan.Settings, picks)).ToList();
+        return overlays.ChooseAsync(title, choices, unavailable: waiting, selected: Math.Min(selected, choices.Count - 1));
     }
 
     private const string GamesOwnSetting = "Set in the Game";
@@ -1853,7 +1838,7 @@ public partial class MainScene : Control
         }
 
         int current = setting.Choices.FindIndex(choice => choice.Value == RecompSettings.CurrentValue(setting, RecompSettings.ReadPicks(folder, setting.ModeId)));
-        int answer = await overlays.ChooseAsync(setting.Name, choices, setting.Help, selected: Math.Max(current, 0));
+        int answer = await overlays.ChooseAsync(setting.Name, choices, selected: Math.Max(current, 0));
 
         if (answer < 0)
         {

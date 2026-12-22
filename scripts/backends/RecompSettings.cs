@@ -11,9 +11,8 @@ public class RecompSetting
     public string Id { get; set; }
     public string Name { get; set; }
 
-    // The page of the settings menu it belongs on, such as Display, and a line or two about it.
+    // The page of the settings menu it belongs on, such as Display.
     public string Group { get; set; }
-    public string Help { get; set; }
 
     // The other setting, and its value, this one needs before it does anything.
     public string NeedsId { get; set; }
@@ -64,7 +63,6 @@ public static class RecompSettings
             var setting = new RecompSetting { Id = Text(node["id"]), Default = Text(node["default"]), SendDefault = Text(node["send_default"]) == "true" };
             setting.Name = Text(node["name"]) ?? setting.Id;
             setting.Group = Text(node["group"]);
-            setting.Help = Text(node["help"]);
             setting.ModeId = modeId;
 
             if (node["needs"] is JsonObject needs && Text(needs["id"]) is string neededId && Text(needs["value"]) is string neededValue)
@@ -256,12 +254,12 @@ public static class RecompSettings
         return picks.TryGetValue(setting.Id, out string pick) && setting.Choices.Any(choice => choice.Value == pick) ? pick : setting.Default;
     }
 
-    // The setting this one waits for, while that one has another value. Null when this one can be
-    // changed: it needs nothing, the list lacks the other one, or the game decides the other one.
-    public static RecompSetting WaitsFor(RecompSetting setting, List<RecompSetting> settings, Dictionary<string, string> picks)
+    // Whether this one waits for another setting, which has another value now. It can be changed when
+    // it needs nothing, the list lacks the other one, or the game decides the other one.
+    public static bool WaitsFor(RecompSetting setting, List<RecompSetting> settings, Dictionary<string, string> picks)
     {
         RecompSetting other = setting.NeedsId == null ? null : settings.FirstOrDefault(candidate => candidate.Id == setting.NeedsId);
-        return other != null && CurrentValue(other, picks) is string value && value != setting.NeedsValue ? other : null;
+        return other != null && CurrentValue(other, picks) is string value && value != setting.NeedsValue;
     }
 
     private static readonly string[] GroupOrder = { "Display", "Graphics", "Controls", "Gameplay", "Audio" };
