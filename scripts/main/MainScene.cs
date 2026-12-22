@@ -953,6 +953,44 @@ public partial class MainScene : Control
                 }
 
                 break;
+            case "recomp-settings":
+                // The selected game's recomp settings. --ui-capture-settings-group=<name> opens that
+                // page with --ui-capture-settings-at=<position> in focus, and
+                // --ui-capture-settings-open=<id> opens one setting's values.
+                if (FindRecompWithSettings(GameListHandler.currentlySelectedGame) is RecompInstallRecord settingsRecord
+                    && RecompSetup.Plan(appInstance.configManager, settingsRecord, RecompLibrary.FindCatalogEntry(settingsRecord.Id), GameListHandler.currentlySelectedGame, out _) is RecompLaunchPlan settingsPlan)
+                {
+                    int.TryParse(CaptureArgument("--ui-capture-settings-at="), out int settingsAt);
+
+                    // --ui-capture-settings-pick=<id>=<value> picks a value first, as the player would.
+                    if (CaptureArgument("--ui-capture-settings-pick=") is string pickText && pickText.Split('=', 2) is { Length: 2 } pickParts
+                        && settingsPlan.Settings.FirstOrDefault(setting => setting.Id == pickParts[0]) is RecompSetting pickSetting)
+                    {
+                        RecompSettings.Pick(settingsPlan.SettingsFolder, pickSetting, pickParts[1]);
+                    }
+
+                    if (CaptureArgument("--ui-capture-settings-open=") is string openId && settingsPlan.Settings.FirstOrDefault(setting => setting.Id == openId) is RecompSetting openSetting)
+                    {
+                        _ = ChangeSetting(openSetting, settingsPlan.SettingsFolder);
+                    }
+
+                    else if (CaptureArgument("--ui-capture-settings-group=") is string settingsGroup)
+                    {
+                        _ = ShowSettingsGroup(settingsRecord.ProjectName, settingsGroup, settingsPlan, settingsAt);
+                    }
+
+                    else
+                    {
+                        OnRecompSettingsPressed();
+                    }
+                }
+
+                else
+                {
+                    GD.PrintErr("[Capture] the selected game has no recomp with settings.");
+                }
+
+                break;
             case "recomp-play":
                 // Presses Play on the selected game's recomp, named by --ui-capture-recomp=<id>, to show what it asks.
                 StartRecomp(GameListHandler.currentlySelectedGame, CaptureArgument("--ui-capture-recomp="));
@@ -1702,25 +1740,40 @@ public partial class MainScene : Control
 
         RecompLaunchPlan plan = RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(record.Id), game, out _);
 
+        string title = $"{record.ProjectName} Settings";
+        int at = 0;
+
         while (plan != null)
         {
-            Dictionary<string, string> picks = RecompSettings.ReadPicks(plan.SettingsFolder);
-            var choices = plan.Settings.Select(setting => $"{setting.Name}: {DescribeSetting(setting, picks)}").ToList();
+            List<string> groups = RecompSettings.Groups(plan.Settings);
+            var extras = new List<string>();
 
             if (plan.HasOnlinePlay)
             {
-                choices.Add($"Online Play: {(record.OnlinePlay ? "On" : "Off")}");
+                extras.Add($"Online Play: {(record.OnlinePlay ? "On" : "Off")}");
             }
 
-            choices.Add("Done");
-            int answer = await overlays.ChooseAsync($"{record.ProjectName} Settings", choices);
+            extras.Add("Done");
 
-            if (answer < 0 || answer == choices.Count - 1)
+            // A list with several groups opens on its groups; any other list shows its settings.
+            int count = groups.Count > 0 ? groups.Count : plan.Settings.Count;
+            int answer = groups.Count > 0
+                ? await overlays.ChooseAsync(title, groups.Concat(extras).ToList(), selected: at)
+                : await ChooseSetting(title, plan.Settings, plan, extras, at);
+
+            if (answer < 0 || answer == count + extras.Count - 1)
             {
                 break;
             }
 
-            if (answer < plan.Settings.Count)
+            at = answer;
+
+            if (answer < count && groups.Count > 0)
+            {
+                await ShowSettingsGroup(record.ProjectName, groups[answer], plan);
+            }
+
+            else if (answer < count)
             {
                 await ChangeSetting(plan.Settings[answer], plan.SettingsFolder);
             }
@@ -1733,6 +1786,50 @@ public partial class MainScene : Control
         }
 
         gameList?.GrabFocus();
+    }
+
+    // One page of a recomp's settings. It comes back after each change until the player leaves it.
+    private async System.Threading.Tasks.Task ShowSettingsGroup(string projectName, string group, RecompLaunchPlan plan, int at = 0)
+    {
+        List<RecompSetting> settings = plan.Settings.Where(setting => string.Equals(RecompSettings.GroupOf(setting), group, StringComparison.OrdinalIgnoreCase)).ToList();
+
+        while (true)
+        {
+            int answer = await ChooseSetting($"{projectName}: {group}", settings, plan, new List<string> { "Back" }, at);
+
+            if (answer < 0 || answer >= settings.Count)
+            {
+                return;
+            }
+
+            at = answer;
+            await ChangeSetting(settings[answer], plan.SettingsFolder);
+        }
+    }
+
+    // Lists settings with their present values, then the extra choices. A setting that waits for
+    // another one is dimmed and says which. Gives the position picked, or -1.
+    private System.Threading.Tasks.Task<int> ChooseSetting(string title, List<RecompSetting> settings, RecompLaunchPlan plan, List<string> extras, int selected)
+    {
+        Dictionary<string, string> picks = RecompSettings.ReadPicks(plan.SettingsFolder, plan.ModeId);
+        var choices = settings.Select(setting => $"{setting.Name}: {DescribeSetting(setting, picks)}").Concat(extras).ToList();
+        var notes = new List<string>();
+        var waiting = new List<int>();
+
+        foreach (RecompSetting setting in settings)
+        {
+            RecompSetting other = RecompSettings.WaitsFor(setting, plan.Settings, picks);
+
+            if (other != null)
+            {
+                waiting.Add(notes.Count);
+            }
+
+            notes.Add(other == null ? setting.Help : $"Set {other.Name} to {other.NameOf(setting.NeedsValue)} to change this. {setting.Help}".TrimEnd());
+        }
+
+        notes.AddRange(extras.Select(extra => (string)null));
+        return overlays.ChooseAsync(title, choices, null, notes, waiting, Math.Min(selected, choices.Count - 1));
     }
 
     private const string GamesOwnSetting = "Set in the Game";
@@ -1755,7 +1852,8 @@ public partial class MainScene : Control
             choices.Add(GamesOwnSetting);
         }
 
-        int answer = await overlays.ChooseAsync(setting.Name, choices);
+        int current = setting.Choices.FindIndex(choice => choice.Value == RecompSettings.CurrentValue(setting, RecompSettings.ReadPicks(folder, setting.ModeId)));
+        int answer = await overlays.ChooseAsync(setting.Name, choices, setting.Help, selected: Math.Max(current, 0));
 
         if (answer < 0)
         {
@@ -1764,7 +1862,7 @@ public partial class MainScene : Control
 
         string value = answer < setting.Choices.Count ? setting.Choices[answer].Value : null;
         RecompSettings.Pick(folder, setting, value);
-        GD.Print($"[Recomps] {setting.Id} is now {value ?? "left to the game"}");
+        GD.Print($"[Recomps] {setting.Id}{(setting.ModeId == null ? "" : $" for {setting.ModeId}")} is now {value ?? "left to the game"}");
     }
 
     private async System.Threading.Tasks.Task<bool> AgreesToOnlinePlay(Game game)

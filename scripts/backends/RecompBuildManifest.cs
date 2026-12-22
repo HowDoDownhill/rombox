@@ -17,6 +17,9 @@ public class RecompMode
     public string WorkingDirectory { get; set; }
     public List<string> Arguments { get; } = new List<string>();
     public Dictionary<string, string> Environment { get; } = new Dictionary<string, string>();
+
+    // The settings this mode alone has, such as one game of a recomp that holds several.
+    public List<RecompSetting> Settings { get; set; } = new List<RecompSetting>();
 }
 
 // The result file a build kit writes once it has built the game on this PC (recomp.json, schema
@@ -57,6 +60,14 @@ public class RecompBuildManifest
     // The game's settings the player can change, and the folder their picks are kept in.
     public List<RecompSetting> Settings { get; private set; } = new List<RecompSetting>();
     public string Folder { get; private set; }
+
+    // The settings for one mode: the shared list, with the mode's own entries after it. A mode's
+    // entry takes the place of a shared one with the same id.
+    public List<RecompSetting> SettingsFor(RecompMode mode)
+    {
+        List<RecompSetting> own = mode?.Settings ?? new List<RecompSetting>();
+        return Settings.Where(shared => own.All(setting => setting.Id != shared.Id)).Concat(own).ToList();
+    }
 
     // The mode with exactly this id, or null.
     public RecompMode ModeWithId(string modeId)
@@ -122,6 +133,7 @@ public class RecompBuildManifest
                     WorkingDirectory = Inside(installFolder, baseFolder, TextOf(modeNode["working_dir"])) ?? Path.GetDirectoryName(program)
                 };
 
+                mode.Settings = RecompSettings.Read(modeNode["settings"] as JsonArray, path => Inside(installFolder, baseFolder, path), mode.Id);
                 mode.Arguments.AddRange((modeNode["args"] as JsonArray ?? new JsonArray()).Select(TextOf).Where(argument => argument != null));
 
                 foreach (var variable in modeNode["env"] as JsonObject ?? new JsonObject())

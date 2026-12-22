@@ -447,7 +447,7 @@ public static class RecompSetup
         if (mode != null)
         {
             List<string> modeArguments = mode.Arguments.Where(argument => !record.OnlinePlay || argument != manifest.SoloArgument).ToList();
-            ApplySettings(manifest, modeArguments, modeEnvironment, plan);
+            ApplySettings(manifest, mode, modeArguments, modeEnvironment, plan);
             startArguments.AddRange(modeArguments.Select(argument => (JsonNode)JsonValue.Create(argument)));
         }
 
@@ -515,7 +515,7 @@ public static class RecompSetup
         }
 
         plan.HasOnlinePlay = manifest?.HasOnlinePlay == true;
-        plan.Settings.AddRange(manifest?.Settings ?? new List<RecompSetting>());
+        plan.Settings.AddRange(manifest?.SettingsFor(mode) ?? new List<RecompSetting>());
         plan.SettingsFolder = manifest?.Folder;
         plan.Start = BuildRun(programPath, startArguments, startEnvironment, start["cwd"], context, out failure);
 
@@ -551,11 +551,11 @@ public static class RecompSetup
     }
 
     // Passes on the settings the player picked, each the way the result file says.
-    private static void ApplySettings(RecompBuildManifest manifest, List<string> arguments, Dictionary<string, string> environment, RecompLaunchPlan plan)
+    private static void ApplySettings(RecompBuildManifest manifest, RecompMode mode, List<string> arguments, Dictionary<string, string> environment, RecompLaunchPlan plan)
     {
-        Dictionary<string, string> picks = RecompSettings.ReadPicks(manifest.Folder);
+        Dictionary<string, string> picks = RecompSettings.ReadPicks(manifest.Folder, mode.Id);
 
-        foreach (RecompSetting setting in manifest.Settings)
+        foreach (RecompSetting setting in manifest.SettingsFor(mode))
         {
             if (RecompSettings.ValueToSend(setting, picks) is not string value)
             {

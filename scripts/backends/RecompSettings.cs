@@ -11,6 +11,17 @@ public class RecompSetting
     public string Id { get; set; }
     public string Name { get; set; }
 
+    // The page of the settings menu it belongs on, such as Display, and a line or two about it.
+    public string Group { get; set; }
+    public string Help { get; set; }
+
+    // The other setting, and its value, this one needs before it does anything.
+    public string NeedsId { get; set; }
+    public string NeedsValue { get; set; }
+
+    // The mode whose own list it comes from. The player's pick is then kept for that mode alone.
+    public string ModeId { get; set; }
+
     // The values it can have, with the name the player sees for each.
     public List<(string Value, string Name)> Choices { get; } = new List<(string, string)>();
 
@@ -44,7 +55,7 @@ public static class RecompSettings
 
     // Reads the list. An entry RomBox can't use is left out: the game then has its own way.
     // inside gives the full path of a path in the file, or null when it leaves the recomp's folder.
-    public static List<RecompSetting> Read(JsonArray list, Func<string, string> inside)
+    public static List<RecompSetting> Read(JsonArray list, Func<string, string> inside, string modeId = null)
     {
         var settings = new List<RecompSetting>();
 
@@ -52,6 +63,15 @@ public static class RecompSettings
         {
             var setting = new RecompSetting { Id = Text(node["id"]), Default = Text(node["default"]), SendDefault = Text(node["send_default"]) == "true" };
             setting.Name = Text(node["name"]) ?? setting.Id;
+            setting.Group = Text(node["group"]);
+            setting.Help = Text(node["help"]);
+            setting.ModeId = modeId;
+
+            if (node["needs"] is JsonObject needs && Text(needs["id"]) is string neededId && Text(needs["value"]) is string neededValue)
+            {
+                setting.NeedsId = neededId;
+                setting.NeedsValue = neededValue;
+            }
 
             if (string.IsNullOrEmpty(setting.Id) || !ReadChoices(node, setting) || !ReadApply(node["apply"] as JsonObject, setting, inside))
             {
@@ -130,16 +150,19 @@ public static class RecompSettings
         return setting.Argument != null || setting.Environment.Count > 0 || setting.IniFile != null;
     }
 
-    // The player's picks by setting id. Empty when there are none, or the file can't be read.
-    public static Dictionary<string, string> ReadPicks(string folder)
+    // The player's picks by setting id, for one mode: the picks every mode shares, then that
+    // mode's own. Empty when there are none, or the file can't be read.
+    public static Dictionary<string, string> ReadPicks(string folder, string modeId = null)
     {
         var picks = new Dictionary<string, string>();
 
         try
         {
             string path = Path.Combine(folder, PicksFileName);
+            JsonNode root = File.Exists(path) ? JsonNode.Parse(File.ReadAllText(path)) : null;
+            var lists = new[] { root?["values"] as JsonObject, modeId == null ? null : (root?["modes"] as JsonObject)?[modeId] as JsonObject };
 
-            if (File.Exists(path) && JsonNode.Parse(File.ReadAllText(path))?["values"] is JsonObject values)
+            foreach (JsonObject values in lists.Where(list => list != null))
             {
                 foreach (var value in values)
                 {
@@ -162,28 +185,43 @@ public static class RecompSettings
     // Keeps a pick. Null goes back to the game's own setting.
     public static void Pick(string folder, RecompSetting setting, string value)
     {
-        Dictionary<string, string> picks = ReadPicks(folder);
-
-        if (value == null)
-        {
-            picks.Remove(setting.Id);
-        }
-
-        else
-        {
-            picks[setting.Id] = value;
-        }
-
-        var values = new JsonObject();
-
-        foreach (var pick in picks)
-        {
-            values[pick.Key] = pick.Value == "true" || pick.Value == "false" ? JsonValue.Create(pick.Value == "true") : JsonValue.Create(pick.Value);
-        }
+        string path = Path.Combine(folder, PicksFileName);
 
         try
         {
-            File.WriteAllText(Path.Combine(folder, PicksFileName), new JsonObject { ["schema_version"] = 1, ["values"] = values }.ToJsonString(new JsonSerializerOptions { WriteIndented = true }));
+            JsonObject root = null;
+
+            try
+            {
+                root = File.Exists(path) ? JsonNode.Parse(File.ReadAllText(path)) as JsonObject : null;
+            }
+
+            catch (JsonException)
+            {
+                // A file that can't be read is written anew.
+            }
+
+            root ??= new JsonObject();
+            root["schema_version"] = 1;
+            JsonObject values = Section(root, "values");
+
+            if (setting.ModeId != null)
+            {
+                // A setting from a mode's own list keeps its pick with that mode.
+                values = Section(Section(root, "modes"), setting.ModeId);
+            }
+
+            if (value == null)
+            {
+                values.Remove(setting.Id);
+            }
+
+            else
+            {
+                values[setting.Id] = value == "true" || value == "false" ? JsonValue.Create(value == "true") : JsonValue.Create(value);
+            }
+
+            File.WriteAllText(path, root.ToJsonString(new JsonSerializerOptions { WriteIndented = true }));
         }
 
         catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
@@ -199,6 +237,48 @@ public static class RecompSettings
         return picks.TryGetValue(setting.Id, out string pick) && setting.Choices.Any(choice => choice.Value == pick)
             ? pick
             : setting.SendDefault ? setting.Default : null;
+    }
+
+    private static JsonObject Section(JsonObject parent, string name)
+    {
+        if (parent[name] is not JsonObject section)
+        {
+            section = new JsonObject();
+            parent[name] = section;
+        }
+
+        return section;
+    }
+
+    // The value a setting has now: the player's pick, or its default. Null when the game decides.
+    public static string CurrentValue(RecompSetting setting, Dictionary<string, string> picks)
+    {
+        return picks.TryGetValue(setting.Id, out string pick) && setting.Choices.Any(choice => choice.Value == pick) ? pick : setting.Default;
+    }
+
+    // The setting this one waits for, while that one has another value. Null when this one can be
+    // changed: it needs nothing, the list lacks the other one, or the game decides the other one.
+    public static RecompSetting WaitsFor(RecompSetting setting, List<RecompSetting> settings, Dictionary<string, string> picks)
+    {
+        RecompSetting other = setting.NeedsId == null ? null : settings.FirstOrDefault(candidate => candidate.Id == setting.NeedsId);
+        return other != null && CurrentValue(other, picks) is string value && value != setting.NeedsValue ? other : null;
+    }
+
+    private static readonly string[] GroupOrder = { "Display", "Graphics", "Controls", "Gameplay", "Audio" };
+    public const string OtherGroup = "Other";
+
+    public static string GroupOf(RecompSetting setting) => string.IsNullOrWhiteSpace(setting.Group) ? OtherGroup : setting.Group.Trim();
+
+    // The pages of the settings menu: the usual ones in their usual order, then any others as the
+    // list names them. A list with one page, or without groups, has no pages.
+    public static List<string> Groups(List<RecompSetting> settings)
+    {
+        List<string> named = settings.Select(GroupOf).Distinct(StringComparer.OrdinalIgnoreCase).ToList();
+        List<string> groups = GroupOrder.Where(group => named.Contains(group, StringComparer.OrdinalIgnoreCase))
+            .Concat(named.Where(group => !GroupOrder.Contains(group, StringComparer.OrdinalIgnoreCase) && group != OtherGroup))
+            .Concat(named.Where(group => group == OtherGroup))
+            .ToList();
+        return groups.Count > 1 ? groups : new List<string>();
     }
 
     // Puts an argument in place of the one with the same name, or at the end when there is none.
