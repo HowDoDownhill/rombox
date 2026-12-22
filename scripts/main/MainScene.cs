@@ -1357,8 +1357,44 @@ public partial class MainScene : Control
         SetupButton(navHintBtn, "MoveUp", "Navigate");
         if (navHintBtn != null) navHintBtn.Disabled = true;
 
+        AddSwitchSystemHint();
+
         SetupButton(cancelDownloadBtn, "CancelDownload", "Cancel");
         if (cancelDownloadBtn != null) cancelDownloadBtn.Pressed += DownloadHandler.OnCancelDownloadPressed;
+    }
+
+    // The shoulder buttons change system. The hint sits in the game list's footer, before the installed filter.
+    private void AddSwitchSystemHint()
+    {
+        if (gameListFooter == null) return;
+
+        var container = new MarginContainer { Name = "SwitchSystemHintContainer", MouseFilter = MouseFilterEnum.Ignore };
+        foreach (string side in new[] { "margin_left", "margin_top", "margin_right", "margin_bottom" })
+        {
+            container.AddThemeConstantOverride(side, 5);
+        }
+
+        var hint = new Button
+        {
+            Name = "SwitchSystemHint",
+            Text = "Switch System",
+            ThemeTypeVariation = "FlatButton",
+            FocusMode = FocusModeEnum.None,
+            MouseFilter = MouseFilterEnum.Ignore,
+            Disabled = true,
+            SizeFlagsHorizontal = SizeFlags.ShrinkCenter,
+            SizeFlagsVertical = SizeFlags.ShrinkCenter
+        };
+        hint.AddThemeConstantOverride("icon_max_width", 48);
+        ControllerGlyph.ApplyGroup(hint, PadInput.LB, PadInput.RB);
+        container.AddChild(hint);
+        gameListFooter.AddChild(container);
+
+        Node before = filterInstalledGamesBtn?.GetParent();
+        if (before != null && before.GetParent() == gameListFooter)
+        {
+            gameListFooter.MoveChild(container, before.GetIndex());
+        }
     }
 
     private void SetupButton(Button btn, string iconPath, string defaultText)
