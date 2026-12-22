@@ -1585,9 +1585,12 @@ public partial class MainSceneGameListHandler
 
     // The installed recomp Play starts for this game: the one picked last under Play With. Null when
     // the emulator was picked, and when nothing was picked yet (then Play asks).
+    // A pick made in the Play With list for one start, when it is not kept as the default.
+    public (int GameId, string Choice)? PlayWithOnce;
+
     public InstalledRecomp ChosenRecomp(Game game, out bool hasChoice)
     {
-        string choice = appInstance.configManager.GetPlayWithChoice(game.Id);
+        string choice = PlayWithOnce?.GameId == game.Id ? PlayWithOnce.Value.Choice : appInstance.configManager.GetPlayWithChoice(game.Id);
 
         if (choice == ConfigManager.PlayWithEmulator)
         {

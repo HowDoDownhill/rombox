@@ -1832,6 +1832,8 @@ public partial class MainScene : Control
         var labels = new List<string>();
         string title;
         string subtitle;
+        string optionLabel = null;
+        bool optionChecked = false;
 
         switch (purpose)
         {
@@ -1859,7 +1861,9 @@ public partial class MainScene : Control
                 installedRecompChoices = installedRecompChoices.OrderBy(recomp => RecompRecipes.RatingOrder(recomp.Id)).ToList();
                 labels.AddRange(installedRecompChoices.Select(recomp => RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName)));
                 title = $"Play {selectedGame.Name} With";
-                subtitle = "Play starts your pick from now on. Change it here any time";
+                subtitle = null;
+                optionLabel = "Set as default for this title";
+                optionChecked = appInstance.configManager.GetPlayWithChoice(selectedGame.Id) != null;
                 break;
 
             default:
@@ -1875,7 +1879,7 @@ public partial class MainScene : Control
         recompPickerGame = selectedGame;
         startMenuPanel?.Close();
         recompPickerPopup.Open();
-        recompPickerPopup.PopulateChoices(title, subtitle, labels);
+        recompPickerPopup.PopulateChoices(title, subtitle, labels, optionLabel, optionChecked);
     }
 
     private async void OnRecompChosen(int index)
@@ -1916,15 +1920,28 @@ public partial class MainScene : Control
 
                 if (recompIndex >= installedRecompChoices.Count) return;
 
-                appInstance.configManager.SavePlayWithChoice(game.Id, recompIndex < 0
+                string pick = recompIndex < 0
                     ? ConfigManager.PlayWithEmulator
-                    : ConfigManager.PlayWithRecompPrefix + installedRecompChoices[recompIndex].Id);
+                    : ConfigManager.PlayWithRecompPrefix + installedRecompChoices[recompIndex].Id;
 
+                // The pick is kept only when the box is ticked. Unticked, it plays this once and
+                // Play asks again next time.
+                appInstance.configManager.SavePlayWithChoice(game.Id, recompPickerPopup.OptionChecked ? pick : null);
                 recompPickerPopup.Close();
 
                 if (GameListHandler.currentlySelectedGame == game)
                 {
-                    OnPlayDownloadButtonPressed();
+                    GameListHandler.PlayWithOnce = (game.Id, pick);
+
+                    try
+                    {
+                        OnPlayDownloadButtonPressed();
+                    }
+
+                    finally
+                    {
+                        GameListHandler.PlayWithOnce = null;
+                    }
                 }
 
                 return;

@@ -58,6 +58,9 @@ public partial class ReleasePickerPopup : UiPanel
         releaseListContainer = new VBoxContainer();
         releaseListContainer.SizeFlagsHorizontal = SizeFlags.ExpandFill;
         scrollContainer.AddChild(releaseListContainer);
+
+        optionCheck = new CheckBox { Visible = false, CustomMinimumSize = new Vector2(400, 40) };
+        vbox.AddChild(optionCheck);
     }
 
     public void ShowLoading(string emulatorDisplayName)
@@ -119,8 +122,17 @@ public partial class ReleasePickerPopup : UiPanel
     }
 
     // A plain list to pick one of. ReleaseChosen carries the picked entry's position.
-    public void PopulateChoices(string title, string status, IReadOnlyList<string> choices)
+    private CheckBox optionCheck;
+
+    // Whether the tick box under the list is ticked.
+    public bool OptionChecked => optionCheck != null && optionCheck.Visible && optionCheck.ButtonPressed;
+
+    // optionLabel adds a tick box under the list, reached with Down from the last entry.
+    public void PopulateChoices(string title, string status, IReadOnlyList<string> choices, string optionLabel = null, bool optionChecked = false)
     {
+        optionCheck.Visible = !string.IsNullOrEmpty(optionLabel);
+        optionCheck.Text = optionLabel ?? "";
+        optionCheck.ButtonPressed = optionChecked;
         Releases = new List<ReleaseOption>();
         titleLabel.Text = title;
         statusLabel.Text = status;
@@ -195,6 +207,21 @@ public partial class ReleasePickerPopup : UiPanel
             return true;
         }
 
+        if (optionCheck.Visible && optionCheck.HasFocus())
+        {
+            if (@event.IsActionPressed("Select") || @event.IsActionPressed("ui_accept"))
+            {
+                optionCheck.ButtonPressed = !optionCheck.ButtonPressed;
+            }
+
+            else if ((@event.IsActionPressed("MoveUp", true) || @event.IsActionPressed("ui_up", true)) && releaseListContainer.GetChildCount() > 0)
+            {
+                releaseListContainer.GetChild<Button>(releaseListContainer.GetChildCount() - 1).GrabFocus();
+            }
+
+            return true;
+        }
+
         if (@event.IsActionPressed("Select") || @event.IsActionPressed("ui_accept"))
         {
             int idx = GetFocusedIndex();
@@ -231,6 +258,11 @@ public partial class ReleasePickerPopup : UiPanel
         else if (@event.IsActionPressed("MoveDown", true) || @event.IsActionPressed("ui_down", true))
         {
             if (current + 1 < count) target = current + 1;
+            else if (optionCheck.Visible)
+            {
+                optionCheck.GrabFocus();
+                return true;
+            }
         }
 
         if (target != current)
