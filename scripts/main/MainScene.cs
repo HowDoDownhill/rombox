@@ -1363,38 +1363,36 @@ public partial class MainScene : Control
         if (cancelDownloadBtn != null) cancelDownloadBtn.Pressed += DownloadHandler.OnCancelDownloadPressed;
     }
 
-    // The shoulder buttons change system. The hint sits in the game list's footer, before the installed filter.
+    // The shoulder buttons change system. Their glyphs sit beside the header's arrows while a controller
+    // is in use: the footer has no room for one more prompt at 1080p.
+    private const float SwitchSystemHintInset = 56.0f;
+
     private void AddSwitchSystemHint()
     {
-        if (gameListFooter == null) return;
+        Control header = systemCarousel?.GetParent()?.GetParent() as Control;
+        if (header == null) return;
 
-        var container = new MarginContainer { Name = "SwitchSystemHintContainer", MouseFilter = MouseFilterEnum.Ignore };
-        foreach (string side in new[] { "margin_left", "margin_top", "margin_right", "margin_bottom" })
-        {
-            container.AddThemeConstantOverride(side, 5);
-        }
+        header.AddChild(SwitchSystemGlyph(PadInput.LB, false));
+        header.AddChild(SwitchSystemGlyph(PadInput.RB, true));
+    }
 
+    private static Button SwitchSystemGlyph(PadInput input, bool atRight)
+    {
         var hint = new Button
         {
-            Name = "SwitchSystemHint",
-            Text = "Switch System",
+            Name = atRight ? "NextSystemHint" : "PreviousSystemHint",
             ThemeTypeVariation = "FlatButton",
             FocusMode = FocusModeEnum.None,
             MouseFilter = MouseFilterEnum.Ignore,
-            Disabled = true,
-            SizeFlagsHorizontal = SizeFlags.ShrinkCenter,
-            SizeFlagsVertical = SizeFlags.ShrinkCenter
+            Disabled = true
         };
-        hint.AddThemeConstantOverride("icon_max_width", 48);
-        ControllerGlyph.ApplyGroup(hint, PadInput.LB, PadInput.RB);
-        container.AddChild(hint);
-        gameListFooter.AddChild(container);
-
-        Node before = filterInstalledGamesBtn?.GetParent();
-        if (before != null && before.GetParent() == gameListFooter)
-        {
-            gameListFooter.MoveChild(container, before.GetIndex());
-        }
+        hint.AddThemeConstantOverride("icon_max_width", 40);
+        ControllerGlyph.ApplyGroup(hint, input);
+        hint.SetAnchorsAndOffsetsPreset(atRight ? LayoutPreset.CenterRight : LayoutPreset.CenterLeft, LayoutPresetMode.KeepSize);
+        hint.GrowHorizontal = atRight ? GrowDirection.Begin : GrowDirection.End;
+        hint.GrowVertical = GrowDirection.Both;
+        hint.Position += new Vector2(atRight ? -SwitchSystemHintInset : SwitchSystemHintInset, 0);
+        return hint;
     }
 
     private void SetupButton(Button btn, string iconPath, string defaultText)

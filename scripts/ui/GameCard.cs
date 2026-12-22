@@ -188,10 +188,11 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
 
     private bool focusStyleChosen;
 
-    // The dark backing shows only behind a card with no cover, where the game's name stands in for the art.
+    // The backing shows behind a card with no cover, where the game's name stands in for the art, and
+    // as the strip under the art that carries a carousel card's caption.
     private void ShowBacking()
     {
-        CardPanel.SelfModulate = HasRealCover ? new Color(1, 1, 1, 0) : Colors.White;
+        CardPanel.SelfModulate = HasRealCover && !CaptionEnabled ? new Color(1, 1, 1, 0) : Colors.White;
         CardPanel.Material = selected && !HasRealCover ? MicaMaterial : null;
     }
 
@@ -252,7 +253,8 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     {
         if (cardStyle != null)
         {
-            cardStyle.BgColor = new Color(0, 0, 0, Appearance.IsLight ? 0.07f : 0.25f);
+            // Solid enough to keep a caption readable over the cards stacked behind it.
+            cardStyle.BgColor = Appearance.IsLight ? new Color(1, 1, 1, 0.85f) : new Color(0.04f, 0.05f, 0.08f, 0.85f);
         }
 
         Color shadow = new Color(0, 0, 0, Appearance.IsLight ? 0.2f : 0.45f);
