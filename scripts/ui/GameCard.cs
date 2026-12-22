@@ -23,7 +23,7 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
 
     private Control Body => body ??= GetNode<Control>("Body");
     private PanelContainer CardPanel => cardPanel ??= GetNode<PanelContainer>("Body/CardPanel");
-    private TextureRect CoverRect => coverRect ??= GetNode<TextureRect>("Body/CardPanel/Content/Stack/Cover");
+    private TextureRect CoverRect => coverRect ??= GetNode<TextureRect>("Body/CardPanel/Content/Stack/CoverClip/Cover");
     private Label CaptionLabel => captionLabel ??= GetNode<Label>("Body/CardPanel/Content/Stack/Caption");
     private Label TitleLabel => titleLabel ??= GetNode<Label>("Body/TitleLabel");
     private TextureRect InstalledIcon => installedIcon ??= GetNode<TextureRect>("Body/InstalledIcon");
@@ -178,10 +178,6 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
             {
                 focusStyleChosen = true;
                 EnsureSharedStyles();
-                if (RingWhenSelected)
-                {
-                    FocusPanel.AddThemeStyleboxOverride("panel", ringFocusStyle);
-                }
             }
         }
     }
@@ -220,14 +216,12 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         liftTween.TweenProperty(Body, "scale", target, LiftDuration);
     }
 
-    private const int CardCornerRadius = 2;
-    private const int RingWidth = 3;
-    private const int RingGap = FocusHighlight.RingGap;
+    // The scene's styles carry the same radius: the art's clip, the backing and the lift shadow.
+    public const int CardCornerRadius = 12;
 
     // The scene's styles are shared by every card, so recolouring them once recolours all cards.
     private static StyleBoxFlat cardStyle;
     private static StyleBoxFlat shadowFocusStyle;
-    private static StyleBoxFlat ringFocusStyle;
 
     private void EnsureSharedStyles()
     {
@@ -238,7 +232,6 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
 
         cardStyle = CardPanel.GetThemeStylebox("panel") as StyleBoxFlat;
         shadowFocusStyle = FocusPanel.GetThemeStylebox("panel") as StyleBoxFlat;
-        ringFocusStyle = shadowFocusStyle?.Duplicate() as StyleBoxFlat;
         Appearance.Changed += RestyleSharedStyles;
         RestyleSharedStyles();
     }
@@ -248,7 +241,7 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         EnsureSharedStyles();
     }
 
-    // Simple draws an accent ring a little outside the selected carousel card.
+    // The selected card is marked by its lift and shadow alone.
     private static void RestyleSharedStyles()
     {
         if (cardStyle != null)
@@ -262,15 +255,6 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         if (shadowFocusStyle != null)
         {
             shadowFocusStyle.ShadowColor = shadow;
-        }
-
-        if (ringFocusStyle != null)
-        {
-            ringFocusStyle.ShadowColor = shadow;
-            ringFocusStyle.BorderColor = Appearance.Accent;
-            ringFocusStyle.SetBorderWidthAll(RingWidth);
-            ringFocusStyle.SetExpandMarginAll(RingGap);
-            ringFocusStyle.SetCornerRadiusAll(CardCornerRadius + 2);
         }
     }
 

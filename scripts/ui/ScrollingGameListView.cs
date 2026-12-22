@@ -35,6 +35,9 @@ public abstract partial class ScrollingGameListView : GameListView
     // How far outside the selected item the Simple accent ring sits.
     protected abstract float SelectionRingGrow { get; }
 
+    // Cards mark the selected one themselves, by lifting it; rows use the shared highlight.
+    protected virtual bool DrawsSelectionHighlight => true;
+
     public override void _Ready()
     {
         base._Ready();
@@ -79,7 +82,7 @@ public abstract partial class ScrollingGameListView : GameListView
         content.Position = new Vector2(0.0f, -scrollOffset);
         SetProcess(IsAnimating);
 
-        if (BoundCards.TryGetValue(SelectedIndex, out Control selectedCard))
+        if (DrawsSelectionHighlight && BoundCards.TryGetValue(SelectedIndex, out Control selectedCard))
         {
             SelectionHighlighter.Set(selectedCard, selectedCard, true, SelectionHighlightGrow, SelectionRingGrow);
         }
