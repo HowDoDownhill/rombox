@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Rickubik/Rickubik-TwinSnakes-PC",
+  "name": "Rickubik-TwinSnakes-PC",
+  "game": "Metal Gear Solid: The Twin Snakes",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "MGSTT 2.1 - fan project: PC port of Metal Gear Solid: The Twin Snakes (installer, launcher, project page)",
+    "license": "MIT",
+    "stars": 67,
+    "topics": [],
+    "release": "v2.1.9",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "MGSTT-2.1.9-Instalador.zip",
+      "linux": "MGSTT-2.1.9-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

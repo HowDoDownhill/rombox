@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "QuietClubGames/ReFury",
+  "name": "ReFury",
+  "game": "Fatal Fury: Wild Ambition",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fatal Fury: Wild Ambition (SNK, 1998, Hyper Neo Geo 64) rebuilt for Windows: an unofficial native PC version. Widescreen, sharper 3D, online play. Bring your own ROMs.",
+    "license": "NOASSERTION",
+    "stars": 18,
+    "topics": [],
+    "release": "v0.1.16",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "ReFury-Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

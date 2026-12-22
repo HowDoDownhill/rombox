@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Rinkarious/unicorn_overlord_ps4-eu-pc",
+  "name": "unicorn_overlord_ps4-eu-pc",
+  "game": "Unicorn Overlord",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unicorn Overlord (PS4) native PC port",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.3.1",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "UnicornOverlordEU-v0.3.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of hachi23/unicorn_overlord_pc"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "dodontommy/rose-garden",
+  "name": "rose-garden",
+  "game": "rose garden",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Rose Garden: a native PC version of Cave's arcade shooter Ibara, by static recompilation. No game data.",
+    "license": "BSD-3-Clause",
+    "stars": 3,
+    "topics": [
+      "arcade",
+      "cave",
+      "ibara",
+      "recompilation",
+      "shmup",
+      "static-recompilation"
+    ],
+    "release": "v0.1.0",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "RoseGarden-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

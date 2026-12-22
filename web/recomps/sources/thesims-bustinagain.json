@@ -1,0 +1,41 @@
+{
+  "status": "listed",
+  "repo": "Knakvocht/TheSims-BustinAgain",
+  "name": "TheSims-BustinAgain",
+  "game": "The Sims Bustin' Out",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A fan-made native port of The Sims: Bustin' Out (GBA) for Windows and Linux, built with GBARecomp. Work in progress.",
+    "license": null,
+    "stars": 2,
+    "topics": [
+      "cpp",
+      "game-recompilation",
+      "gaming",
+      "gba",
+      "linux",
+      "sdl2",
+      "static-recompilation",
+      "the-sims",
+      "windows"
+    ],
+    "release": "v0.2.0-alpha.2",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "TheSimsBustinAgain-v0.2.0-alpha.2-Windows-x64.zip",
+      "linux": "TheSimsBustinAgain-v0.2.0-alpha.2-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

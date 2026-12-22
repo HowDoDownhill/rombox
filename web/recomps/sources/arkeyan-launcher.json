@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "mflr0/Arkeyan-Launcher",
   "name": "Arkeyan-Launcher",
-  "game": "Skylanders",
+  "game": "Skylanders: Spyro's Adventure",
   "origin": "x360",
   "igdb": null,
   "found": {
@@ -39,5 +39,5 @@
     ]
   },
   "prerelease": true,
-  "waiting": "might be a launcher"
+  "listed_by": "recomplauncher"
 }

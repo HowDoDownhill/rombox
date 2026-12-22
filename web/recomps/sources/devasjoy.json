@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RaddSpencer/DevasJoy",
+  "name": "DevasJoy",
+  "game": "Asura's Wrath",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recompilation of a game about the angriest guy to ever exist. No, not Kratos.",
+    "license": null,
+    "stars": 6,
+    "topics": [],
+    "release": "v0.1.0-beta.4",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "AsurasWrathRecomp-0.1.0-beta.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}
