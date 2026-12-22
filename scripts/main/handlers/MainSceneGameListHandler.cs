@@ -117,7 +117,7 @@ public partial class MainSceneGameListHandler
             ("Company", game.Company),
             ("Size", sizeIsMeaningful ? DownloadProgressDisplay.FormatBytes(game.FileSizeBytes) : null),
             ("Emulator", !hasEmulator || string.IsNullOrEmpty(mappedEmulator) ? null : appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator)),
-            ("Recomp", game.HasInstalledRecomp ? string.Join(", ", game.InstalledRecomps.Select(recomp => recomp.ProjectName)) : null),
+            ("Recomp Installed", game.HasInstalledRecomp ? string.Join(", ", game.InstalledRecomps.Select(recomp => recomp.ProjectName)) : null),
             ("Recomp Available", game.HasAvailableRecomp ? string.Join(", ", game.AvailableRecomps.Take(3).Select(recomp => recomp.ProjectName)) : null)
         });
     }
@@ -792,7 +792,7 @@ public partial class MainSceneGameListHandler
         cardsWithLoadedCover.Remove(card);
 
         item.Title = game.Name;
-        item.Badge = game.HasInstalledRecomp ? "Recomp" : game.HasAvailableRecomp ? "Recomp Available" : null;
+        item.Badge = game.HasInstalledRecomp ? "Recomp Installed" : game.HasAvailableRecomp ? "Recomp Available" : null;
         item.Selected = currentlySelectedGame != null && currentlySelectedGame.Id == game.Id;
         item.SetCover(mainScene.placeholderTexture, true);
         item.SetInstalledIcon(null);
