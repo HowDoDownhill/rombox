@@ -18,8 +18,8 @@ public partial class GameTextListView : ScrollingGameListView
 
     protected override float SelectionHighlightGrow => 0.0f;
 
-    // Rows have no visible box, so the ring traces the row's own edge.
-    protected override float SelectionRingGrow => 0.0f;
+    // A selected row gets the same rounded wash as a menu row.
+    protected override float? SelectionRingGrow => null;
 
     protected override void PrepareLayout()
     {

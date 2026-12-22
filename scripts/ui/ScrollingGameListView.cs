@@ -33,7 +33,8 @@ public abstract partial class ScrollingGameListView : GameListView
     protected abstract float SelectionHighlightGrow { get; }
 
     // How far outside the selected item the Simple accent ring sits.
-    protected abstract float SelectionRingGrow { get; }
+    // Null draws the shared rounded wash; a value draws the card treatment that far outside.
+    protected abstract float? SelectionRingGrow { get; }
 
     // Cards mark the selected one themselves, by lifting it; rows use the shared highlight.
     protected virtual bool DrawsSelectionHighlight => true;

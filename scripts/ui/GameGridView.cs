@@ -34,7 +34,7 @@ public partial class GameGridView : ScrollingGameListView
     protected override float SelectionHighlightGrow => CellGap * 0.5f;
 
     // The selected card grows, so the ring sits outside the grown card.
-    protected override float SelectionRingGrow => 0.0f;
+    protected override float? SelectionRingGrow => null;
 
     protected override bool DrawsSelectionHighlight => false;
 
