@@ -1,3 +1,15 @@
+RomBox - Version 1.6.12 Changelog
+
+✨ New Features
+
+    Fuller Settings For Recomps: A recomp's Settings menu can now sort its settings into pages, such as Display, Graphics and Controls. Each setting can have a short explanation, shown while you are on it. A setting that needs another one is dimmed, and says what to change first.
+
+    Settings For Each Game: A recomp that holds several games can have its own settings for each of them. What you pick for one game stays with that game.
+
+🔧 Changes
+
+    Settings Open Where You Are: When you change a recomp's setting, the list opens on the value you have now, and goes back to the setting you came from.
+
 RomBox - Version 1.6.11 Changelog
 
 🐛 Fixes
