@@ -1,3 +1,13 @@
+RomBox - Version 1.6.11 Changelog
+
+🐛 Fixes
+
+    Updates Are Found Again: RomBox could miss a new version when many programs on your home network had asked GitHub for something in the same hour. It now looks for updates and downloads them through GitHub's normal download links, which have no hourly limit.
+
+    Told When A Check Fails: When RomBox can't check for updates, a line at the bottom of the Options menu says so.
+
+    Update File Removed: On Windows, RomBox left its downloaded update behind in the downloads folder, about 160 MB. It now deletes the file once the update is installed.
+
 RomBox - Version 1.6.9 Changelog
 
 ✨ New Features
