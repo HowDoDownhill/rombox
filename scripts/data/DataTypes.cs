@@ -122,6 +122,10 @@ public class Collection
 
 public class Game
 {
+    // Set on the copy of a game that save sync handles for a recomp: its saves are the recomp's.
+    [JsonIgnore]
+    public string SaveRecompId { get; set; }
+
     public int Id { get; set; }
     public string Name { get; set; }
     public string Path { get; set; }

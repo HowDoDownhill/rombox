@@ -1623,6 +1623,39 @@ public static class RecompSetup
 
     private const string SavesFolderNoteName = "saves-folder.txt";
 
+    // The recipe's sync entry, with the folder it is about and what the built game's manifest leaves
+    // out. Null without an entry; savesFolder is null while nothing names the folder.
+    public static JsonObject ReadSyncRule(ConfigManager configManager, string recompId, CatalogRecomp entry, out string savesFolder, out List<string> manifestExcludes)
+    {
+        savesFolder = null;
+        manifestExcludes = new List<string>();
+        JsonObject setup = RecompRecipes.Resolve(entry, out Dictionary<string, string> vars);
+
+        if (setup?["sync"] is not JsonObject rule)
+        {
+            return null;
+        }
+
+        string installFolder = Path.GetFullPath(RecompInstaller.InstallFolder(configManager, recompId));
+        var context = new PlaceholderContext { InstallFolder = installFolder, DataFolder = Path.GetFullPath(RecompInstaller.DataFolder(configManager, recompId)), Vars = vars };
+        string manifestPath = setup["start"] is JsonObject start ? InsideFolder(installFolder, FillPath(TextOf(start["manifest"]), context)) : null;
+        RecompBuildManifest manifest = manifestPath != null && File.Exists(manifestPath) ? RecompBuildManifest.Read(manifestPath, installFolder, out _) : null;
+        string named = TextOf(rule["folder"]);
+
+        if (named != null)
+        {
+            savesFolder = InsideFolder(installFolder, FillPath(named, context));
+        }
+
+        else if (manifest != null)
+        {
+            savesFolder = manifest.SavesFolder;
+            manifestExcludes.AddRange(manifest.SaveExcludes);
+        }
+
+        return rule;
+    }
+
     // ---- Running ----
 
     // Writes the plan's files. Returns why it couldn't, in words for the player, or null.

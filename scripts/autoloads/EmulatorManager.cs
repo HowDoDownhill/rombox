@@ -1272,6 +1272,17 @@ public partial class EmulatorManager : Node
     private readonly HashSet<string> installingEmulators = new HashSet<string>();
     private Process activeEmulatorProcess = null;
     private Game activeGame = null;
+
+    // The running recomp's game, for the upload when it ends. Null when its saves don't sync.
+    private Game activeRecompSaveGame = null;
+
+    private void DiscardRecompSaveSession(Game saveGame)
+    {
+        if (saveGame != null)
+        {
+            appInstance.saveSyncManager.DiscardSession();
+        }
+    }
     private bool activeSessionIsRecomp;
     private bool activeSessionIsPcGame;
     private bool activeSessionRunsThroughProton;
@@ -1345,6 +1356,11 @@ public partial class EmulatorManager : Node
             _ = appInstance.saveSyncManager.SyncAfterExit(activeGame, activeSessionStart, sessionEnd);
         }
 
+        else if (appInstance.saveSyncManager != null && activeRecompSaveGame != null)
+        {
+            _ = appInstance.saveSyncManager.SyncAfterExit(activeRecompSaveGame, activeSessionStart, sessionEnd);
+        }
+
         // A recomp that closed with an error it explains says so on the screen.
         if (activeSessionIsRecomp && activeRecompExitMessages != null && activeEmulatorProcess.HasExited)
         {
@@ -1368,6 +1384,7 @@ public partial class EmulatorManager : Node
 
         activeEmulatorProcess = null;
         activeGame = null;
+        activeRecompSaveGame = null;
         activeSessionIsRecomp = false;
         activeSessionIsPcGame = false;
         activeSessionRunsThroughProton = false;
@@ -3292,11 +3309,14 @@ public partial class EmulatorManager : Node
                 return;
             }
 
+            Game saveGame = appInstance.saveSyncManager == null ? null : await appInstance.saveSyncManager.SyncRecompBeforeLaunch(game, record.Id);
+
             GD.Print($"[Recomps] starting {record.Id} {record.ReleaseTag} for {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
             Process recompProcess = Process.Start(startInfo);
 
             if (recompProcess == null)
             {
+                DiscardRecompSaveSession(saveGame);
                 LastRecompStartFailure = $"{record.ProjectName} didn't start.";
                 GD.PrintErr($"[Recomps] {record.Id} did not start. Process.Start returned null.");
                 return;
@@ -3320,6 +3340,7 @@ public partial class EmulatorManager : Node
 
             activeEmulatorProcess = recompProcess;
             activeGame = null;
+            activeRecompSaveGame = saveGame;
             activeSessionIsRecomp = true;
             activeRecompExitMessages = plan.ExitMessages;
             activeRecompRelaunchPrograms = plan.Start.RelaunchPrograms.Count > 0 ? plan.Start.RelaunchPrograms : null;

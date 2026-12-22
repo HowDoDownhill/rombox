@@ -671,7 +671,7 @@ public partial class MainScene : Control
 
     // For testing save sync: --save-sync=<part of a game name, or RomM id@system> runs the sync RomBox does before the
     // game starts, and --save-sync-after then runs the upload it does after the game ends. RomBox
-    // then quits.
+    // then quits. --save-sync-recomp=<recomp id> syncs the saves of that recomp of the game instead.
     private async void RunSaveSyncIfRequested()
     {
         string gameNamePart = CaptureArgument("--save-sync=");
@@ -704,9 +704,24 @@ public partial class MainScene : Control
         {
             GD.Print($"[Saves] test sync for {game.Name} ({game.System.Slug}, RomM id {game.Id})");
             DateTime sessionStart = DateTime.UtcNow;
-            await appInstance.saveSyncManager.SyncBeforeLaunch(game);
+            string recompId = CaptureArgument("--save-sync-recomp=");
 
-            if (OS.GetCmdlineUserArgs().Contains("--save-sync-after"))
+            if (recompId == null)
+            {
+                await appInstance.saveSyncManager.SyncBeforeLaunch(game);
+            }
+
+            else
+            {
+                game = await appInstance.saveSyncManager.SyncRecompBeforeLaunch(game, recompId);
+            }
+
+            if (game == null)
+            {
+                GD.PrintErr($"[Saves] test sync: the saves of {recompId} don't sync.");
+            }
+
+            else if (OS.GetCmdlineUserArgs().Contains("--save-sync-after"))
             {
                 await appInstance.saveSyncManager.SyncAfterExit(game, sessionStart, DateTime.UtcNow);
             }

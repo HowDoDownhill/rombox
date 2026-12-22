@@ -24,6 +24,7 @@ public partial class SaveSyncManager : Node
         public int GameId { get; set; }
         public string GameName { get; set; }
         public string SystemSlug { get; set; }
+        public string RecompId { get; set; }
         public DateTime SessionStart { get; set; }
         public Dictionary<string, DateTime> Snapshot { get; set; }
     }
@@ -76,6 +77,57 @@ public partial class SaveSyncManager : Node
         }
     }
 
+    // A recomp's saves sync from a copy (RecompSaves), under the recomp's own tag, so they stay apart
+    // from an emulator's saves of the same game. Returns the game to hand to SyncAfterExit, or null
+    // when this recomp's saves don't sync.
+    public async Task<Game> SyncRecompBeforeLaunch(Game game, string recompId)
+    {
+        if (!CanSyncSaves)
+        {
+            return null;
+        }
+
+        try
+        {
+            RecompSaves recompSaves = RecompSaves.For(appInstance.configManager, recompId);
+
+            if (recompSaves == null)
+            {
+                return null;
+            }
+
+            var saveGame = new Game { Id = game.Id, Name = game.Name, PlatformSlug = game.PlatformSlug, System = game.System, SaveRecompId = recompId };
+
+            // An earlier session's upload stages its own saves, so it ends before these are staged.
+            await uploadInProgress;
+            await UploadUnfinishedSessionAsync();
+            recompSaves.StageIn();
+            await SyncBeforeLaunch(saveGame);
+
+            if (recompSaves.StageOut())
+            {
+                GD.Print($"[Saves] {game.Name}: put RomM's save in {recompSaves.SavesFolder}.");
+            }
+
+            return saveGame;
+        }
+
+        catch (Exception syncFailure)
+        {
+            GD.PrintErr($"[Saves] could not sync the saves of {game.Name} ({recompId}) before its start: {syncFailure.Message}");
+            DiscardSession();
+            return null;
+        }
+    }
+
+    private void StageRecompSaves(Game game)
+    {
+        if (game.SaveRecompId != null)
+        {
+            RecompSaves.For(appInstance.configManager, game.SaveRecompId)?.StageIn();
+        }
+    }
+
     // Starts uploading the saves of a game RomBox was closed during, if there was one.
     public void UploadUnfinishedSessionInBackground()
     {
@@ -100,7 +152,8 @@ public partial class SaveSyncManager : Node
         {
             GameId = game.Id,
             GameName = game.Name,
-            SystemSlug = game.System?.Slug,
+            SystemSlug = game.System?.Slug ?? game.PlatformSlug,
+            RecompId = game.SaveRecompId,
             SessionStart = DateTime.UtcNow,
             Snapshot = snapshot
         };
@@ -160,11 +213,12 @@ public partial class SaveSyncManager : Node
             return;
         }
 
-        var game = new Game { Id = session.GameId, Name = session.GameName, System = new GameSystem { Slug = session.SystemSlug } };
+        var game = new Game { Id = session.GameId, Name = session.GameName, SaveRecompId = session.RecompId, System = new GameSystem { Slug = session.SystemSlug } };
         GD.Print($"[Saves] RomBox closed during {game.Name} last time. Uploading the saves it changed.");
 
         try
         {
+            StageRecompSaves(game);
             DateTime sessionEnd = NewestSaveWriteTime(game, session.SessionStart);
 
             if (await UploadSessionSaves(game, session.SessionStart, sessionEnd, session.Snapshot))
@@ -235,7 +289,7 @@ public partial class SaveSyncManager : Node
         public string ContentHash;
     }
 
-    private ServerSaveIndex IndexServerSaves(JsonElement serverSavesJson, string emulatorName, EmulatorMeta emulatorMetadata, string gameName)
+    private ServerSaveIndex IndexServerSaves(JsonElement serverSavesJson, string emulatorName, EmulatorMeta emulatorMetadata, Game game)
     {
         var index = new ServerSaveIndex();
 
@@ -261,9 +315,15 @@ public partial class SaveSyncManager : Node
                 continue;
             }
 
+            // A recomp has one save, always under its own tag.
+            if (game.SaveRecompId != null && (IsUntaggedServerSave(serverSave) || LocalNameOf(fileName) != RecompSaveName(game)))
+            {
+                continue;
+            }
+
             if (emulatorHasTaggedSave && IsUntaggedServerSave(serverSave))
             {
-                GD.Print($"Skipping untagged save {fileName} for {gameName}: {emulatorName} already has its own save for this game.");
+                GD.Print($"Skipping untagged save {fileName} for {game.Name}: {emulatorName} already has its own save for this game.");
                 continue;
             }
 
@@ -311,11 +371,11 @@ public partial class SaveSyncManager : Node
         string emulatorName = GetMappedEmulatorForGame(game);
         var emulatorMetadata = GetEmulatorMetadataForGame(game);
         JsonElement serverSavesJson = await appInstance.rommApi.GetSavesAsync(game.Id);
-        ServerSaveIndex index = IndexServerSaves(serverSavesJson, emulatorName, emulatorMetadata, game.Name);
+        ServerSaveIndex index = IndexServerSaves(serverSavesJson, emulatorName, emulatorMetadata, game);
 
         await BringInUnslottedSaves(game, index, savesDirs);
 
-        if (!index.HasAny && serverSavesJson.ValueKind == JsonValueKind.Array)
+        if (!index.HasAny && game.SaveRecompId == null && serverSavesJson.ValueKind == JsonValueKind.Array)
         {
             await DownloadSaveConvertedFromAnotherEmulator(game, serverSavesJson, emulatorName, savesDirs);
         }
@@ -507,7 +567,7 @@ public partial class SaveSyncManager : Node
 
         string localName = LocalNameOf(operation.FileName);
 
-        if (!ShouldSyncSavedFile(GetEmulatorMetadataForGame(game), localName))
+        if (!ShouldSyncSavedFile(GetEmulatorMetadataForGame(game), localName) || (game.SaveRecompId != null && localName != RecompSaveName(game)))
         {
             GD.Print($"Skipping {localName} for {game.Name}: it is not save data.");
             return true;
@@ -702,7 +762,7 @@ public partial class SaveSyncManager : Node
 
         foreach (JsonElement serverSave in serverSavesJson.EnumerateArray())
         {
-            if (IsUntaggedServerSave(serverSave) || ServerSaveBelongsToEmulator(serverSave, saveOwnerName))
+            if (IsUntaggedServerSave(serverSave) || ServerSaveBelongsToEmulator(serverSave, saveOwnerName) || RecompSaves.IsRecompTag(StringProperty(serverSave, "emulator")))
             {
                 continue;
             }
@@ -849,6 +909,8 @@ public partial class SaveSyncManager : Node
 
     private const string FolderSaveSuffix = ".folder.zip";
 
+    private static string RecompSaveName(Game game) => game.SaveRecompId + FolderSaveSuffix;
+
     // The first copy of a save found in the saves folders, by the name RomM knows it by.
     private static LocalSave FindLocalSave(string[] savesDirs, string savedFileName)
     {
@@ -931,7 +993,27 @@ public partial class SaveSyncManager : Node
             {
                 string itemPath = Path.Combine(savesDir, ResolveSaveItemName(savedFileName));
 
-                if (savedFileName.EndsWith(FolderSaveSuffix))
+                if (savedFileName.EndsWith(FolderSaveSuffix) && RecompSaves.IsStagingFolder(savesDir))
+                {
+                    // The staged copy becomes exactly the save on RomM, so a save deleted on another device goes here too.
+                    string incoming = itemPath + ".incoming";
+
+                    if (System.IO.Directory.Exists(incoming))
+                    {
+                        System.IO.Directory.Delete(incoming, true);
+                    }
+
+                    ZipFile.ExtractToDirectory(tempDownloadPath, incoming, true);
+
+                    if (System.IO.Directory.Exists(itemPath))
+                    {
+                        System.IO.Directory.Delete(itemPath, true);
+                    }
+
+                    System.IO.Directory.Move(incoming, itemPath);
+                }
+
+                else if (savedFileName.EndsWith(FolderSaveSuffix))
                 {
                     ZipFile.ExtractToDirectory(tempDownloadPath, itemPath, true);
                 }
@@ -1066,6 +1148,7 @@ public partial class SaveSyncManager : Node
     // play session. Returns whether every changed save reached the server.
     private async Task<bool> UploadSessionSaves(Game game, DateTime sessionStart, DateTime sessionEnd, Dictionary<string, DateTime> snapshot)
     {
+        StageRecompSaves(game);
         string[] savesDirs = GetSavesDirsForGame(game);
 
         if (savesDirs.Length == 0)
@@ -1125,7 +1208,7 @@ public partial class SaveSyncManager : Node
         }
 
         string deviceId = await appInstance.rommApi.GetOrCreateDeviceAsync();
-        ServerSaveIndex index = IndexServerSaves(await appInstance.rommApi.GetSavesAsync(game.Id), emulatorName, emulatorMetadata, game.Name);
+        ServerSaveIndex index = IndexServerSaves(await appInstance.rommApi.GetSavesAsync(game.Id), emulatorName, emulatorMetadata, game);
         var bySlot = new Dictionary<string, LocalSave>(StringComparer.Ordinal);
 
         foreach (LocalSave local in changed.Values)
@@ -1219,6 +1302,11 @@ public partial class SaveSyncManager : Node
 
     private EmulatorMeta GetEmulatorMetadataForGame(Game game)
     {
+        if (game?.SaveRecompId != null)
+        {
+            return null;
+        }
+
         string mappedEmulatorName = game?.System == null ? null : appInstance.emulatorManager.GetMappedEmulator(game.System.Slug);
         return string.IsNullOrEmpty(mappedEmulatorName) ? null : appInstance.emulatorManager.LoadEmulatorMetadataFromDisk(mappedEmulatorName);
     }
@@ -1239,6 +1327,11 @@ public partial class SaveSyncManager : Node
     // emulator's saves uses that emulator's name.
     private string GetMappedEmulatorForGame(Game game)
     {
+        if (game?.SaveRecompId != null)
+        {
+            return RecompSaves.TagFor(game.SaveRecompId);
+        }
+
         string mappedEmulatorName = game?.System == null ? null : appInstance.emulatorManager.GetMappedEmulator(game.System.Slug);
 
         if (string.IsNullOrEmpty(mappedEmulatorName))
@@ -1354,6 +1447,12 @@ public partial class SaveSyncManager : Node
 
     private string[] GetSavesDirsForGame(Game game)
     {
+        if (game.SaveRecompId != null)
+        {
+            RecompSaves recompSaves = RecompSaves.For(appInstance.configManager, game.SaveRecompId);
+            return recompSaves == null ? Array.Empty<string>() : new[] { recompSaves.StagingFolder };
+        }
+
         string platformSlug = game.System.Slug;
         var savesDirs = new List<string>();
 
