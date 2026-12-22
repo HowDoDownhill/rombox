@@ -1,3 +1,29 @@
+RomBox - Version 1.6.9 Changelog
+
+✨ New Features
+
+    Setups Run In Installs: A recomp that is built on your PC now sets itself up as an item in the Installs list while you keep using RomBox. Its progress also shows on the game's details. Select the item and press A to read the build log.
+
+    Choose How To Play: A game that has both an emulator and a recomp asks which one you want when you press A. When more than one is installed, Play asks each time. Tick "Set as default for this title" to keep your pick.
+
+    Recomp Tags That Follow Along: A game's card says Recomp Installed once its recomp is on your PC, and shows ROM Downloading and Recomp Building while it gets there. A game with one recomp installed and others on offer shows both tags.
+
+🔧 Changes
+
+    New Look For Cards: Cover art fills the whole card, corners are rounded, and the selected card lifts with a soft shadow. Cards use flat cover art only.
+
+    Rounder Buttons And Menus: Buttons, menus and panels share the same rounded look, and the selected one is a soft highlight. Scroll bars and the bar beside the current page are gone.
+
+    Installs: The Downloads page and its button are now called Installs.
+
+    Switching Systems: LB and RB hints sit beside the arrows at the top of the game list.
+
+    Quick Actions Removed: The LT and RT ring is gone. Random Game and Settings are in the Start menu, and Installs is on Y.
+
+🐛 Bug Fixes
+
+    Glass Menus: Pop-ups and the Start menu on the Glass style now carry your theme's colour.
+
 RomBox - Version 1.6.8 Changelog
 
 🔧 Changes
