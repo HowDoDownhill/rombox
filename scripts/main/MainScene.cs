@@ -859,13 +859,6 @@ public partial class MainScene : Control
 
                 break;
             case "confirm": PopupHandler.OnUninstallEmulatorPressed(true); break;
-            case "ring": ToggleQuickActions(); break;
-            case "ring-chord":
-                // Both triggers together open the ring. Neither press reaches the system switcher.
-                IsAutomatedInputRunning = true;
-                Input.ParseInputEvent(new InputEventJoypadMotion { Axis = JoyAxis.TriggerLeft, AxisValue = 1 });
-                Input.ParseInputEvent(new InputEventJoypadMotion { Axis = JoyAxis.TriggerRight, AxisValue = 1 });
-                break;
             case "menu-chord":
                 IsAutomatedInputRunning = true;
                 Input.ParseInputEvent(new InputEventJoypadButton { ButtonIndex = JoyButton.LeftShoulder, Pressed = true });
@@ -1452,32 +1445,12 @@ public partial class MainScene : Control
     // a tenth of a second to see whether its partner follows.
     private const double ChordWindowSeconds = 0.1;
 
-    // LB with RB opens the menu. LT with RT opens a ring of the actions used most.
+    // LB with RB opens the menu.
     private void AddChords()
     {
         ChordWatcher chords = new ChordWatcher { Window = ChordWindowSeconds, HoldsBackSingles = true, Enabled = ChordsAreAvailable };
         AddChild(chords);
         chords.Add(ToggleStartMenu, Key.F4, PadInput.LB, PadInput.RB);
-        chords.Add("Quick Actions", null, ToggleQuickActions, Key.F5, PadInput.LT, PadInput.RT);
-        AddChordPrompts(chords);
-    }
-
-    // The ring's prompt sits at the left of the game list's footer. The menu already has its
-    // prompt there, under the Options button.
-    private void AddChordPrompts(ChordWatcher chords)
-    {
-        if (gameListFooter == null) return;
-
-        var prompts = new HBoxContainer { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, MouseFilter = Control.MouseFilterEnum.Ignore };
-        prompts.AddThemeConstantOverride("separation", 32);
-
-        foreach (Button prompt in chords.BuildPrompts())
-        {
-            prompts.AddChild(prompt);
-        }
-
-        gameListFooter.AddChild(prompts);
-        gameListFooter.MoveChild(prompts, 0);
     }
 
     private bool ChordsAreAvailable()
@@ -1488,28 +1461,6 @@ public partial class MainScene : Control
         }
 
         return !InputHandler.isListeningForControllerAssignment && !InputHandler.isListeningForEmulatorCloseHotkeys && !InputHandler.isListeningForInput;
-    }
-
-    private void ToggleQuickActions()
-    {
-        if (overlays.Top is RadialMenu openRing)
-        {
-            overlays.Close(openRing);
-            return;
-        }
-
-        if (HasOpenPanel || SectionHandler.CurrentSection != MainSceneSectionHandler.Section.GameList)
-        {
-            return;
-        }
-
-        overlays.ShowRadial("Quick actions", new (string, Action)[]
-        {
-            ("Random Game", PopupHandler.OnRandomGamePressed),
-            ("Installs", DownloadHandler.SwapLists),
-            ("Settings", PopupHandler.OnSettingsMenuPressed),
-            ("Installed Only", OnFilterInstalledGamesPressed),
-        });
     }
 
     private void OnFilterInstalledGamesPressed()
@@ -2058,12 +2009,11 @@ public partial class MainScene : Control
     {
         string setupStatus = appInstance.emulatorManager.RecompSetupStatus;
 
-        // A setup step runs as an item in the downloads list. It is announced once, and the game's
-        // details panel shows its progress.
+        // A setup step runs as an item in the Installs list, and the game's details panel shows its
+        // progress. No message announces it.
         if (setupStatus != null && !showingRecompSetupStatus)
         {
             showingRecompSetupStatus = true;
-            ShowBriefMessage($"Setting up {appInstance.emulatorManager.RecompSetupName}. Its progress is in Installs, and you can keep using RomBox.");
         }
 
         else if (setupStatus == null && showingRecompSetupStatus)
