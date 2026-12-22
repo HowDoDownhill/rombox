@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "valpamp/codename-tenka-recompiled",
+  "name": "codename-tenka-recompiled",
+  "game": "Codename: Tenka",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A first attempt at modernizing the PSX version of the Psygnosis FPS Codename: Tenka, aka Lifeforce Tenka outside the US",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "Codename-Tenka-Recompiled-v0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

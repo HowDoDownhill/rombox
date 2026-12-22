@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "isothetwink/FNCRebornOnline",
+  "name": "FNC Reborn",
+  "game": "Fight Night Champion",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A fork that re-enables online play though the original xbox live menus through LAN play with support for VPNs",
+    "license": "Apache-2.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v1.1.1",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "FNCRebornOnline-v1.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of whompay/FNCReborn"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

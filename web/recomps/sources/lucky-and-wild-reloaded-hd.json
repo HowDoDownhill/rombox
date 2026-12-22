@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "LUCKYnWILD/Lucky-and-Wild-Reloaded-HD",
+  "name": "Lucky-and-Wild-Reloaded-HD",
+  "game": "Lucky & Wild",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Namco's 1993 arcade game Lucky & Wild (Namco System 2) for Windows PC. The game's 68000 program is translated from your own ROM into C and compiled into a native Windows program, with resolution scaling up to 4K, a GPU or CPU renderer, keyboard, mouse, Sinden lightgun, controller and racing wheel support.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "Lucky-and-Wild-Reloaded-HD-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

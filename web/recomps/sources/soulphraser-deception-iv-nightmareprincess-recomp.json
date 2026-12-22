@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Soulphraser/Deception-IV-NightmarePrincess-recomp",
+  "name": "Deception-IV-NightmarePrincess-recomp",
+  "game": "Deception IV: The Nightmare Princess",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Deception IV: The Nightmare Princess (PS4) - Recompiled to PC",
+    "license": "GPL-2.0",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.3.0",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "deception-pc-v0.3.0-windows-x64.zip",
+      "linux": "deception-pc-v0.3.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of rcostanza/Deception-IV-NightmarePrincess-recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

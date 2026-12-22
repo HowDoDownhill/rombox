@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "unreaadable/JoJo-EoH-pc-port",
+  "name": "JoJo-EoH-pc-port",
+  "game": "JoJo's Bizarre Adventure: Eyes of Heaven",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Community maintenance of JoJo EoH PC with integrated gamepad layouts, RecompLauncher support and native trophy integration.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "topics": [],
+    "release": "community-v0.4.3",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "JoJo-EoH-Community-0.4.3-Windows-x64.zip",
+      "linux": "JoJo-EoH-Community-0.4.3-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of Huboui/JoJo-EoH-pc-port"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

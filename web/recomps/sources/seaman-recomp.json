@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "artem03r/seaman-recomp",
+  "name": "seaman-recomp",
+  "game": "Seaman",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC static recompilation of Seaman (Sega Dreamcast) built with dreamcomp",
+    "license": "GPL-2.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "seaman-recomp-v0.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
