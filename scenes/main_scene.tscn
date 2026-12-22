@@ -552,7 +552,7 @@ size_flags_vertical = 13
 focus_mode = 0
 theme_type_variation = &"FlatButton"
 theme_override_constants/icon_max_width = 48
-text = "Downloads"
+text = "Installs"
 alignment = 2
 icon_alignment = 2
 expand_icon = true
@@ -610,7 +610,7 @@ theme_type_variation = &"FlatButton"
 theme_override_constants/icon_max_width = 48
 theme_override_styles/normal = SubResource("StyleBoxEmpty_pu3yx")
 theme_override_styles/focus = SubResource("StyleBoxEmpty_r6p65")
-text = "Navigate Downloads"
+text = "Navigate Installs"
 alignment = 0
 expand_icon = true
 

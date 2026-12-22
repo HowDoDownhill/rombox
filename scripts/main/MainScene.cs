@@ -1364,7 +1364,7 @@ public partial class MainScene : Control
         SetupButton(filterInstalledGamesBtn, "ToggleInstalled", "All Games");
         if (filterInstalledGamesBtn != null) filterInstalledGamesBtn.Pressed += OnFilterInstalledGamesPressed;
 
-        SetupButton(toggleDownloadsBtn, "ToggleDownloadsPage", "Downloads");
+        SetupButton(toggleDownloadsBtn, "ToggleDownloadsPage", "Installs");
         if (toggleDownloadsBtn != null) toggleDownloadsBtn.Pressed += DownloadHandler.SwapLists;
 
         SetupButton(downloadsToggleDownloadsBtn, "ToggleDownloadsPage", "Games");
@@ -1506,7 +1506,7 @@ public partial class MainScene : Control
         overlays.ShowRadial("Quick actions", new (string, Action)[]
         {
             ("Random Game", PopupHandler.OnRandomGamePressed),
-            ("Downloads", DownloadHandler.SwapLists),
+            ("Installs", DownloadHandler.SwapLists),
             ("Settings", PopupHandler.OnSettingsMenuPressed),
             ("Installed Only", OnFilterInstalledGamesPressed),
         });
@@ -2063,7 +2063,7 @@ public partial class MainScene : Control
         if (setupStatus != null && !showingRecompSetupStatus)
         {
             showingRecompSetupStatus = true;
-            ShowBriefMessage($"Setting up {appInstance.emulatorManager.RecompSetupName}. Its progress is in Downloads, and you can keep using RomBox.");
+            ShowBriefMessage($"Setting up {appInstance.emulatorManager.RecompSetupName}. Its progress is in Installs, and you can keep using RomBox.");
         }
 
         else if (setupStatus == null && showingRecompSetupStatus)
@@ -2286,7 +2286,7 @@ public partial class MainScene : Control
                 systemCarousel.SetOverrideText("Settings");
                 break;
             case MainSceneSectionHandler.Section.Downloads:
-                systemCarousel.SetOverrideText("Downloads");
+                systemCarousel.SetOverrideText("Installs");
                 break;
             default:
                 systemCarousel.ClearOverride();

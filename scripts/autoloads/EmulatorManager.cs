@@ -3186,7 +3186,7 @@ public partial class EmulatorManager : Node
 
             if (failure == null && plan.Prepare != null && isRecompSetupRunning)
             {
-                LastRecompStartFailure = $"{RecompSetupName} is still being set up. Its progress is in Downloads.";
+                LastRecompStartFailure = $"{RecompSetupName} is still being set up. Its progress is in Installs.";
                 return;
             }
 
