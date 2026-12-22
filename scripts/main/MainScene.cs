@@ -609,7 +609,7 @@ public partial class MainScene : Control
 
         // A setup step runs with the launching state released, so it is waited for by its own status.
         while (appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.HasActiveSession
-            || appInstance.emulatorManager.RecompSetupStatus != null)
+            || appInstance.emulatorManager.RecompSetupStatus != null || appInstance.saveSyncManager?.IsUploading == true)
         {
             await ToSignal(GetTree().CreateTimer(0.5), "timeout");
         }
