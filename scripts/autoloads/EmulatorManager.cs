@@ -3291,6 +3291,9 @@ public partial class EmulatorManager : Node
                 {
                     plan = RecompSetup.Plan(appInstance.configManager, record, catalogEntry, game, out failure);
                     failure ??= plan?.Start == null ? $"RomBox couldn't tell which program starts {record.ProjectName}." : null;
+
+                    // Its settings files belong to the finished build, so they are written now.
+                    failure ??= RecompSetup.WriteFiles(plan);
                 }
             }
 
