@@ -144,6 +144,7 @@ public partial class SystemJumpPopup : UiPanel
             var entryBtn = new Button();
             entryBtn.CustomMinimumSize = TileSize;
             entryBtn.ThemeTypeVariation = "ListButton";
+            entryBtn.SetMeta(SelectionHighlighter.RaisesItselfMeta, true);
             entryBtn.AddThemeStyleboxOverride("normal", Ui.Box(Ui.Surface));
             entryBtn.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi));
             entryBtn.AddThemeStyleboxOverride("focus", RaisedStyle());
