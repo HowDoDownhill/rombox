@@ -282,7 +282,7 @@ public partial class GameRequestPlatformDialog : Control
     public void RefreshLook()
     {
         RequestUi.StyleAccent(sendButton);
-        cancelButton.AddThemeStyleboxOverride("normal", Ui.Box(Ui.Surface, padX: 18, padY: 8));
+        cancelButton.AddThemeStyleboxOverride("normal", Ui.Box(new Color(1, 1, 1, 0), padX: 18, padY: 8));
         cancelButton.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi, padX: 18, padY: 8));
         promptLabel.AddThemeColorOverride("font_color", Ui.Text);
         messageLabel.AddThemeColorOverride("font_color", Appearance.WarningText);

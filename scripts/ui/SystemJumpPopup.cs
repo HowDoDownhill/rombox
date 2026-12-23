@@ -58,7 +58,8 @@ public partial class SystemJumpPopup : UiPanel
     private const int TileInset = 16;
     private const int GridPad = 14;
 
-    // The selected tile rises a little over its neighbours, as a game card does.
+    // Tiles sit bare. The selected one gets the shared raised face and rises a little, as a game
+    // card does.
     private const float LiftScale = 1.06f;
     private const float LiftDuration = 0.12f;
     private const int ColumnGap = 20;
@@ -103,16 +104,6 @@ public partial class SystemJumpPopup : UiPanel
         scrollContainer.ScrollVertical = 0;
     }
 
-    // The selected tile: a lighter face with a soft shadow under it.
-    private static StyleBoxFlat RaisedStyle()
-    {
-        StyleBoxFlat style = Ui.Box(Appearance.IsLight ? new Color(1, 1, 1) : Ui.SurfaceHi);
-        style.ShadowColor = new Color(0, 0, 0, Appearance.IsLight ? 0.18f : 0.45f);
-        style.ShadowSize = 12;
-        style.ShadowOffset = new Vector2(0, 5);
-        return style;
-    }
-
     private static void Lift(Button tile, bool up)
     {
         if (!IsInstanceValid(tile) || !tile.IsInsideTree())
@@ -144,10 +135,6 @@ public partial class SystemJumpPopup : UiPanel
             var entryBtn = new Button();
             entryBtn.CustomMinimumSize = TileSize;
             entryBtn.ThemeTypeVariation = "ListButton";
-            entryBtn.SetMeta(SelectionHighlighter.RaisesItselfMeta, true);
-            entryBtn.AddThemeStyleboxOverride("normal", Ui.Box(Ui.Surface));
-            entryBtn.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi));
-            entryBtn.AddThemeStyleboxOverride("focus", RaisedStyle());
             entryBtn.FocusEntered += () => Lift(entryBtn, true);
             entryBtn.FocusExited += () => Lift(entryBtn, false);
 
