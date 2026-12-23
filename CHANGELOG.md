@@ -1,3 +1,17 @@
+RomBox - Version 1.6.14 Changelog
+
+✨ New Features
+
+    Recomp Saves On RomM: RomBox can keep a recomp's saves on RomM, so you can carry on from another PC. They come down before the game starts and go up when it ends. This is switched on game by game, once each game is tested. No recomp has it yet.
+
+🐛 Fixes
+
+    Settings Show What The Game Uses: A recomp's settings now show the value in the game's own settings file, also when you changed it inside the game.
+
+    Settings Apply On The First Start: Settings you picked before a recomp was built now apply when the game starts right after its setup.
+
+    Stalled Downloads End: A save or picture that stops arriving halfway is given up after 30 seconds. Before, a game could wait for its save forever.
+
 RomBox - Version 1.6.13 Changelog
 
 🔧 Changes

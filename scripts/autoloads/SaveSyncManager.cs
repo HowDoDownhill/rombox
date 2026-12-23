@@ -24,7 +24,6 @@ public partial class SaveSyncManager : Node
         public int GameId { get; set; }
         public string GameName { get; set; }
         public string SystemSlug { get; set; }
-        public string RecompId { get; set; }
         public DateTime SessionStart { get; set; }
         public Dictionary<string, DateTime> Snapshot { get; set; }
     }
@@ -77,57 +76,6 @@ public partial class SaveSyncManager : Node
         }
     }
 
-    // A recomp's saves sync from a copy (RecompSaves), under the recomp's own tag, so they stay apart
-    // from an emulator's saves of the same game. Returns the game to hand to SyncAfterExit, or null
-    // when this recomp's saves don't sync.
-    public async Task<Game> SyncRecompBeforeLaunch(Game game, string recompId)
-    {
-        if (!CanSyncSaves)
-        {
-            return null;
-        }
-
-        try
-        {
-            RecompSaves recompSaves = RecompSaves.For(appInstance.configManager, recompId);
-
-            if (recompSaves == null)
-            {
-                return null;
-            }
-
-            var saveGame = new Game { Id = game.Id, Name = game.Name, PlatformSlug = game.PlatformSlug, System = game.System, SaveRecompId = recompId };
-
-            // An earlier session's upload stages its own saves, so it ends before these are staged.
-            await uploadInProgress;
-            await UploadUnfinishedSessionAsync();
-            recompSaves.StageIn();
-            await SyncBeforeLaunch(saveGame);
-
-            if (recompSaves.StageOut())
-            {
-                GD.Print($"[Saves] {game.Name}: put RomM's save in {recompSaves.SavesFolder}.");
-            }
-
-            return saveGame;
-        }
-
-        catch (Exception syncFailure)
-        {
-            GD.PrintErr($"[Saves] could not sync the saves of {game.Name} ({recompId}) before its start: {syncFailure.Message}");
-            DiscardSession();
-            return null;
-        }
-    }
-
-    private void StageRecompSaves(Game game)
-    {
-        if (game.SaveRecompId != null)
-        {
-            RecompSaves.For(appInstance.configManager, game.SaveRecompId)?.StageIn();
-        }
-    }
-
     // Starts uploading the saves of a game RomBox was closed during, if there was one.
     public void UploadUnfinishedSessionInBackground()
     {
@@ -136,7 +84,22 @@ public partial class SaveSyncManager : Node
             return;
         }
 
-        uploadInProgress = UploadUnfinishedSessionAsync();
+        uploadInProgress = UploadEverythingLeftBehind();
+    }
+
+    private async Task UploadEverythingLeftBehind()
+    {
+        await UploadUnfinishedSessionAsync();
+
+        try
+        {
+            await UploadRecompSessionsLeftBehind();
+        }
+
+        catch (Exception uploadFailure)
+        {
+            GD.PrintErr($"[Saves] {uploadFailure.Message}");
+        }
     }
 
     // The session's progress is not this player's to upload, such as a netplay game on someone else's machine.
@@ -153,7 +116,6 @@ public partial class SaveSyncManager : Node
             GameId = game.Id,
             GameName = game.Name,
             SystemSlug = game.System?.Slug ?? game.PlatformSlug,
-            RecompId = game.SaveRecompId,
             SessionStart = DateTime.UtcNow,
             Snapshot = snapshot
         };
@@ -213,12 +175,11 @@ public partial class SaveSyncManager : Node
             return;
         }
 
-        var game = new Game { Id = session.GameId, Name = session.GameName, SaveRecompId = session.RecompId, System = new GameSystem { Slug = session.SystemSlug } };
+        var game = new Game { Id = session.GameId, Name = session.GameName, System = new GameSystem { Slug = session.SystemSlug } };
         GD.Print($"[Saves] RomBox closed during {game.Name} last time. Uploading the saves it changed.");
 
         try
         {
-            StageRecompSaves(game);
             DateTime sessionEnd = NewestSaveWriteTime(game, session.SessionStart);
 
             if (await UploadSessionSaves(game, session.SessionStart, sessionEnd, session.Snapshot))
@@ -977,12 +938,12 @@ public partial class SaveSyncManager : Node
     }
 
     // A folder save is unpacked into a folder of its name in each saves directory. A file save is copied there.
-    private async Task<bool> DownloadSaveIntoDirs(int serverSaveId, string savedFileName, string[] savesDirs, string tempPrefix, string deviceId = null, int? sessionId = null)
+    private async Task<bool> DownloadSaveIntoDirs(int serverSaveId, string savedFileName, string[] savesDirs, string tempPrefix, string deviceId = null, int? sessionId = null, Action onProgress = null)
     {
         string downloadUrl = appInstance.rommApi.GetSaveDownloadUrl(serverSaveId, deviceId, sessionId);
         string tempDownloadPath = Path.Combine(savesDirs[0], tempPrefix + savedFileName);
 
-        if (!await appInstance.rommApi.DownloadAssetAsync(downloadUrl, tempDownloadPath, $"Save: {savedFileName}"))
+        if (!await appInstance.rommApi.DownloadAssetAsync(downloadUrl, tempDownloadPath, $"Save: {savedFileName}", onProgress == null ? null : (_, _) => onProgress()))
         {
             return false;
         }
@@ -995,22 +956,7 @@ public partial class SaveSyncManager : Node
 
                 if (savedFileName.EndsWith(FolderSaveSuffix) && RecompSaves.IsStagingFolder(savesDir))
                 {
-                    // The staged copy becomes exactly the save on RomM, so a save deleted on another device goes here too.
-                    string incoming = itemPath + ".incoming";
-
-                    if (System.IO.Directory.Exists(incoming))
-                    {
-                        System.IO.Directory.Delete(incoming, true);
-                    }
-
-                    ZipFile.ExtractToDirectory(tempDownloadPath, incoming, true);
-
-                    if (System.IO.Directory.Exists(itemPath))
-                    {
-                        System.IO.Directory.Delete(itemPath, true);
-                    }
-
-                    System.IO.Directory.Move(incoming, itemPath);
+                    RecompSaves.ReplaceStagedSave(tempDownloadPath, itemPath);
                 }
 
                 else if (savedFileName.EndsWith(FolderSaveSuffix))
@@ -1132,7 +1078,15 @@ public partial class SaveSyncManager : Node
 
         try
         {
-            if (await UploadSessionSaves(game, sessionStart, sessionEnd, snapshot))
+            if (game.SaveRecompId != null)
+            {
+                if (await UploadRecompSession(game, sessionStart, sessionEnd))
+                {
+                    DiscardRecompSession(game.SaveRecompId);
+                }
+            }
+
+            else if (await UploadSessionSaves(game, sessionStart, sessionEnd, snapshot))
             {
                 DeleteUnfinishedSession();
             }
@@ -1148,7 +1102,6 @@ public partial class SaveSyncManager : Node
     // play session. Returns whether every changed save reached the server.
     private async Task<bool> UploadSessionSaves(Game game, DateTime sessionStart, DateTime sessionEnd, Dictionary<string, DateTime> snapshot)
     {
-        StageRecompSaves(game);
         string[] savesDirs = GetSavesDirsForGame(game);
 
         if (savesDirs.Length == 0)

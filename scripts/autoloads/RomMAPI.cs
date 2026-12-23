@@ -522,6 +522,8 @@ public partial class RomMAPI : Node
         return $"{apiHostUrl}/api/firmware/{firmware.Id}/content/{urlEncodedFileName}";
     }
 
+    private static readonly TimeSpan AssetStallLimit = TimeSpan.FromSeconds(30);
+
     // onProgress receives the bytes received so far and the file's size, which is 0 when the
     // server does not say.
     public async Task<bool> DownloadAssetAsync(string assetUrl, string destinationFilePath, string displayName = null, Action<long, long> onProgress = null)
@@ -543,9 +545,13 @@ public partial class RomMAPI : Node
                     var transferBuffer = new byte[TransferBufferSizeBytes];
                     long bytesTransferred = 0;
 
+                    // The client's own time limit ends with the headers, so a stalled body is given up here.
+                    using var stalled = new CancellationTokenSource();
+
                     while (true)
                     {
-                        int bytesRead = await assetStream.ReadAsync(transferBuffer, 0, transferBuffer.Length);
+                        stalled.CancelAfter(AssetStallLimit);
+                        int bytesRead = await assetStream.ReadAsync(transferBuffer, 0, transferBuffer.Length, stalled.Token);
 
                         if (bytesRead == 0)
                         {

@@ -311,7 +311,8 @@ public static class RecompSettings
 
     private static string WithoutComment(string value)
     {
-        if (value.StartsWith('"') && value.IndexOf('"', 1) is int end && end > 0)
+        // TOML writes text in either kind of quotes.
+        if ((value.StartsWith('"') || value.StartsWith('\'')) && value.IndexOf(value[0], 1) is int end && end > 0)
         {
             return value.Substring(1, end - 1);
         }

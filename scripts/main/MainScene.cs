@@ -719,7 +719,14 @@ public partial class MainScene : Control
 
             else
             {
-                game = await appInstance.saveSyncManager.SyncRecompBeforeLaunch(game, recompId);
+                RecompCatalog.LoadFromDisk(appInstance.configManager);
+                SaveSyncManager.RecompStartSync recompSync = await appInstance.saveSyncManager.SyncRecompBeforeLaunch(game, recompId);
+                game = recompSync.SaveGame;
+
+                if (recompSync.Blocked)
+                {
+                    GD.PrintErr("[Saves] test sync: the saves are in use");
+                }
             }
 
             if (game == null)
@@ -730,6 +737,11 @@ public partial class MainScene : Control
             else if (OS.GetCmdlineUserArgs().Contains("--save-sync-after"))
             {
                 await appInstance.saveSyncManager.SyncAfterExit(game, sessionStart, DateTime.UtcNow);
+            }
+
+            else if (recompId != null)
+            {
+                appInstance.saveSyncManager.DiscardRecompSession(recompId);
             }
 
             else

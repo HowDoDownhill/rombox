@@ -1280,7 +1280,7 @@ public partial class EmulatorManager : Node
     {
         if (saveGame != null)
         {
-            appInstance.saveSyncManager.DiscardSession();
+            appInstance.saveSyncManager.DiscardRecompSession(saveGame.SaveRecompId);
         }
     }
     private bool activeSessionIsRecomp;
@@ -3312,7 +3312,16 @@ public partial class EmulatorManager : Node
                 return;
             }
 
-            Game saveGame = appInstance.saveSyncManager == null ? null : await appInstance.saveSyncManager.SyncRecompBeforeLaunch(game, record.Id);
+            SaveSyncManager.RecompStartSync saveSync = appInstance.saveSyncManager == null ? null : await appInstance.saveSyncManager.SyncRecompBeforeLaunch(game, record.Id);
+
+            if (saveSync?.Blocked == true)
+            {
+                LastRecompStartFailure = $"RomBox couldn't put the newer save of {game.Name} in place. Close anything that uses its saves and try again."
+                    + (saveSync.CanStartOnSecondTry ? " If that doesn't help, the game starts with the saves on this PC." : "");
+                return;
+            }
+
+            Game saveGame = saveSync?.SaveGame;
 
             GD.Print($"[Recomps] starting {record.Id} {record.ReleaseTag} for {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
             Process recompProcess = Process.Start(startInfo);
