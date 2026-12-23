@@ -74,9 +74,32 @@ public partial class StartMenuPanel : UiPanel
         CloseOnOutsidePress = true;
         Transition = PanelTransition.Fade;
         AddBackdrop();
+        GiveSelectionRoom();
         StyleOptions();
         KeepFocusedOptionInView();
         AboutToOpen += SlideIn;
+    }
+
+    private ScrollContainer optionsScroll;
+
+    // The scrolling area runs the panel's full width and the options sit in from its sides, so
+    // the raised selection around an option keeps its rounded corners and shadow.
+    private void GiveSelectionRoom()
+    {
+        optionsScroll = optionsList?.GetParent() as ScrollContainer;
+        if (optionsScroll == null || optionsScroll.GetParent() is not MarginContainer outer) return;
+
+        int left = outer.GetThemeConstant("margin_left");
+        int right = outer.GetThemeConstant("margin_right");
+        outer.AddThemeConstantOverride("margin_left", 0);
+        outer.AddThemeConstantOverride("margin_right", 0);
+
+        var inner = new MarginContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill, SizeFlagsVertical = SizeFlags.ExpandFill };
+        inner.AddThemeConstantOverride("margin_left", left);
+        inner.AddThemeConstantOverride("margin_right", right);
+        optionsScroll.RemoveChild(optionsList);
+        optionsScroll.AddChild(inner);
+        inner.AddChild(optionsList);
     }
 
     private void AddBackdrop()
@@ -90,9 +113,9 @@ public partial class StartMenuPanel : UiPanel
     // the first option of a group brings its heading into view with it.
     private void KeepFocusedOptionInView()
     {
-        if (optionsList?.GetParent() is ScrollContainer scroll)
+        if (optionsScroll != null)
         {
-            FocusScroller.KeepVisible(scroll, optionsList, FocusedOptionMargin, vertical: true);
+            FocusScroller.KeepVisible(optionsScroll, optionsList, FocusedOptionMargin, vertical: true);
         }
     }
 
