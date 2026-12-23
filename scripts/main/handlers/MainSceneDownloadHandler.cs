@@ -33,26 +33,42 @@ public class MainSceneDownloadHandler
 
     private readonly System.Collections.Generic.HashSet<int> gamesBeingAskedAbout = new System.Collections.Generic.HashSet<int>();
 
-    public async void DownloadGame(Game game)
+    public void DownloadGame(Game game)
+    {
+        _ = DownloadGameAsync(game);
+    }
+
+    // Starts the game's download. False when it can't be downloaded; a note then says why.
+    public async System.Threading.Tasks.Task<bool> DownloadGameAsync(Game game)
     {
         if (game == null || !gamesBeingAskedAbout.Add(game.Id))
         {
-            return;
+            return false;
         }
 
         try
         {
             await TakeCurrentFilesAsync(game);
 
-            if (GodotObject.IsInstanceValid(mainScene) && mainScene.IsInsideTree())
+            if (!GodotObject.IsInstanceValid(mainScene) || !mainScene.IsInsideTree())
             {
-                StartDownload(game);
+                return false;
             }
+
+            if (WhyNotDownloadable(game) is string problem)
+            {
+                GD.PrintErr($"{game.Name} was not downloaded: {problem}");
+                mainScene.LibraryHandler?.ShowNote(problem);
+                return false;
+            }
+
+            return StartDownload(game);
         }
 
         catch (System.Exception exception)
         {
             GD.PrintErr($"{game.Name} was not downloaded: {exception}");
+            return false;
         }
 
         finally
@@ -61,12 +77,57 @@ public class MainSceneDownloadHandler
         }
     }
 
+    // The same checks before a longer install, so an emulator isn't fetched for a game that can't follow.
+    public async System.Threading.Tasks.Task<string> WhyNotDownloadableAsync(Game game)
+    {
+        await TakeCurrentFilesAsync(game);
+        return WhyNotDownloadable(game);
+    }
+
+    // Room left on the drive besides the game, so that a download doesn't fill it to the last byte.
+    private const long SpareBytes = 512L * 1024 * 1024;
+
+    private string WhyNotDownloadable(Game game)
+    {
+        if (game.MissingFromFs || game.Files == null || game.Files.Count == 0)
+        {
+            return $"{game.Name} is missing from the server.";
+        }
+
+        // A PC game's archive and its unpacked copy are on the drive together until it is installed.
+        long neededBytes = game.FileSizeBytes * (PcGames.IsPcGame(game) ? 2 : 1) + SpareBytes;
+        long freeBytes = FreeBytesAt(appInstance.configManager.RomsPath);
+
+        return game.FileSizeBytes > 0 && freeBytes > 0 && freeBytes < neededBytes
+            ? $"Not enough space for {game.Name}. It needs {DownloadProgressDisplay.FormatBytes(neededBytes)}, and {DownloadProgressDisplay.FormatBytes(freeBytes)} is free."
+            : null;
+    }
+
+    // 0 when the free space can't be read.
+    private static long FreeBytesAt(string path)
+    {
+        string folder = System.IO.Path.GetFullPath(ProjectSettings.GlobalizePath(path));
+
+        while (folder != null && !System.IO.Directory.Exists(folder))
+        {
+            folder = System.IO.Path.GetDirectoryName(folder);
+        }
+
+        using DirAccess directory = folder == null ? null : DirAccess.Open(folder);
+        return directory == null ? 0 : (long)directory.GetSpaceLeft();
+    }
+
     // RomM gives a file a new id when it is moved, replaced or added, and leaves the game's own
     // time of change as it was, so the check at start can miss it. The saved list is brought up
     // to date here. When the server can't be asked, the saved list is used as it is.
     private async System.Threading.Tasks.Task TakeCurrentFilesAsync(Game game)
     {
         Game current = await appInstance.rommApi.TryGetGameAsync(game.Id);
+
+        if (current != null)
+        {
+            game.MissingFromFs = current.MissingFromFs;
+        }
 
         if (current?.Files == null || current.Files.Count == 0 || (game.RomFullPath == current.RomFullPath && HaveSameFiles(game, current)))
         {
@@ -90,12 +151,12 @@ public class MainSceneDownloadHandler
             .SetEquals(current.Files.Select(file => (file.Id, file.FilePath, file.FileName)));
     }
 
-    private void StartDownload(Game game)
+    private bool StartDownload(Game game)
     {
         if (game == null || game.Files == null || !game.Files.Any())
         {
             GD.PrintErr($"No files found for game: {game?.Name}");
-            return;
+            return false;
         }
 
         string systemFolder = System.IO.Path.GetFullPath(ProjectSettings.GlobalizePath(appInstance.configManager.RomsPath.PathJoin(game.System.Slug)));
@@ -114,7 +175,7 @@ public class MainSceneDownloadHandler
                 if (!destinationPath.StartsWith(stagingFolder + System.IO.Path.DirectorySeparatorChar, System.StringComparison.Ordinal))
                 {
                     GD.PrintErr($"{game.Name} was not downloaded: {file.FileName} would be written outside its folder.");
-                    return;
+                    return false;
                 }
 
                 System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(destinationPath));
@@ -125,7 +186,7 @@ public class MainSceneDownloadHandler
         catch (System.Exception folderException)
         {
             GD.PrintErr($"{game.Name} was not downloaded: {folderException.Message}");
-            return;
+            return false;
         }
 
         string entryName = game.Files[0].FileName + ".part";
@@ -141,7 +202,8 @@ public class MainSceneDownloadHandler
             game.Id.ToString(),
             game.FileSizeBytes);
 
-        mainScene.GameListHandler.UpdateDetailsPanelButtons(game);
+        mainScene.GameListHandler.UpdateDetailsPanelButtons(mainScene.GameListHandler.currentlySelectedGame ?? game);
+        return true;
     }
 
     // The files arrive in a folder beside the system's games and are moved into place once all of

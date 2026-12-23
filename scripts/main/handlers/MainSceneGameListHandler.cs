@@ -1583,27 +1583,99 @@ public partial class MainSceneGameListHandler
         return new GameActionState { Kind = GameActionKind.LaunchGame, Label = "Play", Disabled = false, RecompId = recomp.Id };
     }
 
-    // The installed recomp Play starts for this game: the one picked last under Play With. Null when
-    // the emulator was picked, and when nothing was picked yet (then Play asks).
     // A pick made in the Play With list for one start, when it is not kept as the default.
     public (int GameId, string Choice)? PlayWithOnce;
 
-    public InstalledRecomp ChosenRecomp(Game game, out bool hasChoice)
+    // What the main button uses for this game: the emulator or one of its recomps, installed or not.
+    // Null when nothing was picked, or when the pick is no longer on offer. Then the button asks.
+    public string PlayPick(Game game)
     {
-        string choice = PlayWithOnce?.GameId == game.Id ? PlayWithOnce.Value.Choice : appInstance.configManager.GetPlayWithChoice(game.Id);
+        string pick = PlayWithOnce?.GameId == game.Id ? PlayWithOnce.Value.Choice : appInstance.configManager.GetPlayWithChoice(game.Id);
 
-        if (choice == ConfigManager.PlayWithEmulator)
+        if (pick == ConfigManager.PlayWithEmulator)
         {
-            hasChoice = true;
+            return appInstance.emulatorManager.HasEmulatorFor(game) ? pick : null;
+        }
+
+        return PickedInstalledRecomp(game, pick) != null || PickedAvailableRecomp(game, pick) != null ? pick : null;
+    }
+
+    private static string RecompIdOf(string pick)
+    {
+        return pick != null && pick.StartsWith(ConfigManager.PlayWithRecompPrefix) ? pick.Substring(ConfigManager.PlayWithRecompPrefix.Length) : null;
+    }
+
+    private static InstalledRecomp PickedInstalledRecomp(Game game, string pick)
+    {
+        string recompId = RecompIdOf(pick);
+        return recompId == null ? null : game.InstalledRecomps?.FirstOrDefault(recomp => recomp.Id == recompId);
+    }
+
+    private static CatalogRecomp PickedAvailableRecomp(Game game, string pick)
+    {
+        string recompId = RecompIdOf(pick);
+        return recompId == null ? null : game.AvailableRecomps?.FirstOrDefault(recomp => recomp.Id == recompId);
+    }
+
+    // The main button of a game that has recomps. Null when the emulator was picked, and when the
+    // game has no recomp to start or choose here.
+    private GameActionState ResolveRecompGameAction(Game game, bool hasEmulator)
+    {
+        // A recomp that reads the game's file waits for the file to arrive.
+        if (appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
+        {
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Downloading...", Disabled = true };
+        }
+
+        if (mainScene.RecompBeingInstalledFor(game) is string recompName)
+        {
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = $"Installing {recompName}...", Disabled = true };
+        }
+
+        string pick = PlayPick(game);
+
+        if (pick == ConfigManager.PlayWithEmulator)
+        {
             return null;
         }
 
-        InstalledRecomp chosen = choice != null && choice.StartsWith(ConfigManager.PlayWithRecompPrefix)
-            ? game.InstalledRecomps?.FirstOrDefault(recomp => recomp.Id == choice.Substring(ConfigManager.PlayWithRecompPrefix.Length))
-            : null;
+        InstalledRecomp installed = PickedInstalledRecomp(game, pick);
 
-        hasChoice = chosen != null;
-        return chosen;
+        // With no emulator to pick, a game's only installed recomp starts without a question.
+        if (installed == null && pick == null && !hasEmulator && game.InstalledRecomps?.Count == 1)
+        {
+            installed = game.InstalledRecomps[0];
+        }
+
+        if (installed != null)
+        {
+            return ResolveRecompAction(installed);
+        }
+
+        if (appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.IsEmulatorRunning)
+        {
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = appInstance.emulatorManager.IsEmulatorLaunching ? "Starting..." : "Running", Disabled = true };
+        }
+
+        if (PickedAvailableRecomp(game, pick) is CatalogRecomp available)
+        {
+            return new GameActionState { Kind = GameActionKind.InstallRecomp, Label = "Install", Disabled = false, RecompId = available.Id };
+        }
+
+        if (!hasEmulator && !game.HasInstalledRecomp)
+        {
+            return null;
+        }
+
+        return new GameActionState { Kind = GameActionKind.ChoosePlayWith, Label = game.HasInstalledRecomp || CanPlayWithoutRecomp(game) ? "Play" : "Install", Disabled = false };
+    }
+
+    // Whether the game's emulator, or the PC game itself, is installed together with its files.
+    public bool CanPlayWithoutRecomp(Game game)
+    {
+        return PcGames.IsPcGame(game)
+            ? PcGames.IsInstalled(appInstance.configManager, game)
+            : appInstance.emulatorManager.IsEmulatorInstalled(appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug)) && CheckIfGameIsDownloaded(game);
     }
 
     // A PC game needs no emulator: it is installed from its archive, then started directly.
@@ -1652,33 +1724,14 @@ public partial class MainSceneGameListHandler
 
         bool hasEmulator = appInstance.emulatorManager.HasEmulatorFor(game);
 
-        if (game.HasInstalledRecomp && !ignoreRecomps)
+        if (!ignoreRecomps && mainScene.InstallHandler != null && mainScene.InstallHandler.IsInstalling(game))
         {
-            // A recomp that reads the game's file waits for the file to arrive.
-            if (appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
-            {
-                return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Downloading...", Disabled = true };
-            }
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = mainScene.InstallHandler.InstallingLabel(game), Disabled = true };
+        }
 
-            InstalledRecomp chosenRecomp = ChosenRecomp(game, out bool hasChoice);
-
-            // With no emulator to pick, a game's only recomp starts without a question.
-            if (chosenRecomp == null && !hasEmulator && game.InstalledRecomps.Count == 1)
-            {
-                chosenRecomp = game.InstalledRecomps[0];
-            }
-
-            if (chosenRecomp != null)
-            {
-                return ResolveRecompAction(chosenRecomp);
-            }
-
-            if (!hasChoice || !hasEmulator)
-            {
-                return appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.IsEmulatorRunning
-                    ? ResolveRecompAction(game.InstalledRecomps[0])
-                    : new GameActionState { Kind = GameActionKind.ChoosePlayWith, Label = "Play", Disabled = false };
-            }
+        if (game.HasRecomp && !ignoreRecomps && ResolveRecompGameAction(game, hasEmulator) is GameActionState recompAction)
+        {
+            return recompAction;
         }
 
         // The game's own file has nothing to run it, so the main button offers a recomp of the
@@ -1701,7 +1754,11 @@ public partial class MainSceneGameListHandler
         string mappedEmulator = appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
         string emulatorDisplayName = appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator);
 
-        if (appInstance.emulatorManager.IsEmulatorInstalling(mappedEmulator))
+        bool needsDownload = appInstance.Library.Has(LibraryFeatures.Downloads) && !CheckIfGameIsDownloaded(game);
+
+        // Another game of this console is already installing the emulator. This game can join in: its
+        // download starts once the emulator is there. The lobby waits for the emulator by itself.
+        if (appInstance.emulatorManager.IsEmulatorInstalling(mappedEmulator) && (ignoreRecomps || !needsDownload))
         {
             return new GameActionState { Kind = GameActionKind.Unavailable, Label = $"Installing {emulatorDisplayName}...", Disabled = true };
         }
@@ -1733,13 +1790,13 @@ public partial class MainSceneGameListHandler
 
         if (!appInstance.emulatorManager.IsEmulatorInstalled(mappedEmulator))
         {
-            return new GameActionState { Kind = GameActionKind.InstallEmulator, Label = $"Install {emulatorDisplayName}", Disabled = false, EmulatorName = mappedEmulator };
+            return new GameActionState { Kind = GameActionKind.InstallEmulator, Label = needsDownload && !ignoreRecomps ? "Install" : $"Install {emulatorDisplayName}", Disabled = false, EmulatorName = mappedEmulator };
         }
 
         if (!CheckIfGameIsDownloaded(game))
         {
             return appInstance.Library.Has(LibraryFeatures.Downloads)
-                ? new GameActionState { Kind = GameActionKind.DownloadGame, Label = "Download", Disabled = false, EmulatorName = mappedEmulator }
+                ? new GameActionState { Kind = GameActionKind.DownloadGame, Label = "Install", Disabled = false, EmulatorName = mappedEmulator }
                 : new GameActionState { Kind = GameActionKind.Unavailable, Label = "File Missing", Disabled = true, EmulatorName = mappedEmulator };
         }
 
@@ -1754,6 +1811,11 @@ public partial class MainSceneGameListHandler
 
     public void UpdateDetailsPanelButtons(Game game)
     {
+        if (game != null && !PcGames.IsPcGame(game))
+        {
+            mainScene.EmulatorUpdates?.CheckInBackground(appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug));
+        }
+
         UpdateDetailsFacts(game);
         bool isGameDownloadedLocally = CheckIfGameIsDownloaded(game);
 
@@ -1971,8 +2033,12 @@ public enum GameActionKind
     InstallPcGame,
     LaunchGame,
 
-    // The game has an installed recomp and Play has not been told yet what to start.
+    // The game has recomps, and the button has not been told yet whether to use one of them or the
+    // emulator.
     ChoosePlayWith,
+
+    // The recomp picked for this game is not installed yet.
+    InstallRecomp,
 
     // The game's console has no emulator, and a recomp of the game can be installed.
     GetRecomp
@@ -1988,6 +2054,6 @@ public class GameActionState
 
     public string EmulatorName { get; set; }
 
-    // Set when Play starts an installed recomp of the game.
+    // Set when the button starts or installs a recomp of the game.
     public string RecompId { get; set; }
 }

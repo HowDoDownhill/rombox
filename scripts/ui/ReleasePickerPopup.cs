@@ -128,7 +128,7 @@ public partial class ReleasePickerPopup : UiPanel
     public bool OptionChecked => optionCheck != null && optionCheck.Visible && optionCheck.ButtonPressed;
 
     // optionLabel adds a tick box under the list, reached with Down from the last entry.
-    public void PopulateChoices(string title, string status, IReadOnlyList<string> choices, string optionLabel = null, bool optionChecked = false)
+    public void PopulateChoices(string title, string status, IReadOnlyList<string> choices, string optionLabel = null, bool optionChecked = false, int selected = 0)
     {
         optionCheck.Visible = !string.IsNullOrEmpty(optionLabel);
         optionCheck.Text = optionLabel ?? "";
@@ -159,7 +159,7 @@ public partial class ReleasePickerPopup : UiPanel
 
         if (releaseListContainer.GetChildCount() > 0)
         {
-            releaseListContainer.GetChild<Button>(0).GrabFocus();
+            releaseListContainer.GetChild<Button>(Mathf.Clamp(selected, 0, releaseListContainer.GetChildCount() - 1)).GrabFocus();
         }
     }
 

@@ -90,6 +90,8 @@ public partial class MainScene : Control
     public MainSceneInputHandler InputHandler { get; private set; }
     public MainSceneGameListHandler GameListHandler { get; private set; }
     public MainSceneDownloadHandler DownloadHandler { get; private set; }
+    public MainSceneInstallHandler InstallHandler { get; private set; }
+    public EmulatorUpdates EmulatorUpdates { get; private set; }
     public MainSceneNetplayHandler NetplayHandler { get; private set; }
     public MainSceneUpdaterHandler UpdaterHandler { get; private set; }
     public MainScenePopupHandler PopupHandler { get; private set; }
@@ -108,6 +110,11 @@ public partial class MainScene : Control
     // FishUI's overlays: questions, the quick panel and the radial menu. It reads its own input.
     public OverlayHost overlays;
     private ulong rightBumperPressedTime = 0;
+
+    // When A and Start went down on a game that has something on the hold. 0 while they are up.
+    private const ulong ButtonHoldMilliseconds = 500;
+    private ulong selectPressedTime = 0;
+    private ulong startPressedTime = 0;
 
     public override void _Ready()
     {
@@ -136,6 +143,8 @@ public partial class MainScene : Control
         GameListHandler = new MainSceneGameListHandler(this, appInstance);
         SetGameListView(System.Array.IndexOf(ConfigManager.GameListViews, appInstance.configManager.GameListView));
         DownloadHandler = new MainSceneDownloadHandler(this, appInstance);
+        InstallHandler = new MainSceneInstallHandler(this, appInstance);
+        EmulatorUpdates = new EmulatorUpdates(appInstance.emulatorManager);
         NetplayHandler = new MainSceneNetplayHandler(this, appInstance);
         NetplayHandler.Initialise();
         UpdaterHandler = new MainSceneUpdaterHandler(this, appInstance);
@@ -1068,6 +1077,17 @@ public partial class MainScene : Control
             SimulateControllerInput();
         }
 
+        // --ui-capture-hold=A or =Start holds that controller button past the hold time, as a player does.
+        // With --ui-capture-tap it is let go at once.
+        if (Enum.TryParse(CaptureArgument("--ui-capture-hold="), out JoyButton heldButton))
+        {
+            IsAutomatedInputRunning = true;
+            Input.ParseInputEvent(new InputEventJoypadButton { ButtonIndex = heldButton, Pressed = true, Device = 0 });
+            await ToSignal(GetTree().CreateTimer(userArguments.Contains("--ui-capture-tap") ? 0.1 : 0.8), SceneTreeTimer.SignalName.Timeout);
+            Input.ParseInputEvent(new InputEventJoypadButton { ButtonIndex = heldButton, Pressed = false, Device = 0 });
+            await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
+        }
+
         // --ui-capture-presses=ui_down,ui_accept presses those input actions in order, a moment apart.
         if (CaptureArgument("--ui-capture-presses=") is string presses)
         {
@@ -1625,15 +1645,7 @@ public partial class MainScene : Control
         switch (gameAction.Kind)
         {
             case GameActionKind.InstallEmulator:
-                // A game that also has recomps asks which way to play it. Other games go straight
-                // to their emulator.
-                if (OfferEmulatorOrRecomp(GameListHandler.currentlySelectedGame, gameAction.EmulatorName))
-                {
-                    return;
-                }
-
-                actionBtn.Disabled = true;
-                OpenReleasePicker(gameAction.EmulatorName);
+                _ = InstallHandler.InstallEmulatorAndGameAsync(GameListHandler.currentlySelectedGame, gameAction.EmulatorName);
                 return;
 
             case GameActionKind.DownloadGame:
@@ -1654,11 +1666,15 @@ public partial class MainScene : Control
                 return;
 
             case GameActionKind.LaunchGame:
-                LaunchSelectedGame(gameAction.RecompId);
+                PlayAfterUpdateQuestion(GameListHandler.currentlySelectedGame, gameAction.RecompId, gameAction.EmulatorName);
                 return;
 
             case GameActionKind.ChoosePlayWith:
                 OpenRecompPicker(RecompPickerPurpose.PlayWith);
+                return;
+
+            case GameActionKind.InstallRecomp:
+                InstallPickedRecomp(GameListHandler.currentlySelectedGame, gameAction.RecompId);
                 return;
 
             case GameActionKind.GetRecomp:
@@ -1727,7 +1743,7 @@ public partial class MainScene : Control
 
         if (startMenuPanel.playWithButton != null)
         {
-            startMenuPanel.playWithButton.Visible = selectedGame != null && selectedGame.HasInstalledRecomp;
+            startMenuPanel.playWithButton.Visible = selectedGame != null && selectedGame.HasRecomp && PlayWithOptionsFor(selectedGame).Count > 1;
         }
 
         if (startMenuPanel.removeRecompButton != null)
@@ -1744,7 +1760,10 @@ public partial class MainScene : Control
     // The game's installed recomp that has settings, once it is set up. Null when there is none.
     private RecompInstallRecord FindRecompWithSettings(Game game)
     {
-        foreach (InstalledRecomp installed in game?.InstalledRecomps ?? new List<InstalledRecomp>())
+        // With several recomps installed, the one Play starts comes first.
+        string pick = game == null ? null : GameListHandler.PlayPick(game);
+
+        foreach (InstalledRecomp installed in (game?.InstalledRecomps ?? new List<InstalledRecomp>()).OrderBy(recomp => ConfigManager.PlayWithRecompPrefix + recomp.Id == pick ? 0 : 1))
         {
             RecompInstallRecord record = installed.InstalledByRomBox ? RecompInstaller.ReadRecord(appInstance.configManager, installed.Id) : null;
 
@@ -1896,15 +1915,16 @@ public partial class MainScene : Control
     {
         GetRecomp,
         PlayWith,
-        RemoveRecomp,
-        EmulatorOrRecomp
+        RemoveRecomp
     }
 
     private RecompPickerPurpose recompPickerPurpose;
     private Game recompPickerGame;
     private List<CatalogRecomp> availableRecompChoices = new List<CatalogRecomp>();
     private List<InstalledRecomp> installedRecompChoices = new List<InstalledRecomp>();
-    private bool playWithListsEmulator;
+
+    // What the Play With list shows, in order: the pick each entry stands for and its text.
+    private List<(string Pick, string Label)> playWithOptions = new List<(string Pick, string Label)>();
 
     private void OnGetRecompPressed() => OpenRecompPicker(RecompPickerPurpose.GetRecomp);
 
@@ -1912,34 +1932,107 @@ public partial class MainScene : Control
 
     private void OnRemoveRecompPressed() => OpenRecompPicker(RecompPickerPurpose.RemoveRecomp);
 
-    private string emulatorOfferedBesideRecomps;
-
-    // Opens the list that offers the game's emulator first and then each recomp RomBox can install.
-    // False when the game has no recomp to offer, or already has one installed.
-    private bool OfferEmulatorOrRecomp(Game game, string emulatorName)
+    // Every way to play a game: its emulator first, then its recomps, installed ones before the rest.
+    // Each entry says which of the two it is.
+    private List<(string Pick, string Label)> PlayWithOptionsFor(Game game)
     {
-        if (game == null || game.HasInstalledRecomp || !game.HasAvailableRecomp)
+        var options = new List<(string Pick, string Label)>();
+
+        if (appInstance.emulatorManager.HasEmulatorFor(game))
         {
-            return false;
+            string mappedEmulator = PcGames.IsPcGame(game) ? null : appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
+            string label = mappedEmulator == null ? "PC Version" : $"{appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator)} · Emulator";
+            options.Add((ConfigManager.PlayWithEmulator, GameListHandler.CanPlayWithoutRecomp(game) ? $"{label} · Installed" : label));
         }
 
-        availableRecompChoices = RecompChoicesToGet(game).Where(recomp => !IsRecompUpdate(game, recomp)).ToList();
-
-        if (availableRecompChoices.Count == 0)
+        foreach (InstalledRecomp recomp in (game.InstalledRecomps ?? new List<InstalledRecomp>()).OrderBy(recomp => RecompRecipes.RatingOrder(recomp.Id)))
         {
-            return false;
+            options.Add((ConfigManager.PlayWithRecompPrefix + recomp.Id, $"{recomp.ProjectName} · Recomp · Installed"));
         }
 
-        var labels = new List<string> { $"Install {appInstance.emulatorManager.GetEmulatorDisplayName(emulatorName)}" };
-        labels.AddRange(availableRecompChoices.Select(recomp => RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName, RecompInstaller.DownloadIsInstaller(recomp))));
+        foreach (CatalogRecomp recomp in RecompChoicesToGet(game).Where(recomp => !IsRecompUpdate(game, recomp)))
+        {
+            bool needsMouse = RecompRecipes.NeedsMouseAndKeyboard(recomp.Id, RecompInstaller.DownloadIsInstaller(recomp)) == true;
+            options.Add((ConfigManager.PlayWithRecompPrefix + recomp.Id, $"{recomp.ProjectName} · Recomp{(needsMouse ? " · Needs a mouse and keyboard to set up" : "")}"));
+        }
 
-        emulatorOfferedBesideRecomps = emulatorName;
-        recompPickerPurpose = RecompPickerPurpose.EmulatorOrRecomp;
-        recompPickerGame = game;
-        startMenuPanel?.Close();
-        recompPickerPopup.Open();
-        recompPickerPopup.PopulateChoices($"Play {game.Name} With", "The emulator plays your copy of the game. A recomp is a version of it made for PC", labels);
-        return true;
+        return options;
+    }
+
+    // The name of a recomp of this game that is being installed right now, or null.
+    public string RecompBeingInstalledFor(Game game)
+    {
+        return recompsBeingInstalled.Count == 0 ? null : game.AvailableRecomps?.FirstOrDefault(recomp => recompsBeingInstalled.Contains(recomp.Id))?.ProjectName;
+    }
+
+    private bool isAskingAboutUpdate;
+
+    // Starts the game. When its recomp or its emulator has a newer version, Play asks about it first.
+    private async void PlayAfterUpdateQuestion(Game game, string recompId, string emulatorName)
+    {
+        if (isAskingAboutUpdate)
+        {
+            return;
+        }
+
+        isAskingAboutUpdate = true;
+
+        try
+        {
+            CatalogRecomp newerRecomp = recompId == null ? null : game.InstalledRecomps?.FirstOrDefault(recomp => recomp.Id == recompId)?.UpdateTo;
+            ReleaseOption newerEmulator = recompId == null ? EmulatorUpdates.NewerRelease(emulatorName) : null;
+            string name = newerRecomp?.ProjectName ?? (newerEmulator == null ? null : appInstance.emulatorManager.GetEmulatorDisplayName(emulatorName));
+            string updateKey = recompId != null ? ConfigManager.PlayWithRecompPrefix + recompId : emulatorName;
+
+            if (name != null && appInstance.configManager.MayAskAboutUpdate(updateKey))
+            {
+                string version = newerRecomp != null ? newerRecomp.Version ?? newerRecomp.ReleaseTag : newerEmulator.VersionLabel;
+                int answer = await overlays.ChooseAsync($"Update {name} to {version}?", new List<string> { "Update and Play", "Play Without Updating" });
+
+                if (answer < 0)
+                {
+                    return;
+                }
+
+                if (answer == 1)
+                {
+                    appInstance.configManager.PutOffUpdate(updateKey);
+                }
+
+                else if (!(newerRecomp != null ? await InstallRecomp(game, newerRecomp) : await InstallHandler.UpdateEmulatorAsync(game, emulatorName, newerEmulator)))
+                {
+                    return;
+                }
+
+                // An update takes a while. The game starts only when the player is still waiting for it.
+                else if (!IsGameListInFront || appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.IsEmulatorRunning)
+                {
+                    return;
+                }
+
+                if (!IsInsideTree() || GameListHandler.currentlySelectedGame?.Id != game.Id)
+                {
+                    return;
+                }
+            }
+        }
+
+        finally
+        {
+            isAskingAboutUpdate = false;
+        }
+
+        LaunchSelectedGame(recompId);
+    }
+
+    private void InstallPickedRecomp(Game game, string recompId)
+    {
+        CatalogRecomp recomp = game?.AvailableRecomps?.FirstOrDefault(available => available.Id == recompId);
+
+        if (recomp != null)
+        {
+            _ = InstallRecomp(game, recomp);
+        }
     }
 
     private void OpenRecompPicker(RecompPickerPurpose purpose)
@@ -1956,6 +2049,7 @@ public partial class MainScene : Control
         string subtitle;
         string optionLabel = null;
         bool optionChecked = false;
+        int selected = 0;
 
         switch (purpose)
         {
@@ -1970,18 +2064,10 @@ public partial class MainScene : Control
                 break;
 
             case RecompPickerPurpose.PlayWith:
-                if (!selectedGame.HasInstalledRecomp) return;
-                installedRecompChoices = selectedGame.InstalledRecomps.ToList();
-                string mappedEmulator = appInstance.emulatorManager.GetMappedEmulator(selectedGame.PlatformSlug);
-                playWithListsEmulator = !string.IsNullOrEmpty(mappedEmulator) && appInstance.emulatorManager.HasEmulatorFor(selectedGame);
-
-                if (playWithListsEmulator)
-                {
-                    labels.Add(appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator));
-                }
-
-                installedRecompChoices = installedRecompChoices.OrderBy(recomp => RecompRecipes.RatingOrder(recomp.Id)).ToList();
-                labels.AddRange(installedRecompChoices.Select(recomp => RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName)));
+                playWithOptions = PlayWithOptionsFor(selectedGame);
+                if (playWithOptions.Count == 0) return;
+                labels.AddRange(playWithOptions.Select(option => option.Label));
+                selected = Math.Max(playWithOptions.FindIndex(option => option.Pick == GameListHandler.PlayPick(selectedGame)), 0);
                 title = $"Play {selectedGame.Name} With";
                 subtitle = null;
                 optionLabel = "Set as default for this title";
@@ -2001,7 +2087,7 @@ public partial class MainScene : Control
         recompPickerGame = selectedGame;
         startMenuPanel?.Close();
         recompPickerPopup.Open();
-        recompPickerPopup.PopulateChoices(title, subtitle, labels, optionLabel, optionChecked);
+        recompPickerPopup.PopulateChoices(title, subtitle, labels, optionLabel, optionChecked, selected);
     }
 
     private async void OnRecompChosen(int index)
@@ -2015,22 +2101,6 @@ public partial class MainScene : Control
 
         switch (recompPickerPurpose)
         {
-            case RecompPickerPurpose.EmulatorOrRecomp:
-                if (index > availableRecompChoices.Count) return;
-                recompPickerPopup.Close();
-
-                if (index == 0)
-                {
-                    OpenReleasePicker(emulatorOfferedBesideRecomps);
-                }
-
-                else
-                {
-                    await InstallRecomp(game, availableRecompChoices[index - 1]);
-                }
-
-                return;
-
             case RecompPickerPurpose.GetRecomp:
                 if (index >= availableRecompChoices.Count) return;
                 recompPickerPopup.Close();
@@ -2038,13 +2108,9 @@ public partial class MainScene : Control
                 return;
 
             case RecompPickerPurpose.PlayWith:
-                int recompIndex = playWithListsEmulator ? index - 1 : index;
+                if (index >= playWithOptions.Count) return;
 
-                if (recompIndex >= installedRecompChoices.Count) return;
-
-                string pick = recompIndex < 0
-                    ? ConfigManager.PlayWithEmulator
-                    : ConfigManager.PlayWithRecompPrefix + installedRecompChoices[recompIndex].Id;
+                string pick = playWithOptions[index].Pick;
 
                 // The pick is kept only when the box is ticked. Unticked, it plays this once and
                 // Play asks again next time.
@@ -2106,14 +2172,17 @@ public partial class MainScene : Control
         return game.InstalledRecomps?.Any(installed => string.Equals(installed.Id, recomp.Id, StringComparison.OrdinalIgnoreCase)) == true;
     }
 
-    private async System.Threading.Tasks.Task InstallRecomp(Game game, CatalogRecomp recomp)
+    private async System.Threading.Tasks.Task<bool> InstallRecomp(Game game, CatalogRecomp recomp)
     {
         if (!recompsBeingInstalled.Add(recomp.Id))
         {
-            return;
+            return false;
         }
 
+        // An update replaces a recomp that already had its chance at the game's files.
+        bool isUpdate = IsRecompUpdate(game, recomp);
         bool installed;
+        GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
 
         try
         {
@@ -2127,12 +2196,20 @@ public partial class MainScene : Control
 
         if (!installed)
         {
+            GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
             ShowBriefMessage($"{recomp.ProjectName} didn't install. Check your connection and try again.");
-            return;
+            return false;
         }
 
         RefreshRecomps();
         GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
+
+        if (!isUpdate)
+        {
+            InstallHandler.DownloadGameForRecomp(game, recomp.Id);
+        }
+
+        return true;
     }
 
     private bool isRefreshingRecompCatalog;
@@ -2400,6 +2477,12 @@ public partial class MainScene : Control
         {
             ShowBriefMessage($"{recomp.ProjectName} was not removed. {removalFailure}");
             return;
+        }
+
+        // Kept as the default, a removed recomp would be installed again by the next press.
+        if (appInstance.configManager.GetPlayWithChoice(game.Id) == ConfigManager.PlayWithRecompPrefix + recomp.Id)
+        {
+            appInstance.configManager.SavePlayWithChoice(game.Id, null);
         }
 
         RefreshRecomps();
@@ -2947,6 +3030,64 @@ public partial class MainScene : Control
         UpdaterHandler.OnCancelUpdatePressed();
     }
 
+    private bool IsGameListInFront => SectionHandler.CurrentSection == MainSceneSectionHandler.Section.GameList && !HasOpenPanel
+        && (NetplayHandler == null || !NetplayHandler.IsLobbyVisible);
+
+    private bool SelectHasHold() => IsGameListInFront && GameListHandler.currentlySelectedGame is { HasRecomp: true } game && PlayWithOptionsFor(game).Count > 1;
+
+    private bool StartHasHold() => IsGameListInFront && GameListHandler.currentlySelectedGame is { HasInstalledRecomp: true } game && FindRecompWithSettings(game) != null;
+
+    // A button that does one thing on a press and another on a hold. Where the hold has a use, the
+    // press waits for the release. Everywhere else the button answers at once, as before.
+    private static bool HandleHeldButton(InputEvent @event, string action, JoyButton button, ref ulong pressedTime, Func<bool> hasHold, Action press)
+    {
+        if (@event is not InputEventJoypadButton joypadEvent || joypadEvent.ButtonIndex != button)
+        {
+            return false;
+        }
+
+        if (joypadEvent.IsActionPressed(action) && hasHold())
+        {
+            pressedTime = Time.GetTicksMsec();
+            return true;
+        }
+
+        if (joypadEvent.IsActionReleased(action) && pressedTime > 0)
+        {
+            pressedTime = 0;
+            press();
+            return true;
+        }
+
+        return false;
+    }
+
+    private void OpenHeldButtonMenus(ulong currentTime)
+    {
+        if (selectPressedTime == 0 && startPressedTime == 0)
+        {
+            return;
+        }
+
+        if (!IsGameListInFront || ShouldFrontendIgnoreInput())
+        {
+            selectPressedTime = 0;
+            startPressedTime = 0;
+        }
+
+        else if (selectPressedTime > 0 && currentTime - selectPressedTime >= ButtonHoldMilliseconds)
+        {
+            selectPressedTime = 0;
+            OpenRecompPicker(RecompPickerPurpose.PlayWith);
+        }
+
+        else if (startPressedTime > 0 && currentTime - startPressedTime >= ButtonHoldMilliseconds)
+        {
+            startPressedTime = 0;
+            OnRecompSettingsPressed();
+        }
+    }
+
     private bool ShouldFrontendIgnoreInput()
     {
         if (appInstance.IsControllerInUseElsewhere)
@@ -3085,6 +3226,13 @@ public partial class MainScene : Control
 
             if (@event is InputEventMouse) return;
             panelStack.HandleInput(@event);
+            GetViewport().SetInputAsHandled();
+            return;
+        }
+
+        if (HandleHeldButton(@event, "ToggleSettings", JoyButton.Start, ref startPressedTime, StartHasHold, ToggleStartMenu)
+            || HandleHeldButton(@event, "Select", JoyButton.A, ref selectPressedTime, SelectHasHold, OnPlayDownloadButtonPressed))
+        {
             GetViewport().SetInputAsHandled();
             return;
         }
@@ -3358,6 +3506,8 @@ public partial class MainScene : Control
         InputHandler?.UpdateEmulatorCloseHold();
 
         ulong currentTime = Time.GetTicksMsec();
+
+        OpenHeldButtonMenus(currentTime);
 
         if (rightBumperPressedTime > 0 && currentTime - rightBumperPressedTime >= 250)
         {

@@ -1,3 +1,21 @@
+RomBox - Version 1.6.16 Changelog
+
+✨ New Features
+
+    One Press Installs Everything: Press A on a game that isn't installed and RomBox installs its emulator if you don't have it, then downloads the game. It first checks that the game is on the server and that there is enough space.
+
+    Choose How To Play: A game with a recomp asks how you want to play it. The list marks each choice as Emulator or Recomp and shows which ones are installed. Tick the box to keep your choice for that game.
+
+    Hold A To Choose Again: Hold A on a game with a recomp to open that list again.
+
+    Hold Start For Recomp Settings: Hold Start on a game with a recomp to open its settings. They appear after the first Play has set the recomp up.
+
+    Updates Before You Play: When your emulator or recomp has a newer version, RomBox asks before the game starts. If you play without updating, it asks about that one again after a week.
+
+🐛 Fixes
+
+    In-Game Menu With Several Controllers: Another controller, such as a racing wheel, no longer stops you from moving up or down in the menu over a game.
+
 RomBox - Version 1.6.15 Changelog
 
 🔧 Changes

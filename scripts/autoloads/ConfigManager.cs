@@ -612,6 +612,16 @@ public partial class ConfigManager : Node
             }
         }
 
+        updatesPutOff.Clear();
+
+        if (configurationFile.HasSection(UpdatesPutOffSection))
+        {
+            foreach (string key in configurationFile.GetSectionKeys(UpdatesPutOffSection))
+            {
+                updatesPutOff[key] = (double)configurationFile.GetValue(UpdatesPutOffSection, key);
+            }
+        }
+
         if (configurationFile.HasSection("PreferredEmulators"))
         {
             foreach (string key in configurationFile.GetSectionKeys("PreferredEmulators"))
@@ -758,6 +768,11 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("Library", "ScrapeArtwork", ScrapeArtwork);
         configurationFile.SetValue("Library", "ScrapeGameInfo", ScrapeGameInfo);
         configurationFile.SetValue("Setup", "Complete", SetupComplete);
+
+        foreach (var putOff in updatesPutOff)
+        {
+            configurationFile.SetValue(UpdatesPutOffSection, putOff.Key, putOff.Value);
+        }
 
         if (PreferredEmulators != null)
         {
@@ -942,6 +957,23 @@ public partial class ConfigManager : Node
 
     public const string PlayWithEmulator = "emulator";
     public const string PlayWithRecompPrefix = "recomp:";
+
+    private const string UpdatesPutOffSection = "UpdatesPutOff";
+    private const double UpdateQuestionPauseDays = 7;
+    private readonly System.Collections.Generic.Dictionary<string, double> updatesPutOff = new System.Collections.Generic.Dictionary<string, double>();
+
+    // Play asks about an update of the same emulator or recomp once a week at most. Some emulators
+    // have a new build every day.
+    public bool MayAskAboutUpdate(string name)
+    {
+        return !updatesPutOff.TryGetValue(name, out double putOffAt) || Time.GetUnixTimeFromSystem() - putOffAt > UpdateQuestionPauseDays * 86400 || putOffAt > Time.GetUnixTimeFromSystem();
+    }
+
+    public void PutOffUpdate(string name)
+    {
+        updatesPutOff[name] = Time.GetUnixTimeFromSystem();
+        SaveConfig();
+    }
 
     public string GetPlayWithChoice(int gameId)
     {

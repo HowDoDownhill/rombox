@@ -218,7 +218,8 @@ public static class RecompInstaller
     // through with a mouse and keyboard.
     public static bool DownloadIsInstaller(CatalogRecomp recomp)
     {
-        RecompReleaseFile releaseFile = recomp == null ? null : ChooseReleaseFile(recomp, out _);
+        // The kits on the player's own server set themselves up, whatever their files are named.
+        RecompReleaseFile releaseFile = recomp == null || recomp.FromServer ? null : ChooseReleaseFile(recomp, out _);
         return releaseFile != null && LooksLikeInstaller(releaseFile.FileName);
     }
 
@@ -312,7 +313,7 @@ public static class RecompInstaller
                 return false;
             }
 
-            appInstance.downloadManager?.ReportExternalTransferStage(transfer, LooksLikeInstaller(releaseFile.FileName) ? "Finish the installer" : "Unpacking");
+            appInstance.downloadManager?.ReportExternalTransferStage(transfer, DownloadIsInstaller(recomp) ? "Finish the installer" : "Unpacking");
             string unpackedRoot = await UnpackAsync(appInstance, recomp, downloadPath, releaseFile.FileName, stagingPath);
 
             if (unpackedRoot == null)

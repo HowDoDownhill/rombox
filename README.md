@@ -99,7 +99,9 @@ each button does right now.
 | Action | Controller | Keyboard |
 |---|---|---|
 | Move | D-pad or left stick | Arrow keys |
-| Play, download or confirm | A | Enter |
+| Play, install or confirm | A | Enter |
+| Choose between emulator and recomps | Hold A on a game with a recomp | |
+| Recomp settings | Hold Start on a game with a recomp that is set up | |
 | Back | B | Escape (in menus) |
 | Previous or next system | LB or RB | Page Up or Page Down |
 | Pick a system from a list | Hold RB | |
@@ -133,8 +135,10 @@ menu is open. Dolphin starts in borderless fullscreen so the menu can show over 
 
 ## Playing games
 
-Select a game and press **A**. The first press does whatever is needed next: install the
-emulator, download the game, then play it. Progress shows on the Downloads page (**Y**).
+Select a game and press **A**. RomBox installs the emulator if it is missing, then downloads the
+game. Press **A** again to play. Progress shows on the Downloads page (**Y**).
+
+A game with a recomp asks whether to use the emulator or the recomp. Hold **A** to choose again.
 
 To leave a game, hold **View** for two seconds. You can change this combination in
 **Settings > Input Settings**.

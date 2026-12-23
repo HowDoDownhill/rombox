@@ -2477,7 +2477,8 @@ public partial class EmulatorManager : Node
         }
     }
 
-    public async Task InstallEmulator(string emulatorName, ReleaseOption selectedRelease = null)
+    // True once the emulator is installed, or handed to Android's own installer.
+    public async Task<bool> InstallEmulator(string emulatorName, ReleaseOption selectedRelease = null)
     {
         var emulatorMetadata = LoadEmulatorMetadataFromDisk(emulatorName);
 
@@ -2485,20 +2486,20 @@ public partial class EmulatorManager : Node
         {
             GD.PrintErr($"Emulator recipe not found for: {emulatorName}");
             EmitSignal(SignalName.EmulatorInstallationCompleted, emulatorName, false);
-            return;
+            return false;
         }
 
         if (IsEmulatorRunning)
         {
             GD.PrintErr($"Cannot install {emulatorName} while an emulator is running. Close it and try again.");
             EmitSignal(SignalName.EmulatorInstallationCompleted, emulatorName, false);
-            return;
+            return false;
         }
 
         if (!installingEmulators.Add(emulatorName))
         {
             GD.Print($"{emulatorName} is already being installed.");
-            return;
+            return false;
         }
 
         string currentOperatingSystem = OS.GetName().ToLower();
@@ -2515,7 +2516,7 @@ public partial class EmulatorManager : Node
 
             installingEmulators.Remove(emulatorName);
             EmitSignal(SignalName.EmulatorInstallationCompleted, emulatorName, false);
-            return;
+            return false;
         }
 
         if (AndroidApps.IsAvailable && emulatorMetadata.AndroidPlayStore && ShouldInstallFromPlayStore(emulatorMetadata)
@@ -2524,7 +2525,7 @@ public partial class EmulatorManager : Node
             GD.Print($"[Android] opened the Play Store listing for {emulatorMetadata.Name}.");
             installingEmulators.Remove(emulatorName);
             EmitSignal(SignalName.EmulatorInstallationCompleted, emulatorName, true);
-            return;
+            return true;
         }
 
         try
@@ -2543,6 +2544,7 @@ public partial class EmulatorManager : Node
 
             installingEmulators.Remove(emulatorName);
             EmitSignal(SignalName.EmulatorInstallationCompleted, emulatorName, installationSucceeded);
+            return installationSucceeded;
         }
 
         catch (Exception exception)
@@ -2550,6 +2552,7 @@ public partial class EmulatorManager : Node
             GD.PrintErr($"Exception during install: {exception.Message}");
             installingEmulators.Remove(emulatorName);
             EmitSignal(SignalName.EmulatorInstallationCompleted, emulatorName, false);
+            return false;
         }
     }
 
