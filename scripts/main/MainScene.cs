@@ -312,8 +312,8 @@ public partial class MainScene : Control
         UpdaterHandler.InitUpdater();
         ApplyTheme();
 
-        PageLook.Bar(this, "Background/VBoxContainer/HeaderContainer/Panel");
-        PageLook.Bar(this, "Background/VBoxContainer/FooterButtonsContainer/Panel");
+        PageLook.Bar(this, "Background/VBoxContainer/HeaderContainer/Panel", top: true);
+        PageLook.Bar(this, "Background/VBoxContainer/FooterButtonsContainer/Panel", top: false);
         PageLook.Surface(this, "Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel");
         PageLook.Surface(this, "Background/VBoxContainer/DownloadsPageContainer/DownloadsPage");
         PageLook.Surface(this, "Background/VBoxContainer/SettingsMenuContainer/HBoxContainer/SettingsTreePanel");

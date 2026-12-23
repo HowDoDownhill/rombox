@@ -24,10 +24,10 @@ public partial class SystemJumpPopup : UiPanel
         ZIndex = 200;
 
         var margin = new MarginContainer();
-        margin.AddThemeConstantOverride("margin_left", 30);
-        margin.AddThemeConstantOverride("margin_top", 30);
-        margin.AddThemeConstantOverride("margin_right", 30);
-        margin.AddThemeConstantOverride("margin_bottom", 30);
+        margin.AddThemeConstantOverride("margin_left", 30 - GridPad);
+        margin.AddThemeConstantOverride("margin_top", 30 - GridPad);
+        margin.AddThemeConstantOverride("margin_right", 30 - GridPad);
+        margin.AddThemeConstantOverride("margin_bottom", 30 - GridPad);
         ContentRoot.AddChild(margin);
 
         // The grid sits in a scroll area, so a long console list stays on screen.
@@ -42,11 +42,25 @@ public partial class SystemJumpPopup : UiPanel
         gridContainer.Columns = MinColumns;
         gridContainer.AddThemeConstantOverride("h_separation", ColumnGap);
         gridContainer.AddThemeConstantOverride("v_separation", RowGap);
-        scrollContainer.AddChild(gridContainer);
+
+        // Room around the grid, so the scroll area doesn't cut the raised tile or its shadow.
+        var gridRoom = new MarginContainer();
+        foreach (string side in new[] { "margin_left", "margin_top", "margin_right", "margin_bottom" })
+        {
+            gridRoom.AddThemeConstantOverride(side, GridPad);
+        }
+
+        gridRoom.AddChild(gridContainer);
+        scrollContainer.AddChild(gridRoom);
     }
 
     private static readonly Vector2 TileSize = new Vector2(180, 200);
     private const int TileInset = 16;
+    private const int GridPad = 14;
+
+    // The selected tile rises a little over its neighbours, as a game card does.
+    private const float LiftScale = 1.06f;
+    private const float LiftDuration = 0.12f;
     private const int ColumnGap = 20;
     private const int RowGap = 12;
     private const int MinColumns = 5;
@@ -85,8 +99,31 @@ public partial class SystemJumpPopup : UiPanel
         float shownTall = scrolls ? rowsThatFit * TileSize.Y + (rowsThatFit - 1) * RowGap : gridTall;
 
         scrollContainer.VerticalScrollMode = scrolls ? ScrollContainer.ScrollMode.Auto : ScrollContainer.ScrollMode.Disabled;
-        scrollContainer.CustomMinimumSize = new Vector2(gridWide + (scrolls ? ScrollBarRoom : 0), shownTall);
+        scrollContainer.CustomMinimumSize = new Vector2(gridWide + (scrolls ? ScrollBarRoom : 0) + GridPad * 2, shownTall + GridPad * 2);
         scrollContainer.ScrollVertical = 0;
+    }
+
+    // The selected tile: a lighter face with a soft shadow under it.
+    private static StyleBoxFlat RaisedStyle()
+    {
+        StyleBoxFlat style = Ui.Box(Appearance.IsLight ? new Color(1, 1, 1) : Ui.SurfaceHi);
+        style.ShadowColor = new Color(0, 0, 0, Appearance.IsLight ? 0.18f : 0.45f);
+        style.ShadowSize = 12;
+        style.ShadowOffset = new Vector2(0, 5);
+        return style;
+    }
+
+    private static void Lift(Button tile, bool up)
+    {
+        if (!IsInstanceValid(tile) || !tile.IsInsideTree())
+        {
+            return;
+        }
+
+        tile.PivotOffset = tile.Size * 0.5f;
+        tile.ZIndex = up ? 1 : 0;
+        tile.CreateTween().SetTrans(Tween.TransitionType.Cubic).SetEase(Tween.EaseType.Out)
+            .TweenProperty(tile, "scale", up ? new Vector2(LiftScale, LiftScale) : Vector2.One, LiftDuration);
     }
 
     public void Populate(List<GameSystem> systems, int currentIndex = 0)
@@ -107,6 +144,11 @@ public partial class SystemJumpPopup : UiPanel
             var entryBtn = new Button();
             entryBtn.CustomMinimumSize = TileSize;
             entryBtn.ThemeTypeVariation = "ListButton";
+            entryBtn.AddThemeStyleboxOverride("normal", Ui.Box(Ui.Surface));
+            entryBtn.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi));
+            entryBtn.AddThemeStyleboxOverride("focus", RaisedStyle());
+            entryBtn.FocusEntered += () => Lift(entryBtn, true);
+            entryBtn.FocusExited += () => Lift(entryBtn, false);
 
             var vbox = new VBoxContainer();
             vbox.SetAnchorsAndOffsetsPreset(LayoutPreset.FullRect, LayoutPresetMode.Minsize, TileInset);
