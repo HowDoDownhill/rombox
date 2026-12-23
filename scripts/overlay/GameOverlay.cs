@@ -57,7 +57,10 @@ public partial class GameOverlay : Node
     private Action afterButtonsReleased;
     private double releaseWaitSeconds;
     private readonly HashSet<JoyButton> buttonsDownLastFrame = new HashSet<JoyButton>();
-    private int stickDirectionLastFrame;
+
+    // Each controller by itself: a racing wheel's pedals rest at the end of an axis, which reads as a
+    // stick held up or down for as long as the wheel is plugged in.
+    private readonly Dictionary<int, int> stickDirectionLastFrame = new Dictionary<int, int>();
 
     // --overlay-test opens the menu a few seconds into a game, so it can be checked without a controller.
     private bool openMenuForTest;
@@ -615,14 +618,14 @@ public partial class GameOverlay : Node
             return;
         }
 
-        int stickDirection = StickDirection();
+        int stickDirection = NewStickDirection();
 
-        if (Pressed(JoyButton.DpadUp) || (stickDirection < 0 && stickDirectionLastFrame >= 0))
+        if (Pressed(JoyButton.DpadUp) || stickDirection < 0)
         {
             Select((selectedItem + items.Count - 1) % items.Count);
         }
 
-        else if (Pressed(JoyButton.DpadDown) || (stickDirection > 0 && stickDirectionLastFrame <= 0))
+        else if (Pressed(JoyButton.DpadDown) || stickDirection > 0)
         {
             Select((selectedItem + 1) % items.Count);
         }
@@ -636,8 +639,6 @@ public partial class GameOverlay : Node
         {
             Resume();
         }
-
-        stickDirectionLastFrame = stickDirection;
     }
 
     private void Select(int index)
@@ -655,24 +656,26 @@ public partial class GameOverlay : Node
         }
     }
 
-    private static int StickDirection()
+    // Up (-1) or down (1) when a controller's stick went there since the last frame, else 0.
+    private int NewStickDirection()
     {
         foreach (int device in Input.GetConnectedJoypads())
         {
-            float vertical = Input.GetJoyAxis(device, JoyAxis.LeftY);
+            int direction = StickDirection(device);
 
-            if (vertical <= -StickDown)
+            if (direction != 0 && direction != stickDirectionLastFrame.GetValueOrDefault(device))
             {
-                return -1;
-            }
-
-            if (vertical >= StickDown)
-            {
-                return 1;
+                return direction;
             }
         }
 
         return 0;
+    }
+
+    private static int StickDirection(int device)
+    {
+        float vertical = Input.GetJoyAxis(device, JoyAxis.LeftY);
+        return vertical <= -StickDown ? -1 : vertical >= StickDown ? 1 : 0;
     }
 
     private bool Pressed(JoyButton button)
@@ -718,7 +721,12 @@ public partial class GameOverlay : Node
             }
         }
 
-        stickDirectionLastFrame = StickDirection();
+        stickDirectionLastFrame.Clear();
+
+        foreach (int device in Input.GetConnectedJoypads())
+        {
+            stickDirectionLastFrame[device] = StickDirection(device);
+        }
     }
 
     // ---- Building the window ----
