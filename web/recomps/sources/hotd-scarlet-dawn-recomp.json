@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "davidptrssvea/HOTD-Scarlet-Dawn-recomp",
   "name": "HOTD-Scarlet-Dawn-recomp",
-  "game": "House of The Dead Scarlet Dawn",
-  "origin": null,
+  "game": "The House of the Dead: Scarlet Dawn",
+  "origin": "arcade",
   "igdb": null,
   "found": {
     "where": [
@@ -24,5 +24,5 @@
     ],
     "topics": []
   },
-  "waiting": "console unknown"
+  "listed_by": "recomplauncher"
 }

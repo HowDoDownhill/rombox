@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "nacholuver1/Kessen1-Recomp",
+  "name": "Kessen PC",
+  "game": "Kessen",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Kessen (PS2) static recompilation to native PC, built with PS2Recomp. Bring your own disc. AI-assisted.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v1.1.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Kessen1PC-1.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

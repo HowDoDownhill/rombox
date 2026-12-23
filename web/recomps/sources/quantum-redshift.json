@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "DraftmanCorp/Quantum-Redshift",
+  "name": "Quantum-Redshift",
+  "game": "Quantum Redshift",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native PC recompilation project for Quantum Redshift (2002), originally released for Xbox.",
+    "license": "MIT",
+    "stars": 7,
+    "topics": [],
+    "release": "0.1.8",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Quantum.RedCompShift.0.1.8.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

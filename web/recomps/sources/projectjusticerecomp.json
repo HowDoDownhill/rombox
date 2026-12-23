@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Mcm190/ProjectJusticeRecomp",
+  "name": "Project Justice Recompiled",
+  "game": "Project Justice",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Project Justice (Dreamcast) for Windows and Linux. Requires your own disc dump. Contains no game code or data.",
+    "license": "GPL-2.0",
+    "stars": 4,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "ProjectJusticeRecomp-1.0.0-windows-x64.zip",
+      "linux": "ProjectJusticeRecomp-1.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

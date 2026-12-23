@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Gowzers/FantavisionRecomp",
+  "name": "FantavisionRecomp",
+  "game": "FantaVision",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fantavision (PS2) as a native Windows game, recompiled on your PC from your own disc. Unofficial fan project.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "FantavisionRecomp-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
