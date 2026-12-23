@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
 using System.Linq;
 using System.Text.Json;
@@ -248,10 +249,84 @@ public static class RecompSettings
         return section;
     }
 
-    // The value a setting has now: the player's pick, or its default. Null when the game decides.
+    // The value a setting has now: the player's pick, or what the game's settings file holds, or its
+    // default. Null when the game decides, or when its file holds a value the list lacks.
     public static string CurrentValue(RecompSetting setting, Dictionary<string, string> picks)
     {
-        return picks.TryGetValue(setting.Id, out string pick) && setting.Choices.Any(choice => choice.Value == pick) ? pick : setting.Default;
+        if (picks.TryGetValue(setting.Id, out string pick) && setting.Choices.Any(choice => choice.Value == pick))
+        {
+            return pick;
+        }
+
+        if (setting.SendDefault || setting.IniFile == null || ReadFromFile(setting.IniFile, setting.IniKey) is not string written)
+        {
+            return setting.Default;
+        }
+
+        return setting.Choices.FirstOrDefault(choice => SameText(setting.TextFor(choice.Value), written)).Value;
+    }
+
+    // The value of a key, given as key or section/key, in an ini or TOML file. Null without the file or the key.
+    private static string ReadFromFile(string path, string key)
+    {
+        try
+        {
+            if (!File.Exists(path))
+            {
+                return null;
+            }
+
+            int slash = key.LastIndexOf('/');
+            string wantedSection = slash < 0 ? "" : key.Substring(0, slash);
+            string name = key.Substring(slash + 1);
+            string section = "";
+
+            foreach (string line in File.ReadLines(path).Select(line => line.Trim()))
+            {
+                if (line.StartsWith('[') && line.EndsWith(']'))
+                {
+                    section = line.Trim('[', ']').Trim();
+                    continue;
+                }
+
+                int equals = line.IndexOf('=');
+
+                if (equals > 0 && line[0] != '#' && line[0] != ';' && SameSection(section, wantedSection)
+                    && string.Equals(line.Substring(0, equals).Trim().Trim('"'), name, StringComparison.OrdinalIgnoreCase))
+                {
+                    return WithoutComment(line.Substring(equals + 1).Trim());
+                }
+            }
+        }
+
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            Godot.GD.PrintErr($"[Recomps] {path} can't be read: {exception.Message}");
+        }
+
+        return null;
+    }
+
+    private static bool SameSection(string one, string other) => string.Equals(one.Replace('/', '.'), other.Replace('/', '.'), StringComparison.OrdinalIgnoreCase);
+
+    private static string WithoutComment(string value)
+    {
+        if (value.StartsWith('"') && value.IndexOf('"', 1) is int end && end > 0)
+        {
+            return value.Substring(1, end - 1);
+        }
+
+        int comment = value.IndexOfAny(new[] { '#', ';' });
+        return comment > 0 && char.IsWhiteSpace(value[comment - 1]) ? value.Substring(0, comment).TrimEnd() : value;
+    }
+
+    // 60 and 60.0 are the same value, and so are True and true.
+    private static bool SameText(string one, string other)
+    {
+        one = one.Trim().Trim('"');
+        return string.Equals(one, other, StringComparison.OrdinalIgnoreCase)
+            || (double.TryParse(one, NumberStyles.Float, CultureInfo.InvariantCulture, out double first)
+                && double.TryParse(other, NumberStyles.Float, CultureInfo.InvariantCulture, out double second) && first == second);
     }
 
     // Whether this one waits for another setting, which has another value now. It can be changed when

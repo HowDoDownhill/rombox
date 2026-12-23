@@ -1836,9 +1836,7 @@ public partial class MainScene : Control
 
     private static string DescribeSetting(RecompSetting setting, Dictionary<string, string> picks)
     {
-        return picks.TryGetValue(setting.Id, out string pick) ? setting.NameOf(pick)
-            : setting.Default != null ? setting.NameOf(setting.Default)
-            : GamesOwnSetting;
+        return RecompSettings.CurrentValue(setting, picks) is string value ? setting.NameOf(value) : GamesOwnSetting;
     }
 
     // Asks for the value of one setting. A setting the game can also change itself has a choice
