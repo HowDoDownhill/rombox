@@ -1,3 +1,19 @@
+RomBox - Version 1.6.15 Changelog
+
+🔧 Changes
+
+    Raised Bars: The top and bottom bars are rounded panels that sit a little in from the edges of the screen, like the pages between them.
+
+    Selection Rises In Place: The highlight no longer slides from one item to the next. The item you move to rises with a soft shadow under it. This covers menus, settings, the Installs list and the game list.
+
+    Cleaner Buttons: Tiles in the system jump menu, the keys of the on-screen keyboard and buttons such as Cancel have no outline of their own. Only the selected one is raised.
+
+    System Jump Menu: The selected system lifts a little, the way game covers do.
+
+🐛 Fixes
+
+    Start Menu Highlight: The highlight in the start menu keeps its rounded corners on both sides.
+
 RomBox - Version 1.6.14 Changelog
 
 ✨ New Features
