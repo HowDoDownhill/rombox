@@ -572,6 +572,12 @@ public partial class MainScene : Control
             GD.Print($"[Recomps] plan {recompId}: online play {(record.OnlinePlay ? "on" : "off")}{(record.OnlineChoice == null ? ", as nobody has changed it" : ", as the player set it")}");
         }
 
+        if (plan.Settings.Count > 0)
+        {
+            Dictionary<string, string> picks = RecompSettings.ReadPicks(plan.SettingsFolder, plan.ModeId);
+            GD.Print($"[Recomps] plan {recompId}: settings: {string.Join(" | ", plan.Settings.Select(setting => $"{setting.Name}: {DescribeSetting(setting, picks)}"))}");
+        }
+
         Show("start", plan.Start);
         GD.Print($"[Recomps] plan {recompId}: exit messages for codes {string.Join(", ", plan.ExitMessages.Keys)}");
         return failure == null;
