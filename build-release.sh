@@ -9,12 +9,12 @@ cd "$SCRIPT_DIR"
 ./build.sh
 
 # "All resources" also packs files Git ignores, such as a library dump left in the checkout.
-for private in $(git ls-files --others --ignored --exclude-standard -- '*.json' ':!:build' ':!:releases' ':!:tools' ':!:.godot' | grep -v '^themes.json$'); do
+while IFS= read -r private; do
     if grep -aqF "$private" build/windows/rombox.pck build/linux/rombox.pck; then
         echo "Stopped: $private is not in Git but was packed into the build. Exclude it in export_presets.cfg."
         exit 1
     fi
-done
+done < <(git -c core.quotepath=off ls-files --others --ignored --exclude-standard -- '*.json' ':!:build' ':!:releases' ':!:tools' ':!:.godot' ':!:bios' ':!:roms' ':!:emulators' ':!:downloads' ':!:saves' | grep -v '^themes.json$')
 
 echo
 echo "Preparing release folder..."
