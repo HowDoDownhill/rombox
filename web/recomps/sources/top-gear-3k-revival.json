@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "v3rtexart/top-gear-3k-revival",
+  "name": "top-gear-3k-revival",
+  "game": "Top Gear 3000",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC version of the 1995 SNES racer Top Gear 3000. Bring your own ROM. Early release, may contain bugs.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.9.3",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "TopGear3KRevival-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

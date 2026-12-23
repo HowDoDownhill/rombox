@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "gomualbe/reshadows",
+  "name": "reshadows",
+  "game": "Tenchu: Shadow Assassins",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tenchu: Shadow Assassins (PSP) static recompilation to native PC — Windows, Linux/Steam Deck, macOS",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [
+      "recomp"
+    ],
+    "release": "v0.1.0",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "ReShadows-v0.1.0-Windows-x64.zip",
+      "linux": "ReShadows-v0.1.0-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

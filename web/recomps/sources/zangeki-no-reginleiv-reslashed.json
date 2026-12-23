@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LUCKYnWILD/Zangeki-no-Reginleiv-ReSlashed",
+  "name": "Zangeki-no-Reginleiv-ReSlashed",
+  "game": "Zangeki no Reginleiv",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Sandlot's 2010 Wii game Zangeki no Reginleiv for Windows PC. The game's PowerPC program is translated from your own disc into C and compiled into a native Windows program, with 4K visuals, a steady 60 fps, gamepad and keyboard-and-mouse controls, and real Wii Remotes through a Mayflash DolphinBar.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.2.0",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "Zangeki-no-Reginleiv-ReSlashed-v0.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "ihideandseek/SW-Snowboarding-Recomp",
+  "name": "SW-Snowboarding-Recomp",
+  "game": "Shaun White Snowboarding",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Shaun White Snowboarding (Xbox 360) on PC. Supports the retail and Target Limited Edition discs. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [
+      "pc-port",
+      "recompilation",
+      "shaun-white-snowboarding",
+      "snowboarding",
+      "static-recompilation",
+      "xbox-360"
+    ],
+    "release": "v1.0.0",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "SW-Snowboarding-Recomp-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

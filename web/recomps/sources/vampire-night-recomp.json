@@ -1,9 +1,9 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "davidptrssvea/Vampire-Night-Recomp",
   "name": "Vampire-Night-Recomp",
-  "game": null,
-  "origin": null,
+  "game": "Vampire Night",
+  "origin": "arcade",
   "igdb": null,
   "found": {
     "where": [
@@ -22,5 +22,5 @@
     "flags": [],
     "topics": []
   },
-  "waiting": "game unknown"
+  "listed_by": "recomplauncher"
 }
