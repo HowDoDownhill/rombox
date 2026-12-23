@@ -274,7 +274,7 @@ public partial class GameRequestPanel : UiPanel
 
         foreach (Button key in keys)
         {
-            key.AddThemeStyleboxOverride("normal", Ui.Box(Ui.Surface));
+            key.RemoveThemeStyleboxOverride("normal");
             key.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi));
         }
 
