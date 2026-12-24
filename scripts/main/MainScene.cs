@@ -1888,7 +1888,9 @@ public partial class MainScene : Control
         }
 
         int current = setting.Choices.FindIndex(choice => choice.Value == RecompSettings.CurrentValue(setting, RecompSettings.ReadPicks(folder, setting.ModeId)));
-        int answer = await overlays.ChooseAsync(setting.Name, choices, selected: Math.Max(current, 0));
+        // With nothing picked the list opens on "Set in the Game", so one press changes nothing.
+        int opensOn = current >= 0 ? current : setting.SendDefault ? 0 : choices.Count - 1;
+        int answer = await overlays.ChooseAsync(setting.Name, choices, selected: opensOn);
 
         if (answer < 0)
         {
