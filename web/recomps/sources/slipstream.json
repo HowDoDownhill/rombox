@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Santorayo3/slipstream",
+  "name": "slipstream",
+  "game": "Slipstream 5000",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of Slipstream 5000 with Unity",
+    "license": null,
+    "stars": 5,
+    "topics": [],
+    "release": "first-release",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Slipstream_Win.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

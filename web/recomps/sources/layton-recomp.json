@@ -1,0 +1,37 @@
+{
+  "status": "listed",
+  "repo": "adriadam10/layton-recomp",
+  "name": "layton-recomp",
+  "game": "Professor Layton vs. Phoenix Wright: Ace Attorney",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Professor Layton vs. Phoenix Wright: Ace Attorney (3DS) recompiled to run natively on Windows and Linux, with its own Vulkan renderer",
+    "license": "EUPL-1.2",
+    "stars": 2,
+    "topics": [
+      "3ds",
+      "ace-attorney",
+      "linux",
+      "native-port",
+      "professor-layton",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "release": "v1.1.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "layton-recomp-1.1.0-windows-x86_64.zip",
+      "linux": "layton-recomp-1.1.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

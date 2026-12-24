@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "SomeoneIsWorking/psx-crash",
+  "name": "psx-crash",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Crash Bandicoot 1, 2 and Warped on PC with widescreen, higher resolution and 60 fps. Work in progress. Bring your own discs.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.3.6",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "Crash_Bandicoot_Revamped_Collection-v0.3.6-windows-x86_64.zip",
+      "linux": "Crash_Bandicoot_Revamped_Collection-v0.3.6-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

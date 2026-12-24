@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Buyukcaglar/jungle-strike",
+  "name": "Jungle Strike 64bit",
+  "game": "Jungle Strike",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Jungle Strike (DOS and Genesis) as a native 64-bit Windows program, by static recompilation. In development. Bring your own game file.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Jungle-Strike-v1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

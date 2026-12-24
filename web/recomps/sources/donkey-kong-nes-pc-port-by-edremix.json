@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "edremix/Donkey-Kong-NES-PC-Port-by-edremix",
+  "name": "Donkey-Kong-NES-PC-Port-by-edremix",
+  "game": "Donkey Kong",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native NES recompilation PC port for Donkey Kong (World Rev. 1 and Original Edition). ROM files are not included; RetroAchievements supported.",
+    "license": null,
+    "stars": 1,
+    "topics": [],
+    "release": "v1.1.0",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "DonkeyKongNES-v1.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

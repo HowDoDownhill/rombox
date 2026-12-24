@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "CaduGimenes/phalanx",
+  "name": "phalanx",
+  "game": "Spartan: Total Warrior",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompilation of Spartan: Total Warrior for PC",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "topics": [],
+    "release": "v2.0.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Phalanx-2.0.0-windows-x86_64.zip",
+      "linux": "Phalanx-2.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of ze-castro/spartan-total-warrior-recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

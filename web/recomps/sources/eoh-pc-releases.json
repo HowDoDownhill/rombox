@@ -1,0 +1,37 @@
+{
+  "status": "listed",
+  "repo": "screambl00dyg0re/eoh-pc-releases",
+  "name": "eoh-pc-releases",
+  "game": "JoJo's Bizarre Adventure: Eyes of Heaven",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Heaven's Requiem: unofficial PC port of JoJo's Bizarre Adventure: Eyes of Heaven (PS4). Native on Windows, 60 FPS, online multiplayer with rollback netcode. No game files included.",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "topics": [
+      "eyes-of-heaven",
+      "fighting-game",
+      "game-preservation",
+      "jojo",
+      "jojos-bizarre-adventure",
+      "native-port",
+      "pc-port",
+      "ps4",
+      "rollback-netcode",
+      "vulkan"
+    ],
+    "release": "v0.1.0-beta.6",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "EyesOfHeaven-PC-v0.1.0-beta.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

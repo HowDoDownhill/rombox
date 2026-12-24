@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "voodatari/Xenon2-Enhanced-Recomp",
+  "name": "Xenon2-Enhanced-Recomp",
+  "game": "Xenon 2: Megablast",
+  "origin": "amiga",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Xenon 2 Megablast (Amiga) static recompile: two real players, low latency, automatic Megablast soundtrack. Based on xenon2-recomp.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "topics": [],
+    "release": "v1.0.3",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "Xenon2-Enhanced-Recomp-1.0.3-windows-x64.zip",
+      "linux": "Xenon2-Enhanced-Recomp-1.0.3-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

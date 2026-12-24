@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "muhammadraihansbq-sty/ArcadeStage5-native",
+  "name": "ArcadeStage5-native",
+  "game": "Initial D Arcade Stage 5",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Windows PC port launcher for Initial D Arcade Stage 5 EXP 2.0. Play your own arcade dump on PC via Linux Loader with offline card saves, timer patch, custom music, full tune, and one-click GitHub updates. No game data included.",
+    "license": null,
+    "stars": 6,
+    "topics": [],
+    "release": "v0.3.8.3",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "AS5Launcher-Port-0.3.8.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

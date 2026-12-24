@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "VictorMarcinschi/the-conduit-recomp",
+  "name": "the-conduit-recomp",
+  "game": "The Conduit",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of The Conduit (Wii) to native Windows x64 + Vulkan. No game data included.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "TheConduitRecomp-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

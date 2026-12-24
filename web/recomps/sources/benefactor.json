@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/benefactor",
+  "name": "benefactor",
+  "game": "Benefactor",
+  "origin": "amiga",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Benefactor (1994, Amiga) as a native game for Windows, Linux, macOS, Android and the browser: widescreen, save states, rewind. Bring your own disks.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.10.1",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Benefactor-windows-x86_64.zip",
+      "linux": "Benefactor-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

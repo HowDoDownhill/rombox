@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "SomeoneIsWorking/zelda3d-revamped",
+  "name": "zelda3d-revamped",
+  "game": null,
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Zelda 3D: Revamped — Ocarina of Time 3D and Majora's Mask 3D at 60 fps with single screen, cutscene skip, 3D stairs and QoL, from your own dumps",
+    "license": "MIT",
+    "stars": 8,
+    "topics": [],
+    "release": "v0.12.1",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "zelda3d-revamped-windows-x86_64.zip",
+      "linux": "zelda3d-revamped-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

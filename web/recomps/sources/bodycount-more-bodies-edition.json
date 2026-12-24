@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "linkssy2/Bodycount-More-Bodies-Edition",
+  "name": "Bodycount-More-Bodies-Edition",
+  "game": "Bodycount",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native PC recompilation of Bodycount for Windows and Linux",
+    "license": null,
+    "stars": 9,
+    "topics": [],
+    "release": "v0.1.2",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Bodycount-More-Bodies-Edition-Windows.zip",
+      "linux": "Bodycount-More-Bodies-Edition-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

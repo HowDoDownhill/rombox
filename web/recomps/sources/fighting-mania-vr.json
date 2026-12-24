@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "CorrieDivitt/Fighting-Mania-VR",
+  "name": "Fighting-Mania-VR",
+  "game": "Fighting Mania: Fist of the North Star",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fighting Mania Fist of the North Star in VR",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.40",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "FightingManiaVR-v0.40-Windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

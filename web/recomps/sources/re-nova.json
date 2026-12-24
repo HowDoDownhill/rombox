@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "vita-recomps/Re-NOVA",
+  "name": "Re:NOVA",
+  "game": "Phantasy Star Nova",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native port of Phantasy Star Nova (PS Vita, v1.05)",
+    "license": "NOASSERTION",
+    "stars": 6,
+    "topics": [],
+    "release": "v0.2.2",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "re-nova-v0.2.2-windows.zip",
+      "linux": "re-nova-v0.2.2-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

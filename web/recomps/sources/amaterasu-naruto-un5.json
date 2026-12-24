@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "benhuroliveira8-gif/amaterasu-naruto-un5",
+  "name": "amaterasu-naruto-un5",
+  "game": "Naruto Shippuden: Ultimate Ninja 5",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Porte de fã, não oficial, de Naruto Shippuden: Ultimate Ninja 5 para PC. Não contém o jogo: precisa do seu próprio disco.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0.6-beta",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Amaterasu-1.0.6-beta-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

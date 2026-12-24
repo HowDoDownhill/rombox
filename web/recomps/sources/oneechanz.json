@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "d4rksp4rt4n/OneeChanZ",
+  "name": "OneeChanZ",
+  "game": "Onechanbara Z: Kagura",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation port of Onechanbara Z Kagura (Xbox 360) built on ReXGlue",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [],
+    "release": "setup-v1.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "OneeChanZSetup_v1.0.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

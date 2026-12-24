@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "patxetes/gng-recomp",
+  "name": "gng-recomp",
+  "game": "Ghosts 'n Goblins",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Linux port of the arcade Ghosts'n Goblins (Capcom, 1985), statically recompiled from the original 6809 code",
+    "license": "GPL-3.0",
+    "stars": 13,
+    "topics": [],
+    "release": "v2026.12.22-4",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "gng-recomp-2026.12.22-4-Windows-x64.zip",
+      "linux": "gng-recomp-2026.12.22-4-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

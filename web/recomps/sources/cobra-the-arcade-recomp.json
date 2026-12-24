@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "davidptrssvea/Cobra-The-Arcade-Recomp",
+  "name": "Cobra-The-Arcade-Recomp",
+  "game": "Cobra The Arcade",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows x64 recompilation project for Cobra The Arcade (CBR2 World Ver. B). Requires your own arcade dumps and BIOS.",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "topics": [],
+    "release": "v0.2.0-rc8",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Cobra-The-Arcade-RC8-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}
