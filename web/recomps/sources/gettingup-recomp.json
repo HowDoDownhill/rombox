@@ -1,0 +1,42 @@
+{
+  "status": "listed",
+  "repo": "BuiiBuii1/GettingUp-Recomp",
+  "name": "GettingUp-Recomp",
+  "game": "Marc Ecko's Getting Up: Contents Under Pressure",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of Marc Ecko's Getting Up (original Xbox): true widescreen, high frame rates, modern controllers, your own iPod songs and Discord status. Bring your own copy of the game.",
+    "license": null,
+    "stars": 2,
+    "topics": [
+      "game-preservation",
+      "getting-up",
+      "linux",
+      "marc-ecko",
+      "original-xbox",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "steam-deck",
+      "widescreen",
+      "windows",
+      "xbox"
+    ],
+    "release": "v1.3.0",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "GettingUp.zip",
+      "linux": "GettingUp-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

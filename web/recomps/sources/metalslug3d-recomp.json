@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "MrBrentSke/MetalSlug3D-Recomp",
+  "name": "MetalSlug3D-Recomp",
+  "game": "Metal Slug",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows version of Metal Slug 3D (PS2) with new graphics and a mod menu. Bring your own disc. Made possible by MrBrentSke.",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "MetalSlug3D-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/hotel-luigi-recomp",
+  "name": "hotel-luigi-recomp",
+  "game": "Luigi's Mansion 3",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Luigi's Mansion 3 Revamped: a version of Hotel Luigi, the PC port of Luigi's Mansion 3, that feels like part of the game. Builds from your own copy; no game files or keys included.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v1.0.1",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Luigis-Mansion-3-Revamped-v1.0.1-windows-x86_64.zip",
+      "linux": "Luigis-Mansion-3-Revamped-v1.0.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of Zexyen/Hotel-Luigi"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

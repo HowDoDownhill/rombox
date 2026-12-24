@@ -35,6 +35,10 @@
   "checked": "2026-12-19",
   "why": "no build"
  },
+ "alountk/odin-sphere-mac": {
+  "checked": "2026-12-24",
+  "why": "no build"
+ },
  "alountk/opencrown-mac": {
   "checked": "2026-12-17",
   "why": "no build"
@@ -417,6 +421,10 @@
  },
  "username-promised-to-me-3000-years-ago/infamousreborn-applesilicon": {
   "checked": "2026-12-21",
+  "why": "no build"
+ },
+ "victormarcinschi/syberia-remastered-native-macos": {
+  "checked": "2026-12-24",
   "why": "no build"
  },
  "voidstarone/burnout-mac-recomp": {

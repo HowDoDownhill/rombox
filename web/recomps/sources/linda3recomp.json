@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Mcm190/Linda3Recomp",
+  "name": "Linda³ Again Recompiled",
+  "game": "Linda Cube Again",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Linda3 Again (PlayStation, English fan translation) as a static PC recompilation",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "Linda3Recomp-1.0.0-Windows-x64.zip",
+      "linux": "Linda3Recomp-1.0.0-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

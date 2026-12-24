@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/auto-modellista",
+  "name": "auto-modellista",
+  "game": "Auto Modellista",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Auto Modellista PS2: cross-platform local recompilation for Windows, Linux and Apple Silicon",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.4",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "AutoModellista-v0.1.4-Windows-x64.zip",
+      "linux": "AutoModellista-v0.1.4-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

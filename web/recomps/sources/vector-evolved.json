@@ -1,0 +1,41 @@
+{
+  "status": "listed",
+  "repo": "rauwman/vector-evolved",
+  "name": "Vector Evolved",
+  "game": "Geometry Wars: Retro Evolved 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Geometry Wars: Retro Evolved 2 with a native Vulkan renderer and a native Steam Deck build (also Windows and Linux): global leaderboard, replays and player cards. Based on saulob's PC port.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "topics": [
+      "appimage",
+      "game-port",
+      "geometry-wars",
+      "leaderboard",
+      "linux",
+      "pc-port",
+      "recompilation",
+      "retro-evolved",
+      "static-recompilation",
+      "steam-deck",
+      "steamos",
+      "vulkan",
+      "xbox-360"
+    ],
+    "release": "v1.6.6",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "GeometryWarsRetroEvolved2-v1.6.6-windows-x64.zip",
+      "linux": "GeometryWarsRetroEvolved2Recompiled-v1.6.6-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "FrankHardman/Recompiled-At-Dawn",
+  "name": "Recompiled-At-Dawn",
+  "game": "God of War: Origins Collection",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "God of War: Origins Collection (PS3) recompiled to run natively on Windows x64 ",
+    "license": "MIT",
+    "stars": 8,
+    "topics": [],
+    "release": "v1.1.1",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Recompiled-At-Dawn-v1.1.1-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

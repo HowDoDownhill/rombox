@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "emo-dev-lab/SonicSuperstarsPCRecomp",
+  "name": "SonicSuperstarsPCRecomp",
+  "game": "Sonic Superstars",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "AGPL-3.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.0.2-alpha",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "SonicSuperstarsRecomp-Windows-x64.zip",
+      "linux": "SonicSuperstarsRecomp-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

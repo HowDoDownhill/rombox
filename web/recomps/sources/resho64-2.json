@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "QuietClubGames/ReSho64-2",
+  "name": "ReSho64-2",
+  "game": "Samurai Shodown 64: Warriors Rage",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Samurai Shodown 64: Warriors Rage as a native Windows program (static recompilation, Hyper Neo Geo 64). Bring your own ROMs.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "ReSho64-2-Setup.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

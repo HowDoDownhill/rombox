@@ -1,0 +1,51 @@
+{
+  "status": "listed",
+  "repo": "mitch030504/rb2-pc-port-fixed",
+  "name": "rb2-pc-port-fixed",
+  "game": "Dragon Ball: Raging Blast 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dragon Ball: Raging Blast 2 PC Port - launcher and updates ",
+    "license": null,
+    "stars": 0,
+    "topics": [
+      "cpp",
+      "csharp",
+      "dragon-ball",
+      "dragon-ball-raging-blast-2",
+      "dragon-ball-z",
+      "dragonball",
+      "fighting-game",
+      "launcher",
+      "linux",
+      "linux-gaming",
+      "mod-manager",
+      "native-port",
+      "pc-port",
+      "raging-blast-2",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox",
+      "xbox-360",
+      "xbox360"
+    ],
+    "release": "v1.3.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "rb2-pc-port-1.3.0-windows-x64.zip",
+      "linux": "rb2-pc-port-1.3.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of Castlesea/rb2-pc-port"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

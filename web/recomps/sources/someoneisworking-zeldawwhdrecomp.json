@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/ZeldaWWHDRecomp",
+  "name": "ZeldaWWHDRecomp",
+  "game": "The Legend of Zelda: The Wind Waker HD",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Zelda Wind Waker HD Recomp",
+    "license": "MPL-2.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v1.1.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "WindWakerHDRevamped-v1.1.0-windows-x86_64.zip",
+      "linux": "WindWakerHDRevamped-v1.1.0-linux-x86_64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of ZeldaWWHDRecomp/ZeldaWWHDRecomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

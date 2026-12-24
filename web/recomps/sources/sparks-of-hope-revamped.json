@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/sparks-of-hope-revamped",
+  "name": "sparks-of-hope-revamped",
+  "game": "Mario + Rabbids Sparks of Hope",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC port of Mario + Rabbids Sparks of Hope; bring your own copy",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "Sparks_of_Hope_Revamped-windows-x86_64.zip",
+      "linux": "Sparks_of_Hope_Revamped-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

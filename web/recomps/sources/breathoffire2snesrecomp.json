@@ -1,0 +1,44 @@
+{
+  "status": "listed",
+  "repo": "rages4calm/BreathOfFire2SNESRecomp",
+  "name": "BreathOfFire2SNESRecomp",
+  "game": "Breath of Fire II",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows, Linux and Android port of Breath of Fire II (SNES): widescreen to 32:9, save states, rewind, Field Guide, randomizer, Archipelago, MSU-1, RetroAchievements. Ryusui's translation installed, whole Definitive Edition supported, Spanish/Portuguese/German too. 130+ settings in launcher or Esc menu. Bring your own ROM.",
+    "license": "NOASSERTION",
+    "stars": 41,
+    "topics": [
+      "android",
+      "archipelago",
+      "breath-of-fire",
+      "breath-of-fire-2",
+      "jrpg",
+      "linux",
+      "msu-1",
+      "randomizer",
+      "recompilation",
+      "retroachievements",
+      "snes",
+      "static-recompilation",
+      "steam-deck",
+      "widescreen"
+    ],
+    "release": "v0.4.2",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "breathoffire2-0.4.2-windows-x64.zip",
+      "linux": "breathoffire2-0.4.2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

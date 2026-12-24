@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "SomeoneIsWorking/psx-tomba",
+  "name": "psx-tomba",
+  "game": null,
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Tomba! and Tomba! 2 on PC with widescreen, higher resolution and 60 fps in Tomba! 2. Bring your own discs.",
+    "license": "MIT",
+    "stars": 6,
+    "topics": [],
+    "release": "v0.3.4",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "Tomba__Revamped_Collection-v0.3.4-windows-x86_64.zip",
+      "linux": "Tomba__Revamped_Collection-v0.3.4-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

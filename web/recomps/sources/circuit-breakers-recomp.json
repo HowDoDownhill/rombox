@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "thypirate/circuit-breakers-recomp",
+  "name": "CircuitBreakersRecomp",
+  "game": "Circuit Breakers",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Circuit Breakers (PS1, USA) rebuilt as a native PC game: 60 fps, widescreen, high resolution, 1-4 players on one screen. Bring your own disc.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.2",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "CircuitBreakers-v0.1.2-windows-x64-build-kit.zip",
+      "linux": "CircuitBreakers-v0.1.2-linux-x64-build-kit.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

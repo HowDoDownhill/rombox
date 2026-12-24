@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "munirmardinli/International-Superstar-Soccer-Pro-98-recomp",
+  "name": "International-Superstar-Soccer-Pro-98-recomp",
+  "game": "International Superstar Soccer Pro 98",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-23",
+    "files": {
+      "linux": "ISSPro98Recomp-v0.1.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

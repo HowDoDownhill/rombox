@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/psx-vagrant-story",
+  "name": "psx-vagrant-story",
+  "game": "Vagrant Story",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Vagrant Story on PC with widescreen, higher resolution and a right-stick camera. Work in progress. Bring your own disc.",
+    "license": "MIT",
+    "stars": 8,
+    "topics": [],
+    "release": "v0.3.3",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "Vagrant_Story_Revamped-v0.3.3-windows-x86_64.zip",
+      "linux": "Vagrant_Story_Revamped-v0.3.3-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

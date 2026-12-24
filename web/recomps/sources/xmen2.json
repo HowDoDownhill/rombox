@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/xmen2",
+  "name": "xmen2",
+  "game": "X-Men Legends II: Rise of Apocalypse",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play the 2005 PC game X-Men Legends II: Rise of Apocalypse natively on Linux, Windows, macOS and Android, using your own copy",
+    "license": "NOASSERTION",
+    "stars": 34,
+    "topics": [],
+    "release": "v0.5.16",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "X-Men-Legends-II-windows-x86_64.zip",
+      "linux": "X-Men-Legends-II-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

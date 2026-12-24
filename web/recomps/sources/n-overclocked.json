@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "HawKDesigns/n-Overclocked",
+  "name": "n-Overclocked",
+  "game": "N+",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "NPlusLauncher.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

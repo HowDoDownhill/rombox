@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Andr995/SpartanRecomp-Win-",
+  "name": "SpartanRecomp-Win-",
+  "game": "Spartan: Total Warrior",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x86_64 port (D3D11/Win32/XInput) of ze-castro/spartan-total-warrior-recomp with enhanced AA/filters and PAL language selector (no game assets included)",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0.1",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "SpartanRecomp-Win-v1.0.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Mcm190/CrazyTaxiRecomp",
+  "name": "Crazy Taxi Recompiled",
+  "game": "Crazy Taxi",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Crazy Taxi (Dreamcast) for Windows and Linux. Requires your own disc dump.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0.2",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "CrazyTaxiRecomp-1.0.2-windows-x64.zip",
+      "linux": "CrazyTaxiRecomp-1.0.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "The-OPERATIONS-Team/Operation-eternal-liberation-recomp",
+  "name": "Operation-eternal-liberation-recomp",
+  "game": "Ace Combat Infinity",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of ace combat infinity",
+    "license": "Apache-2.0",
+    "stars": 35,
+    "topics": [],
+    "release": "v0.9.2",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "ACI-Recomp-v0.9.2-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

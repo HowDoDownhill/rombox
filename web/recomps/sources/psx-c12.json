@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/psx-c12",
+  "name": "psx-c12",
+  "game": "C-12: Final Resistance",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play C-12: Final Resistance on PC with widescreen, 60 fps, a longer draw distance and a right-stick camera. Bring your own disc.",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.3.4",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "C-12__Final_Resistance_Revamped-v0.3.4-windows-x86_64.zip",
+      "linux": "C-12__Final_Resistance_Revamped-v0.3.4-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

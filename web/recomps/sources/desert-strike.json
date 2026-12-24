@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Buyukcaglar/desert-strike",
+  "name": "Desert Strike 64bit",
+  "game": "Desert Strike: Return to the Gulf",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Desert Strike (DOS and Genesis) as a native 64-bit Windows program, by static recompilation. In development. Bring your own game file.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Desert-Strike-v1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
