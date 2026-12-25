@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LomoXSoft/BikerMiceRecomp",
+  "name": "BikerMiceRecomp",
+  "game": "Biker Mice From Mars",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.0.5",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "BikerMiceRecomp-v0.0.5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

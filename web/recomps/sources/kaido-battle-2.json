@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/kaido-battle-2",
+  "name": "kaido-battle-2",
+  "game": "Kaido Battle 2: Chain Reaction",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Kaido Racer / Kaido Battle 2: Chain Reaction (街道バトル2 CHAIN REACTION): static recompilation for Windows, Linux and macOS. Translated locally from your own European PlayStation 2 disc image using ps2-native-recomp.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "KaidoRacer-Windows-x64.exe",
+      "linux": "KaidoRacer-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

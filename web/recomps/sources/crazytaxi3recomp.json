@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Mcm190/CrazyTaxi3Recomp",
+  "name": "Crazy Taxi 3 Recompiled",
+  "game": "Crazy Taxi 3: High Roller",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Crazy Taxi 3: High Roller as a native PC port, by static recompilation",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "topics": [],
+    "release": "v1.0.2",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "CrazyTaxi3Recomp-1.0.2-windows-x64.zip",
+      "linux": "CrazyTaxi3Recomp-1.0.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

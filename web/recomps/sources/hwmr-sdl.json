@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Torisutan/hwmr-sdl",
+  "name": "Hot Wheels Micro Racers SDL",
+  "game": "Hot Wheels Micro Racers",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SDL3 port of the PC game Hot Wheels Micro Racers (2000). Needs the files of the original game.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.4.0",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "hwmr-sdl-0.4.0-windows-x64.zip",
+      "linux": "hwmr-sdl-0.4.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

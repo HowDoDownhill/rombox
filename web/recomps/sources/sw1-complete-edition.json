@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Senoka/SW1-Complete-Edition",
+  "name": "SW1-Complete-Edition",
+  "game": "Samurai Warriors",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Samurai Warriors and Xtreme Legends (PS2) as one native Windows game, made on your PC from your own discs. Works with RecompLauncher.",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "v1.2.2",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "SW1-Complete-Edition-1.2.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

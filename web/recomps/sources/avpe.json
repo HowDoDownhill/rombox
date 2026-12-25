@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/avpe",
+  "name": "avpe",
+  "game": "Aliens Versus Predator: Extinction",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Aliens Versus Predator: Extinction (PS2) as a PC game: mouse and keyboard, command bar, widescreen, no BIOS needed",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.3.0",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "AVPE-windows-x86_64.zip",
+      "linux": "AVPE-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

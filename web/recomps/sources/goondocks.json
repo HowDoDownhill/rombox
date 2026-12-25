@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SeventySixx/GoonDocks",
+  "name": "GoonDocks",
+  "game": "The Goonies II",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Goonies II",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "GoonDocks-v0.1.0-Windows-x64.zip",
+      "linux": "GoonDocks-v0.1.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

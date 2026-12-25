@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "CorrieDivitt/CaptainToadRecompVR",
+  "name": "CaptainToadRecompVR",
+  "game": "Captain Toad: Treasure Tracker",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Captain Toad Wii U EUR static recompilation for VR",
+    "license": "MPL-2.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.9",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "TreasureTrackerVR-0.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of rhemfur/CaptainToadRecomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

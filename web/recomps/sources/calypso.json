@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "TheEvilMF/Calypso",
+  "name": "Calypso",
+  "game": "Twisted Metal",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Twisted Metal (2012) on your PC: a native port with online play, a paint shop, Evil HD and three new cars. Your own disc needed.",
+    "license": "MIT",
+    "stars": 97,
+    "topics": [],
+    "release": "v1.1.4",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "Calypso-Setup.exe",
+      "linux": "Calypso-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

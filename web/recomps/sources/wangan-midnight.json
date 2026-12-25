@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/wangan-midnight",
+  "name": "wangan-midnight",
+  "game": "Wangan Midnight: R",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Wangan Midnight (湾岸ミッドナイト): static recompilation for Windows, Linux and macOS. Translated locally from your own Japanese PlayStation 2 disc image using ps2-native-recomp.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "WanganMidnight-Windows-x64.exe",
+      "linux": "WanganMidnight-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

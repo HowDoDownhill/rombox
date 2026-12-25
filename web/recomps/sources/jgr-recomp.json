@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "artem03r/jgr-recomp",
+  "name": "jgr-recomp",
+  "game": "Jet Grind Radio",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 static recompilation of Jet Grind Radio (Sega Dreamcast, USA MK-51058) built on dreamcomp. Contains no game data.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "jgr-recomp-v0.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

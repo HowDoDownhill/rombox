@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tworth801/gx068-pc",
+  "name": "gx068-pc",
+  "game": "Asterix",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows port of Konami's Asterix arcade game (GX068): built-in emulator with its own renderer, widescreen, 4K and optional enhanced graphics. No ROM included.",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "V.1.1",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "gx068-pc-1.1.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

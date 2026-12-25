@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/racing-battle-c1-grand-prix",
+  "name": "racing-battle-c1-grand-prix",
+  "game": "Racing Battle: C1 Grand Prix",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Racing Battle: C1 Grand Prix (レーシングバトル): static recompilation for Windows, Linux and macOS. Translated locally from your own Japanese PlayStation 2 disc image using ps2-native-recomp.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "RacingBattle-Windows-x64.exe",
+      "linux": "RacingBattle-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

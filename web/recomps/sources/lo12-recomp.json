@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "adriadam10/lo12-recomp",
+  "name": "lo12-recomp",
+  "game": "Mario & Sonic at the London 2012 Olympic Games",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mario & Sonic at the London 2012 Olympic Games (Wii) recompiled to run natively",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [
+      "linux",
+      "pc-port",
+      "recompilation",
+      "rust",
+      "static-recompilation",
+      "vulkan",
+      "wii",
+      "windows"
+    ],
+    "release": "v1.0.0",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "lo12-recomp-1.0.0-windows-x86_64.zip",
+      "linux": "lo12-recomp-1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
