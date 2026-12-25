@@ -63,7 +63,11 @@ public static class ServerRecomps
         }
     }
 
-    // Asks the server for its recomps when the copy on disk is older than maxAge.
+    // The list asked for since RomBox started.
+    private static string askedListPath;
+
+    // Asks the server for its recomps once after each start and each change of server, and after
+    // that when the copy on disk is older than maxAge.
     public static async Task RefreshAsync(ConfigManager configManager, RomMAPI romMAPI, TimeSpan maxAge, bool force)
     {
         string listPath = ListPath(configManager);
@@ -73,6 +77,9 @@ public static class ServerRecomps
         {
             return;
         }
+
+        force |= askedListPath != listPath;
+        askedListPath = listPath;
 
         using var client = new HttpClient(HttpHandlers.CreateForApi()) { Timeout = TimeSpan.FromMinutes(1) };
         client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
