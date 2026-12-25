@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "munirmardinli/winning-eleven-2001-recomp",
+  "name": "winning-eleven-2001-recomp",
+  "game": "J.League Jikkyou Winning Eleven 2001",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native recompilation of J.League Jikkyou Winning Eleven 2001 (Japan, SLPM-86835). Bring your own disc.",
+    "license": null,
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-22",
+    "files": {
+      "linux": "WinningEleven2001Recomp-v0.1.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

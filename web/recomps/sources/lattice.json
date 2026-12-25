@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "PaulloDEC/lattice",
+  "name": "lattice",
+  "game": "Hocus Pocus",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An enhanced PC Port of Apogee's \"Hocus Pocus\"",
+    "license": null,
+    "stars": 9,
+    "topics": [],
+    "release": "v1.21",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "lattice-windows.zip",
+      "linux": "lattice-linux.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

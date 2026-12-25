@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ghtp-recomp/ghtp",
+  "name": "ghtp",
+  "game": "Greg Hastings' Tournament Paintball",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recompilation/PC port of Greg Hastings' Tournament Paintball (2004) for the original Xbox.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "0.1.0",
+    "released": "2026-12-24",
+    "files": {
+      "linux": "GregHastingsTournamentPaintballRecompiled-0.1.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

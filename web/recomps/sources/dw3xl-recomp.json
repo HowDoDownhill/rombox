@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Senoka/DW3XL-Recomp",
+  "name": "DW3XL-Recomp",
+  "game": "Dynasty Warriors 3: Xtreme Legends",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dynasty Warriors 3: Xtreme Legends as a native Windows game, made on your PC from your own discs",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.8.1",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "DW3XL-Recomp-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

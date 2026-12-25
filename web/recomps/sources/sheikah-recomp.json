@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "fudwtf/Sheikah-Recomp",
+  "name": "Sheikah-Recomp",
+  "game": "The Legend of Zelda: Breath of the Wild",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Breath of the Wild (Wii U) recompiled into a native PC game for Windows and Linux. ",
+    "license": null,
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "SheikahRecomp-0.1.0-windows-x64.zip",
+      "linux": "SheikahRecomp-0.1.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

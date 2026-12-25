@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "pietrondo/trivarda",
+  "name": "Trivarda",
+  "game": "The Settlers III: Ultimate Collection",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.3",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "the-settlers-3-recomp-0.1.3-Windows-x64.zip",
+      "linux": "the-settlers-3-recomp-0.1.3-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

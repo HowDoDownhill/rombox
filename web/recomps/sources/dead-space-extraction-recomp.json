@@ -1,0 +1,43 @@
+{
+  "status": "listed",
+  "repo": "VictorMarcinschi/Dead-Space-Extraction-Recomp",
+  "name": "Dead-Space-Extraction-Recomp",
+  "game": "Dead Space: Extraction",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows build of Dead Space Extraction (PS3), made by static recompilation with a Direct3D 12 renderer. Built on your PC from your own copy; no game files included.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "topics": [
+      "cell-spu",
+      "cpp",
+      "dead-space",
+      "dead-space-extraction",
+      "direct3d12",
+      "game-preservation",
+      "playstation-3",
+      "powerpc",
+      "ps3",
+      "recomp",
+      "recompilation",
+      "recomplauncher",
+      "static-recompilation",
+      "windows"
+    ],
+    "release": "v0.1.0",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "DeadSpaceExtraction-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

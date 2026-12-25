@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/battle-gear-3",
+  "name": "battle-gear-3",
+  "game": "Battle Gear 3",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Battle Gear 3 (バトルギア3): static recompilation for Windows, Linux and macOS. Translated locally from your own Japanese PlayStation 2 disc image using ps2-native-recomp.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "BattleGear3-Windows-x64.exe",
+      "linux": "BattleGear3-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

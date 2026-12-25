@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/tourist-trophy",
+  "name": "tourist-trophy",
+  "game": "Tourist Trophy",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tourist Trophy PS2 static recompilation for Windows, Linux and Apple Silicon macOS. Requires a local disc image.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "TouristTrophy-Windows-x64.exe",
+      "linux": "TouristTrophy-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

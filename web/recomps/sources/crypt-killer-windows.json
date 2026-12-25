@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tworth801/crypt-killer-windows",
+  "name": "crypt-killer-windows",
+  "game": "Crypt Killer",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 7,
+    "topics": [],
+    "release": "v1.2",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "CryptKiller-1.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

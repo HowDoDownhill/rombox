@@ -1,0 +1,37 @@
+{
+  "status": "listed",
+  "repo": "BuiiBuii1/Ultimate-Ninja-3-recompile",
+  "name": "Ultimate-Ninja-3-recompile",
+  "game": "Naruto: Ultimate Ninja 3",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Naruto: Ultimate Ninja 3 (PS2) as a native Windows game: a static recompilation built on your PC from your own US disc (SLUS-21727). Rollback online play through Steam or your own server, a launcher with installer, sharper picture, controller support and memory card backups. No game files included.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [
+      "game-preservation",
+      "gekkonet",
+      "naruto",
+      "playstation-2",
+      "ps2",
+      "recompilation",
+      "rollback-netcode",
+      "static-recompilation",
+      "ultimate-ninja-3",
+      "windows"
+    ],
+    "release": "v0.4",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "Ultimate-Ninja-3-Recomp.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
