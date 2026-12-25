@@ -72,9 +72,23 @@ public sealed class ProcessFreezer
     {
         var tree = new List<int> { rootId };
 
+        // On Linux an AppImage's runtime is the process RomBox started; the emulator that owns the
+        // window runs below it (Dolphin's sharun launcher, xbased's AppRun script).
+        if (OperatingSystem.IsLinux())
+        {
+            foreach (int processId in X11Windows.ProcessFamily(rootId))
+            {
+                if (processId != rootId)
+                {
+                    tree.Add(processId);
+                }
+            }
+
+            return tree;
+        }
+
         if (!OperatingSystem.IsWindows())
         {
-            // On Linux the game's own process is enough for the emulators RomBox starts directly.
             return tree;
         }
 

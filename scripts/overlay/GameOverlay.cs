@@ -25,7 +25,10 @@ public partial class GameOverlay : Node
     // For the close hold: holding Back must not close a frozen game while the menu is open.
     public static bool MenuIsOpen { get; private set; }
 
-    public static bool IsSupportedHere => OperatingSystem.IsWindows();
+    // On Linux the menu's window has to be placed over another program's window, which X11 allows
+    // and native Wayland doesn't. RomBox runs on X11 under Steam (SteamDisplayDriver) and on an X11
+    // desktop.
+    public static bool IsSupportedHere => OperatingSystem.IsWindows() || X11Windows.IsAvailableForOverlay;
 
     private AppInstance appInstance;
     private Window window;
@@ -77,6 +80,11 @@ public partial class GameOverlay : Node
         if (IsSupportedHere)
         {
             BuildWindow();
+        }
+
+        else if (OperatingSystem.IsLinux())
+        {
+            GD.Print($"[Overlay] the in-game menu needs RomBox on X11; it runs on {DisplayServer.GetName()} here.");
         }
     }
 
@@ -198,13 +206,21 @@ public partial class GameOverlay : Node
 
     // Windows can turn down the first request for the focus, and Godot applies the window's change
     // to focusable a frame late, so the menu keeps asking for a moment until it is in front.
-    private const int FocusTriesLimit = 30;
+    // On X11 the window manager carries out a focus request in its own time (KWin took longer than
+    // 30 frames), so there the menu asks every quarter second and waits up to two seconds.
+    private static readonly int FocusTriesLimit = OperatingSystem.IsLinux() ? 120 : 30;
+    private const int X11FocusRequestEveryFrames = 15;
     private int focusTries;
 
     private void TakeFocus()
     {
         long overlay = OverlayHandle();
-        GameWindowBounds.BringToFront(overlay, takeFocus: true);
+
+        if (!OperatingSystem.IsLinux() || focusTries % X11FocusRequestEveryFrames == 0)
+        {
+            GameWindowBounds.BringToFront(overlay, takeFocus: true);
+        }
+
         focusTries++;
 
         if (GameWindowBounds.HasFocus(new IntPtr(overlay)))
@@ -216,7 +232,7 @@ public partial class GameOverlay : Node
 
         else if (focusTries >= FocusTriesLimit)
         {
-            GD.Print($"[Overlay] Windows didn't give the menu the focus after {focusTries} tries; it stays on top without it.");
+            GD.Print($"[Overlay] the system didn't give the menu (window 0x{overlay:X}) the focus after {focusTries} tries; it stays on top without it. In front: {GameWindowBounds.DescribeFront()}.");
             FreezeIfAsked();
         }
     }

@@ -3917,8 +3917,34 @@ above may have had no entry in that file.) `InputLayer.IsSteamVirtualPad` now re
 product from the GUID, as the controller report already did, and falls back to the joypad info.
 The session lines then ended `, Steam Input`.
 
-Not covered: PC games and recomps start through other paths and still inherit the Wayland session;
-the in-game overlay (L3 + R3) is Windows only, so it does not open on Linux either way.
+Not covered: PC games and recomps start through other paths and still inherit the Wayland session.
+
+### The in-game overlay on Linux runs through X11
+
+The overlay (hold L3 + R3) was Windows only: `GameWindowBounds` found the game's window, raised the
+menu and moved the focus through user32, and `ProcessFreezer.ProcessTree` gave only the launched
+process on Linux. Under an AppImage that process is the runtime; the window belongs to a child
+(Dolphin's window was owned by the sharun-started `dolphin-emu`, not the AppImage's process).
+
+With emulators on XWayland under Steam (the note above) and RomBox on X11 itself, the same steps work
+through X11. `X11Windows` (the streaming search, now partial) has an overlay half on libxcb: the game
+window is the largest viewable `_NET_CLIENT_LIST` entry whose `_NET_WM_PID` is in the game's process
+family, placed with `xcb_translate_coordinates` (root coordinates are Godot's screen coordinates on
+X11), and the focus moves with a `_NET_ACTIVE_WINDOW` client message marked as coming from a pager
+(source 2), which KWin carries out. xcb rather than Xlib, because a window that closes mid-request is
+an ordinary failed request there, where Xlib's error handler can end the process. `ProcessTree`
+reads the family from `/proc` through `X11Windows.ProcessFamily`. The overlay is on when the display
+server is X11; native Wayland can't place a window over another program's, so there it stays off
+and the log says why.
+
+KWin carries out the focus request in its own time. A watcher on the Arch laptop saw the menu window
+become `_NET_WM_STATE_FOCUSED` while the old 30-frame check had already logged that it never got the
+focus. On Linux the menu now asks every 15 frames and waits up to 120.
+
+Tested 2026-12-25 on KDE Plasma (Wayland, XWayland), Steam Input on: in Dolphin, xbased and gopher64
+the hint showed over the game's full-screen window, the menu opened, the game ignored presses while
+it was open, and Back to the Game returned focus and control. The paced focus check was built but not
+run.
 
 ### RetroArch on Linux pins XDG_CONFIG_HOME to its AppImage home
 

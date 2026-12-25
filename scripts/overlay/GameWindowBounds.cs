@@ -8,16 +8,19 @@ using System.Runtime.InteropServices;
 // overlay can cover exactly that window, and its handle, to give it the focus back.
 public readonly record struct GameWindow(Rect2I Bounds, IntPtr Handle);
 
-// Finds the game's window, and moves the focus between it and the overlay. Windows only; elsewhere
-// Find answers null and the rest do nothing.
+// Finds the game's window, and moves the focus between it and the overlay. On Windows through
+// user32; on Linux through X11 (X11Windows) when RomBox runs on X11. Elsewhere Find answers null and
+// the rest do nothing.
 public static class GameWindowBounds
 {
     // Smaller windows are splash screens, consoles and launchers.
     private const int SmallestGameWindowSide = 320;
 
+    private static bool UsesX11 => OperatingSystem.IsLinux() && X11Windows.IsAvailableForOverlay;
+
     public static GameWindow? Find(Process game)
     {
-        if (game == null || !OperatingSystem.IsWindows())
+        if (game == null || !(OperatingSystem.IsWindows() || UsesX11))
         {
             return null;
         }
@@ -33,6 +36,11 @@ public static class GameWindowBounds
         catch (InvalidOperationException)
         {
             return null;
+        }
+
+        if (UsesX11)
+        {
+            return X11Windows.FindLargestOnScreen(ProcessFreezer.ProcessTree(game.Id), SmallestGameWindowSide);
         }
 
         var processIds = new HashSet<uint>();
@@ -87,6 +95,12 @@ public static class GameWindowBounds
     // the front window's input for the moment it takes it.
     public static void BringToFront(long overlayHandle, bool takeFocus)
     {
+        if (UsesX11 && overlayHandle != 0)
+        {
+            X11Windows.Raise((uint)overlayHandle, takeFocus);
+            return;
+        }
+
         if (!OperatingSystem.IsWindows() || overlayHandle == 0)
         {
             return;
@@ -123,6 +137,11 @@ public static class GameWindowBounds
     // True when the window in front belongs to RomBox itself.
     public static bool RomBoxIsInFront()
     {
+        if (UsesX11)
+        {
+            return X11Windows.ProcessOfWindow(X11Windows.ActiveWindow()) == System.Environment.ProcessId;
+        }
+
         if (!OperatingSystem.IsWindows())
         {
             return false;
@@ -139,8 +158,32 @@ public static class GameWindowBounds
         return processId == (uint)System.Environment.ProcessId;
     }
 
+    // For the log: the window in front, and whose it is.
+    public static string DescribeFront()
+    {
+        if (UsesX11)
+        {
+            uint front = X11Windows.ActiveWindow();
+            return $"window 0x{front:X} of process {X11Windows.ProcessOfWindow(front)}";
+        }
+
+        if (!OperatingSystem.IsWindows())
+        {
+            return "unknown";
+        }
+
+        IntPtr window = GetForegroundWindow();
+        GetWindowThreadProcessId(window, out uint processId);
+        return $"window 0x{window.ToInt64():X} of process {processId}";
+    }
+
     public static bool HasFocus(IntPtr window)
     {
+        if (UsesX11)
+        {
+            return window != IntPtr.Zero && X11Windows.ActiveWindow() == (uint)window.ToInt64();
+        }
+
         return OperatingSystem.IsWindows() && window != IntPtr.Zero && GetForegroundWindow() == window;
     }
 
@@ -148,6 +191,12 @@ public static class GameWindowBounds
     // Windows allows it.
     public static void GiveFocusTo(IntPtr gameWindow)
     {
+        if (UsesX11 && gameWindow != IntPtr.Zero)
+        {
+            X11Windows.Raise((uint)gameWindow.ToInt64(), takeFocus: true);
+            return;
+        }
+
         if (OperatingSystem.IsWindows() && gameWindow != IntPtr.Zero)
         {
             BringWindowToTop(gameWindow);

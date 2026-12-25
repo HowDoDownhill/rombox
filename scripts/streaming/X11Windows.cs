@@ -6,7 +6,7 @@ using System.Runtime.InteropServices;
 // Linux: finds the X11 window a running program opened, so the stream can capture that window
 // alone. Windows opened under XWayland count. Asked through libxcb, which every desktop with X11
 // or XWayland has; it reports a vanished window as an ordinary failed request.
-public static class X11Windows
+public static partial class X11Windows
 {
     public struct Found
     {
