@@ -1,3 +1,15 @@
+RomBox - Version 1.6.18 Changelog
+
+✨ New Features
+
+    Experimental Recomps: Turn on Show Experimental Recomps under Settings > Game List Settings to try recomps that still have problems. They come last in a game's list, marked Experimental, and RomBox tells you what goes wrong before you install one.
+
+    In-Game Menu On Linux: Hold in both sticks during a game to open the RomBox menu, as on Windows. It works when RomBox is started from Steam or on an X11 desktop.
+
+🐛 Fixes
+
+    Controllers On Linux With Steam Input: Emulators such as Dolphin, xbased and gopher64 respond to your controller when RomBox is started from Steam on a Wayland desktop.
+
 RomBox - Version 1.6.17 Changelog
 
 🔧 Changes

@@ -6,6 +6,8 @@
 --source holds one folder per recomp, named by its id:
     entry.json    the list entry: name, game, origin, repo, tag, needs, blurb, systems, needs_rombox,
                   and "scan": {"sha256": ..., "result": "green"} from the virus check of that file
+                  "experimental": "known problems, in a sentence" marks one that didn't pass the tests;
+                  RomBox shows it only with Show Experimental Recomps on (needs_rombox 1.6.18)
     recipe.json   its setup, as in web/recomps/recipes
     one .zip      the file RomBox installs on Windows
 

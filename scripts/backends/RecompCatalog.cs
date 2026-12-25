@@ -85,6 +85,12 @@ public class CatalogRecomp
     // Offered by the player's own server, which also holds its files. See ServerRecomps.
     public bool FromServer { get; set; }
 
+    // What is known to go wrong in a recomp that didn't pass RomBox's tests, in a sentence for the
+    // player. Null for a recomp that passed. See ConfigManager.ShowExperimentalRecomps.
+    public string KnownProblems { get; set; }
+
+    public bool IsExperimental => KnownProblems != null;
+
     // IGDB ids of the games this recomp plays. Most recomps play one game; a few play several.
     public HashSet<long> IgdbIds { get; set; } = new HashSet<long>();
 
@@ -422,7 +428,8 @@ public static class RecompCatalog
             Needs = ReadString(appElement, "needs"),
             Repository = ReadString(appElement, "repo"),
             ReleaseTag = ReadString(appElement, "tag"),
-            Version = ReadString(appElement, "version")
+            Version = ReadString(appElement, "version"),
+            KnownProblems = ReadString(appElement, "experimental")
         };
 
         AddGame(entry, entry.GameName, appElement);

@@ -918,6 +918,21 @@ public class MainSceneSettingsHandler
         var entry2 = settingsListEntryScene.Instantiate<SettingsListEntry>();
         entry2.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(fieldBox2);
         vbox.AddChild(entry2);
+
+        var experimentalBox = new HBoxContainer();
+        experimentalBox.AddChild(new Label { Text = "Show Experimental Recomps", SizeFlagsHorizontal = Control.SizeFlags.ExpandFill });
+        var experimentalCheckbox = new CheckButton { ButtonPressed = appInstance.configManager.ShowExperimentalRecomps };
+        experimentalCheckbox.Toggled += (bool toggledOn) =>
+        {
+            appInstance.configManager.SaveShowExperimentalRecomps(toggledOn);
+            mainScene.RefreshRecomps();
+        };
+        experimentalBox.AddChild(experimentalCheckbox);
+
+        var experimentalEntry = settingsListEntryScene.Instantiate<SettingsListEntry>();
+        experimentalEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(experimentalBox);
+        experimentalEntry.Visible = !AndroidApps.IsAvailable;
+        vbox.AddChild(experimentalEntry);
     }
 
     private void GenerateInputSettingsForm()

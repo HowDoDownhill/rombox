@@ -1949,17 +1949,19 @@ public partial class MainScene : Control
 
         foreach (InstalledRecomp recomp in (game.InstalledRecomps ?? new List<InstalledRecomp>()).OrderBy(recomp => RecompRecipes.RatingOrder(recomp.Id)))
         {
-            options.Add((ConfigManager.PlayWithRecompPrefix + recomp.Id, $"{recomp.ProjectName} · Recomp · Installed"));
+            options.Add((ConfigManager.PlayWithRecompPrefix + recomp.Id, $"{recomp.ProjectName} · {RecompKind(RecompLibrary.FindCatalogEntry(recomp.Id))} · Installed"));
         }
 
         foreach (CatalogRecomp recomp in RecompChoicesToGet(game).Where(recomp => !IsRecompUpdate(game, recomp)))
         {
             bool needsMouse = RecompRecipes.NeedsMouseAndKeyboard(recomp.Id, RecompInstaller.DownloadIsInstaller(recomp)) == true;
-            options.Add((ConfigManager.PlayWithRecompPrefix + recomp.Id, $"{recomp.ProjectName} · Recomp{(needsMouse ? " · Needs a mouse and keyboard to set up" : "")}"));
+            options.Add((ConfigManager.PlayWithRecompPrefix + recomp.Id, $"{recomp.ProjectName} · {RecompKind(recomp)}{(needsMouse ? " · Needs a mouse and keyboard to set up" : "")}"));
         }
 
         return options;
     }
+
+    private static string RecompKind(CatalogRecomp recomp) => recomp?.IsExperimental == true ? "Experimental Recomp" : "Recomp";
 
     // The name of a recomp of this game that is being installed right now, or null.
     public string RecompBeingInstalledFor(Game game)
@@ -2060,7 +2062,7 @@ public partial class MainScene : Control
                 if (availableRecompChoices.Count == 0) return;
                 labels.AddRange(availableRecompChoices.Select(recomp => IsRecompUpdate(selectedGame, recomp)
                     ? $"Update {recomp.ProjectName} to {recomp.Version ?? recomp.ReleaseTag}"
-                    : RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName, RecompInstaller.DownloadIsInstaller(recomp))));
+                    : RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName, RecompInstaller.DownloadIsInstaller(recomp)) + (recomp.IsExperimental ? " · Experimental" : "")));
                 title = $"Recomps of {selectedGame.Name}";
                 subtitle = "Some recomps need a mouse and keyboard the first time you set them up";
                 break;
@@ -2165,6 +2167,7 @@ public partial class MainScene : Control
         return choices
             .Where(recomp => !recompsBeingInstalled.Contains(recomp.Id))
             .OrderBy(recomp => IsRecompUpdate(game, recomp) ? 1 : 0)
+            .ThenBy(recomp => recomp.IsExperimental ? 1 : 0)
             .ThenBy(recomp => RecompRecipes.RatingOrder(recomp.Id, RecompInstaller.DownloadIsInstaller(recomp)))
             .ToList();
     }
@@ -2176,6 +2179,12 @@ public partial class MainScene : Control
 
     private async System.Threading.Tasks.Task<bool> InstallRecomp(Game game, CatalogRecomp recomp)
     {
+        if (recomp.IsExperimental && !IsRecompUpdate(game, recomp)
+            && await overlays.ChooseAsync($"Install the experimental recomp of {game.Name}?", new List<string> { "Install", "Not Now" }, $"Known problems: {recomp.KnownProblems}") != 0)
+        {
+            return false;
+        }
+
         if (!recompsBeingInstalled.Add(recomp.Id))
         {
             return false;
@@ -2236,7 +2245,7 @@ public partial class MainScene : Control
     }
 
     // Recomps installed or removed in RecompLauncher show up when RomBox is back in front.
-    private void RefreshRecomps()
+    public void RefreshRecomps()
     {
         if (GameListHandler == null || appInstance?.dataBus == null || !RecompLibrary.Merge(appInstance))
         {

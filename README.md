@@ -113,7 +113,7 @@ each button does right now.
 | Start menu | Start, or LB and RB together | Escape (from the game list) |
 | Switch between systems and collections | View | Tab |
 | Search | | Type while the game list is selected |
-| RomBox menu during a game (Windows) | Hold in both sticks (L3 and R3) for a second | |
+| RomBox menu during a game (Windows, and Linux through Steam or on X11) | Hold in both sticks (L3 and R3) for a second | |
 | Close a running emulator | Hold View for 2 seconds | |
 
 The mouse works too: click a game to select it and double-click to play it.
@@ -287,6 +287,8 @@ Star Fox 64 Recompiled. RomBox finds, installs, sets up and updates them.
   in. Click through it without changing the folder, and RomBox finishes the rest.
 - An installed recomp shows on its game's card with a **Recomp** badge. The first time you press
   **A**, RomBox asks whether to use the emulator or the recomp, and remembers.
+- Recomps that still have problems are hidden. **Settings > Game List Settings > Show Experimental
+  Recomps** lists them, marked Experimental, and RomBox says what goes wrong before you install one.
   **Start > Play With** changes it.
 - RomBox gives the recomp your copy of the game, fills in its settings and starts it fullscreen.
   N64 recomps get a link to your ROM file, which takes no extra space.

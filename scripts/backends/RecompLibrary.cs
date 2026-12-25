@@ -140,6 +140,7 @@ public static class RecompLibrary
 
         var availableByOrigin = RecompCatalog.Entries
             .Where(entry => !installedIds.Contains(entry.Id) && RecompInstaller.CanInstall(entry))
+            .Where(entry => !entry.IsExperimental || appInstance.configManager.ShowExperimentalRecomps)
             .GroupBy(entry => entry.Origin)
             .ToDictionary(sameOrigin => sameOrigin.Key, sameOrigin => new OriginIndex(sameOrigin));
 

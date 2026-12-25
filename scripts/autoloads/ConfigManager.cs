@@ -57,6 +57,7 @@ public partial class ConfigManager : Node
     public bool RomMValidLoginLastUsed { get; private set; }
     public bool HideGamesWithoutBoxArt { get; private set; }
     public bool ShowAllSystems { get; private set; }
+    public bool ShowExperimentalRecomps { get; private set; }
     public bool PreferDiscreteGpu { get; private set; }
     public string AppTheme { get; private set; }
     public string AppBackground { get; private set; }
@@ -563,6 +564,7 @@ public partial class ConfigManager : Node
         PreferDiscreteGpu = (bool)configurationFile.GetValue("Graphics", "PreferDiscreteGpu", true);
         HideGamesWithoutBoxArt = (bool)configurationFile.GetValue("UI", "HideGamesWithoutBoxArt", false);
         ShowAllSystems = (bool)configurationFile.GetValue("UI", "ShowAllSystems", false);
+        ShowExperimentalRecomps = (bool)configurationFile.GetValue("UI", "ShowExperimentalRecomps", false);
         AppTheme = (string)configurationFile.GetValue("UI", "AppTheme", DefaultThemeName);
         AppBackground = (string)configurationFile.GetValue("UI", "AppBackground", "Flow");
         AppStyle = (string)configurationFile.GetValue("UI", "AppStyle", Appearance.GlassStyle);
@@ -674,6 +676,7 @@ public partial class ConfigManager : Node
         RomMValidLoginLastUsed = false;
         HideGamesWithoutBoxArt = false;
         ShowAllSystems = false;
+        ShowExperimentalRecomps = false;
         AppTheme = DefaultThemeName;
         AppBackground = "Flow";
         AppStyle = Appearance.GlassStyle;
@@ -728,6 +731,7 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("Graphics", "PreferDiscreteGpu", PreferDiscreteGpu);
         configurationFile.SetValue("UI", "HideGamesWithoutBoxArt", HideGamesWithoutBoxArt);
         configurationFile.SetValue("UI", "ShowAllSystems", ShowAllSystems);
+        configurationFile.SetValue("UI", "ShowExperimentalRecomps", ShowExperimentalRecomps);
         configurationFile.SetValue("UI", "AppTheme", AppTheme);
         configurationFile.SetValue("UI", "AppBackground", AppBackground);
         configurationFile.SetValue("UI", "AppStyle", AppStyle);
@@ -844,6 +848,12 @@ public partial class ConfigManager : Node
     {
         HideGamesWithoutBoxArt = shouldHideGamesWithoutBoxArt;
         ShowAllSystems = showAllSystems;
+        SaveConfig();
+    }
+
+    public void SaveShowExperimentalRecomps(bool showExperimentalRecomps)
+    {
+        ShowExperimentalRecomps = showExperimentalRecomps;
         SaveConfig();
     }
 
