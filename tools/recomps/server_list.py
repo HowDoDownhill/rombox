@@ -9,7 +9,7 @@
                   "experimental": "known problems, in a sentence" marks one that didn't pass the tests;
                   RomBox shows it only with Show Experimental Recomps on (needs_rombox 1.6.18)
     recipe.json   its setup, as in web/recomps/recipes
-    one .zip      the file RomBox installs on Windows
+    one .zip      the file RomBox installs, on Windows or on Linux as "systems" in entry.json says
 
 --out gets recomps.json and files/<id>/<zip>. Copy it to the server. Only signed-in users may read
 it there; docs/SERVER-RECOMPS.md has the web server's part.
@@ -49,7 +49,9 @@ def read_recomp(folder, out):
     target.parent.mkdir(parents=True, exist_ok=True)
     shutil.copyfile(zips[0], target)
     files_key = "newer_files" if entry.get("needs_rombox") else "files"
-    entry.update({"id": folder.name, "version": entry.get("version", entry["tag"].lstrip("v")), files_key: {"windows": {
+    if entry["systems"] not in (["windows"], ["linux"]):
+        raise SystemExit("{}: systems has to be windows or linux, whichever its zip is for".format(folder.name))
+    entry.update({"id": folder.name, "version": entry.get("version", entry["tag"].lstrip("v")), files_key: {entry["systems"][0]: {
         "name": zips[0].name, "sha256": checksum, "scan": "green", "size": target.stat().st_size,
         "url": "files/{}/{}".format(folder.name, zips[0].name)}}})
     recipe.pop("notes", None)
