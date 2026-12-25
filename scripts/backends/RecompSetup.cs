@@ -880,11 +880,13 @@ public static class RecompSetup
         }
 
         // The variables RecompLauncher's format gives every program it starts. Recomps read them to
-        // skip their own launcher window and update check, and to open in full screen.
-        run.Environment["RECOMPLAUNCHER"] = "1";
-        run.Environment["RECOMPLAUNCHER_MODE"] = "bigpicture";
-        run.Environment["RECOMPLAUNCHER_PAD"] = "xbox";
-        run.Environment["RECOMPLAUNCHER_DATA"] = context.Shown(context.DataFolder);
+        // skip their own launcher window and update check, and to open in full screen. A recomp's own
+        // value for one wins: Fable II's port looks for its game under RECOMPLAUNCHER_DATA, so its
+        // setup empties that one.
+        run.Environment.TryAdd("RECOMPLAUNCHER", "1");
+        run.Environment.TryAdd("RECOMPLAUNCHER_MODE", "bigpicture");
+        run.Environment.TryAdd("RECOMPLAUNCHER_PAD", "xbox");
+        run.Environment.TryAdd("RECOMPLAUNCHER_DATA", context.Shown(context.DataFolder));
         return run;
     }
 

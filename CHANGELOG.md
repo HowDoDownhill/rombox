@@ -8,6 +8,8 @@ RomBox - Version 1.6.18 Changelog
 
     Controllers On Linux With Steam Input: Emulators such as Dolphin, xbased and gopher64 respond to your controller when RomBox is started from Steam on a Wayland desktop.
 
+    Recomps That Keep Their Own Folder: A recomp can say where its data belongs. Fable II needs this to start.
+
 RomBox - Version 1.6.17 Changelog
 
 🔧 Changes
