@@ -113,7 +113,7 @@ each button does right now.
 | Start menu | Start, or LB and RB together | Escape (from the game list) |
 | Switch between systems and collections | View | Tab |
 | Search | | Type while the game list is selected |
-| RomBox menu during a game (Windows, and Linux through Steam or on X11) | Hold in both sticks (L3 and R3) for a second | |
+| RomBox menu during a game (Windows) | Hold in both sticks (L3 and R3) for a second | |
 | Close a running emulator | Hold View for 2 seconds | |
 
 The mouse works too: click a game to select it and double-click to play it.
