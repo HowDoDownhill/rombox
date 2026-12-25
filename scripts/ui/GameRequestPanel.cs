@@ -4,7 +4,8 @@ using System.Collections.Generic;
 using System.Linq;
 using System.Threading.Tasks;
 
-// Request a Game, laid out like a media request app. A sidebar holds three pages:
+// Request a Game, laid out like Settings: a title bar, a sidebar and a page as raised panels, and
+// a bar of button prompts. The sidebar holds three pages:
 // - Discover: a search bar over rows of covers (your requests, popular games, new releases,
 //   games just added to the library).
 // - Search: an on-screen keyboard beside a wall of covers that fills in as you type.
@@ -16,11 +17,17 @@ public partial class GameRequestPanel : UiPanel
     private enum Page { Discover, Search, Detail, MyRequests }
 
     private const int SidebarWidth = 300;
+    // As tall as the bars on RomBox's other pages.
+    private const int BarHeight = 80;
     private const int RowCoverWidth = 176;
     private const int GridCoverWidth = 160;
     private const int RowLength = 20;
     private const int MaximumQueryLength = 60;
+    private const int MaximumResults = 60;
     private const double TypingPause = 0.6;
+    // The actions X and Y are bound to on RomBox's game pages, for their glyphs in the bar of prompts.
+    private const string DeleteAction = "DeleteGame";
+    private const string SearchAction = "ToggleDownloadsPage";
 
     private static readonly string[] KeyRows = { "ABCDEF", "GHIJKL", "MNOPQR", "STUVWX", "YZ1234", "567890" };
 
@@ -56,8 +63,10 @@ public partial class GameRequestPanel : UiPanel
     private Button searchNav;
     private Button myRequestsNav;
     private Label accountLabel;
-    private PanelContainer sidebarPanel;
+    private Button searchPrompt;
+    private Button deletePrompt;
     private PanelContainer searchFieldBox;
+    private TextureRect searchFieldIcon;
 
     // Pages
     private Control pageHost;
@@ -110,23 +119,38 @@ public partial class GameRequestPanel : UiPanel
 
     private Control BuildChrome()
     {
-        var root = new PanelContainer { Material = Ui.Mica };
-        root.AddThemeStyleboxOverride("panel", new StyleBoxFlat { BgColor = new Color(0, 0, 0, 1) });
+        // The same moving background as the pages underneath.
+        var root = new PanelContainer();
         AddChild(root);
         Ui.Fill(root);
+        root.AddChild(new ColorRect { Material = GD.Load<Material>(FishPaths.BackgroundMaterial), MouseFilter = MouseFilterEnum.Stop });
 
         var layers = new Control { MouseFilter = MouseFilterEnum.Ignore };
         root.AddChild(layers);
 
-        var columns = new HBoxContainer();
-        columns.AddThemeConstantOverride("separation", 0);
-        layers.AddChild(columns);
-        Ui.Fill(columns);
+        var rows = new VBoxContainer();
+        rows.AddThemeConstantOverride("separation", Ui.PanelGap);
+        MarginContainer frame = Ui.Pad(rows, Ui.PanelGap, Ui.PanelGap, Ui.PanelGap, Ui.PanelGap);
+        layers.AddChild(frame);
+        Ui.Fill(frame);
 
+        Label title = Ui.Label("Game Requests", variation: "DisplayLabel");
+        title.HorizontalAlignment = HorizontalAlignment.Center;
+        title.VerticalAlignment = VerticalAlignment.Center;
+        rows.AddChild(Bar(title));
+
+        var columns = new HBoxContainer { SizeFlagsVertical = SizeFlags.ExpandFill };
+        columns.AddThemeConstantOverride("separation", Ui.PanelGap);
+        rows.AddChild(columns);
         columns.AddChild(BuildSidebar());
 
-        pageHost = new Control { SizeFlagsHorizontal = SizeFlags.ExpandFill, ClipContents = true, MouseFilter = MouseFilterEnum.Ignore };
-        columns.AddChild(pageHost);
+        PanelContainer pagePanel = Surface();
+        pagePanel.SizeFlagsHorizontal = SizeFlags.ExpandFill;
+        columns.AddChild(pagePanel);
+        pageHost = new Control { ClipContents = true, MouseFilter = MouseFilterEnum.Ignore };
+        pagePanel.AddChild(pageHost);
+
+        rows.AddChild(Bar(BuildPrompts()));
 
         discoverPage = BuildDiscoverPage();
         searchPage = BuildSearchPage();
@@ -151,17 +175,43 @@ public partial class GameRequestPanel : UiPanel
         return root;
     }
 
+    private static PanelContainer Surface()
+    {
+        var panel = new PanelContainer();
+        panel.AddThemeStyleboxOverride("panel", Appearance.SurfaceStyle);
+        return panel;
+    }
+
+    private static Control Bar(Control content)
+    {
+        PanelContainer bar = Surface();
+        bar.CustomMinimumSize = new Vector2(0, BarHeight);
+        bar.AddChild(content);
+        return bar;
+    }
+
+    private Control BuildPrompts()
+    {
+        var prompts = new HBoxContainer { Alignment = BoxContainer.AlignmentMode.End };
+        prompts.AddThemeConstantOverride("separation", 42);
+        prompts.AddChild(Ui.GroupHint("Pages", () => StepPage(1), PadInput.LB, PadInput.RB));
+        deletePrompt = Ui.Hint(DeleteAction, "Delete");
+        prompts.AddChild(deletePrompt);
+        searchPrompt = Ui.Hint(SearchAction, "Search");
+        prompts.AddChild(searchPrompt);
+        prompts.AddChild(Ui.Hint("Select", "Select"));
+        prompts.AddChild(Ui.Hint("Back", "Back"));
+        return Ui.Pad(prompts, 24, 0, 29, 0);
+    }
+
     private Control BuildSidebar()
     {
-        var sidebar = new PanelContainer { CustomMinimumSize = new Vector2(SidebarWidth, 0) };
-        sidebarPanel = sidebar;
+        PanelContainer sidebar = Surface();
+        sidebar.CustomMinimumSize = new Vector2(SidebarWidth, 0);
 
         var column = new VBoxContainer();
         column.AddThemeConstantOverride("separation", 6);
-        sidebar.AddChild(Ui.Pad(column, 22, 44, 22, 30));
-
-        Label title = Ui.Label("Game Requests", 32, variation: "TitleLabel");
-        column.AddChild(Ui.Pad(title, 14, 0, 0, 30));
+        sidebar.AddChild(Ui.Pad(column, 12, 12, 12, 20));
 
         discoverNav = NavButton("Discover", "home", () => SwitchTo(Page.Discover));
         searchNav = NavButton("Search", "search", () => SwitchTo(Page.Search));
@@ -223,7 +273,7 @@ public partial class GameRequestPanel : UiPanel
 
         searchBar = SearchBox("Search for a game", true);
         searchBar.Pressed += () => OpenSearch(true);
-        column.AddChild(Ui.Pad(searchBar, Ui.Margin, 36, Ui.Margin, 8));
+        column.AddChild(Ui.Pad(searchBar, Ui.Margin, 24, Ui.Margin, 8));
 
         discoverRows = new RowPage();
         column.AddChild(discoverRows);
@@ -237,6 +287,7 @@ public partial class GameRequestPanel : UiPanel
         var box = new Button
         {
             Text = placeholder,
+            ThemeTypeVariation = "ListButton",
             Icon = Ui.NavIcon("search"),
             Alignment = HorizontalAlignment.Left,
             FocusMode = focusable ? FocusModeEnum.All : FocusModeEnum.None,
@@ -246,31 +297,31 @@ public partial class GameRequestPanel : UiPanel
         box.AddThemeConstantOverride("icon_max_width", 26);
         box.AddThemeConstantOverride("h_separation", 16);
         box.AddThemeFontSizeOverride("font_size", 24);
-        if (focusable) RequestUi.RingOnFocus(box);
         return box;
     }
 
     // Colours that follow the chosen theme, set each time the panel opens.
     private void RefreshLook()
     {
-        sidebarPanel.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0, 0, 0, Appearance.IsLight ? 0.06f : 0.28f), 0));
-
-        Color fill = new Color(Appearance.Text, 0.07f);
-        Color lit = new Color(Appearance.Text, 0.12f);
-        Color edge = new Color(Appearance.Text, 0.2f);
         foreach (string state in new[] { "normal", "pressed", "hover_pressed", "disabled" })
         {
-            searchBar.AddThemeStyleboxOverride(state, Ui.Box(fill, 31, 1, edge, 26, 8));
+            searchBar.AddThemeStyleboxOverride(state, Ui.Box(Ui.Surface, padX: 26, padY: 8));
         }
-        searchBar.AddThemeStyleboxOverride("hover", Ui.Box(lit, 31, 1, edge, 26, 8));
-        searchBar.AddThemeStyleboxOverride("focus", Ui.Box(lit, 31, 1, edge, 26, 8));
+        searchBar.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi, padX: 26, padY: 8));
+        searchBar.AddThemeStyleboxOverride("focus", Ui.Box(new Color(1, 1, 1, 0), padX: 26, padY: 8));
         searchBar.AddThemeColorOverride("font_color", Appearance.CaptionText);
         searchBar.AddThemeColorOverride("font_hover_color", Appearance.Text);
         searchBar.AddThemeColorOverride("font_focus_color", Appearance.Text);
-        searchBar.AddThemeColorOverride("icon_normal_color", Appearance.IconTint);
-        searchBar.AddThemeColorOverride("icon_focus_color", Appearance.IconTint);
-        searchBar.AddThemeColorOverride("icon_hover_color", Appearance.IconTint);
-        searchFieldBox.AddThemeStyleboxOverride("panel", Ui.Box(fill, 31, 1, Appearance.Accent, 26, 8));
+        foreach (Button button in new[] { searchBar, discoverNav, searchNav, myRequestsNav })
+        {
+            foreach (string color in new[] { "icon_normal_color", "icon_focus_color", "icon_hover_color", "icon_pressed_color", "icon_hover_pressed_color" })
+            {
+                button.AddThemeColorOverride(color, Appearance.IconTint);
+            }
+        }
+
+        searchFieldIcon.Modulate = Appearance.IconTint;
+        searchFieldBox.AddThemeStyleboxOverride("panel", Ui.Box(Ui.Surface, padX: 26, padY: 8));
 
         foreach (Button key in keys)
         {
@@ -297,19 +348,20 @@ public partial class GameRequestPanel : UiPanel
         searchFieldBox = field;
         var fieldRow = new HBoxContainer { MouseFilter = MouseFilterEnum.Ignore };
         fieldRow.AddThemeConstantOverride("separation", 16);
-        fieldRow.AddChild(new TextureRect
+        searchFieldIcon = new TextureRect
         {
             Texture = Ui.NavIcon("search"),
             ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
             StretchMode = TextureRect.StretchModeEnum.KeepAspectCentered,
             CustomMinimumSize = new Vector2(26, 26),
             MouseFilter = MouseFilterEnum.Ignore
-        });
+        };
+        fieldRow.AddChild(searchFieldIcon);
         searchField = Ui.Label("", 24);
         searchField.SizeFlagsVertical = SizeFlags.ShrinkCenter;
         fieldRow.AddChild(searchField);
         field.AddChild(fieldRow);
-        column.AddChild(Ui.Pad(field, Ui.Margin, 36, Ui.Margin, 0));
+        column.AddChild(Ui.Pad(field, Ui.Margin, 24, Ui.Margin, 0));
 
         var body = new HBoxContainer { SizeFlagsVertical = SizeFlags.ExpandFill };
         body.AddThemeConstantOverride("separation", 0);
@@ -337,11 +389,6 @@ public partial class GameRequestPanel : UiPanel
         actions.AddChild(MakeKey("Delete", 142, DeleteLastCharacter));
         actions.AddChild(MakeKey("Clear", 142, ClearQuery));
         keyboard.AddChild(actions);
-
-        Label hint = Ui.Label("Results show as you type. Press Y to clear.", 19, variation: "CaptionLabel");
-        hint.AutowrapMode = TextServer.AutowrapMode.WordSmart;
-        hint.CustomMinimumSize = new Vector2(440, 0);
-        keyboard.AddChild(Ui.Pad(hint, 4, 10, 0, 0));
 
         var results = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill };
         results.AddThemeConstantOverride("separation", 2);
@@ -392,6 +439,8 @@ public partial class GameRequestPanel : UiPanel
         Art.Client = Client;
         Art.TrimDisk();
         accountLabel.Text = Client == null ? "" : $"Signed in as {Client.Username}";
+        // Pictures taken for the README leave the account name out.
+        accountLabel.Visible = !OS.GetCmdlineUserArgs().Any(argument => argument.StartsWith("--ui-capture="));
         myRequests = null;
         myRequestsLoading = null;
         titleLookups.Clear();
@@ -437,6 +486,8 @@ public partial class GameRequestPanel : UiPanel
         detailPage.Visible = target == Page.Detail;
         myRequestsPage.Visible = target == Page.MyRequests;
         MarkNav();
+        searchPrompt.Text = target == Page.Search ? "Clear" : "Search";
+        deletePrompt.Visible = target == Page.Search;
 
         if (target == Page.Search) ShowQuery();
         if (target == Page.MyRequests) LoadMyRequestsPage();
@@ -858,6 +909,7 @@ public partial class GameRequestPanel : UiPanel
         if (ticket != searchLoad || !IsInstanceValid(this)) return;
 
         searchedQuery = text;
+        results = GameSearchRanking.Order(text, results, CanPlay, CanBeRequested).Take(MaximumResults).ToList();
         Remember(results);
         bool resultsHadFocus = searchResults.Cards.Any(card => card.HasFocus());
         searchResults.Clear();
@@ -874,7 +926,7 @@ public partial class GameRequestPanel : UiPanel
         searchHeading.Text = $"Search Results for \"{text}\"";
         searchStatus.Text = results.Count == 0
             ? "Nothing found. Try fewer words, or the game's original name."
-            : $"{results.Count} found. Pick one to see it and request it.";
+            : $"{results.Count} found";
 
         if ((focusResults || resultsHadFocus) && searchResults.Cards.Count > 0) searchResults.Focus();
         else if (resultsHadFocus) keys[0].GrabFocus();
@@ -1020,15 +1072,14 @@ public partial class GameRequestPanel : UiPanel
         }
 
         // Y clears the search, or opens it from another page.
-        if (inputEvent is InputEventJoypadButton { Pressed: true, ButtonIndex: JoyButton.Y })
+        if (IsPrompt(inputEvent, JoyButton.Y, SearchAction))
         {
-            if (page == Page.Search) ClearQuery();
-            else OpenSearch(page == Page.Discover);
+            SearchOrClear();
             return true;
         }
 
         // X deletes the last letter while searching.
-        if (inputEvent is InputEventJoypadButton { Pressed: true, ButtonIndex: JoyButton.X } && page == Page.Search)
+        if (IsPrompt(inputEvent, JoyButton.X, DeleteAction) && page == Page.Search)
         {
             DeleteLastCharacter();
             return true;
@@ -1072,6 +1123,19 @@ public partial class GameRequestPanel : UiPanel
         }
 
         return false;
+    }
+
+    // The controller's button, or a click on its prompt. A key bound to the same action stays free for typing.
+    private static bool IsPrompt(InputEvent inputEvent, JoyButton button, string action)
+    {
+        return inputEvent is InputEventJoypadButton { Pressed: true } pad && pad.ButtonIndex == button
+            || inputEvent is InputEventAction { Pressed: true } click && click.Action == action;
+    }
+
+    private void SearchOrClear()
+    {
+        if (page == Page.Search) ClearQuery();
+        else OpenSearch(page == Page.Discover);
     }
 
     private void StepPage(int direction)
@@ -1332,7 +1396,7 @@ public partial class GameRequestPanel : UiPanel
 
         foreach (RequestableGame game in searchResults.Cards.Select(card => card.Payload).OfType<RequestableGame>())
         {
-            GD.Print($"[Requests] {game.Title} ({game.Year}, id {game.IgdbId}; {string.Join(", ", game.Platforms)}): {(StateOf(game) == RequestState.InLibrary ? DescribeInLibrary(game) : StateOf(game).ToString())}");
+            GD.Print($"[Requests] {game.Title} ({game.Year}, id {game.IgdbId}, rated by {game.Popularity:0}; {string.Join(", ", game.Platforms)}): {(StateOf(game) == RequestState.InLibrary ? DescribeInLibrary(game) : StateOf(game).ToString())}");
         }
     }
 

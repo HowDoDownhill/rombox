@@ -28,6 +28,7 @@ Frontend.
 - [Systems and emulators](#systems-and-emulators)
 - [Saves and BIOS](#saves-and-bios)
 - [Play together](#play-together)
+- [Request a game](#request-a-game)
 - [Recomps](#recomps)
 - [Controllers](#controllers)
 - [Steam](#steam)
@@ -107,7 +108,7 @@ each button does right now.
 | Pick a system from a list | Hold RB | |
 | Jump to the next letter | Left or Right (carousel and list views) | Left or Right |
 | Show installed games only | B | |
-| Downloads | Y | Backspace |
+| Installs | Y | Backspace |
 | Delete a downloaded game | X, then hold to confirm | Delete |
 | Start menu | Start, or LB and RB together | Escape (from the game list) |
 | Switch between systems and collections | View | Tab |
@@ -136,7 +137,7 @@ menu is open. Dolphin starts in borderless fullscreen so the menu can show over 
 ## Playing games
 
 Select a game and press **A**. RomBox installs the emulator if it is missing, then downloads the
-game. Press **A** again to play. Progress shows on the Downloads page (**Y**).
+game. Press **A** again to play. Progress shows on the Installs page (**Y**).
 
 A game with a recomp asks whether to use the emulator or the recomp. Hold **A** to choose again.
 
@@ -258,12 +259,22 @@ Good to know:
 - **Linux guests** need FFmpeg installed (the `ffmpeg` package).
 - Higher picture quality and larger sizes need more upload speed from the host.
 
+## Request a game
+
+With a [GG Requestz](https://github.com/XTREEMMAK/ggrequestz) server set up in **Settings > Game
+Requests**, **Start > Request a Game** lets you look up a game that isn't in your library and ask
+for it.
+
+![Discover, with popular games and new releases](docs/images/requests.jpg)
+
+- **Discover** shows your requests, popular games and new releases. **Search** fills in as you type.
+- Pick a game, press **Request** and choose its console.
+- **My Requests** shows where each request stands. The game appears in your library once it's added.
+
 ## Recomps
 
 A recomp is a console game rebuilt as its own PC program, such as Zelda 64: Recompiled or
 Star Fox 64 Recompiled. RomBox finds, installs, sets up and updates them.
-
-![Star Fox 64 with its recomp installed](docs/images/recomp.jpg)
 
 - A game in your library that has a recomp carries a **Recomp Available** badge. Choose
   **Start > Get a Recomp** to see the choices and install one. Only recomps that passed a virus

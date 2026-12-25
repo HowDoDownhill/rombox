@@ -993,7 +993,6 @@ public partial class MainSceneGameListHandler
         }
 
         mainScene.gameMarquee.Visible = false;
-        if (mainScene.gameTitle != null) mainScene.gameTitle.Visible = true;
 
         string marqueePath = MarqueeAssetPath(game.Id);
 
@@ -1011,8 +1010,6 @@ public partial class MainSceneGameListHandler
 
             mainScene.gameMarquee.Texture = marqueeTexture;
             mainScene.gameMarquee.Visible = true;
-
-            if (mainScene.gameTitle != null) mainScene.gameTitle.Visible = false;
         });
     }
 

@@ -4,8 +4,9 @@ using Godot;
 // title and status over the bottom of the cover while it has focus.
 public partial class RequestPosterCard : Card
 {
-    // FishUI's Card pads its artwork by this much on every side.
-    private const int CardPadding = 12;
+    // The artwork's corner radius on FishUI's Card, and the gap from its edge to a tag.
+    private const int CoverRadius = 12;
+    private const int TagInset = 8;
 
     private static GradientTexture2D shade;
 
@@ -32,7 +33,6 @@ public partial class RequestPosterCard : Card
 
         caption = new Control
         {
-            Position = new Vector2(CardPadding, CardPadding),
             Size = imageSize,
             MouseFilter = MouseFilterEnum.Ignore,
             ClipContents = true
@@ -45,9 +45,9 @@ public partial class RequestPosterCard : Card
             ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
             StretchMode = TextureRect.StretchModeEnum.Scale,
             MouseFilter = MouseFilterEnum.Ignore,
-            Position = new Vector2(0, imageSize.Y * 0.35f),
-            Size = new Vector2(imageSize.X, imageSize.Y * 0.65f)
+            Size = imageSize
         };
+        RequestUi.Rounded(gradient, imageSize, CoverRadius);
         caption.AddChild(gradient);
 
         var column = new VBoxContainer { MouseFilter = MouseFilterEnum.Ignore, Alignment = BoxContainer.AlignmentMode.End };
@@ -65,7 +65,7 @@ public partial class RequestPosterCard : Card
         statusLabel = TextLine("", 16, Colors.White, false);
         column.AddChild(statusLabel);
 
-        dot = new RequestStatusDot(30) { Position = new Vector2(CardPadding + imageSize.X - 30 - 8, CardPadding + 8) };
+        dot = new RequestStatusDot(30) { Position = new Vector2(imageSize.X - 30 - TagInset, TagInset) };
         body.AddChild(dot);
 
         State = state;
@@ -98,8 +98,8 @@ public partial class RequestPosterCard : Card
         statusLabel.ClipText = false;
         statusLabel.MaxLinesVisible = 3;
 
-        PanelContainer tag = RequestStatus.Pill(RequestState.InLibrary, 17, solid: true);
-        tag.Position = new Vector2(CardPadding + 8, CardPadding + 8);
+        PanelContainer tag = RequestStatus.Pill(RequestState.InLibrary, 17);
+        tag.Position = new Vector2(TagInset, TagInset);
         GetChild<Control>(0).AddChild(tag);
     }
 
@@ -112,11 +112,10 @@ public partial class RequestPosterCard : Card
 
         unplayableShade = new Panel
         {
-            Position = new Vector2(CardPadding, CardPadding),
             Size = imageSize,
             MouseFilter = MouseFilterEnum.Ignore
         };
-        unplayableShade.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0.05f, 0.05f, 0.07f, canBeRequested ? 0f : 0.62f), 6));
+        unplayableShade.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0.05f, 0.05f, 0.07f, canBeRequested ? 0f : 0.62f), CoverRadius));
         body.AddChild(unplayableShade);
         body.MoveChild(unplayableShade, caption.GetIndex());
 
@@ -124,7 +123,7 @@ public partial class RequestPosterCard : Card
         tag.AddThemeFontSizeOverride("font_size", 15);
         tag.AddThemeColorOverride("font_color", Colors.White);
         tag.AddThemeStyleboxOverride("normal", Ui.Box(new Color(0.1f, 0.1f, 0.12f, 0.9f), 10, padX: 10, padY: 3));
-        tag.Position = new Vector2(10, 10);
+        tag.Position = new Vector2(TagInset, TagInset);
         unplayableShade.AddChild(tag);
 
         if (State == RequestState.None)
@@ -189,6 +188,7 @@ public partial class RequestPosterCard : Card
 
         var gradient = new Gradient();
         gradient.SetColor(0, new Color(0, 0, 0, 0));
+        gradient.SetOffset(0, 0.35f);
         gradient.SetColor(1, new Color(0, 0, 0, 0.92f));
         shade = new GradientTexture2D { Gradient = gradient, FillFrom = new Vector2(0, 0), FillTo = new Vector2(0, 1), Width = 4, Height = 64 };
         return shade;

@@ -19,6 +19,8 @@ public class RequestableGame
     public List<string> Companies { get; set; } = new List<string>();
     public string Summary { get; set; } = "";
     public double? Rating { get; set; }
+    // How many people rated the game on IGDB, the server's measure of how well known it is.
+    public double Popularity { get; set; }
 
     // Image addresses as the server gives them: a path on the request server, or an IGDB address.
     public string CoverUrl { get; set; }
@@ -489,9 +491,38 @@ public class GameRequestsClient
         throw new GameRequestsException("The request server didn't accept your sign-in.");
     }
 
+    // The server answers from the games it has stored whenever five of them mention the words
+    // anywhere, and only asks IGDB otherwise. Its stored search takes the text as it is, while IGDB
+    // ignores spaces at the end, so these spaces make it ask IGDB.
+    private const string AskIgdb = "   ";
+    private const int EnoughNameMatches = 5;
+
+    // Finds games by name, in no particular order. The stored games answer for a word that is still
+    // being typed, and IGDB for everything the server hasn't stored yet.
     public async Task<List<RequestableGame>> SearchAsync(string text)
     {
-        var (status, body) = await SendAsync(HttpMethod.Get, "/api/search?per_page=30&q=" + Uri.EscapeDataString(text ?? ""));
+        text = (text ?? "").Trim();
+        Task<List<RequestableGame>> storedSearch = SearchServerAsync(text, 60);
+        Task<List<RequestableGame>> igdbSearch = SearchServerAsync(text + AskIgdb, 100);
+        await Task.WhenAll(storedSearch, igdbSearch);
+
+        // A stored game that only mentions the words in its description is left out.
+        var found = igdbSearch.Result.Concat(storedSearch.Result.Where(game => GameSearchRanking.MatchesName(text, game.Title))).ToList();
+        int lastSpace = text.LastIndexOf(' ');
+
+        // IGDB finds whole words only. With the last word half typed, search for the words before it.
+        if (lastSpace >= 2 && found.Count(game => GameSearchRanking.MatchesName(text, game.Title)) < EnoughNameMatches)
+        {
+            List<RequestableGame> wider = await SearchServerAsync(text.Substring(0, lastSpace).TrimEnd() + AskIgdb, 100);
+            found.AddRange(wider.Where(game => GameSearchRanking.MatchesName(text, game.Title)));
+        }
+
+        return found.GroupBy(game => string.IsNullOrEmpty(game.IgdbId) ? game.Title : game.IgdbId).Select(copies => copies.First()).ToList();
+    }
+
+    private async Task<List<RequestableGame>> SearchServerAsync(string text, int count)
+    {
+        var (status, body) = await SendAsync(HttpMethod.Get, $"/api/search?per_page={count}&q=" + Uri.EscapeDataString(text));
 
         if (status != HttpStatusCode.OK)
         {
@@ -612,30 +643,13 @@ public class GameRequestsClient
             return null;
         }
 
-        var (status, body) = await SendAsync(HttpMethod.Get, "/api/search?per_page=5&q=" + Uri.EscapeDataString(title));
-
-        if (status != HttpStatusCode.OK)
-        {
-            return null;
-        }
-
-        using JsonDocument document = TryParse(body);
-
-        if (document == null || !document.RootElement.TryGetProperty("hits", out JsonElement hits) || hits.ValueKind != JsonValueKind.Array)
-        {
-            return null;
-        }
-
         string wanted = SimplifyTitle(title);
 
-        foreach (JsonElement hit in hits.EnumerateArray())
+        foreach (string text in new[] { title.Trim(), title.Trim() + AskIgdb })
         {
-            RequestableGame game = ReadGame(hit.TryGetProperty("document", out JsonElement inner) ? inner : hit);
-
-            if (game != null && SimplifyTitle(game.Title) == wanted)
-            {
-                return game;
-            }
+            List<RequestableGame> found = await SearchServerAsync(text, 20);
+            RequestableGame match = found.Where(game => SimplifyTitle(game.Title) == wanted).MaxBy(game => game.Popularity);
+            if (match != null) return match;
         }
 
         return null;
@@ -740,6 +754,7 @@ public class GameRequestsClient
             Companies = ReadNames(game, "companies"),
             Summary = ReadString(game, "summary") ?? "",
             Rating = double.TryParse(ReadString(game, "rating"), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out double rating) ? rating : null,
+            Popularity = double.TryParse(ReadString(game, "popularity_score"), System.Globalization.NumberStyles.Float, System.Globalization.CultureInfo.InvariantCulture, out double popularity) ? popularity : 0,
             CoverUrl = ReadString(game, "cover_url"),
             Screenshots = ReadNames(game, "screenshots"),
             InLibrary = inLibrary,

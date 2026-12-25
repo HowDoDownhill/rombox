@@ -319,9 +319,6 @@ lobby from the command line, so one side can be the Linux test box (`docs/LINUX-
       Steam?** and Restart Through Steam relaunches without restarting Steam.
 - [ ] Move the RomBox folder: the offer reads **Fix RomBox's Steam shortcut?**, and fixing it
       rewrites the same entry (same appid, play time kept) to the new path.
-- [ ] Updating from 1.2.2 through `romm-frontend-windows.zip`: the app comes back as `rombox.exe`
-      and the `romm-frontend.*` files and `data_romm-frontend_*` folder are gone a few seconds
-      later. With a Steam shortcut to `romm-frontend.exe`, they stay until the shortcut is fixed.
 - [ ] A download in progress: Add to Steam explains that downloads have to finish first.
 - [ ] With no Steam install, no offer appears, the Steam Library row reads `Steam Not Found`, and
       Add to Steam explains what to do.

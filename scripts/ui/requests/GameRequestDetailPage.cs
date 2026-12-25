@@ -3,13 +3,12 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-// One game, laid out like a film's page in a media request app: its artwork blurred across the
-// background, the cover on the left, then the title, year, consoles and genres, a status badge
-// and a large Request button. Below sit the summary and a box of facts.
+// One game: its artwork faintly behind the page, the cover beside the title, year and status, and
+// the summary below. A column on the right lists the facts.
 public partial class GameRequestDetailPage : Control
 {
-    private const int CoverWidth = 300;
-    private const int CoverHeight = 450;
+    private const int CoverWidth = 260;
+    private const int CoverHeight = 390;
 
     private readonly GameRequestPanel panel;
 
@@ -18,7 +17,6 @@ public partial class GameRequestDetailPage : Control
     private Label initialLabel;
     private Label titleLabel;
     private Label yearLabel;
-    private Label factsLabel;
     private PanelContainer statusPill;
     private Button requestButton;
     private Button backButton;
@@ -26,6 +24,7 @@ public partial class GameRequestDetailPage : Control
     private Label playNote;
     private Label summaryLabel;
     private VBoxContainer factsRows;
+    private PanelContainer factsBox;
 
     private int shown;
 
@@ -44,32 +43,26 @@ public partial class GameRequestDetailPage : Control
     private void Build()
     {
         MouseFilter = MouseFilterEnum.Ignore;
-        ClipContents = true;
 
-        backdrop = new TextureRect
-        {
-            ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
-            StretchMode = TextureRect.StretchModeEnum.KeepAspectCovered,
-            MouseFilter = MouseFilterEnum.Ignore,
-            Modulate = new Color(1, 1, 1, 0.6f),
-            TextureFilter = TextureFilterEnum.Linear
-        };
+        backdrop = RequestUi.Backdrop(Ui.PanelRadius, 0.4f, false);
         AddChild(backdrop);
-        Ui.Fill(backdrop);
-        AddChild(RequestUi.Fade(new Color(0, 0, 0, 0.5f), new Color(0, 0, 0, 0.94f), false));
 
-        var margin = Ui.Pad(new VBoxContainer(), RequestUi.PageMargin, 56, RequestUi.PageMargin, 40);
+        var columns = new HBoxContainer();
+        columns.AddThemeConstantOverride("separation", 56);
+        var margin = Ui.Pad(columns, RequestUi.PageMargin, 44, RequestUi.PageMargin, 40);
         AddChild(margin);
         Ui.Fill(margin);
-        var page = margin.GetChild<VBoxContainer>(0);
-        page.AddThemeConstantOverride("separation", 44);
+
+        var page = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill };
+        page.AddThemeConstantOverride("separation", 36);
+        columns.AddChild(page);
 
         var header = new HBoxContainer();
-        header.AddThemeConstantOverride("separation", 48);
+        header.AddThemeConstantOverride("separation", 40);
         page.AddChild(header);
 
         Panel frame = RequestUi.CoverFrame(new Vector2(CoverWidth, CoverHeight), 12, out cover);
-        initialLabel = Ui.Label("", 120, new Color(1, 1, 1, 0.3f));
+        initialLabel = Ui.Label("", 120, variation: "MutedLabel");
         initialLabel.HorizontalAlignment = HorizontalAlignment.Center;
         initialLabel.VerticalAlignment = VerticalAlignment.Center;
         frame.AddChild(initialLabel);
@@ -86,59 +79,50 @@ public partial class GameRequestDetailPage : Control
 
         var titleLine = new HBoxContainer();
         titleLine.AddThemeConstantOverride("separation", 16);
-        titleLabel = RequestUi.Bold("", 60, Colors.White, true);
+        titleLabel = RequestUi.Bold("", 48, true);
         titleLabel.MaxLinesVisible = 2;
         titleLabel.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
         titleLabel.SizeFlagsHorizontal = SizeFlags.ExpandFill;
         titleLine.AddChild(titleLabel);
         info.AddChild(titleLine);
 
-        yearLabel = RequestUi.Text("", 30, new Color(1, 1, 1, 0.7f));
+        yearLabel = RequestUi.Text("", 28, "CaptionLabel");
         info.AddChild(yearLabel);
-
-        factsLabel = RequestUi.Text("", 24, new Color(1, 1, 1, 0.8f));
-        info.AddChild(factsLabel);
 
         info.AddChild(Ui.Spacer(0, 18));
 
         var buttons = new HBoxContainer();
         buttons.AddThemeConstantOverride("separation", 18);
-        requestButton = RequestUi.AccentButton("Request");
-        requestButton.Pressed += () => panel.OpenPlatformDialog(Game);
+        requestButton = RequestUi.Action("Request", () => panel.OpenPlatformDialog(Game));
         buttons.AddChild(requestButton);
-        backButton = RequestUi.PlainButton("Back");
-        backButton.Pressed += panel.GoBack;
+        backButton = RequestUi.Action("Back", panel.GoBack);
         buttons.AddChild(backButton);
         info.AddChild(buttons);
 
-        playNote = RequestUi.Text("", 22, new Color(1, 0.86f, 0.6f), true);
+        playNote = RequestUi.Text("", 22, "WarningLabel", true);
         playNote.Visible = false;
         info.AddChild(playNote);
 
-        messageLabel = RequestUi.Text("", 22, new Color(1, 1, 1, 0.85f), true);
+        messageLabel = RequestUi.Text("", 22, null, true);
         messageLabel.CustomMinimumSize = new Vector2(0, 30);
         info.AddChild(messageLabel);
 
-        var lower = new HBoxContainer { SizeFlagsVertical = SizeFlags.ExpandFill };
-        lower.AddThemeConstantOverride("separation", 56);
-        page.AddChild(lower);
-
         var overview = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill };
         overview.AddThemeConstantOverride("separation", 12);
-        overview.AddChild(RequestUi.Bold("Overview", 30, Colors.White));
-        summaryLabel = RequestUi.Text("", 23, new Color(1, 1, 1, 0.85f), true);
+        overview.AddChild(RequestUi.Bold("Overview", 30));
+        summaryLabel = RequestUi.Text("", 23, null, true);
         summaryLabel.MaxLinesVisible = 8;
         summaryLabel.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
         summaryLabel.SizeFlagsHorizontal = SizeFlags.ExpandFill;
         overview.AddChild(summaryLabel);
-        lower.AddChild(overview);
+        page.AddChild(overview);
 
         factsRows = new VBoxContainer();
         factsRows.AddThemeConstantOverride("separation", 0);
-        var factsBox = new PanelContainer { CustomMinimumSize = new Vector2(520, 0), SizeFlagsVertical = SizeFlags.ShrinkBegin };
-        factsBox.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0, 0, 0, 0.35f), 12, 1, new Color(1, 1, 1, 0.16f), 0, 4));
+        var factsBox = new PanelContainer { CustomMinimumSize = new Vector2(470, 0), SizeFlagsVertical = SizeFlags.ShrinkBegin };
         factsBox.AddChild(factsRows);
-        lower.AddChild(factsBox);
+        columns.AddChild(factsBox);
+        this.factsBox = factsBox;
     }
 
     public void Show(RequestableGame game)
@@ -218,11 +202,6 @@ public partial class GameRequestDetailPage : Control
         yearLabel.Text = game.Year?.ToString() ?? "";
         yearLabel.Visible = game.Year.HasValue;
 
-        var facts = new List<string>();
-        if (game.Platforms.Count > 0) facts.Add(ShortList(game.Platforms, 3));
-        if (game.Genres.Count > 0) facts.Add(ShortList(game.Genres, 3));
-        factsLabel.Text = string.Join("   |   ", facts);
-
         summaryLabel.Text = string.IsNullOrWhiteSpace(game.Summary)
             ? (string.IsNullOrEmpty(game.IgdbId) ? "No summary for this game." : "Reading the game's details...")
             : game.Summary.Trim();
@@ -259,7 +238,7 @@ public partial class GameRequestDetailPage : Control
             child.QueueFree();
         }
 
-        AddFact("Status", state == RequestState.None ? "Not requested yet" : state == RequestState.InLibrary ? panel.DescribeInLibrary(game) : RequestStatus.Describe(state), state == RequestState.None ? null : RequestStatus.ColorOf(state).Lightened(0.35f));
+        AddFact("Status", state == RequestState.None ? "Not requested yet" : state == RequestState.InLibrary ? panel.DescribeInLibrary(game) : RequestStatus.Describe(state), state == RequestState.None ? null : RequestStatus.InkOf(state));
 
         GameRequestRecord request = panel.RequestFor(game);
         if (request?.CreatedAt != null) AddFact("Requested", request.CreatedAt.Value.ToLocalTime().ToString("MMMM d, yyyy"));
@@ -278,25 +257,20 @@ public partial class GameRequestDetailPage : Control
 
     private void AddFact(string name, string value, Color? valueColor = null)
     {
-        if (factsRows.GetChildCount() > 0)
-        {
-            var line = new ColorRect { Color = new Color(1, 1, 1, 0.12f), CustomMinimumSize = new Vector2(0, 1), MouseFilter = MouseFilterEnum.Ignore };
-            factsRows.AddChild(line);
-        }
-
         var row = new HBoxContainer();
         row.AddThemeConstantOverride("separation", 20);
-        Label nameLabel = RequestUi.Bold(name, 21, new Color(1, 1, 1, 0.9f));
-        nameLabel.CustomMinimumSize = new Vector2(170, 0);
+        Label nameLabel = RequestUi.Text(name, 21, "CaptionLabel");
+        nameLabel.CustomMinimumSize = new Vector2(140, 0);
         nameLabel.SizeFlagsVertical = SizeFlags.ShrinkBegin;
         row.AddChild(nameLabel);
-        Label valueLabel = RequestUi.Text(value, 21, valueColor ?? new Color(1, 1, 1, 0.75f), true);
+        Label valueLabel = RequestUi.Text(value, 21, null, true);
+        if (valueColor.HasValue) valueLabel.AddThemeColorOverride("font_color", valueColor.Value);
         valueLabel.SizeFlagsHorizontal = SizeFlags.ExpandFill;
         valueLabel.HorizontalAlignment = HorizontalAlignment.Right;
         valueLabel.MaxLinesVisible = 3;
         valueLabel.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
         row.AddChild(valueLabel);
-        factsRows.AddChild(Ui.Pad(row, 22, 12, 22, 12));
+        factsRows.AddChild(Ui.Pad(row, 22, 9, 22, 9));
     }
 
     private static string ShortList(List<string> items, int count)
@@ -306,7 +280,9 @@ public partial class GameRequestDetailPage : Control
 
     public void RefreshLook()
     {
-        RequestUi.StyleAccent(requestButton);
+        RequestUi.StyleHover(requestButton);
+        RequestUi.StyleHover(backButton);
+        factsBox.AddThemeStyleboxOverride("panel", Ui.Box(Ui.Surface, padY: 10));
     }
 
     public void ShowMessage(string text)

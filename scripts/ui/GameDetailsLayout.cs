@@ -12,6 +12,7 @@ public sealed class GameDetailsLayout
 
     public const int MaximumScreenshots = 5;
 
+    private const int TitleFontSize = 36;
     private const int FactFontSize = 21;
     private const int DescriptionFontSize = 22;
     private const int LogoHeight = 130;
@@ -30,9 +31,11 @@ public sealed class GameDetailsLayout
     private readonly Control heroTree;
     private readonly Control boxTree;
     private readonly VBoxContainer heroLogoSlot;
+    private readonly VBoxContainer heroTitleSlot;
     private readonly VBoxContainer heroDescriptionSlot;
     private readonly VBoxContainer heroStripSlot;
     private readonly VBoxContainer boxLogoSlot;
+    private readonly VBoxContainer boxTitleSlot;
     private readonly VBoxContainer boxDescriptionSlot;
     private readonly VBoxContainer boxStripSlot;
     private readonly TextureRect heroImage;
@@ -70,10 +73,12 @@ public sealed class GameDetailsLayout
 
         title = new Label
         {
-            ThemeTypeVariation = "DisplayLabel",
+            ThemeTypeVariation = "TitleLabel",
             AutowrapMode = TextServer.AutowrapMode.WordSmart,
+            TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis,
             MaxLinesVisible = 2
         };
+        title.AddThemeFontSizeOverride("font_size", TitleFontSize);
         cover = new TextureRect
         {
             ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
@@ -111,14 +116,14 @@ public sealed class GameDetailsLayout
 
         heroImage = NewImage(TextureRect.StretchModeEnum.KeepAspectCovered);
         heroBackdrop = NewPlaceholder();
-        heroTree = BuildHeroTree(out heroLogoSlot, out heroDescriptionSlot, out heroStripSlot);
+        heroTree = BuildHeroTree(out heroLogoSlot, out heroTitleSlot, out heroDescriptionSlot, out heroStripSlot);
 
         coverPlaceholder = NewPlaceholder();
         boxScreenshot = NewImage(TextureRect.StretchModeEnum.KeepAspectCentered);
         boxScreenshot.CustomMinimumSize = new Vector2(0, BoxScreenshotHeight);
         boxFacts = new VBoxContainer();
         boxFacts.AddThemeConstantOverride("separation", 10);
-        boxTree = BuildBoxTree(out boxLogoSlot, out boxDescriptionSlot, out boxStripSlot);
+        boxTree = BuildBoxTree(out boxLogoSlot, out boxTitleSlot, out boxDescriptionSlot, out boxStripSlot);
 
         panel.AddChild(heroTree);
         panel.AddChild(boxTree);
@@ -143,20 +148,10 @@ public sealed class GameDetailsLayout
         boxTree.Visible = !isHero;
 
         Move(logo, isHero ? heroLogoSlot : boxLogoSlot);
-        Move(title, isHero ? heroLogoSlot : boxLogoSlot);
+        Move(title, isHero ? heroTitleSlot : boxTitleSlot);
         Move(note, isHero ? heroDescriptionSlot : boxDescriptionSlot);
         Move(description, isHero ? heroDescriptionSlot : boxDescriptionSlot);
         Move(strip, isHero ? heroStripSlot : boxStripSlot);
-
-        // Over the hero image the title always sits on a dark fade, on Light themes too.
-        if (isHero)
-        {
-            title.AddThemeColorOverride("font_color", Colors.White);
-        }
-        else
-        {
-            title.RemoveThemeColorOverride("font_color");
-        }
 
         foreach (var (thumbnail, _) in thumbnails)
         {
@@ -227,7 +222,7 @@ public sealed class GameDetailsLayout
         };
     }
 
-    private Control BuildHeroTree(out VBoxContainer logoSlot, out VBoxContainer descriptionSlot, out VBoxContainer stripSlot)
+    private Control BuildHeroTree(out VBoxContainer logoSlot, out VBoxContainer titleSlot, out VBoxContainer descriptionSlot, out VBoxContainer stripSlot)
     {
         var tree = new VBoxContainer { SizeFlagsVertical = Control.SizeFlags.ExpandFill };
 
@@ -259,6 +254,9 @@ public sealed class GameDetailsLayout
         content.AddThemeConstantOverride("separation", 14);
         contentMargin.AddChild(content);
 
+        titleSlot = new VBoxContainer();
+        content.AddChild(titleSlot);
+
         var meta = new HBoxContainer();
         meta.AddThemeConstantOverride("separation", 14);
         meta.AddChild(metaStatus);
@@ -273,7 +271,7 @@ public sealed class GameDetailsLayout
         return tree;
     }
 
-    private Control BuildBoxTree(out VBoxContainer logoSlot, out VBoxContainer descriptionSlot, out VBoxContainer stripSlot)
+    private Control BuildBoxTree(out VBoxContainer logoSlot, out VBoxContainer titleSlot, out VBoxContainer descriptionSlot, out VBoxContainer stripSlot)
     {
         MarginContainer tree = NewMargin(28, 28, 28, 24);
         tree.SizeFlagsVertical = Control.SizeFlags.ExpandFill;
@@ -298,6 +296,9 @@ public sealed class GameDetailsLayout
 
         logoSlot = new VBoxContainer();
         right.AddChild(logoSlot);
+
+        titleSlot = new VBoxContainer();
+        right.AddChild(titleSlot);
 
         descriptionSlot = new VBoxContainer { SizeFlagsVertical = Control.SizeFlags.ExpandFill };
         right.AddChild(descriptionSlot);

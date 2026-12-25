@@ -39,8 +39,7 @@ public partial class RequestStatusDot : Control
         float radius = Size.X / 2.0f;
         Vector2 centre = Size / 2.0f;
         DrawCircle(centre + new Vector2(0, 2), radius, new Color(0, 0, 0, 0.35f), true, -1, true);
-        DrawCircle(centre, radius, new Color(color, 0.85f), true, -1, true);
-        DrawCircle(centre, radius - 1, color.Lightened(0.3f), false, 2.0f, true);
+        DrawCircle(centre, radius, color.Darkened(0.2f), true, -1, true);
 
         float line = Mathf.Max(2.0f, Size.X / 12.0f);
         float unit = radius * 0.5f;

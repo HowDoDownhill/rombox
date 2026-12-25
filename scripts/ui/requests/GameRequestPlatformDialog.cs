@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 
 // The request step: a window over the game's page that asks which console to request it for,
-// then sends the request. The game's artwork runs across the top with its cover in the corner.
+// then sends the request. The game's name and cover sit at the top.
 public partial class GameRequestPlatformDialog : Control
 {
     private const int DialogWidth = 860;
@@ -12,7 +12,6 @@ public partial class GameRequestPlatformDialog : Control
 
     private readonly GameRequestPanel panel;
 
-    private TextureRect banner;
     private TextureRect cover;
     private Label titleLabel;
     private Label promptLabel;
@@ -45,7 +44,7 @@ public partial class GameRequestPlatformDialog : Control
         Visible = false;
         MouseFilter = MouseFilterEnum.Stop;
 
-        var dim = new ColorRect { Color = new Color(0, 0, 0, 0.6f), MouseFilter = MouseFilterEnum.Stop };
+        var dim = new ColorRect { Color = new Color(0, 0, 0, 0.7f), MouseFilter = MouseFilterEnum.Stop };
         dim.GuiInput += inputEvent =>
         {
             if (inputEvent is InputEventMouseButton { Pressed: true, ButtonIndex: MouseButton.Left }) Close();
@@ -57,50 +56,29 @@ public partial class GameRequestPlatformDialog : Control
         AddChild(centre);
         Ui.Fill(centre);
 
-        var window = new PanelContainer { CustomMinimumSize = new Vector2(DialogWidth, 0), Material = Ui.Mica, ClipChildren = ClipChildrenMode.AndDraw };
-        var windowStyle = Ui.Box(new Color(0, 0, 0, 1), 14);
-        window.AddThemeStyleboxOverride("panel", windowStyle);
+        var window = new PanelContainer { CustomMinimumSize = new Vector2(DialogWidth, 0) };
+        Ui.Raise(window);
         centre.AddChild(window);
-        MicaShadow.Attach(window, MicaShadow.DefaultColor, MicaShadow.DefaultSize, MicaShadow.DefaultOffset);
 
-        var column = new VBoxContainer();
-        column.AddThemeConstantOverride("separation", 0);
-        window.AddChild(column);
-
-        var header = new Control { CustomMinimumSize = new Vector2(0, 170), ClipContents = true, MouseFilter = MouseFilterEnum.Ignore };
-        column.AddChild(header);
-        banner = new TextureRect
-        {
-            ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
-            StretchMode = TextureRect.StretchModeEnum.KeepAspectCovered,
-            MouseFilter = MouseFilterEnum.Ignore,
-            TextureFilter = TextureFilterEnum.Linear
-        };
-        header.AddChild(banner);
-        Ui.Fill(banner);
-        header.AddChild(RequestUi.Fade(new Color(0, 0, 0, 0.35f), new Color(0, 0, 0, 0.85f), false));
+        var body = new VBoxContainer();
+        body.AddThemeConstantOverride("separation", 14);
+        window.AddChild(Ui.Pad(body, 32, 30, 32, 26));
 
         var headerRow = new HBoxContainer();
         headerRow.AddThemeConstantOverride("separation", 24);
-        var headerPad = Ui.Pad(headerRow, 32, 24, 32, 20);
-        header.AddChild(headerPad);
-        Ui.Fill(headerPad);
+        body.AddChild(headerRow);
 
-        var titles = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill, Alignment = BoxContainer.AlignmentMode.End };
+        var titles = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill, Alignment = BoxContainer.AlignmentMode.Center };
         titles.AddThemeConstantOverride("separation", 2);
-        titles.AddChild(RequestUi.Text("Request Game", 22, new Color(1, 1, 1, 0.75f)));
-        titleLabel = RequestUi.Bold("", 38, Colors.White);
+        titles.AddChild(RequestUi.Text("Request Game", 22, "CaptionLabel"));
+        titleLabel = RequestUi.Bold("", 38);
         titles.AddChild(titleLabel);
         headerRow.AddChild(titles);
 
         Panel coverFrame = RequestUi.CoverFrame(new Vector2(84, 126), 8, out cover);
         headerRow.AddChild(coverFrame);
 
-        var body = new VBoxContainer();
-        body.AddThemeConstantOverride("separation", 14);
-        column.AddChild(Ui.Pad(body, 32, 24, 32, 28));
-
-        promptLabel = RequestUi.Text("Which console do you want it on?", 24, Ui.Text, true);
+        promptLabel = RequestUi.Text("Which console do you want it on?", 24, null, true);
         body.AddChild(promptLabel);
 
         platformScroll = new ScrollContainer
@@ -115,19 +93,15 @@ public partial class GameRequestPlatformDialog : Control
         FocusScroller.KeepVisible(platformScroll, listPad, 12, vertical: true);
         body.AddChild(platformScroll);
 
-        messageLabel = RequestUi.Text("", 22, Appearance.WarningText, true);
+        messageLabel = RequestUi.Text("", 22, "WarningLabel", true);
         messageLabel.Visible = false;
         body.AddChild(messageLabel);
 
         var footer = new HBoxContainer { Alignment = BoxContainer.AlignmentMode.End };
         footer.AddThemeConstantOverride("separation", 16);
-        cancelButton = Ui.ActionButton("Cancel", Close);
-        cancelButton.CustomMinimumSize = new Vector2(150, 60);
-        cancelButton.Alignment = HorizontalAlignment.Center;
+        cancelButton = RequestUi.Action("Cancel", Close);
         footer.AddChild(cancelButton);
-        sendButton = RequestUi.AccentButton("Request", 24);
-        sendButton.CustomMinimumSize = new Vector2(190, 60);
-        sendButton.Pressed += Send;
+        sendButton = RequestUi.Action("Request", Send);
         footer.AddChild(sendButton);
         body.AddChild(footer);
     }
@@ -139,7 +113,6 @@ public partial class GameRequestPlatformDialog : Control
         chosenPlatform = null;
         titleLabel.Text = game.Title;
         messageLabel.Visible = false;
-        banner.Texture = null;
         cover.Texture = null;
         sendButton.Text = "Request";
         sendButton.Disabled = false;
@@ -184,9 +157,6 @@ public partial class GameRequestPlatformDialog : Control
         Texture2D coverTexture = await panel.Art.GetCoverAsync(game, 200);
         if (Game != game || !IsInstanceValid(this)) return;
         cover.Texture = coverTexture;
-        Texture2D blurred = await panel.Art.GetBlurredAsync(game.Screenshots.Count > 0 ? game.Screenshots[0] : game.CoverUrl);
-        if (Game != game || !IsInstanceValid(this)) return;
-        banner.Texture = blurred ?? coverTexture;
     }
 
     private void AddRow(string text, string platform)
@@ -195,10 +165,9 @@ public partial class GameRequestPlatformDialog : Control
         row.Alignment = HorizontalAlignment.Left;
         row.CustomMinimumSize = new Vector2(0, RowHeight);
         row.AddThemeFontSizeOverride("font_size", 24);
-        var normal = Ui.Box(new Color(1, 1, 1, 0.05f), 8, padX: 64, padY: 6);
-        row.AddThemeStyleboxOverride("normal", normal);
-        row.AddThemeStyleboxOverride("hover", Ui.Box(new Color(1, 1, 1, 0.1f), 8, padX: 64, padY: 6));
-        row.AddThemeStyleboxOverride("focus", Ui.Box(new Color(1, 1, 1, 0.05f), 8, padX: 64, padY: 6));
+        row.AddThemeStyleboxOverride("normal", Ui.Box(new Color(1, 1, 1, 0), padX: 64, padY: 6));
+        row.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi, padX: 64, padY: 6));
+        row.AddThemeStyleboxOverride("focus", Ui.Box(new Color(1, 1, 1, 0), padX: 64, padY: 6));
 
         var mark = new RadioMark { Position = new Vector2(20, (RowHeight - 26) / 2.0f) };
         row.AddChild(mark);
@@ -281,11 +250,8 @@ public partial class GameRequestPlatformDialog : Control
 
     public void RefreshLook()
     {
-        RequestUi.StyleAccent(sendButton);
-        cancelButton.AddThemeStyleboxOverride("normal", Ui.Box(new Color(1, 1, 1, 0), padX: 18, padY: 8));
-        cancelButton.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi, padX: 18, padY: 8));
-        promptLabel.AddThemeColorOverride("font_color", Ui.Text);
-        messageLabel.AddThemeColorOverride("font_color", Appearance.WarningText);
+        RequestUi.StyleHover(sendButton);
+        RequestUi.StyleHover(cancelButton);
     }
 
     public void FocusDefault()

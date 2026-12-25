@@ -1920,7 +1920,7 @@ over the app folder and restarting `romm-frontend.exe` by its full path. Shippin
 files would leave that restart on the old executable and old `.pck`, which would offer the same
 update again forever.
 
-`build-release` therefore also publishes `romm-frontend-windows.zip` and `romm-frontend-linux.zip`:
+Releases 1.3.0 to 1.6.16 therefore also carried `romm-frontend-windows.zip` and `romm-frontend-linux.zip`:
 the same build with the executable, console wrapper and `.pck` renamed back with `7za rn`. The
 .NET folder keeps its new name, because Godot finds it by the assembly name stored in the `.pck`.
 On start, `LegacyNameMigration` sees the old executable name, copies the executable and `.pck` to
@@ -1929,7 +1929,11 @@ files over the next few seconds, retrying while the old process exits. Desktop s
 `romm-frontend.exe` stop working at that point; the Steam shortcut is rewritten by the Steam
 integration.
 
-The new updater looks for `rombox-<platform>.zip` first and the bridge name second, and its
+Releases after 1.6.16 carry only the `rombox-*` zips. An install from 1.2.2 or earlier can no longer
+update itself: its fallback takes whichever zip is listed first. It has to be updated by hand, with a
+fresh download. The migration code stays for anyone who goes through a release up to 1.6.16.
+
+The updater looks for `rombox-<platform>.zip` first and the old name second, and its
 restart script starts `rombox.exe` when the extracted files include it. Android keeps its package
 id and `Documents/RomM` folder, since changing either orphans installed copies and downloaded games.
 The macOS build was unreleased at the rename; `ConfigManager` still moves a `RomM Frontend`

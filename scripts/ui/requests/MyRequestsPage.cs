@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Linq;
 
-// The player's requests, one wide card each: the game's artwork as a banner, its cover, title,
+// The player's requests, one wide card each: the game's artwork faintly behind, its cover, title,
 // console, the date it was asked for and a coloured status pill. Filters along the top narrow
 // the list to one status.
 public partial class MyRequestsPage : Control
@@ -46,7 +46,7 @@ public partial class MyRequestsPage : Control
 
         var column = new VBoxContainer();
         column.AddThemeConstantOverride("separation", 18);
-        var margin = Ui.Pad(column, RequestUi.PageMargin, 44, RequestUi.PageMargin, 0);
+        var margin = Ui.Pad(column, RequestUi.PageMargin, 28, RequestUi.PageMargin, 0);
         AddChild(margin);
         Ui.Fill(margin);
 
@@ -64,10 +64,8 @@ public partial class MyRequestsPage : Control
         for (int i = 0; i < Filters.Length; i++)
         {
             int index = i;
-            var button = new Button { Text = Filters[i].Label, FocusMode = FocusModeEnum.All, CustomMinimumSize = new Vector2(0, 50) };
-            button.AddThemeFontSizeOverride("font_size", 21);
-            button.Pressed += () => SetFilter(index);
-            RequestUi.RingOnFocus(button);
+            Button button = RequestUi.Action(Filters[i].Label, () => SetFilter(index), 22);
+            button.CustomMinimumSize = new Vector2(0, 52);
             filterRow.AddChild(button);
             filterButtons.Add(button);
         }
@@ -100,18 +98,8 @@ public partial class MyRequestsPage : Control
         for (int i = 0; i < filterButtons.Count; i++)
         {
             Button button = filterButtons[i];
-            bool current = i == filterIndex;
-            Color fill = current ? Appearance.Accent : new Color(Appearance.Text, 0.08f);
-            Color ink = current ? (fill.Luminance > 0.55f ? new Color(0.05f, 0.06f, 0.1f) : Colors.White) : Appearance.Text;
-            foreach (string state in new[] { "normal", "hover", "pressed", "hover_pressed", "focus" })
-            {
-                Color box = state == "hover" && !current ? new Color(Appearance.Text, 0.16f) : fill;
-                button.AddThemeStyleboxOverride(state, Ui.Box(box, 25, current ? 0 : 1, new Color(Appearance.Text, 0.18f), 22, 6));
-            }
-            foreach (string color in new[] { "font_color", "font_hover_color", "font_pressed_color", "font_focus_color", "font_hover_pressed_color" })
-            {
-                button.AddThemeColorOverride(color, ink);
-            }
+            button.AddThemeStyleboxOverride("normal", i == filterIndex ? Ui.CurrentMarker() : Ui.Box(new Color(1, 1, 1, 0), padX: 18, padY: 8));
+            RequestUi.StyleHover(button);
         }
     }
 
@@ -136,7 +124,7 @@ public partial class MyRequestsPage : Control
         int waiting = records.Count(record => RequestStatus.FromServer(record.Status) == RequestState.Waiting);
         countLabel.Text = records.Count == 0
             ? ""
-            : $"{records.Count} {(records.Count == 1 ? "request" : "requests")}, {waiting} waiting for approval. A game shows in your library once it's added.";
+            : $"{records.Count} {(records.Count == 1 ? "request" : "requests")}" + (waiting > 0 ? $", {waiting} waiting for approval" : "");
         Fill();
     }
 
@@ -239,25 +227,16 @@ public partial class MyRequestsPage : Control
             FocusMode = FocusModeEnum.All;
             CustomMinimumSize = new Vector2(0, CardHeight);
             SizeFlagsHorizontal = SizeFlags.ExpandFill;
-            ClipChildren = ClipChildrenMode.AndDraw;
-            var fill = new Color(0.12f, 0.13f, 0.17f);
-            AddThemeStyleboxOverride("normal", Ui.Box(fill, 12));
-            AddThemeStyleboxOverride("hover", Ui.Box(fill.Lightened(0.06f), 12));
-            AddThemeStyleboxOverride("pressed", Ui.Box(fill, 12));
-            AddThemeStyleboxOverride("hover_pressed", Ui.Box(fill, 12));
-            AddThemeStyleboxOverride("focus", Ui.Box(fill, 12));
-            RequestUi.RingOnFocus(this);
-
-            banner = new TextureRect
+            // The shared raised highlight marks the card while it has focus.
+            ThemeTypeVariation = "ListButton";
+            foreach (string box in new[] { "normal", "pressed", "hover_pressed", "focus" })
             {
-                ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
-                StretchMode = TextureRect.StretchModeEnum.KeepAspectCovered,
-                MouseFilter = MouseFilterEnum.Ignore,
-                TextureFilter = TextureFilterEnum.Linear
-            };
+                AddThemeStyleboxOverride(box, box == "focus" ? new StyleBoxEmpty() : Ui.Box(Ui.Surface));
+            }
+            AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi));
+
+            banner = RequestUi.Backdrop(Ui.Radius, 0.16f, true);
             AddChild(banner);
-            Ui.Fill(banner);
-            AddChild(RequestUi.Fade(new Color(0.12f, 0.13f, 0.17f, 0.72f), new Color(0.12f, 0.13f, 0.17f, 1.0f), true));
 
             var row = new HBoxContainer { MouseFilter = MouseFilterEnum.Ignore };
             row.AddThemeConstantOverride("separation", 26);
@@ -267,7 +246,7 @@ public partial class MyRequestsPage : Control
             Ui.Fill(pad);
 
             Panel frame = RequestUi.CoverFrame(new Vector2(90, 135), 8, out cover);
-            initial = Ui.Label(string.IsNullOrEmpty(record.Title) ? "" : record.Title.Substring(0, 1).ToUpperInvariant(), 44, new Color(1, 1, 1, 0.3f));
+            initial = Ui.Label(string.IsNullOrEmpty(record.Title) ? "" : record.Title.Substring(0, 1).ToUpperInvariant(), 44, variation: "MutedLabel");
             initial.HorizontalAlignment = HorizontalAlignment.Center;
             initial.VerticalAlignment = VerticalAlignment.Center;
             frame.AddChild(initial);
@@ -277,21 +256,21 @@ public partial class MyRequestsPage : Control
 
             var game = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill, Alignment = BoxContainer.AlignmentMode.Center, MouseFilter = MouseFilterEnum.Ignore };
             game.AddThemeConstantOverride("separation", 2);
-            yearLabel = RequestUi.Text("", 20, new Color(1, 1, 1, 0.7f));
+            yearLabel = RequestUi.Text("", 20, "CaptionLabel");
             yearLabel.Visible = false;
             game.AddChild(yearLabel);
-            game.AddChild(RequestUi.Bold(record.Title, 32, Colors.White));
-            game.AddChild(RequestUi.Text(record.Platforms.Count > 0 ? string.Join(", ", record.Platforms) : "Any console", 21, new Color(1, 1, 1, 0.8f)));
+            game.AddChild(RequestUi.Bold(record.Title, 32));
+            game.AddChild(RequestUi.Text(record.Platforms.Count > 0 ? string.Join(", ", record.Platforms) : "Any console", 21, "CaptionLabel"));
             row.AddChild(game);
 
-            var facts = new VBoxContainer { CustomMinimumSize = new Vector2(560, 0), Alignment = BoxContainer.AlignmentMode.Center, MouseFilter = MouseFilterEnum.Ignore };
+            var facts = new VBoxContainer { CustomMinimumSize = new Vector2(400, 0), Alignment = BoxContainer.AlignmentMode.Center, MouseFilter = MouseFilterEnum.Ignore };
             facts.AddThemeConstantOverride("separation", 8);
             RequestState state = RequestStatus.FromServer(record.Status);
             facts.AddChild(Fact("Status", RequestStatus.Pill(state, 19)));
-            if (record.CreatedAt.HasValue) facts.AddChild(Fact("Requested", RequestUi.Text(record.CreatedAt.Value.ToLocalTime().ToString("MMMM d, yyyy"), 21, new Color(1, 1, 1, 0.85f))));
+            if (record.CreatedAt.HasValue) facts.AddChild(Fact("Requested", RequestUi.Text(record.CreatedAt.Value.ToLocalTime().ToString("MMMM d, yyyy"), 21)));
             if (record.UpdatedAt.HasValue && record.CreatedAt.HasValue && (record.UpdatedAt.Value - record.CreatedAt.Value).TotalMinutes > 1)
             {
-                facts.AddChild(Fact("Changed", RequestUi.Text(record.UpdatedAt.Value.ToLocalTime().ToString("MMMM d, yyyy"), 21, new Color(1, 1, 1, 0.85f))));
+                facts.AddChild(Fact("Changed", RequestUi.Text(record.UpdatedAt.Value.ToLocalTime().ToString("MMMM d, yyyy"), 21)));
             }
             row.AddChild(facts);
         }
@@ -300,7 +279,7 @@ public partial class MyRequestsPage : Control
         {
             var line = new HBoxContainer { MouseFilter = MouseFilterEnum.Ignore };
             line.AddThemeConstantOverride("separation", 16);
-            Label nameLabel = RequestUi.Bold(name, 21, new Color(1, 1, 1, 0.95f));
+            Label nameLabel = RequestUi.Text(name, 21, "CaptionLabel");
             nameLabel.CustomMinimumSize = new Vector2(140, 0);
             line.AddChild(nameLabel);
             if (value is Label) value.SizeFlagsHorizontal = SizeFlags.ExpandFill;

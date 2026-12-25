@@ -16,7 +16,6 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     private Control body;
     private PanelContainer cardPanel;
     private TextureRect coverRect;
-    private Label captionLabel;
     private Label titleLabel;
     private TextureRect installedIcon;
     private Panel focusPanel;
@@ -24,7 +23,6 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     private Control Body => body ??= GetNode<Control>("Body");
     private PanelContainer CardPanel => cardPanel ??= GetNode<PanelContainer>("Body/CardPanel");
     private TextureRect CoverRect => coverRect ??= GetNode<TextureRect>("Body/CardPanel/Content/Stack/CoverClip/Cover");
-    private Label CaptionLabel => captionLabel ??= GetNode<Label>("Body/CardPanel/Content/Stack/Caption");
     private Label TitleLabel => titleLabel ??= GetNode<Label>("Body/TitleLabel");
     private TextureRect InstalledIcon => installedIcon ??= GetNode<TextureRect>("Body/InstalledIcon");
     private Panel FocusPanel => focusPanel ??= GetNode<Panel>("Body/FocusPanel");
@@ -34,8 +32,6 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     public bool HasRealCover { get; private set; }
 
     public bool ShowsCover => true;
-
-    public bool CaptionEnabled { get; set; } = true;
 
     // The carousel marks its selected card on the card itself. The grid draws a selection indicator
     // around the card instead, so its cards keep only the shadow.
@@ -58,7 +54,6 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         CoverRect.Texture = texture;
 
         TitleLabel.Visible = !HasRealCover;
-        CaptionLabel.Visible = HasRealCover && CaptionEnabled;
         ShowBacking();
     }
 
@@ -108,7 +103,6 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         set
         {
             TitleLabel.Text = value;
-            CaptionLabel.Text = value;
         }
     }
 
@@ -184,11 +178,10 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
 
     private bool focusStyleChosen;
 
-    // The backing shows behind a card with no cover, where the game's name stands in for the art, and
-    // as the strip under the art that carries a carousel card's caption.
+    // The backing shows behind a card with no cover, where the game's name stands in for the art.
     private void ShowBacking()
     {
-        CardPanel.SelfModulate = HasRealCover && !CaptionEnabled ? new Color(1, 1, 1, 0) : Colors.White;
+        CardPanel.SelfModulate = HasRealCover ? new Color(1, 1, 1, 0) : Colors.White;
         CardPanel.Material = selected && !HasRealCover ? MicaMaterial : null;
     }
 
@@ -246,7 +239,7 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     {
         if (cardStyle != null)
         {
-            // Solid enough to keep a caption readable over the cards stacked behind it.
+            // Solid enough to keep the name readable over the cards stacked behind it.
             cardStyle.BgColor = Appearance.IsLight ? new Color(1, 1, 1, 0.85f) : new Color(0.04f, 0.05f, 0.08f, 0.85f);
         }
 
@@ -283,10 +276,7 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
             }
 
             float innerWidth = Mathf.Max(cardWidth - (2.0f * CardPadding), 1.0f);
-            float captionHeight = CaptionEnabled
-                ? CaptionLabel.GetCombinedMinimumSize().Y + CaptionLabel.GetParent<BoxContainer>().GetThemeConstant("separation")
-                : 0.0f;
-            float cardHeight = (innerWidth * coverAspect) + (2.0f * CardPadding) + captionHeight;
+            float cardHeight = (innerWidth * coverAspect) + (2.0f * CardPadding);
 
             return cardHeight / cardWidth;
         }

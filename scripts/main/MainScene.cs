@@ -3220,6 +3220,9 @@ public partial class MainScene : Control
 
         if (panelStack.HasOpenPanel)
         {
+            // An open panel keeps its input to itself, so the prompts are told here which device is in use.
+            ControllerIcons.CI?._Input(@event);
+
             if (@event is InputEventMouseButton { Pressed: true } outsidePress && ClosesTopPanelFromOutside(outsidePress.Position))
             {
                 GetViewport().SetInputAsHandled();

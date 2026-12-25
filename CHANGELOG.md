@@ -1,3 +1,23 @@
+RomBox - Version 1.6.17 Changelog
+
+🔧 Changes
+
+    Game Requests In The New Look: Discover, Search, My Requests, a game's page and the console question are laid out like Settings, with raised panels and a bar of button prompts. The selected item rises, and the colours follow your theme.
+
+    Titles On The Details Panel: The name of the selected game is printed on the details panel, under its image. Carousel cards show the cover alone.
+
+    Better Request Search: Search reaches every game on IGDB, puts the best match for the name first and leaves out games that only mention your words in their description. Short names such as GTA work too.
+
+    Recomp Settings Lists: The choices for a setting you haven't picked open on Set in the Game.
+
+    One Download Name: Releases carry only the rombox files. A copy from 1.2.2 or earlier, when RomBox was called RomM Frontend, needs a fresh download to update.
+
+🐛 Fixes
+
+    Button Prompts On Open Pages: The prompts change between keyboard and controller while a menu or the Game Requests page is open.
+
+    Request Covers: The title, tags and status mark on a cover sit in line with its artwork.
+
 RomBox - Version 1.6.16 Changelog
 
 ✨ New Features

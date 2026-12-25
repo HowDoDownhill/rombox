@@ -17,7 +17,6 @@ public partial class GameGridView : ScrollingGameListView
 
     public static void ConfigureCard(GameCard card)
     {
-        card.CaptionEnabled = false;
         card.RingWhenSelected = false;
     }
 
