@@ -98,9 +98,40 @@ public partial class InputLayer : Node
 
     public bool CanAssignPlayers => IsMappingEnabled && !UsesSteamInput;
 
+    // SDL reads Steam's SteamVirtualGamepadInfo file and reports each virtual pad with the name and
+    // vendor/product of the physical pad behind it (an Xbox pad shows as 045E/0B13), so Godot's
+    // vendor_id/product_id cannot tell a virtual pad from a real one. The SDL GUID keeps the
+    // virtual device's own 28DE/11FF, so the check reads it from there.
     private bool IsSteamVirtualPadConnected()
     {
-        return controllerManager.GetConnectedControllers().Any(pad => ReadVendorAndProduct(pad.GodotDeviceId) == (SteamVirtualPadVendorId, SteamVirtualPadProductId));
+        return controllerManager.GetConnectedControllers().Any(pad => IsSteamVirtualPad(pad.GodotDeviceId));
+    }
+
+    public static bool IsSteamVirtualPad(int godotDeviceId)
+    {
+        return ReadGuidVendorAndProduct(Input.GetJoyGuid(godotDeviceId)) == (SteamVirtualPadVendorId, SteamVirtualPadProductId)
+            || ReadVendorAndProduct(godotDeviceId) == (SteamVirtualPadVendorId, SteamVirtualPadProductId);
+    }
+
+    // An SDL GUID is 16 bytes in hex: bus (LE16), CRC (LE16), vendor (LE16), 0, product (LE16), ...
+    public static (ushort Vendor, ushort Product) ReadGuidVendorAndProduct(string guid)
+    {
+        if (string.IsNullOrEmpty(guid) || guid.Length < 32)
+        {
+            return (0, 0);
+        }
+
+        ushort ReadWord(int byteOffset) => Convert.ToUInt16(guid.Substring(byteOffset * 2 + 2, 2) + guid.Substring(byteOffset * 2, 2), 16);
+
+        try
+        {
+            return (ReadWord(4), ReadWord(8));
+        }
+
+        catch (FormatException)
+        {
+            return (0, 0);
+        }
     }
 
     private int ResolveAssignedPlayerPosition(ConnectedController pad)

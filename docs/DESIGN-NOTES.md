@@ -3880,6 +3880,46 @@ Steam Input when `SteamAppId` is set and at least one connected pad is `28DE/11F
 through, the check fails, and the normal Linux path runs. The session log ends `, Steam Input` when
 it applies.
 
+### Emulators under Steam on Wayland open on XWayland, and the virtual pad is found by its GUID
+
+On the Arch laptop (KDE Plasma on Wayland, native Steam, Xbox Series X pad over Bluetooth), v1.6.16
+started from a Steam shortcut with Steam Input on drove the app's menus but no emulator: Dolphin,
+xbased and gopher64 all ignored the pad. The emulators' configs were not the cause; Dolphin's
+`GCPad1/Device = SDL/0/Xbox Series X Controller` named the pad SDL showed it. Counting evdev events
+on the two pads while buttons were pressed showed where input stopped (2026-12-25):
+
+| Focused window | Window | Steam overlay in the process | Physical pad | Steam virtual pad |
+|---|---|---|---|---|
+| RomBox | X11 (the app's own relaunch) | yes | 22 | 16 |
+| Dolphin (sharun AppImage) | X11 | no | 212 | 0 |
+| xbased (SDL3) | native Wayland | yes | 6 | 0 |
+
+Steam feeds its virtual pad only to a window it counts as the game's, and it finds that window
+through X11 and its overlay (see "Steam on a Wayland desktop needs the app on X11"). The app moved
+itself to XWayland but started emulators with the Wayland session untouched, so SDL3 emulators
+(xbased, gopher64) opened native Wayland windows. Dolphin's AppImage runs through sharun, which
+clears `LD_PRELOAD` unless `SHARUN_ALLOW_LD_PRELOAD=1`, so Steam's `gameoverlayrenderer.so` never
+loaded into it even on X11.
+
+On Linux under Steam (`SteamAppId` set), `EmulatorManager.ApplySteamWindowEnvironment` now sets
+`SHARUN_ALLOW_LD_PRELOAD=1` when the overlay is in `LD_PRELOAD`, and on a Wayland session with
+`DISPLAY` set it applies the same XWayland settings as a hosted stream: no `WAYLAND_DISPLAY`,
+`QT_QPA_PLATFORM=xcb`, `SDL_VIDEODRIVER`/`SDL_VIDEO_DRIVER=x11`, `GDK_BACKEND=x11`. After the change
+all three emulators opened X11 windows with the overlay loaded, the virtual pad sent events to
+xbased (0 before, 14 after) and every game responded. With Steam Input off for the shortcut the
+physical pad showed through and all three still worked.
+
+The same run showed Steam Input was never detected: the session line had no `, Steam Input`.
+SDL reads Steam's `SteamVirtualGamepadInfo` file and reports a virtual pad with the name and
+vendor/product of the pad behind it, so Godot's `vendor_id`/`product_id` gave `045E/0B13` while the
+GUID `030079f6de280000ff11000001000000` still carried `28DE/11FF`. (The Switch Pro in the note
+above may have had no entry in that file.) `InputLayer.IsSteamVirtualPad` now reads the vendor and
+product from the GUID, as the controller report already did, and falls back to the joypad info.
+The session lines then ended `, Steam Input`.
+
+Not covered: PC games and recomps start through other paths and still inherit the Wayland session;
+the in-game overlay (L3 + R3) is Windows only, so it does not open on Linux either way.
+
 ### RetroArch on Linux pins XDG_CONFIG_HOME to its AppImage home
 
 The RetroArch AppImage keeps its assets, controller profiles and cores in

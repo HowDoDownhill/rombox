@@ -3091,12 +3091,12 @@ public partial class EmulatorManager : Node
         DiscreteGpuPreference.ApplyToProcess(processStartInfo, appInstance?.configManager?.PreferDiscreteGpu ?? true);
         ApplyLaunchEnvironment(processStartInfo, emulatorMetadata, workingDirectory);
         ApplyStreamHostEnvironment(processStartInfo);
+        ApplySteamWindowEnvironment(processStartInfo);
         return processStartInfo;
     }
 
     // Linux: a game hosted for guests is captured as an X11 window, so on a Wayland desktop the
-    // emulator is told to open its window through XWayland. Taking WAYLAND_DISPLAY away does it
-    // for most programs; the three settings name X11 for Qt, SDL and GTK outright.
+    // emulator is told to open its window through XWayland.
     private void ApplyStreamHostEnvironment(ProcessStartInfo processStartInfo)
     {
         if (!OperatingSystem.IsLinux() || appInstance?.inputLayer == null || !appInstance.inputLayer.IsStreamSessionRequested)
@@ -3104,6 +3104,38 @@ public partial class EmulatorManager : Node
             return;
         }
 
+        ApplyXWaylandEnvironment(processStartInfo);
+    }
+
+    // Linux under Steam: Steam feeds its virtual pads only to the window it counts as the game's,
+    // and it finds that window through X11 and its overlay. An emulator on a native Wayland window
+    // (xbased and gopher64 through SDL3) or without the overlay (sharun AppImages such as Dolphin
+    // drop LD_PRELOAD) got no input at all. So the emulator opens on XWayland, as the app itself
+    // does (SteamDisplayDriver), and sharun is told to keep the overlay preload.
+    private static void ApplySteamWindowEnvironment(ProcessStartInfo processStartInfo)
+    {
+        if (!OperatingSystem.IsLinux() || string.IsNullOrEmpty(System.Environment.GetEnvironmentVariable("SteamAppId")))
+        {
+            return;
+        }
+
+        string preload = System.Environment.GetEnvironmentVariable("LD_PRELOAD") ?? "";
+
+        if (preload.Contains("gameoverlayrenderer", StringComparison.Ordinal))
+        {
+            processStartInfo.Environment["SHARUN_ALLOW_LD_PRELOAD"] = "1";
+        }
+
+        if (!string.IsNullOrEmpty(System.Environment.GetEnvironmentVariable("WAYLAND_DISPLAY")))
+        {
+            ApplyXWaylandEnvironment(processStartInfo);
+        }
+    }
+
+    // Taking WAYLAND_DISPLAY away moves most programs to X11; the other settings name X11 for Qt,
+    // SDL 2 and 3 (SDL_VIDEODRIVER, SDL_VIDEO_DRIVER) and GTK outright.
+    private static void ApplyXWaylandEnvironment(ProcessStartInfo processStartInfo)
+    {
         if (string.IsNullOrEmpty(System.Environment.GetEnvironmentVariable("DISPLAY")))
         {
             return;
@@ -3112,6 +3144,7 @@ public partial class EmulatorManager : Node
         processStartInfo.Environment.Remove("WAYLAND_DISPLAY");
         processStartInfo.Environment["QT_QPA_PLATFORM"] = "xcb";
         processStartInfo.Environment["SDL_VIDEODRIVER"] = "x11";
+        processStartInfo.Environment["SDL_VIDEO_DRIVER"] = "x11";
         processStartInfo.Environment["GDK_BACKEND"] = "x11";
     }
 
