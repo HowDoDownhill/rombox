@@ -24,7 +24,6 @@ public partial class GameRequestDetailPage : Control
     private Label playNote;
     private Label summaryLabel;
     private VBoxContainer factsRows;
-    private PanelContainer factsBox;
 
     private int shown;
 
@@ -119,10 +118,12 @@ public partial class GameRequestDetailPage : Control
 
         factsRows = new VBoxContainer();
         factsRows.AddThemeConstantOverride("separation", 0);
-        var factsBox = new PanelContainer { CustomMinimumSize = new Vector2(470, 0), SizeFlagsVertical = SizeFlags.ShrinkBegin };
-        factsBox.AddChild(factsRows);
+        // It lies over the game's art, so its frost needs a picture of the page as it is by then.
+        PanelContainer factsBox = Ui.Panel(factsRows, 0, 10);
+        FreshBackdrop.Attach(factsBox);
+        factsBox.CustomMinimumSize = new Vector2(470, 0);
+        factsBox.SizeFlagsVertical = SizeFlags.ShrinkBegin;
         columns.AddChild(factsBox);
-        this.factsBox = factsBox;
     }
 
     public void Show(RequestableGame game)
@@ -282,7 +283,6 @@ public partial class GameRequestDetailPage : Control
     {
         RequestUi.StyleHover(requestButton);
         RequestUi.StyleHover(backButton);
-        factsBox.AddThemeStyleboxOverride("panel", Ui.Box(Ui.Surface, padY: 10));
     }
 
     public void ShowMessage(string text)

@@ -1,3 +1,9 @@
+RomBox - Version 1.6.22 Changelog
+
+🔧 Changes
+
+    Glass On Every Panel: With the Glass style, the top and bottom bars, the details panel and the panels on every page are frosted glass, like the menus. The Simple style keeps them flat and is lighter on the graphics card.
+
 RomBox - Version 1.6.21 Changelog
 
 ✨ New Features

@@ -97,6 +97,8 @@ public partial class GameRequestPanel : UiPanel
     public override void _Ready()
     {
         SetAnchorsAndOffsetsPreset(LayoutPreset.FullRect);
+        // The page covers the library, so its frost blurs the background the two share.
+        UseMica = false;
         ContentRoot = BuildChrome();
         base._Ready();
         ZIndex = 200;
@@ -178,7 +180,7 @@ public partial class GameRequestPanel : UiPanel
     private static PanelContainer Surface()
     {
         var panel = new PanelContainer();
-        panel.AddThemeStyleboxOverride("panel", Appearance.SurfaceStyle);
+        Ui.Raise(panel);
         return panel;
     }
 

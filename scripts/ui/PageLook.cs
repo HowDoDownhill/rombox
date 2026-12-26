@@ -1,9 +1,9 @@
 using Godot;
 
-// The look of the panels RomBox builds in its scenes. The top and bottom bars are raised panels
-// with rounded corners, set in from the window edge as far as the page between them. Panels inside
-// a page have the same look. All follow the palette, because FishUI recolours the shared style in
-// place.
+// The look of the panels RomBox builds in its scenes. The top and bottom bars are raised panels of
+// frosted glass with rounded corners, set in from the window edge as far as the page between them.
+// Panels inside a page have the same look. All follow the palette and the style, because FishUI
+// updates the shared frost material in place. The Simple style draws them flat.
 public static class PageLook
 {
     // The gap between a bar and the window edge, the same as around the page's own panels.
@@ -13,7 +13,7 @@ public static class PageLook
     public static void Bar(Node root, string path, bool top)
     {
         Control panel = root.GetNode<Control>(path);
-        panel.AddThemeStyleboxOverride("panel", Appearance.SurfaceStyle);
+        Ui.Raise(panel);
 
         if (panel.GetParent() is MarginContainer margins)
         {
@@ -25,6 +25,6 @@ public static class PageLook
 
     public static void Surface(Node root, string path)
     {
-        root.GetNode<Control>(path).AddThemeStyleboxOverride("panel", Appearance.SurfaceStyle);
+        Ui.Raise(root.GetNode<Control>(path));
     }
 }

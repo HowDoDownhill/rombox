@@ -1339,6 +1339,16 @@ Where a mica material is used, the `StyleBoxFlat` only defines the rounded shape
 replaces the fill with blurred screen + theme tint. Keep the stylebox opaque so the whole panel is
 covered.
 
+### Panels that lie over content need a fresh copy of the screen
+Godot copies the screen for a frosted panel once a frame, at the first one it draws. Since 1.6.22 that
+is the top bar, so the copy holds the moving background alone. That is right for the bars and the
+page panels, which share it. A menu drawn later would blur the same copy and miss the covers beneath
+it. `FreshBackdrop` (FishUI) is a `BackBufferCopy` behind the panel that copies the screen again.
+`UiPanel` adds one when `UseMica` is on. The game request page turns `UseMica` off, because its copy
+would show the library that the page covers.
+
+At 1600x900 on an RTX 5080, frosting the bars and panels took an idle frame from about 1.27 to 1.70 ms.
+
 ### Panel edges are drop shadows on a `ShowBehindParent` child
 Panels are separated from the background by a shadow rather than an outline. Two constraints shape
 how it is drawn:

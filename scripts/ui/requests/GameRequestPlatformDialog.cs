@@ -58,6 +58,7 @@ public partial class GameRequestPlatformDialog : Control
 
         var window = new PanelContainer { CustomMinimumSize = new Vector2(DialogWidth, 0) };
         Ui.Raise(window);
+        FreshBackdrop.Attach(window);
         centre.AddChild(window);
 
         var body = new VBoxContainer();
