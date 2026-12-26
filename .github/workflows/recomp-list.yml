@@ -21,6 +21,7 @@
 # Secrets: VT_API_KEY (VirusTotal; without it files stay unchecked and RomBox won't install them),
 # TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET (IGDB guesses; optional), GITLAB_TOKEN (raises GitLab's
 # rate limit; optional, public projects read without it).
+# Variable: SCAN_FIRST, recomp ids separated by spaces, whose files are looked up first (optional).
 # Settings: Actions > General > "Allow GitHub Actions to create and approve pull requests".
 name: Recomp list
 
@@ -70,7 +71,8 @@ jobs:
       - name: Check new files
         env:
           VT_API_KEY: ${{ secrets.VT_API_KEY }}
-        run: python tools/recomps/scan.py --max 10 | tee -a "$GITHUB_STEP_SUMMARY"
+          SCAN_FIRST: ${{ vars.SCAN_FIRST }}
+        run: python tools/recomps/scan.py --max 10 --first $SCAN_FIRST | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Publish to gh-pages
         run: bash tools/recomps/publish.sh "Update the recomp list"
 
@@ -94,7 +96,8 @@ jobs:
       - name: Check files on VirusTotal
         env:
           VT_API_KEY: ${{ secrets.VT_API_KEY }}
-        run: python tools/recomps/scan.py --minutes 25 | tee -a "$GITHUB_STEP_SUMMARY"
+          SCAN_FIRST: ${{ vars.SCAN_FIRST }}
+        run: python tools/recomps/scan.py --minutes 25 --first $SCAN_FIRST | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Publish to gh-pages
         run: |
           if [ -f build/recomps/index.json ]; then
