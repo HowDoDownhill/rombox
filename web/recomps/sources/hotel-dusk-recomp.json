@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ygtefemir/hotel_dusk-recomp",
+  "name": "hotel_dusk-recomp",
+  "game": "Hotel Dusk: Room 215",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC version of Hotel Dusk: Room 215 (Nintendo DS), a static recompilation in Rust. Bring your own ROM.",
+    "license": null,
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.8",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "hotel-dusk-0.1.8-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

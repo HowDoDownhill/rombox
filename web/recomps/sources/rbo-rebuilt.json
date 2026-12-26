@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "D4rkFl4sh/RBO-Rebuilt",
+  "name": "RBO-Rebuilt",
+  "game": "Ragnarok Battle Offline",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial, non-commercial Ragnarok Battle Offline static recompilation for Windows x86-64 in Rust. Created and maintained by D4rkFl4sh with Codex assistance. Original game required.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [
+      "direct3d11",
+      "game-preservation",
+      "ragnarok-battle-offline",
+      "rust",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "release": "v0.2.91",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "RBO-Rebuilt-v0.2.91.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

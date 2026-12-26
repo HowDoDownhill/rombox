@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PetterRuud/sea-legends",
+  "name": "sea-legends",
+  "game": "Sea Legends",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native rebuild of a 1995 DOS game in Godot. Requires original game files.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.1.0",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "SeaLegends-v1.1.0-Windows-x64.zip",
+      "linux": "SeaLegends-v1.1.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "PipeKnight/enthusia-professional-racing",
+  "name": "enthusia-professional-racing",
+  "game": "Enthusia: Professional Racing",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Enthusia Professional Racing: static recompilation for Windows, Linux and macOS. Translated locally from your own US PlayStation 2 disc image using ps2-native-recomp.",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.3",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "Enthusia-Windows-x64.exe",
+      "linux": "Enthusia-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

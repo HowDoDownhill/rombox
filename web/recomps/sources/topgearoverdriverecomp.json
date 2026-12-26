@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Wakiry/TopGearOverdriveRecomp",
+  "name": "TopGearOverdriveRecomp",
+  "game": "Top Gear Overdrive",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Top Gear Overdrive (N64) via static recompilation (N64Recomp, RT64). Bring your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "TopGearOverdriveRecomp-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

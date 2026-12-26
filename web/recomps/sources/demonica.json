@@ -1,0 +1,51 @@
+{
+  "status": "listed",
+  "repo": "K1ngst0m/Demonica",
+  "name": "Demonica",
+  "game": "Shin Megami Tensei: Strange Journey Redux",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native single-screen PC port of Shin Megami Tensei: Strange Journey Redux (真・女神転生 DEEP STRANGE JOURNEY) for Linux, Steam Deck and Windows.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [
+      "3ds",
+      "demonica",
+      "drpg",
+      "jrpg",
+      "linux",
+      "megaten",
+      "nintendo-3ds",
+      "pc-port",
+      "recomplauncher",
+      "rust",
+      "sdl3",
+      "shin-megami-tensei",
+      "shin-megami-tensei-strange-journey-redux",
+      "smtsj",
+      "smtsjr",
+      "static-recompilation",
+      "steam-deck",
+      "strange-journey-redux",
+      "vulkan",
+      "windows"
+    ],
+    "release": "v0.1.0-preview",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "Demonica-0.1.0-preview-Windows-x64.zip",
+      "linux": "Demonica-0.1.0-preview-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

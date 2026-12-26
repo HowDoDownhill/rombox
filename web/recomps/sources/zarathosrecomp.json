@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "johnatan28/ZarathosRecomp",
+  "name": "ZarathosRecomp",
+  "game": "Ghost Rider",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ZarathosRecomp — Ghost Rider (PS2) Native PC Port & Static Recompilation using Ghidra, REA, and PS2Recomp",
+    "license": "GPL-3.0",
+    "stars": 5,
+    "topics": [
+      "cpp",
+      "decompilation",
+      "ghidra",
+      "ghost-rider",
+      "mips",
+      "ps2",
+      "ps2recomp",
+      "reverse-engineering",
+      "static-recompilation"
+    ],
+    "release": "v0.1.1",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "ZarathosRecomp-v0.1.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
