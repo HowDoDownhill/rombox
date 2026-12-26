@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sinedgiveaways/mkw-remote-together",
+  "name": "mkw-remote-together",
+  "game": "Mario Kart World",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mario Kart World PC with Steam Remote Play Together &/or online by browser",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "mkw-together-v1.0-windows-x64-noavx2.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

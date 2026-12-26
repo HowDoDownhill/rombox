@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "djultra64/UMVC2",
+  "name": "UMVC2",
+  "game": "Marvel vs. Capcom 2: New Age of Heroes",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Ultimate Marvel vs. Capcom 2 • Native PC port for Windows and Linux by djultra64. Local Ultimate with 60 fighters and cross-platform MVC2 Original netplay. Requires both Dreamcast discs.",
+    "license": "AGPL-3.0",
+    "stars": 2,
+    "topics": [],
+    "release": "0.3.3",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "umvc2-windows-0.3.3-i686.zip",
+      "linux": "umvc2-linux-0.3.3.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Zexyen/scarborough",
+  "name": "scarborough",
+  "game": "Bayonetta",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Work in progress Recompilation of Bayonetta PC",
+    "license": "GPL-3.0",
+    "stars": 24,
+    "topics": [],
+    "release": "v0.19.0",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "Scarborough-v0.19.0-windows-x86_64.zip",
+      "linux": "Scarborough-v0.19.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

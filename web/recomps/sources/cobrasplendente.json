@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "PantaRei1983/cobrasplendente",
+  "name": "cobrasplendente",
+  "game": "Konami Cobra Arcade",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Konami Cobra Arcade static recompilation (Racing Jam DX and Fighting Wu-Shu 2nd!) - no game code, data and ROMs included",
+    "license": "MIT",
+    "stars": 5,
+    "topics": [
+      "konami",
+      "konami-cobra",
+      "racing-jam",
+      "racing-jam-dx"
+    ],
+    "release": "v0.21b",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "CobraSplendente-windows-v0.21b.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

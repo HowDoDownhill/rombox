@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "julian-perge/bustinout-recomp",
+  "name": "The Sims: Bustin' Out Recompiled",
+  "game": "The Sims Bustin' Out",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native PC port of the original Xbox release of The Sims: Bustin' Out (USA), produced by statically recompiling the game's x86 XBE with the XboxXBERecomp SDK. Windows uses Direct3D 12 and XAudio2; Linux is a native Vulkan and SDL3 build, no Wine. No game code or assets: bring your own disc.",
+    "license": null,
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0-jp.3",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "SimsBustinOut-v0.1.0-jp.3-windows-x64.zip",
+      "linux": "SimsBustinOut-v0.1.0-jp.3-linux-x64.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of abilliontokens/bustinout-recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

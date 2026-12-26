@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "GreenStrangerJr/AljibaXC-Recomp",
+  "name": "AljibaXC-Recomp",
+  "game": "Castlevania: The Dracula X Chronicles",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Castlevania: The Dracula X Chronicles on Windows, Linux and Android. Recompiled from the PSP original, with true 60 fps.",
+    "license": "GPL-2.0",
+    "stars": 52,
+    "topics": [],
+    "release": "v1.04",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "AljibaXC-1.04-windows-x64.zip",
+      "linux": "AljibaXC-1.04-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

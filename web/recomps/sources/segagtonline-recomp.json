@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Andr995/SEGAGTOnline-Recomp",
+  "name": "SEGAGTOnline-Recomp",
+  "game": "Sega GT Online",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.1.1",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "SegaGTOnline-Recomp-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

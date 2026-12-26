@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "rigaz29/Origins-R",
+  "name": "Origins-R",
+  "game": "God of War: Origins Collection",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC port of God of War: Origins Collection (PS3) by static recompilation. No game files.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.0-alpha.2",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "Origins-R-0.1.0-alpha.2-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "rules"
+}
