@@ -109,6 +109,12 @@ public partial class MainScene : Control
 
     // FishUI's overlays: questions, the quick panel and the radial menu. It reads its own input.
     public OverlayHost overlays;
+
+    // Drawing order. The selected card and the carousel's items are raised by a few steps, and the
+    // pickers and Game Requests sit at 200.
+    private const int MenuLevel = 100;
+    private const int MessageLevel = 300;
+    private const int QuestionLevel = 400;
     private ulong rightBumperPressedTime = 0;
 
     // When A and Start went down on a game that has something on the hold. 0 while they are up.
@@ -127,7 +133,7 @@ public partial class MainScene : Control
         SectionHandler = new MainSceneSectionHandler(this);
         PopupHandler = new MainScenePopupHandler(this, appInstance);
 
-        fuzzySearchPopup = new UiPanel { CloseOnOutsidePress = true };
+        fuzzySearchPopup = new UiPanel { CloseOnOutsidePress = true, ZIndex = MenuLevel };
         AddChild(fuzzySearchPopup);
 
         var margin = new MarginContainer();
@@ -210,8 +216,12 @@ public partial class MainScene : Control
         appInstance.emulatorManager.EmulatorLaunchStateChanged += OnEmulatorLaunchStateChanged;
         AddChild(new GameOverlay { Name = "GameOverlay" });
 
+        if (progressPanel != null) { progressPanel.ZIndex = MessageLevel; }
+        if (changelogPanel != null) { changelogPanel.ZIndex = MessageLevel; }
+
         if (startMenuPanel != null)
         {
+            startMenuPanel.ZIndex = MenuLevel;
             panelStack.Register(startMenuPanel);
             startMenuPanel.BiosViewRequested += PopupHandler.PopulateBiosSelector;
             startMenuPanel.NetplayCancelRequested += PopupHandler.OnNetplayCancelPressed;
@@ -337,7 +347,7 @@ public partial class MainScene : Control
         var micaMaterial = GD.Load<ShaderMaterial>("res://addons/fishui/assets/materials/mica_panel.tres");
         MicaShadow.AttachToAll(this, micaMaterial, panelShadowColor, panelShadowSize, panelShadowOffset);
 
-        overlays = new OverlayHost { RoutesInput = true, FocusFallback = () => ActiveGameList?.GrabFocus() };
+        overlays = new OverlayHost { ZIndex = QuestionLevel, RoutesInput = true, FocusFallback = () => ActiveGameList?.GrabFocus() };
         AddChild(overlays);
         AddChords();
 

@@ -1,3 +1,13 @@
+RomBox - Version 1.6.20 Changelog
+
+✨ New Features
+
+    Switch 2 Logo: Nintendo Switch 2 has its own logo at the top of the screen and in the console list, like the other consoles.
+
+🐛 Fixes
+
+    Messages Behind Cards: Messages, questions, the menu and the search box always show in front of the raised game cards.
+
 RomBox - Version 1.6.19 Changelog
 
 ✨ New Features
