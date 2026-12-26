@@ -229,6 +229,7 @@ holds everything the kits share, so a new kit's recipe is its family, its `input
 | `{tools}` | `recomps/_tools`, one folder for the build tools of every kit (5.1 GB for the first). Allowed only as an argument of `prepare`. Removing a recomp deletes it when no other installed recomp's setup uses `{tools}`. |
 | `{release}` | The installed release's tag. |
 | `prepare.parts` | The parts of a game that can be built on their own: `list` (each `id`, `name`, `note` with the time it takes), `all_note`, and `args` with `{parts}` for the chosen ids, added when the player picks some of them. The first Play asks what to build; later the Play question offers the parts still missing. The install record keeps the built parts once a build has finished. |
+| Exit code 13 with a line `>> packages NAME NAME` | The step needs system packages. RomBox sets `ROMBOX_ASKS_PACKAGES=1` for every setup run, so the step stops here and RomBox asks the player, with the names. After Install the same step runs again with `ROMBOX_INSTALL_PACKAGES=1` and may install them. |
 | `prepare.confirm_title`, `prepare.confirm_button` | The question above the confirm text and the button that says yes. Without them: "Build <name> on this PC?" and Build It. |
 
 **Modes.** When the result file lists several modes, Play asks which one (Zombies, Multiplayer,

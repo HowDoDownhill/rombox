@@ -3280,6 +3280,13 @@ public partial class EmulatorManager : Node
                         return;
                     }
 
+                    if (failure != null && plan.PackagesWanted.Count > 0)
+                    {
+                        RecompPackageRequest = new PackageRequest(game, record.Id, record.ProjectName, plan.PackagesWanted.ToList());
+                        launchStateBelongsToAnotherGame = IsEmulatorLaunching || IsEmulatorRunning;
+                        return;
+                    }
+
                     if (failure != null)
                     {
                         LastRecompSetupFailed = true;
@@ -3434,6 +3441,18 @@ public partial class EmulatorManager : Node
     // failed. True below when the last failure came from a setup step, so there is output to show.
     public SetupOutputBuffer RecompSetupOutput { get; } = new SetupOutputBuffer();
     public bool LastRecompSetupFailed { get; private set; }
+
+    // A setup that stopped because the system lacks packages. The player is asked before any is installed.
+    public record PackageRequest(Game Game, string RecompId, string ProjectName, List<string> Packages);
+
+    public PackageRequest RecompPackageRequest { get; private set; }
+
+    public PackageRequest TakeRecompPackageRequest()
+    {
+        PackageRequest request = RecompPackageRequest;
+        RecompPackageRequest = null;
+        return request;
+    }
 
     public override void _ExitTree()
     {

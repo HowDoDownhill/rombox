@@ -1066,6 +1066,10 @@ public partial class MainScene : Control
             case "setup-failed":
                 ShowSetupFailure(CaptureArgument("--ui-capture-text=") ?? "The build failed partway. Press Play to try again. It carries on from where it stopped.");
                 break;
+            case "setup-packages":
+                AskAboutPackages(new EmulatorManager.PackageRequest(GameListHandler.currentlySelectedGame, "none", CaptureArgument("--ui-capture-text=") ?? "OpenCE",
+                    new List<string> { "lib32-libglvnd", "lib32-nvidia-utils", "lib32-libx11", "lib32-libxext", "lib32-libxi", "lib32-libpulse" }));
+                break;
             case "download":
                 // Downloads the selected game whatever its button says, then waits --ui-capture-wait=<seconds>.
                 DownloadHandler.DownloadGame(GameListHandler.currentlySelectedGame);
@@ -2371,6 +2375,12 @@ public partial class MainScene : Control
         if (setupStatus == null && !appInstance.emulatorManager.IsEmulatorLaunching && !appInstance.emulatorManager.IsEmulatorRunning)
         {
             RefreshRecomps();
+
+            if (appInstance.emulatorManager.TakeRecompPackageRequest() is EmulatorManager.PackageRequest packageRequest)
+            {
+                AskAboutPackages(packageRequest);
+            }
+
             string recompFailure = appInstance.emulatorManager.TakeRecompStartFailure();
 
             if (recompFailure != null && appInstance.emulatorManager.LastRecompSetupFailed)
@@ -2461,6 +2471,30 @@ public partial class MainScene : Control
 
         EmulatorManager emulatorManager = appInstance.emulatorManager;
         overlays.Open(new SetupOutputOverlay(emulatorManager.RecompSetupOutput, () => emulatorManager.RecompSetupStatus, () => emulatorManager.RecompSetupPercent));
+    }
+
+    // A setup needs packages the system lacks. After a yes it runs again and installs them.
+    private async void AskAboutPackages(EmulatorManager.PackageRequest request)
+    {
+        string names = string.Join("\n", request.Packages);
+        int answer = await overlays.ChooseAsync(request.Packages.Count == 1 ? "Install a missing package?" : "Install missing packages?",
+            new List<string> { "Install", "Not Now" },
+            $"{request.ProjectName} needs these on your system:\n\n{names}\n\nYour system may ask for your password.");
+
+        if (answer != 0)
+        {
+            return;
+        }
+
+        if (appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.IsEmulatorRunning)
+        {
+            ShowBriefMessage($"Close the running game, then press Play on {request.Game.Name} again.");
+            return;
+        }
+
+        RecompSetup.AllowPackages(request.RecompId);
+        gameStartedAsRecomp = request.Game;
+        appInstance.emulatorManager.LaunchEmulatorWithGame(request.Game, request.RecompId);
     }
 
     // A setup step that failed says why, and offers what its program printed.

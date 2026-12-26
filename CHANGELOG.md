@@ -1,3 +1,9 @@
+RomBox - Version 1.6.21 Changelog
+
+✨ New Features
+
+    Missing Packages on Linux: When a recomp needs something your Linux system lacks, RomBox lists it and asks before it installs anything.
+
 RomBox - Version 1.6.20 Changelog
 
 ✨ New Features

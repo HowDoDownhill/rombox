@@ -60,6 +60,10 @@ public class RecompLaunchPlan
     // What the setup step's own exit codes mean, in words for the player.
     public Dictionary<int, string> PrepareExitMessages { get; } = new Dictionary<int, string>();
 
+    // The system packages the setup step stopped for, so that the player can be asked first. Empty
+    // when it needs none, and once the player said yes.
+    public List<string> PackagesWanted { get; } = new List<string>();
+
     // For a setup step that prints the stage it is at (a build kit): what to call each stage on
     // the screen. Null for a step that prints no stages.
     public Dictionary<string, string> PrepareStageLabels { get; set; }
@@ -1692,6 +1696,17 @@ public static class RecompSetup
     // the main thread.
     // Every line the step prints goes to output, for the screen, and to setup-output.log in the
     // recomp's data folder.
+    // A setup step that needs packages the system lacks prints ">> packages NAME NAME" and ends with
+    // this code, and RomBox asks the player. After a yes the step runs again with InstallPackagesVariable.
+    private const int PackagesExitCode = 13;
+    private const string AsksPackagesVariable = "ROMBOX_ASKS_PACKAGES";
+    private const string InstallPackagesVariable = "ROMBOX_INSTALL_PACKAGES";
+    private static readonly Regex PackagesLine = new Regex(@"^>> packages((?: [a-z0-9][a-z0-9._+-]*)+)$", RegexOptions.Compiled);
+    private static readonly HashSet<string> packagesAllowed = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+    // The player agreed to the packages. Counts for the recomp's next setup run alone.
+    public static void AllowPackages(string recompId) => packagesAllowed.Add(recompId);
+
     public static async Task<string> RunPrepareAsync(ConfigManager configManager, RecompLaunchPlan plan, Action<string, int> report = null, SetupOutputBuffer output = null)
     {
         RecompRun prepare = plan.Prepare;
@@ -1704,6 +1719,15 @@ public static class RecompSetup
         if (startInfo == null)
         {
             return "Proton was not found.";
+        }
+
+        startInfo.Environment[AsksPackagesVariable] = "1";
+        startInfo.Environment.Remove(InstallPackagesVariable);
+        plan.PackagesWanted.Clear();
+
+        if (packagesAllowed.Remove(plan.Record.Id))
+        {
+            startInfo.Environment[InstallPackagesVariable] = "1";
         }
 
         Godot.GD.Print($"[Recomps] setting up {plan.Record.Id}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
@@ -1752,6 +1776,17 @@ public static class RecompSetup
                     lastLine = line.Trim();
                     Godot.GD.Print($"[Recomps] {plan.Record.Id} setup: {lastLine}");
 
+                    Match packagesMatch = PackagesLine.Match(lastLine);
+
+                    if (packagesMatch.Success)
+                    {
+                        lock (logGate)
+                        {
+                            plan.PackagesWanted.Clear();
+                            plan.PackagesWanted.AddRange(packagesMatch.Groups[1].Value.Split(' ', StringSplitOptions.RemoveEmptyEntries));
+                        }
+                    }
+
                     if (progress?.Read(lastLine) is string doing)
                     {
                         report(doing, progress.Percent);
@@ -1779,6 +1814,12 @@ public static class RecompSetup
             }
 
             int exitCode = process.ExitCode;
+
+            if (exitCode != PackagesExitCode)
+            {
+                plan.PackagesWanted.Clear();
+            }
+
             bool doneFilesThere = plan.PrepareDoneFiles.All(path => File.Exists(path) || Directory.Exists(path));
 
             // A setup of several games ends with 0 when any of them is ready. Code 0's message is for
@@ -1803,7 +1844,12 @@ public static class RecompSetup
         finally
         {
             runningPrepare = null;
-            ForgetPickedParts(plan.Record.Id);
+
+            // The parts stay picked for the run after the question about packages.
+            if (plan.PackagesWanted.Count == 0)
+            {
+                ForgetPickedParts(plan.Record.Id);
+            }
 
             lock (logGate)
             {
