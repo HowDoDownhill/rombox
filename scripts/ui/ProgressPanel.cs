@@ -87,14 +87,21 @@ public partial class ProgressPanel : UiPanel
     }
 
     // A box that has never been shown has no width yet, so its label counts far too many lines
-    // and the box comes out tall. The lines are counted again once the box has its width, while
-    // it is still fading in.
+    // and the box comes out tall. The lines are counted again as the box gets its width, while it
+    // is still fading in. A busy screen can take more than one frame to lay it out.
+    private const int MeasuringFrames = 10;
+
     private async void MeasureAgainOnceLaidOut(string status)
     {
-        await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
-
-        if (IsInstanceValid(this) && statusLabel != null && statusLabel.Text == status)
+        for (int frame = 0; frame < MeasuringFrames; frame++)
         {
+            await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
+
+            if (!IsInstanceValid(this) || statusLabel == null || !statusLabel.Visible || statusLabel.Text != status)
+            {
+                return;
+            }
+
             SetStatus(status);
         }
     }

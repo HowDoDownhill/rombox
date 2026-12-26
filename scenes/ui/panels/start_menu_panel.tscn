@@ -11,7 +11,7 @@ script = ExtResource("4_damper")
 [sub_resource type="Resource" id="Resource_drag"]
 script = ExtResource("4_damper")
 
-[node name="StartMenuPanel" type="Control" node_paths=PackedStringArray("ContentRoot", "menuView", "biosView", "optionsList", "biosList", "launchEmulatorButton", "updateEmulatorButton", "uninstallEmulatorButton", "selectBiosButton", "updateBiosButton", "favoriteGameButton", "hostNetplayButton", "joinNetplayButton", "netplayView", "netplayCodeLabel", "netplayInfoLabel", "assignControllersButton", "settingsButton", "systemSettingsButton", "randomGameButton", "refreshAllGamesButton", "refreshCurrentSystemButton", "openRomsFolderButton", "getRecompButton", "requestGameButton", "playWithButton", "removeRecompButton", "recompSettingsButton", "choosePcProgramButton", "quitButton")]
+[node name="StartMenuPanel" type="Control" node_paths=PackedStringArray("ContentRoot", "menuView", "biosView", "optionsList", "biosList", "launchEmulatorButton", "updateEmulatorButton", "uninstallEmulatorButton", "selectBiosButton", "updateBiosButton", "favoriteGameButton", "hostNetplayButton", "joinNetplayButton", "netplayView", "netplayCodeLabel", "netplayInfoLabel", "assignControllersButton", "settingsButton", "systemSettingsButton", "randomGameButton", "refreshAllGamesButton", "refreshCurrentSystemButton", "refreshRecompsButton", "openRomsFolderButton", "getRecompButton", "requestGameButton", "playWithButton", "removeRecompButton", "recompSettingsButton", "choosePcProgramButton", "quitButton")]
 visible = false
 layout_mode = 3
 anchors_preset = 11
@@ -45,6 +45,7 @@ choosePcProgramButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/Choo
 randomGameButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RandomGameButton")
 refreshAllGamesButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RefreshAllGamesButton")
 refreshCurrentSystemButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RefreshCurrentSystemsGamesButton")
+refreshRecompsButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RefreshRecompsButton")
 openRomsFolderButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/OpenRomsFolderButton")
 getRecompButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/GetRecompButton")
 requestGameButton = NodePath("Panel/StartMenuContainer/Scroll/StartMenu/RequestGameButton")
@@ -138,6 +139,11 @@ text = "Refresh All Games"
 theme_type_variation = &"ListButton"
 layout_mode = 2
 text = "Refresh Current System"
+
+[node name="RefreshRecompsButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
+theme_type_variation = &"ListButton"
+layout_mode = 2
+text = "Refresh Recomps"
 
 [node name="RequestGameButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
 visible = false

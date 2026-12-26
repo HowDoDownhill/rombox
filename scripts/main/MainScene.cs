@@ -237,6 +237,12 @@ public partial class MainScene : Control
             }
             if (startMenuPanel.refreshAllGamesButton != null) startMenuPanel.refreshAllGamesButton.Pressed += PopupHandler.OnRefreshGamesPressed;
             if (startMenuPanel.refreshCurrentSystemButton != null) startMenuPanel.refreshCurrentSystemButton.Pressed += PopupHandler.OnRefreshCurrentSystemGamesPressed;
+            if (startMenuPanel.refreshRecompsButton != null)
+            {
+                startMenuPanel.refreshRecompsButton.Visible = !OS.HasFeature("android");
+                startMenuPanel.refreshRecompsButton.Pressed += OnRefreshRecompsPressed;
+            }
+
             if (startMenuPanel.openRomsFolderButton != null)
             {
                 startMenuPanel.openRomsFolderButton.Visible = !OS.HasFeature("android");
@@ -2242,6 +2248,46 @@ public partial class MainScene : Control
         {
             RefreshRecomps();
         }
+    }
+
+    private bool isRefreshingRecompsNow;
+
+    // Asks for the recomp lists right away, however recently they were asked for.
+    private async void OnRefreshRecompsPressed()
+    {
+        startMenuPanel?.Close();
+
+        if (isRefreshingRecompsNow || appInstance?.configManager == null)
+        {
+            return;
+        }
+
+        isRefreshingRecompsNow = true;
+        progressPanel?.ShowStatus("Refreshing recomps...");
+        string result;
+
+        try
+        {
+            bool catalogChanged = await System.Threading.Tasks.Task.Run(() => RecompCatalog.RefreshAsync(appInstance.configManager, appInstance.rommApi, true));
+            result = RecompCatalog.LastRefreshFailed ? "The recomp list couldn't be downloaded. Check your connection and try again."
+                : catalogChanged ? "Recomp list updated."
+                : "The recomp list is up to date.";
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Recomps] the lists could not be refreshed: {exception.Message}");
+            result = "The recomp list couldn't be refreshed.";
+        }
+
+        finally
+        {
+            isRefreshingRecompsNow = false;
+        }
+
+        GD.Print($"[Recomps] refreshed from the menu: {result}");
+        RefreshRecomps();
+        ShowBriefMessage(result);
     }
 
     // Recomps installed or removed in RecompLauncher show up when RomBox is back in front.

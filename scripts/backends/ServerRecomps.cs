@@ -68,14 +68,15 @@ public static class ServerRecomps
 
     // Asks the server for its recomps once after each start and each change of server, and after
     // that when the copy on disk is older than maxAge.
-    public static async Task RefreshAsync(ConfigManager configManager, RomMAPI romMAPI, TimeSpan maxAge, bool force)
+    // Returns false when a server that has offered recomps before couldn't be read.
+    public static async Task<bool> RefreshAsync(ConfigManager configManager, RomMAPI romMAPI, TimeSpan maxAge, bool force)
     {
         string listPath = ListPath(configManager);
         string authorization = Authorization(romMAPI);
 
         if (listPath == null || authorization == null)
         {
-            return;
+            return true;
         }
 
         force |= askedListPath != listPath;
@@ -109,6 +110,8 @@ public static class ServerRecomps
         {
             Godot.GD.Print("[Recomps] downloaded a new copy of the server's recomps.");
         }
+
+        return outcome != CachedDownload.Outcome.Failed || !File.Exists(listPath);
     }
 
     // The address of a file in the server's folder, or null when the url leads out of it.

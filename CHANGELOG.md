@@ -1,3 +1,17 @@
+RomBox - Version 1.6.19 Changelog
+
+✨ New Features
+
+    Refresh Recomps: The menu has a Refresh Recomps button beside Refresh All Games. It downloads the list of recomps right away, so one that was just added to your server shows up without waiting or restarting.
+
+🔧 Changes
+
+    Recomps Checked At Every Start: RomBox asks your server for its recomps each time it starts. It used to wait an hour between checks, even after a restart.
+
+🐛 Fixes
+
+    Message Box Height: A short message no longer opens in a very tall box now and then.
+
 RomBox - Version 1.6.18 Changelog
 
 ✨ New Features

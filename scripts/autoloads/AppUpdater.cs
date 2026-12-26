@@ -12,7 +12,7 @@ using System.Linq;
 
 public partial class AppUpdater : Node
 {
-    public const string CurrentVersion = "v1.6.18";
+    public const string CurrentVersion = "v1.6.19";
     private const string RepoOwner = "HowDoDownhill";
     private const string RepoName = "rombox";
     private const string RepoUrl = $"https://github.com/{RepoOwner}/{RepoName}";

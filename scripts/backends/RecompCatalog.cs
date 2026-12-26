@@ -325,6 +325,9 @@ public static class RecompCatalog
         }
     }
 
+    // Whether the last refresh couldn't read the public list or the server's.
+    public static bool LastRefreshFailed { get; private set; }
+
     // Downloads the catalog when the copy on disk is older than an hour, or when forced. Returns true
     // when a different catalog was read. A failed download leaves the copy on disk in use.
     public static async Task<bool> RefreshAsync(ConfigManager configManager, RomMAPI romMAPI, bool force = false)
@@ -356,7 +359,8 @@ public static class RecompCatalog
                 Godot.GD.Print("[Recomps] downloaded a new copy of the recomp catalog.");
             }
 
-            await ServerRecomps.RefreshAsync(configManager, romMAPI, RefreshInterval, force);
+            bool serverAnswered = await ServerRecomps.RefreshAsync(configManager, romMAPI, RefreshInterval, force);
+            LastRefreshFailed = outcome == CachedDownload.Outcome.Failed || !serverAnswered;
             bool recipesChanged = await RecompRecipes.RefreshAsync(configManager, httpClient, force);
             return LoadFromDisk(configManager) || recipesChanged;
         }
