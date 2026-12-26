@@ -1,0 +1,28 @@
+# Looks single checksums up on VirusTotal, for files that aren't in the recomp list. Started by hand.
+# Nothing is uploaded and nothing is published: the results are in the run's log.
+name: Virus lookup
+
+on:
+  workflow_dispatch:
+    inputs:
+      checksums:
+        description: SHA-256 checksums, separated by spaces (10 at most)
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Look the checksums up
+        env:
+          VT_API_KEY: ${{ secrets.VT_API_KEY }}
+          CHECKSUMS: ${{ inputs.checksums }}
+        run: python tools/recomps/lookup.py
