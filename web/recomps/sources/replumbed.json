@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gminustwo/replumbed",
+  "name": "replumbed",
+  "game": "New Super Mario Bros.",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 36,
+    "topics": [],
+    "release": "v0.0.1",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "replumbed-v0.0.1-windows-x64.zip",
+      "linux": "replumbed-v0.0.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

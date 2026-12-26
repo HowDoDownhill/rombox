@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "ExpansionPak/Dreambound",
+  "name": "Dreambound",
+  "game": "Kirby's Return to Dream Land",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static Recompilation of Kirby Wii (Kirby's Return to Dreamland) formerly KirbyWiiRecomp",
+    "license": "GPL-3.0",
+    "stars": 17,
+    "topics": [],
+    "release": "v1.0.3",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "Dreambound-windows-x64.zip",
+      "linux": "Dreambound-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

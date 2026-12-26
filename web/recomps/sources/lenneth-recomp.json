@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jeffboiardee/Lenneth-Recomp",
+  "name": "Lenneth Recomp",
+  "game": "Valkyrie Profile: Lenneth",
+  "origin": "mobile",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of a beloved Japanese role-playing game for PC: Valkyrie Profile Lenneth.",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "lenneth-recomp-windows-x64-0.1.1.zip",
+      "linux": "lenneth-recomp-linux-x64-0.1.1.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

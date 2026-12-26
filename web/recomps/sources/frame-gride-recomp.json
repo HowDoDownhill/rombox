@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "artem03r/frame-gride-recomp",
+  "name": "frame-gride-recomp",
+  "game": "Frame Gride",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 PC port of Frame Gride (Dreamcast) with built-in clean-room English/Japanese toggle, 21:9 widescreen, up to 8x Vulkan rendering, and modern twin-stick/mouse controls.",
+    "license": "GPL-2.0",
+    "stars": 1,
+    "topics": [
+      "dreamcast",
+      "dreamcomp",
+      "frame-gride",
+      "pc-port",
+      "recompilation",
+      "recomplauncher",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "release": "v0.1.0",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "frame-gride-recomp-v0.1.0-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

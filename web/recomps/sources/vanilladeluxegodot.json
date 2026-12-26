@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "seiiimy/VanillaDeluxeGodot",
+  "name": "VanillaDeluxeGodot",
+  "game": "New Super Mario Bros",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fan-made Godot 4 port of New Super Mario Bros. DS (Vanilla Deluxe), verified frame-by-frame against melonDS. Requires your own ROM.",
+    "license": "MIT",
+    "stars": 51,
+    "topics": [],
+    "release": "v1.0.5",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "VanillaDeluxe-1.0.5-Windows-x64-DLSS5.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

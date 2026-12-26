@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Simon3Sarkis/twisted-metal-2012-pc-recomp",
+  "name": "twisted-metal-2012-pc-recomp",
+  "game": "Twisted Metal",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Twisted Metal (2012, PS3) native PC port by static recompilation. Bring your own copy of the game: no game files included.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "TwistedMetal2012-v1.0.0-Windows-x64.zip",
+      "linux": "TwistedMetal2012-v1.0.0-SteamDeck-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

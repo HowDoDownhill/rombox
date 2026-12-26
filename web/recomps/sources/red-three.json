@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "TypingTurtle/red_three",
+  "name": "red_three",
+  "game": "Star Wars: Rogue Squadron III - Rebel Strike",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static Recomp for Rebel Strike",
+    "license": "MIT",
+    "stars": 140,
+    "topics": [],
+    "release": "v0.3.2",
+    "released": "2026-12-11",
+    "files": {
+      "windows": "RedThree-windows-x64.zip",
+      "linux": "RedThree-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of gminustwo/red_two"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "DrkBnkl/mspacman-recomp",
+  "name": "mspacman-recomp",
+  "game": "Ms. Pac-Man: Maze Madness",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native port of the Dreamcast game for macOS, Steam Deck and Windows: widescreen, higher resolution, random mazes, play as Pac-Man. Needs your own USA disc image (T1404N); no game data included.",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.2.3",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "MsPacMan-Windows.zip",
+      "linux": "MsPacMan-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

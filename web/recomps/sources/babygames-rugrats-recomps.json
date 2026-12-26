@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "wbalmung/Babygames-Rugrats-Recomps",
+  "name": "Babygames-Rugrats-Recomps",
+  "game": "Rugrats: Search for Reptar",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of Rugrats: Search for Reptar and Rugrats: Studio Tour for the PS1.",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "topics": [],
+    "release": "pre-release-9",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "RugratsRecomp-PR-9-Windows-x64.zip",
+      "linux": "RugratsRecomp-PR-9-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

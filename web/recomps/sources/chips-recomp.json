@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "DrkBnkl/chips-recomp",
+  "name": "chips-recomp",
+  "game": "Chip's Challenge",
+  "origin": "other",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native port of the Atari Lynx game for macOS, Steam Deck and Windows: 3D view, saved games, rewind, level map. Needs your own Lynx ROM (USA, Europe); no game data included.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v4.2.3",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "Chips-Windows.zip",
+      "linux": "Chips-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

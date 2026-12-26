@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "miasimbilir/pop-re",
+  "name": "pop-re",
+  "game": "Prince of Persia",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Prince of Persia (DOS, 1.0 to 1.4) statically recompiled to native 64-bit: menus, four modes, controllers, 7 languages. Bring your own copy.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "PoP-RE-0.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

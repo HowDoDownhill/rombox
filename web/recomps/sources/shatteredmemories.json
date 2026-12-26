@@ -1,0 +1,45 @@
+{
+  "status": "listed",
+  "repo": "VictorMarcinschi/ShatteredMemories",
+  "name": "ShatteredMemories",
+  "game": "Silent Hill: Shattered Memories",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Silent Hill: Shattered Memories (Wii, PAL) as a native Windows game: a static recompilation with Vulkan, up to 4K at 60+ fps, keyboard, mouse and controller support. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [
+      "cpp",
+      "game-preservation",
+      "native-port",
+      "nintendo-wii",
+      "pc-port",
+      "powerpc",
+      "recomp",
+      "recompilation",
+      "recomplauncher",
+      "silent-hill",
+      "silent-hill-shattered-memories",
+      "static-recompilation",
+      "survival-horror",
+      "vulkan",
+      "wii",
+      "windows"
+    ],
+    "release": "v0.1.9",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "ShatteredMemories-0.1.9-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

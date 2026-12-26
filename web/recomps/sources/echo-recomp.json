@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "patrickksmdev/echo-recomp",
+  "name": "echo-recomp",
+  "game": "Final Fantasy Resonance",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Final Fantasy Resonance (Switch v1.0.1) for Linux x86-64 — Vulkan, FSR 1, 60 FPS, LayeredFS & mini-UE4SS (LuaJIT) mod support.",
+    "license": "GPL-3.0",
+    "stars": 8,
+    "topics": [],
+    "release": "v0.5.0",
+    "released": "2026-12-26",
+    "files": {
+      "linux": "EchoRecomp-v0.5.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

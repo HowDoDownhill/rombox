@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "voobrazimoe/pinball-illusions-native",
+  "name": "pinball-illusions-native",
+  "game": "Pinball Illusions",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "PinballIllusions-Windows-x64.zip",
+      "linux": "PinballIllusions-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

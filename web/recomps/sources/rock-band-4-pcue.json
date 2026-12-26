@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Jacxpearce/Rock-Band-4-PCUE",
+  "name": "Rock-Band-4-PCUE",
+  "game": "Rock Band 4",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Rock Band 4 running natively on Windows 10/11",
+    "license": null,
+    "stars": 11,
+    "topics": [],
+    "release": "v1.0.9",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "RB4PC-1.0.9.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

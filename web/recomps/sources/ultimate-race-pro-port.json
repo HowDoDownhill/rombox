@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Linobob/ultimate-race-pro-port",
+  "name": "ultimate-race-pro-port",
+  "game": "Ultim@te Race Pro",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.9.1",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "Ultimate_Race_Pro-v0.9.1-Windows-x64.zip",
+      "linux": "Ultimate_Race_Pro-v0.9.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

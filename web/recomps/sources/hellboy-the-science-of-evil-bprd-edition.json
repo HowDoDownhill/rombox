@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "linkssy2/Hellboy-The-Science-of-Evil-BPRD-Edition",
+  "name": "Hellboy-The-Science-of-Evil-BPRD-Edition",
+  "game": "Hellboy: The Science of Evil",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native Windows and Linux recompilation of Hellboy: The Science of Evil. Requires your own Xbox 360 disc files.",
+    "license": null,
+    "stars": 5,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "Hellboy-BPRD-Windows-x86_64.zip",
+      "linux": "Hellboy-BPRD-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

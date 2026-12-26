@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "n64hub/mario-party-trinity-recomp",
+  "name": "mario-party-trinity-recomp",
+  "game": "Mario Party",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "AI-written static recompilation of Mario Party 1, 2 and 3 (N64, USA) as one game for PC: every board and minigame in one party. Bring your own ROMs.",
+    "license": "GPL-3.0",
+    "stars": 154,
+    "topics": [],
+    "release": "v0.2.4",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "MarioPartyTrinityRecompiled-v0.2.4-windows-x64.zip",
+      "linux": "MarioPartyTrinityRecompiled-v0.2.4-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

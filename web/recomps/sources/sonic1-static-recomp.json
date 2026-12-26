@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "Vorlain/Sonic1-Static-Recomp",
+  "name": "Sonic1-Static-Recomp",
+  "game": "Sonic the Hedgehog",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Sega Genesis / Mega Drive static recompilation of Sonic the Hedgehog (1991) for Windows x64 (C++20 / SDL3) with upscaled edge smoothing, interactive save states, and plug-and-play controller support.",
+    "license": null,
+    "stars": 0,
+    "topics": [
+      "cpp20",
+      "recompilation",
+      "sdl3",
+      "sega-genesis",
+      "sonic-the-hedgehog",
+      "static-recompilation"
+    ],
+    "release": "v1.0.0",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "Sonic1_Recomp_GitHub_Release.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

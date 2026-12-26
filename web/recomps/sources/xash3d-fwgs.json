@@ -1,0 +1,52 @@
+{
+  "status": "listed",
+  "repo": "FWGS/xash3d-fwgs",
+  "name": "xash3d-fwgs",
+  "game": "Half-Life",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Xash3D FWGS engine",
+    "license": null,
+    "stars": 3045,
+    "topics": [
+      "c-language",
+      "cross-platform",
+      "crossplatform",
+      "fwgs",
+      "game-engine",
+      "game-modding",
+      "goldsrc",
+      "goldsrc-engine",
+      "half-life",
+      "halflife",
+      "halflife-1",
+      "halflife1",
+      "modding-games",
+      "modding-tools",
+      "multiplayer-game-engine",
+      "pure-c",
+      "waf",
+      "xash3d",
+      "xash3d-engine",
+      "xash3d-fwgs"
+    ],
+    "release": "continuous",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "xash3d-fwgs-win32-amd64.7z",
+      "linux": "xash3d-fwgs-linux-amd64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

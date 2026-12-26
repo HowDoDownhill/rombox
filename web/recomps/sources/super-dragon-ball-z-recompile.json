@@ -1,0 +1,38 @@
+{
+  "status": "listed",
+  "repo": "BuiiBuii1/Super-Dragon-Ball-Z-recompile",
+  "name": "Super-Dragon-Ball-Z-recompile",
+  "game": "Super Dragon Ball Z",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Super Dragon Ball Z (PS2) as a native Windows game: a static recompilation built on your PC from your own US disc (SLUS-21442). Rollback online play through Steam or your own server, each player with their own memory card, a launcher with installer, sharper picture and controller support. No game files included.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [
+      "dragon-ball-z",
+      "game-preservation",
+      "gekkonet",
+      "playstation-2",
+      "ps2",
+      "recompilation",
+      "rollback-netcode",
+      "static-recompilation",
+      "super-dragon-ball-z",
+      "windows"
+    ],
+    "release": "v0.5",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "Super-Dragon-Ball-Z-Recomp-v0.5-Windows-x64.zip",
+      "linux": "Super-Dragon-Ball-Z-Recomp-v0.5-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

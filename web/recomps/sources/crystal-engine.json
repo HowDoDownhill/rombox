@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "patrickksmdev/crystal-engine",
+  "name": "crystal-engine",
+  "game": "Final Fantasy: Pixel Remaster Collection",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unified static recompilation engine for Linux x86-64 running Final Fantasy I–VI Pixel Remaster natively via Vulkan, SDL2, and HLE Nintendo SDK. Built to evolve into a generic Unity IL2CPP Switch recompilation engine.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.6",
+    "released": "2026-12-26",
+    "files": {
+      "linux": "CrystalEngine-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}
