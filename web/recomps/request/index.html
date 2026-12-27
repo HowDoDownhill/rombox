@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Request a recomp - RomBox</title>
+<title>Request a port - RomBox</title>
 <style>
   body { font-family: system-ui, sans-serif; background: #15161a; color: #e8e8ea; margin: 0; display: grid; place-items: center; min-height: 100vh; }
   main { max-width: 32rem; padding: 2rem; }
@@ -14,8 +14,8 @@
 </head>
 <body>
 <main>
-  <h1>Request a recomp</h1>
-  <p id="intro">Tell RomBox about a recomp, decomp or PC port it doesn't list yet. You'll need a GitHub account. A person checks every request before it reaches RomBox.</p>
+  <h1>Request a port</h1>
+  <p id="intro">Tell RomBox about a PC port of a console game it doesn't list yet, such as a recomp or a decomp. You'll need a GitHub account. A person checks every request before it reaches RomBox.</p>
   <a class="button" id="go" href="https://github.com/HowDoDownhill/rombox/issues/new?template=recomp-request.yml">Open the request form</a>
 </main>
 <script>
@@ -24,10 +24,10 @@
   if (game) {
     const form = new URL("https://github.com/HowDoDownhill/rombox/issues/new");
     form.searchParams.set("template", "recomp-request.yml");
-    form.searchParams.set("title", "Recomp request: " + game);
+    form.searchParams.set("title", "Port request: " + game);
     form.searchParams.set("game", game);
     document.getElementById("go").href = form.toString();
-    document.getElementById("intro").textContent = "Ask for a recomp of " + game + ". You'll need a GitHub account. A person checks every request before it reaches RomBox.";
+    document.getElementById("intro").textContent = "Ask for a port of " + game + ". You'll need a GitHub account. A person checks every request before it reaches RomBox.";
   }
 </script>
 </body>
