@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "linkssy2/Crackdown-The-Agency-Edition",
+  "name": "Crackdown-The-Agency-Edition",
+  "game": "Crackdown",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Crackdown: The Agency Edition • Unofficial PC recompilation for Windows and native Linux, built with Xbox360XEXRecomp by TGP482 and contributors. Requires your own Xbox 360 game files.",
+    "license": null,
+    "stars": 15,
+    "topics": [],
+    "release": "v0.1.7",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "Crackdown-The-Agency-Edition-0.1.7-Windows.zip",
+      "linux": "Crackdown-The-Agency-Edition-0.1.7-Linux-experimental.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

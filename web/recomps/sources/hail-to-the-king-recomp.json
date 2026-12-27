@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "killersheaven/hail-to-the-king-recomp",
+  "name": "Evil Dead: Hail to the King, unofficial recompilation",
+  "game": "Evil Dead: Hail to the King",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A highly WIP static recompilation of the Dreamcast version of Hail to the King",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "topics": [
+      "recompa"
+    ],
+    "release": "v0.18.2",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "HTTK-0.18.2-rc2-windows.zip",
+      "linux": "HTTK-0.18.2-rc2-linux-x64-oneclick.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

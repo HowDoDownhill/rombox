@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "mateuspina69/opendash",
+  "name": "opendash",
+  "game": "Mega Man Legends 2",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 20,
+    "topics": [],
+    "release": "v0.6.1",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "OpenDash-v0.6.1-windows-x64.zip",
+      "linux": "OpenDash-v0.6.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

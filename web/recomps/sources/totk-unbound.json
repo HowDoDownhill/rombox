@@ -1,0 +1,44 @@
+{
+  "status": "listed",
+  "repo": "EmperorRK/TOTK-Unbound",
+  "name": "TOTK-Unbound",
+  "game": "The Legend of Zelda: Tears of the Kingdom",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "TOTK: Unbound — native PC recompilation of Zelda: Tears of the Kingdom with online co-op (beta), ray tracing, graphics suite, new inventory screens, and ZGW mod support. Bring your own game dump.",
+    "license": "MIT",
+    "stars": 53,
+    "topics": [
+      "cheats",
+      "graphics-mod",
+      "hdr",
+      "linux",
+      "pc-port",
+      "photo-mode",
+      "ray-tracing",
+      "recomp",
+      "static-recompilation",
+      "tears-of-the-kingdom",
+      "totk",
+      "vulkan",
+      "windows",
+      "zelda"
+    ],
+    "release": "v2.0.0",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "TOTK-Unbound-2.0.0-windows.zip",
+      "linux": "TOTK-Unbound-2.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of valentderah/totk-pc-recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

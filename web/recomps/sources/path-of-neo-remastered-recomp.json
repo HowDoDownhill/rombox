@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TheRealAfsan/Path-of-Neo-Remastered-Recomp",
+  "name": "Path-of-Neo-Remastered-Recomp",
+  "game": "The Matrix: Path of Neo",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The Matrix: Path of Neo Remastered - native PC recompilation of the original Xbox game. Bring your own disc.",
+    "license": null,
+    "stars": 36,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "PathOfNeoRemastered-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "matt-pulsipher/TT-revisited",
+  "name": "TT-revisited",
+  "game": "Tourist Trophy",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native reimplementation of Tourist Trophy. Bring your own disc image.",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "ttr-windows-x64-vr.zip",
+      "linux": "ttr-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

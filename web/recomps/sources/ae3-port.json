@@ -1,0 +1,41 @@
+{
+  "status": "listed",
+  "repo": "Open-Ape/ae3-port",
+  "name": "ae3-port",
+  "game": "Ape Escape 3",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Ape Escape 3 (PS2), built from the matching decompilation ae3-decomp. Early test version: get it with the Open-Ape launcher. No game files included. Bring your own copy.",
+    "license": "GPL-3.0",
+    "stars": 12,
+    "topics": [
+      "ape-escape",
+      "ape-escape-3",
+      "cpp",
+      "decompilation",
+      "game-preservation",
+      "native-port",
+      "open-ape",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "windows"
+    ],
+    "release": "v0.1.2",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "ae3-port-0.1.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

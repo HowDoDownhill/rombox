@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "MrBrentSke/Puppeteer-Recompiled",
+  "name": "Puppeteer-Recompiled",
+  "game": "Puppeteer",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Puppeteer: Recompiled is an unofficial native PC port of the 2013 PS3 game, by MrBrenske. 60 fps, up to 4K, theatre lighting, mouse, keyboard and controller support. Work in progress. No game files included: bring your own copy.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "Puppeteer-Recompiled-0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
