@@ -102,7 +102,7 @@ public partial class MainSceneGameListHandler
         // The game itself may not be on this device, and the recomp still plays.
         if (game.HasInstalledRecomp && status != "Installed")
         {
-            status = "Recomp Installed";
+            status = "Port Installed";
         }
 
         // A disc index is only a few bytes, which says nothing about the game's size.
@@ -110,15 +110,15 @@ public partial class MainSceneGameListHandler
         bool sizeIsMeaningful = game.FileSizeBytes > 0 && extension != ".cue" && extension != ".m3u" && extension != ".gdi";
         string mappedEmulator = PcGames.IsPcGame(game) ? null : appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
 
-        DetailsLayout.SetFacts(status, status == "Installed" || status == "Recomp Installed", new[]
+        DetailsLayout.SetFacts(status, status == "Installed" || status == "Port Installed", new[]
         {
             ("System", game.PlatformDisplayName ?? game.System?.Name),
             ("Released", game.ReleaseYear),
             ("Company", game.Company),
             ("Size", sizeIsMeaningful ? DownloadProgressDisplay.FormatBytes(game.FileSizeBytes) : null),
             ("Emulator", !hasEmulator || string.IsNullOrEmpty(mappedEmulator) ? null : appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator)),
-            ("Recomp Installed", game.HasInstalledRecomp ? string.Join(", ", game.InstalledRecomps.Select(recomp => recomp.ProjectName)) : null),
-            ("Recomp Available", game.HasAvailableRecomp ? string.Join(", ", game.AvailableRecomps.Take(3).Select(recomp => recomp.ProjectName)) : null)
+            ("Port Installed", game.HasInstalledRecomp ? string.Join(", ", game.InstalledRecomps.Select(recomp => recomp.ProjectName)) : null),
+            ("Port Available", game.HasAvailableRecomp ? string.Join(", ", game.AvailableRecomps.Take(3).Select(recomp => recomp.ProjectName)) : null)
         });
     }
 
@@ -130,11 +130,11 @@ public partial class MainSceneGameListHandler
 
         if (game.HasInstalledRecomp)
         {
-            return $"{noEmulator} Play starts the recomp, a version of this game made for PC.";
+            return $"{noEmulator} Play starts the port, a version of this game made for PC.";
         }
 
         return game.HasAvailableRecomp
-            ? $"{noEmulator} Get a recomp to play a version of this game made for PC."
+            ? $"{noEmulator} Get a port to play a version of this game made for PC."
             : noEmulator;
     }
 
@@ -790,15 +790,15 @@ public partial class MainSceneGameListHandler
     {
         if (appInstance.emulatorManager.RecompSetupGameId == game.Id)
         {
-            return "Recomp Building";
+            return "Port Building";
         }
 
         if (game.HasInstalledRecomp)
         {
-            return appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()) ? "ROM Downloading" : "Recomp Installed";
+            return appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()) ? "ROM Downloading" : "Port Installed";
         }
 
-        return game.HasAvailableRecomp ? "Recomp Available" : null;
+        return game.HasAvailableRecomp ? "Port Available" : null;
     }
 
     private readonly HashSet<string> gamesSeenDownloading = new HashSet<string>();
@@ -827,7 +827,7 @@ public partial class MainSceneGameListHandler
         item.Title = game.Name;
         item.Badge = RecompBadgeFor(game);
         // Cards are reused, so the second tag is set for every game.
-        item.SecondBadge = game.HasInstalledRecomp && game.HasAvailableRecomp ? "Recomp Available" : null;
+        item.SecondBadge = game.HasInstalledRecomp && game.HasAvailableRecomp ? "Port Available" : null;
         item.Selected = currentlySelectedGame != null && currentlySelectedGame.Id == game.Id;
         item.SetCover(mainScene.placeholderTexture, true);
         item.SetInstalledIcon(null);
@@ -1735,7 +1735,7 @@ public partial class MainSceneGameListHandler
         // game. The file is downloaded when an installed recomp asks for it.
         if (!hasEmulator && game.HasAvailableRecomp && !ignoreRecomps)
         {
-            return new GameActionState { Kind = GameActionKind.GetRecomp, Label = "Get a Recomp", Disabled = false };
+            return new GameActionState { Kind = GameActionKind.GetRecomp, Label = "Get a Port", Disabled = false };
         }
 
         if (PcGames.IsPcGame(game))

@@ -121,7 +121,7 @@ public class RecompBuildManifest
 
                 if (program == null || !File.Exists(program))
                 {
-                    problem = $"mode {TextOf(modeNode["id"])} names a program that is missing or outside the recomp's folder";
+                    problem = $"mode {TextOf(modeNode["id"])} names a program that is missing or outside the port's folder";
                     return null;
                 }
 

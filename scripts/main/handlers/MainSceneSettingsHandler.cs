@@ -962,7 +962,7 @@ public class MainSceneSettingsHandler
         vbox.AddChild(entry2);
 
         var experimentalBox = new HBoxContainer();
-        experimentalBox.AddChild(new Label { Text = "Show Experimental Recomps", SizeFlagsHorizontal = Control.SizeFlags.ExpandFill });
+        experimentalBox.AddChild(new Label { Text = "Show Experimental Ports", SizeFlagsHorizontal = Control.SizeFlags.ExpandFill });
         var experimentalCheckbox = new CheckButton { ButtonPressed = appInstance.configManager.ShowExperimentalRecomps };
         experimentalCheckbox.Toggled += (bool toggledOn) =>
         {

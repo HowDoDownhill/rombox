@@ -1,3 +1,9 @@
+RomBox - Version 1.6.24 Changelog
+
+🔧 Changes
+
+    Ports: Recomps are now called ports everywhere in RomBox, since a PC version of a console game can be made in more than one way. Menus, badges and messages say Port, as in Get a Port and Port Available.
+
 RomBox - Version 1.6.23 Changelog
 
 ✨ New Features

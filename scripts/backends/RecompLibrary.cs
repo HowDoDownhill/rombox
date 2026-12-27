@@ -200,7 +200,7 @@ public static class RecompLibrary
         }
 
         var unattached = installedById.Values.Where(installed => !attachedInstalledIds.Contains(installed.Id)).Select(installed => installed.ProjectName).ToList();
-        string summary = $"[Recomps] {gamesWithInstalled} game(s) have an installed recomp and {gamesWithAvailable} have one to install. {turnedDown} match(es) were left out because they need a different copy of the game."
+        string summary = $"[Recomps] {gamesWithInstalled} game(s) have an installed port and {gamesWithAvailable} have one to install. {turnedDown} match(es) were left out because they need a different copy of the game."
             + (unattached.Count > 0 ? $" Installed with no game of theirs in this library: {string.Join(", ", unattached)}." : "");
 
         if (summary != lastSummary)

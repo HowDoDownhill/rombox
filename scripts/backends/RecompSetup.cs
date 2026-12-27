@@ -190,7 +190,7 @@ public static class RecompSetup
     private static readonly HashSet<string> GameInputIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { "game", "rom", "disc", "disc1", "base", "iso" };
 
     public const string NeedsGameFilesMessage = "It needs more of the game's files than RomBox can give it yet.";
-    public const string NeedsDownloadMessage = "Download the game first. The recomp reads your copy each time it starts.";
+    public const string NeedsDownloadMessage = "Download the game first. The port reads your copy each time it starts.";
     public const string NeedsUpdateMessage = "It needs the game's title update, and your library doesn't have one beside the game.";
     public const string WrongUpdateMessage = "The title update beside the game in your library is a version it can't use.";
     public const string NeedsAddOnsMessage = "It needs the game's add-on content, and your library doesn't have any beside the game.";
@@ -386,7 +386,7 @@ public static class RecompSetup
 
             if (manifestPath == null)
             {
-                failure = "Its setup names a file outside the recomp's own folder.";
+                failure = "Its setup names a file outside the port's own folder.";
                 return null;
             }
 
@@ -401,7 +401,7 @@ public static class RecompSetup
             if (manifest == null)
             {
                 Godot.GD.PrintErr($"[Recomps] {record.Id}: {manifestPath} can't be used: {problem}.");
-                failure = $"RomBox couldn't read what {record.ProjectName}'s build made. Remove the recomp and install it again.";
+                failure = $"RomBox couldn't read what {record.ProjectName}'s build made. Remove the port and install it again.";
                 return null;
             }
 
@@ -412,7 +412,7 @@ public static class RecompSetup
 
                 if (mode == null)
                 {
-                    failure = $"{record.ProjectName} isn't set up for {game?.Name}. Remove the recomp and install it again.";
+                    failure = $"{record.ProjectName} isn't set up for {game?.Name}. Remove the port and install it again.";
                     return null;
                 }
             }
@@ -875,7 +875,7 @@ public static class RecompSetup
 
             if (filledCwd == null)
             {
-                failure = "Its setup names a folder outside the recomp's own.";
+                failure = "Its setup names a folder outside the port's own.";
                 return null;
             }
 
@@ -1315,7 +1315,7 @@ public static class RecompSetup
 
                 if (path == null)
                 {
-                    return "Its setup names a file outside the recomp's own folder.";
+                    return "Its setup names a file outside the port's own folder.";
                 }
 
                 string text = TextOf(file["text"]) ?? "";
@@ -1354,7 +1354,7 @@ public static class RecompSetup
 
                 if (to == null)
                 {
-                    return "Its setup names a file outside the recomp's own folder.";
+                    return "Its setup names a file outside the port's own folder.";
                 }
 
                 string convert = TextOf(placement["convert"]);
@@ -1418,7 +1418,7 @@ public static class RecompSetup
 
             if (!N64Rom.ToBigEndian(ref rom))
             {
-                return "This copy of the game isn't an N64 ROM the recomp can read.";
+                return "This copy of the game isn't an N64 ROM the port can read.";
             }
 
             File.WriteAllBytes(temporaryPath, rom);

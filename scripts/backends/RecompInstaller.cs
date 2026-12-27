@@ -715,7 +715,7 @@ public static class RecompInstaller
         catch (Exception exception)
         {
             failure = OperatingSystem.IsWindows() && exception is IOException or UnauthorizedAccessException
-                ? "Close the recomp and try again."
+                ? "Close the port and try again."
                 : exception.Message;
             GD.PrintErr($"[Recomps] removing {recompId} failed: {exception.Message}");
             return false;

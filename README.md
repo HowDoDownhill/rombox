@@ -29,7 +29,7 @@ Frontend.
 - [Saves and BIOS](#saves-and-bios)
 - [Play together](#play-together)
 - [Request a game](#request-a-game)
-- [Recomps](#recomps)
+- [Ports](#ports)
 - [Controllers](#controllers)
 - [Steam](#steam)
 - [Settings](#settings)
@@ -48,7 +48,7 @@ Frontend.
 - **Controllers that work in every emulator** when RomBox runs from Steam with Steam Input.
 - **Emulator settings in one place.** Resolution, renderer, widescreen and more for each system,
   set with a controller.
-- **Recomps**: console games rebuilt as PC programs, installed and set up for you.
+- **Ports**: console games rebuilt as PC programs, installed and set up for you.
 - **Portable.** Everything RomBox downloads stays in its own folder.
 
 ## Install
@@ -101,8 +101,8 @@ each button does right now.
 |---|---|---|
 | Move | D-pad or left stick | Arrow keys |
 | Play, install or confirm | A | Enter |
-| Choose between emulator and recomps | Hold A on a game with a recomp | |
-| Recomp settings | Hold Start on a game with a recomp that is set up | |
+| Choose between emulator and ports | Hold A on a game with a port | |
+| Port settings | Hold Start on a game with a port that is set up | |
 | Back | B | Escape (in menus) |
 | Previous or next system | LB or RB | Page Up or Page Down |
 | Pick a system from a list | Hold RB | |
@@ -139,7 +139,7 @@ menu is open. Dolphin starts in borderless fullscreen so the menu can show over 
 Select a game and press **A**. RomBox installs the emulator if it is missing, then downloads the
 game. Press **A** again to play. Progress shows on the Installs page (**Y**).
 
-A game with a recomp asks whether to use the emulator or the recomp. Hold **A** to choose again.
+A game with a port asks whether to use the emulator or the port. Hold **A** to choose again.
 
 To leave a game, hold **View** for two seconds. You can change this combination in
 **Settings > Input Settings**.
@@ -149,7 +149,7 @@ The **Start** menu slides in from the right with everything else, under four hea
 - **Emulator**: launch, update or uninstall the current system's emulator, choose its BIOS, and
   download the system's BIOS files from RomM again.
 - **Library**: favorites, a random game, refreshing your library, **Open ROMs Folder**, and
-  recomps.
+  ports.
 - **Play Together**: host or join a session, and assign controllers to players.
 - **RomBox**: **Settings**, a shortcut to the current system's settings page, and **Quit**.
 
@@ -271,34 +271,34 @@ for it.
 - Pick a game, press **Request** and choose its console.
 - **My Requests** shows where each request stands. The game appears in your library once it's added.
 
-## Recomps
+## Ports
 
-A recomp is a console game rebuilt as its own PC program, such as Zelda 64: Recompiled or
+A port is a console game rebuilt as its own PC program, such as Zelda 64: Recompiled or
 Star Fox 64 Recompiled. RomBox finds, installs, sets up and updates them.
 
-- A game in your library that has a recomp carries a **Recomp Available** badge. Choose
-  **Start > Get a Recomp** to see the choices and install one. Only recomps that passed a virus
+- A game in your library that has a port carries a **Port Available** badge. Choose
+  **Start > Get a Port** to see the choices and install one. Only ports that passed a virus
   check are offered, and each download is checked before it's installed.
 - Each choice says what setting it up takes. **Works with a controller** means you never need
   anything else. **Needs a mouse and keyboard to set up** means the first start, or the
-  recomp's installer, has steps a controller can't do. Recomps that work with a controller are
+  port's installer, has steps a controller can't do. Ports that work with a controller are
   listed first.
-- A few recomps only come as an installer. RomBox opens it with RomBox's folder already filled
+- A few ports only come as an installer. RomBox opens it with RomBox's folder already filled
   in. Click through it without changing the folder, and RomBox finishes the rest.
-- An installed recomp shows on its game's card with a **Recomp** badge. The first time you press
-  **A**, RomBox asks whether to use the emulator or the recomp, and remembers.
-- Recomps that still have problems are hidden. **Settings > Game List Settings > Show Experimental
-  Recomps** lists them, marked Experimental, and RomBox says what goes wrong before you install one.
+- An installed port shows on its game's card with a **Port** badge. The first time you press
+  **A**, RomBox asks whether to use the emulator or the port, and remembers.
+- Ports that still have problems are hidden. **Settings > Game List Settings > Show Experimental
+  Ports** lists them, marked Experimental, and RomBox says what goes wrong before you install one.
   **Start > Play With** changes it.
-- RomBox gives the recomp your copy of the game, fills in its settings and starts it fullscreen.
-  N64 recomps get a link to your ROM file, which takes no extra space.
-- **Start > Get a Recomp** offers updates, and **Start > Remove a Recomp** removes one. Both keep
-  the recomp's saves and settings.
+- RomBox gives the port your copy of the game, fills in its settings and starts it fullscreen.
+  N64 ports get a link to your ROM file, which takes no extra space.
+- **Start > Get a Port** offers updates, and **Start > Remove a Port** removes one. Both keep
+  the port's saves and settings.
 - A game on a console RomBox has no emulator for yet, such as the Switch 2 or the PS5, is listed
-  when it has a recomp. Its button says **Get a Recomp**, and once one is installed, **Play**
+  when it has a port. Its button says **Get a Port**, and once one is installed, **Play**
   starts it. The game's own file is never downloaded to play.
 
-Recomp saves stay on this computer for now. A recomp needs a copy of its game in your library.
+Port saves stay on this computer for now. A port needs a copy of its game in your library.
 
 [Advanced configuration](docs/ADVANCED.md#recomps) has the details.
 
@@ -382,7 +382,7 @@ Everything lives in the app folder.
 | `saves` | All saves, one folder per emulator |
 | `bios` | BIOS and firmware |
 | `emulators` | Installed emulators |
-| `recomps` | Recomps RomBox installed, with their settings and saves |
+| `recomps` | Ports RomBox installed, with their settings and saves |
 | `screenshots` | Screenshots taken from the menu during a game, by system |
 | `config.cfg` | Your settings and login. It holds your password in plain text, so keep it private. |
 

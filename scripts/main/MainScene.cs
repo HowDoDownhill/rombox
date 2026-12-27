@@ -1981,7 +1981,7 @@ public partial class MainScene : Control
         return options;
     }
 
-    private static string RecompKind(CatalogRecomp recomp) => recomp?.IsExperimental == true ? "Experimental Recomp" : "Recomp";
+    private static string RecompKind(CatalogRecomp recomp) => recomp?.IsExperimental == true ? "Experimental Port" : "Port";
 
     // The name of a recomp of this game that is being installed right now, or null.
     public string RecompBeingInstalledFor(Game game)
@@ -2083,8 +2083,8 @@ public partial class MainScene : Control
                 labels.AddRange(availableRecompChoices.Select(recomp => IsRecompUpdate(selectedGame, recomp)
                     ? $"Update {recomp.ProjectName} to {recomp.Version ?? recomp.ReleaseTag}"
                     : RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName, RecompInstaller.DownloadIsInstaller(recomp)) + (recomp.IsExperimental ? " · Experimental" : "")));
-                title = $"Recomps of {selectedGame.Name}";
-                subtitle = "Some recomps need a mouse and keyboard the first time you set them up";
+                title = $"Ports of {selectedGame.Name}";
+                subtitle = "Some ports need a mouse and keyboard the first time you set them up";
                 break;
 
             case RecompPickerPurpose.PlayWith:
@@ -2102,7 +2102,7 @@ public partial class MainScene : Control
                 if (!selectedGame.HasInstalledRecomp) return;
                 installedRecompChoices = selectedGame.InstalledRecomps.ToList();
                 labels.AddRange(installedRecompChoices.Select(recomp => recomp.ProjectName));
-                title = $"Remove a Recomp of {selectedGame.Name}";
+                title = $"Remove a Port of {selectedGame.Name}";
                 subtitle = "Your own copy of the game stays";
                 break;
         }
@@ -2200,7 +2200,7 @@ public partial class MainScene : Control
     private async System.Threading.Tasks.Task<bool> InstallRecomp(Game game, CatalogRecomp recomp)
     {
         if (recomp.IsExperimental && !IsRecompUpdate(game, recomp)
-            && await overlays.ChooseAsync($"Install the experimental recomp of {game.Name}?", new List<string> { "Install", "Not Now" }, $"Known problems: {recomp.KnownProblems}") != 0)
+            && await overlays.ChooseAsync($"Install the experimental port of {game.Name}?", new List<string> { "Install", "Not Now" }, $"Known problems: {recomp.KnownProblems}") != 0)
         {
             return false;
         }
@@ -2277,21 +2277,21 @@ public partial class MainScene : Control
         }
 
         isRefreshingRecompsNow = true;
-        progressPanel?.ShowStatus("Refreshing recomps...");
+        progressPanel?.ShowStatus("Refreshing ports...");
         string result;
 
         try
         {
             bool catalogChanged = await System.Threading.Tasks.Task.Run(() => RecompCatalog.RefreshAsync(appInstance.configManager, appInstance.rommApi, true));
-            result = RecompCatalog.LastRefreshFailed ? "The recomp list couldn't be downloaded. Check your connection and try again."
-                : catalogChanged ? "Recomp list updated."
-                : "The recomp list is up to date.";
+            result = RecompCatalog.LastRefreshFailed ? "The port list couldn't be downloaded. Check your connection and try again."
+                : catalogChanged ? "Port list updated."
+                : "The port list is up to date.";
         }
 
         catch (Exception exception)
         {
             GD.PrintErr($"[Recomps] the lists could not be refreshed: {exception.Message}");
-            result = "The recomp list couldn't be refreshed.";
+            result = "The port list couldn't be refreshed.";
         }
 
         finally
@@ -2342,7 +2342,7 @@ public partial class MainScene : Control
         }
 
         DownloadHandler.DownloadGame(game);
-        ShowBriefMessage($"The recomp reads your copy of {game.Name}, so it is downloading now. Press Play when it finishes.");
+        ShowBriefMessage($"The port reads your copy of {game.Name}, so it is downloading now. Press Play when it finishes.");
         return true;
     }
 
@@ -2555,8 +2555,8 @@ public partial class MainScene : Control
     {
         bool sure = await overlays.ConfirmHoldAsync($"Remove {recomp.ProjectName}?",
             recomp.InstalledByRomBox
-                ? $"This removes the recomp of {game.Name} from this device. Your copy of the game, and the recomp's saves and settings, stay. Install it again to carry on."
-                : $"This removes the recomp of {game.Name} from this device. Your own copy of the game stays, and you can install the recomp again.",
+                ? $"This removes the port of {game.Name} from this device. Your copy of the game, and the port's saves and settings, stay. Install it again to carry on."
+                : $"This removes the port of {game.Name} from this device. Your own copy of the game stays, and you can install the port again.",
             "Hold to remove", "Keep It");
 
         if (!sure) return;
