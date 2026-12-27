@@ -1,3 +1,11 @@
+RomBox - Version 1.6.23 Changelog
+
+✨ New Features
+
+    Several Accounts: RomBox remembers every RomM account that signs in. With more than one saved it asks "Who's playing?" when it starts. Settings > General Settings has Switch User, and Ask Who's Playing turns the question off.
+
+    Steam Keyboard: When RomBox runs from Steam, pressing A on a text field with a controller opens Steam's on-screen keyboard. Settings > General Settings > Steam Keyboard turns it off.
+
 RomBox - Version 1.6.22 Changelog
 
 🔧 Changes

@@ -23,6 +23,15 @@ public partial class LoginScreen : Control
 
     private AppInstance appInstance; 
 
+    // Set before coming back here from the library, so the saved accounts are offered.
+    public static bool ChooseAccountNext;
+
+    private const string AccountsCaptureArgumentPrefix = "--accounts-capture=";
+
+    private VBoxContainer accountChooser;
+    private Control signInForm;
+    private ConfigManager.Account removalAsked;
+
     public const string SetupWizardScenePath = "res://scenes/setup/setup_wizard.tscn";
     
     public override void _Ready()
@@ -52,9 +61,147 @@ public partial class LoginScreen : Control
         MicaShadow.AttachToAll(this, micaMaterial, panelShadowColor, panelShadowSize, panelShadowOffset);
 
         PopulateFieldsFromConfig();
-        FocusFirstControl();
-        AttemptAutoLogin();
+        signInForm = loginButton.GetParent<Control>();
+
+        string capturePath = OS.GetCmdlineUserArgs().FirstOrDefault(argument => argument.StartsWith(AccountsCaptureArgumentPrefix))?.Substring(AccountsCaptureArgumentPrefix.Length);
+        bool chooseNow = ChooseAccountNext || capturePath != null;
+        ChooseAccountNext = false;
+        var config = appInstance.configManager;
+        bool isTestRun = MainSceneLibraryHandler.IsReportRequested || SignsInWithKeyOnly;
+
+        if (chooseNow || (config.Accounts.Count > 1 && config.AskWhoAtStart && !isTestRun))
+        {
+            ShowAccountChooser();
+
+            if (capturePath != null)
+            {
+                CaptureThenQuit(capturePath);
+            }
+        }
+        else
+        {
+            FocusFirstControl();
+            AttemptAutoLogin();
+        }
+
         ControllerTestKeys.RunIfRequested(this);
+    }
+
+    private async void CaptureThenQuit(string capturePath)
+    {
+        await ToSignal(GetTree().CreateTimer(1.5 + ControllerTestKeys.SecondsNeeded), SceneTreeTimer.SignalName.Timeout);
+        GetViewport().GetTexture().GetImage().SavePng(capturePath);
+        GetTree().Quit();
+    }
+
+    // "Who's playing?": one button for each saved account, and one to sign in as someone new.
+    private void ShowAccountChooser()
+    {
+        accountChooser?.QueueFree();
+        removalAsked = null;
+        accountChooser = new VBoxContainer { SizeFlagsVertical = SizeFlags.ExpandFill, Alignment = BoxContainer.AlignmentMode.Center };
+        accountChooser.AddThemeConstantOverride("separation", 8);
+        accountChooser.AddChild(new Label { Text = "Who's playing?", HorizontalAlignment = HorizontalAlignment.Center, CustomMinimumSize = new Vector2(0, 44) });
+
+        var config = appInstance.configManager;
+        Button first = null;
+
+        foreach (ConfigManager.Account account in config.Accounts)
+        {
+            var button = new Button { ThemeTypeVariation = "ListButton", Text = AccountLabel(account), TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis };
+            button.SetMeta("account", config.Accounts.ToList().IndexOf(account));
+            button.Pressed += () => SignInAs(account);
+            button.FocusExited += () =>
+            {
+                if (removalAsked == account)
+                {
+                    removalAsked = null;
+                    button.Text = AccountLabel(account);
+                }
+            };
+            accountChooser.AddChild(button);
+
+            if (first == null || account == config.CurrentAccount)
+            {
+                first = button;
+            }
+        }
+
+        var addButton = new Button { ThemeTypeVariation = "ListButton", Text = "Add Account" };
+        addButton.Pressed += ShowEmptySignInForm;
+        accountChooser.AddChild(addButton);
+
+        if (config.Accounts.Count > 0)
+        {
+            accountChooser.AddChild(new Label
+            {
+                ThemeTypeVariation = "MutedLabel",
+                Text = "X or Delete removes an account from this device",
+                HorizontalAlignment = HorizontalAlignment.Center
+            });
+        }
+
+        signInForm.Visible = false;
+        signInForm.GetParent().AddChild(accountChooser);
+        Callable.From((first ?? addButton).GrabFocus).CallDeferred();
+    }
+
+    private static string AccountLabel(ConfigManager.Account account) => $"{account.DisplayName} · {account.DisplayHost}";
+
+    private void HideAccountChooser()
+    {
+        accountChooser?.QueueFree();
+        accountChooser = null;
+        signInForm.Visible = true;
+    }
+
+    private void SignInAs(ConfigManager.Account account)
+    {
+        appInstance.configManager.ActivateAccount(account);
+        PopulateFieldsFromConfig();
+        HideAccountChooser();
+        Callable.From(loginButton.GrabFocus).CallDeferred();
+        OnLoginButtonPressed();
+    }
+
+    private void ShowEmptySignInForm()
+    {
+        HideAccountChooser();
+        rommUserInput.Text = "";
+        rommPasswordInput.Text = "";
+        rommApiKeyInput.Text = "";
+
+        if (errorLabel != null)
+        {
+            errorLabel.Text = "";
+        }
+
+        Callable.From((string.IsNullOrEmpty(rommHostInput.Text) ? rommHostInput : rommUserInput).GrabFocus).CallDeferred();
+    }
+
+    // The first press asks, the second removes.
+    private void AskOrRemove(Button button)
+    {
+        var config = appInstance.configManager;
+        int index = button.GetMeta("account").AsInt32();
+
+        if (index < 0 || index >= config.Accounts.Count)
+        {
+            return;
+        }
+
+        ConfigManager.Account account = config.Accounts[index];
+
+        if (removalAsked != account)
+        {
+            removalAsked = account;
+            button.Text = $"Remove {account.DisplayName}? Press again to remove";
+            return;
+        }
+
+        config.RemoveAccount(account);
+        PopulateFieldsFromConfig();
+        ShowAccountChooser();
     }
 
     // With nothing focused, a controller would have nothing to move from.
@@ -67,6 +214,26 @@ public partial class LoginScreen : Control
     public override void _Input(InputEvent inputEvent)
     {
         Viewport viewport = GetViewport();
+        bool isTyping = viewport.GuiGetFocusOwner() is LineEdit typingField && typingField.IsEditing();
+        bool isController = inputEvent is InputEventJoypadButton;
+
+        if (accountChooser != null)
+        {
+            if (inputEvent.IsActionPressed("DeleteGame") && viewport.GuiGetFocusOwner() is Button focusedButton && focusedButton.HasMeta("account"))
+            {
+                AskOrRemove(focusedButton);
+                viewport.SetInputAsHandled();
+                return;
+            }
+        }
+        else if (appInstance.configManager.Accounts.Count > 0 && loginButton != null && !loginButton.Disabled
+            && (inputEvent.IsActionPressed("Back") || inputEvent.IsActionPressed("ui_cancel")) && (isController || !isTyping))
+        {
+            // B leaves the sign-in form for the saved accounts.
+            ShowAccountChooser();
+            viewport.SetInputAsHandled();
+            return;
+        }
 
         if (ControllerPress.IsPress(inputEvent) && viewport.GuiGetFocusOwner() is Control focused && ControllerPress.Press(focused))
         {
@@ -84,10 +251,8 @@ public partial class LoginScreen : Control
 
     private async void AttemptAutoLogin()
     {
-        if (!string.IsNullOrEmpty(appInstance.configManager.RomMHost) ||
-            !string.IsNullOrEmpty(appInstance.configManager.RomMUsername) ||
-            !string.IsNullOrEmpty(appInstance.configManager.RomMPassword) ||
-            !string.IsNullOrEmpty(appInstance.configManager.RomMApiKey))
+        if (!string.IsNullOrEmpty(appInstance.configManager.RomMHost) &&
+            (!string.IsNullOrEmpty(appInstance.configManager.RomMUsername) || !string.IsNullOrEmpty(appInstance.configManager.RomMApiKey)))
         {
             await Task.Delay(100);
             OnLoginButtonPressed();

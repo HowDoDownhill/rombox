@@ -52,7 +52,165 @@ public partial class ConfigManager : Node
     public void SaveDeviceId(string deviceId)
     {
         RomMDeviceId = deviceId;
+        RememberCurrentAccount();
         SaveConfig();
+    }
+
+    // One saved sign-in. The device id and the request account belong to the RomM user, so they
+    // are kept with it.
+    public class Account
+    {
+        public string Host { get; set; } = "";
+        public string Username { get; set; } = "";
+        public string Password { get; set; } = "";
+        public string ApiKey { get; set; } = "";
+        public string DeviceId { get; set; } = "";
+        public string RequestsHost { get; set; } = "";
+        public string RequestsUsername { get; set; } = "";
+        public string RequestsPassword { get; set; } = "";
+
+        public string DisplayName => string.IsNullOrWhiteSpace(Username) ? "API key" : Username.Trim();
+
+        public string DisplayHost
+        {
+            get
+            {
+                string host = (Host ?? "").Trim().TrimEnd('/');
+                int schemeEnd = host.IndexOf("://", System.StringComparison.Ordinal);
+                return schemeEnd >= 0 ? host.Substring(schemeEnd + 3) : host;
+            }
+        }
+
+        public bool Is(string host, string username, string apiKey)
+        {
+            if (!string.Equals(NormalizeHost(Host), NormalizeHost(host), System.StringComparison.OrdinalIgnoreCase))
+            {
+                return false;
+            }
+
+            bool namedHere = !string.IsNullOrWhiteSpace(Username);
+            bool namedThere = !string.IsNullOrWhiteSpace(username);
+
+            return namedHere || namedThere
+                ? string.Equals((Username ?? "").Trim(), (username ?? "").Trim(), System.StringComparison.OrdinalIgnoreCase)
+                : (ApiKey ?? "") == (apiKey ?? "");
+        }
+
+        private static string NormalizeHost(string host) => (host ?? "").Trim().TrimEnd('/');
+    }
+
+    private readonly System.Collections.Generic.List<Account> accounts = new System.Collections.Generic.List<Account>();
+    public System.Collections.Generic.IReadOnlyList<Account> Accounts => accounts;
+
+    // With several accounts saved, the app asks who is playing each time it starts.
+    public bool AskWhoAtStart { get; private set; } = true;
+
+    // Steam's on-screen keyboard opens when a controller starts typing in a text field.
+    public bool SteamKeyboard { get; private set; } = true;
+
+    public Account CurrentAccount => accounts.Find(account => account.Is(RomMHost, RomMUsername, RomMApiKey));
+
+    public void SaveAskWhoAtStart(bool ask)
+    {
+        AskWhoAtStart = ask;
+        SaveConfig();
+    }
+
+    public void SaveSteamKeyboard(bool enabled)
+    {
+        SteamKeyboard = enabled;
+        FishUI.DeviceKeyboard.Preferred = enabled;
+        SaveConfig();
+    }
+
+    // Writes the sign-in in use into the saved accounts, adding it when it is new.
+    private void RememberCurrentAccount()
+    {
+        if (string.IsNullOrWhiteSpace(RomMHost) || (string.IsNullOrWhiteSpace(RomMUsername) && string.IsNullOrEmpty(RomMApiKey)))
+        {
+            return;
+        }
+
+        Account account = CurrentAccount;
+
+        if (account == null)
+        {
+            account = new Account();
+            accounts.Add(account);
+        }
+
+        account.Host = RomMHost ?? "";
+        account.Username = RomMUsername ?? "";
+        account.Password = RomMPassword ?? "";
+        account.ApiKey = RomMApiKey ?? "";
+        account.DeviceId = RomMDeviceId ?? "";
+        account.RequestsHost = GameRequestsHost ?? "";
+        account.RequestsUsername = GameRequestsUsername ?? "";
+        account.RequestsPassword = GameRequestsPassword ?? "";
+    }
+
+    // Makes a saved account the one the app signs in with.
+    public void ActivateAccount(Account account)
+    {
+        RememberCurrentAccount();
+        RomMHost = account.Host;
+        RomMUsername = account.Username;
+        RomMPassword = account.Password;
+        RomMApiKey = account.ApiKey;
+        RomMDeviceId = account.DeviceId;
+        GameRequestsHost = account.RequestsHost;
+        GameRequestsUsername = account.RequestsUsername;
+        GameRequestsPassword = account.RequestsPassword;
+        SaveConfig();
+    }
+
+    // Forgets a saved account. Removing the one in use leaves the app signed out.
+    public void RemoveAccount(Account account)
+    {
+        bool wasCurrent = account == CurrentAccount;
+        accounts.Remove(account);
+
+        if (wasCurrent)
+        {
+            RomMUsername = "";
+            RomMPassword = "";
+            RomMApiKey = "";
+            RomMDeviceId = "";
+            GameRequestsUsername = "";
+            GameRequestsPassword = "";
+            RomMValidLoginLastUsed = false;
+        }
+
+        SaveConfig();
+    }
+
+    private void LoadAccounts()
+    {
+        accounts.Clear();
+        string saved = (string)configurationFile.GetValue("Accounts", "List", "");
+
+        if (!string.IsNullOrWhiteSpace(saved))
+        {
+            try
+            {
+                var read = System.Text.Json.JsonSerializer.Deserialize<System.Collections.Generic.List<Account>>(saved);
+
+                if (read != null)
+                {
+                    accounts.AddRange(read.FindAll(account => account != null && !string.IsNullOrWhiteSpace(account.Host)));
+                }
+            }
+            catch (System.Text.Json.JsonException)
+            {
+                GD.PrintErr("[Config] The saved accounts could not be read.");
+            }
+        }
+
+        // An install from before accounts were saved keeps its one sign-in.
+        if (RomMValidLoginLastUsed)
+        {
+            RememberCurrentAccount();
+        }
     }
     public bool RomMValidLoginLastUsed { get; private set; }
     public bool HideGamesWithoutBoxArt { get; private set; }
@@ -561,6 +719,10 @@ public partial class ConfigManager : Node
         GameRequestsPassword = (string)configurationFile.GetValue("Requests", "Password", "");
         RomMValidLoginLastUsed = (bool)configurationFile.GetValue("RomM", "ValidLoginLastUsed", "");
         RomMDeviceId = (string)configurationFile.GetValue("RomM", "DeviceId", "");
+        AskWhoAtStart = (bool)configurationFile.GetValue("Accounts", "AskWhoAtStart", true);
+        SteamKeyboard = (bool)configurationFile.GetValue("Input", "SteamKeyboard", true);
+        FishUI.DeviceKeyboard.Preferred = SteamKeyboard;
+        LoadAccounts();
         PreferDiscreteGpu = (bool)configurationFile.GetValue("Graphics", "PreferDiscreteGpu", true);
         HideGamesWithoutBoxArt = (bool)configurationFile.GetValue("UI", "HideGamesWithoutBoxArt", false);
         ShowAllSystems = (bool)configurationFile.GetValue("UI", "ShowAllSystems", false);
@@ -728,6 +890,9 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("Requests", "Password", GameRequestsPassword ?? "");
         configurationFile.SetValue("RomM", "ValidLoginLastUsed", RomMValidLoginLastUsed);
         configurationFile.SetValue("RomM", "DeviceId", RomMDeviceId ?? "");
+        configurationFile.SetValue("Accounts", "List", System.Text.Json.JsonSerializer.Serialize(accounts));
+        configurationFile.SetValue("Accounts", "AskWhoAtStart", AskWhoAtStart);
+        configurationFile.SetValue("Input", "SteamKeyboard", SteamKeyboard);
         configurationFile.SetValue("Graphics", "PreferDiscreteGpu", PreferDiscreteGpu);
         configurationFile.SetValue("UI", "HideGamesWithoutBoxArt", HideGamesWithoutBoxArt);
         configurationFile.SetValue("UI", "ShowAllSystems", ShowAllSystems);
@@ -828,11 +993,25 @@ public partial class ConfigManager : Node
 
     public void SaveRomMCredentials(string host, string username, string password, string apiKey)
     {
+        // Another user's device id and request account stay with that user.
+        var inUse = new Account { Host = RomMHost, Username = RomMUsername, ApiKey = RomMApiKey };
+
+        if (!inUse.Is(host, username, apiKey))
+        {
+            RememberCurrentAccount();
+            Account known = accounts.Find(account => account.Is(host, username, apiKey));
+            RomMDeviceId = known?.DeviceId ?? "";
+            GameRequestsHost = known?.RequestsHost ?? GameRequestsHost;
+            GameRequestsUsername = known?.RequestsUsername ?? "";
+            GameRequestsPassword = known?.RequestsPassword ?? "";
+        }
+
         RomMHost = host;
         RomMUsername = username;
         RomMPassword = password;
         RomMApiKey = apiKey;
         RomMValidLoginLastUsed = true;
+        RememberCurrentAccount();
         SaveConfig();
     }
 
@@ -841,6 +1020,7 @@ public partial class ConfigManager : Node
         GameRequestsHost = host?.Trim() ?? "";
         GameRequestsUsername = username?.Trim() ?? "";
         GameRequestsPassword = password ?? "";
+        RememberCurrentAccount();
         SaveConfig();
     }
 

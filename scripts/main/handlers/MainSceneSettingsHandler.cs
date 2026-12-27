@@ -456,6 +456,48 @@ public class MainSceneSettingsHandler
         libraryEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(libraryBox);
         vbox.AddChild(libraryEntry);
 
+        if (config.LibrarySource == LibrarySources.RomM)
+        {
+            HBoxContainer accountBox = new HBoxContainer();
+            accountBox.AddThemeConstantOverride("separation", 16);
+            accountBox.AddChild(new Label { Text = "Account" });
+            Label accountStatus = new Label
+            {
+                ThemeTypeVariation = "MutedLabel",
+                SizeFlagsHorizontal = Control.SizeFlags.ExpandFill,
+                HorizontalAlignment = HorizontalAlignment.Right,
+                TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis,
+                Text = config.CurrentAccount?.DisplayName ?? config.RomMUsername
+            };
+            accountBox.AddChild(accountStatus);
+
+            // Switching replaces this scene, as setup does.
+            Button switchUserButton = new Button { ThemeTypeVariation = "ListButton", Text = "Switch User" };
+            switchUserButton.Pressed += () =>
+            {
+                if (appInstance.downloadManager?.HasUnfinishedTransfers == true || appInstance.emulatorManager.IsEmulatorRunning)
+                {
+                    accountStatus.Text = "Finish downloads and close the emulator first.";
+                    return;
+                }
+
+                LoginScreen.ChooseAccountNext = true;
+                mainScene.GetTree().ChangeSceneToFile("res://scenes/login/login_screen.tscn");
+            };
+            accountBox.AddChild(switchUserButton);
+
+            var accountEntry = settingsListEntryScene.Instantiate<SettingsListEntry>();
+            accountEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(accountBox);
+            vbox.AddChild(accountEntry);
+
+            AddSettingsSwitch(vbox, "Ask Who's Playing", config.AskWhoAtStart, config.SaveAskWhoAtStart);
+        }
+
+        if (FishUI.DeviceKeyboard.Available)
+        {
+            AddSettingsSwitch(vbox, "Steam Keyboard", config.SteamKeyboard, config.SaveSteamKeyboard);
+        }
+
         HBoxContainer styleFieldBox = new HBoxContainer();
         Label styleLabel = new Label();
         styleLabel.Text = "Style";

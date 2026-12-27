@@ -80,6 +80,7 @@ public partial class AppInstance : Node
         UiSounds.BackActions.Add("Back");
         UiSounds.InputBelongsElsewhere = () => IsControllerInUseElsewhere;
         AddChild(new UiSounds());
+        AddChild(new SteamKeyboardHook());
         StreamCommandLine.StartIfRequested(this);
         Callable.From(ApplyDiscreteGpuPreference).CallDeferred();
     }

@@ -1,12 +1,22 @@
 using Godot;
 using System.Linq;
 
-// --setup-keys=a,b,up,down,left,right,stickup,stickdown sends those controller inputs in order. They
+// --setup-keys=a,b,x,up,down,left,right,stickup,stickdown sends those controller inputs in order. They
 // are real joypad events, so a screen sees exactly what a controller sends. Each one logs what held
 // focus when it was sent.
 public static class ControllerTestKeys
 {
     private const string ArgumentPrefix = "--setup-keys=";
+
+    // How long the requested inputs take to send, for a capture that has to wait for them.
+    public static double SecondsNeeded
+    {
+        get
+        {
+            string keys = OS.GetCmdlineUserArgs().FirstOrDefault(argument => argument.StartsWith(ArgumentPrefix))?.Substring(ArgumentPrefix.Length);
+            return keys == null ? 0 : 1.5 + keys.Split(',').Length * 0.7 + 2.0;
+        }
+    }
 
     public static async void RunIfRequested(Node owner)
     {
@@ -47,6 +57,7 @@ public static class ControllerTestKeys
         {
             "a" => JoyButton.A,
             "b" => JoyButton.B,
+            "x" => JoyButton.X,
             "up" => JoyButton.DpadUp,
             "down" => JoyButton.DpadDown,
             "left" => JoyButton.DpadLeft,
