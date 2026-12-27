@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "caesarnothere/vk3g-recomp",
+  "name": "vk3g-recomp",
+  "game": "Valhalla Knights 3 Gold",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Valhalla Knights 3 GOLD (PS Vita) as a native Windows game: English or Japanese, mouse and keyboard or gamepad, 4K. Static recompilation, no game files",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "topics": [],
+    "release": "v0.2.3",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "Valhalla-Knights-3-GOLD-PC-0.2.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

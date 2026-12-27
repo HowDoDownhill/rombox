@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "linkssy2/Wet-Wetter-Edition",
+  "name": "Wet-Wetter-Edition",
+  "game": "Wet",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Wet: Wetter Edition · An unofficial native PC recompilation of WET for Windows and Linux. Requires your own Xbox 360 disc.",
+    "license": null,
+    "stars": 6,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "Wet-Wetter-Edition-0.1.1-windows.zip",
+      "linux": "Wet-Wetter-Edition-0.1.1-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

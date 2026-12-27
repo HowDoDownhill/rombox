@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "startupandhold/3on3ArcadeRecomp",
+  "name": "3on3ArcadeRecomp",
+  "game": "3 on 3 NHL Arcade",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A recomp of 3 on 3 Arcade",
+    "license": "MIT",
+    "stars": 22,
+    "topics": [],
+    "release": "v0.5.3",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "NHL3on3-v0.5.3-windows_64_portable.zip",
+      "linux": "NHL3on3-v0.5.3-linux_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

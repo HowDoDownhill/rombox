@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "LetsPlaymaker/Steel-Blades-of-NHL-2004",
+  "name": "Steel-Blades-of-NHL-2004",
+  "game": "NHL 2004",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "NHL 2004 on today's Windows, plus Steel Blades: arcade hockey with side view, shot arrow and fights. Built from your own discs. Fan project, not affiliated with EA.",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [
+      "blades-of-steel",
+      "direct3d",
+      "game-mod",
+      "ice-hockey",
+      "nhl-2004",
+      "windows"
+    ],
+    "release": "v1.0",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "Steel-Blades-of-NHL-2004-v1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

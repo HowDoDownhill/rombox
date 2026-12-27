@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "shadowRebuild/sshd-recompiled",
+  "name": "sshd-recompiled",
+  "game": "The Legend of Zelda: Skyward Sword HD",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "sshd",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "SSHD-Recomp-Setup.exe"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release",
+      "only installers"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

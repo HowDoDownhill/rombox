@@ -1,0 +1,48 @@
+{
+  "status": "listed",
+  "repo": "openQ4/openQ4",
+  "name": "openQ4",
+  "game": "Quake 4",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "openQ4: the modern way to play QUAKE 4. An open-source Quake4 source port on a modernized idTech4 engine, with Vulkan and OpenGL renderers, for Windows, Linux, Steam Deck and macOS.",
+    "license": "GPL-3.0",
+    "stars": 267,
+    "topics": [
+      "android-gaming",
+      "doom3",
+      "first-person-shooter",
+      "fps",
+      "fps-game",
+      "game-engine",
+      "id-software",
+      "idtech",
+      "idtech4",
+      "linux-gaming",
+      "macos-gaming",
+      "opengl",
+      "quake",
+      "quake-engine",
+      "quake-game",
+      "quake4",
+      "retro-gaming",
+      "source-port",
+      "steam-deck",
+      "vulkan"
+    ],
+    "release": "v0.16.0",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "openq4-0.16.0-windows-x64-update.zip",
+      "linux": "openq4-0.16.0-linux-x64-update.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

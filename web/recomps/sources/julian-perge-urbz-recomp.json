@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "julian-perge/urbz-recomp",
+  "name": "The Urbz: Sims in the City Recompiled",
+  "game": "The Urbz: Sims in the City",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The Urbz: Sims in the City, the 2004 Xbox game, as a native program for Windows, Linux and Apple Silicon Macs. Two players on a split screen, frame rates up to 240 fps or no limit. Bring your own USA disc.",
+    "license": null,
+    "stars": 1,
+    "topics": [],
+    "release": "v0.6.0-jp.3",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "Urbz-v0.6.0-jp.3-windows-x64.zip",
+      "linux": "Urbz-v0.6.0-jp.3-linux-x64.tar.zst"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of abilliontokens/urbz-recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Drakfix/Restrike",
+  "name": "Restrike",
+  "game": "Infamous",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 5,
+    "topics": [],
+    "release": "v1.2.0",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "Restrike-1.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of dombom645/inFAMOUSreborn-tuned"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

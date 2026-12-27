@@ -1,0 +1,34 @@
+{
+  "status": "listed",
+  "repo": "AISlopEnjoyerGit/code-lyoko-qfi-recomp",
+  "name": "Dreambound",
+  "game": "Code Lyoko: Quest for Infinity",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Code Lyoko: Quest for Infinity (Wii), made from your own disc",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [
+      "code-lyoko",
+      "dlss",
+      "fsr",
+      "recompilation",
+      "static-recompilation",
+      "wii"
+    ],
+    "release": "v1.0.0",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "CodeLyokoQFI-v1.0.0-win-x64.zip",
+      "linux": "CodeLyokoQFI-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
