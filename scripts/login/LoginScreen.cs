@@ -133,12 +133,9 @@ public partial class LoginScreen : Control
 
         if (config.Accounts.Count > 0)
         {
-            accountChooser.AddChild(new Label
-            {
-                ThemeTypeVariation = "MutedLabel",
-                Text = "X or Delete removes an account from this device",
-                HorizontalAlignment = HorizontalAlignment.Center
-            });
+            Button removePrompt = FishUI.Ui.Hint("DeleteGame", "Remove Account", 20);
+            removePrompt.SizeFlagsHorizontal = SizeFlags.ShrinkCenter;
+            accountChooser.AddChild(removePrompt);
         }
 
         signInForm.Visible = false;

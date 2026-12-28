@@ -70,7 +70,6 @@ public partial class SetupOutputOverlay : Overlay
     private ProgressBar progressBar;
     private ScrollContainer scroll;
     private Label outputLabel;
-    private Label hintLabel;
     private long seenVersion = -1;
     private double secondsSinceRead = SecondsBetweenReads;
     private bool followsNewest = true;
@@ -117,8 +116,11 @@ public partial class SetupOutputOverlay : Overlay
         outputLabel.AddThemeFontSizeOverride("font_size", 17);
         scroll.AddChild(outputLabel);
 
-        hintLabel = Ui.Label("", 20, variation: "CaptionLabel");
-        column.AddChild(hintLabel);
+        var prompts = new HBoxContainer { Alignment = BoxContainer.AlignmentMode.End };
+        prompts.AddThemeConstantOverride("separation", 24);
+        prompts.AddChild(Ui.Hint("MoveUp", "Scroll"));
+        prompts.AddChild(Ui.Hint("Back", "Back"));
+        column.AddChild(prompts);
     }
 
     public override void _Process(double delta)
@@ -140,9 +142,6 @@ public partial class SetupOutputOverlay : Overlay
         summaryLabel.Text = running ?? "The setup has ended. This is its build log.";
         progressBar.Visible = running != null;
         progressBar.Value = percent?.Invoke() ?? 0;
-        hintLabel.Text = followsNewest
-            ? "Up and Down scroll.  B goes back."
-            : "Up and Down scroll. Scroll to the bottom to follow the newest line again.  B goes back.";
 
         string text = output.TextIfChanged(ref seenVersion);
 
