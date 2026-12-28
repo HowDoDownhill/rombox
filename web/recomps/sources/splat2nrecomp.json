@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "PintoBeanV/Splat2nRecomp",
+  "name": "Splat2nRecomp",
+  "game": "Splatoon 2",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.7.0-beta.3",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "Splat2nRecomp-v0.7.0-beta.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

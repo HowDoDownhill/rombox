@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "CitrineEchoes/CraftedWorldRecomp",
+  "name": "CraftedWorldRecomp",
+  "game": "Yoshi's Crafted World",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial Yoshi's Crafted World  native recompilation for Linux and Windows. ",
+    "license": "NOASSERTION",
+    "stars": 16,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "CraftedWorldRecomp-0.1.1-windows.zip",
+      "linux": "CraftedWorldRecomp-0.1.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

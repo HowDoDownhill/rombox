@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "TheStranger67/MOHFL-XBERecomp",
+  "name": "MOHFL-XBERecomp",
+  "game": "Medal of Honor: Frontline",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "topics": [],
+    "release": "V0.9-Preview",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "MOHFL-XBERecomp.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

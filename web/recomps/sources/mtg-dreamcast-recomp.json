@@ -1,8 +1,8 @@
 {
-  "status": "new",
+  "status": "listed",
   "repo": "matrixblad77/mtg-dreamcast-recomp",
   "name": "mtg-dreamcast-recomp",
-  "game": null,
+  "game": "Magic: The Gathering",
   "origin": "dc",
   "igdb": null,
   "found": {
@@ -25,5 +25,5 @@
     "topics": []
   },
   "prerelease": true,
-  "waiting": "game unknown"
+  "listed_by": "recomplauncher"
 }

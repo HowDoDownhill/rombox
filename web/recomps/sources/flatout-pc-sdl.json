@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Torisutan/flatout-pc-sdl",
+  "name": "FlatOut SDL",
+  "game": "FlatOut",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SDL3 port of FlatOut (PC, 2004) with bit-identical physics, based on flatout-pc-decomp. Playable on 64-bit Linux (PC, ARM) and Windows, with widescreen and splitscreen. You need your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 7,
+    "topics": [],
+    "release": "v0.3.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "flatout-sdl-0.3.0-windows-x64.zip",
+      "linux": "flatout-sdl-0.3.0-linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

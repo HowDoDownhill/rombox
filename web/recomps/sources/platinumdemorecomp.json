@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "xXJSONDeruloXx/PlatinumDemoRecomp",
+  "name": "PlatinumDemoRecomp",
+  "game": "Platinum Demo: Final Fantasy XV",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows port of the Final Fantasy XV Platinum Demo (PS4), based on shadPS4: any resolution, DLSS/FSR, mouse camera. Bring your own copy, no game files included.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.3.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "PlatinumDemoRecomp-v0.3.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

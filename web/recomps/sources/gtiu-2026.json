@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tazzkiller/GTIU_2026",
+  "name": "GTIU_2026",
+  "game": "Golf: Tee it Up!",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port of Golf: Tee It Up! (Xbox 360). You need your own copy of the game.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "GTIU_1.0.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "xiSage/project-mirai-dx-recomp",
+  "name": "project-mirai-dx-recomp",
+  "game": "Hatsune Miku: Project Mirai DX",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.0-preview.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "project-mirai-dx-recomp-v0.1.0-preview.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

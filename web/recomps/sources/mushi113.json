@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "d4rksp4rt4n/Mushi113",
+  "name": "Mushi113",
+  "game": "Simple 2000 Series Vol. 113: The Tairyou Jigoku",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC port of the PS2 game Simple 2000 Vol. 113: The Tairyou Jigoku (The Swarming Hell), built from your own disc with PS2Recomp",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "setup-v1.4",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "Mushi113Setup_v1.4.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

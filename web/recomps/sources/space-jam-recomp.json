@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "gallaux/space-jam-recomp",
+  "name": "space-jam-recomp",
+  "game": "Space Jam",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Space Jam (DOS, 1996) to native C: widescreen, 1 to 4 players, online play with rollback, and the best pictures and sound of the PC, Saturn and PlayStation versions. Runs on Windows and Mac. Original game required.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.2.2",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "SpaceJamRecomp-v0.2.2-windows-x64.zip",
+      "linux": "SpaceJamRecomp-v0.2.2-linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

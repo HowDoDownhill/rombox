@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "freeze-man-1/Emerald-Horn",
+  "name": "Emerald-Horn",
+  "game": "Emerald Dragon",
+  "origin": "pce",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Emerald Dragon (Turbo Grafix CD, 1994)  as a native Windows and Linux game: 60 fps, 16:9 widescreen, up to 4x resolution, English through a language pack, save states and more. No emulator and no BIOS needed.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "EmeraldHorn-v1.0.0-Windows-x64.zip",
+      "linux": "EmeraldHorn-v1.0.0-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

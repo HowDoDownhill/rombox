@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/SpyHunterNTR-Recompiled",
+  "name": "SpyHunterNTR-Recompiled",
+  "game": "Spy Hunter: Nowhere to Run",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC port of SpyHunter: Nowhere to Run (original Xbox) by static recompilation. Source only; bring your own copy of the game.",
+    "license": null,
+    "stars": 2,
+    "topics": [],
+    "release": "v0.2.1",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "SpyHunterNTR-v0.2.1-Windows-x64.zip",
+      "linux": "SpyHunterNTR-v0.2.1-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

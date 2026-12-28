@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/GoldenEye-RogueAgent-Recompiled",
+  "name": "GoldenEye-RogueAgent-Recompiled",
+  "game": "GoldenEye: Rogue Agent",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of GoldenEye: Rogue Agent (original Xbox) by static recompilation. Source only; bring your own copy of the game.",
+    "license": "MIT",
+    "stars": 5,
+    "topics": [],
+    "release": "v0.1.11",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "GoldenEyeRA-v0.1.11-Windows-x64.zip",
+      "linux": "GoldenEyeRA-v0.1.11-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

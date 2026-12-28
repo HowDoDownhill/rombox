@@ -1,0 +1,37 @@
+{
+  "status": "listed",
+  "repo": "nurbsn/OpenRA.Android",
+  "name": "OpenRA.Android",
+  "game": "Command & Conquer: Red Alert",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Open-source Android mobile port of the OpenRA Real-Time Strategy (RTS) engine with touch-first controls, 60 FPS OpenGL ES 3.0 graphics, and classic Red Alert, Tiberian Dawn, and Dune 2000 support.",
+    "license": "GPL-3.0",
+    "stars": 11,
+    "topics": [
+      "android",
+      "command-and-conquer",
+      "csharp",
+      "dotnet-android",
+      "gaming",
+      "openra",
+      "red-alert",
+      "rts",
+      "strategy-game",
+      "touch-controls"
+    ],
+    "release": "v1.0.14",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "nOpenRA-v1.0.14-win-x64-winportable.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

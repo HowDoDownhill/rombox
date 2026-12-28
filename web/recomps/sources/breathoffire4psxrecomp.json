@@ -1,0 +1,44 @@
+{
+  "status": "listed",
+  "repo": "rages4calm/BreathOfFire4PSXRecomp",
+  "name": "BreathOfFire4PSXRecomp",
+  "game": "Breath of Fire IV",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Breath of Fire IV (PlayStation, American disc) as a native game for Windows, Linux and Android: fast loading, widescreen up to 48:9, sharp 3D, smooth motion, free camera, save states, rewind, map, guide, HD pictures, randomizer, Archipelago, hacks and translations. Everything optional. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 34,
+    "topics": [
+      "android",
+      "archipelago",
+      "breath-of-fire",
+      "breath-of-fire-4",
+      "jrpg",
+      "linux",
+      "playstation",
+      "psx",
+      "randomizer",
+      "recompilation",
+      "retroachievements",
+      "static-recompilation",
+      "steam-deck",
+      "widescreen"
+    ],
+    "release": "v0.1.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "breathoffire4-0.1.1-windows-x64.zip",
+      "linux": "breathoffire4-0.1.1-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "PedroCavalcanti-coder/Overcooked_Recomp",
+  "name": "Overcooked_Recomp",
+  "game": "Overcooked! All You Can Eat",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Overcooked: All You Can Eat from Nintendo Switch for Android",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "OvercookedPort-v1.0.1-Windows-x64.zip",
+      "linux": "OvercookedPort-v1.0.1-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

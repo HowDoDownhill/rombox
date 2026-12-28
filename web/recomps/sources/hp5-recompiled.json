@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "axii169/HP5-Recompiled",
+  "name": "HP5-Recompiled",
+  "game": "Harry Potter and the Order of the Phoenix",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Harry Potter and the Order of the Phoenix for Windows x64. A ReXGlue recompilation of the Xbox 360 version with 60 FPS, DLAA and FSR Native AA",
+    "license": null,
+    "stars": 5,
+    "topics": [],
+    "release": "v0.7.2",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "HP5-Recompiled-0.7.2-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

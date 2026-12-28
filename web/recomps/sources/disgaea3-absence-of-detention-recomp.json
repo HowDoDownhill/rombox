@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LUUKASR1/disgaea3-absence-of-detention-recomp",
+  "name": "disgaea3-absence-of-detention-recomp",
+  "game": "Disgaea 3: Absence of Detention",
+  "origin": "vita",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Port nativo Windows de Disgaea 3: Absence of Detention (PCSB00098 1.01) sobre o Project Nativ: 60 fps, 21:9, FSR 3.1, texturas HD em IA (Real-ESRGAN) e resolucao interna 1x-6x.",
+    "license": "GPL-2.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v1.1.6",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "Disgaea3-Port-Windows-v1.1.6.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
