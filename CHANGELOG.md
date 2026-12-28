@@ -1,3 +1,13 @@
+RomBox - Version 1.6.25 Changelog
+
+✨ New Features
+
+    Port Reports: An installed experimental port has Report on This Port in the Start menu. Pick what you saw, such as Plays Well, Graphics Problem or Won't Start, and add typed details if you like. The report is saved on your own RomM server as a private note on the game, with the port's version and your PC's processor and graphics card.
+
+🔧 Changes
+
+    Button Prompts: The build log and the account list show button prompts with the action's name in place of sentences about buttons.
+
 RomBox - Version 1.6.24 Changelog
 
 🔧 Changes

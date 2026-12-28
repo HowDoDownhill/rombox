@@ -311,6 +311,49 @@ public partial class RomMAPI : Node
         return mergedCollections;
     }
 
+    // Saves a note on a game for the signed-in user. Port reports are kept this way, on the player's own server.
+    public async Task<bool> AddRomNoteAsync(int romId, string title, string content, IEnumerable<string> tags)
+    {
+        try
+        {
+            var tagList = new System.Text.Json.Nodes.JsonArray();
+
+            foreach (string tag in tags)
+            {
+                tagList.Add(tag);
+            }
+
+            var payload = new System.Text.Json.Nodes.JsonObject
+            {
+                ["title"] = title,
+                ["content"] = content,
+                ["is_public"] = false,
+                ["tags"] = tagList
+            };
+
+            using var requestMessage = new HttpRequestMessage(HttpMethod.Post, $"{apiHostUrl}/api/roms/{romId}/notes")
+            {
+                Content = new StringContent(payload.ToJsonString(), Encoding.UTF8, "application/json")
+            };
+
+            HttpResponseMessage noteResponse = await httpClient.SendAsync(requestMessage);
+
+            if (noteResponse.IsSuccessStatusCode)
+            {
+                return true;
+            }
+
+            GD.PrintErr($"Failed to save a note for rom {romId}. Status code: {noteResponse.StatusCode}");
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"AddRomNote request failed: {exception.Message}");
+        }
+
+        return false;
+    }
+
     public async Task<bool> SetRomInCollectionAsync(int collectionId, int romId, bool shouldBeInCollection)
     {
         try

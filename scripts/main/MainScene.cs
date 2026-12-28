@@ -279,6 +279,13 @@ public partial class MainScene : Control
                 startMenuPanel.recompSettingsButton.Pressed += OnRecompSettingsPressed;
             }
 
+            if (startMenuPanel.removeRecompButton != null)
+            {
+                reportRecompButton = new Button { Text = "Report on This Port", ThemeTypeVariation = "ListButton", Visible = false };
+                startMenuPanel.removeRecompButton.AddSibling(reportRecompButton);
+                reportRecompButton.Pressed += OnReportRecompPressed;
+            }
+
             if (startMenuPanel.getRecompButton != null)
             {
                 startMenuPanel.getRecompButton.Pressed += OnGetRecompPressed;
@@ -1081,6 +1088,11 @@ public partial class MainScene : Control
 
                 break;
             case "jump": OpenSystemJumpPopup(); break;
+            case "port-report-send":
+                GD.Print("[Report] sent: " + await appInstance.rommApi.AddRomNoteAsync(GameListHandler.currentlySelectedGame.Id, $"Port report: Test, {DateTime.Now:yyyy-MM-dd HH:mm:ss}",
+                    PortReportText(new InstalledRecomp { Id = "test-kit", ReleaseTag = "v0" }, "test", "sent by a test run"), new[] { "rombox-port-report", "test", "test-kit" }));
+                break;
+            case "port-report": _ = overlays.ChooseAsync("Report on " + (CaptureArgument("--ui-capture-text=") ?? "OpenCE"), PortReportKinds.Select(kind => kind.Label).ToList()); break;
             case "carousel": CaptureGameListView(0, 3); break;
             case "glyphs": SimulateControllerInput(); break;
             case "next-system":
@@ -1775,6 +1787,108 @@ public partial class MainScene : Control
         {
             startMenuPanel.recompSettingsButton.Visible = FindRecompWithSettings(selectedGame) != null;
         }
+
+        if (reportRecompButton != null)
+        {
+            reportRecompButton.Visible = ReportableRecomps(selectedGame).Count > 0;
+        }
+    }
+
+    private Button reportRecompButton;
+
+    // What a player can say about an experimental port. The first word of each pair goes into the report.
+    private static readonly (string Kind, string Label)[] PortReportKinds =
+    {
+        ("plays-well", "Plays Well"),
+        ("setup-failed", "Setup Failed"),
+        ("no-start", "Won't Start"),
+        ("crash", "Crashes or Freezes"),
+        ("graphics", "Graphics Problem"),
+        ("slow", "Slow or Stuttering"),
+        ("sound", "Sound Problem"),
+        ("controller", "Controller Problem"),
+        ("saves", "Save Problem"),
+        ("other", "Something Else")
+    };
+
+    // The game's installed experimental ports.
+    private static List<InstalledRecomp> ReportableRecomps(Game game)
+    {
+        return (game?.InstalledRecomps ?? new List<InstalledRecomp>())
+            .Where(recomp => RecompLibrary.FindCatalogEntry(recomp.Id)?.IsExperimental == true)
+            .ToList();
+    }
+
+    // Report on a port: which port, what kind of report, then optional typed details. The report is
+    // saved as a private note on the game on the player's own server.
+    private async void OnReportRecompPressed()
+    {
+        Game game = GameListHandler?.currentlySelectedGame;
+        List<InstalledRecomp> ports = ReportableRecomps(game);
+
+        if (ports.Count == 0)
+        {
+            return;
+        }
+
+        startMenuPanel?.Close();
+
+        InstalledRecomp port = ports[0];
+
+        if (ports.Count > 1)
+        {
+            int which = await overlays.ChooseAsync("Report on Which Port?", ports.Select(recomp => recomp.ProjectName).ToList());
+
+            if (which < 0)
+            {
+                return;
+            }
+
+            port = ports[which];
+        }
+
+        int kindIndex = await overlays.ChooseAsync($"Report on {port.ProjectName}", PortReportKinds.Select(kind => kind.Label).ToList());
+
+        if (kindIndex < 0)
+        {
+            return;
+        }
+
+        (string kind, string label) = PortReportKinds[kindIndex];
+        string details = "";
+        int next = await overlays.ChooseAsync(label, new List<string> { "Send", "Add Details" });
+
+        if (next < 0)
+        {
+            return;
+        }
+
+        if (next == 1)
+        {
+            details = await overlays.PromptAsync("Details") ?? "";
+        }
+
+        bool sent = await appInstance.rommApi.AddRomNoteAsync(game.Id, $"Port report: {label}, {DateTime.Now:yyyy-MM-dd HH:mm:ss}", PortReportText(port, kind, details), new[] { "rombox-port-report", kind, port.Id });
+        await overlays.ChooseAsync(sent ? "Report Sent" : "The Report Couldn't Be Sent", new List<string> { "OK" });
+    }
+
+    private static string PortReportText(InstalledRecomp port, string kind, string details)
+    {
+        Vector2I screen = DisplayServer.ScreenGetSize();
+        var lines = new List<string>
+        {
+            $"port: {port.Id}",
+            $"version: {port.ReleaseTag}",
+            $"report: {kind}",
+            $"rombox: {AppUpdater.CurrentVersion}",
+            $"system: {(OS.GetDistributionName() == OS.GetName() ? OS.GetName() : OS.GetName() + " " + OS.GetDistributionName())} {OS.GetVersion()}".Trim(),
+            $"processor: {OS.GetProcessorName()}",
+            $"graphics: {RenderingServer.GetVideoAdapterName()}",
+            $"screen: {screen.X}x{screen.Y}",
+            $"details: {details.Trim()}"
+        };
+
+        return string.Join("\n", lines);
     }
 
     // The game's installed recomp that has settings, once it is set up. Null when there is none.
