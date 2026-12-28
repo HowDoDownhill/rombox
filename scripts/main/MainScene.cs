@@ -281,7 +281,7 @@ public partial class MainScene : Control
 
             if (startMenuPanel.removeRecompButton != null)
             {
-                reportRecompButton = new Button { Text = "Report on This Port", ThemeTypeVariation = "ListButton", Visible = false };
+                reportRecompButton = new Button { Text = "Report on This Port", ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
                 startMenuPanel.removeRecompButton.AddSibling(reportRecompButton);
                 reportRecompButton.Pressed += OnReportRecompPressed;
             }
