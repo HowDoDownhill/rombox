@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "meandmydawgcoco-collab/castle-of-stars",
+  "name": "castle-of-stars",
+  "game": "Super Mario 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Super Mario 64, playable inside Super Mario Odyssey on PC. Bring your own copies of both games.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.3.10",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "Castle-of-Stars-0.3.10-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

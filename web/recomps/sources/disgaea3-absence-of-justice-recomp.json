@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LUUKASR1/disgaea3-absence-of-justice-recomp",
+  "name": "disgaea3-absence-of-justice-recomp",
+  "game": "Disgaea 3: Absence of Justice",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Disgaea 3: Absence of Justice (PS3, BLES00452) - port nativo para Windows. Somente codigo-fonte.",
+    "license": "MIT",
+    "stars": 21,
+    "topics": [],
+    "release": "1.8.0",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "Disgaea3-PC-1.8.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

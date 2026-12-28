@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "biosim500/GauntletLegendsRecomp",
+  "name": "GauntletLegendsRecomp",
+  "game": "Gauntlet Legends",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompilação nativa para PC de Gauntlet Legends (N64) com N64Recomp e RT64. Requer a sua própria ROM.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "GauntletLegendsRecomp-0.1.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

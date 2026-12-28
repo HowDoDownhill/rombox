@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "LuKa-86/rotozoomer",
+  "name": "rotozoomer",
+  "game": null,
+  "origin": "other",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Speed Racer and Final Lap R (Namco System FL) on Windows and Linux, with linked races over a LAN. No ROMs included.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "Rotozoomer-v0.1.1-windows-x64.zip",
+      "linux": "Rotozoomer-v0.1.1-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}

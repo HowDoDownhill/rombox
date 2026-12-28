@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Simon3Sarkis/killzone-hd-pc-recomp",
+  "name": "killzone-hd-pc-recomp",
+  "game": "Killzone HD",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Killzone HD (2012, PS3) native PC port by static recompilation, for Windows and Steam Deck. Bring your own copy of the game: no game files included.",
+    "license": "GPL-3.0",
+    "stars": 47,
+    "topics": [],
+    "release": "v1.0.5",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "Killzone-HD-v1.0.5-Windows-x64.zip",
+      "linux": "Killzone-HD-v1.0.5-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

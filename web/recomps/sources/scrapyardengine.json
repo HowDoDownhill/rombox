@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "AdeebMark/ScrapyardEngine",
+  "name": "ScrapyardEngine",
+  "game": "Twisted Metal",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Twisted Metal (2012) as a native Windows game, from your own copy: launcher, online play, map editor. No game files.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.2.2",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "ScrapyardEngine-0.2.2-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

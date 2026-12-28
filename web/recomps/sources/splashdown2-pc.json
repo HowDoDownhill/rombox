@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Djassie18698/splashdown2-pc",
+  "name": "splashdown2-pc",
+  "game": "Splashdown: Rides Gone Wild",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Splashdown: Rides Gone Wild (PS2), work in progress. Built from your own disc; contains no game code or data.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.99.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "Splashdown-Rides-Gone-Wild-v0.99.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

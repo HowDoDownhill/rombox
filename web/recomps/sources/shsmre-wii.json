@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "Trejomonster/SHSMRe_Wii",
+  "name": "SHSMRe_Wii",
+  "game": "Silent Hill: Shattered Memories",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Silent Hill: Shattered Memories (Wii) statically recompiled for Windows: Vulkan, up to 240 FPS, ultrawide, keyboard & mouse, photo mode. Bring your own copy.",
+    "license": "GPL-3.0",
+    "stars": 22,
+    "topics": [
+      "dualsense",
+      "recompilation",
+      "rust",
+      "silent-hill",
+      "static-recompilation",
+      "ultrawide",
+      "vulkan",
+      "wii"
+    ],
+    "release": "v0.9.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "SHSMRe_Wii.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

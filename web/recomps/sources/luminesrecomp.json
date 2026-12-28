@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Mcm190/LuminesRecomp",
+  "name": "Lumines Remastered Recompiled",
+  "game": "Lumines Remastered",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Lumines Remastered (PS4) for Windows and Linux. Bring your own dump.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "LuminesRecomp-1.0.1-windows-x64.zip",
+      "linux": "LuminesRecomp-1.0.1-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

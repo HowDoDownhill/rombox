@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RonyxDumb/mkds-android",
+  "name": "mkds-android",
+  "game": "Mario Kart DS",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Mario Kart DS port for Android.",
+    "license": null,
+    "stars": 84,
+    "topics": [],
+    "release": "v0.54",
+    "released": "2026-12-10",
+    "files": {
+      "windows": "mkds-windows-0.54.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

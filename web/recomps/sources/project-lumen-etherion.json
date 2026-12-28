@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "Kaito-Shirakumo/Project-Lumen-Etherion",
+  "name": "Project-Lumen-Etherion",
+  "game": "Paper Mario: Color Splash",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 static recompilation port of Paper Mario: Color Splash (Wii U), based on ZeldaWWHDRecomp (created in my free time out of boredom with ChatGPT Codex).",
+    "license": "MPL-2.0",
+    "stars": 24,
+    "topics": [
+      "color",
+      "mario",
+      "paper",
+      "papermario",
+      "recompilation",
+      "splash",
+      "wii-u",
+      "wiiu-pro-controller"
+    ],
+    "release": "v1.5.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "Paper-Mario-Color-Splash-Recompiled-v1.5.0-Windows.zip",
+      "linux": "Paper-Mario-Color-Splash-Recompiled-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

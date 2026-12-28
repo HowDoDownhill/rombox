@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "huckleberrypie/KitMysteryChallengeDemystified",
+  "name": "KitMysteryChallengeDemystified",
+  "game": "American Girl: Kit Mystery Challenge!",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Engine reimplementation of American Girl: Kit Mystery Challenge! (2008) by Webfoot Technologies",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.4.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "kit-mystery-0.4.0-windows-x86_64.zip",
+      "linux": "kit-mystery-0.4.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

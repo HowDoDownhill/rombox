@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tworth801/T2Recomp",
+  "name": "T2Recomp",
+  "game": "T2: The Arcade Game",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "BSD-3-Clause",
+    "stars": 23,
+    "topics": [],
+    "release": "v1.2.1",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "T2Recomp-v1.2.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

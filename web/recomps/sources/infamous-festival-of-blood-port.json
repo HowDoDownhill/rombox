@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Kenny72/infamous-festival-of-blood-port",
+  "name": "infamous-festival-of-blood-port",
+  "game": "Infamous: Festival of Blood",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC port of inFAMOUS: Festival of Blood (PS3), based on the inFAMOUS 2 PC port by Sami Enazi",
+    "license": "MIT",
+    "stars": 5,
+    "topics": [],
+    "release": "v1.4",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "FestivalOfBlood-port-v1.4.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

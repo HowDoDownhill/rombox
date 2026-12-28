@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Atecep/Headhunter-Redemption-PC-Port",
+  "name": "Headhunter-Redemption-PC-Port",
+  "game": "Headhunter: Redemption",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Headhunter: Redemption for Windows, Linux and Steam Deck, powered by XBER-Cross and Vulkan.",
+    "license": "MIT",
+    "stars": 22,
+    "topics": [],
+    "release": "v0.8.0",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "HeadhunterRedemption-v0.8.0-windows-x86_64.zip",
+      "linux": "HeadhunterRedemption-v0.8.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

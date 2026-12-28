@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "adriadam10/snowbros-recomp",
+  "name": "snowbros-recomp",
+  "game": "Snow Brothers",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Snow Bros. (Arcade) recompiled to run natively on Windows and Linux",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [
+      "arcade",
+      "cpp",
+      "linux",
+      "m68k",
+      "pc-port",
+      "recompilation",
+      "static-recompilation",
+      "windows"
+    ],
+    "release": "v0.1.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "snowbros-recomp-0.1.0-windows-x86_64.zip",
+      "linux": "snowbros-recomp-0.1.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

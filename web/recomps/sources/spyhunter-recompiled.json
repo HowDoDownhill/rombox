@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/SpyHunter-Recompiled",
+  "name": "SpyHunter-Recompiled",
+  "game": "SpyHunter",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows and Linux port of SpyHunter (2002, original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.2.3",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "SpyHunter-v0.2.3-Windows-x64.zip",
+      "linux": "SpyHunter-v0.2.3-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

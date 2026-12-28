@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "killer1500nw/beasts-and-bumpkins-definitive-edition",
+  "name": "beasts-and-bumpkins-definitive-edition",
+  "game": "Beasts & Bumpkins",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Early beta: a fan-made recompilation of Beasts & Bumpkins (1997) for modern Windows, with multiplayer, widescreen and modern controls. Bring your own disc.",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "topics": [],
+    "release": "v1.1.1",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "BeastsAndBumpkins-DefinitiveEdition-v1.1.1-Windows-x86.zip",
+      "linux": "BeastsAndBumpkins-DefinitiveEdition-v1.1.1-Linux-SteamDeck.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

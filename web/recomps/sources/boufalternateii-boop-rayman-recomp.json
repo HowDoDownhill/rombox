@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "boufalternateii-boop/rayman-recomp",
+  "name": "rayman-recomp",
+  "game": "Rayman",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Build a native Windows version of Rayman (PS1, USA) from your own disc, with widescreen and frame interpolation. No game data included.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.2.1",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "RaymanRecomp-v0.2.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

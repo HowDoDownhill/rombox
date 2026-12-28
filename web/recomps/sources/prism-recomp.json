@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "patrickksmdev/prism-recomp",
+  "name": "prism-recomp",
+  "game": "Final Fantasy: Pixel Remaster Collection",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unified static recompilation toolchain for Linux x86-64 running Final Fantasy I–VI Pixel Remaster natively via Vulkan, SDL2, and HLE Nintendo SDK. Built to evolve into a generic Unity IL2CPP Switch recompilation tool.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.8.0",
+    "released": "2026-12-28",
+    "files": {
+      "linux": "PrismRecomp-v0.8.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

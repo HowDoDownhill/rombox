@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Djassie18698/ssx-on-tour-pc",
+  "name": "ssx-on-tour-pc",
+  "game": "SSX on Tour",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SSX on Tour (PS2, SLUS-21278) as a Windows program: static recompilation. Needs your own disc image; no game data here.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.2.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "SSX-on-Tour-v0.2.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

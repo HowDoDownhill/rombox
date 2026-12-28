@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "nautilusbits/skynet-sdl",
+  "name": "skynet-sdl",
+  "game": "The Terminator: SkyNet",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial C# + SDL3 port of SkyNET and Future Shock, with a mission editor and Android build (bring your own game data)",
+    "license": "NOASSERTION",
+    "stars": 68,
+    "topics": [],
+    "release": "v2.0.11",
+    "released": "2026-12-21",
+    "files": {
+      "windows": "skynet-master-2.0.11-windows-x64.zip",
+      "linux": "skynet-master-2.0.11-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}
