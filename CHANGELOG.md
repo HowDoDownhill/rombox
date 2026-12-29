@@ -1,3 +1,9 @@
+RomBox - Version 1.6.28 Changelog
+
+✨ New Features
+
+    Card Shine: Light crosses a game's cover when you select it or point the mouse at it.
+
 RomBox - Version 1.6.27 Changelog
 
 🔧 Changes

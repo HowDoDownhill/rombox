@@ -1140,6 +1140,14 @@ public partial class MainScene : Control
             GD.Print($"[Capture] after presses focus is on {focusOwner?.GetType().Name} '{(focusOwner as Button)?.Text}' at {focusOwner?.GetPath()}");
         }
 
+        // --ui-capture-mouse=600,700 moves the mouse to that point of the window, to show what hovering does.
+        if (CaptureArgument("--ui-capture-mouse=")?.Split(',') is [string mouseX, string mouseY])
+        {
+            var point = new Vector2(float.Parse(mouseX, System.Globalization.CultureInfo.InvariantCulture), float.Parse(mouseY, System.Globalization.CultureInfo.InvariantCulture));
+            GetViewport().PushInput(new InputEventMouseMotion { Position = point, GlobalPosition = point }, false);
+            GD.Print($"[Capture] the mouse is over {GetViewport().GuiGetHoveredControl()?.GetType().Name}");
+        }
+
         await ToSignal(GetTree().CreateTimer(LayoutCaptureSettleSeconds - LayoutCaptureViewDelaySeconds), SceneTreeTimer.SignalName.Timeout);
         // Low-processor mode (Simple style) draws nothing while the screen is still, so ask for a frame.
         QueueRedraw();

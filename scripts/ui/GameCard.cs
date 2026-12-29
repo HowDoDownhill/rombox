@@ -179,6 +179,11 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
             FocusPanel.Visible = value;
             ShowBacking();
 
+            if (shine != null)
+            {
+                shine.Selected = value;
+            }
+
             if (changed || !value)
             {
                 Lift(value);
@@ -193,6 +198,7 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     }
 
     private bool focusStyleChosen;
+    private CardShine shine;
 
     // The backing shows behind a card with no cover, where the game's name stands in for the art.
     private void ShowBacking()
@@ -248,6 +254,8 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     public override void _Ready()
     {
         EnsureSharedStyles();
+        shine = CardShine.Attach(this, CoverRect.GetParent<Control>(), CardCornerRadius);
+        shine.Selected = selected;
     }
 
     // The selected card is marked by its lift and shadow alone.
