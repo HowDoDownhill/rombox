@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Bankai-0/oppw3-pc",
+  "name": "oppw3-pc",
+  "game": "One Piece: Pirate Warriors 3",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Windows PC port of One Piece: Pirate Warriors 3 (PS4, CUSA01742) with Vulkan graphics and a simple launcher. Early and buggy. Requires your own game dump. No game files included.",
+    "license": null,
+    "stars": 1,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "oppw3.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

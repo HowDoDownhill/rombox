@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "dodoflump/K3XPC",
+  "name": "K3XPC",
+  "game": "Killzone 3",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Killzone 3 running natively on Windows, built from your own copy of the game. Not an emulator: the original PS3 code is translated to x86-64, with a Vulkan renderer. Full campaign, split-screen co-op and BOTZONE, up to 4K, mouse and keyboard. No online multiplayer. Contains no game files.",
+    "license": null,
+    "stars": 96,
+    "topics": [],
+    "release": "v1.0.4",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "K3XPC-1.0.4.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

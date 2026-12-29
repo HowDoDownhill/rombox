@@ -1,0 +1,48 @@
+{
+  "status": "listed",
+  "repo": "fthomys/heros-tail-recompiled",
+  "name": "heros-tail-recompiled",
+  "game": "Spyro: A Hero's Tail",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Hero's Tail Recompiled: a static recompilation of Spyro: A Hero's Tail (Xbox) for Windows, Linux and macOS.",
+    "license": "GPL-3.0",
+    "stars": 10,
+    "topics": [
+      "c",
+      "game-preservation",
+      "linux",
+      "native-port",
+      "original-xbox",
+      "recompilation",
+      "recompiler",
+      "reverse-engineering",
+      "sdl3",
+      "spyro",
+      "spyro-a-heros-tail",
+      "spyro-the-dragon",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "x86",
+      "xbox"
+    ],
+    "release": "nightly",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "heros-tail-recompiled-nightly-20261229-f93076c-windows-x86_64.zip",
+      "linux": "heros-tail-recompiled-nightly-20261229-f93076c-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

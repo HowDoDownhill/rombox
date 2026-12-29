@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Fedecrash02/OpenChocobo99",
+  "name": "OpenChocobo99",
+  "game": "Chocobo Racing",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows port/recomp of Chocobo Racing (PS1, 1999)",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0.8",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "OpenChocobo99-v1.0.8-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

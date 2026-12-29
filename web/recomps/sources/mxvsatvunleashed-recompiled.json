@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/MXvsATVUnleashed-Recompiled",
+  "name": "MXvsATVUnleashed-Recompiled",
+  "game": "MX vs. ATV: Unleashed",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows and Linux port of MX vs. ATV Unleashed (original Xbox) by static recompilation. Downloads under Releases; bring your own copy of the game.",
+    "license": null,
+    "stars": 2,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "MXvsATVUnleashed-Recompiled-v0.1.1-Windows-x64.zip",
+      "linux": "MXvsATVUnleashed-Recompiled-v0.1.1-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

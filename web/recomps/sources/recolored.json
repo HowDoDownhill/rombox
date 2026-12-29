@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Flunnk/Recolored",
+  "name": "Recolored",
+  "game": "Paper Mario: Color Splash",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows x64 + Vulkan static recompilation of Paper Mario: Color Splash (CNFE01 USA & CNFP01 EUR), forked from Project-Lumen-Etherion",
+    "license": "MPL-2.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.2.1-beta",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "Recolored-v0.2.1-beta-windows-x86_64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

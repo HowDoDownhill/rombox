@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "Barry2040/vexx-recompiled",
+  "name": "VEXX Recompiled",
+  "game": "Vexx",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "VEXX (Xbox, Europa und USA) als native Windows-exe, gebaut aus der eigenen Disc",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [
+      "direct3d11",
+      "static-recompilation",
+      "vexx",
+      "windows",
+      "xbox"
+    ],
+    "release": "v0.11.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "VEXX-Launcher-0.11.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

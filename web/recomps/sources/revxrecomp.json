@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tworth801/RevXRecomp",
+  "name": "RevXRecomp",
+  "game": "Revolution X",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Windows version of the 1994 arcade game Revolution X. Bring your own ROM set.",
+    "license": "BSD-3-Clause",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "RevXRecomp-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

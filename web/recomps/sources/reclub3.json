@@ -1,0 +1,37 @@
+{
+  "status": "listed",
+  "repo": "DMVMarcio/reclub3",
+  "name": "reclub3",
+  "game": "Midnight Club 3: DUB Edition Remix",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ReClub 3: Native PC recompilation of Midnight Club 3: DUB Edition Remix (Xbox) with Co-op Career multiplayer, Ray Tracing, DLSS/FSR 3, 60+ FPS, Ultrawide, native Garage Camber & Spacing, Mod/Save managers. No game files included.",
+    "license": null,
+    "stars": 0,
+    "topics": [
+      "dlss",
+      "fsr",
+      "midnight-club-3",
+      "multiplayer",
+      "pc-port",
+      "ray-tracin",
+      "recompilation",
+      "xbe-recomp"
+    ],
+    "release": "v1.0.1",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "ReClub3-v1.0.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

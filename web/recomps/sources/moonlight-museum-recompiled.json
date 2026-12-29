@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "DavidXP3P/moonlight-museum-recompiled",
+  "name": "moonlight-museum-recompiled",
+  "game": "Kaze no Klonoa: Moonlight Museum",
+  "origin": "other",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "moonlight-museum-recompiled-1.0.0-windows-x64.zip",
+      "linux": "moonlight-museum-recompiled-1.0.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/MXUnleashed-Recompiled",
+  "name": "MXUnleashed-Recompiled",
+  "game": "MX Unleashed",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of MX Unleashed (original Xbox) by static recompilation. Source only; bring your own copy of the game.",
+    "license": null,
+    "stars": 2,
+    "topics": [],
+    "release": "v1.2.1",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "MXUnleashed-v1.2.1-Windows-x64.zip",
+      "linux": "MXUnleashed-v1.2.1-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

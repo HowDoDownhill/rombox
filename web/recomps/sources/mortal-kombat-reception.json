@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "MortalKombatReCeption/Mortal-Kombat-ReCeption",
+  "name": "Mortal-Kombat-ReCeption",
+  "game": "Mortal Kombat: Deception",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 2,
+    "topics": [],
+    "release": "0.1",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "MKReCeption-Windows.zip",
+      "linux": "MKReCeption-Linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

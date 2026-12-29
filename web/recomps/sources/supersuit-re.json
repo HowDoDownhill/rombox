@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "miasimbilir/supersuit-re",
+  "name": "supersuit-re",
+  "game": "Earthworm Jim: Special Edition",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native 64-bit recompilation of Earthworm Jim: Special Edition (Windows 95) for Windows, macOS and Linux. Bring your own CD.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "supersuit-re-0.1.0-windows-x64.zip",
+      "linux": "supersuit-re-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

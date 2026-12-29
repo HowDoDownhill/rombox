@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Christianssj4/RidgeRacerType4Recomp",
+  "name": "RidgeRacerType4Recomp",
+  "game": "R4: Ridge Racer Type 4",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Ridge Racer Type 4 (Europe - SCES-01706) PC Native Static Recompilation Port (Widescreen, 4x HD Textures, Infinite Draw Distance, Chase Cam, EU Menus, Italian UI)",
+    "license": null,
+    "stars": 2,
+    "topics": [],
+    "release": "v0.2.0",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "RidgeRacerType4Recomp-v0.2.0-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}
