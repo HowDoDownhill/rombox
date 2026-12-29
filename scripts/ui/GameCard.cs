@@ -5,7 +5,8 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     // The cover fills the card edge to edge.
     private const float CardPadding = 0.0f;
 
-    // A selected card grows a little and casts a shadow, so it reads as lifted off the row.
+    // Every card casts a shadow. The selected card grows a little and its shadow grows with it, so it
+    // reads as lifted off the row.
     public const float LiftScale = 1.06f;
     private const float LiftDuration = 0.12f;
     private const float RevealDuration = 0.18f;
@@ -176,7 +177,6 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         {
             bool changed = selected != value;
             selected = value;
-            FocusPanel.Visible = value;
             ShowBacking();
 
             if (shine != null)
@@ -258,7 +258,7 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         shine.Selected = selected;
     }
 
-    // The selected card is marked by its lift and shadow alone.
+    // The selected card is marked by its lift and the shine moving on it.
     private static void RestyleSharedStyles()
     {
         if (cardStyle != null)

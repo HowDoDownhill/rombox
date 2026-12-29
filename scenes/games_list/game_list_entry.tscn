@@ -110,7 +110,6 @@ expand_mode = 1
 stretch_mode = 5
 
 [node name="FocusPanel" type="Panel" parent="Body"]
-visible = false
 show_behind_parent = true
 layout_mode = 1
 anchors_preset = 15

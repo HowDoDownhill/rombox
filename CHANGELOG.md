@@ -1,3 +1,10 @@
+RomBox - Version 1.6.29 Changelog
+
+🔧 Changes
+
+    Card Shine: Every cover has a shine in its top corner that shifts when you select it or point the mouse at it. It replaces the light that crossed the cover.
+    Card Shadows: Every cover has a shadow, and it grows when the cover lifts.
+
 RomBox - Version 1.6.28 Changelog
 
 ✨ New Features
