@@ -3310,6 +3310,7 @@ public partial class EmulatorManager : Node
 
                     if (failure == null)
                     {
+                        recompReadyName = record.ProjectName;
                         GD.Print($"[Recomps] {record.Id} is set up while another game is open; it starts at the next Play.");
                         return;
                     }
@@ -3323,7 +3324,7 @@ public partial class EmulatorManager : Node
                 // After a long build the player may be away, so the game waits for Play.
                 if (failure == null && !plan.StartAfterPrepare)
                 {
-                    LastRecompStartFailure = $"{record.ProjectName} is ready. Press Play to start it.";
+                    recompReadyName = record.ProjectName;
                     GD.Print($"[Recomps] {record.Id} is built; it starts at the next Play.");
                     return;
                 }
@@ -3415,6 +3416,16 @@ public partial class EmulatorManager : Node
 
     // What the recomp being set up is doing, for the screen, while its one-time setup step runs.
     public string RecompSetupStatus { get; private set; }
+
+    // A port whose setup finished and that waits for Play, until the message about it is shown.
+    private string recompReadyName;
+
+    public string TakeRecompReadyName()
+    {
+        string name = recompReadyName;
+        recompReadyName = null;
+        return name;
+    }
 
     // The recomp whose setup step runs, by its project's name.
     public string RecompSetupName { get; private set; }

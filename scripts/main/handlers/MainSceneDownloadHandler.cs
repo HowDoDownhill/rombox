@@ -1,5 +1,6 @@
 using Godot;
 using System;
+using System.Collections.Generic;
 using System.Linq;
 
 public class MainSceneDownloadHandler
@@ -58,7 +59,7 @@ public class MainSceneDownloadHandler
             if (WhyNotDownloadable(game) is string problem)
             {
                 GD.PrintErr($"{game.Name} was not downloaded: {problem}");
-                mainScene.LibraryHandler?.ShowNote(problem);
+                mainScene.LibraryHandler?.ShowNote(problem, true);
                 return false;
             }
 
@@ -400,11 +401,51 @@ public class MainSceneDownloadHandler
 
     public void OnDownloadFailed(string fileName)
     {
-        mainScene.LibraryHandler?.ShowNote($"{DownloadProgressDisplay.DescribeEntryName(fileName)} didn't finish downloading. Try it again.");
+        string gameId = gameIdsByDownload.GetValueOrDefault(fileName);
+        mainScene.feed?.Post(DownloadTitle(fileName, gameId), "The download didn't finish. Try it again.", MessageKind.Problem, "download " + (gameId ?? fileName));
+    }
+
+    // Which game each running download belongs to, for the message when it finishes.
+    private readonly Dictionary<string, string> gameIdsByDownload = new();
+
+    public void OnDownloadProgress(string fileName, long current, long total, string gameId)
+    {
+        if (!string.IsNullOrEmpty(gameId))
+        {
+            gameIdsByDownload[fileName] = gameId;
+        }
+    }
+
+    private string DownloadTitle(string fileName, string gameId)
+    {
+        Game game = gameId == null ? null : appInstance.dataBus.gameCache?.Values.SelectMany(games => games).FirstOrDefault(candidate => candidate.Id.ToString() == gameId);
+        return game?.Name ?? DownloadProgressDisplay.DescribeEntryName(fileName);
+    }
+
+    // A port's setup has its own message, an app update restarts RomBox, and an emulator's firmware
+    // and cores are parts of its install.
+    private static bool AnnouncesItself(string fileName) =>
+        fileName.StartsWith("Setting up ") || fileName.StartsWith("Update v") || fileName.EndsWith(" firmware") || fileName.EndsWith(" core");
+
+    private void AnnounceFinishedDownload(string fileName, string gameId)
+    {
+        // A game in several files is finished once the last one is.
+        if (AnnouncesItself(fileName) || appInstance.downloadManager.IsDownloadingGame(gameId))
+        {
+            return;
+        }
+
+        mainScene.feed?.Post(DownloadTitle(fileName, gameId), "Download finished", MessageKind.Done, "download " + (gameId ?? fileName));
     }
 
     public void OnDownloadCompleted(string fileName, bool success)
     {
+        if (success)
+        {
+            AnnounceFinishedDownload(fileName, gameIdsByDownload.GetValueOrDefault(fileName));
+            gameIdsByDownload.Remove(fileName);
+        }
+
         mainScene.GameListHandler.RefreshGameList();
         // The finished entry leaves the list a moment after this, and the tags follow it.
         mainScene.GetTree().CreateTimer(0.5).Timeout += mainScene.GameListHandler.RefreshRecompBadges;

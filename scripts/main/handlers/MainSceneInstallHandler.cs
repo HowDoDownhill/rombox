@@ -165,7 +165,7 @@ public class MainSceneInstallHandler
     {
         if (IsMainSceneOpen)
         {
-            mainScene.LibraryHandler?.ShowNote(message);
+            mainScene.LibraryHandler?.ShowNote(message, true);
         }
     }
 

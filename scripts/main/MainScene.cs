@@ -110,11 +110,15 @@ public partial class MainScene : Control
     // FishUI's overlays: questions, the quick panel and the radial menu. It reads its own input.
     public OverlayHost overlays;
 
+    // Messages that need no answer. They never take focus.
+    public MessageFeed feed;
+
     // Drawing order. The selected card and the carousel's items are raised by a few steps, and the
     // pickers and Game Requests sit at 200.
     private const int MenuLevel = 100;
     private const int MessageLevel = 300;
     private const int QuestionLevel = 400;
+    private const int FeedLevel = 450;
     private ulong rightBumperPressedTime = 0;
 
     // When A and Start went down on a game that has something on the hold. 0 while they are up.
@@ -211,6 +215,7 @@ public partial class MainScene : Control
         };
 
         appInstance.downloadManager.DownloadCompleted += DownloadHandler.OnDownloadCompleted;
+        appInstance.downloadManager.DownloadProgressUpdated += DownloadHandler.OnDownloadProgress;
         appInstance.downloadManager.DownloadFailed += DownloadHandler.OnDownloadFailed;
         appInstance.emulatorManager.EmulatorInstallationCompleted += OnEmulatorInstallationCompleted;
         appInstance.emulatorManager.EmulatorLaunchStateChanged += OnEmulatorLaunchStateChanged;
@@ -356,6 +361,8 @@ public partial class MainScene : Control
 
         overlays = new OverlayHost { ZIndex = QuestionLevel, RoutesInput = true, FocusFallback = () => ActiveGameList?.GrabFocus() };
         AddChild(overlays);
+        feed = new MessageFeed { ZIndex = FeedLevel };
+        AddChild(feed);
         AddChords();
 
         appInstance.saveSyncManager?.UploadUnfinishedSessionInBackground();
@@ -1088,6 +1095,17 @@ public partial class MainScene : Control
 
                 break;
             case "jump": OpenSystemJumpPopup(); break;
+            case "refresh-games":
+                PopupHandler.OnRefreshCurrentSystemGamesPressed();
+                await ToSignal(GetTree().CreateTimer(double.TryParse(CaptureArgument("--ui-capture-wait="), out double refreshWaitSeconds) ? refreshWaitSeconds : 1.0), SceneTreeTimer.SignalName.Timeout);
+                break;
+            case "feed":
+                // One message of each kind, as a refresh, a download and a port setup post them.
+                feed.Begin("Xbox 360", "Refreshing games...");
+                feed.Post("OpenCE", "The port is ready to play", MessageKind.Done);
+                feed.Post("Halo 3", "Download finished", MessageKind.Done);
+                feed.Post("Skate 3", "The download didn't finish. Try it again.", MessageKind.Problem);
+                break;
             case "get-port": OpenRecompPicker(RecompPickerPurpose.GetRecomp); break;
             case "port-report-send":
                 GD.Print("[Report] sent: " + await appInstance.rommApi.AddRomNoteAsync(GameListHandler.currentlySelectedGame.Id, $"Port report: Test, {DateTime.Now:yyyy-MM-dd HH:mm:ss}",
@@ -1224,6 +1242,7 @@ public partial class MainScene : Control
         if (appInstance.downloadManager != null && DownloadHandler != null)
         {
             appInstance.downloadManager.DownloadCompleted -= DownloadHandler.OnDownloadCompleted;
+            appInstance.downloadManager.DownloadProgressUpdated -= DownloadHandler.OnDownloadProgress;
             appInstance.downloadManager.DownloadFailed -= DownloadHandler.OnDownloadFailed;
         }
 
@@ -1870,7 +1889,7 @@ public partial class MainScene : Control
         }
 
         bool sent = await appInstance.rommApi.AddRomNoteAsync(game.Id, $"Port report: {label}, {DateTime.Now:yyyy-MM-dd HH:mm:ss}", PortReportText(port, kind, details), new[] { "rombox-port-report", kind, port.Id });
-        await overlays.ChooseAsync(sent ? "Report Sent" : "The Report Couldn't Be Sent", new List<string> { "OK" });
+        feed.Post(port.ProjectName, sent ? "Report sent" : "The report couldn't be sent. Try it again.", sent ? MessageKind.Done : MessageKind.Problem);
     }
 
     private static string PortReportText(InstalledRecomp port, string kind, string details)
@@ -2345,7 +2364,7 @@ public partial class MainScene : Control
         if (!installed)
         {
             GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
-            ShowBriefMessage($"{recomp.ProjectName} didn't install. Check your connection and try again.");
+            feed.Post(recomp.ProjectName, "The port didn't install. Check your connection and try again.", MessageKind.Problem);
             return false;
         }
 
@@ -2394,13 +2413,15 @@ public partial class MainScene : Control
         }
 
         isRefreshingRecompsNow = true;
-        progressPanel?.ShowStatus("Refreshing ports...");
+        FeedMessage message = feed.Begin("Refreshing ports...");
         string result;
+        bool failed = false;
 
         try
         {
             bool catalogChanged = await System.Threading.Tasks.Task.Run(() => RecompCatalog.RefreshAsync(appInstance.configManager, appInstance.rommApi, true));
-            result = RecompCatalog.LastRefreshFailed ? "The port list couldn't be downloaded. Check your connection and try again."
+            failed = RecompCatalog.LastRefreshFailed;
+            result = failed ? "The port list couldn't be downloaded. Check your connection and try again."
                 : catalogChanged ? "Port list updated."
                 : "The port list is up to date.";
         }
@@ -2409,6 +2430,7 @@ public partial class MainScene : Control
         {
             GD.PrintErr($"[Recomps] the lists could not be refreshed: {exception.Message}");
             result = "The port list couldn't be refreshed.";
+            failed = true;
         }
 
         finally
@@ -2418,7 +2440,7 @@ public partial class MainScene : Control
 
         GD.Print($"[Recomps] refreshed from the menu: {result}");
         RefreshRecomps();
-        ShowBriefMessage(result);
+        message.Finish(result, kind: failed ? MessageKind.Problem : MessageKind.Done);
     }
 
     // Recomps installed or removed in RecompLauncher show up when RomBox is back in front.
@@ -2459,7 +2481,7 @@ public partial class MainScene : Control
         }
 
         DownloadHandler.DownloadGame(game);
-        ShowBriefMessage($"The port reads your copy of {game.Name}, so it is downloading now. Press Play when it finishes.");
+        feed.Post(game.Name, "The port reads your copy of the game, so it is downloading now. Press Play when it finishes.");
         return true;
     }
 
@@ -2507,7 +2529,14 @@ public partial class MainScene : Control
 
             else if (recompFailure != null && !DownloadGameForRecomp(recompFailure))
             {
-                ShowBriefMessage(recompFailure);
+                // Stopping a setup, or pressing Play while one runs, is no fault.
+                bool isFault = !recompFailure.Contains("was stopped") && !recompFailure.Contains("still being set up");
+                feed.Post(recompFailure, kind: isFault ? MessageKind.Problem : MessageKind.Info);
+            }
+
+            if (appInstance.emulatorManager.TakeRecompReadyName() is string readyName)
+            {
+                feed.Post(readyName, "The port is ready to play", MessageKind.Done);
             }
         }
 
@@ -2605,7 +2634,7 @@ public partial class MainScene : Control
 
         if (appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.IsEmulatorRunning)
         {
-            ShowBriefMessage($"Close the running game, then press Play on {request.Game.Name} again.");
+            feed.Post($"Close the running game, then press Play on {request.Game.Name} again.");
             return;
         }
 
@@ -2657,10 +2686,7 @@ public partial class MainScene : Control
 
         if (!PcGames.Uninstall(appInstance.configManager, game, out string failure))
         {
-            progressPanel?.ShowStatus($"{game.Name} was not uninstalled. {failure}");
-            await ToSignal(GetTree().CreateTimer(4.0f), "timeout");
-            progressPanel?.Close();
-            gameList?.GrabFocus();
+            feed.Post(game.Name, $"The game was not uninstalled. {failure}", MessageKind.Problem);
             return;
         }
 
@@ -2693,7 +2719,7 @@ public partial class MainScene : Control
 
         if (removalFailure != null)
         {
-            ShowBriefMessage($"{recomp.ProjectName} was not removed. {removalFailure}");
+            feed.Post(recomp.ProjectName, $"The port was not removed. {removalFailure}", MessageKind.Problem);
             return;
         }
 
@@ -2705,15 +2731,6 @@ public partial class MainScene : Control
 
         RefreshRecomps();
         GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
-    }
-
-    // Shows a message in the progress box for a few seconds, then gives focus back to the list.
-    private async void ShowBriefMessage(string message)
-    {
-        progressPanel?.ShowStatus(message);
-        await ToSignal(GetTree().CreateTimer(4.0f), "timeout");
-        progressPanel?.Close();
-        gameList?.GrabFocus();
     }
 
     public void UpdateHeaderLabel()

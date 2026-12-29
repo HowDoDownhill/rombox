@@ -62,11 +62,8 @@ public class MainSceneUpdaterHandler
         }
         else
         {
-            mainScene.progressPanel?.SetStatus("Failed to download update. Please try again later.");
-
-            await mainScene.ToSignal(mainScene.GetTree().CreateTimer(3.0f), "timeout");
-
             mainScene.progressPanel?.Close();
+            mainScene.feed?.Post("RomBox update", "The download didn't finish. Try again later.", MessageKind.Problem);
         }
     }
 

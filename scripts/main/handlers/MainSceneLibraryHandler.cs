@@ -8,8 +8,6 @@ using System.Threading.Tasks;
 // the result. docs/LIBRARY-SYNC.md describes the check.
 public class MainSceneLibraryHandler
 {
-    private const double NoteVisibleSeconds = 4.0;
-    private const double NoteWaitSeconds = 15.0;
 
     public const string ReportArgument = "--library-sync-report";
 
@@ -145,33 +143,12 @@ public class MainSceneLibraryHandler
         mainScene.ShowLibraryAgain();
     }
 
-    // Shows the note in the message box for a few seconds. The box is left alone while something
-    // else is using it, and focus stays where it is.
-    public async void ShowNote(string note)
+    // Shows the note in the message feed.
+    public void ShowNote(string note, bool isProblem = false)
     {
-        ProgressPanel messageBox = mainScene.progressPanel;
-
-        if (string.IsNullOrEmpty(note) || messageBox == null)
+        if (!string.IsNullOrEmpty(note) && GodotObject.IsInstanceValid(mainScene))
         {
-            return;
-        }
-
-        for (double waited = 0; messageBox.IsOpen && waited < NoteWaitSeconds; waited += 0.5)
-        {
-            await mainScene.ToSignal(mainScene.GetTree().CreateTimer(0.5), SceneTreeTimer.SignalName.Timeout);
-        }
-
-        if (!GodotObject.IsInstanceValid(mainScene) || !mainScene.IsInsideTree() || messageBox.IsOpen)
-        {
-            return;
-        }
-
-        messageBox.ShowStatus(note, 100f);
-        await mainScene.ToSignal(mainScene.GetTree().CreateTimer(NoteVisibleSeconds), SceneTreeTimer.SignalName.Timeout);
-
-        if (GodotObject.IsInstanceValid(mainScene) && messageBox.statusLabel?.Text == note)
-        {
-            messageBox.Close();
+            mainScene.feed?.Post(note, kind: isProblem ? MessageKind.Problem : MessageKind.Info);
         }
     }
 

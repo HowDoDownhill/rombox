@@ -167,7 +167,6 @@ public class MainScenePopupHandler
 
     private bool isUpdatingBios;
 
-    private const float BiosUpdateResultSeconds = 3.5f;
 
     // Update BIOS Files shows for every console of a RomM library. A local library's BIOS folder
     // is the source itself, so there is nothing to download.
@@ -238,7 +237,6 @@ public class MainScenePopupHandler
         if (appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.IsEmulatorRunning)
         {
             resultLine = "Close the game first, then update the BIOS files.";
-            mainScene.progressPanel?.ShowStatus(resultLine);
         }
 
         else
@@ -273,12 +271,8 @@ public class MainScenePopupHandler
         }
 
         GD.Print($"[Firmware] {resultLine}");
-        mainScene.progressPanel?.SetProgress(100);
-        mainScene.progressPanel?.SetStatus(resultLine);
-
-        await mainScene.ToSignal(mainScene.GetTree().CreateTimer(BiosUpdateResultSeconds), "timeout");
-
         mainScene.progressPanel?.Close();
+        mainScene.feed?.Post(resultLine);
         return resultLine;
     }
 
@@ -819,7 +813,36 @@ public class MainScenePopupHandler
 
         mainScene.startMenuPanel?.Close();
 
-        mainScene.progressPanel?.ShowStatus("Refreshing games...");
+        if (isRefreshingGames)
+        {
+            return;
+        }
+
+        isRefreshingGames = true;
+        FeedMessage message = mainScene.feed?.Begin(currentSystem.Name, "Refreshing games...");
+
+        try
+        {
+            await RefreshGamesOf(currentSystem, count => message?.Update(currentSystem.Name, $"Found {count} games..."));
+            message?.Finish(currentSystem.Name, "Games refreshed");
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Library] {currentSystem.Slug} could not be refreshed: {exception.Message}");
+            message?.Finish(currentSystem.Name, "The games couldn't be refreshed. Check your connection and try again.", MessageKind.Problem);
+        }
+
+        finally
+        {
+            isRefreshingGames = false;
+        }
+    }
+
+    private bool isRefreshingGames;
+
+    private async System.Threading.Tasks.Task RefreshGamesOf(GameSystem currentSystem, Action<int> onFound)
+    {
         ILibraryBackend library = appInstance.Library;
 
         // A local scan reads the folders again, so the system's games come from a fresh scan.
@@ -829,7 +852,7 @@ public class MainScenePopupHandler
         }
 
         List<Game> allGamesForSystem = await library.GetGamesAsync(currentSystem,
-            count => mainScene.progressPanel?.SetStatus($"Found {count} games..."));
+            onFound);
 
         appInstance.dataBus.gameCache[currentSystem.Id] = allGamesForSystem;
 
@@ -841,18 +864,9 @@ public class MainScenePopupHandler
         RecompLibrary.Merge(appInstance);
         mainScene.GameListHandler.games = appInstance.dataBus.gameCache;
         mainScene.GameListHandler.ApplyFiltersAndRefresh();
-
-        mainScene.progressPanel?.SetProgress(100);
-        mainScene.progressPanel?.SetStatus("Refresh complete!");
-
-        await mainScene.ToSignal(mainScene.GetTree().CreateTimer(1.5f), "timeout");
-
-        mainScene.progressPanel?.Close();
-
-        mainScene.gameList?.GrabFocus();
     }
 
-    public async void OnOpenRomsFolderPressed()
+    public void OnOpenRomsFolderPressed()
     {
         mainScene.startMenuPanel?.Close();
 
@@ -871,9 +885,7 @@ public class MainScenePopupHandler
         }
 
         GD.PrintErr($"[Menu] Could not open the ROMs folder: {folder}");
-        mainScene.progressPanel?.ShowStatus("That folder couldn't be opened.");
-        await mainScene.ToSignal(mainScene.GetTree().CreateTimer(2.0f), "timeout");
-        mainScene.progressPanel?.Close();
+        mainScene.feed?.Post("That folder couldn't be opened.", kind: MessageKind.Problem);
     }
 
     public void OnQuitPressed()

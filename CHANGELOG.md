@@ -1,5 +1,9 @@
 RomBox - Version 1.6.29 Changelog
 
+✨ New Features
+
+    Message Feed: Messages that need no answer slide in at the top right and leave by themselves. Finished downloads and ports that are ready to play now show there too.
+
 🔧 Changes
 
     Card Shine: Every cover has a shine in its top corner that shifts when you select it or point the mouse at it. It replaces the light that crossed the cover.
