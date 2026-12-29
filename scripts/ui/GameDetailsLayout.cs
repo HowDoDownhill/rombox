@@ -380,7 +380,7 @@ public sealed class GameDetailsLayout
         {
             if (label != "Size" && label != "Emulator" && !string.IsNullOrEmpty(value))
             {
-                values.Add(label == "Port Available" ? $"Port available: {value}" : label == "Port Installed" ? $"Port installed: {value}" : value);
+                values.Add(label.Contains("Port ") ? $"{label.Substring(0, 1)}{label.Substring(1).ToLowerInvariant()}: {value}" : value);
             }
         }
 

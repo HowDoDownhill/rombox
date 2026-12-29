@@ -91,6 +91,10 @@ public class CatalogRecomp
 
     public bool IsExperimental => KnownProblems != null;
 
+    // Nobody has played this port on this system yet, by the server's word. Each system has its own
+    // entry, so a port played on Windows can still be untested on Linux.
+    public bool IsUntested { get; set; }
+
     // IGDB ids of the games this recomp plays. Most recomps play one game; a few play several.
     public HashSet<long> IgdbIds { get; set; } = new HashSet<long>();
 
@@ -433,7 +437,8 @@ public static class RecompCatalog
             Repository = ReadString(appElement, "repo"),
             ReleaseTag = ReadString(appElement, "tag"),
             Version = ReadString(appElement, "version"),
-            KnownProblems = ReadString(appElement, "experimental")
+            KnownProblems = ReadString(appElement, "experimental"),
+            IsUntested = ReadBool(appElement, "untested")
         };
 
         AddGame(entry, entry.GameName, appElement);

@@ -1,3 +1,9 @@
+RomBox - Version 1.6.26 Changelog
+
+✨ New Features
+
+    Untested Ports: A port that nobody has played yet on your system says Untested on the game list, in the game's details and in the lists where you pick a port. Windows and Linux are marked separately.
+
 RomBox - Version 1.6.25 Changelog
 
 ✨ New Features

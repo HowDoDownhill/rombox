@@ -124,13 +124,27 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
                 Body.AddChild(badge);
             }
 
-            badge.Text = value;
+            // A card is narrow, so what follows the dot goes on a line of its own.
+            badge.Text = value?.Replace(" · ", "\n");
+            badge.ResetSize();
+            badgeLines = value?.Contains(" · ") == true ? 2 : 1;
+            PlaceSecondBadge();
         }
     }
 
     // A game with one recomp installed and others on offer carries two tags, one below the other.
     private const float SecondBadgeDrop = 26.0f;
+    private const float BadgeLineHeight = 18.0f;
     private GameBadge secondBadge;
+    private int badgeLines = 1;
+
+    private void PlaceSecondBadge()
+    {
+        if (secondBadge != null)
+        {
+            secondBadge.Position = new Vector2(CardPadding + BadgeInset, CardPadding + BadgeInset + SecondBadgeDrop + (badgeLines - 1) * BadgeLineHeight);
+        }
+    }
 
     public string SecondBadge
     {
@@ -143,11 +157,13 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
                     return;
                 }
 
-                secondBadge = new GameBadge { Position = new Vector2(CardPadding + BadgeInset, CardPadding + BadgeInset + SecondBadgeDrop) };
+                secondBadge = new GameBadge();
                 Body.AddChild(secondBadge);
+                PlaceSecondBadge();
             }
 
-            secondBadge.Text = value;
+            secondBadge.Text = value?.Replace(" · ", "\n");
+            secondBadge.ResetSize();
         }
     }
 

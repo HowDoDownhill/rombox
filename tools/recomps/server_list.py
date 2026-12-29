@@ -8,6 +8,7 @@
                   and "scan": {"sha256": ..., "result": "green"} from the virus check of that file
                   "experimental": "known problems, in a sentence" marks one that didn't pass the tests;
                   RomBox shows it only with Show Experimental Recomps on (needs_rombox 1.6.18)
+                  "untested": true marks one nobody has played on its system yet (shown from RomBox 1.6.26)
     recipe.json   its setup, as in web/recomps/recipes
     one .zip      the file RomBox installs, on Windows or on Linux as "systems" in entry.json says
 

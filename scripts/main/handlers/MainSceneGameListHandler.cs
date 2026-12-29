@@ -117,9 +117,24 @@ public partial class MainSceneGameListHandler
             ("Company", game.Company),
             ("Size", sizeIsMeaningful ? DownloadProgressDisplay.FormatBytes(game.FileSizeBytes) : null),
             ("Emulator", !hasEmulator || string.IsNullOrEmpty(mappedEmulator) ? null : appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator)),
-            ("Port Installed", game.HasInstalledRecomp ? string.Join(", ", game.InstalledRecomps.Select(recomp => recomp.ProjectName)) : null),
-            ("Port Available", game.HasAvailableRecomp ? string.Join(", ", game.AvailableRecomps.Take(3).Select(recomp => recomp.ProjectName)) : null)
+            PortFact("Port Installed", game.InstalledRecomps?.Select(recomp => (recomp.ProjectName, RecompLibrary.FindCatalogEntry(recomp.Id)))),
+            PortFact("Port Available", game.AvailableRecomps?.Take(3).Select(recomp => (recomp.ProjectName, recomp)))
         });
+    }
+
+    // The mark goes in front when it holds for every port named, since a long line is cut at the end.
+    private static (string Label, string Value) PortFact(string label, IEnumerable<(string Name, CatalogRecomp Entry)> ports)
+    {
+        List<(string Name, CatalogRecomp Entry)> named = ports?.ToList();
+
+        if (named == null || named.Count == 0)
+        {
+            return (label, null);
+        }
+
+        bool allUntested = named.All(port => port.Entry?.IsUntested == true);
+        string names = string.Join(", ", named.Select(port => !allUntested && port.Entry?.IsUntested == true ? $"{port.Name} (Untested)" : port.Name));
+        return (allUntested ? "Untested " + label : label, names);
     }
 
     // What the details say about a game whose console RomBox cannot play.
@@ -795,10 +810,17 @@ public partial class MainSceneGameListHandler
 
         if (game.HasInstalledRecomp)
         {
-            return appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()) ? "ROM Downloading" : "Port Installed";
+            return appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()) ? "ROM Downloading"
+                : game.InstalledRecomps.All(recomp => RecompLibrary.FindCatalogEntry(recomp.Id)?.IsUntested == true) ? "Port Installed · Untested" : "Port Installed";
         }
 
-        return game.HasAvailableRecomp ? "Port Available" : null;
+        return AvailableBadgeFor(game);
+    }
+
+    // A game with one played port on offer isn't marked untested.
+    private static string AvailableBadgeFor(Game game)
+    {
+        return !game.HasAvailableRecomp ? null : game.AvailableRecomps.All(recomp => recomp.IsUntested) ? "Port Available · Untested" : "Port Available";
     }
 
     private readonly HashSet<string> gamesSeenDownloading = new HashSet<string>();
@@ -827,7 +849,7 @@ public partial class MainSceneGameListHandler
         item.Title = game.Name;
         item.Badge = RecompBadgeFor(game);
         // Cards are reused, so the second tag is set for every game.
-        item.SecondBadge = game.HasInstalledRecomp && game.HasAvailableRecomp ? "Port Available" : null;
+        item.SecondBadge = game.HasInstalledRecomp ? AvailableBadgeFor(game) : null;
         item.Selected = currentlySelectedGame != null && currentlySelectedGame.Id == game.Id;
         item.SetCover(mainScene.placeholderTexture, true);
         item.SetInstalledIcon(null);

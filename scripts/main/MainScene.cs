@@ -1088,6 +1088,7 @@ public partial class MainScene : Control
 
                 break;
             case "jump": OpenSystemJumpPopup(); break;
+            case "get-port": OpenRecompPicker(RecompPickerPurpose.GetRecomp); break;
             case "port-report-send":
                 GD.Print("[Report] sent: " + await appInstance.rommApi.AddRomNoteAsync(GameListHandler.currentlySelectedGame.Id, $"Port report: Test, {DateTime.Now:yyyy-MM-dd HH:mm:ss}",
                     PortReportText(new InstalledRecomp { Id = "test-kit", ReleaseTag = "v0" }, "test", "sent by a test run"), new[] { "rombox-port-report", "test", "test-kit" }));
@@ -2095,7 +2096,9 @@ public partial class MainScene : Control
         return options;
     }
 
-    private static string RecompKind(CatalogRecomp recomp) => recomp?.IsExperimental == true ? "Experimental Port" : "Port";
+    private static string RecompKind(CatalogRecomp recomp) => (recomp?.IsExperimental == true ? "Experimental Port" : "Port") + UntestedSuffix(recomp);
+
+    private static string UntestedSuffix(CatalogRecomp recomp) => recomp?.IsUntested == true ? " · Untested" : "";
 
     // The name of a recomp of this game that is being installed right now, or null.
     public string RecompBeingInstalledFor(Game game)
@@ -2196,7 +2199,7 @@ public partial class MainScene : Control
                 if (availableRecompChoices.Count == 0) return;
                 labels.AddRange(availableRecompChoices.Select(recomp => IsRecompUpdate(selectedGame, recomp)
                     ? $"Update {recomp.ProjectName} to {recomp.Version ?? recomp.ReleaseTag}"
-                    : RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName, RecompInstaller.DownloadIsInstaller(recomp)) + (recomp.IsExperimental ? " · Experimental" : "")));
+                    : RecompRecipes.NameWithSetup(recomp.Id, recomp.ProjectName, RecompInstaller.DownloadIsInstaller(recomp)) + (recomp.IsExperimental ? " · Experimental" : "") + UntestedSuffix(recomp)));
                 title = $"Ports of {selectedGame.Name}";
                 subtitle = "Some ports need a mouse and keyboard the first time you set them up";
                 break;
