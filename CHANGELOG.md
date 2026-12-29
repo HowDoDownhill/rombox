@@ -1,3 +1,9 @@
+RomBox - Version 1.6.27 Changelog
+
+🔧 Changes
+
+    Port Reports: Report on This Port is in the Start menu for every installed port, stable ones included.
+
 RomBox - Version 1.6.26 Changelog
 
 ✨ New Features

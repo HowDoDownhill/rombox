@@ -1791,13 +1791,13 @@ public partial class MainScene : Control
 
         if (reportRecompButton != null)
         {
-            reportRecompButton.Visible = ReportableRecomps(selectedGame).Count > 0;
+            reportRecompButton.Visible = selectedGame != null && selectedGame.HasInstalledRecomp;
         }
     }
 
     private Button reportRecompButton;
 
-    // What a player can say about an experimental port. The first word of each pair goes into the report.
+    // What a player can say about a port. The first word of each pair goes into the report.
     private static readonly (string Kind, string Label)[] PortReportKinds =
     {
         ("plays-well", "Plays Well"),
@@ -1812,20 +1812,12 @@ public partial class MainScene : Control
         ("other", "Something Else")
     };
 
-    // The game's installed experimental ports.
-    private static List<InstalledRecomp> ReportableRecomps(Game game)
-    {
-        return (game?.InstalledRecomps ?? new List<InstalledRecomp>())
-            .Where(recomp => RecompLibrary.FindCatalogEntry(recomp.Id)?.IsExperimental == true)
-            .ToList();
-    }
-
     // Report on a port: which port, what kind of report, then optional typed details. The report is
     // saved as a private note on the game on the player's own server.
     private async void OnReportRecompPressed()
     {
         Game game = GameListHandler?.currentlySelectedGame;
-        List<InstalledRecomp> ports = ReportableRecomps(game);
+        List<InstalledRecomp> ports = game?.InstalledRecomps?.ToList() ?? new List<InstalledRecomp>();
 
         if (ports.Count == 0)
         {
