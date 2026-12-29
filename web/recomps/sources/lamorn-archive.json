@@ -1,0 +1,48 @@
+{
+  "status": "listed",
+  "repo": "Furion-93/lamorn-archive",
+  "name": "lamorn-archive",
+  "game": "Metroid Prime 4: Beyond",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Metroid Prime 4: Beyond decompilation and native PC port for Windows and Linux: 4K, 120+ FPS, ultrawide, mouse & keyboard, FOV, photo mode, randomizer. Unofficial test version, no game data, your own dump required.",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "topics": [
+      "cpp",
+      "decomp",
+      "decompilation",
+      "game-decompilation",
+      "game-port",
+      "matching-decompilation",
+      "metroid",
+      "metroid-prime",
+      "native-port",
+      "nintendo-switch",
+      "opengl",
+      "pc-port",
+      "randomizer",
+      "reverse-engineering",
+      "sdl2",
+      "ultrawide",
+      "vulkan"
+    ],
+    "release": "v0.4.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "MP4-v0.4.0-windows-x64.zip",
+      "linux": "MP4-v0.4.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

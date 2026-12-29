@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "cyberbad/Murarecomp",
+  "name": "Murarecomp",
+  "game": "Muramasa: The Demon Blade",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Experimental Windows x64 recompilation project for Muramasa: The Demon Blade (Wii, Europe). Bring your own disc image. Includes a RecompLauncher manifest.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.2",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "Murarecomp-v0.1.2-Win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

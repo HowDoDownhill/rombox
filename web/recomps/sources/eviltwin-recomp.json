@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tworth801/eviltwin-recomp",
+  "name": "eviltwin-recomp",
+  "game": "Evil Twin: Cyprien's Chronicles",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Evil Twin Recomp",
+    "license": "MIT",
+    "stars": 7,
+    "topics": [],
+    "release": "v0.9.5",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "EvilTwinModern-v0.9.5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

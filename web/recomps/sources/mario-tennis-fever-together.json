@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "sinedgiveaways/Mario-Tennis-Fever-Together",
+  "name": "Mario-Tennis-Fever-Together",
+  "game": "Mario Tennis Fever",
+  "origin": "switch2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": " Mario Tennis Fever with Steam Remote Play Together &/or online by browse",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "mario-tennis-fever-together-1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

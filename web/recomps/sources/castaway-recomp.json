@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "zhutra/castaway-recomp",
+  "name": "castaway-recomp",
+  "game": "The Sims 2: Castaway",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of The Sims 2: Castaway (PS2) for Windows, Linux and handhelds; bring your own disc",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "1.0.1",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "TS2-Castaway-Recompiled-Windows-x64.zip",
+      "linux": "TS2-Castaway-Recompiled-Linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

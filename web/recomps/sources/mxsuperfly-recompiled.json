@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/MXSuperfly-Recompiled",
+  "name": "MXSuperfly-Recompiled",
+  "game": "MX Superfly",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of MX Superfly (original Xbox) by static recompilation. Source only; bring your own copy of the game.",
+    "license": null,
+    "stars": 2,
+    "topics": [],
+    "release": "v0.3.1",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "MXSuperfly-v0.3.1-Windows-x64.zip",
+      "linux": "MXSuperfly-v0.3.1-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

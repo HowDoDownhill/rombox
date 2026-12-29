@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "JaChriCaeTob/remaster-havoc",
+  "name": "remaster-havoc",
+  "game": "Rayman 3: Hoodlum Havoc",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native modern remaster engine for Rayman 3: Hoodlum Havoc (Windows, Linux, macOS)",
+    "license": "MIT",
+    "stars": 6,
+    "topics": [],
+    "release": "v1.11.0",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "remaster-havoc-1.11.0-windows-x86_64.zip",
+      "linux": "remaster-havoc-1.11.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

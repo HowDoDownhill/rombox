@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "Torisutan/racers2-pc-sdl",
+  "name": "racers2-pc-sdl",
+  "game": "LEGO Racers 2",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Portable engine fork of racers2-pc-decomp for Windows, Linux and other systems (planned) (LEGO Racers 2 PC decompilation). No game data.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "topics": [
+      "lego-racers-2",
+      "source-port",
+      "windows"
+    ],
+    "release": "v0.1.0-beta.4",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "racers2-v0.1.0-beta.4-Windows-x64.zip",
+      "linux": "racers2-v0.1.0-beta.4-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}
