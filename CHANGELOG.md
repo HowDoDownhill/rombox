@@ -1,3 +1,9 @@
+RomBox - Version 1.6.30 Changelog
+
+🔧 Changes
+
+    Shadows: The shadows under covers, panels, bars and messages sit closer to their edges.
+
 RomBox - Version 1.6.29 Changelog
 
 ✨ New Features
