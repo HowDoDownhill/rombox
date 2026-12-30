@@ -1,0 +1,31 @@
+{
+  "status": "listed",
+  "repo": "tisquantum/healthy-rpg",
+  "name": "healthy-rpg",
+  "game": "Ring Fit Adventure",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Healthy",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.2.0",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "HealthyRPG-0.2.0-windows-x64.zip",
+      "linux": "HealthyRPG-0.2.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of valentderah/totk-pc-recomp",
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

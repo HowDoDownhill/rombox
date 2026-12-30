@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Endprodukt/thrill-drive-3-recomp",
+  "name": "Thrill Drive 3 Recomp",
+  "game": "Thrill Drive 3",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Konami's Thrill Drive 3 (Python 2 arcade, PS2-based) to native Windows code - no game data included",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.1.2",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "Thrill-Drive-3-Recomp-v0.1.2-Windows-x64.zip",
+      "linux": "Thrill-Drive-3-Recomp-v0.1.2-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

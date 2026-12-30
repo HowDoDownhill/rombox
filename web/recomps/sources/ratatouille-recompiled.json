@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/Ratatouille-Recompiled",
+  "name": "Ratatouille-Recompiled",
+  "game": "Ratatouille",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Ratatouille (2007, original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "Ratatouille-v0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

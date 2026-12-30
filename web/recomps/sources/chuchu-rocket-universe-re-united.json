@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TideGear/ChuChu-Rocket-Universe-Re-United",
+  "name": "ChuChu Rocket! Universe Re-United",
+  "game": "ChuChu Rocket! Universe",
+  "origin": "mobile",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ChuChu Rocket! Universe Re-United: a static recompilation of the Mac game for Windows",
+    "license": null,
+    "stars": 0,
+    "topics": [],
+    "release": "v2026.12.30",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "ReUnited-windows-x64-v2026.12.30.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

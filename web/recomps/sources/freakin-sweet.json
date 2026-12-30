@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LilSunshineGames/Freakin-Sweet",
+  "name": "Freakin-Sweet",
+  "game": "Family Guy Video Game!",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Family Guy Video Game! (2006) Xbox recomp for Windows PC. Needs your own copy of the game.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.1.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "FamilyGuyRecomp-v1.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "MercyByDegrees/Parasite-Eve-II-Divergent-Evolution",
+  "name": "Parasite-Eve-II-Divergent-Evolution",
+  "game": "Parasite Eve II",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Parasite Eve II: Divergent Evolution (PE2DE) is a fan-made Windows restoration built on PE2PC. It features restored backgrounds, redrawn maps and modern controls. Both original US PlayStation discs are required.",
+    "license": "CC0-1.0",
+    "stars": 16,
+    "topics": [],
+    "release": "v1.1.11",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "PE2DE-windows-x86.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

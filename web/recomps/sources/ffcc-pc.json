@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "crabsmack/ffcc-pc",
+  "name": "ffcc-pc",
+  "game": "Final Fantasy: Crystal Chronicles",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of Final Fantasy Crystal Chronicles (GameCube), with online play",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "ffcc-pc-windows.zip",
+      "linux": "ffcc-pc-linux.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

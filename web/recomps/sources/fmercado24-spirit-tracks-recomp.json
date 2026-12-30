@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "fmercado24/Spirit-Tracks-Recomp",
+  "name": "Spirit-Tracks-Recomp",
+  "game": "The Legend of Zelda: Spirit Tracks",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.2.0",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "Spirit-Tracks-Recomp-v0.2.0-Windows-x64.zip",
+      "linux": "Spirit-Tracks-Recomp-v0.2.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

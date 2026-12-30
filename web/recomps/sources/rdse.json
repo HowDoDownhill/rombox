@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "Rudegageanator/RDSE",
+  "name": "RDSE",
+  "game": "Demon's Souls",
+  "origin": "ps5",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "RDSE: play your own PS5 copy of Demon's Souls on your PC. Our launcher, engine and tools. No game files.",
+    "license": null,
+    "stars": 0,
+    "topics": [
+      "game-preservation",
+      "launcher",
+      "unreal-engine",
+      "windows"
+    ],
+    "release": "v0.1.6.4",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "RDSE-Full-Installer.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "console still on sale",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

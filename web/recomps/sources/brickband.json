@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ArtixXery/brickband",
+  "name": "brickband",
+  "game": "LEGO Rock Band",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recomp for LRB",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "BrickBand-v0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

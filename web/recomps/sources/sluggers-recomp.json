@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "adriadam10/sluggers-recomp",
+  "name": "sluggers-recomp",
+  "game": "Mario Super Sluggers",
+  "origin": "wii",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Mario Super Sluggers (Wii) recompiled to run natively on Windows and Linux. Bring your own copy.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "topics": [
+      "linux",
+      "pc-port",
+      "recompilation",
+      "rust",
+      "static-recompilation",
+      "vulkan",
+      "wii",
+      "windows"
+    ],
+    "release": "v1.1.0",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "sluggers-recomp-1.1.0-windows-x86_64.zip",
+      "linux": "sluggers-recomp-1.1.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "AzizMtg/Dreadloop-fe-echoes-pc-",
+  "name": "Dreadloop-fe-echoes-pc-",
+  "game": "Fire Emblem Echoes: Shadows of Valentia",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Fire Emblem Echoes: Shadows of Valentia (3DS), one screen, on the Mido engine and Zakuro. No game files included.",
+    "license": "MIT",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "fe-echoes-pc-v0.1.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

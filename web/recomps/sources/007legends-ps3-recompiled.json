@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/007Legends-PS3-Recompiled",
+  "name": "007Legends-PS3-Recompiled",
+  "game": "007 Legends",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of 007 Legends (PlayStation 3) by static recompilation. No game files included; bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "007LegendsPS3-v0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

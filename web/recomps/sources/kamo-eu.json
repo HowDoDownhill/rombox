@@ -1,0 +1,37 @@
+{
+  "status": "listed",
+  "repo": "Xaicon-coder/KAMO-EU",
+  "name": "KAMO-EU",
+  "game": "Kirby & the Amazing Mirror",
+  "origin": "gba",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": " European adaptation of the original USA KAMO project (Kirby & The Amazing Mirror + Online) for the European ROM (B8KP)",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [
+      "beta",
+      "europe",
+      "gamerecomp",
+      "gba",
+      "kirby",
+      "kirby-amazing-mirror",
+      "online-coop",
+      "recompilation"
+    ],
+    "release": "v1.2.3",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "KAMO-EU-1.2.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "junminlee2004/GRRport",
+  "name": "GRRport",
+  "game": "Gravity Rush Remastered",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial, full-native port for Gravity Rush Remastered on Windows (x86-64) and Linux (x86-64)",
+    "license": "GPL-2.0",
+    "stars": 102,
+    "topics": [],
+    "release": "Pre-release-GRRport-2026-12-30-9d50940a9ca3e920771ffee8908f8c8412f40b9a",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "GRRport.build.9d50940a.Windows.zip",
+      "linux": "GRRport.build.9d50940a.Linux.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

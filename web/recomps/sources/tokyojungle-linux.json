@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kannibalk1w1/TokyoJungle-Linux",
+  "name": "TokyoJungle-Linux",
+  "game": "Tokyo Jungle",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native Linux and Steam Deck build of Tokyo Jungle (PS3) via static recompilation. Bring your own game.",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.7",
+    "released": "2026-12-30",
+    "files": {
+      "linux": "TokyoJungle-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

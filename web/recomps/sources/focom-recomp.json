@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "CountSaazbaum/focom-recomp",
+  "name": "focom-recomp",
+  "game": "Star Wars: Force Commander",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows x64 recompilation of Star Wars: Force Commander. Build locally from your own game discs and patch 1.1. Includes a portable launcher and widescreen support. No game assets included.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.1.7.0",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "FoCom-Recomp-v1.1.7.0-preview-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

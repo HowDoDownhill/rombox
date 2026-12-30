@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "nacholuver1/kessen3-pc",
+  "name": "Kessen III PC",
+  "game": "Kessen III",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Kessen III (PS2) static recompilation to native PC, built with PS2Recomp. Bring your own disc. AI-assisted.",
+    "license": "GPL-3.0",
+    "stars": 9,
+    "topics": [
+      "kessen-3",
+      "pc-port",
+      "ps2",
+      "ps2recomp",
+      "recompilation",
+      "static-recompilation"
+    ],
+    "release": "v0.4.0",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "Kessen3PC-0.4.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "RealGrayBones/madden-25-pc",
+  "name": "madden-25-pc",
+  "game": "Madden NFL 25",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Port of the XBOX 360 version of Madden 25 to PC",
+    "license": "GPL-2.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.3.0",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "Madden25-PC-v0.3.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

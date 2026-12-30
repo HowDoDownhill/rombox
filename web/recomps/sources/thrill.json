@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "meathax/thrill",
+  "name": "thrill",
+  "game": "Thrill Kill",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Discord: https://discord.gg/9bxMVCFQgG",
+    "license": null,
+    "stars": 22,
+    "topics": [],
+    "release": "v1.04",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "ThrillKill-1.04.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

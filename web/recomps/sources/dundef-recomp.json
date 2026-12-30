@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Justeeno13/dundef-recomp",
+  "name": "dundef-recomp",
+  "game": "Dungeon Defenders",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Dungeon Defenders Xbox 360 version running on Windows. Adds in resolution support, frame support, key binds, multi controller emulation, and restores online",
+    "license": null,
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0.8",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "DunDefRecomp-v1.0.8-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

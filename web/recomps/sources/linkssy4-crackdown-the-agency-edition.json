@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "linkssy4/crackdown-the-agency-edition",
+  "host": "gitlab.com",
+  "name": "Crackdown The Agency Edition",
+  "game": "Crackdown",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Download v0.1.9 for Windows and Linux at https://gitlab.com/linkssy4/crackdown-the-agency-edition/-/releases/v0.1.9. Original game files are required and are not included.",
+    "license": null,
+    "stars": 3,
+    "topics": [],
+    "release": "v0.1.9",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Crackdown-The-Agency-Edition-0.1.9-Windows.zip",
+      "linux": "Crackdown-The-Agency-Edition-0.1.9-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

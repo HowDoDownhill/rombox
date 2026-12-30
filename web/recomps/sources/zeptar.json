@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "verdite-project/zeptar",
+  "name": "zeptar",
+  "game": "Shadow Tower",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Shadow Tower (PS1), built from verdite-project/shadow-tower-decomp",
+    "license": "MIT",
+    "stars": 37,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "Zeptar-0.1.0-win-x64.zip",
+      "linux": "Zeptar-0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

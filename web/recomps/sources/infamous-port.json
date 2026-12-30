@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "SamiEnazi/infamous-port",
+  "name": "infamous-port",
+  "game": "Infamous",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "inFAMOUS (PS3) as a native PC program for Windows and Linux: Setup recompiles YOUR copy on your PC (static recompilation, Vulkan). No game files included.",
+    "license": "MIT",
+    "stars": 32,
+    "topics": [
+      "infamous",
+      "linux",
+      "ps3",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "release": "v0.1.4",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "inFAMOUS-port-v0.1.4-Windows-x64.zip",
+      "linux": "inFAMOUS-port-v0.1.4-Linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

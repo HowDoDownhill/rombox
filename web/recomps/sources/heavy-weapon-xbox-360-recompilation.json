@@ -1,0 +1,32 @@
+{
+  "status": "listed",
+  "repo": "BlashtedPC/Heavy-Weapon-Xbox-360-Recompilation",
+  "name": "Heavy Weapon (2007) Xbox 360 Recompilation",
+  "game": "Heavy Weapon",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Originally developed by PopCap Games, the Xbox Live Arcade side-scrolling shooter Heavy Weapon (2007) returns as a native PC experience. Take command of the Atomic Tank, blast through enemy armor and aircraft in the solo campaign, or team up with friends to see how far you can make it in co-op War Party & Survival modes.",
+    "license": null,
+    "stars": 5,
+    "topics": [
+      "gaming",
+      "recompilation",
+      "xbox360"
+    ],
+    "release": "v1.0.0",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "HeavyWeaponRecomp-v1.0.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}
