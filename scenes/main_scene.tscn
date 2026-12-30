@@ -12,7 +12,6 @@
 [ext_resource type="Script" uid="uid://bgqglerkcylxx" path="res://addons/SmoothScroll/smooth_scroll_container.gd" id="6_c16ls"]
 [ext_resource type="Script" uid="uid://b7h0k2h2qwlqv" path="res://addons/SmoothScroll/scroll_damper/expo_scroll_damper.gd" id="7_18nlu"]
 [ext_resource type="PackedScene" path="res://scenes/ui/panels/changelog_panel.tscn" id="8_chglogscene"]
-[ext_resource type="PackedScene" path="res://scenes/ui/panels/progress_panel.tscn" id="9_progressscene"]
 [ext_resource type="PackedScene" path="res://scenes/ui/panels/start_menu_panel.tscn" id="10_stmenuscene"]
 [ext_resource type="FontFile" uid="uid://dyue2hm1equjr" path="res://assets/fonts/Inter-Bold.woff2" id="11_lobbybold"]
 
@@ -47,7 +46,7 @@ content_margin_right = 12.0
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r6p65"]
 
-[node name="MainScene" type="Control" unique_id=1581770269 node_paths=PackedStringArray("headerContainer", "systemCarousel", "gameList", "detailsPanel", "detailsPanelContainer", "lobbyPanel", "lobbyCodeLabel", "lobbyStatusLabel", "lobbyPlayerList", "lobbyActionButton", "lobbyLeaveButton", "lobbyCopyCodeButton", "gameMarquee", "gameDescription", "gameScreenshotsScroll", "gameScreenshotsFlow", "gameDownloadProgressBar", "gameListSection", "downloadsListContainer", "downloadProgressUI", "gameListFooter", "downloadsFooter", "settingsFooter", "actionBtn", "deleteBtn", "optionsBtn", "filterInstalledGamesBtn", "toggleDownloadsBtn", "downloadsToggleDownloadsBtn", "navHintBtn", "cancelDownloadBtn", "settingsSelectBtn", "settingsBackBtn", "progressPanel", "changelogPanel", "backgroundRect", "mainVBoxContainer", "startMenuPanel", "settingsMenuContainer", "settingsSectionsTree", "sectionOptionsContainer")]
+[node name="MainScene" type="Control" unique_id=1581770269 node_paths=PackedStringArray("headerContainer", "systemCarousel", "gameList", "detailsPanel", "detailsPanelContainer", "lobbyPanel", "lobbyCodeLabel", "lobbyStatusLabel", "lobbyPlayerList", "lobbyActionButton", "lobbyLeaveButton", "lobbyCopyCodeButton", "gameMarquee", "gameDescription", "gameScreenshotsScroll", "gameScreenshotsFlow", "gameDownloadProgressBar", "gameListSection", "downloadsListContainer", "downloadProgressUI", "gameListFooter", "downloadsFooter", "settingsFooter", "actionBtn", "deleteBtn", "optionsBtn", "filterInstalledGamesBtn", "toggleDownloadsBtn", "downloadsToggleDownloadsBtn", "navHintBtn", "cancelDownloadBtn", "settingsSelectBtn", "settingsBackBtn", "changelogPanel", "backgroundRect", "mainVBoxContainer", "startMenuPanel", "settingsMenuContainer", "settingsSectionsTree", "sectionOptionsContainer")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -91,7 +90,6 @@ navHintBtn = NodePath("Background/VBoxContainer/FooterButtonsContainer/Panel/Dow
 cancelDownloadBtn = NodePath("Background/VBoxContainer/FooterButtonsContainer/Panel/DownloadsFooter/CancelDownloadContainer/CancelDownloadsButton")
 settingsSelectBtn = NodePath("Background/VBoxContainer/FooterButtonsContainer/Panel/SettingsFooter/SettingsSelectContainer/SettingsSelectButton")
 settingsBackBtn = NodePath("Background/VBoxContainer/FooterButtonsContainer/Panel/SettingsFooter/SettingsBackContainer/SettingsBackButton")
-progressPanel = NodePath("Background/ProgressPanel")
 changelogPanel = NodePath("Background/ChangelogPanel")
 backgroundRect = NodePath("Background")
 mainVBoxContainer = NodePath("Background/VBoxContainer")
@@ -711,9 +709,6 @@ alignment = 0
 expand_icon = true
 
 [node name="StartMenuPanel" parent="Background" unique_id=1160206546 instance=ExtResource("10_stmenuscene")]
-layout_mode = 1
-
-[node name="ProgressPanel" parent="Background" unique_id=695295220 instance=ExtResource("9_progressscene")]
 layout_mode = 1
 
 [node name="ChangelogPanel" parent="Background" unique_id=664785356 instance=ExtResource("8_chglogscene")]

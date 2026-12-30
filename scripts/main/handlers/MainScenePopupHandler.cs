@@ -232,24 +232,34 @@ public class MainScenePopupHandler
         }
 
         string resultLine;
+        MessageKind resultKind = MessageKind.Problem;
+        string title = $"{system.Name} BIOS Files";
+        FeedMessage message = null;
 
         // An emulator reads its BIOS files while a game runs, so they stay as they are until it closes.
         if (appInstance.emulatorManager.IsEmulatorLaunching || appInstance.emulatorManager.IsEmulatorRunning)
         {
             resultLine = "Close the game first, then update the BIOS files.";
+            resultKind = MessageKind.Info;
         }
 
         else
         {
             isUpdatingBios = true;
-            mainScene.progressPanel?.ShowStatus($"Checking RomM for {system.Name} BIOS files...");
+            message = mainScene.feed?.Begin(title, "Checking RomM...");
+            string shownStatus = null;
 
             try
             {
                 BiosUpdateResult result = await BiosUpdate.RunAsync(appInstance, system, (status, percent) =>
                 {
-                    mainScene.progressPanel?.SetStatus(status);
-                    mainScene.progressPanel?.SetProgress(percent);
+                    string line = percent >= 1 ? $"{status} {(int)percent}%" : status;
+
+                    if (line != shownStatus)
+                    {
+                        shownStatus = line;
+                        message?.Update(title, line);
+                    }
                 });
 
                 if (result.ReachedServer && appInstance.dataBus.platformsWithServerFirmware != null)
@@ -259,6 +269,9 @@ public class MainScenePopupHandler
                 }
 
                 resultLine = DescribeBiosUpdate(system, result);
+                resultKind = !result.ReachedServer || result.FailedCount > 0 ? MessageKind.Problem
+                    : result.ServerFileCount == 0 ? MessageKind.Info
+                    : MessageKind.Done;
             }
 
             catch (Exception exception)
@@ -271,8 +284,17 @@ public class MainScenePopupHandler
         }
 
         GD.Print($"[Firmware] {resultLine}");
-        mainScene.progressPanel?.Close();
-        mainScene.feed?.Post(resultLine);
+
+        if (message != null)
+        {
+            message.Finish(title, resultLine, resultKind);
+        }
+
+        else
+        {
+            mainScene.feed?.Post(title, resultLine, resultKind);
+        }
+
         return resultLine;
     }
 
@@ -409,29 +431,27 @@ public class MainScenePopupHandler
         }
 
         string lastStatus = "";
+        FeedMessage message = mainScene.feed?.Begin(DriverTitle);
         bool installed = await VirtualPadDriverInstaller.DownloadAndInstall(
             appInstance,
             () => StreamVirtualPadBackends.FindMissingRequirement() == null,
             status =>
             {
                 lastStatus = status;
-                mainScene.progressPanel?.ShowStatus(status);
+                message?.Update(DriverTitle, status);
             });
-
-        mainScene.progressPanel?.Close();
 
         if (installed)
         {
+            message?.Finish(DriverTitle, "Installed");
             HostSession();
             return;
         }
 
-        mainScene.changelogPanel?.ShowPrompt(
-            ChangelogPanel.PromptSubject.Notice,
-            $"[b]The controller driver wasn't installed.[/b]\n\n{lastStatus}\n\nChoose Host Session to try again, or to host without guest controllers.",
-            "OK",
-            "Close");
+        message?.Finish(DriverTitle, $"{lastStatus} Choose Host Session to try again, or to host without guest controllers.", MessageKind.Problem);
     }
+
+    private const string DriverTitle = "Controller Driver";
 
     private async void HostSession()
     {

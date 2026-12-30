@@ -61,7 +61,6 @@ public partial class MainScene : Control
     [Export] public Button settingsBackBtn;
 
     [ExportGroup("Update & Refresh UI")]
-    [Export] public ProgressPanel progressPanel;
     [Export] public ChangelogPanel changelogPanel;
 
     [ExportGroup("Panel Frost")]
@@ -221,7 +220,6 @@ public partial class MainScene : Control
         appInstance.emulatorManager.EmulatorLaunchStateChanged += OnEmulatorLaunchStateChanged;
         AddChild(new GameOverlay { Name = "GameOverlay" });
 
-        if (progressPanel != null) { progressPanel.ZIndex = MessageLevel; }
         if (changelogPanel != null) { changelogPanel.ZIndex = MessageLevel; }
 
         if (startMenuPanel != null)
@@ -1075,16 +1073,6 @@ public partial class MainScene : Control
                 // Presses Play on the selected game's recomp, named by --ui-capture-recomp=<id>, to show what it asks.
                 StartRecomp(GameListHandler.currentlySelectedGame, CaptureArgument("--ui-capture-recomp="));
                 break;
-            case "setup-message":
-                // The message shown while a recomp is set up. --ui-capture-text=<name> names the recomp.
-                if (userArguments.Contains(LayoutCaptureControllerArgument))
-                {
-                    SimulateControllerInput();
-                    await ToSignal(GetTree().CreateTimer(0.3), SceneTreeTimer.SignalName.Timeout);
-                }
-
-                ShowSetupMessage(CaptureArgument("--ui-capture-text=") ?? "bo2-360-nx", 42);
-                break;
             case "setup-failed":
                 ShowSetupFailure(CaptureArgument("--ui-capture-text=") ?? "The build failed partway. Press Play to try again. It carries on from where it stopped.");
                 break;
@@ -1111,6 +1099,7 @@ public partial class MainScene : Control
                 // One message of each kind, as a refresh, a download and a port setup post them.
                 feed.Begin("Xbox 360", "Refreshing games...");
                 feed.Post("OpenCE", "The port is ready to play", MessageKind.Done);
+                feed.Post("Fable II", "Download started");
                 feed.Post("Halo 3", "Download finished", MessageKind.Done);
                 feed.Post("Skate 3", "The download didn't finish. Try it again.", MessageKind.Problem);
                 break;
@@ -2609,7 +2598,7 @@ public partial class MainScene : Control
         {
             if (!inPlace)
             {
-                feed.Post(game.Name, "The title update couldn't be put beside the game.", MessageKind.Problem);
+                feed.Post(game.Name, "The title update couldn't be put beside the game.", MessageKind.Problem, MainSceneDownloadHandler.MessageKey(game));
             }
 
             else if (GameListHandler.currentlySelectedGame?.Id == game.Id && !appInstance.emulatorManager.IsEmulatorLaunching && !appInstance.emulatorManager.IsEmulatorRunning)
@@ -2619,16 +2608,15 @@ public partial class MainScene : Control
 
             else
             {
-                feed.Post(game.Name, "The title update is ready. Press Play to start the port.", MessageKind.Done);
+                feed.Post(game.Name, "The title update is ready. Press Play to start the port.", MessageKind.Done, MainSceneDownloadHandler.MessageKey(game));
             }
         });
 
-        if (!IsInsideTree())
+        // The download itself says that it started.
+        if (IsInsideTree() && !started)
         {
-            return;
+            feed.Post(recompFailure, kind: MessageKind.Problem);
         }
-
-        feed.Post(started ? game.Name : recompFailure, started ? "Downloading the title update the port needs" : null, started ? MessageKind.Info : MessageKind.Problem);
     }
 
     // A recomp that reads the player's copy of the game can't start without it. The copy is
@@ -2646,8 +2634,7 @@ public partial class MainScene : Control
             return false;
         }
 
-        DownloadHandler.DownloadGame(game);
-        feed.Post(game.Name, "The port reads your copy of the game, so it is downloading now. Press Play when it finishes.");
+        DownloadHandler.DownloadGame(game, "The port reads your copy of the game, so it is downloading now. Press Play when it finishes.");
         return true;
     }
 
@@ -2717,16 +2704,6 @@ public partial class MainScene : Control
         }
 
         PopupHandler.RefreshEmulatorMenuOptions();
-    }
-
-    // The buttons that open the build log, as the input check in _Input reads them.
-    private const string NorthButtonPicture = "res://addons/controller_icons/assets/positional/north.png";
-    private const string LetterOPicture = "res://addons/controller_icons/assets/key/o.png";
-
-    private void ShowSetupMessage(string recompName, int percent)
-    {
-        bool usesController = ControllerIcons.CI?.LastInputType == ControllerIcons.EInputType.CONTROLLER;
-        progressPanel?.ShowStatusWithButton($"Setting Up {recompName}, Press", usesController ? NorthButtonPicture : LetterOPicture, "to show build log", percent);
     }
 
     private Button buildLogBtn;
@@ -3354,13 +3331,6 @@ public partial class MainScene : Control
             return;
         }
 
-        if (changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.SteamShortcutOutcome
-            || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.Notice)
-        {
-            changelogPanel.Close();
-            return;
-        }
-
         UpdaterHandler.OnAcceptUpdatePressed();
     }
 
@@ -3427,9 +3397,7 @@ public partial class MainScene : Control
 
         if (changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.SteamRestart
             || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.SteamEntryFix
-            || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.SteamShortcutOutcome
-            || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.GuestControllerSetup
-            || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.Notice)
+            || changelogPanel.ActiveSubject == ChangelogPanel.PromptSubject.GuestControllerSetup)
         {
             changelogPanel.Close();
             return;

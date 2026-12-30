@@ -46,12 +46,9 @@ public partial class ChangelogPanel : UiPanel
         SteamRestart,
         // Before closing RomBox and Steam to write the Steam library entry again.
         SteamEntryFix,
-        SteamShortcutOutcome,
         SteamLaunchOffer,
         // Before hosting: guests' controllers need something this computer lacks.
-        GuestControllerSetup,
-        // A message with nothing to decide.
-        Notice
+        GuestControllerSetup
     }
 
     public PromptSubject ActiveSubject { get; private set; } = PromptSubject.ApplicationUpdate;

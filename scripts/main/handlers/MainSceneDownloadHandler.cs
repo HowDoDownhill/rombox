@@ -34,13 +34,14 @@ public class MainSceneDownloadHandler
 
     private readonly System.Collections.Generic.HashSet<int> gamesBeingAskedAbout = new System.Collections.Generic.HashSet<int>();
 
-    public void DownloadGame(Game game)
+    // startedText takes the place of "Download started" in the message feed.
+    public void DownloadGame(Game game, string startedText = null)
     {
-        _ = DownloadGameAsync(game);
+        _ = DownloadGameAsync(game, startedText);
     }
 
     // Starts the game's download. False when it can't be downloaded; a note then says why.
-    public async System.Threading.Tasks.Task<bool> DownloadGameAsync(Game game)
+    public async System.Threading.Tasks.Task<bool> DownloadGameAsync(Game game, string startedText = null)
     {
         if (game == null || !gamesBeingAskedAbout.Add(game.Id))
         {
@@ -63,7 +64,7 @@ public class MainSceneDownloadHandler
                 return false;
             }
 
-            return StartDownload(game);
+            return StartDownload(game, startedText);
         }
 
         catch (System.Exception exception)
@@ -152,7 +153,7 @@ public class MainSceneDownloadHandler
             .SetEquals(current.Files.Select(file => (file.Id, file.FilePath, file.FileName)));
     }
 
-    private bool StartDownload(Game game)
+    private bool StartDownload(Game game, string startedText)
     {
         if (game == null || game.Files == null || !game.Files.Any())
         {
@@ -193,6 +194,8 @@ public class MainSceneDownloadHandler
         string entryName = game.Files[0].FileName + ".part";
 
         GD.Print($"Starting download for {game.Name}: {parts.Count} file(s) to {stagingFolder}");
+
+        SetStartedText(game, startedText);
 
         appInstance.downloadManager.DownloadFiles(
             entryName,
@@ -268,6 +271,8 @@ public class MainSceneDownloadHandler
 
             string entryName = parts[0].DestinationPath.GetFile() + ".part";
             GD.Print($"Downloading the title update of {game.Name}: {parts.Count} file(s)");
+
+            SetStartedText(game, "Downloading the title update the port needs");
 
             appInstance.downloadManager.DownloadFiles(entryName, parts, stagingFolder, appInstance.rommApi.GetAuthHeaders(), (_) =>
                 System.Threading.Tasks.Task.Run(() =>
@@ -403,7 +408,15 @@ public class MainSceneDownloadHandler
         {
             bool movedIntoPlace = MoveDownloadIntoPlace(stagingFolder, systemFolder, gameFolder);
 
-            Callable.From(() => HandleGameInPlace(entryName, game, movedIntoPlace)).CallDeferred();
+            Callable.From(() =>
+            {
+                HandleGameInPlace(entryName, game, movedIntoPlace);
+
+                if (!movedIntoPlace)
+                {
+                    mainScene.feed?.Post(game.Name, "The download couldn't be saved. Try it again.", MessageKind.Problem, MessageKey(game));
+                }
+            }).CallDeferred();
         });
     }
 
@@ -486,6 +499,12 @@ public class MainSceneDownloadHandler
             {
                 installingPcGameIds.Remove(game.Id);
                 appInstance.downloadManager.CloseDeferredDownload(entryName, installed);
+
+                if (!installed)
+                {
+                    mainScene.feed?.Post(game.Name, InstallFailedText, MessageKind.Problem, MessageKey(game));
+                }
+
                 mainScene.GameListHandler.UpdateDetailsPanelButtons(mainScene.GameListHandler.currentlySelectedGame ?? game);
                 mainScene.GameListHandler.RefreshGameList();
             }).CallDeferred();
@@ -508,6 +527,8 @@ public class MainSceneDownloadHandler
         appInstance.downloadManager.ReportExternalTransferStage(transfer, "Installing...");
         installingPcGameIds.Add(game.Id);
         mainScene.GameListHandler.UpdateDetailsPanelButtons(game);
+        localInstallNames.Add(game.Name);
+        mainScene.feed?.Post(game.Name, "Install started", key: MessageKey(game));
 
         System.Threading.Tasks.Task.Run(() =>
         {
@@ -523,6 +544,7 @@ public class MainSceneDownloadHandler
             Callable.From(() =>
             {
                 installingPcGameIds.Remove(game.Id);
+                mainScene.feed?.Post(game.Name, installed ? "Install finished" : InstallFailedText, installed ? MessageKind.Done : MessageKind.Problem, MessageKey(game));
                 mainScene.GameListHandler.UpdateDetailsPanelButtons(mainScene.GameListHandler.currentlySelectedGame ?? game);
                 mainScene.GameListHandler.RefreshGameList();
             }).CallDeferred();
@@ -548,7 +570,7 @@ public class MainSceneDownloadHandler
     public void OnDownloadFailed(string fileName)
     {
         string gameId = gameIdsByDownload.GetValueOrDefault(fileName);
-        mainScene.feed?.Post(DownloadTitle(fileName, gameId), "The download didn't finish. Try it again.", MessageKind.Problem, "download " + (gameId ?? fileName));
+        mainScene.feed?.Post(DownloadTitle(fileName, gameId), "The download didn't finish. Try it again.", MessageKind.Problem, MessageKey(fileName, gameId));
     }
 
     // Which game each running download belongs to, for the message when it finishes.
@@ -560,6 +582,54 @@ public class MainSceneDownloadHandler
         {
             gameIdsByDownload[fileName] = gameId;
         }
+
+        // The first report of a download's progress is its start.
+        if (startedDownloads.Add(fileName))
+        {
+            AnnounceStartedDownload(fileName, gameId);
+        }
+    }
+
+    private readonly HashSet<string> startedDownloads = new();
+
+    // Unpacking a PC game from a local library runs in the Installs list too, and nothing is downloaded.
+    private readonly HashSet<string> localInstallNames = new();
+
+    private readonly Dictionary<string, string> startedTexts = new();
+
+    private const string InstallFailedText = "The game didn't install. Try it again.";
+
+    // One message per download: its result takes the place of its start when that is still up.
+    private static string MessageKey(string fileName, string gameId) => "download " + (string.IsNullOrEmpty(gameId) ? fileName : gameId);
+
+    public static string MessageKey(Game game) => MessageKey(null, game.Id.ToString());
+
+    private void SetStartedText(Game game, string text)
+    {
+        if (text == null)
+        {
+            startedTexts.Remove(game.Id.ToString());
+            return;
+        }
+
+        startedTexts[game.Id.ToString()] = text;
+    }
+
+    private void AnnounceStartedDownload(string fileName, string gameId)
+    {
+        if (AnnouncesItself(fileName))
+        {
+            return;
+        }
+
+        string text = "Download started";
+
+        if (!string.IsNullOrEmpty(gameId) && startedTexts.Remove(gameId, out string startedText))
+        {
+            text = startedText;
+        }
+
+        mainScene.feed?.Post(DownloadTitle(fileName, gameId), text, key: MessageKey(fileName, gameId));
     }
 
     private string DownloadTitle(string fileName, string gameId)
@@ -570,8 +640,9 @@ public class MainSceneDownloadHandler
 
     // A port's setup has its own message, an app update restarts RomBox, and an emulator's firmware
     // and cores are parts of its install.
-    private static bool AnnouncesItself(string fileName) =>
-        fileName.StartsWith("Setting up ") || fileName.StartsWith("Update v") || fileName.EndsWith(" firmware") || fileName.EndsWith(" core");
+    private bool AnnouncesItself(string fileName) =>
+        localInstallNames.Contains(fileName) || fileName == VirtualPadDriverInstaller.DriverDisplayName ||
+        fileName.StartsWith("Setting up ") || fileName.StartsWith("Update ") || fileName.EndsWith(" firmware") || fileName.EndsWith(" core");
 
     private void AnnounceFinishedDownload(string fileName, string gameId)
     {
@@ -581,7 +652,7 @@ public class MainSceneDownloadHandler
             return;
         }
 
-        mainScene.feed?.Post(DownloadTitle(fileName, gameId), "Download finished", MessageKind.Done, "download " + (gameId ?? fileName));
+        mainScene.feed?.Post(DownloadTitle(fileName, gameId), "Download finished", MessageKind.Done, MessageKey(fileName, gameId));
     }
 
     public void OnDownloadCompleted(string fileName, bool success)
@@ -591,6 +662,9 @@ public class MainSceneDownloadHandler
             AnnounceFinishedDownload(fileName, gameIdsByDownload.GetValueOrDefault(fileName));
             gameIdsByDownload.Remove(fileName);
         }
+
+        startedDownloads.Remove(fileName);
+        localInstallNames.Remove(fileName);
 
         mainScene.GameListHandler.RefreshGameList();
         // The finished entry leaves the list a moment after this, and the tags follow it.

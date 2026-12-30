@@ -109,7 +109,7 @@ public class MainSceneSteamHandler
 
         if (appInstance.downloadManager?.HasUnfinishedTransfers == true)
         {
-            ShowOutcome("[b]Downloads are still running.[/b]\n\nWait for them to finish, then choose Add to Steam in Settings > Input Settings.");
+            ShowOutcome("Downloads are still running", "Wait for them to finish, then choose Add to Steam in Settings > Input Settings.");
             return;
         }
 
@@ -117,7 +117,7 @@ public class MainSceneSteamHandler
 
         if (state == SteamShortcutState.SteamNotFound)
         {
-            ShowOutcome("[b]Steam wasn't found.[/b]\n\nInstall Steam and sign in, then choose Add to Steam in Settings > Input Settings.");
+            ShowOutcome("Steam wasn't found", "Install Steam and sign in, then choose Add to Steam in Settings > Input Settings.");
             return;
         }
 
@@ -148,13 +148,12 @@ public class MainSceneSteamHandler
 
     public async void RestartSteamThenAddAndRelaunch()
     {
-        mainScene.progressPanel?.ShowStatus("Closing Steam...");
+        ShowStatus("Closing Steam...");
         await SteamShortcuts.CloseSteam();
 
         if (SteamShortcuts.IsSteamRunning())
         {
-            mainScene.progressPanel?.Close();
-            ShowOutcome("[b]Steam didn't close.[/b]\n\nClose Steam yourself, then choose Add to Steam in Settings > Input Settings.");
+            ShowOutcome("Steam didn't close", "Close Steam yourself, then choose Add to Steam in Settings > Input Settings.");
             return;
         }
 
@@ -171,13 +170,13 @@ public class MainSceneSteamHandler
 
         if (appInstance.downloadManager?.HasUnfinishedTransfers == true)
         {
-            ShowOutcome("[b]Downloads are still running.[/b]\n\nWait for them to finish, then choose Fix Steam Entry and Restart Steam in Settings > Input Settings.");
+            ShowOutcome("Downloads are still running", "Wait for them to finish, then choose Fix Steam Entry and Restart Steam in Settings > Input Settings.");
             return;
         }
 
         if (SteamShortcuts.GetState() == SteamShortcutState.SteamNotFound)
         {
-            ShowOutcome("[b]Steam wasn't found.[/b]\n\nInstall Steam and sign in, then choose Add to Steam in Settings > Input Settings.");
+            ShowOutcome("Steam wasn't found", "Install Steam and sign in, then choose Add to Steam in Settings > Input Settings.");
             return;
         }
 
@@ -194,11 +193,11 @@ public class MainSceneSteamHandler
     {
         if (!SteamShortcuts.StartFixAndRestartSteam(ShouldEnableSteamInput()))
         {
-            ShowOutcome("[b]RomBox couldn't start the fix.[/b]\n\nNothing was changed. Close Steam yourself and try again.");
+            ShowOutcome("RomBox couldn't start the fix", "Nothing was changed. Close Steam yourself and try again.");
             return;
         }
 
-        mainScene.progressPanel?.ShowStatus("Restarting Steam...");
+        ShowStatus("Restarting Steam...");
         await mainScene.ToSignal(mainScene.GetTree().CreateTimer(StatusVisibleSeconds), "timeout");
         GD.Print("[Steam] quitting so the Steam entry can be fixed.");
         mainScene.GetTree().Quit();
@@ -211,16 +210,22 @@ public class MainSceneSteamHandler
 
     private async Task AddAndRelaunch()
     {
-        mainScene.progressPanel?.ShowStatus("Adding RomBox to Steam...");
+        ShowStatus("Adding RomBox to Steam...");
         SteamShortcutResult result = SteamShortcuts.AddOrUpdateThisApp(ShouldEnableSteamInput());
         ShortcutChanged?.Invoke();
 
         if (result == SteamShortcutResult.SteamNotFound || result == SteamShortcutResult.Failed)
         {
-            mainScene.progressPanel?.Close();
-            ShowOutcome(result == SteamShortcutResult.SteamNotFound
-                ? "[b]Steam wasn't found.[/b]\n\nInstall Steam and sign in, then choose Add to Steam in Settings > Input Settings."
-                : "[b]RomBox couldn't add itself to Steam.[/b]\n\nAdd it yourself: in Steam, choose Games > Add a Non-Steam Game to My Library and pick this app. Then open its Properties > Controller and choose Enable Steam Input.");
+            if (result == SteamShortcutResult.SteamNotFound)
+            {
+                ShowOutcome("Steam wasn't found", "Install Steam and sign in, then choose Add to Steam in Settings > Input Settings.");
+            }
+
+            else
+            {
+                ShowOutcome("RomBox couldn't add itself to Steam", "In Steam, choose Games > Add a Non-Steam Game to My Library and pick RomBox. Then choose Enable Steam Input in its Properties > Controller.");
+            }
+
             SteamShortcuts.OpenSteamLibrary();
             return;
         }
@@ -230,16 +235,24 @@ public class MainSceneSteamHandler
 
     private async Task RelaunchThroughSteam()
     {
-        mainScene.progressPanel?.ShowStatus("Starting RomBox through Steam...");
+        ShowStatus("Starting RomBox through Steam...");
         SteamShortcuts.LaunchThroughSteam();
         await mainScene.ToSignal(mainScene.GetTree().CreateTimer(StatusVisibleSeconds), "timeout");
         GD.Print("[Steam] quitting so Steam's copy takes over.");
         mainScene.GetTree().Quit();
     }
 
-    private void ShowOutcome(string body)
+    private const string MessageKey = "steam";
+
+    // What is being done right now. It stays up until the next step, the outcome or the restart.
+    private void ShowStatus(string status)
     {
-        mainScene.changelogPanel?.ShowPrompt(ChangelogPanel.PromptSubject.SteamShortcutOutcome, body, "OK", "Close");
+        mainScene.feed?.Begin(status, key: MessageKey);
+    }
+
+    private void ShowOutcome(string title, string text)
+    {
+        mainScene.feed?.Post(title, text, MessageKind.Problem, MessageKey);
     }
 
     public static string DescribeLibraryStatus()

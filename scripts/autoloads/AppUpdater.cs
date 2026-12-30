@@ -177,6 +177,8 @@ public partial class AppUpdater : Node
 
     public async Task DownloadUpdateAsync(string remoteVersion)
     {
+        DownloadManager.ExternalTransfer externalTransfer = null;
+
         try
         {
             string downloadsPath = appInstance.configManager.DownloadsPath;
@@ -191,7 +193,7 @@ public partial class AppUpdater : Node
                 Volatile.Write(ref isDownloadingUpdate, true);
 
                 var downloadManager = appInstance?.downloadManager;
-                var externalTransfer = downloadManager?.BeginExternalTransfer($"Update {remoteVersion}");
+                externalTransfer = downloadManager?.BeginExternalTransfer($"Update {remoteVersion}");
 
                 using (var contentStream = await downloadResponse.Content.ReadAsStreamAsync())
                 using (var fileStream = new FileStream(downloadPath, FileMode.Create, System.IO.FileAccess.Write, FileShare.None, TransferBufferSizeBytes, true))
@@ -225,6 +227,7 @@ public partial class AppUpdater : Node
         catch (Exception ex)
         {
             Volatile.Write(ref isDownloadingUpdate, false);
+            appInstance?.downloadManager?.CompleteExternalTransfer(externalTransfer, false);
             GD.PrintErr($"Exception downloading update: {ex.Message}");
             CallDeferred(MethodName.EmitSignal, SignalName.UpdateDownloadCompleted, false);
         }

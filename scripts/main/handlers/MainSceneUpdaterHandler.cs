@@ -7,6 +7,8 @@ public class MainSceneUpdaterHandler
     private AppInstance appInstance;
     private AppUpdater appUpdater;
     private string pendingUpdateVersion;
+    private FeedMessage updateMessage;
+    private int shownUpdatePercent;
 
     public MainSceneUpdaterHandler(MainScene mainScene, AppInstance appInstance)
     {
@@ -48,23 +50,76 @@ public class MainSceneUpdaterHandler
 
     private void OnUpdateDownloadProgress(float progress)
     {
-        mainScene.progressPanel?.SetProgress(progress * 100.0f);
+        int percent = (int)(progress * 100.0f);
+
+        if (percent != shownUpdatePercent)
+        {
+            shownUpdatePercent = percent;
+            updateMessage?.Update(UpdateTitle, $"Downloading... {percent}%");
+        }
     }
 
     private async void OnUpdateDownloadCompleted(bool success)
     {
         if (success)
         {
-            mainScene.progressPanel?.SetStatus("Download complete. Restarting to apply update...");
-
-            await mainScene.ToSignal(mainScene.GetTree().CreateTimer(3.0f), "timeout");
-            appUpdater.ApplyUpdateAndRestart();
+            await RestartOnceIdle();
         }
         else
         {
-            mainScene.progressPanel?.Close();
-            mainScene.feed?.Post("RomBox update", "The download didn't finish. Try again later.", MessageKind.Problem);
+            updateMessage?.Finish(UpdateTitle, "The download didn't finish. Try again later.", MessageKind.Problem);
         }
+    }
+
+    private string UpdateTitle => $"RomBox {pendingUpdateVersion}";
+
+    private const string UpdateMessageKey = "rombox update";
+    private const float RestartNoticeSeconds = 3.0f;
+    private const float IdleCheckSeconds = 1.0f;
+
+    private bool IsBusy => appInstance.emulatorManager.IsEmulatorLaunching
+        || appInstance.emulatorManager.IsEmulatorRunning
+        || appInstance.downloadManager.HasUnfinishedTransfers
+        || appInstance.netplayLobby?.IsInLobby == true;
+
+    // The player can use RomBox while the update downloads, so a game or another download may be
+    // running when it is done. The restart waits for both.
+    private async System.Threading.Tasks.Task RestartOnceIdle()
+    {
+        if (IsBusy)
+        {
+            updateMessage?.Finish(UpdateTitle, "Download finished. RomBox restarts once games are closed and downloads are done.");
+        }
+
+        while (true)
+        {
+            while (IsBusy)
+            {
+                if (!await WaitInScene(IdleCheckSeconds)) { return; }
+            }
+
+            mainScene.feed?.Post(UpdateTitle, "Download finished. Restarting RomBox...", MessageKind.Done, UpdateMessageKey);
+
+            if (!await WaitInScene(RestartNoticeSeconds)) { return; }
+
+            if (!IsBusy)
+            {
+                appUpdater.ApplyUpdateAndRestart();
+                return;
+            }
+        }
+    }
+
+    // False when the main screen closed in the meantime.
+    private async System.Threading.Tasks.Task<bool> WaitInScene(float seconds)
+    {
+        if (!GodotObject.IsInstanceValid(mainScene) || !mainScene.IsInsideTree())
+        {
+            return false;
+        }
+
+        await mainScene.ToSignal(mainScene.GetTree().CreateTimer(seconds), "timeout");
+        return GodotObject.IsInstanceValid(mainScene) && mainScene.IsInsideTree();
     }
 
     public void OnAcceptUpdatePressed()
@@ -73,7 +128,8 @@ public class MainSceneUpdaterHandler
 
         if (!string.IsNullOrEmpty(pendingUpdateVersion))
         {
-            mainScene.progressPanel?.ShowStatus("Downloading...");
+            shownUpdatePercent = 0;
+            updateMessage = mainScene.feed?.Begin(UpdateTitle, "Downloading...", UpdateMessageKey);
 
             _ = appUpdater.DownloadUpdateAsync(pendingUpdateVersion);
         }
