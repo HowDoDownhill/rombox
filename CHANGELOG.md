@@ -1,5 +1,9 @@
 RomBox - Version 1.6.32 Changelog
 
+✨ New Features
+
+    Report Replies: Answers to your port reports show up in the message feed and under Report Replies in the Start menu.
+
 🐛 Fixes
 
     Text Entry: The text box grows with what you type.

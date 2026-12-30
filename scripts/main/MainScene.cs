@@ -289,6 +289,15 @@ public partial class MainScene : Control
                 reportRecompButton = new Button { Text = "Report on This Port", ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
                 startMenuPanel.removeRecompButton.AddSibling(reportRecompButton);
                 reportRecompButton.Pressed += OnReportRecompPressed;
+
+                portRepliesButton = new Button { Text = "Report Replies", ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
+                reportRecompButton.AddSibling(portRepliesButton);
+                portRepliesButton.Pressed += OnPortRepliesPressed;
+
+                var portRepliesTimer = new Timer { WaitTime = 600, Autostart = true };
+                portRepliesTimer.Timeout += CheckPortReplies;
+                AddChild(portRepliesTimer);
+                CheckPortReplies();
             }
 
             if (startMenuPanel.getRecompButton != null)
@@ -1111,6 +1120,15 @@ public partial class MainScene : Control
                 GD.Print("[Report] sent: " + await appInstance.rommApi.AddRomNoteAsync(GameListHandler.currentlySelectedGame.Id, $"Port report: Test, {DateTime.Now:yyyy-MM-dd HH:mm:ss}",
                     PortReportText(new InstalledRecomp { Id = "test-kit", ReleaseTag = "v0" }, "test", "sent by a test run"), new[] { "rombox-port-report", "test", "test-kit" }));
                 break;
+            case "port-replies":
+            case "port-replies-list":
+            {
+                var sample = PortReplies.Read("""{"replies":[{"report":12,"for":"x","game":"Forza Motorsport 4","state":"fixed","text":"The setup stopped because a download it needs had moved. Update the port and set it up again.","at":"2026-12-30T04:32:00Z"},{"report":10,"for":"x","game":"Crimson Skies: High Road To Revenge","state":"question","text":"Do the menus skip with the stick, the D-pad, or both?","at":"2026-12-30T04:40:00Z"},{"report":9,"for":"y","game":"Someone else's","state":"fixed","text":"x","at":"2026-12-30T04:40:00Z"}]}""", "x");
+                ShowPortReplies(sample, CaptureArgument("--ui-capture-view=") == "port-replies" ? sample : new List<PortReply>());
+                if (CaptureArgument("--ui-capture-view=") == "port-replies-list") { OnPortRepliesPressed(); }
+                break;
+            }
+
             case "port-report": _ = overlays.ChooseAsync("Report on " + (CaptureArgument("--ui-capture-text=") ?? "OpenCE"), PortReportKinds.Select(kind => kind.Label).ToList()); break;
             case "carousel": CaptureGameListView(0, 3); break;
             case "glyphs": SimulateControllerInput(); break;
@@ -1903,6 +1921,69 @@ public partial class MainScene : Control
 
         bool sent = await appInstance.rommApi.AddRomNoteAsync(game.Id, $"Port report: {label}, {DateTime.Now:yyyy-MM-dd HH:mm:ss}", PortReportText(port, kind, details), new[] { "rombox-port-report", kind, port.Id });
         feed.Post(port.ProjectName, sent ? "Report sent" : "The report couldn't be sent. Try it again.", sent ? MessageKind.Done : MessageKind.Problem);
+    }
+
+    private Button portRepliesButton;
+    private List<PortReply> portReplies = new List<PortReply>();
+    private bool isCheckingPortReplies;
+
+    // Asks for answers to the player's port reports. New ones go in the message feed.
+    private async void CheckPortReplies()
+    {
+        if (OS.HasFeature("android") || isCheckingPortReplies || appInstance?.configManager == null || !string.IsNullOrEmpty(CaptureArgument("--ui-capture=")))
+        {
+            return;
+        }
+
+        isCheckingPortReplies = true;
+
+        try
+        {
+            List<PortReply> replies = await PortReplies.FetchAsync(appInstance.rommApi);
+
+            if (replies == null || !IsInsideTree())
+            {
+                return;
+            }
+
+            ShowPortReplies(replies, PortReplies.TakeNew(appInstance.configManager, replies));
+        }
+
+        finally
+        {
+            isCheckingPortReplies = false;
+        }
+    }
+
+    private void ShowPortReplies(List<PortReply> replies, List<PortReply> fresh)
+    {
+        portReplies = replies;
+        portRepliesButton.Visible = replies.Count > 0;
+
+        foreach (PortReply reply in fresh)
+        {
+            feed.Post($"{reply.Game}: {reply.StateName}", reply.Text, reply.State == "fixed" ? MessageKind.Done : MessageKind.Info);
+        }
+    }
+
+    // The answers so far, newest first. Picking one shows its text.
+    private async void OnPortRepliesPressed()
+    {
+        startMenuPanel?.Close();
+        List<PortReply> shown = portReplies;
+        int picked = 0;
+
+        while (shown.Count > 0)
+        {
+            picked = await overlays.ChooseAsync("Report Replies", shown.Select(reply => $"{reply.Game}: {reply.StateName}").ToList(), selected: picked);
+
+            if (picked < 0)
+            {
+                return;
+            }
+
+            await overlays.ChooseAsync(shown[picked].Game, new List<string> { "Close" }, shown[picked].Text);
+        }
     }
 
     private static string PortReportText(InstalledRecomp port, string kind, string details)
