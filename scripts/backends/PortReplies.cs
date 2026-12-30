@@ -27,6 +27,8 @@ public sealed class PortReply
         "fixed" => "Fixed",
         "waiting" => "Waiting for an Update",
         "question" => "Question",
+        "updated" => "Updated",
+        "needs-you" => "Needs You",
         _ => "Answered"
     };
 }

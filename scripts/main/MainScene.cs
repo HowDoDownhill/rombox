@@ -1968,7 +1968,7 @@ public partial class MainScene : Control
 
         foreach (PortReply reply in fresh)
         {
-            feed.Post($"{reply.Game}: {reply.StateName}", reply.Text, reply.State == "fixed" ? MessageKind.Done : MessageKind.Info);
+            feed.Post($"{reply.Game}: {reply.StateName}", reply.Text, reply.State is "fixed" or "updated" ? MessageKind.Done : MessageKind.Info);
         }
     }
 
