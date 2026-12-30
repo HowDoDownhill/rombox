@@ -121,7 +121,7 @@ public partial class MyRequestsPage : Control
     public void SetRecords(List<GameRequestRecord> newRecords)
     {
         records = newRecords ?? new List<GameRequestRecord>();
-        int waiting = records.Count(record => RequestStatus.FromServer(record.Status) == RequestState.Waiting);
+        int waiting = records.Count(record => panel.StateOf(record) == RequestState.Waiting);
         countLabel.Text = records.Count == 0
             ? ""
             : $"{records.Count} {(records.Count == 1 ? "request" : "requests")}" + (waiting > 0 ? $", {waiting} waiting for approval" : "");
@@ -158,7 +158,7 @@ public partial class MyRequestsPage : Control
         }
 
         RequestState? filter = Filters[filterIndex].State;
-        IEnumerable<GameRequestRecord> shown = records.Where(record => filter == null || RequestStatus.FromServer(record.Status) == filter);
+        IEnumerable<GameRequestRecord> shown = records.Where(record => filter == null || panel.StateOf(record) == filter);
 
         foreach (GameRequestRecord record in shown)
         {
@@ -265,7 +265,7 @@ public partial class MyRequestsPage : Control
 
             var facts = new VBoxContainer { CustomMinimumSize = new Vector2(400, 0), Alignment = BoxContainer.AlignmentMode.Center, MouseFilter = MouseFilterEnum.Ignore };
             facts.AddThemeConstantOverride("separation", 8);
-            RequestState state = RequestStatus.FromServer(record.Status);
+            RequestState state = panel.StateOf(record);
             facts.AddChild(Fact("Status", RequestStatus.Pill(state, 19)));
             if (record.CreatedAt.HasValue) facts.AddChild(Fact("Requested", RequestUi.Text(record.CreatedAt.Value.ToLocalTime().ToString("MMMM d, yyyy"), 21)));
             if (record.UpdatedAt.HasValue && record.CreatedAt.HasValue && (record.UpdatedAt.Value - record.CreatedAt.Value).TotalMinutes > 1)
@@ -289,7 +289,7 @@ public partial class MyRequestsPage : Control
 
         private async void LoadArt()
         {
-            RequestableGame game = await panel.FindGameAsync(record.Title);
+            RequestableGame game = await panel.FindGameAsync(record);
 
             if (game == null || !IsInstanceValid(this))
             {

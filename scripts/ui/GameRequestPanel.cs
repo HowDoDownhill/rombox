@@ -57,6 +57,7 @@ public partial class GameRequestPanel : UiPanel
     private readonly Dictionary<string, RequestableGame> detailsById = new Dictionary<string, RequestableGame>();
     private int discoverLoad;
     private int searchLoad;
+    private int requestOpening;
 
     // Sidebar
     private Button discoverNav;
@@ -559,7 +560,25 @@ public partial class GameRequestPanel : UiPanel
         if (game == null) return RequestState.None;
         if (game.InLibrary || LibraryConsolesFor(game).Count > 0) return RequestState.InLibrary;
         GameRequestRecord request = RequestFor(game);
-        return request == null ? RequestState.None : RequestStatus.FromServer(request.Status);
+        return request == null ? RequestState.None : StateOf(request);
+    }
+
+    // Where a request stands. The server can still call a game approved after it has arrived, so a
+    // game the library holds on the console asked for counts as added.
+    public RequestState StateOf(GameRequestRecord request)
+    {
+        RequestState state = RequestStatus.FromServer(request?.Status);
+        return IsOpen(state) && HasArrived(request) ? RequestState.Added : state;
+    }
+
+    public static bool IsOpen(RequestState state) => state == RequestState.Waiting || state == RequestState.Approved;
+
+    private bool HasArrived(GameRequestRecord request)
+    {
+        // A request without a console is never known to have arrived.
+        if (request.Platforms.Count == 0) return false;
+        List<GameSystem> held = LibraryConsolesFor(new RequestableGame { IgdbId = request.IgdbId, Title = request.Title, Platforms = request.Platforms });
+        return held.Any(system => LibraryGameIndex.IsSameConsole(system, request.Platforms[0]));
     }
 
     private LibraryGameIndex library;
@@ -611,14 +630,24 @@ public partial class GameRequestPanel : UiPanel
         return state == RequestState.None || state == RequestState.TurnedDown || state == RequestState.Cancelled;
     }
 
-    // The player's latest request for this game, matched by name: the server lists requests
-    // without their IGDB id.
+    // The player's request for this game: one still open, or else the latest.
     public GameRequestRecord RequestFor(RequestableGame game)
     {
         if (myRequests == null || game == null) return null;
+        var matches = myRequests.Where(request => IsRequestFor(request, game)).ToList();
+        return matches.FirstOrDefault(request => IsOpen(StateOf(request))) ?? matches.FirstOrDefault();
+    }
+
+    // Matched by IGDB id when the request carries one. Otherwise by name, for a game that came out on
+    // the console asked for: a phone game can share its name with the console one.
+    private bool IsRequestFor(GameRequestRecord request, RequestableGame game)
+    {
+        if (!string.IsNullOrEmpty(request.IgdbId) && !string.IsNullOrEmpty(game.IgdbId)) return request.IgdbId == game.IgdbId;
+        if (request.Platforms.Count > 0 && game.Platforms.Count > 0
+            && !request.Platforms.Any(platform => game.Platforms.Contains(platform) || RequestableConsolesFor(game).Any(console => console.SendAs == platform))) return false;
         string title = GameRequestsClient.SimplifyTitle(game.Title);
-        var matches = myRequests.Where(request => GameRequestsClient.SimplifyTitle(request.Title) == title).ToList();
-        return matches.FirstOrDefault(request => RequestStatus.FromServer(request.Status) != RequestState.Cancelled) ?? matches.FirstOrDefault();
+        // A name in another alphabet, or of signs alone, simplifies to nothing.
+        return title.Length > 0 ? GameRequestsClient.SimplifyTitle(request.Title) == title : request.Title == game.Title;
     }
 
     private Task<List<GameRequestRecord>> LoadMyRequestsAsync(bool fresh = false)
@@ -656,8 +685,29 @@ public partial class GameRequestPanel : UiPanel
         }
     }
 
-    // Finds a game by name for a request, which the server lists without its cover or IGDB id.
-    public Task<RequestableGame> FindGameAsync(string title)
+    // Finds a request's game: by its IGDB id when the request carries one, and by name otherwise.
+    // The server lists requests without their covers.
+    public async Task<RequestableGame> FindGameAsync(GameRequestRecord request)
+    {
+        if (!string.IsNullOrEmpty(request.IgdbId))
+        {
+            await lookupSlots.WaitAsync();
+
+            try
+            {
+                RequestableGame known = await GetDetailsAsync(new RequestableGame { IgdbId = request.IgdbId, Title = request.Title, Platforms = request.Platforms });
+                if (known != null) return known;
+            }
+            finally
+            {
+                lookupSlots.Release();
+            }
+        }
+
+        return await FindGameAsync(request.Title);
+    }
+
+    private Task<RequestableGame> FindGameAsync(string title)
     {
         string key = GameRequestsClient.SimplifyTitle(title);
         if (gamesByTitle.TryGetValue(key, out RequestableGame known)) return Task.FromResult(known);
@@ -803,10 +853,10 @@ public partial class GameRequestPanel : UiPanel
     private Card RequestCardFor(GameRequestRecord record)
     {
         var game = new RequestableGame { Title = record.Title, Platforms = record.Platforms };
-        var card = new RequestPosterCard(game, RowCoverWidth, RequestStatus.FromServer(record.Status)) { Payload = record };
+        var card = new RequestPosterCard(game, RowCoverWidth, StateOf(record)) { Payload = record };
         card.SetCoverSource(async () =>
         {
-            RequestableGame found = await FindGameAsync(record.Title);
+            RequestableGame found = await FindGameAsync(record);
             return found == null ? null : await Art.GetCoverAsync(found, RowCoverWidth * 2);
         });
         return card;
@@ -818,10 +868,14 @@ public partial class GameRequestPanel : UiPanel
         else if (card.Payload is RequestableGame game) OpenDetail(game);
     }
 
-    // Opens the page for a request's game, found by its name.
+    // Opens the page for a request's game. Moving to another page, or picking another request,
+    // before the game is found leaves the player where they are.
     public async void OpenRequest(GameRequestRecord record)
     {
-        RequestableGame game = await FindGameAsync(record.Title);
+        int ticket = ++requestOpening;
+        Page from = page;
+        RequestableGame game = await FindGameAsync(record);
+        if (ticket != requestOpening || !IsInstanceValid(this) || State == PanelState.Closed || State == PanelState.Closing || page != from) return;
         OpenDetail(game ?? new RequestableGame { Title = record.Title, Platforms = record.Platforms, HasDetails = true });
     }
 
@@ -878,9 +932,26 @@ public partial class GameRequestPanel : UiPanel
 
     private void QueryChanged()
     {
+        // An answer still on its way belongs to the old text.
+        searchLoad++;
         ShowQuery();
         typingTimer.Stop();
-        if (query.Trim().Length >= 2) typingTimer.Start();
+        string text = query.Trim();
+
+        if (text.Length < 2)
+        {
+            searchResults.Clear();
+            searchedQuery = null;
+            ShowQuery();
+        }
+        else if (text == searchedQuery)
+        {
+            searchStatus.Text = DescribeCount(searchResults.Cards.Count);
+        }
+        else
+        {
+            typingTimer.Start();
+        }
     }
 
     private async void Search(bool focusResults)
@@ -927,12 +998,15 @@ public partial class GameRequestPanel : UiPanel
         }
 
         searchHeading.Text = $"Search Results for \"{text}\"";
-        searchStatus.Text = results.Count == 0
-            ? "Nothing found. Try fewer words, or the game's original name."
-            : $"{results.Count} found";
+        searchStatus.Text = DescribeCount(results.Count);
 
         if ((focusResults || resultsHadFocus) && searchResults.Cards.Count > 0) searchResults.Focus();
         else if (resultsHadFocus) keys[0].GrabFocus();
+    }
+
+    private static string DescribeCount(int found)
+    {
+        return found == 0 ? "Nothing found. Try fewer words, or the game's original name." : $"{found} found";
     }
 
     // ---- Requesting -------------------------------------------------------------------------

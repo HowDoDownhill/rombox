@@ -46,6 +46,8 @@ RomBox never talks to ROMarr: ROMarr's key gives full control of it.
   approval", indigo for "Approved, being found", red for "Turned down", grey for "Cancelled". A
   game shows "In your library" when the library has a game with the same IGDB id, or when the
   request server lists it from RomM.
+- An approved request counts as "Added to the library" once the library holds the game on the console
+  asked for, even while the request server still calls it approved. An empty folder doesn't count.
 - Controller: the D-pad moves, A picks, B steps back a page and then closes, LB and RB step
   through the sidebar's pages, Y opens or clears the search, X deletes a letter while searching.
 - Code: `scripts/backends/GameRequestsClient.cs`, `scripts/ui/GameRequestPanel.cs` and the screens
@@ -114,13 +116,15 @@ itself. It reads:
 | `GET /api/games/recent?limit=` | Discover: New Releases (games released most recently) |
 | `GET /api/romm/recent?limit=` | Discover: Recently Added to the Library |
 | `GET /api/games/{igdb id}` | A game's page: screenshots and who made it |
-| `GET /api/request?limit=` | Your Requests and My Requests |
+| `GET /api/request?limit=&offset=` | Your Requests and My Requests, read 100 at a time |
 | `POST /api/request` | Sending a request. A 409 means someone already asked for that game. |
 | `GET /api/images/proxy?url=` | Covers and screenshots. IGDB pictures go through it. |
 
 Games carry `cover_url`, `summary`, `genres`, `platforms`, `release_date` and `rating`. Only the
 single-game endpoint adds `screenshots`, `companies` and `game_modes`. The request list has no
-IGDB id or cover, so RomBox finds each requested game by searching its exact name, three at a time.
+IGDB id or cover. RomBox writes the id into the request's description, "Requested from RomBox
+(IGDB 673)", and reads it back from there. A request without one is found by searching its exact
+name. RomBox looks up three at a time.
 A request sent from RomBox includes the game's details in `game_data`, which fills the server's
 own game list.
 

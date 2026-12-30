@@ -22,7 +22,8 @@ public class LibraryGameIndex
                 continue;
             }
 
-            foreach (Game game in games.Where(game => !game.MissingFromFs))
+            // An empty folder left by an import that failed is listed as a game of no size.
+            foreach (Game game in games.Where(game => !game.MissingFromFs && game.FileSizeBytes > 0))
             {
                 Add(byLibraryId, game.Id, system);
 

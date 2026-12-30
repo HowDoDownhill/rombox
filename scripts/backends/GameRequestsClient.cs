@@ -39,6 +39,8 @@ public class GameRequestRecord
 {
     public string Id { get; set; } = "";
     public string Title { get; set; } = "";
+    // The game's IGDB id, when the request was sent with it. Empty for any other.
+    public string IgdbId { get; set; } = "";
     public string Status { get; set; } = "";
     public List<string> Platforms { get; set; } = new List<string>();
     public DateTime? CreatedAt { get; set; }
@@ -406,9 +408,9 @@ public class GameRequestsClient
             try
             {
                 using JsonDocument document = JsonDocument.Parse(body);
-                if (document.RootElement.TryGetProperty("user", out JsonElement user) && user.TryGetProperty("username", out JsonElement name))
+                if (document.RootElement.ValueKind == JsonValueKind.Object && document.RootElement.TryGetProperty("user", out JsonElement user))
                 {
-                    shownName = name.GetString() ?? username;
+                    shownName = ReadString(user, "username") ?? username;
                 }
             }
             catch (JsonException)
@@ -417,7 +419,7 @@ public class GameRequestsClient
 
             return (true, $"Signed in as {shownName}.", false);
         }
-        catch (Exception exception) when (exception is HttpRequestException || exception is TaskCanceledException)
+        catch (Exception exception) when (IsConnectionProblem(exception))
         {
             return (false, "Couldn't reach the request server. Check the address.", false);
         }
@@ -446,6 +448,11 @@ public class GameRequestsClient
     // or has run out.
     private async Task<(HttpStatusCode Status, string Body)> SendAsync(HttpMethod method, string path, object jsonBody = null)
     {
+        if (string.IsNullOrEmpty(baseUrl))
+        {
+            throw new GameRequestsException("Enter the request server's address.");
+        }
+
         for (int attempt = 0; attempt < 2; attempt++)
         {
             if (string.IsNullOrEmpty(sessionCookie))
@@ -477,19 +484,9 @@ public class GameRequestsClient
                 request.Content = new StringContent(JsonSerializer.Serialize(jsonBody), Encoding.UTF8, "application/json");
             }
 
-            HttpResponseMessage response;
-
             try
             {
-                response = await httpClient.SendAsync(request);
-            }
-            catch (Exception exception) when (exception is HttpRequestException || exception is TaskCanceledException)
-            {
-                throw new GameRequestsException("Couldn't reach the request server.");
-            }
-
-            using (response)
-            {
+                using HttpResponseMessage response = await httpClient.SendAsync(request);
                 string body = await response.Content.ReadAsStringAsync();
 
                 if (response.StatusCode == HttpStatusCode.Unauthorized && attempt == 0)
@@ -501,9 +498,20 @@ public class GameRequestsClient
 
                 return (response.StatusCode, body);
             }
+            catch (Exception exception) when (IsConnectionProblem(exception))
+            {
+                throw new GameRequestsException("Couldn't reach the request server.");
+            }
         }
 
         throw new GameRequestsException("The request server didn't accept your sign-in.");
+    }
+
+    // The connection failed, timed out, was cut off part way, or the address isn't a usable one.
+    private static bool IsConnectionProblem(Exception exception)
+    {
+        return exception is HttpRequestException || exception is TaskCanceledException || exception is System.IO.IOException
+            || exception is InvalidOperationException || exception is UriFormatException;
     }
 
     // The server answers from the games it has stored whenever five of them mention the words
@@ -519,17 +527,33 @@ public class GameRequestsClient
         text = (text ?? "").Trim();
         Task<List<RequestableGame>> storedSearch = SearchServerAsync(text, 60);
         Task<List<RequestableGame>> igdbSearch = SearchServerAsync(text + AskIgdb, 100);
-        await Task.WhenAll(storedSearch, igdbSearch);
+
+        try
+        {
+            await Task.WhenAll(storedSearch, igdbSearch);
+        }
+        catch (GameRequestsException) when (storedSearch.IsCompletedSuccessfully || igdbSearch.IsCompletedSuccessfully)
+        {
+            // One of the two answered, and its games are worth showing.
+        }
 
         // A stored game that only mentions the words in its description is left out.
-        var found = igdbSearch.Result.Concat(storedSearch.Result.Where(game => GameSearchRanking.MatchesName(text, game.Title))).ToList();
+        List<RequestableGame> igdbGames = igdbSearch.IsCompletedSuccessfully ? igdbSearch.Result : new List<RequestableGame>();
+        List<RequestableGame> storedGames = storedSearch.IsCompletedSuccessfully ? storedSearch.Result : new List<RequestableGame>();
+        var found = igdbGames.Concat(storedGames.Where(game => GameSearchRanking.MatchesName(text, game.Title))).ToList();
         int lastSpace = text.LastIndexOf(' ');
 
         // IGDB finds whole words only. With the last word half typed, search for the words before it.
         if (lastSpace >= 2 && found.Count(game => GameSearchRanking.MatchesName(text, game.Title)) < EnoughNameMatches)
         {
-            List<RequestableGame> wider = await SearchServerAsync(text.Substring(0, lastSpace).TrimEnd() + AskIgdb, 100);
-            found.AddRange(wider.Where(game => GameSearchRanking.MatchesName(text, game.Title)));
+            try
+            {
+                List<RequestableGame> wider = await SearchServerAsync(text.Substring(0, lastSpace).TrimEnd() + AskIgdb, 100);
+                found.AddRange(wider.Where(game => GameSearchRanking.MatchesName(text, game.Title)));
+            }
+            catch (GameRequestsException) when (found.Count > 0)
+            {
+            }
         }
 
         return found.GroupBy(game => string.IsNullOrEmpty(game.IgdbId) ? game.Title : game.IgdbId).Select(copies => copies.First()).ToList();
@@ -545,7 +569,7 @@ public class GameRequestsClient
         }
 
         var games = new List<RequestableGame>();
-        using JsonDocument document = JsonDocument.Parse(body);
+        using JsonDocument document = ParseAnswer(body);
 
         if (!document.RootElement.TryGetProperty("hits", out JsonElement hits) || hits.ValueKind != JsonValueKind.Array)
         {
@@ -554,7 +578,7 @@ public class GameRequestsClient
 
         foreach (JsonElement hit in hits.EnumerateArray())
         {
-            JsonElement game = hit.TryGetProperty("document", out JsonElement inner) ? inner : hit;
+            JsonElement game = hit.ValueKind == JsonValueKind.Object && hit.TryGetProperty("document", out JsonElement inner) ? inner : hit;
             RequestableGame parsed = ReadGame(game);
 
             if (parsed != null)
@@ -601,12 +625,7 @@ public class GameRequestsClient
     private static List<RequestableGame> ParseGameList(string body)
     {
         var games = new List<RequestableGame>();
-        using JsonDocument document = TryParse(body);
-
-        if (document == null)
-        {
-            return games;
-        }
+        using JsonDocument document = ParseAnswer(body);
 
         foreach (string name in new[] { "games", "items" })
         {
@@ -693,7 +712,7 @@ public class GameRequestsClient
             using HttpResponseMessage response = await httpClient.SendAsync(request);
             return response.IsSuccessStatusCode ? await response.Content.ReadAsByteArrayAsync() : null;
         }
-        catch (Exception exception) when (exception is HttpRequestException || exception is TaskCanceledException)
+        catch (Exception exception) when (IsConnectionProblem(exception))
         {
             return null;
         }
@@ -787,7 +806,7 @@ public class GameRequestsClient
             igdb_id = game.IgdbId,
             platforms,
             priority = "medium",
-            description = "Requested from RomBox",
+            description = DescriptionFor(game.IgdbId),
             game_data = new
             {
                 title = game.Title,
@@ -803,7 +822,7 @@ public class GameRequestsClient
         });
 
         using JsonDocument document = TryParse(body);
-        JsonElement root = document?.RootElement ?? default;
+        JsonElement root = document != null && document.RootElement.ValueKind == JsonValueKind.Object ? document.RootElement : default;
 
         if (status == HttpStatusCode.Conflict)
         {
@@ -812,11 +831,16 @@ public class GameRequestsClient
 
         if ((int)status >= 300)
         {
-            string error = document != null ? ReadString(root, "error") : null;
+            string error = ReadString(root, "error");
             return new GameRequestResult { Sent = false, Message = error ?? $"The request didn't go through ({(int)status})." };
         }
 
-        string requestStatus = document != null && root.TryGetProperty("request", out JsonElement request) ? ReadString(request, "status") ?? "" : "";
+        if (root.ValueKind != JsonValueKind.Object || !root.TryGetProperty("request", out JsonElement request))
+        {
+            throw new GameRequestsException(UnreadableAnswer);
+        }
+
+        string requestStatus = ReadString(request, "status") ?? "";
         return new GameRequestResult
         {
             Sent = true,
@@ -827,9 +851,44 @@ public class GameRequestsClient
         };
     }
 
+    // The server's request list leaves out the IGDB id and gives back the description, so the id
+    // travels in there. Two games of the same name stay apart that way.
+    private const string DescriptionStart = "Requested from RomBox";
+
+    public static string DescriptionFor(string igdbId)
+    {
+        return long.TryParse(igdbId, out long id) && id > 0 ? $"{DescriptionStart} (IGDB {id})" : DescriptionStart;
+    }
+
+    public static string IgdbIdFrom(string description)
+    {
+        var match = System.Text.RegularExpressions.Regex.Match(description ?? "", @"^Requested from RomBox \(IGDB ([0-9]+)\)");
+        return match.Success ? match.Groups[1].Value : "";
+    }
+
+    private const int RequestsPerPage = 100;
+    private const int MostRequestPages = 20;
+
+    // Every request the player has made, newest first.
     public async Task<List<GameRequestRecord>> MyRequestsAsync()
     {
-        var (status, body) = await SendAsync(HttpMethod.Get, "/api/request?limit=50");
+        var records = new List<GameRequestRecord>();
+        var seen = new HashSet<string>();
+
+        for (int page = 0; page < MostRequestPages; page++)
+        {
+            List<GameRequestRecord> found = await ReadRequestsPageAsync(page * RequestsPerPage);
+            // A request sent while the pages are read moves the rest along by one.
+            records.AddRange(found.Where(record => record.Id.Length == 0 || seen.Add(record.Id)));
+            if (found.Count < RequestsPerPage) break;
+        }
+
+        return records;
+    }
+
+    private async Task<List<GameRequestRecord>> ReadRequestsPageAsync(int offset)
+    {
+        var (status, body) = await SendAsync(HttpMethod.Get, $"/api/request?limit={RequestsPerPage}&offset={offset}");
 
         if (status != HttpStatusCode.OK)
         {
@@ -837,7 +896,7 @@ public class GameRequestsClient
         }
 
         var records = new List<GameRequestRecord>();
-        using JsonDocument document = JsonDocument.Parse(body);
+        using JsonDocument document = ParseAnswer(body);
 
         if (!document.RootElement.TryGetProperty("requests", out JsonElement requests) || requests.ValueKind != JsonValueKind.Array)
         {
@@ -850,6 +909,7 @@ public class GameRequestsClient
             {
                 Id = ReadString(request, "id") ?? "",
                 Title = ReadString(request, "title") ?? "",
+                IgdbId = IgdbIdFrom(ReadString(request, "description")),
                 Status = ReadString(request, "status") ?? "",
                 Platforms = ReadNames(request, "platforms"),
                 CreatedAt = DateTime.TryParse(ReadString(request, "created_at"), out DateTime created) ? created : null,
@@ -872,6 +932,22 @@ public class GameRequestsClient
             "cancelled" => "Cancelled",
             _ => string.IsNullOrEmpty(status) ? "Unknown" : char.ToUpperInvariant(status[0]) + status.Substring(1)
         };
+    }
+
+    private const string UnreadableAnswer = "The request server sent something RomBox couldn't read.";
+
+    // The server's answer as a JSON object. A proxy in front of it can answer with a web page.
+    private static JsonDocument ParseAnswer(string body)
+    {
+        JsonDocument document = TryParse(body);
+
+        if (document?.RootElement.ValueKind == JsonValueKind.Object)
+        {
+            return document;
+        }
+
+        document?.Dispose();
+        throw new GameRequestsException(UnreadableAnswer);
     }
 
     private static JsonDocument TryParse(string body)
@@ -906,7 +982,7 @@ public class GameRequestsClient
     {
         var names = new List<string>();
 
-        if (!element.TryGetProperty(name, out JsonElement list))
+        if (element.ValueKind != JsonValueKind.Object || !element.TryGetProperty(name, out JsonElement list))
         {
             return names;
         }

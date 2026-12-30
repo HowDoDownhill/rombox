@@ -222,7 +222,7 @@ public partial class GameRequestDetailPage : Control
 
         // A game in the library can still be requested for a console it isn't there on.
         bool inLibrary = state == RequestState.InLibrary;
-        bool hasOpenRequest = panel.RequestFor(game) is GameRequestRecord request && !GameRequestPanel.CanRequest(RequestStatus.FromServer(request.Status));
+        bool hasOpenRequest = panel.RequestFor(game) is GameRequestRecord request && GameRequestPanel.IsOpen(panel.StateOf(request));
         bool canRequest = !string.IsNullOrEmpty(game.IgdbId)
             && (inLibrary ? !hasOpenRequest && panel.ConsolesToRequest(game).Count > 0 : hasConsole && GameRequestPanel.CanRequest(state));
         requestButton.Visible = canRequest;
@@ -261,7 +261,7 @@ public partial class GameRequestDetailPage : Control
         var row = new HBoxContainer();
         row.AddThemeConstantOverride("separation", 20);
         Label nameLabel = RequestUi.Text(name, 21, "CaptionLabel");
-        nameLabel.CustomMinimumSize = new Vector2(140, 0);
+        nameLabel.CustomMinimumSize = new Vector2(160, 0);
         nameLabel.SizeFlagsVertical = SizeFlags.ShrinkBegin;
         row.AddChild(nameLabel);
         Label valueLabel = RequestUi.Text(value, 21, null, true);

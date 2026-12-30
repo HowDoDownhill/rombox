@@ -180,7 +180,7 @@ public static class RequestConsoles
         "PlayStation", "PlayStation 2", "PlayStation 3", "PlayStation 4", "PlayStation 5",
         "PlayStation Portable", "PlayStation Vita", "SG-1000", "Sega 32X", "Sega CD", "Sega Game Gear",
         "Sega Master System/Mark III", "Sega Mega Drive/Genesis", "Sega Saturn", "Sharp X68000",
-        "Sinclair ZX81", "Super Famicom", "Super Nintendo Entertainment System",
+        "Sinclair ZX81", "Super Famicom", "Super Nintendo Entertainment System", "TurboGrafx-16",
         "Turbografx-16/PC Engine CD", "Vectrex", "Virtual Boy", "Wii", "Wii U", "Windows", "WonderSwan",
         "WonderSwan Color", "Xbox", "Xbox 360", "ZX Spectrum"
     }.Select(Fold));
