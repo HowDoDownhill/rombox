@@ -85,7 +85,7 @@ public partial class MyRequestsPage : Control
         };
         list = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill };
         list.AddThemeConstantOverride("separation", 18);
-        var content = Ui.Pad(list, 8, 8, 8, 40);
+        var content = Ui.Pad(list, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom, 40);
         scroll.AddChild(content);
         FocusScroller.KeepVisible(scroll, content, 24, vertical: true);
         column.AddChild(scroll);

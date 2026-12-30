@@ -50,14 +50,18 @@ public partial class ReleasePickerPopup : UiPanel
         {
             FollowFocus = true,
             HorizontalScrollMode = ScrollContainer.ScrollMode.Disabled,
-            CustomMinimumSize = new Vector2(420, 0)
+            CustomMinimumSize = new Vector2(ListWidth, 0)
         };
         scrollContainer.SizeFlagsVertical = SizeFlags.ExpandFill;
-        vbox.AddChild(scrollContainer);
+        // The list reaches past its place on every side by the room its raised selection needs, so its
+        // entries stay in line with the texts above.
+        MarginContainer scrollFrame = Ui.Pad(scrollContainer, -Ui.SelectionRoom, -Ui.SelectionRoom, -Ui.SelectionRoom, -Ui.SelectionRoom);
+        scrollFrame.SizeFlagsVertical = SizeFlags.ExpandFill;
+        vbox.AddChild(scrollFrame);
 
         releaseListContainer = new VBoxContainer();
         releaseListContainer.SizeFlagsHorizontal = SizeFlags.ExpandFill;
-        scrollContainer.AddChild(releaseListContainer);
+        scrollContainer.AddChild(Ui.Pad(releaseListContainer, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom));
 
         optionCheck = new CheckBox { Visible = false, CustomMinimumSize = new Vector2(400, 40) };
         vbox.AddChild(optionCheck);
@@ -191,10 +195,12 @@ public partial class ReleasePickerPopup : UiPanel
         }
     }
 
+    private const float ListWidth = 420 + 2 * Ui.SelectionRoom;
+
     private void UpdateScrollHeight(int entryCount)
     {
         float height = Mathf.Clamp(entryCount * 48, 0, 480);
-        scrollContainer.CustomMinimumSize = new Vector2(420, height);
+        scrollContainer.CustomMinimumSize = new Vector2(ListWidth, entryCount == 0 ? 0 : height + 2 * Ui.SelectionRoom);
     }
 
     public override bool HandleInput(InputEvent @event)

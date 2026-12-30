@@ -89,7 +89,7 @@ public partial class GameRequestPlatformDialog : Control
         };
         platformList = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill };
         platformList.AddThemeConstantOverride("separation", 4);
-        var listPad = Ui.Pad(platformList, 6, 6, 6, 6);
+        var listPad = Ui.Pad(platformList, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom);
         platformScroll.AddChild(listPad);
         FocusScroller.KeepVisible(platformScroll, listPad, 12, vertical: true);
         body.AddChild(platformScroll);
@@ -138,7 +138,7 @@ public partial class GameRequestPlatformDialog : Control
             AddRow(panel.IsPlayable(console) ? console.Name : console.Name + " (no emulator yet)", console.SendAs);
         }
 
-        platformScroll.CustomMinimumSize = new Vector2(0, Math.Min(rows.Count, VisibleRows) * (RowHeight + 4) + 12);
+        platformScroll.CustomMinimumSize = new Vector2(0, Math.Min(rows.Count, VisibleRows) * (RowHeight + 4) + 2 * Ui.SelectionRoom);
         Visible = true;
         LoadArt(game);
 

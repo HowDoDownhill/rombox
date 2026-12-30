@@ -144,11 +144,14 @@ public partial class SetupWizard : Control
             HorizontalScrollMode = ScrollContainer.ScrollMode.Disabled,
             FollowFocus = true
         };
-        column.AddChild(scroll);
+        // The controls stay in line with the texts above, with room inside the list for the raised selection.
+        MarginContainer scrollFrame = Ui.Pad(scroll, -Ui.SelectionRoom, -Ui.SelectionRoom, -Ui.SelectionRoom, -Ui.SelectionRoom);
+        scrollFrame.SizeFlagsVertical = SizeFlags.ExpandFill;
+        column.AddChild(scrollFrame);
 
         content = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill };
         content.AddThemeConstantOverride("separation", 10);
-        scroll.AddChild(content);
+        scroll.AddChild(Ui.Pad(content, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom));
 
         statusLabel = new Label { ThemeTypeVariation = "MutedLabel", AutowrapMode = TextServer.AutowrapMode.WordSmart };
         column.AddChild(statusLabel);

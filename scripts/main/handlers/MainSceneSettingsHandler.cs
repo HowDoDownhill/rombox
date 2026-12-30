@@ -17,6 +17,9 @@ public class MainSceneSettingsHandler
         this.appInstance = appInstance;
     }
 
+    // Each settings row has a margin of 5 of its own, which is the rest of the room its raised selection needs.
+    private const int RowRoom = Ui.SelectionRoom - 5;
+
     public Control SectionsTree => mainScene.settingsSectionsTree;
 
     public Control OptionsContainer => mainScene.sectionOptionsContainer;
@@ -279,7 +282,7 @@ public class MainSceneSettingsHandler
         };
         formContainer.AddChild(scrollContainer);
         var vbox = new VBoxContainer { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill };
-        scrollContainer.AddChild(vbox);
+        scrollContainer.AddChild(Ui.Pad(vbox, RowRoom, RowRoom, RowRoom, RowRoom));
         mainScene.sectionOptionsContainer.AddChild(formContainer);
 
         var config = appInstance.configManager;
@@ -417,7 +420,7 @@ public class MainSceneSettingsHandler
 
         VBoxContainer vbox = new VBoxContainer();
         vbox.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
-        scrollContainer.AddChild(vbox);
+        scrollContainer.AddChild(Ui.Pad(vbox, RowRoom, RowRoom, RowRoom, RowRoom));
         mainScene.sectionOptionsContainer.AddChild(formContainer);
 
         HBoxContainer libraryBox = new HBoxContainer();
@@ -705,7 +708,7 @@ public class MainSceneSettingsHandler
 
         VBoxContainer vbox = new VBoxContainer();
         vbox.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
-        scrollContainer.AddChild(vbox);
+        scrollContainer.AddChild(Ui.Pad(vbox, RowRoom, RowRoom, RowRoom, RowRoom));
         mainScene.sectionOptionsContainer.AddChild(formContainer);
 
         ConfigManager config = appInstance.configManager;
@@ -820,7 +823,7 @@ public class MainSceneSettingsHandler
 
         VBoxContainer vbox = new VBoxContainer();
         vbox.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
-        scrollContainer.AddChild(vbox);
+        scrollContainer.AddChild(Ui.Pad(vbox, RowRoom, RowRoom, RowRoom, RowRoom));
         mainScene.sectionOptionsContainer.AddChild(formContainer);
 
         HBoxContainer viewFieldBox = new HBoxContainer();
@@ -1017,7 +1020,7 @@ public class MainSceneSettingsHandler
 
         VBoxContainer vbox = new VBoxContainer();
         vbox.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
-        scrollContainer.AddChild(vbox);
+        scrollContainer.AddChild(Ui.Pad(vbox, RowRoom, RowRoom, RowRoom, RowRoom));
         mainScene.sectionOptionsContainer.AddChild(formContainer);
 
         HBoxContainer controllerSetupBox = new HBoxContainer();
@@ -1195,7 +1198,7 @@ public class MainSceneSettingsHandler
 
         VBoxContainer vbox = new VBoxContainer();
         vbox.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
-        scrollContainer.AddChild(vbox);
+        scrollContainer.AddChild(Ui.Pad(vbox, RowRoom, RowRoom, RowRoom, RowRoom));
         mainScene.sectionOptionsContainer.AddChild(formContainer);
 
 

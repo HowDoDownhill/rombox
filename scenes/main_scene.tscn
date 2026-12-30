@@ -95,7 +95,7 @@ backgroundRect = NodePath("Background")
 mainVBoxContainer = NodePath("Background/VBoxContainer")
 startMenuPanel = NodePath("Background/StartMenuPanel")
 settingsMenuContainer = NodePath("Background/VBoxContainer/SettingsMenuContainer")
-settingsSectionsTree = NodePath("Background/VBoxContainer/SettingsMenuContainer/HBoxContainer/SettingsTreePanel/MarginContainer/SettingsSectionsScroll/SettingsSections")
+settingsSectionsTree = NodePath("Background/VBoxContainer/SettingsMenuContainer/HBoxContainer/SettingsTreePanel/MarginContainer/SettingsSectionsScroll/SelectionRoom/SettingsSections")
 sectionOptionsContainer = NodePath("Background/VBoxContainer/SettingsMenuContainer/HBoxContainer/Panel/MarginContainer/SectionOptions")
 
 [node name="Background" type="ColorRect" parent="." unique_id=586301297]
@@ -401,17 +401,26 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
 
 [node name="SettingsSectionsScroll" type="ScrollContainer" parent="Background/VBoxContainer/SettingsMenuContainer/HBoxContainer/SettingsTreePanel/MarginContainer" unique_id=2021569589]
 layout_mode = 2
 horizontal_scroll_mode = 0
 follow_focus = true
 
-[node name="SettingsSections" type="VBoxContainer" parent="Background/VBoxContainer/SettingsMenuContainer/HBoxContainer/SettingsTreePanel/MarginContainer/SettingsSectionsScroll" unique_id=2021569588]
+[node name="SelectionRoom" type="MarginContainer" parent="Background/VBoxContainer/SettingsMenuContainer/HBoxContainer/SettingsTreePanel/MarginContainer/SettingsSectionsScroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="SettingsSections" type="VBoxContainer" parent="Background/VBoxContainer/SettingsMenuContainer/HBoxContainer/SettingsTreePanel/MarginContainer/SettingsSectionsScroll/SelectionRoom" unique_id=2021569588]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 3
@@ -428,10 +437,10 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
+theme_override_constants/margin_left = 0
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 0
+theme_override_constants/margin_bottom = 0
 
 [node name="SectionOptions" type="VBoxContainer" parent="Background/VBoxContainer/SettingsMenuContainer/HBoxContainer/Panel/MarginContainer" unique_id=1529244001]
 layout_mode = 2

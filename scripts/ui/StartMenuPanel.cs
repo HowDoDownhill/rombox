@@ -83,8 +83,8 @@ public partial class StartMenuPanel : UiPanel
 
     private ScrollContainer optionsScroll;
 
-    // The scrolling area runs the panel's full width and the options sit in from its sides, so
-    // the raised selection around an option keeps its rounded corners and shadow.
+    // The scrolling area runs the panel's full width and the options sit in from its sides, top and
+    // bottom, so the raised selection around an option keeps its rounded corners and shadow.
     private void GiveSelectionRoom()
     {
         optionsScroll = optionsList?.GetParent() as ScrollContainer;
@@ -94,13 +94,13 @@ public partial class StartMenuPanel : UiPanel
         int right = outer.GetThemeConstant("margin_right");
         outer.AddThemeConstantOverride("margin_left", 0);
         outer.AddThemeConstantOverride("margin_right", 0);
+        outer.AddThemeConstantOverride("margin_top", outer.GetThemeConstant("margin_top") - Ui.SelectionRoom);
+        outer.AddThemeConstantOverride("margin_bottom", outer.GetThemeConstant("margin_bottom") - Ui.SelectionRoom);
 
-        var inner = new MarginContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill, SizeFlagsVertical = SizeFlags.ExpandFill };
-        inner.AddThemeConstantOverride("margin_left", left);
-        inner.AddThemeConstantOverride("margin_right", right);
         optionsScroll.RemoveChild(optionsList);
+        MarginContainer inner = Ui.Pad(optionsList, left, Ui.SelectionRoom, right, Ui.SelectionRoom);
+        inner.SizeFlagsVertical = SizeFlags.ExpandFill;
         optionsScroll.AddChild(inner);
-        inner.AddChild(optionsList);
     }
 
     private void AddBackdrop()
@@ -116,7 +116,7 @@ public partial class StartMenuPanel : UiPanel
     {
         if (optionsScroll != null)
         {
-            FocusScroller.KeepVisible(optionsScroll, optionsList, FocusedOptionMargin, vertical: true);
+            FocusScroller.KeepVisible(optionsScroll, optionsList.GetParent<Control>(), FocusedOptionMargin, vertical: true);
         }
     }
 
