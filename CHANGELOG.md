@@ -1,3 +1,10 @@
+RomBox - Version 1.6.32 Changelog
+
+🐛 Fixes
+
+    Text Entry: The text box grows with what you type.
+    Port Reports: Cancel in the details box goes back. It used to send the report.
+
 RomBox - Version 1.6.31 Changelog
 
 ✨ New Features

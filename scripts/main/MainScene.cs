@@ -1876,16 +1876,29 @@ public partial class MainScene : Control
 
         (string kind, string label) = PortReportKinds[kindIndex];
         string details = "";
-        int next = await overlays.ChooseAsync(label, new List<string> { "Send", "Add Details" });
 
-        if (next < 0)
+        // Done in the text box sends the report. Cancel there comes back to this choice.
+        while (true)
         {
-            return;
-        }
+            int next = await overlays.ChooseAsync(label, new List<string> { "Send", "Add Details" });
 
-        if (next == 1)
-        {
-            details = await overlays.PromptAsync("Details") ?? "";
+            if (next < 0)
+            {
+                return;
+            }
+
+            if (next == 0)
+            {
+                break;
+            }
+
+            string typed = await overlays.PromptAsync("Details");
+
+            if (typed != null)
+            {
+                details = typed;
+                break;
+            }
         }
 
         bool sent = await appInstance.rommApi.AddRomNoteAsync(game.Id, $"Port report: {label}, {DateTime.Now:yyyy-MM-dd HH:mm:ss}", PortReportText(port, kind, details), new[] { "rombox-port-report", kind, port.Id });
