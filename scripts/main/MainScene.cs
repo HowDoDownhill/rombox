@@ -284,10 +284,10 @@ public partial class MainScene : Control
                 startMenuPanel.recompSettingsButton.Pressed += OnRecompSettingsPressed;
             }
 
-            if (startMenuPanel.removeRecompButton != null)
+            if (startMenuPanel.getRecompButton != null)
             {
                 reportRecompButton = new Button { Text = "Report on This Port", ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
-                startMenuPanel.removeRecompButton.AddSibling(reportRecompButton);
+                startMenuPanel.getRecompButton.AddSibling(reportRecompButton);
                 reportRecompButton.Pressed += OnReportRecompPressed;
 
                 portRepliesButton = new Button { Text = "Report Replies", ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
@@ -1120,6 +1120,7 @@ public partial class MainScene : Control
                 GD.Print("[Report] sent: " + await appInstance.rommApi.AddRomNoteAsync(GameListHandler.currentlySelectedGame.Id, $"Port report: Test, {DateTime.Now:yyyy-MM-dd HH:mm:ss}",
                     PortReportText(new InstalledRecomp { Id = "test-kit", ReleaseTag = "v0" }, "test", "sent by a test run"), new[] { "rombox-port-report", "test", "test-kit" }));
                 break;
+            case "text-prompt": _ = overlays.PromptAsync("Details", CaptureArgument("--ui-capture-text=") ?? ""); break;
             case "title-update":
                 // Gets the selected game's title update, as a port that lacks it does.
                 GD.Print("[Capture] title update started: " + await DownloadHandler.DownloadTitleUpdateAsync(GameListHandler.currentlySelectedGame, inPlace => GD.Print("[Capture] title update in place: " + inPlace)));

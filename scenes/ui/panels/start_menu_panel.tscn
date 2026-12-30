@@ -140,11 +140,6 @@ theme_type_variation = &"ListButton"
 layout_mode = 2
 text = "Refresh Current System"
 
-[node name="RefreshRecompsButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
-theme_type_variation = &"ListButton"
-layout_mode = 2
-text = "Refresh Ports"
-
 [node name="RequestGameButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
 visible = false
 theme_type_variation = &"ListButton"
@@ -163,6 +158,11 @@ layout_mode = 2
 text = "Choose the Program That Starts This Game"
 clip_text = true
 text_overrun_behavior = 3
+
+[node name="PortsHeading" type="Label" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
+theme_type_variation = &"CaptionLabel"
+layout_mode = 2
+text = "Ports"
 
 [node name="PlayWithButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
 visible = false
@@ -186,6 +186,11 @@ visible = false
 theme_type_variation = &"ListButton"
 layout_mode = 2
 text = "Remove a Port"
+
+[node name="RefreshRecompsButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
+theme_type_variation = &"ListButton"
+layout_mode = 2
+text = "Refresh Ports"
 
 [node name="PlayTogetherHeading" type="Label" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
 theme_type_variation = &"CaptionLabel"

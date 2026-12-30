@@ -5,6 +5,10 @@ RomBox - Version 1.6.32 Changelog
     Report Replies: Answers to your port reports show up in the message feed and under Report Replies in the Start menu.
     Title Updates: When a port needs a game's title update, RomBox downloads it from your server and starts the port.
 
+🔧 Changes
+
+    Start Menu: Ports have their own section.
+
 🐛 Fixes
 
     Text Entry: The text box grows with what you type.
