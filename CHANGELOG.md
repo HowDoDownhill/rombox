@@ -3,6 +3,7 @@ RomBox - Version 1.6.32 Changelog
 ✨ New Features
 
     Report Replies: Answers to your port reports show up in the message feed and under Report Replies in the Start menu.
+    Title Updates: When a port needs a game's title update, RomBox downloads it from your server and starts the port.
 
 🐛 Fixes
 

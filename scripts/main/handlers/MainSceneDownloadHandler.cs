@@ -207,6 +207,152 @@ public class MainSceneDownloadHandler
         return true;
     }
 
+    // Gets the title update files the server has beside a downloaded game and this device lacks.
+    // onFinished hears whether they are in place. False when there is nothing to get.
+    public async System.Threading.Tasks.Task<bool> DownloadTitleUpdateAsync(Game game, System.Action<bool> onFinished)
+    {
+        if (game == null || !gamesBeingAskedAbout.Add(game.Id))
+        {
+            return false;
+        }
+
+        try
+        {
+            await TakeCurrentFilesAsync(game);
+
+            if (!GodotObject.IsInstanceValid(mainScene) || !mainScene.IsInsideTree() || !RomLocation.IsFolderGame(game))
+            {
+                return false;
+            }
+
+            string gameFolder = RomLocation.FolderFor(appInstance.configManager, game);
+            string systemFolder = System.IO.Path.GetDirectoryName(gameFolder);
+            string updatePrefix = LocalLibraryScanner.GameUpdateFolderName + "/";
+            string stagingFolder = System.IO.Path.Combine(systemFolder, StagingFolderPrefix(game) + System.Guid.NewGuid().ToString("N"));
+            string stagedUpdateFolder = System.IO.Path.Combine(stagingFolder, LocalLibraryScanner.GameUpdateFolderName) + System.IO.Path.DirectorySeparatorChar;
+            var parts = new System.Collections.Generic.List<DownloadManager.DownloadPart>();
+
+            foreach (RomFile file in game.Files)
+            {
+                string pathInside = RomLocation.Normalized(PathInsideGame(game, file));
+                string stagedPath = System.IO.Path.GetFullPath(System.IO.Path.Combine(stagingFolder, pathInside));
+
+                if (pathInside.StartsWith(updatePrefix, System.StringComparison.OrdinalIgnoreCase)
+                    && stagedPath.StartsWith(stagedUpdateFolder, System.StringComparison.OrdinalIgnoreCase)
+                    && !System.IO.File.Exists(System.IO.Path.Combine(gameFolder, pathInside)))
+                {
+                    parts.Add(new DownloadManager.DownloadPart { Url = appInstance.rommApi.GetRomFileContentUrl(game, file), DestinationPath = stagedPath });
+                }
+            }
+
+            if (parts.Count == 0)
+            {
+                return false;
+            }
+
+            // Discs downloaded before the server kept the game in a folder of its own.
+            System.Collections.Generic.List<string> looseFiles = System.IO.Directory.Exists(gameFolder)
+                ? new System.Collections.Generic.List<string>()
+                : game.Files
+                    .Where(file => PathInsideGame(game, file) == file.FileName)
+                    .Select(file => System.IO.Path.Combine(systemFolder, file.FileName))
+                    .Where(System.IO.File.Exists)
+                    .ToList();
+
+            RemoveAbandonedDownloads(systemFolder, game);
+
+            foreach (DownloadManager.DownloadPart part in parts)
+            {
+                System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(part.DestinationPath));
+            }
+
+            string entryName = parts[0].DestinationPath.GetFile() + ".part";
+            GD.Print($"Downloading the title update of {game.Name}: {parts.Count} file(s)");
+
+            appInstance.downloadManager.DownloadFiles(entryName, parts, stagingFolder, appInstance.rommApi.GetAuthHeaders(), (_) =>
+                System.Threading.Tasks.Task.Run(() =>
+                {
+                    bool inPlace = MoveTitleUpdateIntoPlace(stagingFolder, gameFolder, looseFiles);
+
+                    Callable.From(() =>
+                    {
+                        HandleGameInPlace(entryName, game, inPlace);
+                        onFinished(inPlace);
+                    }).CallDeferred();
+                }), game.Id.ToString(), 0);
+
+            return true;
+        }
+
+        catch (System.Exception exception)
+        {
+            GD.PrintErr($"The title update of {game.Name} was not downloaded: {exception.Message}");
+            return false;
+        }
+
+        finally
+        {
+            gamesBeingAskedAbout.Remove(game.Id);
+        }
+    }
+
+    // Puts the update in the game's folder. Loose discs go into that folder first, since a folder
+    // that holds only an update would hide them. If any step fails they go back.
+    private static bool MoveTitleUpdateIntoPlace(string stagingFolder, string gameFolder, System.Collections.Generic.List<string> looseFiles)
+    {
+        var moved = new System.Collections.Generic.List<(string From, string To)>();
+        bool madeFolder = !System.IO.Directory.Exists(gameFolder);
+
+        try
+        {
+            System.IO.Directory.CreateDirectory(gameFolder);
+
+            foreach (string looseFile in looseFiles)
+            {
+                string target = System.IO.Path.Combine(gameFolder, System.IO.Path.GetFileName(looseFile));
+                System.IO.File.Move(looseFile, target);
+                moved.Add((looseFile, target));
+            }
+
+            foreach (string stagedFile in System.IO.Directory.GetFiles(stagingFolder, "*", System.IO.SearchOption.AllDirectories))
+            {
+                string target = System.IO.Path.Combine(gameFolder, System.IO.Path.GetRelativePath(stagingFolder, stagedFile));
+                System.IO.Directory.CreateDirectory(System.IO.Path.GetDirectoryName(target));
+                System.IO.File.Move(stagedFile, target);
+                GD.Print($"Downloaded {target}");
+            }
+
+            System.IO.Directory.Delete(stagingFolder, true);
+            return true;
+        }
+
+        catch (System.Exception moveException)
+        {
+            GD.PrintErr($"Could not put the title update into {gameFolder}: {moveException.Message}");
+
+            try
+            {
+                foreach ((string from, string to) in moved)
+                {
+                    System.IO.File.Move(to, from);
+                }
+
+                // Only what this download put there is left in a folder it made.
+                if (madeFolder && System.IO.Directory.Exists(gameFolder))
+                {
+                    System.IO.Directory.Delete(gameFolder, true);
+                }
+            }
+
+            catch (System.Exception returnException)
+            {
+                GD.PrintErr($"Could not put the game back: {returnException.Message}");
+            }
+
+            return false;
+        }
+    }
+
     // The files arrive in a folder beside the system's games and are moved into place once all of
     // them are there. They stay on one drive, so the move takes no time and no extra space.
     private static string StagingFolderPrefix(Game game)

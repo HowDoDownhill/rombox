@@ -1120,6 +1120,11 @@ public partial class MainScene : Control
                 GD.Print("[Report] sent: " + await appInstance.rommApi.AddRomNoteAsync(GameListHandler.currentlySelectedGame.Id, $"Port report: Test, {DateTime.Now:yyyy-MM-dd HH:mm:ss}",
                     PortReportText(new InstalledRecomp { Id = "test-kit", ReleaseTag = "v0" }, "test", "sent by a test run"), new[] { "rombox-port-report", "test", "test-kit" }));
                 break;
+            case "title-update":
+                // Gets the selected game's title update, as a port that lacks it does.
+                GD.Print("[Capture] title update started: " + await DownloadHandler.DownloadTitleUpdateAsync(GameListHandler.currentlySelectedGame, inPlace => GD.Print("[Capture] title update in place: " + inPlace)));
+                await ToSignal(GetTree().CreateTimer(8), SceneTreeTimer.SignalName.Timeout);
+                break;
             case "port-replies":
             case "port-replies-list":
             {
@@ -2558,6 +2563,45 @@ public partial class MainScene : Control
 
     private bool showingRecompSetupStatus;
     private Game gameStartedAsRecomp;
+    private string recompStartedWithGame;
+
+    // A port that needs the game's title update gets it from the server when the server has it, and
+    // starts again once it is in place.
+    private async void GetTitleUpdateForRecomp(string recompFailure)
+    {
+        Game game = gameStartedAsRecomp;
+        string recompId = recompStartedWithGame;
+        string gameId = game?.Id.ToString();
+
+        bool canGet = game != null && !string.IsNullOrEmpty(recompId)
+            && appInstance.Library.Has(LibraryFeatures.Downloads)
+            && !appInstance.downloadManager.IsDownloadingGame(gameId);
+
+        bool started = canGet && await DownloadHandler.DownloadTitleUpdateAsync(game, inPlace =>
+        {
+            if (!inPlace)
+            {
+                feed.Post(game.Name, "The title update couldn't be put beside the game.", MessageKind.Problem);
+            }
+
+            else if (GameListHandler.currentlySelectedGame?.Id == game.Id && !appInstance.emulatorManager.IsEmulatorLaunching && !appInstance.emulatorManager.IsEmulatorRunning)
+            {
+                StartRecomp(game, recompId);
+            }
+
+            else
+            {
+                feed.Post(game.Name, "The title update is ready. Press Play to start the port.", MessageKind.Done);
+            }
+        });
+
+        if (!IsInsideTree())
+        {
+            return;
+        }
+
+        feed.Post(started ? game.Name : recompFailure, started ? "Downloading the title update the port needs" : null, started ? MessageKind.Info : MessageKind.Problem);
+    }
 
     // A recomp that reads the player's copy of the game can't start without it. The copy is
     // downloaded here, on any console, with or without an emulator for it.
@@ -2619,6 +2663,11 @@ public partial class MainScene : Control
             if (recompFailure != null && appInstance.emulatorManager.LastRecompSetupFailed)
             {
                 ShowSetupFailure(recompFailure);
+            }
+
+            else if (recompFailure != null && (recompFailure.Contains(RecompSetup.NeedsUpdateMessage) || recompFailure.Contains(RecompSetup.WrongUpdateMessage)))
+            {
+                GetTitleUpdateForRecomp(recompFailure);
             }
 
             else if (recompFailure != null && !DownloadGameForRecomp(recompFailure))
@@ -2734,6 +2783,7 @@ public partial class MainScene : Control
 
         RecompSetup.AllowPackages(request.RecompId);
         gameStartedAsRecomp = request.Game;
+        recompStartedWithGame = request.RecompId;
         appInstance.emulatorManager.LaunchEmulatorWithGame(request.Game, request.RecompId);
     }
 
@@ -3096,6 +3146,7 @@ public partial class MainScene : Control
         }
 
         gameStartedAsRecomp = game;
+        recompStartedWithGame = recompId;
         appInstance.emulatorManager.LaunchEmulatorWithGame(game, recompId);
     }
 
