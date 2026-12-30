@@ -94,7 +94,7 @@
         "Direct3D 12": "D3D12",
         "OpenGL": "OGL"
       },
-      "launch_arg_format": "-C Dolphin.Display.GFXBackend={value}"
+      "launch_arg_format": "-C Dolphin.Core.GFXBackend={value}"
     },
     {
       "id": "video_backend_macos",
@@ -108,7 +108,7 @@
         "Vulkan": "Vulkan",
         "OpenGL": "OGL"
       },
-      "launch_arg_format": "-C Dolphin.Display.GFXBackend={value}"
+      "launch_arg_format": "-C Dolphin.Core.GFXBackend={value}"
     },
     {
       "id": "bluetooth_passthrough",
@@ -144,6 +144,22 @@
         "1440p (4x)": "4",
         "4K (6x)": "6",
         "8x": "8"
+      }
+    },
+    {
+      "id": "shader_compilation",
+      "category": "Display",
+      "label": "Shader Compilation",
+      "type": "dropdown",
+      "default_value_string": "2",
+      "config_file_relative_path": "User/Config/GFX.ini",
+      "config_section": "Settings",
+      "config_key": "ShaderCompilationMode",
+      "options": {
+        "Specialized": "0",
+        "Exclusive Ubershaders": "1",
+        "Hybrid Ubershaders": "2",
+        "Skip Drawing": "3"
       }
     },
     {
