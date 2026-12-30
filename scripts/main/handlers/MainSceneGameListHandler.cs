@@ -334,6 +334,22 @@ public partial class MainSceneGameListHandler
         mainScene.detailsPanel.PivotOffset = mainScene.detailsPanel.Size / 2.0f;
     }
 
+    // The server can add or remove a console while the page fades, which moves the others in the
+    // list. The switch follows its console to the new place, and the header goes with it.
+    private int PlaceAfterFade(GameSystem target, int place)
+    {
+        if (place < gameSystems.Count && ReferenceEquals(gameSystems[place], target))
+        {
+            return place;
+        }
+
+        int moved = gameSystems.FindIndex(system => system.IsCollection == target.IsCollection
+            && (target.IsCollection ? system.Slug == target.Slug : system.Id == target.Id));
+        int next = moved >= 0 ? moved : System.Math.Max(0, currentGameSystemIndex);
+        mainScene.systemCarousel?.SetSelectionSilently(next);
+        return next;
+    }
+
     public async void TransitionToSystem(int targetIndex)
     {
         if (isTransitioningSystem)
@@ -342,6 +358,7 @@ public partial class MainSceneGameListHandler
         }
 
         isTransitioningSystem = true;
+        GameSystem target = gameSystems[targetIndex];
 
         float duration = 0.2f;
 
@@ -368,7 +385,7 @@ public partial class MainSceneGameListHandler
 
         if (mainScene.detailsPanel != null) { var dpcMod = mainScene.detailsPanel.Modulate; dpcMod.A = 0.0f; mainScene.detailsPanel.Modulate = dpcMod; }
 
-        DoSelectSystemByIndex(targetIndex);
+        DoSelectSystemByIndex(PlaceAfterFade(target, targetIndex));
 
         await mainScene.ToSignal(mainScene.GetTree(), "process_frame");
         await mainScene.ToSignal(mainScene.GetTree(), "process_frame");

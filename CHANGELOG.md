@@ -14,6 +14,7 @@ RomBox - Version 1.6.31 Changelog
 
     Dolphin: The Video Backend setting works. Dolphin used to start with its own choice whatever was picked here.
     Messages: Messages no longer cover the Start menu.
+    Consoles: Switching consoles while the list updates no longer shows one console's name over another's games.
 
 RomBox - Version 1.6.30 Changelog
 
