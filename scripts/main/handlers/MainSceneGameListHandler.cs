@@ -31,6 +31,7 @@ public partial class MainSceneGameListHandler
         appInstance.downloadManager.DownloadProgressUpdated += OnDownloadProgressUpdated;
         appInstance.assetManager.AssetDownloaded += OnAssetDownloaded;
         appInstance.assetManager.GameInfo.Updated += OnGameInfoUpdated;
+        appInstance.assetManager.FanArtChanged += ArtBackground.Display;
 
         foreach (GameListView view in mainScene.gameListViews)
         {
@@ -63,6 +64,7 @@ public partial class MainSceneGameListHandler
         {
             appInstance.assetManager.AssetDownloaded -= OnAssetDownloaded;
             appInstance.assetManager.GameInfo.Updated -= OnGameInfoUpdated;
+            appInstance.assetManager.FanArtChanged -= ArtBackground.Display;
         }
     }
 
@@ -221,6 +223,7 @@ public partial class MainSceneGameListHandler
         if (currentlyShownGames == null || currentlyShownGames.Count == 0)
         {
             currentlySelectedGame = null;
+            ShowFanArt();
             return;
         }
 
@@ -524,6 +527,7 @@ public partial class MainSceneGameListHandler
         }
         else
         {
+            ShowFanArt();
             GD.Print($"No games found in cache for system {system.Name}");
         }
     }
@@ -953,6 +957,7 @@ public partial class MainSceneGameListHandler
 
         currentlySelectedGame = currentlyShownGames[(int)index];
         ShowGameDetails(currentlySelectedGame);
+        ShowFanArt();
         mainScene.NetplayHandler?.PushHostBrowsingGame(currentlySelectedGame);
 
         await mainScene.ToSignal(mainScene.GetTree(), "process_frame");
@@ -963,6 +968,16 @@ public partial class MainSceneGameListHandler
             {
                 ((IGameListItem)boundCard.Key).Selected = currentlySelectedGame != null && boundCard.Value.Id == currentlySelectedGame.Id;
             }
+        }
+    }
+
+    // Puts the selected game's fan art behind the window while the background is Artwork. Under any
+    // other background no picture is downloaded.
+    public void ShowFanArt()
+    {
+        if (ArtBackground.Showing)
+        {
+            appInstance.assetManager.SelectFanArt(currentlySelectedGame);
         }
     }
 

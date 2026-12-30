@@ -392,6 +392,51 @@ public class MainSceneSettingsHandler
         return field;
     }
 
+    private const int WallpaperNameWidth = 420;
+
+    // The row that shows the wallpaper's file name and picks another picture.
+    private SettingsListEntry CreateWallpaperEntry()
+    {
+        var row = new HBoxContainer();
+        row.AddChild(new Label { Text = "Wallpaper", SizeFlagsHorizontal = Control.SizeFlags.ExpandFill });
+
+        var pictureButton = new Button
+        {
+            ThemeTypeVariation = "ListButton",
+            Alignment = HorizontalAlignment.Right,
+            ClipText = true,
+            TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis,
+            CustomMinimumSize = new Vector2(WallpaperNameWidth, 0)
+        };
+        row.AddChild(pictureButton);
+
+        void ShowName()
+        {
+            string path = appInstance.configManager.AppWallpaper;
+            pictureButton.Text = string.IsNullOrEmpty(path) ? "None" : System.IO.Path.GetFileName(path);
+        }
+
+        ShowName();
+
+        pictureButton.Pressed += async () =>
+        {
+            string picked = await mainScene.overlays.PickPictureAsync("Choose a Wallpaper", appInstance.configManager.AppWallpaper);
+
+            if (picked == null || !GodotObject.IsInstanceValid(pictureButton))
+            {
+                return;
+            }
+
+            appInstance.configManager.SaveAppWallpaper(picked);
+            ArtBackground.WallpaperPath = picked;
+            ShowName();
+        };
+
+        var entry = settingsListEntryScene.Instantiate<SettingsListEntry>();
+        entry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(row);
+        return entry;
+    }
+
     private void GenerateGeneralSettingsForm()
     {
         if (mainScene.sectionOptionsContainer == null)
@@ -559,6 +604,7 @@ public class MainSceneSettingsHandler
         entry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(fieldBox);
         vbox.AddChild(entry);
 
+        SettingsListEntry wallpaperEntry = CreateWallpaperEntry();
         HBoxContainer backgroundFieldBox = new HBoxContainer();
         Label backgroundLabel = new Label();
         backgroundLabel.Text = "Background Style";
@@ -571,11 +617,18 @@ public class MainSceneSettingsHandler
 
         for (int i = 0; i < ConfigManager.BackgroundStyles.Length; i++)
         {
-            backgroundOptionButton.AddItem(ConfigManager.BackgroundStyles[i].Name, i);
+            // A library without a server has no fan art to show.
+            if (ConfigManager.BackgroundStyles[i].Name == Palettes.Artwork && !appInstance.Library.Has(LibraryFeatures.Artwork))
+            {
+                continue;
+            }
+
             if (ConfigManager.BackgroundStyles[i].Name == currentBackground)
             {
-                selectedBackgroundIdx = i;
+                selectedBackgroundIdx = backgroundOptionButton.ItemCount;
             }
+
+            backgroundOptionButton.AddItem(ConfigManager.BackgroundStyles[i].Name, i);
         }
 
         backgroundOptionButton.Select(selectedBackgroundIdx);
@@ -583,6 +636,7 @@ public class MainSceneSettingsHandler
         {
             appInstance.configManager.SaveAppBackground(backgroundOptionButton.GetItemText((int)index));
             mainScene.ApplyTheme();
+            ShowWallpaperEntry();
         };
 
         backgroundFieldBox.AddChild(backgroundOptionButton);
@@ -591,12 +645,21 @@ public class MainSceneSettingsHandler
         backgroundEntry.Visible = appInstance.configManager.AppStyle != Appearance.SimpleStyle;
         vbox.AddChild(backgroundEntry);
 
+        vbox.AddChild(wallpaperEntry);
+
+        // The picture's row shows only while a picture is the background.
+        void ShowWallpaperEntry() => wallpaperEntry.Visible = appInstance.configManager.AppStyle != Appearance.SimpleStyle
+            && appInstance.configManager.AppBackground == Palettes.Wallpaper;
+
+        ShowWallpaperEntry();
+
         // Simple has one flat background, so the background choice only shows under Glass.
         styleOptionButton.ItemSelected += (long index) =>
         {
             string style = styleOptionButton.GetItemText((int)index);
             appInstance.configManager.SaveAppStyle(style);
             backgroundEntry.Visible = style != Appearance.SimpleStyle;
+            ShowWallpaperEntry();
             mainScene.ApplyTheme();
         };
 

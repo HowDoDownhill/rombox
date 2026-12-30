@@ -9,6 +9,7 @@ public static class SavedAppearance
 
         if (ConfigManager.Themes.TryGetValue(themeName, out var colors) || ConfigManager.Themes.TryGetValue(ConfigManager.DefaultThemeName, out colors))
         {
+            ArtBackground.WallpaperPath = configManager.AppWallpaper;
             Appearance.Apply(configManager.AppStyle, configManager.AppBackground, colors, Appearance.DefaultLuminosityFloor);
         }
     }

@@ -65,6 +65,7 @@ systems.cache
 library.state
 romhashes.cache
 assets/screenshots/
+assets/fanart/
 
 tools/linux-test/config.json
 

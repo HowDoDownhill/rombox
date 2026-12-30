@@ -219,6 +219,8 @@ public partial class ConfigManager : Node
     public bool PreferDiscreteGpu { get; private set; }
     public string AppTheme { get; private set; }
     public string AppBackground { get; private set; }
+    // The picture file behind the Wallpaper background. Empty until the player picks one.
+    public string AppWallpaper { get; private set; } = "";
     public string AppStyle { get; private set; } = Appearance.GlassStyle;
     // FishUI plays the sounds, so the setting lives there.
     public bool UiSoundsEnabled { get => UiSounds.Enabled; private set => UiSounds.Enabled = value; }
@@ -245,7 +247,11 @@ public partial class ConfigManager : Node
         ("Bokeh", "res://addons/fishui/assets/shaders/backgrounds/bg_bokeh.gdshader"),
         ("Grid", "res://addons/fishui/assets/shaders/backgrounds/bg_grid.gdshader"),
         ("Gradient", "res://addons/fishui/assets/shaders/backgrounds/bg_gradient.gdshader"),
-        ("Solid", "res://addons/fishui/assets/shaders/backgrounds/bg_solid.gdshader")
+        ("Solid", "res://addons/fishui/assets/shaders/backgrounds/bg_solid.gdshader"),
+        // The selected game's fan art.
+        (Palettes.Artwork, "res://addons/fishui/assets/shaders/backgrounds/bg_artwork.gdshader"),
+        // One picture the player picks, kept in AppWallpaper.
+        (Palettes.Wallpaper, "res://addons/fishui/assets/shaders/backgrounds/bg_artwork.gdshader")
     };
 
     public static string BackgroundShaderPath(string styleName)
@@ -455,6 +461,7 @@ public partial class ConfigManager : Node
         "assets/marquees",
         "assets/covers_fallback",
         "assets/screenshots",
+        "assets/fanart",
         "assets/local",
         "assets/requests"
     };
@@ -473,6 +480,7 @@ public partial class ConfigManager : Node
         "assets/marquees",
         "assets/covers_fallback",
         "assets/screenshots",
+        "assets/fanart",
         "assets/local",
         "assets/requests"
     };
@@ -729,6 +737,7 @@ public partial class ConfigManager : Node
         ShowExperimentalRecomps = (bool)configurationFile.GetValue("UI", "ShowExperimentalRecomps", false);
         AppTheme = (string)configurationFile.GetValue("UI", "AppTheme", DefaultThemeName);
         AppBackground = (string)configurationFile.GetValue("UI", "AppBackground", "Flow");
+        AppWallpaper = (string)configurationFile.GetValue("UI", "AppWallpaper", "");
         AppStyle = (string)configurationFile.GetValue("UI", "AppStyle", Appearance.GlassStyle);
         UiSoundsEnabled = (bool)configurationFile.GetValue("UI", "UiSounds", true);
         InterfaceSize = (string)configurationFile.GetValue("UI", "InterfaceSize", "Auto");
@@ -841,6 +850,7 @@ public partial class ConfigManager : Node
         ShowExperimentalRecomps = false;
         AppTheme = DefaultThemeName;
         AppBackground = "Flow";
+        AppWallpaper = "";
         AppStyle = Appearance.GlassStyle;
         UiSoundsEnabled = true;
         InterfaceSize = "Auto";
@@ -899,6 +909,7 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("UI", "ShowExperimentalRecomps", ShowExperimentalRecomps);
         configurationFile.SetValue("UI", "AppTheme", AppTheme);
         configurationFile.SetValue("UI", "AppBackground", AppBackground);
+        configurationFile.SetValue("UI", "AppWallpaper", AppWallpaper);
         configurationFile.SetValue("UI", "AppStyle", AppStyle);
         configurationFile.SetValue("UI", "UiSounds", UiSoundsEnabled);
         // RomBox had a test builds switch until 1.5.0. Every update is a full release now.
@@ -1052,6 +1063,12 @@ public partial class ConfigManager : Node
     public void SaveAppBackground(string backgroundStyle)
     {
         AppBackground = backgroundStyle;
+        SaveConfig();
+    }
+
+    public void SaveAppWallpaper(string picturePath)
+    {
+        AppWallpaper = picturePath;
         SaveConfig();
     }
 

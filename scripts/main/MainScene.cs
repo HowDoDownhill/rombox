@@ -1284,7 +1284,9 @@ public partial class MainScene : Control
     {
         if (TryResolveThemeColors(out var colors))
         {
+            ArtBackground.WallpaperPath = appInstance.configManager.AppWallpaper;
             Appearance.Apply(ActiveStyleName, ActiveBackgroundName, colors, panelLuminosityFloor);
+            GameListHandler?.ShowFanArt();
         }
     }
 
