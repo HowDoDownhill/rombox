@@ -1999,6 +1999,7 @@ public partial class MainScene : Control
         {
             $"port: {port.Id}",
             $"version: {port.ReleaseTag}",
+            $"installed by: {(port.InstalledByRomBox ? "RomBox" : "RecompLauncher")}",
             $"report: {kind}",
             $"rombox: {AppUpdater.CurrentVersion}",
             $"system: {(OS.GetDistributionName() == OS.GetName() ? OS.GetName() : OS.GetName() + " " + OS.GetDistributionName())} {OS.GetVersion()}".Trim(),
