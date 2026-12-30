@@ -1,3 +1,4 @@
+using FishUI;
 using Godot;
 using System.Collections.Generic;
 
@@ -21,8 +22,10 @@ public sealed class GameDetailsLayout
     private const float BoxScreenshotHeight = 300.0f;
     private const float HeroAreaStretch = 1.2f;
     private const float PlaceholderAlpha = 0.18f;
-    private const float ScrimAlpha = 0.82f;
-    private const float ScrimHeightShare = 0.6f;
+    private const float NoImageAlpha = 0.35f;
+    // The large image melts into the panel over ImageFade, the last part of it behind the title.
+    private const float ImageFade = 120.0f;
+    private const float ImageOverhang = 36.0f;
     private const int ThumbnailRingWidth = 3;
 
     private static readonly Vector2 HeroThumbnailSize = new Vector2(160, 90);
@@ -40,7 +43,8 @@ public sealed class GameDetailsLayout
     private readonly VBoxContainer boxStripSlot;
     private readonly TextureRect heroImage;
     private readonly TextureRect boxScreenshot;
-    private readonly Panel heroBackdrop;
+    private readonly Texture2D noImage;
+    private readonly PanelTint tint;
     private readonly Panel coverPlaceholder;
     private readonly VBoxContainer boxFacts;
     private readonly Label metaStatus;
@@ -114,8 +118,10 @@ public sealed class GameDetailsLayout
         };
         note.AddThemeFontSizeOverride("font_size", FactFontSize);
 
-        heroImage = NewImage(TextureRect.StretchModeEnum.KeepAspectCovered);
-        heroBackdrop = NewPlaceholder();
+        tint = PanelTint.Attach(mainScene.detailsPanel, Ui.PanelRadius);
+        PanelLight.RaiseEdge(mainScene.detailsPanel, Ui.PanelRadius);
+        noImage = NewFlatTexture(new Color(0, 0, 0, NoImageAlpha));
+        heroImage = new PanelArtwork(Ui.PanelRadius, ImageFade) { Texture = noImage };
         heroTree = BuildHeroTree(out heroLogoSlot, out heroTitleSlot, out heroDescriptionSlot, out heroStripSlot);
 
         coverPlaceholder = NewPlaceholder();
@@ -181,6 +187,13 @@ public sealed class GameDetailsLayout
         return placeholder;
     }
 
+    private static ImageTexture NewFlatTexture(Color color)
+    {
+        Image image = Image.CreateEmpty(1, 1, false, Image.Format.Rgba8);
+        image.Fill(color);
+        return ImageTexture.CreateFromImage(image);
+    }
+
     private static void Fill(Control child, Control parent)
     {
         parent.AddChild(child);
@@ -197,49 +210,14 @@ public sealed class GameDetailsLayout
         return margin;
     }
 
-    private static TextureRect NewScrim()
-    {
-        var gradient = new Gradient();
-        gradient.SetColor(0, new Color(0, 0, 0, 0));
-        gradient.SetColor(1, new Color(0, 0, 0, ScrimAlpha));
-
-        var texture = new GradientTexture2D
-        {
-            Gradient = gradient,
-            Fill = GradientTexture2D.FillEnum.Linear,
-            FillFrom = new Vector2(0, 0),
-            FillTo = new Vector2(0, 1),
-            Width = 4,
-            Height = 128
-        };
-
-        return new TextureRect
-        {
-            Texture = texture,
-            ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
-            StretchMode = TextureRect.StretchModeEnum.Scale,
-            MouseFilter = Control.MouseFilterEnum.Ignore
-        };
-    }
-
     private Control BuildHeroTree(out VBoxContainer logoSlot, out VBoxContainer titleSlot, out VBoxContainer descriptionSlot, out VBoxContainer stripSlot)
     {
         var tree = new VBoxContainer { SizeFlagsVertical = Control.SizeFlags.ExpandFill };
 
-        MarginContainer imageMargin = NewMargin(8, 8, 8, 0);
-        imageMargin.SizeFlagsVertical = Control.SizeFlags.ExpandFill;
-        imageMargin.SizeFlagsStretchRatio = HeroAreaStretch;
-        tree.AddChild(imageMargin);
-
-        var stack = new Control { ClipContents = true };
-        imageMargin.AddChild(stack);
-        Fill(heroBackdrop, stack);
+        var stack = new Control { SizeFlagsVertical = Control.SizeFlags.ExpandFill, SizeFlagsStretchRatio = HeroAreaStretch };
+        tree.AddChild(stack);
         Fill(heroImage, stack);
-
-        TextureRect scrim = NewScrim();
-        stack.AddChild(scrim);
-        scrim.SetAnchorsPreset(Control.LayoutPreset.FullRect);
-        scrim.AnchorTop = 1.0f - ScrimHeightShare;
+        heroImage.OffsetBottom = ImageOverhang;
 
         MarginContainer logoMargin = NewMargin(32, 24, 32, 20);
         Fill(logoMargin, stack);
@@ -313,8 +291,8 @@ public sealed class GameDetailsLayout
     // The large image. A screenshot fills both layouts; the cover only stands in on the hero.
     public void SetFeaturedImage(Texture2D texture, bool isScreenshot)
     {
-        heroImage.Texture = texture;
-        heroBackdrop.Visible = texture == null;
+        heroImage.Texture = texture ?? noImage;
+        tint.Display(texture);
         boxScreenshot.Texture = isScreenshot ? texture : null;
         boxScreenshot.Visible = isScreenshot && texture != null;
     }

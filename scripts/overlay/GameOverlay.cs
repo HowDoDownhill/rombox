@@ -781,6 +781,7 @@ public partial class GameOverlay : Node
 
         var panel = new PanelContainer { MouseFilter = Control.MouseFilterEnum.Ignore };
         panel.AddThemeStyleboxOverride("panel", PanelStyle());
+        PanelLight.Attach(panel, Ui.PanelRadius);
         center.AddChild(panel);
 
         var text = new Label { Text = "Quitting..." };
@@ -793,6 +794,7 @@ public partial class GameOverlay : Node
     {
         var panel = new PanelContainer { Visible = false, MouseFilter = Control.MouseFilterEnum.Ignore };
         panel.AddThemeStyleboxOverride("panel", PanelStyle());
+        PanelLight.Attach(panel, Ui.PanelRadius);
         panel.SetAnchorsPreset(Control.LayoutPreset.TopRight);
         panel.GrowHorizontal = Control.GrowDirection.Begin;
         panel.Position = new Vector2(-48, 48);
@@ -818,6 +820,7 @@ public partial class GameOverlay : Node
 
         var panel = new PanelContainer { CustomMinimumSize = new Vector2(560, 0) };
         panel.AddThemeStyleboxOverride("panel", PanelStyle());
+        PanelLight.Attach(panel, Ui.PanelRadius);
         center.AddChild(panel);
 
         var column = new VBoxContainer();

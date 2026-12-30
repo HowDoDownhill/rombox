@@ -181,6 +181,7 @@ public partial class GameRequestPanel : UiPanel
     {
         var panel = new PanelContainer();
         Ui.Raise(panel);
+        PanelLight.RaiseEdge(panel, Ui.PanelRadius);
         return panel;
     }
 
