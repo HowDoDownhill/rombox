@@ -48,7 +48,8 @@ always does and the data lands in the store.
 | `GameListView` | `Carousel`, `Grid`, `List` |
 | `AppTheme` | Any theme listed in the app, `Match System`, or one from `themes.json`. New installs start on `Dark` |
 | `AppStyle` | `Glass` (animated background, frosted panels) or `Simple` (flat colours, redraws only on change) |
-| `AppBackground` | `Flow`, `Mesh`, `Silk`, `Horizon`, `Blobs`, `Waves`, `Aurora`, `Bokeh`, `Grid`, `Gradient`, `Solid`. Glass only |
+| `AppBackground` | `Flow`, `Mesh`, `Silk`, `Horizon`, `Blobs`, `Waves`, `Aurora`, `Bokeh`, `Grid`, `Gradient`, `Solid`, `Artwork`, `Wallpaper`. Glass only |
+| `AppWallpaper` | The picture the `Wallpaper` background shows |
 | `DetailsLayout` | `Hero` (large image) or `Box` (box art and a list of facts) |
 | `UiSounds` | `true` plays interface sounds |
 | `InterfaceSize` | `Auto`, `85%`, `100%`, `115%`, `130%`, `150%` |

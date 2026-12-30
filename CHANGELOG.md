@@ -1,3 +1,23 @@
+RomBox - Version 1.6.34 Changelog
+
+✨ New Features
+
+    Artwork Background: The selected game's fan art fills the window when your RomM server has it. Pick Artwork under Settings > General Settings > Background Style.
+    Wallpaper Background: Pick any picture on your PC as the background.
+    Game Requests: TurboGrafx-16 games can be requested.
+
+🔧 Changes
+
+    Messages: Downloads, installs, BIOS updates, Steam results and RomBox updates show in the message feed, so you can keep using RomBox while they run.
+    RomBox Updates: An update waits until games are closed, downloads are done and you've left any session before RomBox restarts.
+    Selection: Selected buttons and rows have the same corner shine as the covers, and the current page is easier to see.
+
+🐛 Fixes
+
+    Game Requests: A request counts as added once the game is in your library for that console, and games with the same name stay apart.
+    Game Requests: My Requests lists every request.
+    Game Requests: A problem with the request server shows a message.
+
 RomBox - Version 1.6.33 Changelog
 
 🔧 Changes
