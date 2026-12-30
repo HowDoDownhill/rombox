@@ -346,9 +346,24 @@ public class GameRequestsClient
     // Signs in and keeps the session. The message says what went wrong in plain words.
     public async Task<(bool SignedIn, string Message)> SignInAsync()
     {
+        var (signedIn, message, wasRefused) = await SignInAsAsync(username);
+        string lowerCaseName = username?.ToLowerInvariant();
+
+        // RomM takes a username in any mix of capitals and keeps it in small letters. The request
+        // server wants it exactly as it is kept.
+        if (wasRefused && lowerCaseName != username)
+        {
+            (signedIn, message, _) = await SignInAsAsync(lowerCaseName);
+        }
+
+        return (signedIn, message);
+    }
+
+    private async Task<(bool SignedIn, string Message, bool WasRefused)> SignInAsAsync(string username)
+    {
         if (string.IsNullOrEmpty(baseUrl))
         {
-            return (false, "Enter the request server's address.");
+            return (false, "Enter the request server's address.", false);
         }
 
         try
@@ -371,19 +386,19 @@ public class GameRequestsClient
             {
                 if (response.StatusCode != HttpStatusCode.Unauthorized && response.StatusCode != HttpStatusCode.BadRequest)
                 {
-                    return (false, $"The request server answered {(int)response.StatusCode}.");
+                    return (false, $"The request server answered {(int)response.StatusCode}.", false);
                 }
 
                 return (false, UsesRomMLogin
                     ? "The request server didn't accept your RomM username and password. Enter your request account in Settings > Game Requests."
-                    : "The username or password is wrong.");
+                    : "The username or password is wrong.", true);
             }
 
             sessionCookie = ReadSessionCookie(response);
 
             if (string.IsNullOrEmpty(sessionCookie))
             {
-                return (false, "The request server didn't sign you in.");
+                return (false, "The request server didn't sign you in.", false);
             }
 
             string shownName = username;
@@ -400,11 +415,11 @@ public class GameRequestsClient
             {
             }
 
-            return (true, $"Signed in as {shownName}.");
+            return (true, $"Signed in as {shownName}.", false);
         }
         catch (Exception exception) when (exception is HttpRequestException || exception is TaskCanceledException)
         {
-            return (false, "Couldn't reach the request server. Check the address.");
+            return (false, "Couldn't reach the request server. Check the address.", false);
         }
     }
 

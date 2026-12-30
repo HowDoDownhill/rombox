@@ -1981,7 +1981,7 @@ public partial class MainScene : Control
 
         while (shown.Count > 0)
         {
-            picked = await overlays.ChooseAsync("Report Replies", shown.Select(reply => $"{reply.Game}: {reply.StateName}").ToList(), selected: picked);
+            picked = await overlays.ChooseAsync("Report Replies", shown.Select(reply => $"{reply.StateName}: {reply.Game}").ToList(), selected: picked);
 
             if (picked < 0)
             {

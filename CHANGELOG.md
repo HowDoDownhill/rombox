@@ -11,6 +11,7 @@ RomBox - Version 1.6.32 Changelog
 
 🐛 Fixes
 
+    Game Requests: Signing in works when your username is typed with capital letters.
     Text Entry: The text box grows with what you type.
     Port Reports: Cancel in the details box goes back. It used to send the report.
 
