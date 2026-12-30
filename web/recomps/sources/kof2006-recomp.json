@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "VictorIkeda/KOF2006-Recomp",
+  "name": "KOF2006-Recomp",
+  "game": "The King of Fighters 2006",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "KOF 2006 PS2 Recomp by GodVictor: turns your own disc of The King of Fighters 2006 into a native PC game (v0.9 beta). No game data included.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.9.1-beta",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "KOF2006-Recomp-v0.9.1-beta-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/HauntedMansion-Recompiled",
+  "name": "HauntedMansion-Recompiled",
+  "game": "Disney's The Haunted Mansion",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows and Linux port of Disney's The Haunted Mansion (original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "HauntedMansion-v0.1.1-Windows-x64.zip",
+      "linux": "HauntedMansion-v0.1.1-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

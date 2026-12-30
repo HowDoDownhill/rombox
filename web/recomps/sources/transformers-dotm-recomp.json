@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "AISlopEnjoyerGit/transformers-dotm-recomp",
+  "name": "transformers-dotm-recomp",
+  "game": "Transformers: Dark of the Moon",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Transformers: Dark of the Moon (Xbox 360), built from your own copy",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0.4",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "TransformersDOTM-v1.0.4-Windows-x64.zip",
+      "linux": "TransformersDOTM-v1.0.4-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

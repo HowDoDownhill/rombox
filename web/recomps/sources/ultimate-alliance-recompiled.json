@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "poststructural/ultimate-alliance-recompiled",
+  "name": "Marvel Ultimate Alliance - PC Port",
+  "game": "Marvel: Ultimate Alliance",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Marvel Ultimate Alliance, Gold Edition and Marvel Ultimate Alliance 2 for Xbox 360 as native Windows PC ports. Built on saulob's Marvel Ultimate Alliance Bundle Recompiled.",
+    "license": null,
+    "stars": 3,
+    "topics": [],
+    "release": "v2.0.1",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "MarvelUltimateAlliance-v2.0.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

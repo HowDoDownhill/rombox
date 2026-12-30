@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kingTaven/TreasurePlanetPS2Recomp",
+  "name": "TreasurePlanetPS2Recomp",
+  "game": "Disney's Treasure Planet",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC version of Disney's Treasure Planet (PlayStation 2), built on your own PC from your own disc",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.1",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "TreasurePlanetPS2-0.1.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

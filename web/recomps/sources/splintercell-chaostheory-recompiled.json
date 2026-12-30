@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/SplinterCell-ChaosTheory-Recompiled",
+  "name": "SplinterCell-ChaosTheory-Recompiled",
+  "game": "Tom Clancy's Splinter Cell: Chaos Theory",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Splinter Cell: Chaos Theory (original Xbox) by static recompilation. No game files included; bring your own copy of the game.",
+    "license": "MIT",
+    "stars": 6,
+    "topics": [],
+    "release": "v0.1.3",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "SplinterCellCT-v0.1.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

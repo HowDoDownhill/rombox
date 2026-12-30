@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "napcos/F1-Manager-Professional-Recomp",
+  "name": "F1-Manager-Professional-Recomp",
+  "game": "F1 Manager Professional",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of F1 Manager Professional for native Windows and Linux.",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "0.10.5",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "F1-Manager-Professional-Recomp-0.10.5-Windows-x64.zip",
+      "linux": "F1-Manager-Professional-Recomp-0.10.5-Linux-x64.appimage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

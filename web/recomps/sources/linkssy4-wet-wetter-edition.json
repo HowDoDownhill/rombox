@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "linkssy4/wet-wetter-edition",
+  "host": "gitlab.com",
+  "name": "Wet Wetter Edition",
+  "game": "Wet",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Download v0.1.4 for Windows and Linux at https://gitlab.com/linkssy4/wet-wetter-edition/-/releases/v0.1.4. Original game files are required and are not included.",
+    "license": null,
+    "stars": 2,
+    "topics": [],
+    "release": "v0.1.4",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Wet-Wetter-Edition-0.1.4-windows.zip",
+      "linux": "Wet-Wetter-Edition-0.1.4-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

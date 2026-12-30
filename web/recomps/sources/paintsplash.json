@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SomeComputerGuy/paintsplash",
+  "name": "paintsplash",
+  "game": "Paper Mario: Color Splash",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native port of Paper Mario: Color Splash for Android, Windows, Linux and Mac. No game files included: bring your own copy.",
+    "license": "MPL-2.0",
+    "stars": 10,
+    "topics": [],
+    "release": "v0.7.4",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "paintsplash-windows-x86_64-v0.7.4.zip",
+      "linux": "paintsplash-linux-x86_64-v0.7.4.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

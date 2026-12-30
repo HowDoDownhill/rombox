@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "TheWishin/Tekken4Recomp",
+  "name": "Tekken4Recomp",
+  "game": "Tekken 4",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 11,
+    "topics": [],
+    "release": "v0.1.7",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "Tekken4-Online-v0.1.7-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

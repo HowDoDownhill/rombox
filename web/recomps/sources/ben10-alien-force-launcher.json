@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "ferreira-miguels/ben10-alien-force-launcher",
+  "name": "ben10-alien-force-launcher",
+  "game": "Ben 10: Alien Force",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "topics": [],
+    "release": "releases",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "Ben10-AlienForce-PS2.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "linkssy4/darkwatch-darker-edition",
+  "host": "gitlab.com",
+  "name": "Darkwatch Darker Edition",
+  "game": "Darkwatch",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "OTHER",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.9.3",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Darkwatch-Darker-Edition-0.9.3-Windows-x64.zip",
+      "linux": "Darkwatch-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

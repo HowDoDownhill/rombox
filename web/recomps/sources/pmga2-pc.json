@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "victoria4dx/pmga2_pc",
+  "name": "pmga2_pc",
+  "game": "Pac-Man and the Ghostly Adventures 2",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC version of Pac-Man and the Ghostly Adventures 2 for Windows and Linux.",
+    "license": null,
+    "stars": 1,
+    "topics": [
+      "pc-port",
+      "static-recompilation",
+      "xbox-360"
+    ],
+    "release": "v1.0.1",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "pmga2_pc-v1.0.1-Windows-x64.zip",
+      "linux": "pmga2_pc-v1.0.1-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "zhutra/s2pets-recomp",
+  "name": "s2pets-recomp",
+  "game": "The Sims 2: Pets",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of The Sims 2: Pets (GC) for Windows, Linux and handhelds; bring your own disc",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "1.2.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "TS2-Pets-Recompiled-Windows-x64.zip",
+      "linux": "TS2-Pets-Recompiled-Linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of vladbondarenko97/sims2pets-ios"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

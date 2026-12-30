@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "open-conche/OpenConche",
+  "name": "OpenConche",
+  "game": "Chocolatier",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Modern engine to run Chocolatier, Chocolatier 2: Secret Ingredients, Chocolatier: Decadence by Design, and The Great Chocolate Chase. Original games required.",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [],
+    "release": "1.5",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "openconche-1.5-windows-x64.zip",
+      "linux": "openconche-1.5-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "port of a PC game"
+}

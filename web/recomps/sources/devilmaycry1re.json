@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "thiagofmedeiros/DevilMayCry1Re",
+  "name": "DevilMayCry1Re",
+  "game": "Devil May Cry",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "topics": [],
+    "release": "1.0.2",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "DevilMayCry1Re-1.0.2.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

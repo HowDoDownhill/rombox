@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Simon3Sarkis/resistance-fall-of-man-pc-recomp",
+  "name": "resistance-fall-of-man-pc-recomp",
+  "game": "Resistance: Fall of Man",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Resistance: Fall of Man (2006, PS3) native PC port by static recompilation, for Windows and Steam Deck. Bring your own copy of the game: no game files included.",
+    "license": "GPL-3.0",
+    "stars": 77,
+    "topics": [],
+    "release": "v1.0.5",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Resistance-Fall-of-Man-v1.0.5-Windows-x64.zip",
+      "linux": "Resistance-Fall-of-Man-v1.0.5-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

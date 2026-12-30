@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "LetsPlaymaker/speedball2-brutally-enhanced",
+  "name": "speedball2-brutally-enhanced",
+  "game": "Speedball 2: Brutal Deluxe",
+  "origin": "amiga",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play the Amiga original of Speedball 2: Brutal Deluxe natively on Windows, built from your own disk image. Fan project, not affiliated with Rebellion or The Bitmap Brothers.",
+    "license": "MIT",
+    "stars": 11,
+    "topics": [],
+    "release": "v1.0.1",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Speedball2-Brutally-Enhanced-v1.0.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

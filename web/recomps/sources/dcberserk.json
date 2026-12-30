@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Mcm190/DCBerserk",
+  "name": "Berserk Recompiled",
+  "game": "Sword of the Berserk: Guts' Rage",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Berserk: Millennium Falcon Arc (Dreamcast, English-patched) for Windows and Linux. Requires your own disc dump. Contains no game code or data.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-28",
+    "files": {
+      "windows": "DCBerserk-1.0.0-windows-x64.zip",
+      "linux": "DCBerserk-1.0.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

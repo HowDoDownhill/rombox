@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "Kaito-Shirakumo/Project-Boom-Boom-Boom-Recompiled",
+  "name": "Project-Boom-Boom-Boom-Recompiled",
+  "game": "Sonic Boom: Rise of Lyric",
+  "origin": "wiiu",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Playable Windows x64 static recompilation prototype of Sonic Boom: Rise of Lyric (Wii U), based on ZeldaWWHDRecomp.",
+    "license": "MPL-2.0",
+    "stars": 13,
+    "topics": [
+      "boom",
+      "lyrics",
+      "recompilation",
+      "sonic",
+      "wii-u",
+      "wiiu",
+      "windows",
+      "windows-11"
+    ],
+    "release": "v0.3.0",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "Sonic-Boom-Rise-of-Lyric-Recompiled-v0.3.0-Windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

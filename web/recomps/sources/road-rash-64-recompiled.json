@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "linkssy4/road-rash-64-recompiled",
+  "host": "gitlab.com",
+  "name": "Road Rash 64 Recompiled",
+  "game": "Road Rash 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Download v1.5.2 for Windows and Linux at https://gitlab.com/linkssy4/road-rash-64-recompiled/-/releases/v1.5.2. Original game files are required and are not included.",
+    "license": "GPL-3.0+",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.5.2",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "RoadRash64Recompiled-v1.5.2-Win64.zip",
+      "linux": "RoadRash64Recompiled-v1.5.2-Linux-Experimental.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

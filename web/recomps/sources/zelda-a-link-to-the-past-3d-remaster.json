@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "promptnpray/zelda-a-link-to-the-past-3d-remaster",
+  "name": "zelda-a-link-to-the-past-3d-remaster",
+  "game": "The Legend of Zelda: A Link to the Past",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A Link to the Past as a real 3D world with pixel art characters (HD-2D). Fan mod, contains no game data.",
+    "license": "NOASSERTION",
+    "stars": 61,
+    "topics": [],
+    "release": "v1.2.1",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "Zelda3-HD2D-Windows-x86_64.zip",
+      "linux": "Zelda3-HD2D-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

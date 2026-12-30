@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "Aftonstjarna/Armored-Core-PC",
+  "name": "Armored-Core-PC",
+  "game": "Armored Core",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port of Armored Core (PlayStation) built on the matching C decompilation with an SDL3/Vulkan PsyQ runtime.",
+    "license": "CC0-1.0",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.7.0",
+    "released": "2026-12-29",
+    "files": {
+      "windows": "ac1-v0.7.0-windows-x86_64.zip",
+      "linux": "ac1-v0.7.0-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

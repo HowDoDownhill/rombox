@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "linkssy4/minority-report-everybody-runs-precog-edition",
+  "host": "gitlab.com",
+  "name": "Minority Report Everybody Runs Precog Edition",
+  "game": "Minority Report: Everybody Runs",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Download v0.1.4 for Windows and Linux at https://gitlab.com/linkssy4/minority-report-everybody-runs-precog-edition/-/releases/v0.1.4. Original game files are required and are not included.",
+    "license": null,
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.4",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Minority-Report-Everybody-Runs-Precog-Edition-0.1.4-Windows-x64.zip",
+      "linux": "Precog-Edition-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}
