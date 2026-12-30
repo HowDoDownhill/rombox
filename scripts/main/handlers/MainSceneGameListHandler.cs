@@ -1066,13 +1066,20 @@ public partial class MainSceneGameListHandler
         });
     }
 
+    // The bar's margins go with it, so a panel without one keeps the room for its text.
+    private void ShowDetailsProgressBar(bool visible)
+    {
+        mainScene.gameDownloadProgressBar.Visible = visible;
+        mainScene.gameDownloadProgressBar.GetParent<Control>().Visible = visible;
+    }
+
     public void UpdateDetailsDownloadIndicator(Game game)
     {
         if (mainScene.gameDownloadProgressBar != null)
         {
             // A game whose recomp is being set up shows that progress here too.
-            mainScene.gameDownloadProgressBar.Visible = appInstance.downloadManager.IsDownloadingGame(game.Id.ToString())
-                || appInstance.emulatorManager.RecompSetupGameId == game.Id;
+            ShowDetailsProgressBar(appInstance.downloadManager.IsDownloadingGame(game.Id.ToString())
+                || appInstance.emulatorManager.RecompSetupGameId == game.Id);
         }
     }
 
@@ -1485,7 +1492,7 @@ public partial class MainSceneGameListHandler
         {
             if (mainScene.gameDownloadProgressBar != null)
             {
-                mainScene.gameDownloadProgressBar.Visible = true;
+                ShowDetailsProgressBar(true);
                 DownloadProgressDisplay.ApplyTo(mainScene.gameDownloadProgressBar, currentBytes, totalBytes);
             }
         }

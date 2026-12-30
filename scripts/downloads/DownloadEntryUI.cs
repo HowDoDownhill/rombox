@@ -17,8 +17,8 @@ public partial class DownloadEntryUI : MarginContainer
     public string GameId { get; private set; }
     private AppInstance appInstance;
 
-    private const float EntryHorizontalPadding = 16.0f;
-    private const float EntryVerticalPadding = 10.0f;
+    private const float EntryHorizontalPadding = 20.0f;
+    private const float EntryVerticalPadding = 16.0f;
 
     public override void _Ready()
     {

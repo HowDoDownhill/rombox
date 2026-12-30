@@ -36,13 +36,14 @@ grow_vertical = 2
 
 [node name="MarginContainer" type="MarginContainer" parent="TextureRect/Panel" unique_id=440126126]
 layout_mode = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
+theme_override_constants/margin_left = 28
+theme_override_constants/margin_top = 20
+theme_override_constants/margin_right = 28
+theme_override_constants/margin_bottom = 24
 
 [node name="VBoxContainer" type="VBoxContainer" parent="TextureRect/Panel/MarginContainer" unique_id=276921797]
 layout_mode = 2
+theme_override_constants/separation = 14
 
 [node name="Label" type="Label" parent="TextureRect/Panel/MarginContainer/VBoxContainer" unique_id=1404675100]
 layout_mode = 2

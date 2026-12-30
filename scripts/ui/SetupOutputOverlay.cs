@@ -89,7 +89,7 @@ public partial class SetupOutputOverlay : Overlay
         Vector2 screen = GetViewportRect().Size;
         var column = new VBoxContainer { CustomMinimumSize = new Vector2(Mathf.Max(640, screen.X * 0.82f), 0) };
         column.AddThemeConstantOverride("separation", 10);
-        panel.AddChild(Ui.Pad(column, 18, 20, 18, 20));
+        panel.AddChild(Ui.Pad(column, 28, 24, 28, 24));
 
         summaryLabel = Ui.Label("", 24);
         summaryLabel.AutowrapMode = TextServer.AutowrapMode.WordSmart;

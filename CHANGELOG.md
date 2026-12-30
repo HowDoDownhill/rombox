@@ -1,3 +1,20 @@
+RomBox - Version 1.6.31 Changelog
+
+✨ New Features
+
+    Panel Light: Glass panels have the same soft edge as the covers, lit from the top left.
+    Game Details: The picture fills the top of the details panel and fades into it, and the panel takes a hint of the picture's color.
+    Dolphin: Shader Compilation is a new setting. Hybrid Ubershaders is the default, which cuts down stutter.
+
+🔧 Changes
+
+    Progress Bars: Bars have round ends and sit clear of their panel's corners.
+
+🐛 Fixes
+
+    Dolphin: The Video Backend setting works. Dolphin used to start with its own choice whatever was picked here.
+    Messages: Messages no longer cover the Start menu.
+
 RomBox - Version 1.6.30 Changelog
 
 🔧 Changes

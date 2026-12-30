@@ -332,10 +332,10 @@ metadata/_smooth_scroll_default_mouse_filter_set = true
 
 [node name="DownloadProgressContainer" type="MarginContainer" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/DetailsPanel" unique_id=1605044611]
 layout_mode = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
+theme_override_constants/margin_left = 40
+theme_override_constants/margin_top = 0
+theme_override_constants/margin_right = 40
+theme_override_constants/margin_bottom = 28
 
 [node name="ProgressBar" type="ProgressBar" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/DetailsPanel/DownloadProgressContainer" unique_id=728023740]
 layout_mode = 2

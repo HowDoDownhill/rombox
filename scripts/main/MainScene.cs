@@ -3735,8 +3735,23 @@ public partial class MainScene : Control
         return hovered != null && (hovered == gameList || gameList.IsAncestorOf(hovered));
     }
 
+    // The message feed ends at the Start menu while that is open, so messages line up beside it and
+    // slide in and out at its edge.
+    private void KeepFeedBesideStartMenu()
+    {
+        if (feed == null)
+        {
+            return;
+        }
+
+        bool isMenuOpen = startMenuPanel != null && startMenuPanel.IsOpen;
+        feed.OffsetRight = isMenuOpen ? -startMenuPanel.Size.X : 0.0f;
+        feed.ClipContents = isMenuOpen;
+    }
+
     public override void _Process(double delta)
     {
+        KeepFeedBesideStartMenu();
         GameListHandler?.PumpDecodedImages();
         GameListHandler?.ProcessPendingDetailsRefresh();
         GameListHandler?.ProcessPendingScreenshotLoads();
