@@ -781,6 +781,17 @@ public class MainSceneSettingsHandler
         vbox.AddChild(entry);
     }
 
+    private Control experimentalPortsEntry;
+
+    // Port settings show only to someone whose server offers ports.
+    public void UpdatePortSettings()
+    {
+        if (GodotObject.IsInstanceValid(experimentalPortsEntry))
+        {
+            experimentalPortsEntry.Visible = !AndroidApps.IsAvailable && ServerRecomps.AreOffered(appInstance.configManager);
+        }
+    }
+
     private void GenerateGameListSettingsForm()
     {
         if (mainScene.sectionOptionsContainer == null)
@@ -973,8 +984,9 @@ public class MainSceneSettingsHandler
 
         var experimentalEntry = settingsListEntryScene.Instantiate<SettingsListEntry>();
         experimentalEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(experimentalBox);
-        experimentalEntry.Visible = !AndroidApps.IsAvailable;
         vbox.AddChild(experimentalEntry);
+        experimentalPortsEntry = experimentalEntry;
+        UpdatePortSettings();
     }
 
     private void GenerateInputSettingsForm()

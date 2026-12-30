@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 // Recomps the player's own RomM server offers beside the public list. The server keeps them under
 // /rombox-recomps/ and answers only to someone signed in to RomM, so RomBox asks with the login it
-// already has. A server without that folder offers none.
+// already has. Someone whose server has no such folder sees no recomps anywhere in RomBox.
 //
 // recomps.json there holds apps (entries like the public list's), and families and recomps (setup
 // like the public recipes'). Each replaces the public one of the same id. An app's file url is
@@ -37,6 +37,20 @@ public static class ServerRecomps
         }
 
         return Path.Combine(RecompCatalog.CatalogDirectory(configManager), safeName + ".json");
+    }
+
+    // Whether RomBox shows recomps: it is signed in to a RomM server that offers them. The copy on
+    // disk answers, so they stay while the server is offline.
+    public static bool AreOffered(ConfigManager configManager)
+    {
+        if (configManager == null || configManager.LibrarySource != LibrarySources.RomM
+            || (string.IsNullOrWhiteSpace(configManager.RomMUsername) && string.IsNullOrEmpty(configManager.RomMApiKey)))
+        {
+            return false;
+        }
+
+        string listPath = ListPath(configManager);
+        return listPath != null && File.Exists(listPath);
     }
 
     // Changes when the copy on disk does, or when RomBox is signed in to another server.

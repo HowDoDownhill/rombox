@@ -696,7 +696,8 @@ Linux Runtime that Proton asks for when Steam has it installed.
 ## Recomps
 
 A recomp is a console game rebuilt as its own PC program. RomBox finds, installs, sets up,
-updates and starts them. It keeps its own list of recomps, built from each project's own releases
+updates and starts them. It shows recomps only while you're signed in to a RomM server that offers
+them; see [Recomps from your own server](SERVER-RECOMPS.md). RomBox keeps its own list of recomps, built from each project's own releases
 and checked every hour, and its own setup recipe for each one. Both are published at
 `howdodownhill.github.io/rombox/recomps/`.
 

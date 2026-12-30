@@ -254,7 +254,6 @@ public partial class MainScene : Control
             if (startMenuPanel.refreshCurrentSystemButton != null) startMenuPanel.refreshCurrentSystemButton.Pressed += PopupHandler.OnRefreshCurrentSystemGamesPressed;
             if (startMenuPanel.refreshRecompsButton != null)
             {
-                startMenuPanel.refreshRecompsButton.Visible = !OS.HasFeature("android");
                 startMenuPanel.refreshRecompsButton.Pressed += OnRefreshRecompsPressed;
             }
 
@@ -1821,6 +1820,18 @@ public partial class MainScene : Control
 
     private void UpdateRecompMenuOptions()
     {
+        bool portsOffered = !OS.HasFeature("android") && ServerRecomps.AreOffered(appInstance?.configManager);
+
+        if (startMenuPanel.refreshRecompsButton != null)
+        {
+            startMenuPanel.refreshRecompsButton.Visible = portsOffered;
+        }
+
+        if (portRepliesButton != null)
+        {
+            portRepliesButton.Visible = portsOffered && portReplies.Count > 0;
+        }
+
         Game selectedGame = GameListHandler?.currentlySelectedGame;
 
         startMenuPanel.getRecompButton.Visible = selectedGame != null && RecompChoicesToGet(selectedGame).Count > 0;
@@ -1936,7 +1947,7 @@ public partial class MainScene : Control
     // Asks for answers to the player's port reports. New ones go in the message feed.
     private async void CheckPortReplies()
     {
-        if (OS.HasFeature("android") || isCheckingPortReplies || appInstance?.configManager == null || !string.IsNullOrEmpty(CaptureArgument("--ui-capture=")))
+        if (OS.HasFeature("android") || isCheckingPortReplies || !ServerRecomps.AreOffered(appInstance?.configManager) || !string.IsNullOrEmpty(CaptureArgument("--ui-capture=")))
         {
             return;
         }
@@ -2492,10 +2503,25 @@ public partial class MainScene : Control
         }
 
         isRefreshingRecompCatalog = true;
+        bool wereOffered = ServerRecomps.AreOffered(appInstance.configManager);
         bool catalogChanged = await System.Threading.Tasks.Task.Run(() => RecompCatalog.RefreshAsync(appInstance.configManager, appInstance.rommApi));
         isRefreshingRecompCatalog = false;
 
-        if (catalogChanged)
+        if (!IsInsideTree())
+        {
+            return;
+        }
+
+        // The first list from this server brings the port entries, settings and replies with it.
+        bool newlyOffered = !wereOffered && ServerRecomps.AreOffered(appInstance.configManager);
+
+        if (newlyOffered)
+        {
+            SettingsHandler?.UpdatePortSettings();
+            CheckPortReplies();
+        }
+
+        if (catalogChanged || newlyOffered)
         {
             RefreshRecomps();
         }

@@ -48,7 +48,8 @@ Frontend.
 - **Controllers that work in every emulator** when RomBox runs from Steam with Steam Input.
 - **Emulator settings in one place.** Resolution, renderer, widescreen and more for each system,
   set with a controller.
-- **Ports**: console games rebuilt as PC programs, installed and set up for you.
+- **Ports**: console games rebuilt as PC programs, installed and set up for you when your RomM
+  server offers them.
 - **Portable.** Everything RomBox downloads stays in its own folder.
 
 ## Install
@@ -144,12 +145,12 @@ A game with a port asks whether to use the emulator or the port. Hold **A** to c
 To leave a game, hold **View** for two seconds. You can change this combination in
 **Settings > Input Settings**.
 
-The **Start** menu slides in from the right with everything else, under four headings:
+The **Start** menu slides in from the right with everything else, under these headings:
 
 - **Emulator**: launch, update or uninstall the current system's emulator, choose its BIOS, and
   download the system's BIOS files from RomM again.
-- **Library**: favorites, a random game, refreshing your library, **Open ROMs Folder**, and
-  ports.
+- **Library**: favorites, a random game, refreshing your library, and **Open ROMs Folder**.
+- **Ports**: get, update, remove and report on ports, when your server offers them.
 - **Play Together**: host or join a session, and assign controllers to players.
 - **RomBox**: **Settings**, a shortcut to the current system's settings page, and **Quit**.
 
@@ -276,6 +277,13 @@ for it.
 A port is a console game rebuilt as its own PC program, such as Zelda 64: Recompiled or
 Star Fox 64 Recompiled. RomBox finds, installs, sets up and updates them.
 
+Ports come from the RomM server you sign in to, and RomBox shows them only when that server
+offers them. On any other server, or with a local games folder, nothing about ports appears. A port
+you already installed stays on your computer and shows again when you sign back in to its server.
+[Offering ports from your own server](docs/SERVER-RECOMPS.md) explains how a server offers them.
+
+On a server with ports:
+
 - A game in your library that has a port carries a **Port Available** badge. Choose
   **Start > Get a Port** to see the choices and install one. Only ports that passed a virus
   check are offered, and each download is checked before it's installed.
@@ -287,13 +295,15 @@ Star Fox 64 Recompiled. RomBox finds, installs, sets up and updates them.
   in. Click through it without changing the folder, and RomBox finishes the rest.
 - An installed port shows on its game's card with a **Port** badge. The first time you press
   **A**, RomBox asks whether to use the emulator or the port, and remembers.
+  **Start > Play With** changes it.
 - Ports that still have problems are hidden. **Settings > Game List Settings > Show Experimental
   Ports** lists them, marked Experimental, and RomBox says what goes wrong before you install one.
-  **Start > Play With** changes it.
 - RomBox gives the port your copy of the game, fills in its settings and starts it fullscreen.
   N64 ports get a link to your ROM file, which takes no extra space.
 - **Start > Get a Port** offers updates, and **Start > Remove a Port** removes one. Both keep
   the port's saves and settings.
+- **Start > Report on This Port** tells your server how a port runs. Answers show under
+  **Start > Report Replies**.
 - A game on a console RomBox has no emulator for yet, such as the Switch 2 or the PS5, is listed
   when it has a port. Its button says **Get a Port**, and once one is installed, **Play**
   starts it. The game's own file is never downloaded to play.

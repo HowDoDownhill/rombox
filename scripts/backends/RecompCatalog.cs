@@ -343,6 +343,15 @@ public static class RecompCatalog
             Directory.CreateDirectory(CatalogDirectory(configManager));
             File.WriteAllText(Path.Combine(RecompInstallDirectory(configManager), ".gdignore"), "");
 
+            bool serverAnswered = await ServerRecomps.RefreshAsync(configManager, romMAPI, RefreshInterval, force);
+
+            // Without a server that offers recomps none are shown, so the public lists aren't needed.
+            if (!ServerRecomps.AreOffered(configManager))
+            {
+                LastRefreshFailed = !serverAnswered;
+                return false;
+            }
+
             // A catalog that does not read is thrown away, and the last good copy stays.
             CachedDownload.Outcome outcome = await CachedDownload.RefreshAsync(
                 httpClient, CatalogUrl, Path.Combine(CatalogDirectory(configManager), CatalogFileName), RefreshInterval, force,
@@ -363,7 +372,6 @@ public static class RecompCatalog
                 Godot.GD.Print("[Recomps] downloaded a new copy of the recomp catalog.");
             }
 
-            bool serverAnswered = await ServerRecomps.RefreshAsync(configManager, romMAPI, RefreshInterval, force);
             LastRefreshFailed = outcome == CachedDownload.Outcome.Failed || !serverAnswered;
             bool recipesChanged = await RecompRecipes.RefreshAsync(configManager, httpClient, force);
             return LoadFromDisk(configManager) || recipesChanged;

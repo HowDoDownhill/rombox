@@ -400,12 +400,13 @@ public partial class SaveSyncManager
         }
     }
 
-    // The saves of recomps RomBox was closed during. Their rules come from the recomp catalog.
+    // The saves of recomps RomBox was closed during. Their rules come from the recomp catalog. On a
+    // server that offers no recomps they wait until the player is back on one that does.
     private async Task UploadRecompSessionsLeftBehind()
     {
         string installs = RecompCatalog.RecompInstallDirectory(appInstance.configManager);
 
-        if (!CanSyncSaves || !System.IO.Directory.Exists(installs))
+        if (!CanSyncSaves || !ServerRecomps.AreOffered(appInstance.configManager) || !System.IO.Directory.Exists(installs))
         {
             return;
         }

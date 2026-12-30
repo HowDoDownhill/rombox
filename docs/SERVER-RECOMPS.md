@@ -1,6 +1,8 @@
 # Recomps from your own server
 
-RomBox lists recomps from its public list. A RomM server can offer more of its own, which only its signed-in users see. RomBox asks for them by itself: there is nothing to set up in the app.
+A RomM server can offer recomps to its signed-in users. RomBox asks for them by itself: there is nothing to set up in the app. It adds them to its public list.
+
+RomBox shows recomps only while it is signed in to a server that offers them (`ServerRecomps.AreOffered`). Everyone else, and anyone with a local library, sees no trace of them: no badges, menu entries, settings or messages. The last list read counts, so they stay while the server is offline. A recomp already installed keeps its files and saves, and shows again once the player is back on a server that offers recomps.
 
 ## What RomBox reads
 

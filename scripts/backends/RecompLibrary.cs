@@ -75,7 +75,7 @@ public static class RecompLibrary
 
         var attachments = new HashSet<string>();
 
-        if (AndroidApps.IsAvailable)
+        if (AndroidApps.IsAvailable || !ServerRecomps.AreOffered(appInstance.configManager))
         {
             ClearAll(dataBus);
             return SwapAttachments(attachments);

@@ -1,3 +1,11 @@
+RomBox - Version 1.6.33 Changelog
+
+🔧 Changes
+
+    Ports: Ports show only when you're signed in to a RomM server that offers them. A port you already installed stays on your computer and shows again when you sign back in to that server.
+    Daily Port Updates: Messages from your server about port updates say Updated, or Needs You when one is waiting on you.
+    Port Reports: A report says whether RomBox or RecompLauncher installed the port.
+
 RomBox - Version 1.6.32 Changelog
 
 ✨ New Features
