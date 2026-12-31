@@ -19,6 +19,10 @@ using System.Threading.Tasks;
 // others at the same addresses on every PC, also where the game writes addresses into its data.
 //
 // Guests reach each other through the host. Everything on the way is sealed with the lobby's key.
+//
+// An emulator that carries a console's whole network can listen on a port of its own choice and send
+// from 127.0.0.1. With findsGame on, the game is wherever its last datagram came from, and everyone
+// uses the one game port as the address of the other players.
 public sealed class LanTunnel : IDisposable
 {
     public static readonly int DefaultPort = 55470 + TestPorts.Shift;
@@ -79,10 +83,15 @@ public sealed class LanTunnel : IDisposable
     private long datagramsSent;
     private long datagramsReceived;
     private int isDisposed;
+    private readonly bool findsGame;
+    private volatile IPEndPoint foundGame;
 
     public int LocalNumber { get; }
     public bool IsHost => LocalNumber == HostNumber;
     public string LocalAddress => AddressOf(LocalNumber).ToString();
+    // An address of this session that no player has.
+    public string UnusedAddress => AddressOf(255).ToString();
+    public int Subnet => subnet;
     public string[] OtherAddresses => otherPlayers.Select(player => AddressOf(player).ToString()).ToArray();
     public int Port => ((IPEndPoint)outside.LocalEndPoint).Port;
     public long DatagramsSent => Interlocked.Read(ref datagramsSent);
@@ -91,18 +100,18 @@ public sealed class LanTunnel : IDisposable
     public static byte[] CreateKey() => RandomNumberGenerator.GetBytes(KeyLength);
 
     // players are the numbers of everyone in the session, the host included.
-    public static LanTunnel Host(int port, byte[] key, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log = null, int subnet = 0)
+    public static LanTunnel Host(int port, byte[] key, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log = null, int subnet = 0, bool findsGame = false)
     {
-        return new LanTunnel(null, port, key, HostNumber, players, gamePorts, log, subnet);
+        return new LanTunnel(null, port, key, HostNumber, players, gamePorts, log, subnet, findsGame);
     }
 
-    public static LanTunnel Join(IPEndPoint host, byte[] key, int localNumber, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log = null, int subnet = 0)
+    public static LanTunnel Join(IPEndPoint host, byte[] key, int localNumber, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log = null, int subnet = 0, bool findsGame = false)
     {
-        return new LanTunnel(host ?? throw new ArgumentNullException(nameof(host)), 0, key, localNumber, players, gamePorts, log, subnet);
+        return new LanTunnel(host ?? throw new ArgumentNullException(nameof(host)), 0, key, localNumber, players, gamePorts, log, subnet, findsGame);
     }
 
     // subnet is the third number of the addresses. Only a test with several players on one PC changes it.
-    private LanTunnel(IPEndPoint host, int port, byte[] key, int localNumber, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log, int subnet)
+    private LanTunnel(IPEndPoint host, int port, byte[] key, int localNumber, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log, int subnet, bool findsGame)
     {
         if (key == null || key.Length != KeyLength)
         {
@@ -119,6 +128,7 @@ public sealed class LanTunnel : IDisposable
         this.key = key;
         this.log = log ?? (_ => { });
         this.subnet = subnet;
+        this.findsGame = findsGame;
         hostEndPoint = host;
         LocalNumber = localNumber;
         otherPlayers = allPlayers.Where(player => player != localNumber).OrderBy(player => player).ToArray();
@@ -222,6 +232,25 @@ public sealed class LanTunnel : IDisposable
             {
                 SocketReceiveFromResult result = await socket.ReceiveFromAsync(buffer, SocketFlags.None, anyone, stopping.Token).ConfigureAwait(false);
                 var from = (IPEndPoint)result.RemoteEndPoint;
+
+                if (findsGame)
+                {
+                    // An emulator can take another port when it starts again.
+                    if (!IPAddress.IsLoopback(from.Address))
+                    {
+                        continue;
+                    }
+
+                    if (!from.Equals(foundGame))
+                    {
+                        foundGame = from;
+                        log($"the game here is at {from}.");
+                    }
+
+                    Interlocked.Increment(ref datagramsSent);
+                    SendDatagram(player, port, port, buffer.AsSpan(0, result.ReceivedBytes));
+                    continue;
+                }
 
                 // Only the game sends from this player's own address.
                 if (!from.Address.Equals(localAddress))
@@ -519,7 +548,15 @@ public sealed class LanTunnel : IDisposable
                 socket = OpenGameSocket(sender, fromPort);
             }
 
-            socket.SendTo(bytes, SocketFlags.None, new IPEndPoint(AddressOf(LocalNumber), toPort));
+            IPEndPoint game = findsGame ? foundGame : new IPEndPoint(AddressOf(LocalNumber), toPort);
+
+            // It hasn't sent anything yet.
+            if (game == null)
+            {
+                return;
+            }
+
+            socket.SendTo(bytes, SocketFlags.None, game);
             Interlocked.Increment(ref datagramsReceived);
         }
         catch (Exception exception) when (exception is SocketException or ObjectDisposedException)

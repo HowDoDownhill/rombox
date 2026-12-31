@@ -43,6 +43,13 @@
   ],
   "launch_args_with_game": "\"{rom_path}\" fullscreen=1 {settings}",
   "launch_args_without_game": "",
+  "lan": {
+    "args": "net=lan lanport={lan:port} lanpeers={lan:peers} lanbcast={lan:nobody}",
+    "port": 30750,
+    "max_players": 9,
+    "match": "1",
+    "menu": "System Link"
+  },
   "install_recipe": {
     "windows": {
       "type": "github_release",

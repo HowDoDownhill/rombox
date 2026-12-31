@@ -48,6 +48,11 @@ public partial class MainSceneNetplayHandler
             return true;
         }
 
+        if (LanEmulatorName is string lanEmulator)
+        {
+            return fileName == ResolveEmulatorDisplayName(lanEmulator);
+        }
+
         if (IsLanSelection)
         {
             return fileName == RecompLibrary.FindCatalogEntry(LanPortId)?.ProjectName;
@@ -131,7 +136,7 @@ public partial class MainSceneNetplayHandler
     {
         game = null;
 
-        if (!IsLanSelection || DescribeLanProblem()?.StartsWith(NeedsBuild) != true || appInstance.emulatorManager.IsRecompBuildInLine(LanPortId))
+        if (LanPortId == null || DescribeLanProblem()?.StartsWith(NeedsBuild) != true || appInstance.emulatorManager.IsRecompBuildInLine(LanPortId))
         {
             return null;
         }
@@ -140,12 +145,25 @@ public partial class MainSceneNetplayHandler
         return RecompInstaller.ReadRecord(appInstance.configManager, LanPortId);
     }
 
+    // The emulator this player lacks for a LAN game, unless it is being installed already.
+    private string FindEmulatorToInstall()
+    {
+        string emulatorName = LanEmulatorName;
+        return emulatorName != null && ResolveLanGame() != null && ReadEmulatorLan(emulatorName) != null && !appInstance.emulatorManager.IsEmulatorInstalled(emulatorName) && !appInstance.emulatorManager.IsEmulatorInstalling(emulatorName) ? emulatorName : null;
+    }
+
     // The main button gets what this player lacks for a LAN game. False when there is nothing to get.
     private bool ShowLanInstall()
     {
         if (FindPortToInstall(out _) is CatalogRecomp port)
         {
             lobbyView.ShowAction($"Install {port.ProjectName}", true);
+            return true;
+        }
+
+        if (FindEmulatorToInstall() is string emulatorName)
+        {
+            lobbyView.ShowAction($"Install {ResolveEmulatorDisplayName(emulatorName)}", true);
             return true;
         }
 
@@ -174,6 +192,13 @@ public partial class MainSceneNetplayHandler
         if (FindPortToInstall(out Game portGame) is CatalogRecomp port)
         {
             mainScene.InstallPickedRecomp(portGame, port.Id);
+            return true;
+        }
+
+        if (FindEmulatorToInstall() is string emulatorName)
+        {
+            _ = appInstance.emulatorManager.InstallEmulator(emulatorName);
+            RefreshLobbyPanel();
             return true;
         }
 

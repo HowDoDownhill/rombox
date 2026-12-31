@@ -5,15 +5,17 @@ using System.Net;
 
 // Lobbies where every player runs their own copy of the game and the copies play over the game's
 // LAN mode, which a LanTunnel carries between the players. Only for ports whose recipe has a "lan"
-// block. Every other game is streamed from the host as always.
+// block, and for games that start in an emulator whose meta.json has one. Every other game is
+// streamed from the host as always.
 //
 // The lobby's messages keep their shape, so a RomBox without this still joins streamed games:
 // the game selection names the port as its emulator ("lan:<port id>") with the recipe's match
 // value as the version, and the start message carries the key and the players' numbers in place of
-// the host's address.
+// the host's address. An emulator is announced as "lan:emulator:<name>".
 public partial class MainSceneNetplayHandler
 {
     private const string LanSelectionPrefix = "lan:";
+    private const string LanEmulatorPrefix = LanSelectionPrefix + "emulator:";
     private const string NeedsGame = "Needs game";
     private const string NeedsBuild = "Needs to build";
     private const string LanStartPrefix = "lan|";
@@ -31,7 +33,7 @@ public partial class MainSceneNetplayHandler
         {
             string selection = appInstance.netplayLobby?.RequiredEmulatorName;
 
-            if (selection == null || !selection.StartsWith(LanSelectionPrefix))
+            if (selection == null || !selection.StartsWith(LanSelectionPrefix) || LanEmulatorName != null)
             {
                 return null;
             }
@@ -40,6 +42,38 @@ public partial class MainSceneNetplayHandler
             string hostId = selection[LanSelectionPrefix.Length..];
             return RecompInstaller.ReadInstalled(appInstance.configManager).FirstOrDefault(record => IsSamePort(record.Id, hostId))?.Id ?? hostId;
         }
+    }
+
+    // The emulator everyone plays the lobby's game with over the LAN. Null for a port.
+    private string LanEmulatorName => appInstance.netplayLobby?.RequiredEmulatorName is string selection && selection.StartsWith(LanEmulatorPrefix) ? selection[LanEmulatorPrefix.Length..] : null;
+
+    private EmulatorLan ReadEmulatorLan(string emulatorName)
+    {
+        // The name can come from the host, and it is part of a file path.
+        if (AndroidApps.IsAvailable || string.IsNullOrEmpty(emulatorName) || emulatorName.IndexOfAny(new[] { '/', '\\', ':', '.' }) >= 0)
+        {
+            return null;
+        }
+
+        EmulatorLan lan = appInstance.emulatorManager.LoadEmulatorMetadataFromDisk(emulatorName)?.Lan;
+        return lan?.Args != null && lan.Port is > 0 and < 60000 ? lan : null;
+    }
+
+    // How the lobby's game reaches the other players, for a port and an emulator alike.
+    private record LanPlay(IReadOnlyList<int> Ports, string Match, string Menu, int MaxPlayers, bool FindsGame);
+
+    private LanPlay ResolveLanPlay()
+    {
+        if (LanEmulatorName is string emulatorName)
+        {
+            return ReadEmulatorLan(emulatorName) is EmulatorLan emulator
+                ? new LanPlay(new[] { emulator.Port }, emulator.Match ?? "", emulator.Menu, System.Math.Clamp(emulator.MaxPlayers, 2, LanTunnel.MaxPlayers), true)
+                : null;
+        }
+
+        return RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(LanPortId)) is RecompLan port
+            ? new LanPlay(port.Ports, port.Match, port.Menu, LanTunnel.MaxPlayers, false)
+            : null;
     }
 
     private const string LinuxPortSuffix = "-linux";
@@ -58,30 +92,47 @@ public partial class MainSceneNetplayHandler
         ? IsLanSelection
         : appInstance.netplayLobby?.IsHosting == true && appInstance.configManager.LobbyGamesRunOnEveryPc;
 
-    // The port to play over a LAN when the host chose that. A game without one is announced without
+    // What plays the game over a LAN when the host chose that. A game without anything is announced without
     // a name, so everyone sees that it can't be played this way.
     private (string Selection, string Match) ResolveLanSelection(Game game)
     {
-        return appInstance.configManager.LobbyGamesRunOnEveryPc ? FindLanPort(game) : (null, null);
+        return appInstance.configManager.LobbyGamesRunOnEveryPc ? FindLanSelection(game) : (null, null);
     }
 
-    // An installed port comes before one the host still has to install.
-    private static (string Selection, string Match) FindLanPort(Game game)
+    // An installed port comes first, then the game's emulator, then a port the host still has to install.
+    private (string Selection, string Match) FindLanSelection(Game game)
     {
         IEnumerable<string> installed = game?.InstalledRecomps?.Where(port => port.InstalledByRomBox).Select(port => port.Id) ?? Enumerable.Empty<string>();
         IEnumerable<string> available = game?.AvailableRecomps?.Select(port => port.Id) ?? Enumerable.Empty<string>();
 
-        foreach (string portId in installed.Concat(available))
+        if (FindLanPort(installed) is (string, string) installedPort)
         {
-            RecompLan lan = RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(portId));
+            return installedPort;
+        }
 
-            if (lan != null)
+        string emulatorName = PcGames.IsPcGame(game) ? null : appInstance.emulatorManager.GetMappedEmulator(SystemSlugOf(game));
+
+        if (ReadEmulatorLan(emulatorName) is EmulatorLan emulator)
+        {
+            return (LanEmulatorPrefix + emulatorName, emulator.Match ?? "");
+        }
+
+        return FindLanPort(available) ?? (LanSelectionPrefix, "");
+    }
+
+    private static string SystemSlugOf(Game game) => game?.System?.Slug ?? game?.PlatformSlug;
+
+    private static (string Selection, string Match)? FindLanPort(IEnumerable<string> portIds)
+    {
+        foreach (string portId in portIds)
+        {
+            if (RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(portId)) is RecompLan lan)
             {
                 return (LanSelectionPrefix + portId, lan.Match);
             }
         }
 
-        return (LanSelectionPrefix, "");
+        return null;
     }
 
     // A port was installed or removed, which can change what this player is ready for.
@@ -117,7 +168,7 @@ public partial class MainSceneNetplayHandler
     // What to pick in the game once it runs, for everyone in the lobby.
     private string DescribeLanMenu()
     {
-        string menu = IsLanSelection ? RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(LanPortId))?.Menu : null;
+        string menu = IsLanSelection ? ResolveLanPlay()?.Menu : null;
         return menu == null ? null : $"In the game, choose {menu}";
     }
 
@@ -147,6 +198,17 @@ public partial class MainSceneNetplayHandler
     // This player's own copy of the game. A guest on another server has it under another id.
     private Game ResolveLanGame()
     {
+        if (LanEmulatorName is string emulatorName)
+        {
+            string gameName = appInstance.netplayLobby.SelectedGameName;
+            bool IsSameGame(Game game) => string.Equals(game?.Name, gameName, System.StringComparison.OrdinalIgnoreCase) && appInstance.emulatorManager.GetSupportedEmulators(SystemSlugOf(game)).Contains(emulatorName);
+            Game hosted = ResolveSelectedLobbyGame();
+
+            return IsSameGame(hosted)
+                ? hosted
+                : appInstance.dataBus.gameCache.Where(cached => cached.Key >= 0 && cached.Value != null).SelectMany(cached => cached.Value).FirstOrDefault(IsSameGame);
+        }
+
         string portId = LanPortId;
         bool HasPort(Game game) => game?.InstalledRecomps?.Any(installed => string.Equals(installed.Id, portId, System.StringComparison.OrdinalIgnoreCase)) == true;
         Game selected = ResolveSelectedLobbyGame();
@@ -159,6 +221,11 @@ public partial class MainSceneNetplayHandler
     // What keeps this player from starting the lobby's port, or null when nothing does.
     private string DescribeLanProblem()
     {
+        if (LanEmulatorName is string emulatorName)
+        {
+            return DescribeLanEmulatorProblem(emulatorName);
+        }
+
         string portId = LanPortId;
 
         if (string.IsNullOrEmpty(portId))
@@ -193,11 +260,40 @@ public partial class MainSceneNetplayHandler
         return plan.Prepare != null ? $"{NeedsBuild} {name}" : null;
     }
 
+    private string DescribeLanEmulatorProblem(string emulatorName)
+    {
+        EmulatorManager emulators = appInstance.emulatorManager;
+        string name = ResolveEmulatorDisplayName(emulatorName);
+        Game game = ResolveLanGame();
+
+        if (ReadEmulatorLan(emulatorName) is not EmulatorLan lan || (lan.Match ?? "") != appInstance.netplayLobby.RequiredEmulatorVersion)
+        {
+            return "Has another version of RomBox";
+        }
+
+        if (game == null)
+        {
+            return $"Needs {appInstance.netplayLobby.SelectedGameName}";
+        }
+
+        if (emulators.GetMappedEmulator(SystemSlugOf(game)) != emulatorName)
+        {
+            return $"Needs to use {name} for {game.System?.Name ?? "this system"}";
+        }
+
+        if (!emulators.IsEmulatorInstalled(emulatorName))
+        {
+            return emulators.IsEmulatorInstalling(emulatorName) ? $"Installing {name}" : $"Needs {name}";
+        }
+
+        return appInstance.Library.Has(LibraryFeatures.Downloads) && !mainScene.GameListHandler.CheckIfGameIsDownloaded(game) ? NeedsGame : null;
+    }
+
     private async void StartHostedLanGame()
     {
         NetplayLobby lobby = appInstance.netplayLobby;
         Game game = ResolveLanGame();
-        RecompLan lan = RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(LanPortId));
+        LanPlay lan = ResolveLanPlay();
 
         if (hasHostedGameRunning || game == null || lan == null || appInstance.emulatorManager.IsEmulatorRunning || appInstance.emulatorManager.IsEmulatorLaunching)
         {
@@ -208,14 +304,14 @@ public partial class MainSceneNetplayHandler
         byte[] key = LanTunnel.CreateKey();
         var numbers = new Dictionary<long, int> { [lobby.LocalPeerId] = LanTunnel.HostNumber };
 
-        foreach (NetplayLobby.LobbyMember member in lobby.Members.Where(member => member.PeerId != lobby.LocalPeerId).Take(LanTunnel.MaxPlayers - 1))
+        foreach (NetplayLobby.LobbyMember member in lobby.Members.Where(member => member.PeerId != lobby.LocalPeerId).Take(lan.MaxPlayers - 1))
         {
             numbers[member.PeerId] = numbers.Count + 1;
         }
 
         try
         {
-            lanTunnel = LanTunnel.Host(LanTunnel.DefaultPort, key, numbers.Values, lan.Ports, LogLan, LanSubnet);
+            lanTunnel = LanTunnel.Host(LanTunnel.DefaultPort, key, numbers.Values, lan.Ports, LogLan, LanSubnet, lan.FindsGame);
         }
         catch (System.Exception exception)
         {
@@ -236,7 +332,7 @@ public partial class MainSceneNetplayHandler
             return;
         }
 
-        GD.Print($"[Lan] starting {LanPortId} for {numbers.Count} players on port {lanTunnel.Port}.");
+        GD.Print($"[Lan] starting {LanEmulatorName ?? LanPortId} for {numbers.Count} players on port {lanTunnel.Port}.");
         lobby.ReleaseMembersToStart($"{LanStartPrefix}{System.Convert.ToHexString(key)}|{string.Join(",", numbers.Select(entry => $"{entry.Key}:{entry.Value}"))}", lanTunnel.Port);
         LaunchLanGame(game);
     }
@@ -255,10 +351,17 @@ public partial class MainSceneNetplayHandler
             byte[] key = System.Convert.FromHexString(parts[1]);
             Dictionary<long, int> numbers = parts[2].Split(',').Select(entry => entry.Split(':')).ToDictionary(entry => long.Parse(entry[0]), entry => int.Parse(entry[1]));
             Game game = ResolveLanGame();
-            RecompLan lan = RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(LanPortId));
+            LanPlay lan = ResolveLanPlay();
             string problem = DescribeLanProblem();
 
-            if (!numbers.TryGetValue(appInstance.netplayLobby.LocalPeerId, out int localNumber) || game == null || lan == null || problem != null)
+            bool hasNumber = numbers.TryGetValue(appInstance.netplayLobby.LocalPeerId, out int localNumber);
+
+            if (!hasNumber && lan != null)
+            {
+                mainScene.feed.Post("Multiplayer", $"This game is full. It takes {lan.MaxPlayers} players.");
+            }
+
+            if (!hasNumber || game == null || lan == null || problem != null)
             {
                 GD.PrintErr($"[Lan] not joining the game: {problem ?? "this player has no number in it"}.");
                 return true;
@@ -269,8 +372,8 @@ public partial class MainSceneNetplayHandler
                 : Dns.GetHostAddresses(lobbyHostAddress).First(found => found.AddressFamily == System.Net.Sockets.AddressFamily.InterNetwork);
 
             CloseLanTunnel();
-            lanTunnel = LanTunnel.Join(new IPEndPoint(address, port), key, localNumber, numbers.Values, lan.Ports, LogLan, LanSubnet);
-            GD.Print($"[Lan] joining {LanPortId} as player {localNumber} of {numbers.Count}.");
+            lanTunnel = LanTunnel.Join(new IPEndPoint(address, port), key, localNumber, numbers.Values, lan.Ports, LogLan, LanSubnet, lan.FindsGame);
+            GD.Print($"[Lan] joining {LanEmulatorName ?? LanPortId} as player {localNumber} of {numbers.Count}.");
             LaunchLanGame(game);
         }
         catch (System.Exception exception)
@@ -289,7 +392,15 @@ public partial class MainSceneNetplayHandler
     {
         hasLanGameStarted = true;
         appInstance.emulatorManager.LanSession = lanTunnel;
-        mainScene.StartRecompForLobby(game, LanPortId);
+
+        if (LanEmulatorName != null)
+        {
+            appInstance.emulatorManager.LaunchEmulatorWithGame(game);
+        }
+        else
+        {
+            mainScene.StartRecompForLobby(game, LanPortId);
+        }
 
         // Something else came first, such as a question or a build in line.
         if (!appInstance.emulatorManager.IsEmulatorLaunching && !appInstance.emulatorManager.IsEmulatorRunning)

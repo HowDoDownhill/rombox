@@ -649,6 +649,9 @@ public class EmulatorMeta
     [JsonPropertyName("launch_args_without_game")]
     public string LaunchArgsWithoutGame { get; set; }
 
+    [JsonPropertyName("lan")]
+    public EmulatorLan Lan { get; set; }
+
     [JsonPropertyName("launch_env")]
     public Dictionary<string, Dictionary<string, string>> LaunchEnv { get; set; }
 
@@ -937,6 +940,43 @@ public class EmulatorSettingField
 
 // An emulator that unpacks firmware into its own folder with a command of its own, as RPCS3 does
 // with PS3UPDAT.PUP. The command runs once, before a launch, while the marker file is missing.
+// An emulator that carries its console's network itself, so games with a LAN mode, such as system
+// link, can be played over a LanTunnel.
+public class EmulatorLan
+{
+    // Added to the launch arguments for a LAN game only. {lan:port} is the emulator's own UDP port,
+    // {lan:peers} the other players as address:port, and {lan:nobody} an address no player has,
+    // for what would go to the real network.
+    [JsonPropertyName("args")]
+    public string Args { get; set; }
+
+    // The UDP port the other players are reached at.
+    [JsonPropertyName("port")]
+    public int Port { get; set; }
+
+    [JsonPropertyName("max_players")]
+    public int MaxPlayers { get; set; } = LanTunnel.MaxPlayers;
+
+    // The same on every PC whose emulator can play with the others.
+    [JsonPropertyName("match")]
+    public string Match { get; set; }
+
+    // What the console's games call their LAN mode.
+    [JsonPropertyName("menu")]
+    public string Menu { get; set; }
+
+    // Emulators that find their port taken use the next ones, so copies on one PC stay this far apart.
+    private const int PortsPerCopy = 16;
+
+    public string FillArguments(LanTunnel tunnel)
+    {
+        return Args
+            .Replace("{lan:port}", (Port + (PortsPerCopy * (tunnel.Subnet + 1))).ToString())
+            .Replace("{lan:peers}", string.Join(",", tunnel.OtherAddresses.Select(address => $"{address}:{Port}")))
+            .Replace("{lan:nobody}", tunnel.UnusedAddress);
+    }
+}
+
 public class FirmwareInstallSpec
 {
     [JsonPropertyName("args")]
@@ -4207,6 +4247,11 @@ public partial class EmulatorManager : Node
             BiosUpdate.MarkApplied(biosUpdate);
             launchArguments = AppendDynamicSettingsToArguments(launchArguments, mappedEmulatorName, emulatorMetadata);
             launchArguments = ApplyNetplayArguments(launchArguments, emulatorMetadata, game.System.Slug);
+
+            if (LanSession != null && emulatorMetadata.Lan != null)
+            {
+                launchArguments += " " + emulatorMetadata.Lan.FillArguments(LanSession);
+            }
 
             if (emulatorMetadata.SettingsFields != null)
             {
