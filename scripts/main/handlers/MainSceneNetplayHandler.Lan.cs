@@ -162,6 +162,11 @@ public partial class MainSceneNetplayHandler
             return;
         }
 
+        if (IsLanMode && !mainScene.PopupHandler.CheckCanStream())
+        {
+            return;
+        }
+
         appInstance.configManager.SaveLobbyGamesRunOnEveryPc(!IsLanMode);
         ReportPreparednessIfInLobby();
         lobbyView.Mode.GrabFocus();
