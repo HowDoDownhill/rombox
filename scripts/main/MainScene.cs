@@ -1206,6 +1206,7 @@ public partial class MainScene : Control
                 SectionHandler.ShowSection(MainSceneSectionHandler.Section.Downloads, false);
                 break;
             case "jump": OpenSystemJumpPopup(); break;
+            case "friends": FriendsHandler.OpenPage(); break;
             case "refresh-games":
                 PopupHandler.OnRefreshCurrentSystemGamesPressed();
                 await ToSignal(GetTree().CreateTimer(double.TryParse(CaptureArgument("--ui-capture-wait="), out double refreshWaitSeconds) ? refreshWaitSeconds : 1.0), SceneTreeTimer.SignalName.Timeout);
@@ -1277,8 +1278,6 @@ public partial class MainScene : Control
             await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
         }
 
-        await CaptureLookTour();
-
         // --ui-capture-presses=ui_down,ui_accept presses those input actions in order, a moment apart.
         // pad-X is the controller's own button.
         if (CaptureArgument("--ui-capture-presses=") is string presses)
@@ -1318,6 +1317,8 @@ public partial class MainScene : Control
             GetViewport().PushInput(new InputEventMouseMotion { Position = point, GlobalPosition = point }, false);
             GD.Print($"[Capture] the mouse is over {GetViewport().GuiGetHoveredControl()?.GetType().Name}");
         }
+
+        await CaptureLookTour();
 
         await ToSignal(GetTree().CreateTimer(LayoutCaptureSettleSeconds - LayoutCaptureViewDelaySeconds), SceneTreeTimer.SignalName.Timeout);
         // Low-processor mode (Simple style) draws nothing while the screen is still, so ask for a frame.

@@ -830,6 +830,8 @@ public partial class GameOverlay : Node
     {
         var panel = new PanelContainer { MouseFilter = Control.MouseFilterEnum.Ignore };
         Ui.Raise(panel);
+        // The clearer styles make a panel over other content more solid, so the game does not show through its text.
+        panel.SetInstanceShaderParameter("floating", 1.0f);
         panel.AddChild(Ui.Pad(content, padX, padY, padX, padY));
         return panel;
     }

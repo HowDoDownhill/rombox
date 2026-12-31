@@ -75,7 +75,10 @@ public partial class StartMenuPanel : UiPanel
         CloseOnOutsidePress = true;
         Transition = PanelTransition.Fade;
         // The clearer styles make a panel over other content more solid, so its text stays readable.
-        GetNode<Control>("Panel").SetInstanceShaderParameter("floating", 1.0f);
+        // The menu fills the window's edge, so its corners stay square.
+        var panel = GetNode<Panel>("Panel");
+        panel.AddThemeStyleboxOverride("panel", Ui.Box(Colors.Black, 0));
+        panel.SetInstanceShaderParameter("floating", 1.0f);
         AddBackdrop();
         GiveSelectionRoom();
         StyleOptions();
