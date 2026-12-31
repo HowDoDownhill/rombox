@@ -1,3 +1,15 @@
+RomBox - Version 1.6.44 Changelog
+
+✨ New Features
+
+    Halo 3 LAN Play: The Halo 3 port can be played over the lobby. Set Mode to LAN, and everyone picks System Link in the game. Everyone needs RomBox 1.6.43 or newer and the same version of the port.
+    Upload Saves Now for Ports: It's in the in-game menu for ports whose saves sync with RomM. Guitar Hero II on Windows is the first one.
+
+🐛 Fixes
+
+    Ports and PC Games on Laptops: They now start on the fast graphics card when Prefer Discrete GPU is on. Before, that setting only reached emulators on Windows.
+    PS2 and GameCube Saves From Another Emulator: PCSX2 and Dolphin now get a game's save when RomM only has one from another emulator. This needs RomM 5.5 or later.
+
 RomBox - Version 1.6.43 Changelog
 
 ✨ New Features

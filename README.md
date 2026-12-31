@@ -225,7 +225,7 @@ back to an earlier one. If a save changed on two devices, the newer one is kept 
 stays in RomM's history.
 With RomM 5.5 or later, a game whose only save on RomM came from a different emulator gets that
 save converted for yours the first time you play it, on the systems RomM can convert (Game Boy,
-GBA, DS, PS1, PSP, 3DS, Mega Drive, Master System, 32X and others). PSP saves also move between
+GBA, DS, PS1, PS2, PSP, GameCube, 3DS, Mega Drive, Master System, 32X and others). PSP saves also move between
 PPSSPP and RetroArch. DuckStation finds a converted save only when the game's file name matches
 DuckStation's own title for the game.
 
@@ -262,8 +262,8 @@ choose in the game. It works with:
   so it suits players who live near each other.
 - **PSP games with an Ad Hoc mode.** Everyone needs their own copy of the game and PPSSPP 2.0 or
   newer. Up to 16 players, if the game allows it.
-- **Ports with LAN play.** Mario Kart World is the first one. Every player needs the port, built from
-  their own copy, in the same version.
+- **Ports with LAN play.** Mario Kart World and Halo 3 have it. Every player needs the port, built
+  from their own copy, in the same version.
 
 **Friends.** **Start > Friends** shows who else on your RomM server is using RomBox: who is online, what
 they play and who is hosting. Choose a friend who is hosting to send a request to join. They
