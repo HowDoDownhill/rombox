@@ -18,7 +18,7 @@ public partial class MainSceneNetplayHandler
 
     // The guests who joined the lobby from a web page, while this player hosts.
     private StreamBrowserGuests browserGuests;
-    private Button lobbyCopyBrowserLinkButton;
+    private LobbyView lobbyView;
 
     // Where the join page lives. A link to it ends in the host's address and the code that lets
     // the page trust this lobby's connection.
@@ -49,23 +49,14 @@ public partial class MainSceneNetplayHandler
 
         Input.JoyConnectionChanged += OnControllersChanged;
 
-        if (mainScene.lobbyActionButton != null)
-        {
-            mainScene.lobbyActionButton.Pressed += OnLobbyActionPressed;
-        }
-
-        if (mainScene.lobbyLeaveButton != null)
-        {
-            mainScene.lobbyLeaveButton.Pressed += LeaveLobby;
-        }
-
-        if (mainScene.lobbyCopyCodeButton != null)
-        {
-            mainScene.lobbyCopyCodeButton.Pressed += CopyJoinCodeToClipboard;
-            AddCopyBrowserLinkButton();
-        }
-
-        AddLobbyModeButton();
+        lobbyView = new LobbyView(mainScene.lobbyPanel);
+        lobbyView.Action.Pressed += OnLobbyActionPressed;
+        lobbyView.Leave.Pressed += LeaveLobby;
+        lobbyView.Code.Pressed += CopyJoinCodeToClipboard;
+        lobbyView.BrowserLink.Pressed += CopyBrowserLinkToClipboard;
+        lobbyView.Mode.Pressed += SwitchLobbyMode;
+        lobbyView.Mode.Stepped += _ => SwitchLobbyMode();
+        lobbyView.SelectionChanged += RefreshSelectPrompt;
 
         if (appInstance.downloadManager != null)
         {
@@ -346,9 +337,17 @@ public partial class MainSceneNetplayHandler
         }
     }
 
+    private bool isLobbyFooterShown;
+
     private void ApplyLobbyVisibility()
     {
         bool showLobby = IsLobbyVisible;
+
+        if (showLobby != isLobbyFooterShown)
+        {
+            isLobbyFooterShown = showLobby;
+            mainScene.ShowLobbyFooter(showLobby);
+        }
 
         if (mainScene.lobbyPanel != null)
         {
@@ -460,7 +459,13 @@ public partial class MainSceneNetplayHandler
 
     private void FocusFirstAvailableLobbyControl()
     {
-        foreach (var lobbyButton in LobbyButtonsInOrder())
+        if (IsLobbyButtonUsable(lobbyView.Action))
+        {
+            lobbyView.Action.GrabFocus();
+            return;
+        }
+
+        foreach (var lobbyButton in lobbyView.Buttons)
         {
             if (IsLobbyButtonUsable(lobbyButton))
             {
@@ -488,39 +493,9 @@ public partial class MainSceneNetplayHandler
 
         DisplayServer.ClipboardSet(activeJoinCode);
         GD.Print($"[Netplay] Join code {activeJoinCode} copied to the clipboard.");
-
-        if (mainScene.lobbyCopyCodeButton != null)
-        {
-            mainScene.lobbyCopyCodeButton.Text = "Copied";
-        }
+        lobbyView.Code.Show(CopiedText, usable: true);
+        RefreshLobbyPanelAfterCopy();
     }
-
-    // The copy-code row of the lobby, made a second time for the browser link.
-    private void AddCopyBrowserLinkButton()
-    {
-        if (mainScene.lobbyCopyCodeButton.GetParent() is not Control codeRow || codeRow.GetParent() == null)
-        {
-            return;
-        }
-
-        var linkRow = (Control)codeRow.Duplicate();
-        codeRow.GetParent().AddChild(linkRow);
-        codeRow.GetParent().MoveChild(linkRow, codeRow.GetIndex() + 1);
-        lobbyCopyBrowserLinkButton = linkRow.GetChildren().OfType<Button>().FirstOrDefault();
-
-        if (lobbyCopyBrowserLinkButton == null)
-        {
-            linkRow.QueueFree();
-            return;
-        }
-
-        lobbyCopyBrowserLinkButton.Name = "LobbyCopyBrowserLinkButton";
-        lobbyCopyBrowserLinkButton.Text = CopyBrowserLinkText;
-        lobbyCopyBrowserLinkButton.Visible = false;
-        lobbyCopyBrowserLinkButton.Pressed += CopyBrowserLinkToClipboard;
-    }
-
-    private const string CopyBrowserLinkText = "Copy Browser Link";
 
     private void OpenBrowserGuests()
     {
@@ -601,11 +576,17 @@ public partial class MainSceneNetplayHandler
 
         DisplayServer.ClipboardSet(link);
         GD.Print("[Netplay] Browser link copied to the clipboard.");
+        lobbyView.BrowserLink.Show(CopiedText, usable: true);
+        RefreshLobbyPanelAfterCopy();
+    }
 
-        if (lobbyCopyBrowserLinkButton != null)
-        {
-            lobbyCopyBrowserLinkButton.Text = "Copied";
-        }
+    private const string CopiedText = "Copied";
+    private const double CopiedSeconds = 2.0;
+
+    private async void RefreshLobbyPanelAfterCopy()
+    {
+        await mainScene.ToSignal(mainScene.GetTree().CreateTimer(CopiedSeconds), SceneTreeTimer.SignalName.Timeout);
+        RefreshLobbyPanel();
     }
 
     private static string DescribeControllers(int count)
@@ -1083,39 +1064,38 @@ public partial class MainSceneNetplayHandler
 
         var lobby = appInstance.netplayLobby;
 
-        if (mainScene.lobbyCodeLabel != null)
+        ShowLobbyGame();
+
+        if (string.IsNullOrEmpty(activeJoinCode))
         {
-            mainScene.lobbyCodeLabel.Text = string.IsNullOrEmpty(activeJoinCode) ? "Joined Lobby" : activeJoinCode;
+            lobbyView.Code.Hide();
+        }
+        else
+        {
+            lobbyView.Code.Show(activeJoinCode, usable: true);
         }
 
-        if (mainScene.lobbyCopyCodeButton != null)
+        if (lobby.IsHosting && browserGuests != null && !IsLanSelection)
         {
-            mainScene.lobbyCopyCodeButton.Visible = !string.IsNullOrEmpty(activeJoinCode);
-            mainScene.lobbyCopyCodeButton.Text = "Copy Code";
+            lobbyView.BrowserLink.Show("Copy", usable: true);
         }
-
-        if (lobbyCopyBrowserLinkButton != null)
+        else
         {
-            lobbyCopyBrowserLinkButton.Visible = lobby.IsHosting && browserGuests != null && !IsLanSelection;
-            lobbyCopyBrowserLinkButton.Text = CopyBrowserLinkText;
-        }
-
-        if (mainScene.lobbyStatusLabel != null)
-        {
-            mainScene.lobbyStatusLabel.Text = DescribeLobbyState(lobby) + (DescribeLanMenu() is string menu ? "\n" + menu : "");
+            lobbyView.BrowserLink.Hide();
         }
 
         var focusedBeforeRefresh = mainScene.GetViewport().GuiGetFocusOwner() as Button;
 
-        bool wasActionUsable = IsLobbyButtonUsable(mainScene.lobbyActionButton);
-        RebuildPlayerRows();
+        bool wasActionUsable = IsLobbyButtonUsable(lobbyView.Action);
+        ShowLobbyPlayers();
         RefreshLobbyActionButton();
-        RefreshLobbyModeButton();
+        RefreshLobbyMode();
+        RefreshSelectPrompt();
 
         // Leave Lobby only had the focus because nothing else could be pressed yet.
-        if (!wasActionUsable && !IsBrowsingForLobbyGame && focusedBeforeRefresh == mainScene.lobbyLeaveButton && focusedBeforeRefresh != null && IsLobbyButtonUsable(mainScene.lobbyActionButton))
+        if (!wasActionUsable && !IsBrowsingForLobbyGame && focusedBeforeRefresh == lobbyView.Leave && focusedBeforeRefresh != null && IsLobbyButtonUsable(lobbyView.Action))
         {
-            mainScene.lobbyActionButton.GrabFocus();
+            lobbyView.Action.GrabFocus();
             return;
         }
 
@@ -1208,7 +1188,7 @@ public partial class MainSceneNetplayHandler
             return false;
         }
 
-        var navigableButtons = LobbyButtonsInOrder().Where(IsLobbyButtonUsable).ToList();
+        var navigableButtons = lobbyView.Buttons.Where(IsLobbyButtonUsable).ToList();
 
         if (navigableButtons.Count == 0)
         {
@@ -1229,113 +1209,109 @@ public partial class MainSceneNetplayHandler
         return true;
     }
 
-    private System.Collections.Generic.List<Button> LobbyButtonsInOrder()
+    private void ShowLobbyGame()
     {
-        var orderedButtons = new System.Collections.Generic.List<Button>();
-        CollectButtonsInTreeOrder(mainScene.lobbyPanel, orderedButtons);
+        var lobby = appInstance.netplayLobby;
+        Game game = ResolveSelectedLobbyGame();
 
-        return orderedButtons;
-    }
+        if (game == null && string.IsNullOrEmpty(lobby.SelectedGameName))
+        {
+            bool isConnecting = !lobby.IsHosting && lobby.Members.Count == 0;
+            lobbyView.ShowGame(isConnecting ? "Connecting to the host" : lobby.IsHosting ? "Choose a Game" : "Waiting for the host", null, null);
+        }
+        else
+        {
+            lobbyView.ShowGame(game?.Name ?? lobby.SelectedGameName, game?.PlatformDisplayName ?? game?.System?.Name, DescribeLanMenu());
+        }
 
-    private static void CollectButtonsInTreeOrder(Node parentNode, System.Collections.Generic.List<Button> orderedButtons)
-    {
-        if (parentNode == null)
+        int gameId = game?.Id ?? 0;
+
+        if (gameId == coverGameId)
         {
             return;
         }
 
-        foreach (Node childNode in parentNode.GetChildren())
-        {
-            if (childNode is Button childButton)
-            {
-                orderedButtons.Add(childButton);
-            }
+        coverGameId = gameId;
+        lobbyView.ShowCover(null);
 
-            CollectButtonsInTreeOrder(childNode, orderedButtons);
+        if (game != null)
+        {
+            mainScene.GameListHandler.RequestCover(game, picture =>
+            {
+                if (coverGameId == gameId)
+                {
+                    lobbyView.ShowCover(picture);
+                }
+            });
         }
     }
 
-    private static string DescribeLobbyState(NetplayLobby lobby)
+    // The game whose cover the lobby shows.
+    private int coverGameId;
+
+    private void ShowLobbyPlayers()
     {
-        if (!lobby.IsHosting && lobby.Members.Count == 0)
-        {
-            return "Connecting to the host...";
-        }
-
-        if (!string.IsNullOrEmpty(lobby.SelectedGameName))
-        {
-            return lobby.SelectedGameName;
-        }
-
-        return lobby.IsHosting
-            ? "Pick a game from the list to set it for everyone."
-            : "Waiting for the host to pick a game.";
-    }
-
-    private void RebuildPlayerRows()
-    {
-        if (mainScene.lobbyPlayerList == null)
-        {
-            return;
-        }
-
-        foreach (Node existingRow in mainScene.lobbyPlayerList.GetChildren())
-        {
-            mainScene.lobbyPlayerList.RemoveChild(existingRow);
-            existingRow.QueueFree();
-        }
-
-        foreach (var member in appInstance.netplayLobby.Members)
-        {
-            var memberRow = new Label
-            {
-                Text = $"{member.Username}   {DescribeMemberState(member)}",
-                HorizontalAlignment = HorizontalAlignment.Center
-            };
-
-            if (boldMemberFont != null)
-            {
-                memberRow.AddThemeFontOverride("font", boldMemberFont);
-            }
-
-            mainScene.lobbyPlayerList.AddChild(memberRow);
-        }
+        var lobby = appInstance.netplayLobby;
+        var shown = lobby.Members.Select(member => new LobbyView.Player(
+            member.Username,
+            member.PeerId == NetplayLobby.HostPeerId ? "Host" : member.PeerId == lobby.LocalPeerId ? "You" : null,
+            DescribeMemberState(member),
+            member.IsReady)).ToList();
 
         // Guests in a web browser. They need nothing installed, so they are always ready.
-        StreamBrowserGuests.Guest[] inBrowsers = appInstance.netplayLobby.IsHosting && browserGuests != null ? browserGuests.Snapshot() : System.Array.Empty<StreamBrowserGuests.Guest>();
+        StreamBrowserGuests.Guest[] inBrowsers = lobby.IsHosting && browserGuests != null && !IsLanSelection ? browserGuests.Snapshot() : System.Array.Empty<StreamBrowserGuests.Guest>();
 
         for (int index = 0; index < inBrowsers.Length; index++)
         {
-            var browserRow = new Label
-            {
-                Text = $"Browser player {index + 1}   Ready, {DescribeControllers(inBrowsers[index].ControllerCount)}",
-                HorizontalAlignment = HorizontalAlignment.Center
-            };
+            shown.Add(new LobbyView.Player($"Browser player {index + 1}", null, $"Ready  ·  {DescribeControllers(inBrowsers[index].ControllerCount)}", true));
+        }
 
-            if (boldMemberFont != null)
-            {
-                browserRow.AddThemeFontOverride("font", boldMemberFont);
-            }
+        lobbyView.ShowPlayers(shown);
+    }
 
-            mainScene.lobbyPlayerList.AddChild(browserRow);
+    // Who the host still waits for.
+    private string DescribeWaiting()
+    {
+        var waiting = appInstance.netplayLobby.Members.Where(member => !member.IsReady && member.PeerId != NetplayLobby.HostPeerId).ToList();
+        return waiting.Count == 1 ? $"Waiting for {waiting[0].Username}" : waiting.Count > 1 ? $"Waiting for {waiting.Count} players" : "Waiting for players";
+    }
+
+    // What A does on the selected row, for the footer.
+    public string DescribeSelect()
+    {
+        if (IsBrowsingForLobbyGame)
+        {
+            return "Set Game";
+        }
+
+        var focused = mainScene.GetViewport().GuiGetFocusOwner();
+        return focused == lobbyView.Code || focused == lobbyView.BrowserLink ? "Copy"
+            : focused == lobbyView.Mode ? "Change"
+            : focused == lobbyView.Leave ? "Leave"
+            : focused == lobbyView.Action && !lobbyView.Action.Disabled ? ShortenAction(lobbyView.Action.Text)
+            : "Select";
+    }
+
+    // "Download Alpha One" reads "Download" in the footer.
+    private static string ShortenAction(string text) => text.Length <= 12 ? text : text.Split(' ')[0];
+
+    private void RefreshSelectPrompt()
+    {
+        if (IsLobbyVisible && mainScene.actionBtn != null)
+        {
+            mainScene.actionBtn.Text = DescribeSelect();
         }
     }
 
-
-    private static readonly Font boldMemberFont = ResourceLoader.Exists(BoldFontPath)
-        ? ResourceLoader.Load<Font>(BoldFontPath)
-        : null;
-
-    private const string BoldFontPath = "res://assets/fonts/Inter-Bold.woff2";
-
     private static string DescribeMemberState(NetplayLobby.LobbyMember member)
     {
-        if (member.IsReady)
+        // A status with controllers reads "Ready, 1 controller".
+        if (!string.IsNullOrEmpty(member.Status) && (!member.IsReady || member.Status.StartsWith("Ready")))
         {
-            return "Ready";
+            return member.Status.StartsWith("Ready, ") || member.Status.StartsWith("Not ready, ") ? member.Status.Replace(", ", "  ·  ") : member.Status;
         }
 
-        return string.IsNullOrEmpty(member.Status) ? "Waiting" : member.Status;
+        return member.IsReady ? "Ready" : "Waiting";
     }
 
     private string DescribeLocalPreparedness()
@@ -1406,11 +1382,6 @@ public partial class MainSceneNetplayHandler
 
     private void RefreshLobbyActionButton()
     {
-        if (mainScene.lobbyActionButton == null)
-        {
-            return;
-        }
-
         var lobby = appInstance.netplayLobby;
 
         if (!lobby.IsHosting)
@@ -1419,13 +1390,11 @@ public partial class MainSceneNetplayHandler
 
             if (hostHasChosen && IsLanSelection && DescribeLanProblem() is string guestProblem)
             {
-                mainScene.lobbyActionButton.Disabled = true;
-                mainScene.lobbyActionButton.Text = guestProblem;
+                lobbyView.ShowAction(guestProblem, false);
                 return;
             }
 
-            mainScene.lobbyActionButton.Disabled = !hostHasChosen;
-            mainScene.lobbyActionButton.Text = !hostHasChosen ? "Waiting For Host" : isLocallyReady ? "Not Ready" : "Ready";
+            lobbyView.ShowAction(!hostHasChosen ? "Waiting for the host" : isLocallyReady ? "Not Ready" : "Ready", hostHasChosen);
             return;
         }
 
@@ -1433,16 +1402,14 @@ public partial class MainSceneNetplayHandler
 
         if (selectedGame == null)
         {
-            mainScene.lobbyActionButton.Disabled = true;
-            mainScene.lobbyActionButton.Text = "Select A Game";
+            lobbyView.ShowAction("Choose a Game", false);
             return;
         }
 
         if (IsLanSelection)
         {
             string problem = DescribeLanProblem();
-            mainScene.lobbyActionButton.Disabled = problem != null || !lobby.AllMembersReady;
-            mainScene.lobbyActionButton.Text = problem ?? (lobby.AllMembersReady ? "Start Game" : "Waiting For Players");
+            lobbyView.ShowAction(problem ?? (lobby.AllMembersReady ? "Start Game" : DescribeWaiting()), problem == null && lobby.AllMembersReady);
             return;
         }
 
@@ -1450,55 +1417,47 @@ public partial class MainSceneNetplayHandler
 
         if (NeedsEmulatorVersionChange())
         {
-            mainScene.lobbyActionButton.Disabled = false;
-            mainScene.lobbyActionButton.Text = $"{DescribeVersionChange()} {ResolveEmulatorDisplayName(ResolveRequiredEmulatorName())}";
+            lobbyView.ShowAction($"{DescribeVersionChange()} {ResolveEmulatorDisplayName(ResolveRequiredEmulatorName())}", true);
             return;
         }
 
         if (isVerifyingLocalRom)
         {
-            mainScene.lobbyActionButton.Disabled = true;
-            mainScene.lobbyActionButton.Text = "Checking Game File";
+            lobbyView.ShowAction("Checking the game file", false);
             return;
         }
 
         if (!isLocalRomMatchingHost)
         {
-            mainScene.lobbyActionButton.Disabled = false;
-            mainScene.lobbyActionButton.Text = $"Redownload {selectedGame.Name}";
+            lobbyView.ShowAction($"Redownload {selectedGame.Name}", true);
             return;
         }
 
         if (lobbyGameAction.Kind == GameActionKind.InstallEmulator)
         {
-            mainScene.lobbyActionButton.Disabled = false;
-            mainScene.lobbyActionButton.Text = lobbyGameAction.Label;
+            lobbyView.ShowAction(lobbyGameAction.Label, true);
             return;
         }
 
         if (lobbyGameAction.Kind == GameActionKind.DownloadGame)
         {
-            mainScene.lobbyActionButton.Disabled = false;
-            mainScene.lobbyActionButton.Text = $"Download {selectedGame.Name}";
+            lobbyView.ShowAction($"Download {selectedGame.Name}", true);
             return;
         }
 
         if (lobbyGameAction.Kind == GameActionKind.Unavailable)
         {
-            mainScene.lobbyActionButton.Disabled = true;
-            mainScene.lobbyActionButton.Text = lobbyGameAction.Label;
+            lobbyView.ShowAction(lobbyGameAction.Label, false);
             return;
         }
 
         if (!lobby.IsHosting)
         {
-            mainScene.lobbyActionButton.Disabled = false;
-            mainScene.lobbyActionButton.Text = isLocallyReady ? "Not Ready" : "Ready";
+            lobbyView.ShowAction(isLocallyReady ? "Not Ready" : "Ready", true);
             return;
         }
 
-        mainScene.lobbyActionButton.Disabled = !CanStartHostedGame;
-        mainScene.lobbyActionButton.Text = CanStartHostedGame ? "Start Game" : "Waiting For Players";
+        lobbyView.ShowAction(CanStartHostedGame ? "Start Game" : DescribeWaiting(), CanStartHostedGame);
     }
 
     // The host can start once every guest with RomBox is ready. Guests in a browser have nothing

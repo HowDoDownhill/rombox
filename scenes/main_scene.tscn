@@ -13,7 +13,6 @@
 [ext_resource type="Script" uid="uid://b7h0k2h2qwlqv" path="res://addons/SmoothScroll/scroll_damper/expo_scroll_damper.gd" id="7_18nlu"]
 [ext_resource type="PackedScene" path="res://scenes/ui/panels/changelog_panel.tscn" id="8_chglogscene"]
 [ext_resource type="PackedScene" path="res://scenes/ui/panels/start_menu_panel.tscn" id="10_stmenuscene"]
-[ext_resource type="FontFile" uid="uid://dyue2hm1equjr" path="res://assets/fonts/Inter-Bold.woff2" id="11_lobbybold"]
 
 [sub_resource type="Resource" id="Resource_e1cbu"]
 script = ExtResource("7_18nlu")
@@ -46,7 +45,7 @@ content_margin_right = 12.0
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_r6p65"]
 
-[node name="MainScene" type="Control" unique_id=1581770269 node_paths=PackedStringArray("headerContainer", "systemCarousel", "gameList", "detailsPanel", "detailsPanelContainer", "lobbyPanel", "lobbyCodeLabel", "lobbyStatusLabel", "lobbyPlayerList", "lobbyActionButton", "lobbyLeaveButton", "lobbyCopyCodeButton", "gameMarquee", "gameDescription", "gameScreenshotsScroll", "gameScreenshotsFlow", "gameDownloadProgressBar", "gameListSection", "downloadsListContainer", "downloadProgressUI", "gameListFooter", "downloadsFooter", "settingsFooter", "actionBtn", "deleteBtn", "optionsBtn", "filterInstalledGamesBtn", "toggleDownloadsBtn", "downloadsToggleDownloadsBtn", "navHintBtn", "cancelDownloadBtn", "settingsSelectBtn", "settingsBackBtn", "changelogPanel", "backgroundRect", "mainVBoxContainer", "startMenuPanel", "settingsMenuContainer", "settingsSectionsTree", "sectionOptionsContainer")]
+[node name="MainScene" type="Control" unique_id=1581770269 node_paths=PackedStringArray("headerContainer", "systemCarousel", "gameList", "detailsPanel", "detailsPanelContainer", "lobbyPanel", "gameMarquee", "gameDescription", "gameScreenshotsScroll", "gameScreenshotsFlow", "gameDownloadProgressBar", "gameListSection", "downloadsListContainer", "downloadProgressUI", "gameListFooter", "downloadsFooter", "settingsFooter", "actionBtn", "deleteBtn", "optionsBtn", "filterInstalledGamesBtn", "toggleDownloadsBtn", "downloadsToggleDownloadsBtn", "navHintBtn", "cancelDownloadBtn", "settingsSelectBtn", "settingsBackBtn", "changelogPanel", "backgroundRect", "mainVBoxContainer", "startMenuPanel", "settingsMenuContainer", "settingsSectionsTree", "sectionOptionsContainer")]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -63,12 +62,6 @@ gameListEntryScene = ExtResource("2_rt2n2")
 detailsPanel = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel")
 detailsPanelContainer = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/DetailsPanel")
 lobbyPanel = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel")
-lobbyCodeLabel = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer3/LobbyCodeLabel")
-lobbyStatusLabel = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer4/LobbyStatusLabel")
-lobbyPlayerList = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer5/LobbyPlayerList")
-lobbyActionButton = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer/LobbyActionButton")
-lobbyLeaveButton = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer2/LobbyLeaveButton")
-lobbyCopyCodeButton = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer6/LobbyCopyCodeButton")
 gameMarquee = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/DetailsPanel/NameMargin/GameMarquee")
 gameDescription = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/DetailsPanel/ScreenShotsContainer/HBoxContainer/RichTextLabel")
 gameScreenshotsScroll = NodePath("Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/DetailsPanel/ScreenShotsContainer/HBoxContainer/SmoothScrollContainer")
@@ -191,85 +184,6 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/separation = 10
-
-[node name="MarginContainer3" type="MarginContainer" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel" unique_id=1407031092]
-layout_mode = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
-
-[node name="LobbyCodeLabel" type="Label" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer3" unique_id=2059191304]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("11_lobbybold")
-theme_type_variation = &"TitleLabel"
-text = "----------"
-horizontal_alignment = 1
-
-[node name="MarginContainer4" type="MarginContainer" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel" unique_id=835888830]
-layout_mode = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
-
-[node name="LobbyStatusLabel" type="Label" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer4" unique_id=1048234722]
-layout_mode = 2
-theme_override_fonts/font = ExtResource("11_lobbybold")
-horizontal_alignment = 1
-
-[node name="MarginContainer5" type="MarginContainer" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel" unique_id=1960294438]
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
-
-[node name="LobbyPlayerList" type="VBoxContainer" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer5" unique_id=1244558558]
-layout_mode = 2
-size_flags_vertical = 3
-theme_override_constants/separation = 4
-
-[node name="MarginContainer" type="MarginContainer" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel" unique_id=353288497]
-layout_mode = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
-
-[node name="LobbyActionButton" type="Button" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer" unique_id=212534476]
-theme_type_variation = &"ListButton"
-layout_mode = 2
-theme_override_fonts/font = ExtResource("11_lobbybold")
-text = "Ready"
-
-[node name="MarginContainer6" type="MarginContainer" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel" unique_id=726151181]
-layout_mode = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
-
-[node name="LobbyCopyCodeButton" type="Button" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer6" unique_id=1548354050]
-theme_type_variation = &"ListButton"
-layout_mode = 2
-theme_override_fonts/font = ExtResource("11_lobbybold")
-text = "Copy Code"
-
-[node name="MarginContainer2" type="MarginContainer" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel" unique_id=1354160283]
-layout_mode = 2
-theme_override_constants/margin_left = 5
-theme_override_constants/margin_top = 5
-theme_override_constants/margin_right = 5
-theme_override_constants/margin_bottom = 5
-
-[node name="LobbyLeaveButton" type="Button" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel/LobbyPanel/MarginContainer2" unique_id=2097618163]
-theme_type_variation = &"ListButton"
-layout_mode = 2
-theme_override_fonts/font = ExtResource("11_lobbybold")
-text = "Leave Lobby"
 
 [node name="DetailsPanel" type="VBoxContainer" parent="Background/VBoxContainer/GamesListContainer/HBoxContainer/Panel" unique_id=280236495]
 layout_mode = 1

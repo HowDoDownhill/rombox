@@ -28,11 +28,28 @@ public partial class MainSceneNetplayHandler
         get
         {
             string selection = appInstance.netplayLobby?.RequiredEmulatorName;
-            return selection != null && selection.StartsWith(LanSelectionPrefix) ? selection[LanSelectionPrefix.Length..] : null;
+
+            if (selection == null || !selection.StartsWith(LanSelectionPrefix))
+            {
+                return null;
+            }
+
+            // The host can have the port for another system, which has an id of its own.
+            string hostId = selection[LanSelectionPrefix.Length..];
+            return RecompInstaller.ReadInstalled(appInstance.configManager).FirstOrDefault(record => IsSamePort(record.Id, hostId))?.Id ?? hostId;
         }
     }
 
-    private bool IsLanSelection => LanPortId != null;
+    private const string LinuxPortSuffix = "-linux";
+
+    // A port's Windows and Linux builds are listed apart, as "name" and "name-linux".
+    private static bool IsSamePort(string one, string other)
+    {
+        static string Shared(string id) => id.EndsWith(LinuxPortSuffix, System.StringComparison.OrdinalIgnoreCase) ? id[..^LinuxPortSuffix.Length] : id;
+        return string.Equals(Shared(one), Shared(other), System.StringComparison.OrdinalIgnoreCase);
+    }
+
+    private bool IsLanSelection => appInstance.netplayLobby?.RequiredEmulatorName?.StartsWith(LanSelectionPrefix) == true;
 
     // The installed port of this game that can play over a LAN, for a host who wants that.
     private (string Selection, string Match) ResolveLanSelection(Game game)
@@ -60,35 +77,23 @@ public partial class MainSceneNetplayHandler
         return (null, null);
     }
 
-    // The host's switch between the two ways to play, below the lobby's main button.
-    private Button lobbyModeButton;
+    // A port was installed or removed, which can change what this player is ready for.
+    public void OnPortsChanged() => ReportPreparednessIfInLobby();
 
-    private void AddLobbyModeButton()
+    // The host switches between the two ways to play. Guests see which one it is.
+    private void RefreshLobbyMode()
     {
-        if (mainScene.lobbyActionButton?.GetParent() is not Control actionRow || actionRow.GetParent() == null)
-        {
-            return;
-        }
-
-        var modeRow = (Control)actionRow.Duplicate((int)Node.DuplicateFlags.UseInstantiation);
-        actionRow.GetParent().AddChild(modeRow);
-        actionRow.GetParent().MoveChild(modeRow, actionRow.GetIndex() + 1);
-        lobbyModeButton = modeRow.GetChildren().OfType<Button>().First();
-        lobbyModeButton.Name = "LobbyModeButton";
-        lobbyModeButton.Pressed += SwitchLobbyMode;
-    }
-
-    private void RefreshLobbyModeButton()
-    {
-        if (lobbyModeButton == null)
-        {
-            return;
-        }
-
         Game selected = ResolveSelectedLobbyGame();
-        lobbyModeButton.Visible = appInstance.netplayLobby.IsHosting && selected != null;
-        lobbyModeButton.Disabled = hasHostedGameRunning || FindLanPort(selected).Selection == null;
-        lobbyModeButton.Text = IsLanSelection ? "Mode: LAN" : "Mode: Stream";
+
+        if (selected == null && appInstance.netplayLobby.SelectedRomId <= 0)
+        {
+            lobbyView.Mode.Hide();
+            return;
+        }
+
+        bool isHosting = appInstance.netplayLobby.IsHosting;
+        bool canSwitch = isHosting && !hasHostedGameRunning && FindLanPort(selected).Selection != null;
+        lobbyView.Mode.Show(IsLanSelection ? "LAN" : "Stream", canSwitch, dimmed: isHosting && !canSwitch);
     }
 
     private void SwitchLobbyMode()
@@ -100,7 +105,7 @@ public partial class MainSceneNetplayHandler
 
         appInstance.configManager.SaveLobbyGamesRunOnEveryPc(!IsLanSelection);
         ReportPreparednessIfInLobby();
-        lobbyModeButton.GrabFocus();
+        lobbyView.Mode.GrabFocus();
     }
 
     // What to pick in the game once it runs, for everyone in the lobby.

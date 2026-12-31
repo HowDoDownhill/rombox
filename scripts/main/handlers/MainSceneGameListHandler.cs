@@ -1184,6 +1184,15 @@ public partial class MainSceneGameListHandler
         });
     }
 
+    // The game's cover, when it is on disk.
+    public void RequestCover(Game game, Action<ImageTexture> onReady)
+    {
+        if (ResolveExistingCoverPath(game.Id) is string coverPath)
+        {
+            RequestAssetTexture(coverPath, CoverMaximumWidth, onReady);
+        }
+    }
+
     public string ResolveExistingCoverPath(int gameId)
     {
         if (System.IO.File.Exists(CoverTwoDimensionalAssetPath(gameId)))
@@ -1891,7 +1900,7 @@ public partial class MainSceneGameListHandler
         {
             if (isInLobby)
             {
-                mainScene.actionBtn.Text = isChoosingLobbyGame ? "Set Game" : "Select";
+                mainScene.actionBtn.Text = mainScene.NetplayHandler.DescribeSelect();
                 mainScene.actionBtn.Disabled = false;
             }
 
@@ -1905,21 +1914,19 @@ public partial class MainSceneGameListHandler
 
         if (mainScene.filterInstalledGamesBtn != null)
         {
-            bool showsLobbyReturn = isInLobby && !isChoosingLobbyGame;
-
-            mainScene.filterInstalledGamesBtn.Text = showsLobbyReturn
-                ? "Change Game"
-                : (showOnlyInstalledGames ? "Installed" : "All Games");
+            mainScene.filterInstalledGamesBtn.Text = showOnlyInstalledGames ? "Installed" : "All Games";
 
             mainScene.filterInstalledGamesBtn.Disabled = false;
 
             // Every game in a local library is already on disk, so the filter and Delete have nothing to do.
-            SetFooterButtonVisible(mainScene.filterInstalledGamesBtn, isInLobby || appInstance.Library.Has(LibraryFeatures.Downloads));
+            SetFooterButtonVisible(mainScene.filterInstalledGamesBtn, (!isInLobby || isChoosingLobbyGame) && appInstance.Library.Has(LibraryFeatures.Downloads));
         }
+
+        SetFooterButtonVisible(mainScene.lobbyChangeGameBtn, isInLobby && !isChoosingLobbyGame && appInstance.netplayLobby.IsHosting);
 
         if (mainScene.deleteBtn != null)
         {
-            SetFooterButtonVisible(mainScene.deleteBtn, appInstance.Library.Has(LibraryFeatures.Downloads) || PcGames.IsPcGame(game));
+            SetFooterButtonVisible(mainScene.deleteBtn, !isInLobby && (appInstance.Library.Has(LibraryFeatures.Downloads) || PcGames.IsPcGame(game)));
             mainScene.deleteBtn.Disabled = isInLobby
                 || !isGameDownloadedLocally
                 || appInstance.emulatorManager.IsEmulatorLaunching
@@ -1928,8 +1935,14 @@ public partial class MainSceneGameListHandler
     }
 
     // Footer buttons sit in margin containers, which would leave a gap behind a hidden button.
-    private static void SetFooterButtonVisible(Button button, bool visible)
+    public static void SetFooterButtonVisible(Button button, bool visible)
     {
+        // The first game is shown before the footer's own buttons are made.
+        if (button == null)
+        {
+            return;
+        }
+
         button.Visible = visible;
 
         if (button.GetParent() is MarginContainer container)

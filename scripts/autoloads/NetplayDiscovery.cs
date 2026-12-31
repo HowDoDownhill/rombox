@@ -7,7 +7,7 @@ using System.Text.Json;
 
 public partial class NetplayDiscovery : Node
 {
-    private const int DiscoveryPort = 55441;
+    private static readonly int DiscoveryPort = 55441 + TestPorts.Shift;
     private const double AdvertiseIntervalSeconds = 2.0;
     private const double SessionExpirySeconds = 8.0;
 

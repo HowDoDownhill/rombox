@@ -24,12 +24,6 @@ public partial class MainScene : Control
     [Export] public Control detailsPanel;
     [Export] public VBoxContainer detailsPanelContainer;
     [Export] public Control lobbyPanel;
-    [Export] public Label lobbyCodeLabel;
-    [Export] public Label lobbyStatusLabel;
-    [Export] public VBoxContainer lobbyPlayerList;
-    [Export] public Button lobbyActionButton;
-    [Export] public Button lobbyLeaveButton;
-    [Export] public Button lobbyCopyCodeButton;
     [Export] public TextureRect gameCover;
     [Export] public TextureRect gameMarquee;
     [Export] public Label gameTitle;
@@ -1624,12 +1618,38 @@ public partial class MainScene : Control
         SetupButton(navHintBtn, "MoveUp", "Navigate");
         if (navHintBtn != null) navHintBtn.Disabled = true;
 
+        AddLobbyChangeGameButton();
         AddSwitchSystemHint();
         AddMoveButtons();
         AddBuildLogButton();
 
         SetupButton(cancelDownloadBtn, "CancelDownload", "Cancel");
         if (cancelDownloadBtn != null) cancelDownloadBtn.Pressed += DownloadHandler.OnCancelDownloadPressed;
+    }
+
+    public Button lobbyChangeGameBtn;
+
+    private void AddLobbyChangeGameButton()
+    {
+        var holder = (Control)filterInstalledGamesBtn.GetParent().Duplicate((int)DuplicateFlags.UseInstantiation);
+        holder.Name = "LobbyChangeGameContainer";
+        filterInstalledGamesBtn.GetParent().AddSibling(holder);
+        lobbyChangeGameBtn = holder.GetChildren().OfType<Button>().First();
+        SetupButton(lobbyChangeGameBtn, "Back", "Change Game");
+        lobbyChangeGameBtn.Pressed += () => NetplayHandler?.HandleLobbyBackPressed();
+        holder.Visible = false;
+    }
+
+    // In a lobby the footer names what the lobby's own buttons do.
+    public void ShowLobbyFooter(bool isInLobby)
+    {
+        MainSceneGameListHandler.SetFooterButtonVisible(toggleDownloadsBtn, !isInLobby);
+        MainSceneGameListHandler.SetFooterButtonVisible(optionsBtn, !isInLobby);
+
+        if (GameListHandler?.currentlySelectedGame != null)
+        {
+            GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame);
+        }
     }
 
     // The shoulder buttons change system. Their glyphs sit beside the header's arrows while a controller
@@ -2860,6 +2880,8 @@ public partial class MainScene : Control
         {
             return;
         }
+
+        NetplayHandler?.OnPortsChanged();
 
         // A console with no emulator joins the list with its first recomp and leaves with its last.
         if (!IsBrowsingCollections && !SystemsToList(out _).SequenceEqual(GameListHandler.gameSystems ?? new List<GameSystem>()))

@@ -21,7 +21,7 @@ using System.Threading.Tasks;
 // Guests reach each other through the host. Everything on the way is sealed with the lobby's key.
 public sealed class LanTunnel : IDisposable
 {
-    public const int DefaultPort = 55470;
+    public static readonly int DefaultPort = 55470 + TestPorts.Shift;
     public const int HostNumber = 1;
     public const int MaxPlayers = 24;
     public const int KeyLength = 32;

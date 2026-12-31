@@ -1,3 +1,14 @@
+RomBox - Version 1.6.38 Changelog
+
+🔧 Changes
+
+    Lobby: A new look, with the game's cover, a row for each player and what they still need, and the join code, browser link and mode as settings. The bottom bar shows only what works in the lobby.
+
+🐛 Fixes
+
+    LAN Games: Players on Windows and Linux can share a lobby.
+    Lobby: A player's state updates when a port finishes installing.
+
 RomBox - Version 1.6.37 Changelog
 
 ✨ New Features

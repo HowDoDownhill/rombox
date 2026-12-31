@@ -4,9 +4,9 @@ using System.Linq;
 
 public partial class NetplayLobby : Node
 {
-    private const int DefaultLobbyPort = 55440;
+    private static readonly int DefaultLobbyPort = 55440 + TestPorts.Shift;
     private const int MaximumLobbyMembers = 8;
-    private const int HostPeerId = 1;
+    public const int HostPeerId = 1;
 
     private AppInstance appInstance;
     private ENetMultiplayerPeer lobbyPeer;

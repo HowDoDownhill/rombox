@@ -243,8 +243,8 @@ every system.
    clipboard.
 2. Guests with RomBox choose **Start > Join Session**. Players on the same home network are found
    automatically. Anyone else types or pastes the host's code.
-3. Guests without RomBox can join from Chrome, Edge or Firefox. The host presses
-   **Copy Browser Link** in the lobby and sends them the link. A browser guest with no controller
+3. Guests without RomBox can join from Chrome, Edge or Firefox. The host chooses
+   **Browser Link** in the lobby, which copies the link, and sends them the link. A browser guest with no controller
    can play on the keyboard.
 4. The host presses **Start Game**.
 

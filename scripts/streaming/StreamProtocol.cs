@@ -5,7 +5,7 @@ using System.Buffers.Binary;
 // protocol version byte and a packet type byte. Numbers are little-endian.
 public static class StreamProtocol
 {
-    public const int DefaultPort = 55450;
+    public static readonly int DefaultPort = 55450 + TestPorts.Shift;
     // Guests in a web browser connect to the UDP port this far above the host's port.
     public const int BrowserPortOffset = 1;
     public const byte Version = 1;
