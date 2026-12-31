@@ -2189,8 +2189,22 @@ A standalone layout with `options` is used when RomBox itself fixes every option
 is DuckStation's `Card1Type`. PCSX2, Dolphin and Flycast stay out. DuckStation names a card after its
 own game database's title, so a converted card is only found when the ROM's file name matches it.
 
-`X-Save-Path` and zip paths can start with the emulator's save folder, such as `memcards/` or
-`saves/`. RomBox drops that part when the saves directory has the same name.
+`X-Save-Path` and zip paths can start at a folder above the saves directory: `memcards/`, `saves/`,
+`PSP/SAVEDATA/` or `sdmc/Nintendo 3DS/<zeros>/<zeros>/title/`. RomBox lines such a path up with the
+saves directory's own folders and leaves out what leads elsewhere, such as 3DS extdata, which it
+doesn't sync. RomM converts saves for the `3ds` platform and answers 400 for `new-nintendo-3ds`.
+
+A folder save (PSP, 3DS) is written whole or not at all. If any of the emulator's saves folders holds
+a file of it already, nothing is written, because mixed files make a broken save.
+
+RomM can't convert the PSP saves RomBox uploads: `<name>.folder.zip` leaves out the folder it was
+made from, and 5.5.2 answers `NO_TARGET`. PPSSPP and RetroArch's PPSSPP core keep the same files, so
+RomBox places those itself, on any RomM version. RetroArch's upload is the whole `PSP` folder with
+every game's saves. RomBox takes only the folders that start with this game's `title_id`, or all of
+them when they share one id, and writes nothing when it can't tell.
+
+Azahar's two id folders are always zeros, so its `sync_save_path` names them outright. A save can
+then arrive before Azahar's first start.
 
 The conversion runs before launch only when no server save belongs to this emulator, untagged ones
 included: those are pre-tagging data that downloads as it is. It takes the newest save tagged with

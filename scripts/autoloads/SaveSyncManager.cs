@@ -742,6 +742,13 @@ public partial class SaveSyncManager : Node
             return;
         }
 
+        string sourceEmulator = StringProperty(newestOtherSave, "emulator");
+
+        if (game.System.Slug is "psp" or "psp-minis" && await DownloadPspFoldersFromAnotherEmulator(game, serverSavesJson, sourceEmulator, savesDirs))
+        {
+            return;
+        }
+
         (string layoutId, Dictionary<string, string> options) = await ChooseSaveLayout(game.System.Slug);
 
         if (layoutId == null)
@@ -750,7 +757,6 @@ public partial class SaveSyncManager : Node
         }
 
         int saveId = saveIdProperty.GetInt32();
-        string sourceEmulator = newestOtherSave.TryGetProperty("emulator", out JsonElement emulatorProperty) ? emulatorProperty.GetString() : "another emulator";
         RomMAPI.ConvertedSave converted = await appInstance.rommApi.DownloadConvertedSaveAsync(saveId, layoutId, options);
 
         if (converted == null || converted.Content == null)
@@ -758,28 +764,30 @@ public partial class SaveSyncManager : Node
             return;
         }
 
-        foreach (string savesDir in savesDirs)
-        {
-            try
-            {
-                if (converted.IsZip)
-                {
-                    WriteConvertedZip(converted.Content, savesDir);
-                }
+        bool wrote = false;
 
-                else if (!string.IsNullOrEmpty(converted.RelativePath))
-                {
-                    WriteConvertedFile(converted.Content, savesDir, converted.RelativePath);
-                }
+        try
+        {
+            if (converted.IsZip)
+            {
+                wrote = WriteConvertedZip(converted.Content, savesDirs);
             }
 
-            catch (Exception exception)
+            else if (!string.IsNullOrEmpty(converted.RelativePath))
             {
-                GD.PrintErr($"[Saves] could not write the converted save for {game.Name} into {savesDir}: {exception.Message}");
+                wrote = WriteConvertedFile(converted.Content, savesDirs, converted.RelativePath);
             }
         }
 
-        GD.Print($"[Saves] {game.Name}: downloaded the {sourceEmulator} save, converted for {layoutId}.");
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Saves] could not write the converted save for {game.Name}: {exception.Message}");
+            return;
+        }
+
+        GD.Print(wrote
+            ? $"[Saves] {game.Name}: downloaded the {sourceEmulator} save, converted for {layoutId}."
+            : $"[Saves] {game.Name}: kept the save on this device. Nothing of the {sourceEmulator} save was written.");
     }
 
     // RetroArch takes the layout of its selected core, or the plain libretro one. A standalone
@@ -848,46 +856,82 @@ public partial class SaveSyncManager : Node
 
     private const string LibretroLayout = "libretro";
 
-    private static void WriteConvertedFile(byte[] content, string savesDir, string relativePath)
+    private bool WriteConvertedFile(byte[] content, string[] savesDirs, string relativePath)
     {
-        string targetPath = ResolveInsideSavesDir(savesDir, relativePath);
+        string[] targetPaths = savesDirs.Select(savesDir => ResolveInsideSavesDir(savesDir, relativePath)).Where(path => path != null).ToArray();
 
-        if (targetPath == null || System.IO.File.Exists(targetPath))
+        if (targetPaths.Any(System.IO.File.Exists))
         {
-            return;
+            return false;
         }
 
-        System.IO.Directory.CreateDirectory(Path.GetDirectoryName(targetPath));
-        System.IO.File.WriteAllBytes(targetPath, content);
+        foreach (string targetPath in targetPaths)
+        {
+            System.IO.Directory.CreateDirectory(Path.GetDirectoryName(targetPath));
+            System.IO.File.WriteAllBytes(targetPath, content);
+        }
+
+        return targetPaths.Length > 0;
     }
 
-    private static void WriteConvertedZip(byte[] content, string savesDir)
+    // Writes the zip's files that aren't in any of the saves folders yet. pathOf turns an entry's
+    // name into its path, or null to leave it out.
+    private bool WriteConvertedZip(byte[] content, string[] savesDirs, Func<string, string> pathOf = null)
     {
         using var zipStream = new MemoryStream(content);
         using var archive = new ZipArchive(zipStream, ZipArchiveMode.Read);
+        var targets = new List<(ZipArchiveEntry Entry, string Path)>();
 
         foreach (ZipArchiveEntry entry in archive.Entries)
         {
-            if (string.IsNullOrEmpty(entry.Name))
+            string entryName = entry.FullName.Replace('\\', '/');
+            string relativePath = pathOf == null ? entryName : pathOf(entryName);
+
+            if (entryName.EndsWith('/'))
             {
                 continue;
             }
 
-            string targetPath = ResolveInsideSavesDir(savesDir, entry.FullName);
+            var entryTargets = savesDirs.Select(savesDir => (SavesDir: savesDir, Path: ResolveInsideSavesDir(savesDir, relativePath))).Where(target => target.Path != null).ToArray();
 
-            if (targetPath == null || System.IO.File.Exists(targetPath))
+            if (!entryTargets.Any(target => IsSaveOnDevice(target.SavesDir, target.Path)))
             {
-                continue;
+                targets.AddRange(entryTargets.Select(target => (entry, target.Path)));
             }
+        }
 
+        foreach ((ZipArchiveEntry entry, string targetPath) in targets)
+        {
             System.IO.Directory.CreateDirectory(Path.GetDirectoryName(targetPath));
             entry.ExtractToFile(targetPath);
         }
+
+        return targets.Count > 0;
     }
 
-    // A path from the server, kept inside the saves directory. For some emulators RomM starts it
-    // with the saves directory's own name, such as memcards/ for DuckStation.
-    private static string ResolveInsideSavesDir(string savesDir, string relativePath)
+    // The files of a folder save belong together, so one that already holds any file counts whole.
+    // The save folder is the first one, <title>/data on the 3DS, whose title folder also holds
+    // installed content, and PSP/SAVEDATA/<name> in RetroArch.
+    private static bool IsSaveOnDevice(string savesDir, string targetPath)
+    {
+        string[] parts = Path.GetRelativePath(savesDir, targetPath).Split(Path.DirectorySeparatorChar);
+
+        if (parts.Length == 1)
+        {
+            return System.IO.File.Exists(targetPath);
+        }
+
+        int depth = parts[0].Equals(PspFolder, StringComparison.OrdinalIgnoreCase) && parts.Length > 3 ? 3
+            : parts[1].Equals("data", StringComparison.OrdinalIgnoreCase) && parts.Length > 2 ? 2
+            : 1;
+        string saveFolder = Path.Combine(savesDir, Path.Combine(parts[..depth]));
+        return System.IO.Directory.Exists(saveFolder) && System.IO.Directory.EnumerateFiles(saveFolder, "*", SearchOption.AllDirectories).Any();
+    }
+
+    // A path from the server, kept inside the saves directory. For some emulators RomM starts it at
+    // a folder above that, such as memcards/ for DuckStation and PSP/SAVEDATA/ for PPSSPP. Such a
+    // path has to lead into the saves directory. 3DS extdata doesn't, and RomBox doesn't sync it.
+    private string ResolveInsideSavesDir(string savesDir, string relativePath)
     {
         if (string.IsNullOrWhiteSpace(relativePath) || Path.IsPathRooted(relativePath))
         {
@@ -895,15 +939,126 @@ public partial class SaveSyncManager : Node
         }
 
         string root = Path.GetFullPath(savesDir).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
-        string ownName = Path.GetFileName(root.TrimEnd(Path.DirectorySeparatorChar)) + "/";
+        string[] path = relativePath.Split('/');
 
-        if (relativePath.StartsWith(ownName, StringComparison.OrdinalIgnoreCase))
+        // The saves directory's folders inside the emulator's own.
+        string[] folders = Path.GetRelativePath(Path.GetFullPath(appInstance.configManager.EmulatorsPath), root)
+            .Split(Path.DirectorySeparatorChar, StringSplitOptions.RemoveEmptyEntries).Skip(1).ToArray();
+        int start = Array.FindLastIndex(folders, folder => folder.Equals(path[0], StringComparison.OrdinalIgnoreCase));
+
+        if (start >= 0 && path.Length > 1)
         {
-            relativePath = relativePath[ownName.Length..];
+            string[] shared = folders.Skip(start).ToArray();
+
+            if (path.Length <= shared.Length || !shared.SequenceEqual(path.Take(shared.Length), StringComparer.OrdinalIgnoreCase))
+            {
+                return null;
+            }
+
+            relativePath = string.Join('/', path.Skip(shared.Length));
         }
 
-        string targetPath = Path.GetFullPath(Path.Combine(savesDir, relativePath));
+        string targetPath = Path.GetFullPath(Path.Combine(root, relativePath));
         return targetPath.StartsWith(root, StringComparison.OrdinalIgnoreCase) ? targetPath : null;
+    }
+
+    // PPSSPP and RetroArch's PPSSPP core keep the same files. RomBox uploads PPSSPP's one save folder
+    // at a time and RetroArch's as the whole PSP folder. RomM can convert neither, because the zips
+    // leave out the folder they were made from, so RomBox puts them in place itself.
+    private const string PspFolder = "PSP";
+    private const string PspSavesPath = "PSP/SAVEDATA/";
+    private const int PspGameIdLength = 9;
+
+    // False when the other emulator's saves weren't uploaded this way.
+    private async Task<bool> DownloadPspFoldersFromAnotherEmulator(Game game, JsonElement serverSavesJson, string sourceEmulator, string[] savesDirs)
+    {
+        var newestByName = new Dictionary<string, JsonElement>(StringComparer.Ordinal);
+
+        foreach (JsonElement serverSave in serverSavesJson.EnumerateArray())
+        {
+            string localName = LocalNameOf(StringProperty(serverSave, "file_name"));
+
+            if (localName == null || !localName.EndsWith(FolderSaveSuffix) || StringProperty(serverSave, "emulator") != sourceEmulator || !serverSave.TryGetProperty("id", out _))
+            {
+                continue;
+            }
+
+            if (!newestByName.TryGetValue(localName, out JsonElement newest) || UpdatedAtOf(serverSave) > UpdatedAtOf(newest))
+            {
+                newestByName[localName] = serverSave;
+            }
+        }
+
+        bool found = false;
+        bool wrote = false;
+
+        foreach ((string localName, JsonElement serverSave) in newestByName)
+        {
+            string folderName = ResolveSaveItemName(localName);
+            byte[] content = await appInstance.rommApi.DownloadSaveContentAsync(serverSave.GetProperty("id").GetInt32());
+
+            if (content == null)
+            {
+                found = true;
+                continue;
+            }
+
+            try
+            {
+                Func<string, string> pathOf = await PspPathsFor(game, folderName, content);
+
+                if (pathOf == null)
+                {
+                    continue;
+                }
+
+                found = true;
+                wrote |= WriteConvertedZip(content, savesDirs, pathOf);
+            }
+
+            catch (Exception exception)
+            {
+                GD.PrintErr($"[Saves] could not put {localName} in place for {game.Name}: {exception.Message}");
+            }
+        }
+
+        if (wrote)
+        {
+            GD.Print($"[Saves] {game.Name}: put the {sourceEmulator} save in place for this emulator.");
+        }
+
+        return found;
+    }
+
+    // Where each file of an uploaded PSP folder goes, or null when the zip isn't one.
+    private async Task<Func<string, string>> PspPathsFor(Game game, string folderName, byte[] content)
+    {
+        using var archive = new ZipArchive(new MemoryStream(content), ZipArchiveMode.Read);
+        string[] names = archive.Entries.Select(entry => entry.FullName.Replace('\\', '/')).ToArray();
+
+        if (folderName != PspFolder)
+        {
+            return names.Contains("PARAM.SFO", StringComparer.OrdinalIgnoreCase) ? name => PspSavesPath + folderName + "/" + name : null;
+        }
+
+        // RetroArch's folder holds every PSP game's saves. A save folder starts with its game's id.
+        string GameIdOf(string name)
+        {
+            string[] parts = (PspFolder + "/" + name).Split('/');
+            return parts.Length > 3 && (PspFolder + "/" + name).StartsWith(PspSavesPath, StringComparison.OrdinalIgnoreCase)
+                ? parts[2][..Math.Min(PspGameIdLength, parts[2].Length)].ToUpperInvariant()
+                : null;
+        }
+
+        string[] gameIds = names.Select(GameIdOf).Where(id => id != null).Distinct().ToArray();
+        string gameId = gameIds.Length == 1 ? gameIds[0] : (await appInstance.rommApi.GetTitleIdAsync(game.Id))?.Replace("-", "").ToUpperInvariant();
+
+        if (gameId == null || !gameIds.Contains(gameId))
+        {
+            GD.Print($"[Saves] {game.Name}: the uploaded PSP folder holds {gameIds.Length} games, and none could be matched to this one.");
+        }
+
+        return name => gameId != null && GameIdOf(name) == gameId ? PspFolder + "/" + name : null;
     }
 
     private const string FolderSaveSuffix = ".folder.zip";

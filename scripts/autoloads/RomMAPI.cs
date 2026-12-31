@@ -930,6 +930,38 @@ public partial class RomMAPI : Node
         }
     }
 
+    // A save as it was uploaded. Null when it can't be fetched.
+    public async Task<byte[]> DownloadSaveContentAsync(int saveId)
+    {
+        try
+        {
+            return await httpClient.GetByteArrayAsync($"{apiHostUrl}/api/saves/{saveId}/content");
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Saves] could not fetch save {saveId}: {exception.Message}");
+            return null;
+        }
+    }
+
+    // The console's own id for a game, such as ULUS-10391, which RomM 5.5 reads from its file.
+    // Null when RomM has none.
+    public async Task<string> GetTitleIdAsync(int romId)
+    {
+        try
+        {
+            using JsonDocument rom = JsonDocument.Parse(await httpClient.GetStringAsync($"{apiHostUrl}/api/roms/{romId}"));
+            return rom.RootElement.TryGetProperty("title_id", out JsonElement titleId) && titleId.ValueKind == JsonValueKind.String ? titleId.GetString() : null;
+        }
+
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Saves] could not read the title id of RomM id {romId}: {exception.Message}");
+            return null;
+        }
+    }
+
     public async Task<JsonElement> GetSavesAsync(int romId)
     {
         try
