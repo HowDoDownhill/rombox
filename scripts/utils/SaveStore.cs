@@ -43,6 +43,33 @@ public static class SaveStore
         }
     }
 
+    // Makes linkPath lead to targetPath. A folder with files of its own there is left alone.
+    public static bool LinkDirectory(string linkPath, string targetPath)
+    {
+        try
+        {
+            Directory.CreateDirectory(targetPath);
+
+            if (IsDirectoryLink(linkPath) && LinkPointsAt(linkPath, targetPath))
+            {
+                return true;
+            }
+
+            // Without the recursive flag this removes a link or an empty folder, and nothing else.
+            if (IsDirectoryLink(linkPath) || Directory.Exists(linkPath))
+            {
+                Directory.Delete(linkPath);
+            }
+
+            return CreateDirectoryLink(linkPath, targetPath);
+        }
+        catch (Exception exception)
+        {
+            GD.PrintErr($"Save store: {linkPath} could not lead to {targetPath}: {exception.Message}");
+            return false;
+        }
+    }
+
     public static bool IsDirectoryLink(string directoryPath)
     {
         try

@@ -76,6 +76,7 @@ public sealed class LanTunnel : IDisposable
     private readonly IPEndPoint hostEndPoint;
     private readonly byte[] key;
     private readonly int subnet;
+    private readonly byte[] range;
     private readonly int[] otherPlayers;
     private readonly Action<string> log;
     private readonly CancellationTokenSource stopping = new();
@@ -107,18 +108,19 @@ public sealed class LanTunnel : IDisposable
     public static byte[] CreateKey() => RandomNumberGenerator.GetBytes(KeyLength);
 
     // players are the numbers of everyone in the session, the host included.
-    public static LanTunnel Host(int port, byte[] key, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log = null, int subnet = 0, bool findsGame = false)
+    public static LanTunnel Host(int port, byte[] key, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log = null, int subnet = 0, bool findsGame = false, byte[] range = null)
     {
-        return new LanTunnel(null, port, key, HostNumber, players, gamePorts, log, subnet, findsGame);
+        return new LanTunnel(null, port, key, HostNumber, players, gamePorts, log, subnet, findsGame, range);
     }
 
-    public static LanTunnel Join(IPEndPoint host, byte[] key, int localNumber, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log = null, int subnet = 0, bool findsGame = false)
+    public static LanTunnel Join(IPEndPoint host, byte[] key, int localNumber, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log = null, int subnet = 0, bool findsGame = false, byte[] range = null)
     {
-        return new LanTunnel(host ?? throw new ArgumentNullException(nameof(host)), 0, key, localNumber, players, gamePorts, log, subnet, findsGame);
+        return new LanTunnel(host ?? throw new ArgumentNullException(nameof(host)), 0, key, localNumber, players, gamePorts, log, subnet, findsGame, range);
     }
 
     // subnet is the third number of the addresses. Only a test with several players on one PC changes it.
-    private LanTunnel(IPEndPoint host, int port, byte[] key, int localNumber, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log, int subnet, bool findsGame)
+    // range is the first three numbers, for a game that only takes certain loopback addresses.
+    private LanTunnel(IPEndPoint host, int port, byte[] key, int localNumber, IEnumerable<int> players, IEnumerable<int> gamePorts, Action<string> log, int subnet, bool findsGame, byte[] range)
     {
         if (key == null || key.Length != KeyLength)
         {
@@ -135,6 +137,7 @@ public sealed class LanTunnel : IDisposable
         this.key = key;
         this.log = log ?? (_ => { });
         this.subnet = subnet;
+        this.range = range ?? new[] { (byte)127, (byte)77, (byte)subnet };
         this.findsGame = findsGame;
         hostEndPoint = host;
         LocalNumber = localNumber;
@@ -189,7 +192,7 @@ public sealed class LanTunnel : IDisposable
 
     private static bool IsSilent(Remote remote) => Environment.TickCount64 - Interlocked.Read(ref remote.LastHeardTicks) > SilenceLimit.TotalMilliseconds;
 
-    internal IPAddress AddressOf(int player) => new(new[] { (byte)127, (byte)77, (byte)subnet, (byte)player });
+    internal IPAddress AddressOf(int player) => new(new[] { range[0], range[1], range[2], (byte)player });
 
     internal static Socket OpenSocket(IPEndPoint endPoint)
     {

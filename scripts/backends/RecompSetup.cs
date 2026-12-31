@@ -43,6 +43,16 @@ public class RecompLan
     // this port, and the game itself uses another one, {lan:port}.
     public int SharedPort { get; set; }
     public int MaxPlayers { get; set; } = LanTunnel.MaxPlayers;
+
+    // Added to the game's own arguments, for lobby games only.
+    public List<string> Arguments { get; } = new List<string>();
+
+    // The first three numbers of the players' addresses, when the game only takes certain ones.
+    public byte[] AddressRange { get; set; }
+
+    // Folders a game keeps apart for every player but the first, and the player's own folder each
+    // one leads to instead, so a guest plays with their own saves.
+    public Dictionary<string, string> GuestFolders { get; } = new Dictionary<string, string>();
 }
 
 // A part of a game that can be built on its own, such as its Zombies.
@@ -607,34 +617,50 @@ public static class RecompSetup
     // The recipe's "lan" block, or null when it has none that can be used.
     public static RecompLan LanOf(CatalogRecomp entry)
     {
-        if (entry == null || RecompRecipes.Resolve(entry, out _)["lan"] is not JsonObject block || block["env"] is not JsonObject variables)
+        if (entry == null || RecompRecipes.Resolve(entry, out _)["lan"] is not JsonObject block || (block["env"] is not JsonObject && block["args"] is not JsonArray))
         {
             return null;
         }
 
         int sharedPort = NumberOf(block["port"]);
 
-        if (sharedPort > HighestSharedPort)
+        byte[] addressRange = AddressRangeOf(TextOf(block["addresses"]));
+
+        if (sharedPort > HighestSharedPort || (block["addresses"] != null && addressRange == null))
         {
             return null;
         }
 
-        var lan = new RecompLan { Match = TextOf(block["match"]) ?? "", Menu = TextOf(block["menu"]), SharedPort = sharedPort };
+        var lan = new RecompLan { Match = TextOf(block["match"]) ?? "", Menu = TextOf(block["menu"]), SharedPort = sharedPort, AddressRange = addressRange };
 
         if (NumberOf(block["max_players"]) is > 1 and int maxPlayers)
         {
             lan.MaxPlayers = Math.Min(maxPlayers, LanTunnel.MaxPlayers);
         }
 
-        foreach (var (name, value) in variables)
+        foreach (var (name, value) in block["env"] as JsonObject ?? new JsonObject())
         {
             lan.Environment[name] = TextOf(value) ?? "";
         }
+
+        foreach (var (folder, own) in block["guest_folders"] as JsonObject ?? new JsonObject())
+        {
+            lan.GuestFolders[folder] = TextOf(own) ?? "";
+        }
+
+        lan.Arguments.AddRange((block["args"] as JsonArray ?? new JsonArray()).Select(TextOf).Where(argument => argument != null));
 
         IEnumerable<JsonNode> ports = sharedPort > 0 ? new[] { block["port"] } : block["ports"] as JsonArray ?? Enumerable.Empty<JsonNode>();
         lan.Ports.AddRange(ports.Select(NumberOf).Where(port => port > 0));
 
         return lan.Ports.Count > 0 ? lan : null;
+    }
+
+    // "127.0.0" as three numbers. Only addresses of this PC are taken.
+    private static byte[] AddressRangeOf(string text)
+    {
+        byte[] numbers = (text ?? "").Split('.').Select(part => byte.TryParse(part, out byte number) ? number : (byte?)null).OfType<byte>().ToArray();
+        return numbers.Length == 3 && numbers[0] == 127 && string.Join(".", numbers) == text ? numbers : null;
     }
 
     // A port number or a count, or 0.
@@ -648,7 +674,7 @@ public static class RecompSetup
     private const int HighestSharedPort = 65535 - (PortsPerPlayer * 256);
 
     // Points the game at the other players. Its own settings for the network don't count this time.
-    public static void UseLan(RecompRun run, RecompLan lan, LanTunnel tunnel)
+    public static void UseLan(RecompRun run, RecompLan lan, LanTunnel tunnel, string installFolder)
     {
         int gamePort = lan?.SharedPort > 0 ? lan.SharedPort + (PortsPerPlayer * tunnel.LocalNumber) : 0;
 
@@ -657,13 +683,36 @@ public static class RecompSetup
             tunnel.ExpectGameAt(gamePort);
         }
 
+        string Filled(string text) => text
+            .Replace("{lan:address}", tunnel.LocalAddress)
+            .Replace("{lan:others}", string.Join(",", tunnel.OtherAddresses))
+            .Replace("{lan:peers}", string.Join(",", tunnel.OtherAddresses.Select(address => $"{address}:{lan.SharedPort}")))
+            .Replace("{lan:port}", gamePort.ToString())
+            .Replace("{lan:number}", tunnel.LocalNumber.ToString());
+
         foreach (var (name, value) in lan?.Environment ?? new Dictionary<string, string>())
         {
-            run.Environment[name] = value
-                .Replace("{lan:address}", tunnel.LocalAddress)
-                .Replace("{lan:others}", string.Join(",", tunnel.OtherAddresses))
-                .Replace("{lan:peers}", string.Join(",", tunnel.OtherAddresses.Select(address => $"{address}:{lan.SharedPort}")))
-                .Replace("{lan:port}", gamePort.ToString());
+            run.Environment[name] = Filled(value);
+        }
+
+        run.Arguments.AddRange((lan?.Arguments ?? new List<string>()).Select(Filled));
+
+        if (!tunnel.IsHost)
+        {
+            foreach (var (folder, own) in lan?.GuestFolders ?? new Dictionary<string, string>())
+            {
+                LeadGuestFolder(installFolder, Filled(folder), own);
+            }
+        }
+    }
+
+    private static void LeadGuestFolder(string installFolder, string folder, string own)
+    {
+        string InsideInstall(string path) => InsideFolder(installFolder, path.Replace("{install}", installFolder));
+
+        if (InsideInstall(folder) is not string link || InsideInstall(own) is not string target || !SaveStore.LinkDirectory(link, target))
+        {
+            Godot.GD.PrintErr($"[Lan] {folder} could not lead to {own}, so the game starts without this player's saves.");
         }
     }
 

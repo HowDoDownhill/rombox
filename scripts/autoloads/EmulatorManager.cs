@@ -3697,7 +3697,7 @@ public partial class EmulatorManager : Node
 
             if (LanSession != null && !openLauncher)
             {
-                RecompSetup.UseLan(run, RecompSetup.LanOf(catalogEntry), LanSession);
+                RecompSetup.UseLan(run, RecompSetup.LanOf(catalogEntry), LanSession, plan.InstallFolder);
             }
 
             ProcessStartInfo startInfo = RecompSetup.ToStartInfo(appInstance.configManager, record, run, false);

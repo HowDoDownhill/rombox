@@ -62,7 +62,7 @@ public partial class MainSceneNetplayHandler
     }
 
     // How the lobby's game reaches the other players, for a port and an emulator alike.
-    private record LanPlay(IReadOnlyList<int> Ports, string Match, string Menu, int MaxPlayers, bool FindsGame, bool UsesKai, IReadOnlyList<int> ServerPorts);
+    private record LanPlay(IReadOnlyList<int> Ports, string Match, string Menu, int MaxPlayers, bool FindsGame, bool UsesKai, IReadOnlyList<int> ServerPorts, byte[] AddressRange = null);
 
     private LanPlay ResolveLanPlay()
     {
@@ -74,7 +74,7 @@ public partial class MainSceneNetplayHandler
         }
 
         return RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(LanPortId)) is RecompLan port
-            ? new LanPlay(port.Ports, port.Match, port.Menu, port.MaxPlayers, port.SharedPort > 0, false, null)
+            ? new LanPlay(port.Ports, port.Match, port.Menu, port.MaxPlayers, port.SharedPort > 0, false, null, port.AddressRange)
             : null;
     }
 
@@ -319,7 +319,7 @@ public partial class MainSceneNetplayHandler
 
         try
         {
-            lanTunnel = LanTunnel.Host(LanTunnel.DefaultPort, key, numbers.Values, lan.Ports, LogLan, LanSubnet, lan.FindsGame);
+            lanTunnel = LanTunnel.Host(LanTunnel.DefaultPort, key, numbers.Values, lan.Ports, LogLan, LanSubnet, lan.FindsGame, lan.AddressRange);
             OpenLanHelpers(lan);
         }
         catch (System.Exception exception)
@@ -382,7 +382,7 @@ public partial class MainSceneNetplayHandler
                 : Dns.GetHostAddresses(lobbyHostAddress).First(found => found.AddressFamily == System.Net.Sockets.AddressFamily.InterNetwork);
 
             CloseLanTunnel();
-            lanTunnel = LanTunnel.Join(new IPEndPoint(address, port), key, localNumber, numbers.Values, lan.Ports, LogLan, LanSubnet, lan.FindsGame);
+            lanTunnel = LanTunnel.Join(new IPEndPoint(address, port), key, localNumber, numbers.Values, lan.Ports, LogLan, LanSubnet, lan.FindsGame, lan.AddressRange);
             OpenLanHelpers(lan);
             GD.Print($"[Lan] joining {LanEmulatorName ?? LanPortId} as player {localNumber} of {numbers.Count}.");
             LaunchLanGame(game);

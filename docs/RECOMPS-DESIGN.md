@@ -141,6 +141,13 @@ can be any free one. `{lan:peers}` lists the other players as address:port, and 
 this player's game has to use. It is different for every player, 16 apart. `max_players` is the most
 players the game takes. RomBox versions that don't know `port` offer no LAN play for the game.
 
+Some games find other copies only at certain addresses of the PC, by a number given at the start.
+`args` adds arguments for lobby games, with `{lan:number}` as the player's number (1 is the host), and
+`addresses` names the first three numbers of the players' addresses, such as `127.0.0`. `guest_folders`
+lists folders such a game keeps apart for players 2 and up, and the player's own folder each leads to:
+`{"{install}/saves{lan:number}": "{install}/saves"}`. A block with `args` and no `env` is ignored by
+RomBox 1.6.43 and older.
+
 ### Title updates and add-on content
 
 A game the library keeps as a folder can hold its title update and add-on content beside it:
