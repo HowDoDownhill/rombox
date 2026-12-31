@@ -239,8 +239,8 @@ One player hosts and RomBox streams their game to everyone else. Guests see and 
 play with their own controllers. Only the host needs the game and the emulator, and it works for
 every system.
 
-1. The host selects a game and chooses **Start > Host Session**. A join code is copied to the
-   clipboard.
+1. The host chooses **Start > Host Session**, then **Choose a Game** in the lobby. A join code is
+   copied to the clipboard.
 2. Guests with RomBox choose **Start > Join Session**. Players on the same home network are found
    automatically. Anyone else types or pastes the host's code.
 3. Guests without RomBox can join from Chrome, Edge or Firefox. The host chooses
@@ -251,7 +251,7 @@ every system.
 **LAN games.** With **Mode** in the lobby set to **LAN**, everyone plays their own copy of the game
 and RomBox connects the copies as if they were on one network, also across the internet. No driver
 is needed. Every player needs the game's port, built from their own copy, in the same version. The
-lobby says what to choose in the game. Mario Kart World is the first game that supports it.
+lobby's main button installs what a player is missing. The lobby also says what to choose in the game. Mario Kart World is the first game that supports it.
 
 **Settings > Session Settings** sets the picture quality (5 to 50 Mbit/s), the picture size (720p
 up to 4K) and how a game wider than 16:9 is sent.

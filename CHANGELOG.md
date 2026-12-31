@@ -1,3 +1,15 @@
+RomBox - Version 1.6.39 Changelog
+
+✨ New Features
+
+    Lobby Downloads: The main button installs the port or downloads the game you're missing for a LAN game. Everyone in the lobby sees how far each download is.
+
+🔧 Changes
+
+    Hosting: Host Session opens the lobby right away, and you choose a game from there. Guests see which game the host is looking at.
+    Mode: The host can switch between Stream and LAN for every game. The lobby says so when a game has no LAN play.
+    Settings: "LAN Games Run On" is now called Lobby Mode.
+
 RomBox - Version 1.6.38 Changelog
 
 🔧 Changes
