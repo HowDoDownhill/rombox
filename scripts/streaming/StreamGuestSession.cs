@@ -55,6 +55,12 @@ public sealed class StreamGuestSession : IDisposable
         this.host = host;
         this.log = log;
         socket = new Socket(host.AddressFamily, SocketType.Dgram, ProtocolType.Udp);
+
+        if (TestPorts.IsLocalOnly && host.AddressFamily == AddressFamily.InterNetwork)
+        {
+            socket.Bind(new IPEndPoint(IPAddress.Loopback, 0));
+        }
+
         // A keyframe arrives as a burst of a few hundred packets.
         socket.ReceiveBufferSize = 8 * 1024 * 1024;
         StreamHostSession.IgnoreConnectionResets(socket);

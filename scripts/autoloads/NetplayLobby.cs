@@ -114,6 +114,12 @@ public partial class NetplayLobby : Node
         LeaveLobby();
 
         var createdPeer = new ENetMultiplayerPeer();
+
+        if (TestPorts.IsLocalOnly)
+        {
+            createdPeer.SetBindIP(TestPorts.LocalAddress);
+        }
+
         Error createResult = createdPeer.CreateServer(DefaultLobbyPort, MaximumLobbyMembers);
 
         if (createResult != Error.Ok)
@@ -138,7 +144,16 @@ public partial class NetplayLobby : Node
         LeaveLobby();
 
         var createdPeer = new ENetMultiplayerPeer();
-        Error createResult = createdPeer.CreateClient(hostAddress, port > 0 ? port : DefaultLobbyPort);
+        int ownPort = 0;
+
+        if (TestPorts.IsLocalOnly)
+        {
+            // The address only counts together with a port.
+            createdPeer.SetBindIP(TestPorts.LocalAddress);
+            ownPort = TestPorts.FreeLocalPort();
+        }
+
+        Error createResult = createdPeer.CreateClient(hostAddress, port > 0 ? port : DefaultLobbyPort, localPort: ownPort);
 
         if (createResult != Error.Ok)
         {

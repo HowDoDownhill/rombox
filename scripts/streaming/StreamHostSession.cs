@@ -79,7 +79,7 @@ public sealed class StreamHostSession : IDisposable
         socket.DualMode = true;
         socket.SendBufferSize = 4 * 1024 * 1024;
         IgnoreConnectionResets(socket);
-        socket.Bind(new IPEndPoint(IPAddress.IPv6Any, port));
+        socket.Bind(new IPEndPoint(TestPorts.IsLocalOnly ? IPAddress.Loopback.MapToIPv6() : IPAddress.IPv6Any, port));
         Port = ((IPEndPoint)socket.LocalEndPoint).Port;
 
         receiveThread = new Thread(ReceiveLoop) { IsBackground = true, Name = "Stream host receive" };

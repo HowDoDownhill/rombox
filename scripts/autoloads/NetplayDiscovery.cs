@@ -59,7 +59,7 @@ public partial class NetplayDiscovery : Node
         var createdSocket = new PacketPeerUdp();
         createdSocket.SetBroadcastEnabled(true);
 
-        Error bindResult = createdSocket.Bind(DiscoveryPort);
+        Error bindResult = createdSocket.Bind(DiscoveryPort, TestPorts.IsLocalOnly ? TestPorts.LocalAddress : "*");
 
         if (bindResult != Error.Ok)
         {
@@ -67,7 +67,7 @@ public partial class NetplayDiscovery : Node
             return false;
         }
 
-        createdSocket.SetDestAddress("255.255.255.255", DiscoveryPort);
+        createdSocket.SetDestAddress(TestPorts.IsLocalOnly ? TestPorts.LocalAddress : "255.255.255.255", DiscoveryPort);
         discoverySocket = createdSocket;
 
         return true;

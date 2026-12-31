@@ -145,7 +145,7 @@ public sealed class LanTunnel : IDisposable
 
         try
         {
-            outside = OpenSocket(new IPEndPoint(IPAddress.Any, port));
+            outside = OpenSocket(new IPEndPoint(TestPorts.IsLocalOnly ? IPAddress.Loopback : IPAddress.Any, port));
 
             foreach (int gamePort in gamePorts.Distinct())
             {

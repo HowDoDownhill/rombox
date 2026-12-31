@@ -99,6 +99,11 @@ public partial class NetplayManager : Node
 
     public string ResolveLocalHostAddress()
     {
+        if (TestPorts.IsLocalOnly)
+        {
+            return TestPorts.LocalAddress;
+        }
+
         string routedAddress = ResolveOutboundAddress();
 
         if (!string.IsNullOrEmpty(routedAddress))

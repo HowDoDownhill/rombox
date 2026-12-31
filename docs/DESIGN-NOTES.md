@@ -4966,7 +4966,9 @@ has no VAAPI encoder, and an Intel one that refused the encoder. `DeviceOptions`
 card; the encoder probe then fails and RomBox falls back to `libx264`.
 
 **Not done.** `--netplay-local-only` hosts without asking the
-router for ports, for tests on the home network.
+router for ports, for tests on the home network. `ROMBOX_TEST_LOCAL=1` in the environment keeps
+every listening port on 127.0.0.1 (2026-12-31), so Windows Firewall doesn't ask about a new test
+folder. Tests between two computers go without it.
 
 ### FLV carries frame sizes
 
