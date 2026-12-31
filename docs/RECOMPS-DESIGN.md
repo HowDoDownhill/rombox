@@ -148,6 +148,10 @@ lists folders such a game keeps apart for players 2 and up, and the player's own
 `{"{install}/saves{lan:number}": "{install}/saves"}`. A block with `args` and no `env` is ignored by
 RomBox 1.6.43 and older.
 
+A game that also uses TCP writes every port with its kind: `"ports": ["5150/udp", "5151/udp", "5150/tcp"]`.
+The guests' connections go to the host's game, which has to host at `{lan:address}`. RomBox 1.6.44 and
+older know plain numbers only and offer no LAN play for such a block.
+
 ### Title updates and add-on content
 
 A game the library keeps as a folder can hold its title update and add-on content beside it:

@@ -34,6 +34,9 @@ public class RecompLan
 {
     public Dictionary<string, string> Environment { get; } = new Dictionary<string, string>();
     public List<int> Ports { get; } = new List<int>();
+    // TCP ports the host's game takes connections on.
+    public List<int> HostPorts { get; } = new List<int>();
+
     public string Match { get; set; }
 
     // What the game calls its LAN mode, such as "LAN Play".
@@ -651,7 +654,17 @@ public static class RecompSetup
         lan.Arguments.AddRange((block["args"] as JsonArray ?? new JsonArray()).Select(TextOf).Where(argument => argument != null));
 
         IEnumerable<JsonNode> ports = sharedPort > 0 ? new[] { block["port"] } : block["ports"] as JsonArray ?? Enumerable.Empty<JsonNode>();
-        lan.Ports.AddRange(ports.Select(NumberOf).Where(port => port > 0));
+        foreach (JsonNode port in ports)
+        {
+            // 5150 and "5150/udp" are UDP, "5150/tcp" is TCP.
+            string[] parts = (TextOf(port) ?? "").Split('/');
+            int number = parts.Length == 2 && int.TryParse(parts[0], out int written) && written is > 0 and <= 65535 ? written : NumberOf(port);
+
+            if (number > 0 && (parts.Length != 2 || parts[1] is "udp" or "tcp"))
+            {
+                (parts[^1] == "tcp" ? lan.HostPorts : lan.Ports).Add(number);
+            }
+        }
 
         return lan.Ports.Count > 0 ? lan : null;
     }

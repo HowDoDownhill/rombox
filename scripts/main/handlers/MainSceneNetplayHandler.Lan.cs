@@ -62,7 +62,7 @@ public partial class MainSceneNetplayHandler
     }
 
     // How the lobby's game reaches the other players, for a port and an emulator alike.
-    private record LanPlay(IReadOnlyList<int> Ports, string Match, string Menu, int MaxPlayers, bool FindsGame, bool UsesKai, IReadOnlyList<int> ServerPorts, byte[] AddressRange = null);
+    private record LanPlay(IReadOnlyList<int> Ports, string Match, string Menu, int MaxPlayers, bool FindsGame, bool UsesKai, IReadOnlyList<int> ServerPorts, byte[] AddressRange = null, bool IsPort = false);
 
     private LanPlay ResolveLanPlay()
     {
@@ -74,7 +74,7 @@ public partial class MainSceneNetplayHandler
         }
 
         return RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(LanPortId)) is RecompLan port
-            ? new LanPlay(port.Ports, port.Match, port.Menu, port.MaxPlayers, port.SharedPort > 0, false, null, port.AddressRange)
+            ? new LanPlay(port.Ports, port.Match, port.Menu, port.MaxPlayers, port.SharedPort > 0, false, port.HostPorts, port.AddressRange, true)
             : null;
     }
 
@@ -401,7 +401,7 @@ public partial class MainSceneNetplayHandler
     private void OpenLanHelpers(LanPlay lan)
     {
         lanKai = lan.UsesKai ? new KaiEngine(lanTunnel, lan.Ports[0], LogLan) : null;
-        lanStreams = lan.ServerPorts?.Count > 0 ? new LanStreams(lanTunnel, lan.ServerPorts, LogLan) : null;
+        lanStreams = lan.ServerPorts?.Count > 0 ? new LanStreams(lanTunnel, lan.ServerPorts, LogLan, lan.IsPort) : null;
     }
 
     private static void LogLan(string line) => GD.Print($"[Lan] {line}");

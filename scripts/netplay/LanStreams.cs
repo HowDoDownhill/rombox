@@ -14,7 +14,8 @@ using System.Threading.Tasks;
 // a LanTunnel. PPSSPP needs it: the host's copy runs the ad hoc server and relays the players' packets.
 //
 // A guest's game connects to the host's address on its own PC. The host's RomBox connects to the
-// server at 127.0.0.1 from that guest's address, so the server sees every player apart.
+// server from that guest's address, so the server sees every player apart. An emulator's server is at
+// 127.0.0.1. A port hosts at the host's own address in the tunnel.
 //
 // The tunnel loses and reorders datagrams like the internet does. Each piece of a connection has a
 // number, the other side says which ones it has, and the missing ones are sent again.
@@ -79,14 +80,16 @@ public sealed class LanStreams : IDisposable
     private readonly CancellationTokenSource stopping = new();
     private readonly ConcurrentDictionary<(int Player, ushort Id), Line> lines = new();
     private readonly List<Socket> listeners = new();
+    private readonly IPAddress serverAddress;
     private int lastId = Random.Shared.Next(ushort.MaxValue);
     private int isDisposed;
 
     public int OpenLines => lines.Count;
 
-    public LanStreams(LanTunnel tunnel, IEnumerable<int> ports, Action<string> log = null)
+    public LanStreams(LanTunnel tunnel, IEnumerable<int> ports, Action<string> log = null, bool gameIsServer = false)
     {
         this.tunnel = tunnel;
+        serverAddress = gameIsServer ? tunnel.AddressOf(LanTunnel.HostNumber) : IPAddress.Loopback;
         this.ports = ports.Distinct().ToArray();
         this.log = log ?? (_ => { });
 
@@ -159,7 +162,7 @@ public sealed class LanStreams : IDisposable
             try
             {
                 game.Bind(new IPEndPoint(tunnel.AddressOf(line.Player), 0));
-                await game.ConnectAsync(new IPEndPoint(IPAddress.Loopback, line.Port), line.Closing.Token).ConfigureAwait(false);
+                await game.ConnectAsync(new IPEndPoint(serverAddress, line.Port), line.Closing.Token).ConfigureAwait(false);
                 line.Game = game;
 
                 // The line was closed in between, and nobody else would close this.
