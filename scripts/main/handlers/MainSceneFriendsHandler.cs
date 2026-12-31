@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 using FishUI;
 
 // Friends: tells the server what this player is doing, reads what the others are doing, and shows the Friends page.
-public class MainSceneFriendsHandler
+public partial class MainSceneFriendsHandler
 {
     private const double TickSeconds = 5;
     private static readonly TimeSpan ReadEvery = TimeSpan.FromMinutes(1);
@@ -97,15 +97,21 @@ public class MainSceneFriendsHandler
 
         if (lobby is { IsHosting: true, IsInLobby: true } && !string.IsNullOrEmpty(mainScene.NetplayHandler?.ActiveJoinCode))
         {
-            return new OwnStatus(FriendState.Hosting, lobby.SelectedRomId > 0 ? lobby.SelectedGameName : null, lobby.Members.Count);
+            string game = lobby.SelectedRomId > 0 ? lobby.SelectedGameName : null;
+            return CanLetIn
+                ? new OwnStatus(FriendState.Hosting, game, lobby.Members.Count, lobbyKey.PublicKey, null, answers)
+                : new OwnStatus(FriendState.Hosting, game, lobby.Members.Count);
         }
 
         Game playing = appInstance.emulatorManager?.ActiveGame;
-        return playing != null ? new OwnStatus(FriendState.Playing, playing.Name) : new OwnStatus(FriendState.Online);
+        return playing != null ? new OwnStatus(FriendState.Playing, playing.Name) : new OwnStatus(FriendState.Online, Ask: ownAsk?.Ask);
     }
 
     private async void Tick()
     {
+        KeepLobbyKey();
+        CheckOwnAsk();
+
         if (isBusy || !HasServer || DateTime.UtcNow < notBefore)
         {
             return;
@@ -116,7 +122,7 @@ public class MainSceneFriendsHandler
         bool mustSay = isShown && (status != lastSaid || DateTime.UtcNow - lastSaidAt >= FriendStatus.RenewEvery);
         bool mustHide = !isShown && ownNoteId > 0;
         bool isPlaying = appInstance.emulatorManager?.ActiveGame != null;
-        bool mustRead = !hasRead || (!isPlaying && DateTime.UtcNow - lastReadAt >= (page != null ? ReadEveryWhileOpen : ReadEvery));
+        bool mustRead = !hasRead || (!isPlaying && DateTime.UtcNow - lastReadAt >= TimeBetweenReads);
 
         if (!mustSay && !mustHide && !mustRead)
         {
@@ -130,6 +136,10 @@ public class MainSceneFriendsHandler
             if (mustRead)
             {
                 await ReadFriends();
+
+                // An answer may have come in, or a friend may have been turned down.
+                status = isShown ? Describe() : null;
+                mustSay = isShown && (status != lastSaid || DateTime.UtcNow - lastSaidAt >= FriendStatus.RenewEvery);
             }
 
             if (hasRead && statusGameId > 0 && (mustSay || !isShown))
@@ -142,7 +152,7 @@ public class MainSceneFriendsHandler
         {
             GD.Print($"[Friends] {exception.GetType().Name}: the server didn't answer as expected.");
             readFailed = true;
-            notBefore = DateTime.UtcNow + (page != null ? ReadEveryWhileOpen : WaitAfterProblem);
+            notBefore = DateTime.UtcNow + (page != null || ownAsk != null || CanLetIn ? ReadEveryWhileOpen : WaitAfterProblem);
         }
 
         finally
@@ -181,9 +191,12 @@ public class MainSceneFriendsHandler
 
         string ownName = appInstance.configManager.RomMUsername;
         ownNoteId = FriendStatus.FindOwnNote(notes.Value.Json, OwnTitle, ownName);
-        friends = FriendStatus.Read(notes.Value.Json, ownName, notes.Value.ServerTime);
+        List<Friend> everyDevice = FriendStatus.Read(notes.Value.Json, ownName, notes.Value.ServerTime);
+        friends = FriendStatus.Merge(everyDevice);
         hasRead = true;
         TellAboutNewHosts();
+        AnswerAsks(everyDevice);
+        TakeAnswer(everyDevice);
     }
 
     private async Task SayStatus(OwnStatus status)
@@ -249,6 +262,7 @@ public class MainSceneFriendsHandler
         mainScene.startMenuPanel?.Close();
         page = new FriendsOverlay();
         page.Closed += () => page = null;
+        page.AskPressed += OnAskPressed;
         ShowFriends();
         mainScene.overlays.Open(page);
         lastReadAt = DateTime.MinValue;
@@ -259,7 +273,7 @@ public class MainSceneFriendsHandler
     private void ShowFriends()
     {
         UpdateMenuButton();
-        page?.Show(friends, readFailed ? "The server couldn't be reached." : hasRead ? "Nobody else on this server has used RomBox yet." : "Looking for friends...");
+        page?.Show(friends, readFailed ? "The server couldn't be reached." : hasRead ? "Nobody else on this server has used RomBox yet." : "Looking for friends...", ownAsk?.HostName);
     }
 
     // Closing RomBox: the others see this player leave at once.

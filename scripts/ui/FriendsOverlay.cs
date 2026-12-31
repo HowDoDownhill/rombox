@@ -16,10 +16,15 @@ public partial class FriendsOverlay : Overlay
 
     public event Action Closed;
 
+    // The player asked to join this friend, or took that back.
+    public event Action<Friend> AskPressed;
+
     private readonly Dictionary<string, Button> rowsByName = new();
     private VBoxContainer list;
     private ScrollContainer scroll;
     private Label empty;
+    private Button askHint;
+    private string askedName;
     private IReadOnlyList<Friend> friends = Array.Empty<Friend>();
     private string emptyText = "";
 
@@ -45,14 +50,21 @@ public partial class FriendsOverlay : Overlay
 
         var hints = new HBoxContainer { Alignment = BoxContainer.AlignmentMode.End };
         hints.AddThemeConstantOverride("separation", 20);
+        askHint = Ui.Hint(Actions.Accept, AskText, 22);
+        askHint.Visible = false;
+        hints.AddChild(askHint);
         hints.AddChild(Ui.Hint(Actions.Back, "Close", 22));
         page.AddChild(Ui.Pad(hints, Inset, 4, Inset, 0));
         Fill();
     }
 
-    // Shows the newest list and keeps the selected player selected.
-    public void Show(IReadOnlyList<Friend> newest, string whenEmpty)
+    private const string AskText = "Ask to Join";
+    private const string TakeBackText = "Stop Asking";
+
+    // Shows the newest list and keeps the selected player selected. asked is the friend who hasn't answered yet.
+    public void Show(IReadOnlyList<Friend> newest, string whenEmpty, string asked = null)
     {
+        askedName = asked;
         friends = newest;
         emptyText = whenEmpty;
 
@@ -74,6 +86,7 @@ public partial class FriendsOverlay : Overlay
         }
 
         rowsByName.Clear();
+        askHint.Visible = false;
 
         foreach (Friend friend in friends)
         {
@@ -122,7 +135,8 @@ public partial class FriendsOverlay : Overlay
         name.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
         line.AddChild(name);
 
-        Label doing = Ui.Label(Describe(friend, DateTimeOffset.UtcNow), 24, variation: friend.State == FriendState.Hosting ? "AccentLabel" : "CaptionLabel");
+        bool isAsked = friend.Name == askedName;
+        Label doing = Ui.Label(isAsked ? "Waiting for an answer" : Describe(friend, DateTimeOffset.UtcNow), 24, variation: friend.State == FriendState.Hosting ? "AccentLabel" : "CaptionLabel");
         doing.SizeFlagsHorizontal = SizeFlags.ExpandFill;
         doing.SizeFlagsStretchRatio = 1.6f;
         doing.SizeFlagsVertical = SizeFlags.ShrinkCenter;
@@ -130,6 +144,19 @@ public partial class FriendsOverlay : Overlay
         doing.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
         line.AddChild(doing);
 
+        bool canAsk = isAsked || friend.LobbyKey != null;
+        row.FocusEntered += () =>
+        {
+            askHint.Text = isAsked ? TakeBackText : AskText;
+            askHint.Visible = canAsk;
+        };
+        row.Pressed += () =>
+        {
+            if (canAsk)
+            {
+                AskPressed?.Invoke(friend);
+            }
+        };
         return row;
     }
 
