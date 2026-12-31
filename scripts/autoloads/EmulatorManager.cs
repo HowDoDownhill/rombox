@@ -3721,6 +3721,7 @@ public partial class EmulatorManager : Node
 
             GD.Print(appInstance.configManager.WithoutChosenPortFiles($"[Recomps] starting {(openLauncher ? "the launcher of " : "")}{record.Id} {record.ReleaseTag} for {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}"));
             DiscreteGpuPreference.ApplyToGame(startInfo, appInstance.configManager.PreferDiscreteGpu);
+            ControllerMappings.ApplyToGame(startInfo);
             Process recompProcess = Process.Start(startInfo);
 
             if (recompProcess == null)
@@ -3987,6 +3988,7 @@ public partial class EmulatorManager : Node
 
             GD.Print($"[PC] starting {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}");
             DiscreteGpuPreference.ApplyToGame(startInfo, appInstance.configManager.PreferDiscreteGpu);
+            ControllerMappings.ApplyToGame(startInfo);
             Process gameProcess = Process.Start(startInfo);
 
             if (gameProcess == null)
@@ -4048,6 +4050,7 @@ public partial class EmulatorManager : Node
 
             GD.Print($"Starting recomp {recompId} of {game.Name} through RecompLauncher: {startInfo.FileName}");
             DiscreteGpuPreference.ApplyToGame(startInfo, appInstance.configManager.PreferDiscreteGpu);
+            ControllerMappings.ApplyToGame(startInfo);
             Process recompProcess = Process.Start(startInfo);
 
             if (recompProcess == null)
@@ -4091,6 +4094,7 @@ public partial class EmulatorManager : Node
         try
         {
             DiscreteGpuPreference.ApplyToGame(startInfo, appInstance.configManager.PreferDiscreteGpu);
+            ControllerMappings.ApplyToGame(startInfo);
             using Process launcherProcess = Process.Start(startInfo);
             return launcherProcess != null;
         }

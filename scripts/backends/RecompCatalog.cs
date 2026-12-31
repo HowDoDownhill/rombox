@@ -95,6 +95,9 @@ public class CatalogRecomp
     // entry, so a port played on Windows can still be untested on Linux.
     public bool IsUntested { get; set; }
 
+    // Reads only Xbox controllers (XInput), so a mapping made in RomBox does nothing in it.
+    public bool XboxControllersOnly { get; set; }
+
     // IGDB ids of the games this recomp plays. Most recomps play one game; a few play several.
     public HashSet<long> IgdbIds { get; set; } = new HashSet<long>();
 
@@ -481,7 +484,8 @@ public static class RecompCatalog
             ReleaseTag = ReadString(appElement, "tag"),
             Version = ReadString(appElement, "version"),
             KnownProblems = ReadString(appElement, "experimental"),
-            IsUntested = ReadBool(appElement, "untested")
+            IsUntested = ReadBool(appElement, "untested"),
+            XboxControllersOnly = ReadBool(appElement, "xbox_controllers_only")
         };
 
         AddGame(entry, entry.GameName, appElement);

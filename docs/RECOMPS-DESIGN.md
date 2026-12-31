@@ -211,6 +211,11 @@ next Play asks again; `prepare.exit_codes` says what the player reads. `label` n
 port's settings where the player can choose another file. `"optional": true` never asks, and drops the
 argument until a file is chosen there. RomBox 1.6.45 and older don't know this role, so set `needs_rombox`.
 
+**Mapped controllers.** Every port starts with the player's own SDL mapping lines at the end of
+`SDL_GAMECONTROLLERCONFIG`, after lines Steam or the recipe put there. A port that only reads XInput can't use
+them: give its entry `"xbox_controllers_only": true` and RomBox says so when only a mapped controller is
+connected. Older versions of RomBox ignore the field.
+
 A role must be written out. An input named `update` with no role keeps its old meaning.
 `--recomp-plan=<id>` prints the game's folder and what each `update` and `dlc` input stands for.
 With `--recomp-rom=<path>`, the folder holding that file counts as the game's folder.

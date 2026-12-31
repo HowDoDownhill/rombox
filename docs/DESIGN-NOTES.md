@@ -5008,3 +5008,20 @@ H.264 decoder, so it cannot serve as the guest's decoder.
 - Error correction and connections across the internet.
 - Publishing the join page. The lobby's browser link points at GitHub Pages, where the page has
   to be put before the link works for anyone.
+
+## Mapping a controller (2026-12-31)
+
+- **Two copies of SDL.** Godot 4.7 reads controllers through its own SDL and, for a controller SDL knows,
+  passes on only the mapped buttons. A mapping line needs the raw ones, so `JoystickReader` loads a second
+  SDL3. Raw input stays off in it, because only one reader per program can have it.
+- **Two mappings per controller.** `Input.AddJoyMapping` also works on a controller that SDL already
+  mapped: Godot then runs the mapped buttons through the new line. The raw line would scramble them,
+  so the mapper records each press twice. The file keeps the raw line for games and a `# menus` line
+  for RomBox. A controller unknown to Godot needs only the raw line.
+- **GUIDs.** SDL puts a checksum of the name in characters 5 to 8. Lines are kept with zeros there, which
+  every SDL accepts. Godot compares the whole GUID, so the line gets the connected controller's own.
+- **Axes at rest.** Each step starts by learning where every axis is. An axis that rests at one end is
+  mapped whole, any other gives the half it was pushed to, and one that never holds still is left out.
+- **Tests without a controller.** `--ui-capture-view=map-controller` with `--ui-capture-map=guitar`,
+  `--ui-capture-map-inputs=b0,h0.1,+a2,skip` and `--ui-capture-map-rests=` presses SDL's virtual joystick and
+  prints what a game sees for each input.

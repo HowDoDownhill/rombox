@@ -83,6 +83,9 @@ AGENTS.md
 # MsQuic for Linux, fetched as tools/msquic/README.md describes
 /tools/msquic/*/
 
+# SDL for mapping controllers, fetched as tools/sdl/README.md describes
+/tools/sdl/*/
+
 # Local scratch: API dumps and the script that fetches them carry server data and tokens
 fetch.ps1
 scratch_*.json
