@@ -39,6 +39,7 @@ public partial class MainSceneNetplayHandler
             appInstance.netplayLobby.MembersChanged += RefreshLobbyPanel;
             appInstance.netplayLobby.MembersChanged += ReportPreparednessIfInLobby;
             appInstance.netplayLobby.MembersChanged += AutoStartHostedGameIfRequested;
+            appInstance.netplayLobby.MembersChanged += TellNewPlayersAboutBrowsing;
             appInstance.netplayLobby.GameSelectionChanged += OnGameSelectionChanged;
             appInstance.netplayLobby.HostBrowsingGameChanged += OnHostBrowsingGameChanged;
             appInstance.netplayLobby.StartRequested += OnStartRequested;
@@ -82,6 +83,7 @@ public partial class MainSceneNetplayHandler
             appInstance.netplayLobby.MembersChanged -= RefreshLobbyPanel;
             appInstance.netplayLobby.MembersChanged -= ReportPreparednessIfInLobby;
             appInstance.netplayLobby.MembersChanged -= AutoStartHostedGameIfRequested;
+            appInstance.netplayLobby.MembersChanged -= TellNewPlayersAboutBrowsing;
             appInstance.netplayLobby.GameSelectionChanged -= OnGameSelectionChanged;
             appInstance.netplayLobby.HostBrowsingGameChanged -= OnHostBrowsingGameChanged;
             appInstance.netplayLobby.StartRequested -= OnStartRequested;
@@ -200,7 +202,7 @@ public partial class MainSceneNetplayHandler
 
         ApplyLobbyVisibility();
         mainScene.RefreshBrowseSourceForLobby();
-        BeginBrowsingForLobbyGame();
+        ReturnFocusToLobby();
         ApplyStartupGameSelection();
 
         return true;
@@ -217,6 +219,7 @@ public partial class MainSceneNetplayHandler
         isLocallyReady = false;
         lastReportedReadinessSignature = null;
         lobbyHostAddress = hostAddress;
+        hostBrowsingRomId = 0;
 
         ApplyLobbyVisibility();
         mainScene.RefreshBrowseSourceForLobby();
@@ -305,7 +308,7 @@ public partial class MainSceneNetplayHandler
 
     public void PushHostBrowsingGame(Game highlightedGame)
     {
-        if (!IsLobbyVisible || !appInstance.netplayLobby.IsHosting || highlightedGame == null)
+        if (!IsLobbyVisible || !IsBrowsingForLobbyGame || highlightedGame == null)
         {
             return;
         }
@@ -316,7 +319,26 @@ public partial class MainSceneNetplayHandler
         }
 
         pendingBrowsingRomId = highlightedGame.Id;
+        ScheduleBrowsingBroadcast();
+    }
 
+    private int playersToldAboutBrowsing;
+
+    // Someone who joins while the host is in the list hears about it too, after the lobby's own state.
+    private void TellNewPlayersAboutBrowsing()
+    {
+        int count = appInstance.netplayLobby.Members.Count;
+
+        if (IsBrowsingForLobbyGame && count > playersToldAboutBrowsing)
+        {
+            ScheduleBrowsingBroadcast();
+        }
+
+        playersToldAboutBrowsing = count;
+    }
+
+    private void ScheduleBrowsingBroadcast()
+    {
         if (isBrowsingBroadcastScheduled)
         {
             return;
@@ -332,7 +354,7 @@ public partial class MainSceneNetplayHandler
 
         isBrowsingBroadcastScheduled = false;
 
-        if (IsLobbyVisible && appInstance.netplayLobby.IsHosting)
+        if (IsLobbyVisible && IsBrowsingForLobbyGame)
         {
             appInstance.netplayLobby.BroadcastBrowsingGame(pendingBrowsingRomId);
         }
@@ -408,6 +430,8 @@ public partial class MainSceneNetplayHandler
             mainScene.gameList?.GrabFocus();
         }
 
+        pendingBrowsingRomId = 0;
+        PushHostBrowsingGame(mainScene.GameListHandler.currentlySelectedGame);
         RefreshLobbyPanel();
         mainScene.GameListHandler.UpdateDetailsPanelButtons(mainScene.GameListHandler.currentlySelectedGame);
     }
@@ -419,7 +443,8 @@ public partial class MainSceneNetplayHandler
             return false;
         }
 
-        if (!appInstance.netplayLobby.IsHosting || !IsBrowsingForLobbyGame)
+        // A game clicked in the list counts as chosen too, without Choose a Game first.
+        if (!appInstance.netplayLobby.IsHosting || (!IsBrowsingForLobbyGame && mainScene.gameList?.HasFocus() != true))
         {
             PressFocusedLobbyButton();
             return true;
@@ -445,23 +470,44 @@ public partial class MainSceneNetplayHandler
         }
     }
 
+    // From the list back to the lobby with nothing changed, or from the lobby to the list for another game.
     public bool HandleLobbyBackPressed()
     {
-        if (!IsLobbyVisible || !appInstance.netplayLobby.IsHosting || IsBrowsingForLobbyGame)
+        if (!IsLobbyVisible)
         {
             return false;
         }
 
-        BeginBrowsingForLobbyGame();
+        if (IsBrowsingForLobbyGame)
+        {
+            ReturnFocusToLobby();
+        }
+        else if (HasChosenLobbyGame)
+        {
+            BeginBrowsingForLobbyGame();
+        }
+
         return true;
     }
 
+    // True for a host whose lobby has a game, which can be changed.
+    public bool HasChosenLobbyGame => IsLobbyVisible && appInstance.netplayLobby.IsHosting && appInstance.netplayLobby.SelectedRomId > 0;
+
     private void ReturnFocusToLobby()
     {
-        IsBrowsingForLobbyGame = false;
+        if (IsBrowsingForLobbyGame)
+        {
+            IsBrowsingForLobbyGame = false;
+            appInstance.netplayLobby.BroadcastBrowsingGame(0);
+        }
+
         RefreshLobbyPanel();
         mainScene.GameListHandler.UpdateDetailsPanelButtons(mainScene.GameListHandler.currentlySelectedGame);
-        FocusFirstAvailableLobbyControl();
+
+        if (!mainScene.HasOpenPanel && !mainScene.IsAnyMenuOpen())
+        {
+            FocusFirstAvailableLobbyControl();
+        }
     }
 
     // The row that got the focus because the main button couldn't take it, until the player moves.
@@ -1038,8 +1084,24 @@ public partial class MainSceneNetplayHandler
     private void FollowHostGameSelection(int romId)
     {
         lastPushedRomId = romId;
+        hostBrowsingRomId = 0;
         MoveBrowsingToRom(romId);
     }
+
+    // For a guest: the game the host has highlighted while they choose one. 0 when they aren't choosing.
+    private int hostBrowsingRomId;
+
+    private bool IsHostChoosing => IsGuest && hostBrowsingRomId > 0;
+
+    // Game ids only mean the same on the same server.
+    private Game ResolveHostBrowsingGame()
+    {
+        string hostServer = LobbyHost?.RommHost?.TrimEnd('/');
+        string ownServer = appInstance.rommApi?.ApiHost?.TrimEnd('/');
+        return !string.IsNullOrEmpty(hostServer) && string.Equals(hostServer, ownServer, System.StringComparison.OrdinalIgnoreCase) ? ResolveGameByRomId(hostBrowsingRomId) : null;
+    }
+
+    private NetplayLobby.LobbyMember LobbyHost => appInstance.netplayLobby.Members.FirstOrDefault(member => member.PeerId == NetplayLobby.HostPeerId);
 
     private void OnHostBrowsingGameChanged(int romId)
     {
@@ -1048,7 +1110,8 @@ public partial class MainSceneNetplayHandler
             return;
         }
 
-        MoveBrowsingToRom(romId);
+        hostBrowsingRomId = romId;
+        RefreshLobbyPanel();
     }
 
     private void MoveBrowsingToRom(int romId)
@@ -1244,9 +1307,14 @@ public partial class MainSceneNetplayHandler
     private void ShowLobbyGame()
     {
         var lobby = appInstance.netplayLobby;
-        Game game = ResolveSelectedLobbyGame();
+        Game game = IsHostChoosing ? ResolveHostBrowsingGame() : ResolveSelectedLobbyGame();
 
-        if (game == null && string.IsNullOrEmpty(lobby.SelectedGameName))
+        if (IsHostChoosing)
+        {
+            string host = LobbyHost?.Username;
+            lobbyView.ShowGame($"{(string.IsNullOrEmpty(host) ? "The host" : host)} is choosing a game", game?.Name, null);
+        }
+        else if (game == null && string.IsNullOrEmpty(lobby.SelectedGameName))
         {
             bool isConnecting = !lobby.IsHosting && lobby.Members.Count == 0;
             lobbyView.ShowGame(isConnecting ? "Connecting to the host" : lobby.IsHosting ? "Choose a Game" : "Waiting for the host", null, null);
@@ -1316,7 +1384,7 @@ public partial class MainSceneNetplayHandler
     {
         if (IsBrowsingForLobbyGame)
         {
-            return "Set Game";
+            return "Choose";
         }
 
         var focused = mainScene.GetViewport().GuiGetFocusOwner();
@@ -1432,7 +1500,7 @@ public partial class MainSceneNetplayHandler
 
         if (!lobby.IsHosting)
         {
-            bool hostHasChosen = lobby.SelectedRomId > 0;
+            bool hostHasChosen = lobby.SelectedRomId > 0 && !IsHostChoosing;
 
             if (hostHasChosen && IsLanSelection && DescribeLanProblem() is string guestProblem)
             {
@@ -1453,7 +1521,7 @@ public partial class MainSceneNetplayHandler
 
         if (selectedGame == null)
         {
-            lobbyView.ShowAction("Choose a Game", false);
+            lobbyView.ShowAction("Choose a Game", true);
             return;
         }
 
@@ -1551,8 +1619,14 @@ public partial class MainSceneNetplayHandler
 
         var selectedGame = ResolveSelectedLobbyGame();
 
-        if (lobby == null || selectedGame == null)
+        if (lobby == null)
         {
+            return;
+        }
+
+        if (selectedGame == null)
+        {
+            BeginBrowsingForLobbyGame();
             return;
         }
 

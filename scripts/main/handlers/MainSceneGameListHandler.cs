@@ -1925,7 +1925,12 @@ public partial class MainSceneGameListHandler
             SetFooterButtonVisible(mainScene.filterInstalledGamesBtn, (!isInLobby || isChoosingLobbyGame) && appInstance.Library.Has(LibraryFeatures.Downloads));
         }
 
-        SetFooterButtonVisible(mainScene.lobbyChangeGameBtn, isInLobby && !isChoosingLobbyGame && appInstance.netplayLobby.IsHosting);
+        SetFooterButtonVisible(mainScene.lobbyChangeGameBtn, isChoosingLobbyGame || mainScene.NetplayHandler?.HasChosenLobbyGame == true);
+
+        if (mainScene.lobbyChangeGameBtn != null)
+        {
+            mainScene.lobbyChangeGameBtn.Text = isChoosingLobbyGame ? "Back" : "Change Game";
+        }
 
         if (mainScene.deleteBtn != null)
         {

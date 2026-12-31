@@ -378,9 +378,10 @@ public partial class NetplayLobby : Node
         EmitSignal(SignalName.MembersChanged);
     }
 
+    // The game the host has highlighted while they choose one, or 0 when they went back.
     public void BroadcastBrowsingGame(int romId)
     {
-        if (!IsHosting || romId <= 0 || membersByPeerId.Count < 2)
+        if (!IsHosting || romId < 0 || membersByPeerId.Count < 2)
         {
             return;
         }

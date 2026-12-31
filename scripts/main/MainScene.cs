@@ -1744,7 +1744,7 @@ public partial class MainScene : Control
 
     private void OnFilterInstalledGamesPressed()
     {
-        if (NetplayHandler != null && NetplayHandler.HandleLobbyBackPressed())
+        if (NetplayHandler is { IsLobbyVisible: true, IsBrowsingForLobbyGame: false })
         {
             return;
         }
@@ -4106,6 +4106,24 @@ public partial class MainScene : Control
             panelStack.HandleInput(@event);
             GetViewport().SetInputAsHandled();
             return;
+        }
+
+        // With a keyboard, Enter chooses the lobby's game and Escape goes back to the lobby.
+        if (@event is InputEventKey && NetplayHandler is { IsBrowsingForLobbyGame: true } && !IsAnyMenuOpen())
+        {
+            if (@event.IsActionPressed("ui_cancel"))
+            {
+                NetplayHandler.HandleLobbyBackPressed();
+                GetViewport().SetInputAsHandled();
+                return;
+            }
+
+            if (@event.IsActionPressed("ui_accept") && gameList?.HasFocus() == true)
+            {
+                NetplayHandler.HandleGameConfirmedInLobby();
+                GetViewport().SetInputAsHandled();
+                return;
+            }
         }
 
         if (HandleHeldButton(@event, "ToggleSettings", JoyButton.Start, ref startPressedTime, StartHasHold, ToggleStartMenu)
