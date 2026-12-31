@@ -374,12 +374,11 @@ public class MainScenePopupHandler
 
         mainScene.startMenuPanel?.Close();
 
-        string cannotHost = StreamSupport.WhyCannotHost(AppDirectory);
+        // A LAN lobby streams nothing. The check comes when the host switches it to Stream.
+        bool streamsNothing = appInstance.configManager.LobbyGamesRunOnEveryPc && (OperatingSystem.IsWindows() || OperatingSystem.IsLinux());
 
-        if (cannotHost != null)
+        if (!streamsNothing && !CheckCanStream())
         {
-            GD.Print($"[Stream] cannot host: {cannotHost}");
-            mainScene.feed?.Post(CouldNotHostTitle, cannotHost, MessageKind.Problem, HostingMessageKey);
             return;
         }
 
@@ -415,6 +414,21 @@ public class MainScenePopupHandler
             + "You can host now anyway. Guests can watch and listen but can't play.",
             new[] { "Host Without Guest Controllers", "Cancel" },
             0);
+    }
+
+    // False after telling the player why this computer can't send a game to guests.
+    public bool CheckCanStream()
+    {
+        string cannotHost = StreamSupport.WhyCannotHost(AppDirectory);
+
+        if (cannotHost == null)
+        {
+            return true;
+        }
+
+        GD.Print($"[Stream] cannot host: {cannotHost}");
+        mainScene.feed?.Post(CouldNotHostTitle, cannotHost, MessageKind.Problem, HostingMessageKey);
+        return false;
     }
 
     public async void OnGuestControllerSetupChosen(int choiceIndex)
