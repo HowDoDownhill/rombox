@@ -8,17 +8,16 @@ using System.Text.Json.Nodes;
 public enum FriendState { Offline, Online, Playing, Hosting }
 
 // Another player on the same RomM server, as their RomBox last described them.
-public sealed record Friend(string Name, FriendState State, string Game, int Players, string JoinCode, DateTimeOffset LastSeen)
-{
-    public bool CanBeJoined => State == FriendState.Hosting && !string.IsNullOrEmpty(JoinCode);
-}
+public sealed record Friend(string Name, FriendState State, string Game, int Players, DateTimeOffset LastSeen);
 
 // What this RomBox says about its own player.
-public sealed record OwnStatus(FriendState State, string Game = null, int Players = 0, string JoinCode = null);
+public sealed record OwnStatus(FriendState State, string Game = null, int Players = 0);
 
 // RomM has no list of who is online that an ordinary account can read. Every account can read the public
 // notes on a game, though, with their author and the time of the last change. So each RomBox keeps one
 // public note on the server's first game that says what its player is doing.
+//
+// A join code holds the host's IP address, so it never goes into a note. The owner decided that on 2026-12-30.
 public static class FriendStatus
 {
     public const string TitlePrefix = "RomBox status ";
@@ -47,11 +46,6 @@ public static class FriendStatus
         if (status.State == FriendState.Hosting)
         {
             content["players"] = status.Players;
-
-            if (!string.IsNullOrEmpty(status.JoinCode))
-            {
-                content["code"] = status.JoinCode;
-            }
         }
 
         return content.ToJsonString();
@@ -67,7 +61,7 @@ public static class FriendStatus
             .FirstOrDefault();
     }
 
-    // Everyone else, with the ones who can be joined first. A player with several PCs is listed once.
+    // Everyone else, with the ones who are hosting first. A player with several PCs is listed once.
     public static List<Friend> Read(string notesJson, string ownName, DateTimeOffset serverTime)
     {
         using JsonDocument notes = JsonDocument.Parse(notesJson);
@@ -123,12 +117,11 @@ public static class FriendStatus
 
             if (state == FriendState.Offline)
             {
-                return new Friend(name, state, null, 0, null, lastSeen);
+                return new Friend(name, state, null, 0, lastSeen);
             }
 
             int players = status.TryGetProperty("players", out JsonElement count) && count.ValueKind == JsonValueKind.Number && count.TryGetInt32(out int number) ? Math.Clamp(number, 0, 99) : 0;
-            string code = state == FriendState.Hosting ? Text(status, "code") : null;
-            return new Friend(name, state, Short(Text(status, "game")), players, code is { Length: <= 32 } ? code : null, lastSeen);
+            return new Friend(name, state, Short(Text(status, "game")), players, lastSeen);
         }
 
         catch (JsonException)

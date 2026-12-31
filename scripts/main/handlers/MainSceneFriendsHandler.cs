@@ -33,7 +33,7 @@ public class MainSceneFriendsHandler
     private DateTime lastReadAt = DateTime.MinValue;
     private DateTime notBefore = DateTime.MinValue;
 
-    // Off until the owner has decided who may see a host's join code, which holds their IP address.
+    // Off until it has been tried on the real server and seen on screen.
     private const bool IsReleased = false;
 
     // Runs that only take pictures or check the library leave the server alone. --friends turns it on for tests.
@@ -100,7 +100,7 @@ public class MainSceneFriendsHandler
 
         if (lobby is { IsHosting: true, IsInLobby: true } && !string.IsNullOrEmpty(mainScene.NetplayHandler?.ActiveJoinCode))
         {
-            return new OwnStatus(FriendState.Hosting, lobby.SelectedRomId > 0 ? lobby.SelectedGameName : null, lobby.Members.Count, mainScene.NetplayHandler.ActiveJoinCode);
+            return new OwnStatus(FriendState.Hosting, lobby.SelectedRomId > 0 ? lobby.SelectedGameName : null, lobby.Members.Count);
         }
 
         Game playing = appInstance.emulatorManager?.ActiveGame;
@@ -228,7 +228,7 @@ public class MainSceneFriendsHandler
 
     private void TellAboutNewHosts()
     {
-        List<Friend> hosts = friends.Where(friend => friend.CanBeJoined).ToList();
+        List<Friend> hosts = friends.Where(friend => friend.State == FriendState.Hosting).ToList();
 
         foreach (Friend host in hosts.Where(host => !knownHosts.Contains(host.Name)))
         {
@@ -251,7 +251,6 @@ public class MainSceneFriendsHandler
 
         mainScene.startMenuPanel?.Close();
         page = new FriendsOverlay();
-        page.JoinPressed += Join;
         page.Closed += () => page = null;
         ShowFriends();
         mainScene.overlays.Open(page);
@@ -266,18 +265,7 @@ public class MainSceneFriendsHandler
         page?.Show(friends, readFailed ? "The server couldn't be reached." : hasRead ? "Nobody else on this server has used RomBox yet." : "Looking for friends...");
     }
 
-    private void Join(Friend friend)
-    {
-        page?.Leave();
-        string problem = mainScene.PopupHandler.JoinFriend(friend.JoinCode);
-
-        if (problem != null)
-        {
-            mainScene.feed?.Post($"Can't join {friend.Name}", problem, MessageKind.Problem);
-        }
-    }
-
-    // Closing RomBox: the others see this player leave at once, and no join code stays behind.
+    // Closing RomBox: the others see this player leave at once.
     public void SayGoodbye()
     {
         if (!HasServer || ownNoteId == 0 || statusGameId == 0 || lastSaid == null)

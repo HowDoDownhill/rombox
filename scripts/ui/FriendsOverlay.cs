@@ -14,14 +14,12 @@ public partial class FriendsOverlay : Overlay
 
     private static readonly Font Bold = GD.Load<Font>("res://assets/fonts/Inter-Bold.woff2");
 
-    public event Action<Friend> JoinPressed;
     public event Action Closed;
 
     private readonly Dictionary<string, Button> rowsByName = new();
     private VBoxContainer list;
     private ScrollContainer scroll;
     private Label empty;
-    private Button joinHint;
     private IReadOnlyList<Friend> friends = Array.Empty<Friend>();
     private string emptyText = "";
 
@@ -45,8 +43,6 @@ public partial class FriendsOverlay : Overlay
 
         var hints = new HBoxContainer { Alignment = BoxContainer.AlignmentMode.End };
         hints.AddThemeConstantOverride("separation", 20);
-        joinHint = Ui.Hint(Actions.Accept, "Join", 22);
-        hints.AddChild(joinHint);
         hints.AddChild(Ui.Hint(Actions.Back, "Close", 22));
         page.AddChild(Ui.Pad(hints, Inset, 4, Inset, 0));
         Fill();
@@ -89,7 +85,6 @@ public partial class FriendsOverlay : Overlay
         empty.GetParent<Control>().Visible = friends.Count == 0;
         scroll.Visible = friends.Count > 0;
         scroll.CustomMinimumSize = new Vector2(0, Math.Min(friends.Count, RowsShown) * (RowHeight + 6) - 6 + 2 * Ui.SelectionRoom);
-        joinHint.Visible = false;
 
         if (hadFocus && IsInsideTree())
         {
@@ -122,7 +117,7 @@ public partial class FriendsOverlay : Overlay
         name.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
         line.AddChild(name);
 
-        Label doing = Ui.Label(Describe(friend, DateTimeOffset.UtcNow), 24, variation: friend.CanBeJoined ? "AccentLabel" : "CaptionLabel");
+        Label doing = Ui.Label(Describe(friend, DateTimeOffset.UtcNow), 24, variation: friend.State == FriendState.Hosting ? "AccentLabel" : "CaptionLabel");
         doing.SizeFlagsHorizontal = SizeFlags.ExpandFill;
         doing.SizeFlagsStretchRatio = 1.6f;
         doing.SizeFlagsVertical = SizeFlags.ShrinkCenter;
@@ -130,14 +125,6 @@ public partial class FriendsOverlay : Overlay
         doing.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
         line.AddChild(doing);
 
-        row.FocusEntered += () => joinHint.Visible = friend.CanBeJoined;
-        row.Pressed += () =>
-        {
-            if (friend.CanBeJoined)
-            {
-                JoinPressed?.Invoke(friend);
-            }
-        };
         return row;
     }
 
