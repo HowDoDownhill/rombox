@@ -628,6 +628,12 @@ Xbox firmware folder. RomBox unpacks it into `hdd/Partition2`, the Xbox's C: dri
 Xbox launch. Open it from xbased's own **Online** settings. With only `xboxdash.xbe` the dashboard
 starts and closes again.
 
+**System Link with friends.** Host a session, set **Mode** in the lobby to **LAN** and choose an Xbox
+game. RomBox starts xbased for everyone with System Link on, for that game only, and connects the
+players. Then choose System Link in the game's own multiplayer menu. RomBox can't tell which games
+have System Link, so the lobby offers LAN for every Xbox game. All players need the same version of
+RomBox or a newer one, from 1.6.40.
+
 xbased is a new emulator with several releases a week. A game that fails in it may run in xemu.
 
 ### xemu

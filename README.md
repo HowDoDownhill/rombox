@@ -250,8 +250,13 @@ every system.
 
 **LAN games.** With **Mode** in the lobby set to **LAN**, everyone plays their own copy of the game
 and RomBox connects the copies as if they were on one network, also across the internet. No driver
-is needed. Every player needs the game's port, built from their own copy, in the same version. The
-lobby's main button installs what a player is missing. The lobby also says what to choose in the game. Mario Kart World is the first game that supports it.
+is needed. The lobby's main button installs what a player is missing, and the lobby says what to
+choose in the game. It works with:
+
+- **Original Xbox games with System Link**, such as Halo. Everyone needs their own copy of the game
+  and [xbased](https://github.com/crazyriddler/xbased), up to 9 players.
+- **Ports with LAN play.** Mario Kart World is the first one. Every player needs the port, built from
+  their own copy, in the same version.
 
 **Settings > Session Settings** sets the picture quality (5 to 50 Mbit/s), the picture size (720p
 up to 4K) and how a game wider than 16:9 is sent.

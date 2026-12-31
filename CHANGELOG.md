@@ -1,3 +1,14 @@
+RomBox - Version 1.6.40 Changelog
+
+✨ New Features
+
+    Xbox System Link: Set Mode in the lobby to LAN to play original Xbox games with System Link, such as Halo, over the internet. Everyone needs RomBox 1.6.40, xbased and their own copy of the game. Choose System Link in the game's menu.
+    Build From The Lobby: If a port still has to be built, the lobby's main button builds it. Everyone in the lobby sees that you're building.
+
+🔧 Changes
+
+    Lobby Closed: When the host leaves or can't be reached, guests get a message with the reason.
+
 RomBox - Version 1.6.39 Changelog
 
 ✨ New Features
