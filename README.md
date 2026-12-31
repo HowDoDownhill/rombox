@@ -258,6 +258,11 @@ choose in the game. It works with:
 - **Ports with LAN play.** Mario Kart World is the first one. Every player needs the port, built from
   their own copy, in the same version.
 
+**Friends.** **Start > Friends** shows who else on your RomM server is using RomBox: who is online, what
+they play and who is hosting. To join a host, ask them for the join code. Your own status is a small
+public note on the server that everyone with an account there can read. It never holds your join code
+or address. Turn off **Show When I'm Online** in the settings to remove it.
+
 **Settings > Session Settings** sets the picture quality (5 to 50 Mbit/s), the picture size (720p
 up to 4K) and how a game wider than 16:9 is sent.
 

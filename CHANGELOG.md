@@ -1,3 +1,10 @@
+RomBox - Version 1.6.41 Changelog
+
+✨ New Features
+
+    Friends: Start > Friends shows who else on your RomM server is using RomBox, what they're playing and who is hosting. You need RomBox 1.6.41 to see each other. To join a host, ask them for the join code.
+    Your Status: Everyone with an account on your RomM server can see when you're online, what you're playing and when you host. Your join code and address are never shared. Turn off Show When I'm Online in the settings to hide it.
+
 RomBox - Version 1.6.40 Changelog
 
 ✨ New Features
