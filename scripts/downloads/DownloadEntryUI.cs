@@ -103,7 +103,17 @@ public partial class DownloadEntryUI : MarginContainer
             return;
         }
 
-        DownloadProgressDisplay.ApplyTo(progressBar, 0, 0);
+        // The bar moves only while something happens. One that waits keeps what it had.
+        if (stageDescription != DownloadProgressDisplay.WaitingStage)
+        {
+            DownloadProgressDisplay.ApplyTo(progressBar, 0, 0);
+        }
+
+        else if (progressBar != null)
+        {
+            progressBar.Indeterminate = false;
+        }
+
         SetStatus(stageDescription);
     }
 

@@ -2,6 +2,9 @@ using Godot;
 
 public static class DownloadProgressDisplay
 {
+    // What a download or a build shows until its turn comes.
+    public const string WaitingStage = "Waiting";
+
     public static bool HasKnownTotal(long currentBytes, long totalBytes)
     {
         return totalBytes > 0 && currentBytes <= totalBytes;

@@ -66,7 +66,10 @@ public enum RecompInstallResult
     Failed,
 
     // The file isn't on the server, and reading the lists again named no other.
-    DownloadMissing
+    DownloadMissing,
+
+    // The player took it out of the queue.
+    Cancelled
 }
 
 // Installs, updates, removes and starts recomps from their GitHub releases, without RecompLauncher.
@@ -261,7 +264,8 @@ public static class RecompInstaller
     // A download that is gone was usually replaced by a newer one after RomBox read the lists, so the
     // lists are read again once and the release they name now is installed.
     // localFile, for testing, stands in for the download; it is checked like one.
-    public static async Task<RecompInstallResult> InstallAsync(AppInstance appInstance, CatalogRecomp recomp, string localFile = null)
+    // The download waits in the queue. playerIsWaiting puts it first.
+    public static async Task<RecompInstallResult> InstallAsync(AppInstance appInstance, CatalogRecomp recomp, string localFile = null, bool playerIsWaiting = false)
     {
         ConfigManager configManager = appInstance.configManager;
         string why = WhyNotInstallable(recomp);
@@ -273,13 +277,19 @@ public static class RecompInstaller
         }
 
         RecompReleaseFile releaseFile = ChooseReleaseFile(recomp, out bool throughProton);
-        var transfer = appInstance.downloadManager?.BeginExternalTransfer(recomp.ProjectName);
+        Task<bool> turn = null;
+        DownloadManager.ExternalTransfer transfer = appInstance.downloadManager?.BeginQueuedTransfer(recomp.ProjectName, playerIsWaiting, out turn);
         string downloadPath = Path.Combine(DownloadsFolder(configManager), recomp.Id + "-" + releaseFile.FileName + ".part");
         string stagingPath = Path.Combine(StagingFolder(configManager), recomp.Id);
         bool succeeded = false;
 
         try
         {
+            if (turn != null && !await turn)
+            {
+                return RecompInstallResult.Cancelled;
+            }
+
             Directory.CreateDirectory(DownloadsFolder(configManager));
             DeleteFolder(stagingPath);
             Directory.CreateDirectory(stagingPath);
@@ -314,6 +324,8 @@ public static class RecompInstaller
                 }
             }
 
+            // The next one downloads while this one is put in place.
+            appInstance.downloadManager?.LeaveQueue(transfer);
             appInstance.downloadManager?.ReportExternalTransferStage(transfer, "Checking");
             string actualSha256 = await Task.Run(() => Sha256Of(downloadPath));
 
@@ -404,6 +416,7 @@ public static class RecompInstaller
         {
             TryDelete(downloadPath);
             DeleteFolder(stagingPath);
+            appInstance.downloadManager?.LeaveQueue(transfer);
             appInstance.downloadManager?.CompleteExternalTransfer(transfer, succeeded);
         }
     }

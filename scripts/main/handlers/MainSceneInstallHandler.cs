@@ -56,7 +56,7 @@ public class MainSceneInstallHandler
     {
         if (appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
         {
-            return "Downloading...";
+            return appInstance.downloadManager.IsGameWaiting(game.Id.ToString()) ? "Waiting to Download" : "Downloading...";
         }
 
         string emulatorName = appInstance.emulatorManager.GetMappedEmulator(game.PlatformSlug);
@@ -134,29 +134,30 @@ public class MainSceneInstallHandler
     }
 
     // A recomp just installed for this game may read the player's copy of it. The copy is then
-    // downloaded right away, so the next press can start the recomp.
-    public void DownloadGameForRecomp(Game game, string recompId)
+    // downloaded right away, so the next press can start the recomp. True when its download is on the way.
+    public async Task<bool> DownloadGameForRecompAsync(Game game, string recompId)
     {
         if (!IsMainSceneOpen || !appInstance.Library.Has(LibraryFeatures.Downloads)
-            || mainScene.GameListHandler.CheckIfGameIsDownloaded(game)
-            || appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
+            || mainScene.GameListHandler.CheckIfGameIsDownloaded(game))
         {
-            return;
+            return false;
+        }
+
+        if (appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
+        {
+            return true;
         }
 
         RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
 
         if (record == null)
         {
-            return;
+            return false;
         }
 
         RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(recompId), game, out string failure);
 
-        if (failure != null && failure.Contains(RecompSetup.NeedsDownloadMessage))
-        {
-            mainScene.DownloadHandler.DownloadGame(game);
-        }
+        return failure != null && failure.Contains(RecompSetup.NeedsDownloadMessage) && await mainScene.DownloadHandler.DownloadGameAsync(game);
     }
 
     private bool IsMainSceneOpen => GodotObject.IsInstanceValid(mainScene) && mainScene.IsInsideTree();

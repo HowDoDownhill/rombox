@@ -1658,6 +1658,8 @@ public partial class MainSceneGameListHandler
         return PickedInstalledRecomp(game, pick) != null || PickedAvailableRecomp(game, pick) != null ? pick : null;
     }
 
+    private string DownloadingLabel(Game game) => appInstance.downloadManager.IsGameWaiting(game.Id.ToString()) ? "Waiting to Download" : "Downloading...";
+
     private static string RecompIdOf(string pick)
     {
         return pick != null && pick.StartsWith(ConfigManager.PlayWithRecompPrefix) ? pick.Substring(ConfigManager.PlayWithRecompPrefix.Length) : null;
@@ -1682,7 +1684,7 @@ public partial class MainSceneGameListHandler
         // A recomp that reads the game's file waits for the file to arrive.
         if (appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
         {
-            return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Downloading...", Disabled = true };
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = DownloadingLabel(game), Disabled = true };
         }
 
         if (mainScene.RecompBeingInstalledFor(game) is string recompName)
@@ -1761,7 +1763,7 @@ public partial class MainSceneGameListHandler
 
         if (appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
         {
-            return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Downloading...", Disabled = true };
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = DownloadingLabel(game), Disabled = true };
         }
 
         if (!PcGames.IsInstalled(appInstance.configManager, game))
@@ -1833,7 +1835,7 @@ public partial class MainSceneGameListHandler
 
         if (appInstance.downloadManager.IsDownloadingGame(game.Id.ToString()))
         {
-            return new GameActionState { Kind = GameActionKind.Unavailable, Label = "Downloading...", Disabled = true };
+            return new GameActionState { Kind = GameActionKind.Unavailable, Label = DownloadingLabel(game), Disabled = true };
         }
 
         if (!appInstance.emulatorManager.CanLaunchGamesOnThisPlatform(mappedEmulator))

@@ -92,6 +92,8 @@ public partial class DownloadProgressUI : Panel
         appInstance.downloadManager.DownloadProgressUpdated += OnDownloadProgressUpdated;
         appInstance.downloadManager.DownloadCompleted += OnDownloadCompleted;
         appInstance.downloadManager.DownloadStageChanged += OnDownloadStageChanged;
+        appInstance.downloadManager.QueueChanged += OnOrderChanged;
+        appInstance.emulatorManager.BuildQueueChanged += OnOrderChanged;
 
         if (cancelDownloadButton != null)
         {
@@ -109,6 +111,55 @@ public partial class DownloadProgressUI : Panel
         appInstance.downloadManager.DownloadProgressUpdated -= OnDownloadProgressUpdated;
         appInstance.downloadManager.DownloadCompleted -= OnDownloadCompleted;
         appInstance.downloadManager.DownloadStageChanged -= OnDownloadStageChanged;
+        appInstance.downloadManager.QueueChanged -= OnOrderChanged;
+        appInstance.emulatorManager.BuildQueueChanged -= OnOrderChanged;
+    }
+
+    // Downloads and builds each have a line of their own. -1 is one place sooner, 1 one place later.
+    public bool CanMoveSelected(int direction)
+    {
+        return !string.IsNullOrEmpty(currentlySelectedFile)
+            && (appInstance.downloadManager.CanMoveInQueue(currentlySelectedFile, direction) || appInstance.emulatorManager.CanMoveBuild(currentlySelectedFile, direction));
+    }
+
+    public void MoveSelected(int direction)
+    {
+        if (!CanMoveSelected(direction))
+        {
+            return;
+        }
+
+        if (appInstance.downloadManager.CanMoveInQueue(currentlySelectedFile, direction))
+        {
+            appInstance.downloadManager.MoveInQueue(currentlySelectedFile, direction);
+        }
+
+        else
+        {
+            appInstance.emulatorManager.MoveBuild(currentlySelectedFile, direction);
+        }
+    }
+
+    private void OnOrderChanged()
+    {
+        SortEntries();
+        SelectionChanged?.Invoke();
+    }
+
+    // What runs outside the lines comes first, then the downloads and the builds in their order.
+    private void SortEntries()
+    {
+        List<string> order = appInstance.downloadManager.QueuedNames;
+        order.AddRange(appInstance.emulatorManager.WaitingBuildNames);
+        int place = downloadsVBox.GetChildCount() - 1;
+
+        for (int index = order.Count - 1; index >= 0; index--)
+        {
+            if (downloadEntries.TryGetValue(order[index], out DownloadEntryUI entry) && entry.GetParent() is MarginContainer wrapper && !wrapper.IsQueuedForDeletion())
+            {
+                downloadsVBox.MoveChild(wrapper, place--);
+            }
+        }
     }
 
     private void OnDownloadProgressUpdated(string fileName, long current, long total, string gameId)
@@ -134,6 +185,7 @@ public partial class DownloadProgressUI : Panel
             entryUi.EntrySelected += OnEntrySelected;
             
             downloadEntries[fileName] = entryUi;
+            SortEntries();
             
             if (string.IsNullOrEmpty(currentlySelectedFile))
             {
@@ -204,6 +256,11 @@ public partial class DownloadProgressUI : Panel
         if (currentlySelectedFile == appInstance.emulatorManager.RecompSetupEntryName)
         {
             appInstance.emulatorManager.StopRecompSetup();
+            return;
+        }
+
+        if (appInstance.emulatorManager.CancelWaitingBuild(currentlySelectedFile))
+        {
             return;
         }
 

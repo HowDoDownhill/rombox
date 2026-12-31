@@ -1117,6 +1117,28 @@ public partial class MainScene : Control
                 }
 
                 break;
+            case "queue":
+                // Downloads the first three games shown and opens Installs.
+                foreach (Game queuedGame in GameListHandler.currentlyShownGames.Take(3).ToList())
+                {
+                    await DownloadHandler.DownloadGameAsync(queuedGame);
+                }
+
+                SectionHandler.ShowSection(MainSceneSectionHandler.Section.Downloads, false);
+                break;
+            case "port-queue":
+                // Installs a port for each of the first three games shown and answers its question with a yes, then opens Installs.
+                foreach (Game portGame in GameListHandler.currentlyShownGames.Where(shown => shown.HasAvailableRecomp).Take(3).ToList())
+                {
+                    _ = InstallRecomp(portGame, portGame.AvailableRecomps[0]);
+                    await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
+                    GD.Print($"[Capture] the question's focus is on '{(GetViewport().GuiGetFocusOwner() as Button)?.Text}'");
+                    SimulateAction("ui_accept");
+                    await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
+                }
+
+                SectionHandler.ShowSection(MainSceneSectionHandler.Section.Downloads, false);
+                break;
             case "jump": OpenSystemJumpPopup(); break;
             case "refresh-games":
                 PopupHandler.OnRefreshCurrentSystemGamesPressed();
@@ -1179,6 +1201,7 @@ public partial class MainScene : Control
         }
 
         // --ui-capture-presses=ui_down,ui_accept presses those input actions in order, a moment apart.
+        // pad-X is the controller's own button.
         if (CaptureArgument("--ui-capture-presses=") is string presses)
         {
             IsAutomatedInputRunning = true;
@@ -1186,7 +1209,19 @@ public partial class MainScene : Control
             foreach (string action in presses.Split(',', StringSplitOptions.RemoveEmptyEntries))
             {
                 await ToSignal(GetTree().CreateTimer(0.5), SceneTreeTimer.SignalName.Timeout);
-                SimulateAction(action.Trim());
+
+                if (action.Trim().StartsWith("pad-") && Enum.TryParse(action.Trim().Substring(4), out JoyButton padButton))
+                {
+                    Input.ParseInputEvent(new InputEventJoypadButton { ButtonIndex = padButton, Pressed = true, Device = 0 });
+                    Input.ParseInputEvent(new InputEventJoypadButton { ButtonIndex = padButton, Pressed = false, Device = 0 });
+                    await ToSignal(GetTree().CreateTimer(0.3), SceneTreeTimer.SignalName.Timeout);
+                }
+
+                else
+                {
+                    SimulateAction(action.Trim());
+                }
+
                 await ToSignal(GetTree(), SceneTree.SignalName.ProcessFrame);
                 Control focusNow = GetViewport().GuiGetFocusOwner();
                 GD.Print($"[Capture] {action.Trim()} -> {focusNow?.GetType().Name} '{(focusNow as Button)?.Text}'");
@@ -1283,6 +1318,7 @@ public partial class MainScene : Control
             appInstance.downloadManager.DownloadCompleted -= DownloadHandler.OnDownloadCompleted;
             appInstance.downloadManager.DownloadProgressUpdated -= DownloadHandler.OnDownloadProgress;
             appInstance.downloadManager.DownloadFailed -= DownloadHandler.OnDownloadFailed;
+            appInstance.downloadManager.QueueChanged -= OnDownloadQueueChanged;
         }
 
         if (appInstance.emulatorManager != null)
@@ -1567,6 +1603,7 @@ public partial class MainScene : Control
         if (navHintBtn != null) navHintBtn.Disabled = true;
 
         AddSwitchSystemHint();
+        AddMoveButtons();
         AddBuildLogButton();
 
         SetupButton(cancelDownloadBtn, "CancelDownload", "Cancel");
@@ -2307,7 +2344,7 @@ public partial class MainScene : Control
                     appInstance.configManager.PutOffUpdate(updateKey);
                 }
 
-                else if (!(newerRecomp != null ? await InstallRecomp(game, newerRecomp) : await InstallHandler.UpdateEmulatorAsync(game, emulatorName, newerEmulator)))
+                else if (!(newerRecomp != null ? await InstallRecomp(game, newerRecomp, true) : await InstallHandler.UpdateEmulatorAsync(game, emulatorName, newerEmulator)))
                 {
                     return;
                 }
@@ -2481,7 +2518,9 @@ public partial class MainScene : Control
         return game.InstalledRecomps?.Any(installed => string.Equals(installed.Id, recomp.Id, StringComparison.OrdinalIgnoreCase)) == true;
     }
 
-    private async System.Threading.Tasks.Task<bool> InstallRecomp(Game game, CatalogRecomp recomp)
+    // A port that is built on this PC asks about that before it downloads, and is then built as soon
+    // as it and the game are here. playerIsWaiting is for an update that Play starts right after.
+    private async System.Threading.Tasks.Task<bool> InstallRecomp(Game game, CatalogRecomp recomp, bool playerIsWaiting = false)
     {
         if (recomp.IsExperimental && !IsRecompUpdate(game, recomp)
             && await overlays.ChooseAsync($"Install the experimental port of {game.Name}?", new List<string> { "Install", "Not Now" }, $"Known problems: {recomp.KnownProblems}") != 0)
@@ -2489,19 +2528,37 @@ public partial class MainScene : Control
             return false;
         }
 
-        if (!recompsBeingInstalled.Add(recomp.Id))
+        if (recompsBeingInstalled.Contains(recomp.Id))
         {
             return false;
         }
 
         // An update replaces a recomp that already had its chance at the game's files.
         bool isUpdate = IsRecompUpdate(game, recomp);
+        bool builds = false;
+
+        if (!isUpdate && RecompSetup.BuildQuestion(recomp, game) is RecompLaunchPlan question)
+        {
+            bool? answer = await AskToBuildAsync(recomp.Id, recomp.ProjectName, question, true, "Install Only");
+
+            if (answer == null)
+            {
+                return false;
+            }
+
+            builds = answer.Value;
+        }
+
+        if (!recompsBeingInstalled.Add(recomp.Id))
+        {
+            return false;
+        }
         RecompInstallResult result;
         GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
 
         try
         {
-            result = await System.Threading.Tasks.Task.Run(() => RecompInstaller.InstallAsync(appInstance, recomp));
+            result = await System.Threading.Tasks.Task.Run(() => RecompInstaller.InstallAsync(appInstance, recomp, null, playerIsWaiting));
         }
 
         finally
@@ -2514,6 +2571,17 @@ public partial class MainScene : Control
             // The lists may have been read again on the way.
             RefreshRecomps();
             GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
+
+            if (builds)
+            {
+                RecompSetup.ForgetPickedParts(recomp.Id);
+            }
+
+            if (result == RecompInstallResult.Cancelled)
+            {
+                return false;
+            }
+
             feed.Post(recomp.ProjectName, result == RecompInstallResult.DownloadMissing
                 ? "The port didn't install. Its download is missing from the server. Try again later."
                 : "The port didn't install. Check your connection and try again.", MessageKind.Problem);
@@ -2525,10 +2593,32 @@ public partial class MainScene : Control
 
         if (!isUpdate)
         {
-            InstallHandler.DownloadGameForRecomp(game, recomp.Id);
+            bool gameIsComing = await InstallHandler.DownloadGameForRecompAsync(game, recomp.Id);
+
+            if (builds)
+            {
+                appInstance.emulatorManager.QueueRecompBuild(game, recomp.Id, recomp.ProjectName, gameIsComing);
+            }
+        }
+
+        else if (!playerIsWaiting)
+        {
+            await BuildAfterUpdateAsync(game, recomp);
         }
 
         return true;
+    }
+
+    // An update that changes what is built on this PC asks now, while the player is still here.
+    private async System.Threading.Tasks.Task BuildAfterUpdateAsync(Game game, CatalogRecomp recomp)
+    {
+        RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recomp.Id);
+        RecompLaunchPlan plan = record == null || !IsInsideTree() || !IsGameListInFront ? null : RecompSetup.Plan(appInstance.configManager, record, recomp, game, out _);
+
+        if (plan?.Prepare != null && plan.PrepareConfirm != null && await AskToBuildAsync(recomp.Id, record.ProjectName, plan, record.PreparedStamp == null, "Not Now") == true)
+        {
+            appInstance.emulatorManager.QueueRecompBuild(game, recomp.Id, record.ProjectName);
+        }
     }
 
     private bool isRefreshingRecompCatalog;
@@ -2635,7 +2725,8 @@ public partial class MainScene : Control
 
     // A port that needs the game's title update gets it from the server when the server has it, and
     // starts again once it is in place.
-    private async void GetTitleUpdateForRecomp(string recompFailure)
+    // A build that waited in line goes back there instead.
+    private async void GetTitleUpdateForRecomp(string recompFailure, bool wasQueued)
     {
         Game game = gameStartedAsRecomp;
         string recompId = recompStartedWithGame;
@@ -2650,6 +2741,11 @@ public partial class MainScene : Control
             if (!inPlace)
             {
                 feed.Post(game.Name, "The title update couldn't be put beside the game.", MessageKind.Problem, MainSceneDownloadHandler.MessageKey(game));
+            }
+
+            else if (wasQueued)
+            {
+                appInstance.emulatorManager.QueueRecompBuild(game, recompId, NameOfPort(recompId), true);
             }
 
             else if (GameListHandler.currentlySelectedGame?.Id == game.Id && !appInstance.emulatorManager.IsEmulatorLaunching && !appInstance.emulatorManager.IsEmulatorRunning)
@@ -2689,6 +2785,18 @@ public partial class MainScene : Control
         return true;
     }
 
+    private string NameOfPort(string recompId) => RecompInstaller.ReadRecord(appInstance.configManager, recompId)?.ProjectName ?? recompId;
+
+    // A build whose turn came while its game isn't here. The game is downloaded once, and the build
+    // then takes its place in line again.
+    private async void DownloadGameForBuild(Game game, string recompId)
+    {
+        if (await DownloadHandler.DownloadGameAsync(game, "The port reads your copy of the game, so it is downloading now.") && IsInsideTree())
+        {
+            appInstance.emulatorManager.QueueRecompBuild(game, recompId, NameOfPort(recompId), true);
+        }
+    }
+
     private void OnEmulatorLaunchStateChanged()
     {
         string setupStatus = appInstance.emulatorManager.RecompSetupStatus;
@@ -2725,15 +2833,35 @@ public partial class MainScene : Control
             }
 
             string recompFailure = appInstance.emulatorManager.TakeRecompStartFailure();
+            var queuedBuild = appInstance.emulatorManager.TakeFailedQueuedBuild();
+
+            if (queuedBuild != null)
+            {
+                gameStartedAsRecomp = queuedBuild.Value.Game;
+                recompStartedWithGame = queuedBuild.Value.RecompId;
+            }
 
             if (recompFailure != null && appInstance.emulatorManager.LastRecompSetupFailed)
             {
                 ShowSetupFailure(recompFailure);
             }
 
-            else if (recompFailure != null && (recompFailure.Contains(RecompSetup.NeedsUpdateMessage) || recompFailure.Contains(RecompSetup.WrongUpdateMessage)))
+            else if (recompFailure != null && queuedBuild != null && recompFailure.Contains(RecompSetup.NeedsDownloadMessage))
             {
-                GetTitleUpdateForRecomp(recompFailure);
+                if (queuedBuild.Value.TriedDownload || !appInstance.Library.Has(LibraryFeatures.Downloads))
+                {
+                    feed.Post(NameOfPort(queuedBuild.Value.RecompId), "The port wasn't built, because its game isn't downloaded.");
+                }
+
+                else
+                {
+                    DownloadGameForBuild(queuedBuild.Value.Game, queuedBuild.Value.RecompId);
+                }
+            }
+
+            else if (recompFailure != null && queuedBuild?.TriedDownload != true && (recompFailure.Contains(RecompSetup.NeedsUpdateMessage) || recompFailure.Contains(RecompSetup.WrongUpdateMessage)))
+            {
+                GetTitleUpdateForRecomp(recompFailure, queuedBuild != null);
             }
 
             else if (recompFailure != null && !DownloadGameForRecomp(recompFailure))
@@ -2766,30 +2894,37 @@ public partial class MainScene : Control
             && downloadProgressUI != null && downloadProgressUI.SelectedEntryName == setupEntry;
     }
 
-    // The downloads footer offers the build log while a recomp's setup is the selected item.
-    private void AddBuildLogButton()
+    // A button left of Cancel, hidden until the selected item has a use for it.
+    private Button AddDownloadsFooterButton(string name, string action, string text, Action pressed)
     {
         Node cancelContainer = cancelDownloadBtn?.GetParent();
 
         if (cancelContainer?.GetParent() is not Control footer)
         {
-            return;
+            return null;
         }
 
-        var container = new MarginContainer { Name = "BuildLogContainer" };
+        var container = new MarginContainer { Name = name + "Container" };
         foreach (string side in new[] { "margin_left", "margin_top", "margin_right", "margin_bottom" })
         {
             container.AddThemeConstantOverride(side, 5);
         }
 
-        buildLogBtn = new Button { Name = "BuildLogButton", FocusMode = FocusModeEnum.None, SizeFlagsVertical = SizeFlags.ShrinkCenter };
-        buildLogBtn.AddThemeConstantOverride("icon_max_width", 48);
-        SetupButton(buildLogBtn, "Select", "Build Log");
-        buildLogBtn.Pressed += OpenSetupOutput;
-        container.AddChild(buildLogBtn);
+        var button = new Button { Name = name + "Button", FocusMode = FocusModeEnum.None, SizeFlagsVertical = SizeFlags.ShrinkCenter };
+        button.AddThemeConstantOverride("icon_max_width", 48);
+        SetupButton(button, action, text);
+        button.Pressed += pressed;
+        container.AddChild(button);
         container.Visible = false;
         footer.AddChild(container);
         footer.MoveChild(container, cancelContainer.GetIndex());
+        return button;
+    }
+
+    // The downloads footer offers the build log while a recomp's setup is the selected item.
+    private void AddBuildLogButton()
+    {
+        buildLogBtn = AddDownloadsFooterButton("BuildLog", "Select", "Build Log", OpenSetupOutput);
 
         if (downloadProgressUI != null)
         {
@@ -2803,6 +2938,41 @@ public partial class MainScene : Control
         {
             string setupEntry = appInstance.emulatorManager.RecompSetupEntryName;
             container.Visible = setupEntry != null && downloadProgressUI != null && downloadProgressUI.SelectedEntryName == setupEntry;
+        }
+    }
+
+    private Button moveUpBtn;
+    private Button moveDownBtn;
+
+    // The downloads footer moves the selected item within its line, where it has room to move.
+    private void AddMoveButtons()
+    {
+        moveUpBtn = AddDownloadsFooterButton("MoveUpInLine", "CylceSystemUp", "Move Up", () => downloadProgressUI.MoveSelected(-1));
+        moveDownBtn = AddDownloadsFooterButton("MoveDownInLine", "CycleSystemDown", "Move Down", () => downloadProgressUI.MoveSelected(1));
+
+        if (downloadProgressUI != null)
+        {
+            downloadProgressUI.SelectionChanged += RefreshMoveButtons;
+        }
+
+        // The buttons of the shown game say whether its download waits or runs.
+        appInstance.downloadManager.QueueChanged += OnDownloadQueueChanged;
+    }
+
+    private void OnDownloadQueueChanged()
+    {
+        if (GameListHandler?.currentlySelectedGame != null)
+        {
+            GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame);
+        }
+    }
+
+    private void RefreshMoveButtons()
+    {
+        if (moveUpBtn?.GetParent() is Control up && moveDownBtn?.GetParent() is Control down)
+        {
+            up.Visible = downloadProgressUI.CanMoveSelected(-1);
+            down.Visible = downloadProgressUI.CanMoveSelected(1);
         }
     }
 
@@ -2838,6 +3008,13 @@ public partial class MainScene : Control
         }
 
         RecompSetup.AllowPackages(request.RecompId);
+
+        if (appInstance.emulatorManager.IsRecompSetupBusy)
+        {
+            appInstance.emulatorManager.QueueRecompBuild(request.Game, request.RecompId, request.ProjectName, true);
+            return;
+        }
+
         gameStartedAsRecomp = request.Game;
         recompStartedWithGame = request.RecompId;
         appInstance.emulatorManager.LaunchEmulatorWithGame(request.Game, request.RecompId);
@@ -2947,6 +3124,7 @@ public partial class MainScene : Control
 
     private bool UninstallPort(Game game, InstalledRecomp port)
     {
+        appInstance.emulatorManager.CancelWaitingBuild(port.Id);
         string removalFailure = null;
 
         if (port.InstalledByRomBox)
@@ -3171,6 +3349,30 @@ public partial class MainScene : Control
         StartRecomp(game, record.Id);
     }
 
+    // Asks before a port is built on this PC. True to build, false for the refusal, null for back.
+    private async System.Threading.Tasks.Task<bool?> AskToBuildAsync(string recompId, string projectName, RecompLaunchPlan plan, bool isFirstBuild, string refusal)
+    {
+        // The first build of a game in several parts: all of it, or one part to begin with.
+        if (plan.Parts.Count > 1 && isFirstBuild)
+        {
+            var choices = new List<string> { WithNote("Everything", plan.AllPartsNote) };
+            choices.AddRange(plan.Parts.Select(part => WithNote($"{part.Name} only", part.Note)));
+            choices.Add(refusal);
+            int part = await overlays.ChooseAsync("What do you want to build?", choices, plan.PrepareConfirm);
+
+            if (part < 0 || part > plan.Parts.Count)
+            {
+                return part < 0 ? null : false;
+            }
+
+            RecompSetup.PickParts(recompId, part == 0 ? null : new List<string> { plan.Parts[part - 1].Id });
+            return true;
+        }
+
+        int answer = await overlays.ChooseAsync(plan.PrepareConfirmTitle ?? $"Build {projectName} on this PC?", new List<string> { plan.PrepareConfirmButton ?? "Build It", refusal }, plan.PrepareConfirm);
+        return answer < 0 ? null : answer == 0;
+    }
+
     private bool isAskingBeforeRecompStart;
 
     // Starts a recomp RomBox installed. One that is built on this PC first says what the build
@@ -3187,31 +3389,21 @@ public partial class MainScene : Control
         CatalogRecomp entry = RecompLibrary.FindCatalogEntry(recompId);
         RecompLaunchPlan plan = record == null ? null : RecompSetup.Plan(appInstance.configManager, record, entry, game, out _);
 
+        if (appInstance.emulatorManager.IsRecompBuildInLine(recompId))
+        {
+            bool isRunning = appInstance.emulatorManager.RecompSetupId != null && string.Equals(appInstance.emulatorManager.RecompSetupId, recompId, StringComparison.OrdinalIgnoreCase);
+            feed.Post(record?.ProjectName ?? game.Name, isRunning ? "The port is still being set up. Its progress is in Installs." : "The port is waiting to be built. Its place is in Installs.");
+            return;
+        }
+
+        bool builds = plan?.Prepare != null;
         isAskingBeforeRecompStart = true;
 
         try
         {
-            if (plan?.Prepare != null && plan.PrepareConfirm != null && plan.Parts.Count > 1 && record.PreparedStamp == null)
+            if (plan?.Prepare != null && plan.PrepareConfirm != null)
             {
-                // The first build of a game in several parts: all of it, or one part to begin with.
-                var choices = new List<string> { WithNote("Everything", plan.AllPartsNote) };
-                choices.AddRange(plan.Parts.Select(part => WithNote($"{part.Name} only", part.Note)));
-                choices.Add("Not Now");
-                int answer = await overlays.ChooseAsync("What do you want to build?", choices, plan.PrepareConfirm);
-
-                if (answer < 0 || answer > plan.Parts.Count)
-                {
-                    return;
-                }
-
-                RecompSetup.PickParts(record.Id, answer == 0 ? null : new List<string> { plan.Parts[answer - 1].Id });
-            }
-
-            else if (plan?.Prepare != null && plan.PrepareConfirm != null)
-            {
-                int answer = await overlays.ChooseAsync(plan.PrepareConfirmTitle ?? $"Build {record.ProjectName} on this PC?", new List<string> { plan.PrepareConfirmButton ?? "Build It", "Not Now" }, plan.PrepareConfirm);
-
-                if (answer != 0)
+                if (await AskToBuildAsync(record.Id, record.ProjectName, plan, record.PreparedStamp == null, "Not Now") != true)
                 {
                     return;
                 }
@@ -3248,6 +3440,7 @@ public partial class MainScene : Control
                     }
 
                     RecompSetup.PickParts(record.Id, plan.ChosenParts.Append(part.Id).ToList());
+                    builds = true;
                 }
             }
         }
@@ -3255,6 +3448,14 @@ public partial class MainScene : Control
         finally
         {
             isAskingBeforeRecompStart = false;
+        }
+
+        // Builds run one at a time.
+        if (builds && appInstance.emulatorManager.IsRecompSetupBusy)
+        {
+            appInstance.emulatorManager.QueueRecompBuild(game, recompId, record.ProjectName);
+            feed.Post(record.ProjectName, "Waiting to build");
+            return;
         }
 
         gameStartedAsRecomp = game;
@@ -3604,6 +3805,14 @@ public partial class MainScene : Control
             && ActiveGameList is GameListView wheelView)
         {
             wheelView.ScrollStep(wheelEvent.ButtonIndex == MouseButton.WheelDown ? 1 : -1);
+            GetViewport().SetInputAsHandled();
+            return;
+        }
+
+        if (downloadsListContainer != null && downloadsListContainer.IsOpen && downloadProgressUI != null && !HasOpenPanel
+            && (@event.IsActionPressed("CylceSystemUp") || @event.IsActionPressed("CycleSystemDown")))
+        {
+            downloadProgressUI.MoveSelected(@event.IsActionPressed("CylceSystemUp") ? -1 : 1);
             GetViewport().SetInputAsHandled();
             return;
         }

@@ -298,6 +298,36 @@ public static class RecompSetup
 
     // ---- The plan ----
 
+    // What the player is asked before a port that isn't installed yet is built on this PC: the plan's
+    // question and its parts. Null when it has no question.
+    public static RecompLaunchPlan BuildQuestion(CatalogRecomp entry, Game game)
+    {
+        JsonObject setup = RecompRecipes.Resolve(entry, out _);
+        JsonObject chosenGame = ChooseGame(setup, game, new PlaceholderContext(), out string failure);
+
+        if (failure != null || setup["prepare"] is not JsonObject prepare)
+        {
+            return null;
+        }
+
+        if (chosenGame?["prepare"] is JsonObject gamePrepare)
+        {
+            RecompRecipes.MergeInto(prepare, gamePrepare, null);
+        }
+
+        var plan = new RecompLaunchPlan();
+        ReadParts(prepare["parts"] as JsonObject, new RecompInstallRecord { Id = entry.Id }, plan);
+        ReadQuestion(prepare, plan);
+        return plan.PrepareConfirm == null ? null : plan;
+    }
+
+    private static void ReadQuestion(JsonObject prepare, RecompLaunchPlan plan)
+    {
+        plan.PrepareConfirm = TextOf(prepare["confirm"]);
+        plan.PrepareConfirmTitle = TextOf(prepare["confirm_title"]);
+        plan.PrepareConfirmButton = TextOf(prepare["confirm_button"]);
+    }
+
     // romPath stands in for the game's own copy, for testing.
     public static RecompLaunchPlan Plan(ConfigManager configManager, RecompInstallRecord record, CatalogRecomp entry, Game game, out string failure, string romPath = null)
     {
@@ -740,9 +770,7 @@ public static class RecompSetup
         }
 
         plan.PrepareLabel = TextOf(prepare["label"]);
-        plan.PrepareConfirm = TextOf(prepare["confirm"]);
-        plan.PrepareConfirmTitle = TextOf(prepare["confirm_title"]);
-        plan.PrepareConfirmButton = TextOf(prepare["confirm_button"]);
+        ReadQuestion(prepare, plan);
         plan.StartAfterPrepare = !(prepare["start_after"] is JsonValue startAfter && startAfter.TryGetValue(out bool startsAfter) && !startsAfter);
         ReadExitMessages(prepare["exit_codes"], plan.PrepareExitMessages);
 

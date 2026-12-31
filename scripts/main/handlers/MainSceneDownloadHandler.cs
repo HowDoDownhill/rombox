@@ -97,11 +97,13 @@ public class MainSceneDownloadHandler
         }
 
         // A PC game's archive and its unpacked copy are on the drive together until it is installed.
+        // The downloads already in line need their room too.
         long neededBytes = game.FileSizeBytes * (PcGames.IsPcGame(game) ? 2 : 1) + SpareBytes;
+        long promisedBytes = appInstance.downloadManager.BytesStillToCome;
         long freeBytes = FreeBytesAt(appInstance.configManager.RomsPath);
 
-        return game.FileSizeBytes > 0 && freeBytes > 0 && freeBytes < neededBytes
-            ? $"Not enough space for {game.Name}. It needs {DownloadProgressDisplay.FormatBytes(neededBytes)}, and {DownloadProgressDisplay.FormatBytes(freeBytes)} is free."
+        return game.FileSizeBytes > 0 && freeBytes > 0 && freeBytes - promisedBytes < neededBytes
+            ? $"Not enough space for {game.Name}. It needs {DownloadProgressDisplay.FormatBytes(neededBytes)}, and {DownloadProgressDisplay.FormatBytes(System.Math.Max(0, freeBytes - promisedBytes))} is free{(promisedBytes > 0 ? " after the downloads in Installs" : "")}."
             : null;
     }
 
@@ -583,6 +585,19 @@ public class MainSceneDownloadHandler
             gameIdsByDownload[fileName] = gameId;
         }
 
+        if (appInstance.downloadManager.IsWaiting(fileName))
+        {
+            // One that is first in line starts in a moment. A paused one has had its message.
+            if (appInstance.downloadManager.QueuedNames.FirstOrDefault() != fileName && !startedDownloads.Contains(fileName) && waitingDownloads.Add(fileName))
+            {
+                mainScene.feed?.Post(DownloadTitle(fileName, gameId), "Waiting to download", key: MessageKey(fileName, gameId));
+            }
+
+            return;
+        }
+
+        waitingDownloads.Remove(fileName);
+
         // The first report of a download's progress is its start.
         if (startedDownloads.Add(fileName))
         {
@@ -591,6 +606,7 @@ public class MainSceneDownloadHandler
     }
 
     private readonly HashSet<string> startedDownloads = new();
+    private readonly HashSet<string> waitingDownloads = new();
 
     // Unpacking a PC game from a local library runs in the Installs list too, and nothing is downloaded.
     private readonly HashSet<string> localInstallNames = new();
@@ -664,6 +680,7 @@ public class MainSceneDownloadHandler
         }
 
         startedDownloads.Remove(fileName);
+        waitingDownloads.Remove(fileName);
         localInstallNames.Remove(fileName);
 
         mainScene.GameListHandler.RefreshGameList();

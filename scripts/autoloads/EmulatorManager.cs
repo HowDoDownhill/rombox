@@ -1333,6 +1333,8 @@ public partial class EmulatorManager : Node
 
     public override void _Process(double delta)
     {
+        ServeBuildQueue();
+
         if (activeEmulatorProcess == null || !HasActiveEmulatorExited(delta) || IsRecompRelaunching(delta))
         {
             return;
@@ -3229,6 +3231,257 @@ public partial class EmulatorManager : Node
 
     private bool launchStateBelongsToAnotherGame;
 
+    private enum SetupEnd
+    {
+        Done,
+        Failed,
+        Stopped,
+        WantsPackages
+    }
+
+    // Runs a port's setup step as an item in the downloads list. The rest of RomBox stays usable.
+    // transfer is its item when it waited there for its turn.
+    private async Task<(SetupEnd End, string Failure)> RunRecompSetup(Game game, RecompInstallRecord record, RecompLaunchPlan plan, DownloadManager.ExternalTransfer transfer)
+    {
+        string setupTitle = string.IsNullOrEmpty(plan.PrepareLabel)
+            ? $"Setting up {record.ProjectName}."
+            : $"Setting up {record.ProjectName}: {plan.PrepareLabel.TrimEnd('.')}.";
+        RecompSetupName = record.ProjectName;
+        RecompSetupId = record.Id;
+        RecompSetupGameId = game.Id;
+        RecompSetupEntryName = SetupEntryName(record.ProjectName);
+        recompSetupStopped = false;
+
+        DownloadManager.ExternalTransfer setupTransfer = transfer ?? appInstance.downloadManager?.BeginExternalTransfer(RecompSetupEntryName);
+
+        // From now on the game's details panel shows the progress too.
+        if (setupTransfer != null)
+        {
+            setupTransfer.gameId = game.Id.ToString();
+        }
+
+        appInstance.downloadManager?.ReportExternalTransferStage(setupTransfer, "");
+        appInstance.downloadManager?.ReportExternalTransferProgress(setupTransfer, 0, 100);
+        SetRecompSetupStatus($"{setupTitle} This only happens once.");
+        SetEmulatorLaunching(false);
+        string failure = null;
+
+        try
+        {
+            // A build kit says which stage it is at. Its lines arrive on another thread.
+            RecompSetupOutput.Clear();
+            LastRecompSetupFailed = false;
+            failure = await RecompSetup.RunPrepareAsync(appInstance.configManager, plan,
+                (doing, percent) =>
+                {
+                    appInstance.downloadManager?.ReportExternalTransferStage(setupTransfer, doing);
+                    appInstance.downloadManager?.ReportExternalTransferProgress(setupTransfer, Math.Clamp(percent, 0, 100), 100);
+                    Callable.From(() => ShowRecompSetupProgress($"{setupTitle} {doing}", percent)).CallDeferred();
+                },
+                RecompSetupOutput);
+
+            if (failure != null && recompSetupStopped)
+            {
+                LastRecompStartFailure = $"The setup of {record.ProjectName} was stopped. Press Play to start it again.";
+                return (SetupEnd.Stopped, failure);
+            }
+
+            if (failure != null && plan.PackagesWanted.Count > 0)
+            {
+                RecompPackageRequest = new PackageRequest(game, record.Id, record.ProjectName, plan.PackagesWanted.ToList());
+                return (SetupEnd.WantsPackages, failure);
+            }
+
+            if (failure != null)
+            {
+                LastRecompSetupFailed = true;
+                failure += plan.PrepareLogPath == null ? "" : $" Everything it printed is in {plan.PrepareLogPath}.";
+            }
+
+            return (failure == null ? SetupEnd.Done : SetupEnd.Failed, failure);
+        }
+
+        finally
+        {
+            appInstance.downloadManager?.CompleteExternalTransfer(setupTransfer, failure == null);
+            RecompSetupGameId = -1;
+            RecompSetupId = null;
+            RecompSetupEntryName = null;
+            isRecompSetupRunning = false;
+            SetRecompSetupStatus(null);
+        }
+    }
+
+    private static string SetupEntryName(string projectName) => $"Setting up {projectName}";
+
+    // A port the player agreed to build. Builds run one at a time, in this order. One whose game
+    // is still downloading lets the next one go first.
+    private class WaitingBuild
+    {
+        public Game Game;
+        public string RecompId;
+        public string EntryName;
+        public DownloadManager.ExternalTransfer Transfer;
+
+        // RomBox already tried to download what the build reads, so it isn't tried again.
+        public bool TriedDownload;
+    }
+
+    private readonly List<WaitingBuild> waitingBuilds = new List<WaitingBuild>();
+    private bool isStartingQueuedBuild;
+
+    // The names of the builds in line, first one first. The one that runs isn't among them.
+    public List<string> WaitingBuildNames => waitingBuilds.Select(build => build.EntryName).ToList();
+
+    public event Action BuildQueueChanged;
+
+    public bool IsRecompSetupBusy => isRecompSetupRunning || isStartingQueuedBuild || waitingBuilds.Count > 0;
+
+    public bool IsRecompBuildInLine(string recompId)
+    {
+        return string.Equals(RecompSetupId, recompId, StringComparison.OrdinalIgnoreCase)
+            || waitingBuilds.Any(build => string.Equals(build.RecompId, recompId, StringComparison.OrdinalIgnoreCase));
+    }
+
+    public void QueueRecompBuild(Game game, string recompId, string projectName, bool triedDownload = false)
+    {
+        if (IsRecompBuildInLine(recompId))
+        {
+            return;
+        }
+
+        var build = new WaitingBuild { Game = game, RecompId = recompId, EntryName = SetupEntryName(projectName), TriedDownload = triedDownload };
+        build.Transfer = appInstance.downloadManager?.BeginExternalTransfer(build.EntryName);
+        appInstance.downloadManager?.ReportExternalTransferProgress(build.Transfer, 0, 100);
+        appInstance.downloadManager?.ReportExternalTransferStage(build.Transfer, DownloadProgressDisplay.WaitingStage);
+        waitingBuilds.Add(build);
+        GD.Print($"[Recomps] {recompId} is in line to be built, number {waitingBuilds.Count}.");
+        BuildQueueChanged?.Invoke();
+    }
+
+    // Takes a build that hasn't started out of the line, by its name in the downloads list or its port.
+    public bool CancelWaitingBuild(string nameOrRecompId)
+    {
+        WaitingBuild build = waitingBuilds.FirstOrDefault(waiting => waiting.EntryName == nameOrRecompId || string.Equals(waiting.RecompId, nameOrRecompId, StringComparison.OrdinalIgnoreCase));
+
+        if (build == null)
+        {
+            return false;
+        }
+
+        waitingBuilds.Remove(build);
+        RecompSetup.ForgetPickedParts(build.RecompId);
+        appInstance.downloadManager?.CompleteExternalTransfer(build.Transfer, false);
+        BuildQueueChanged?.Invoke();
+        return true;
+    }
+
+    public bool CanMoveBuild(string entryName, int direction)
+    {
+        int index = waitingBuilds.FindIndex(build => build.EntryName == entryName);
+        return index >= 0 && index + direction >= 0 && index + direction < waitingBuilds.Count;
+    }
+
+    // direction is -1 for one place sooner and 1 for one place later. The build that runs keeps running.
+    public void MoveBuild(string entryName, int direction)
+    {
+        if (CanMoveBuild(entryName, direction))
+        {
+            int index = waitingBuilds.FindIndex(build => build.EntryName == entryName);
+            (waitingBuilds[index], waitingBuilds[index + direction]) = (waitingBuilds[index + direction], waitingBuilds[index]);
+            BuildQueueChanged?.Invoke();
+        }
+    }
+
+    // A build uses the whole processor, so none starts while a game is open.
+    private void ServeBuildQueue()
+    {
+        if (waitingBuilds.Count == 0 || isRecompSetupRunning || isStartingQueuedBuild || IsEmulatorLaunching || IsEmulatorRunning)
+        {
+            return;
+        }
+
+        WaitingBuild next = waitingBuilds.FirstOrDefault(build => appInstance.downloadManager?.IsDownloadingGame(build.Game.Id.ToString()) != true);
+
+        if (next != null)
+        {
+            waitingBuilds.Remove(next);
+            isStartingQueuedBuild = true;
+            RunQueuedBuild(next);
+            BuildQueueChanged?.Invoke();
+        }
+    }
+
+    private async void RunQueuedBuild(WaitingBuild build)
+    {
+        bool hasRun = false;
+
+        try
+        {
+            LastRecompSetupFailed = false;
+            RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, build.RecompId);
+
+            if (record == null)
+            {
+                return;
+            }
+
+            CatalogRecomp catalogEntry = RecompLibrary.FindCatalogEntry(build.RecompId);
+            RecompLaunchPlan plan = RecompSetup.Plan(appInstance.configManager, record, catalogEntry, build.Game, out string failure);
+            failure ??= await Task.Run(() => RecompSetup.WriteFiles(plan));
+
+            if (failure == null && plan.Prepare != null)
+            {
+                hasRun = true;
+                (SetupEnd end, failure) = await RunRecompSetup(build.Game, record, plan, build.Transfer);
+
+                if (end is SetupEnd.Stopped or SetupEnd.WantsPackages)
+                {
+                    return;
+                }
+            }
+
+            if (failure == null)
+            {
+                recompReadyName = record.ProjectName;
+                GD.Print($"[Recomps] {record.Id} is built; it starts at the next Play.");
+                return;
+            }
+
+            GD.PrintErr($"[Recomps] cannot build {record.Id} for {build.Game.Name}: {failure}");
+            LastRecompStartFailure = failure;
+            FailedQueuedBuild = (build.Game, build.RecompId, build.TriedDownload);
+        }
+
+        catch (Exception exception)
+        {
+            LastRecompStartFailure = "The port's setup didn't start.";
+            GD.PrintErr($"[Recomps] an exception occurred while building {build.RecompId}: {exception.Message}");
+        }
+
+        finally
+        {
+            if (!hasRun)
+            {
+                appInstance.downloadManager?.CompleteExternalTransfer(build.Transfer, false);
+            }
+
+            isStartingQueuedBuild = false;
+            EmitSignal(SignalName.EmulatorLaunchStateChanged);
+            BuildQueueChanged?.Invoke();
+        }
+    }
+
+    // The build in line that LastRecompStartFailure is about, or null when Play was pressed.
+    private (Game Game, string RecompId, bool TriedDownload)? FailedQueuedBuild;
+
+    public (Game Game, string RecompId, bool TriedDownload)? TakeFailedQueuedBuild()
+    {
+        var failed = FailedQueuedBuild;
+        FailedQueuedBuild = null;
+        return failed;
+    }
+
     private async Task LaunchRomBoxRecomp(Game game, RecompInstallRecord record)
     {
         try
@@ -3245,62 +3498,12 @@ public partial class EmulatorManager : Node
 
             if (failure == null && plan.Prepare != null)
             {
-                string setupTitle = string.IsNullOrEmpty(plan.PrepareLabel)
-                    ? $"Setting up {record.ProjectName}."
-                    : $"Setting up {record.ProjectName}: {plan.PrepareLabel.TrimEnd('.')}.";
-                RecompSetupName = record.ProjectName;
-                RecompSetupGameId = game.Id;
-                RecompSetupEntryName = $"Setting up {record.ProjectName}";
-                recompSetupStopped = false;
+                (SetupEnd end, failure) = await RunRecompSetup(game, record, plan, null);
 
-                // The setup runs as an item in the downloads list, and the rest of RomBox stays usable.
-                DownloadManager.ExternalTransfer setupTransfer = appInstance.downloadManager?.BeginExternalTransfer(RecompSetupEntryName, game.Id.ToString());
-                appInstance.downloadManager?.ReportExternalTransferProgress(setupTransfer, 0, 100);
-                SetRecompSetupStatus($"{setupTitle} This only happens once.");
-                SetEmulatorLaunching(false);
-
-                try
+                if (end is SetupEnd.Stopped or SetupEnd.WantsPackages)
                 {
-                    // A build kit says which stage it is at. Its lines arrive on another thread.
-                    RecompSetupOutput.Clear();
-                    LastRecompSetupFailed = false;
-                    failure = await RecompSetup.RunPrepareAsync(appInstance.configManager, plan,
-                        (doing, percent) =>
-                        {
-                            appInstance.downloadManager?.ReportExternalTransferStage(setupTransfer, doing);
-                            appInstance.downloadManager?.ReportExternalTransferProgress(setupTransfer, Math.Clamp(percent, 0, 100), 100);
-                            Callable.From(() => ShowRecompSetupProgress($"{setupTitle} {doing}", percent)).CallDeferred();
-                        },
-                        RecompSetupOutput);
-
-                    if (failure != null && recompSetupStopped)
-                    {
-                        LastRecompStartFailure = $"The setup of {record.ProjectName} was stopped. Press Play to start it again.";
-                        launchStateBelongsToAnotherGame = IsEmulatorLaunching || IsEmulatorRunning;
-                        return;
-                    }
-
-                    if (failure != null && plan.PackagesWanted.Count > 0)
-                    {
-                        RecompPackageRequest = new PackageRequest(game, record.Id, record.ProjectName, plan.PackagesWanted.ToList());
-                        launchStateBelongsToAnotherGame = IsEmulatorLaunching || IsEmulatorRunning;
-                        return;
-                    }
-
-                    if (failure != null)
-                    {
-                        LastRecompSetupFailed = true;
-                        failure += plan.PrepareLogPath == null ? "" : $" Everything it printed is in {plan.PrepareLogPath}.";
-                    }
-                }
-
-                finally
-                {
-                    appInstance.downloadManager?.CompleteExternalTransfer(setupTransfer, failure == null);
-                    RecompSetupGameId = -1;
-                    RecompSetupEntryName = null;
-                    isRecompSetupRunning = false;
-                    SetRecompSetupStatus(null);
+                    launchStateBelongsToAnotherGame = IsEmulatorLaunching || IsEmulatorRunning;
+                    return;
                 }
 
                 // The player may have started another game while this one was set up.
@@ -3427,8 +3630,9 @@ public partial class EmulatorManager : Node
         return name;
     }
 
-    // The recomp whose setup step runs, by its project's name.
+    // The recomp whose setup step runs, by its project's name. The id is null when none runs.
     public string RecompSetupName { get; private set; }
+    public string RecompSetupId { get; private set; }
 
     // The game whose recomp is being set up, or -1, and the setup's name in the downloads list.
     public int RecompSetupGameId { get; private set; } = -1;
@@ -3596,6 +3800,7 @@ public partial class EmulatorManager : Node
     private async Task LaunchRecomp(Game game, string recompId)
     {
         LastRecompStartFailure = null;
+        FailedQueuedBuild = null;
         RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
 
         if (record != null)
