@@ -25,6 +25,9 @@ public partial class FriendsOverlay : Overlay
     private Label empty;
     private Button askHint;
     private string askedName;
+
+    // The page opens with the last list it had. When the new one comes, the top row stays selected.
+    private bool isFirstList = true;
     private IReadOnlyList<Friend> friends = Array.Empty<Friend>();
     private string emptyText = "";
 
@@ -71,6 +74,7 @@ public partial class FriendsOverlay : Overlay
         if (list != null)
         {
             Fill();
+            isFirstList = false;
         }
     }
 
@@ -78,6 +82,11 @@ public partial class FriendsOverlay : Overlay
     {
         string selected = rowsByName.FirstOrDefault(row => row.Value.HasFocus()).Key;
         bool hadFocus = selected != null || Host?.Top == this;
+
+        if (isFirstList && selected != null && list.GetChild(0) == rowsByName[selected])
+        {
+            selected = null;
+        }
 
         foreach (Node row in list.GetChildren())
         {
