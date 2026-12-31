@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "TheWishin/TekkenTagRollback",
+  "name": "TekkenTagRollback",
+  "game": "Tekken Tag Tournament",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tekken Tag Tournament (PS2) as a Windows game with rollback online play. Built on your PC from your own USA disc.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "topics": [
+      "fighting-game",
+      "playstation-2",
+      "ps2",
+      "recompilation",
+      "rollback-netcode",
+      "tekken",
+      "windows"
+    ],
+    "release": "v0.1.0-beta.3",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "TekkenTag-Rollback-v0.1.0-beta.3-Windows-x64.zip",
+      "linux": "TekkenTag-Rollback-v0.1.0-beta.3-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

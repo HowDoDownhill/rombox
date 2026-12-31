@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "Ems87/AlteredBeastPS2-Recompiled",
+  "name": "AlteredBeastPS2-Recompiled",
+  "game": "Altered Beast",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native PC port of Project Altered Beast PS2.",
+    "license": null,
+    "stars": 6,
+    "topics": [],
+    "release": "v1.0.1",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "AlteredBeastRecomp-Launcher-v1.0.1.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

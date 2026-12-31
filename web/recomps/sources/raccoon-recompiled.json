@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "hisoka-root/raccoon-recompiled",
+  "name": "Raccoon Recompiled",
+  "game": "Resident Evil: Operation Raccoon City",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial, fan-made native PC static recompilation of the US Xbox 360 release of Resident Evil: Operation Raccoon City, built on the ReXGlue SDK v0.15.0.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.1.4",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "RaccoonRecompiled-v0.1.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

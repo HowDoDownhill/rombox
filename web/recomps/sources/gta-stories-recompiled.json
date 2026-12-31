@@ -1,0 +1,43 @@
+{
+  "status": "listed",
+  "repo": "batinium/gta-stories-recompiled",
+  "name": "gta-stories-recompiled",
+  "game": "GTA Liberty City Stories and Vice City Stories",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "GTA Liberty City Stories and Vice City Stories recompiled for PC (Windows, Mac) and Android, joined into one world, with a mod loader. Unofficial fan project: bring your own discs.",
+    "license": "GPL-3.0",
+    "stars": 170,
+    "topics": [
+      "android",
+      "grand-theft-auto",
+      "gta",
+      "gta-lcs",
+      "gta-mods",
+      "gta-vcs",
+      "liberty-city-stories",
+      "mod-loader",
+      "pc-port",
+      "playstation-2",
+      "ps2",
+      "recompa",
+      "recompilation",
+      "reverse-engineering",
+      "static-recompilation",
+      "vice-city-stories"
+    ],
+    "release": "v0.3.4",
+    "released": "2026-12-20",
+    "files": {
+      "windows": "GTA-Stories-Recompiled-0.3.4-recomplauncher.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "rules"
+}

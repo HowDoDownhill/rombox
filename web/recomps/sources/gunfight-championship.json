@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "AsukaNeo/gunfight-championship",
+  "name": "Gunfight Championship",
+  "game": "Unreal Championship",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unreal Championship for the original Xbox, recompiled to run natively on Windows. Bring your own copy.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [
+      "direct3d11",
+      "game-port",
+      "game-preservation",
+      "original-xbox",
+      "recompilation",
+      "static-recompilation",
+      "unreal-championship",
+      "windows",
+      "xbox"
+    ],
+    "release": "v1.1.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "gunfightchampionship-1.1.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

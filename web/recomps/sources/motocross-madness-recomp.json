@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "CallMeJay360/Motocross-Madness-Recomp",
+  "name": "Motocross-Madness-Recomp",
+  "game": "Motocross Madness",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "topics": [],
+    "release": "1.1",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Motocross-Madness-1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

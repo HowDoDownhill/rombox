@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "SeventySixx/WildSide",
+  "name": "WildSide",
+  "game": "Kid Chameleon",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC port of Kid Chameleon",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.6.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "WildSide-v0.6.0-Windows-x64.zip",
+      "linux": "WildSide-v0.6.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

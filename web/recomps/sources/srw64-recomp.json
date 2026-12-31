@@ -1,0 +1,45 @@
+{
+  "status": "listed",
+  "repo": "dyzz/srw64-recomp",
+  "name": "Marchwind 64",
+  "game": "Super Robot Wars 64",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native recompilation of Super Robot Wars 64 for Windows, macOS, Linux/Steam Deck, Android and Switch: Japanese, English, Simplified and Traditional Chinese, Korean, widescreen, optional HD art, mods and bug fixes. Requires your own ROM.",
+    "license": "GPL-3.0",
+    "stars": 63,
+    "topics": [
+      "android",
+      "chinese-translation",
+      "fan-translation",
+      "game-mods",
+      "korean-translation",
+      "n64",
+      "n64-recompiled",
+      "native-port",
+      "nintendo-64",
+      "nintendo-switch",
+      "recomp",
+      "recompilation",
+      "recomplauncher",
+      "retro-gaming",
+      "srw64",
+      "steam-deck",
+      "super-robot-wars"
+    ],
+    "release": "v0.5.6",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "Marchwind64-0.5.6-windows-x64.zip",
+      "linux": "Marchwind64-0.5.6-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

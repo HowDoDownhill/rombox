@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "linkssy4/urban-chaos-riot-response-burner-edition",
+  "host": "gitlab.com",
+  "name": "Urban Chaos Riot Response Burner Edition",
+  "game": "Urban Chaos: Riot Response",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Download v0.5.6 for Windows and Linux at https://gitlab.com/linkssy4/urban-chaos-riot-response-burner-edition/-/releases/v0.5.6. Original game files are required and are not included.",
+    "license": "OTHER",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.5.6",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "UrbanChaos-BurnerEdition-0.5.6-Windows-x64.zip",
+      "linux": "UrbanChaos-BurnerEdition-0.5.6-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

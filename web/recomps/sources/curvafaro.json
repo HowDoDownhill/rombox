@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "pietrondo/curvafaro",
+  "name": "Curvafaro",
+  "game": "Sega GT",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial static SH-4 to native x86-64 Rust recompilation of Sega GT (Dreamcast) with Direct3D 11 GPU rendering, upscaling, F9 settings, VMU saves, and RecompLauncher support.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "topics": [
+      "direct3d11",
+      "dreamcast",
+      "recomplauncher",
+      "rust",
+      "sega-gt",
+      "sh4",
+      "static-recompilation"
+    ],
+    "release": "v0.2.8",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "curvafaro-0.2.8-windows-x64.zip",
+      "linux": "curvafaro-0.2.8-linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

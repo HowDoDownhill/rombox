@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "christianortel/LOTR-Conquest-Recomp",
+  "name": "The Lord of the Rings: Conquest Recompilation",
+  "game": "The Lord of the Rings: Conquest",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "The Lord of the Rings: Conquest (2009, PC) as a native Rust program, with online play and co-op again. A free fan project, not made, supported or approved by Electronic Arts or the owners of The Lord of the Rings.",
+    "license": "MIT",
+    "stars": 16,
+    "topics": [
+      "co-op",
+      "game-preservation",
+      "lord-of-the-rings",
+      "lotr-conquest",
+      "multiplayer",
+      "recompilation",
+      "rust",
+      "static-recompilation",
+      "ultrawide"
+    ],
+    "release": "v0.4.2",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "The-Lord-of-the-Rings-Conquest-Recompilation-0.4.2-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

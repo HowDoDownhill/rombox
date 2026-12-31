@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Stevenw0/Mario-Party-4-PC",
+  "name": "Mario-Party-4-PC",
+  "game": "Mario Party 4",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial Mario Party 4 PC port based on PartyBoard. Windows x64, private rooms, Classic, Chaos and Ultimate Chaos. Requires your own GameCube disc image.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.1.4",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Mario-Party-4-PC-v0.1.4-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

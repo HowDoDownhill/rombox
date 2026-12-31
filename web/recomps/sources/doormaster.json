@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "undecuple/doormaster",
+  "name": "doormaster",
+  "game": "Elevator Action Deluxe",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native PC port of Elevator Action Deluxe (PlayStation 3) in Godot, built on your PC from your own copy of the game",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Doormaster-0.1.0-windows.zip",
+      "linux": "Doormaster-0.1.0-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

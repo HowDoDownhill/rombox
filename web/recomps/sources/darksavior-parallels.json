@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "jordanquigg/DarkSavior-Parallels",
+  "name": "DarkSavior-Parallels",
+  "game": "Dark Savior",
+  "origin": "saturn",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An experimental Windows x64 recompilation of Dark Savior for Sega Saturn. Build locally from your own US disc, standalone or with RecompLauncher.",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.0-preview.16",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "DarkSavior-Parallels-v0.1.0-preview.16-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

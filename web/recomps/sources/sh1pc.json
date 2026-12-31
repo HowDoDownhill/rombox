@@ -1,0 +1,44 @@
+{
+  "status": "listed",
+  "repo": "SlickAmogus/sh1pc",
+  "name": "sh1pc",
+  "game": "Silent Hill",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Multiplatform and Feature-rich Port based on PSX decompilation of Silent Hill 1 made with Claude and Psycross. Still in beta and is in active development.",
+    "license": "GPL-3.0",
+    "stars": 997,
+    "topics": [
+      "android",
+      "c",
+      "decompilation",
+      "game-port",
+      "ios",
+      "konami",
+      "n64",
+      "pc-port",
+      "playstation",
+      "ps3",
+      "psp",
+      "psx",
+      "silent-hill",
+      "silent-hill-1",
+      "survival-horror",
+      "xbox"
+    ],
+    "release": "final-beta",
+    "released": "2026-12-19",
+    "files": {
+      "windows": "SHPC_rt-2026.12.19.7.zip",
+      "linux": "SHPC-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

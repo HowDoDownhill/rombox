@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "RafaelGMMachado/PortableJustice",
+  "name": "PortableJustice",
+  "game": "Justice League Heroes",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial native Windows version of Justice League Heroes (2006), from your own PlayStation 2 or Xbox disc. Built on a byte-identical decompilation.",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.9.1",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "PortableJustice-v0.9.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}
