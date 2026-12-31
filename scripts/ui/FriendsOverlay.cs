@@ -61,8 +61,8 @@ public partial class FriendsOverlay : Overlay
         Fill();
     }
 
-    private const string AskText = "Ask to Join";
-    private const string TakeBackText = "Stop Asking";
+    private const string AskText = "Request to Join";
+    private const string TakeBackText = "Cancel Request";
 
     // Shows the newest list and keeps the selected player selected. asked is the friend who hasn't answered yet.
     public void Show(IReadOnlyList<Friend> newest, string whenEmpty, string asked = null)
@@ -145,7 +145,7 @@ public partial class FriendsOverlay : Overlay
         line.AddChild(name);
 
         bool isAsked = friend.Name == askedName;
-        Label doing = Ui.Label(isAsked ? "Waiting for an answer" : Describe(friend, DateTimeOffset.UtcNow), 24, variation: friend.State == FriendState.Hosting ? "AccentLabel" : "CaptionLabel");
+        Label doing = Ui.Label(isAsked ? "Request sent" : Describe(friend, DateTimeOffset.UtcNow), 24, variation: friend.State == FriendState.Hosting ? "AccentLabel" : "CaptionLabel");
         doing.SizeFlagsHorizontal = SizeFlags.ExpandFill;
         doing.SizeFlagsStretchRatio = 1.6f;
         doing.SizeFlagsVertical = SizeFlags.ShrinkCenter;

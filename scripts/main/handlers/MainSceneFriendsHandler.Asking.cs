@@ -113,7 +113,7 @@ public partial class MainSceneFriendsHandler
     {
         string name = friend.Name.Length > LongestNameInTitle ? friend.Name[..LongestNameInTitle].TrimEnd() + "..." : friend.Name;
         // Decline has focus, so a button pressed as this opens lets nobody in.
-        Task<int> answered = mainScene.overlays.ChooseAsync($"{name} wants to join", new[] { "Let In", "Decline" }, selected: 1);
+        Task<int> answered = mainScene.overlays.ChooseAsync($"{name} wants to join", new[] { "Accept", "Decline" }, selected: 1);
         question = mainScene.overlays.Top;
         questionId = friend.Ask.Id;
         isQuestionPointless = false;
@@ -213,7 +213,7 @@ public partial class MainSceneFriendsHandler
 
         else if (DateTime.UtcNow > ownAsk.Until)
         {
-            StopAsking("They didn't answer.");
+            StopAsking("They didn't answer your request.");
         }
     }
 
@@ -241,12 +241,12 @@ public partial class MainSceneFriendsHandler
 
         if (answer.SealedCode == null)
         {
-            StopAsking("They declined.");
+            StopAsking("They declined your request.");
             return;
         }
 
         string code = ownAsk.Key.Open(answer.SealedCode, ownAsk.HostKey, JoinKey.ContextFor(ownAsk.Ask.Id, ownAsk.HostKey, ownAsk.Ask.Key));
-        string problem = code == null ? "Their answer couldn't be read." : mainScene.PopupHandler.JoinFriend(code);
+        string problem = code == null ? "The request didn't go through. Try again." : mainScene.PopupHandler.JoinFriend(code);
         StopAsking(problem);
 
         if (problem == null)
