@@ -1,3 +1,13 @@
+RomBox - Version 1.6.47 Changelog
+
+🔧 Changes
+
+    Key Files for Ports: If the file a port asks for is in that system's BIOS folder, such as bios/switch, the list opens there with the file selected.
+
+🐛 Fixes
+
+    LAN Lobbies on Linux: You can host a LAN lobby without FFmpeg or an X11 screen.
+
 RomBox - Version 1.6.46 Changelog
 
 ✨ New Features
