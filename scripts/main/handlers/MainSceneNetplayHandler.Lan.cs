@@ -74,7 +74,7 @@ public partial class MainSceneNetplayHandler
         }
 
         return RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(LanPortId)) is RecompLan port
-            ? new LanPlay(port.Ports, port.Match, port.Menu, LanTunnel.MaxPlayers, false, false, null)
+            ? new LanPlay(port.Ports, port.Match, port.Menu, port.MaxPlayers, port.SharedPort > 0, false, null)
             : null;
     }
 

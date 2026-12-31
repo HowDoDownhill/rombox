@@ -135,6 +135,12 @@ players' addresses, separated by commas), `ports` (the UDP ports the game uses),
 is the same for every build that can play together, on all systems) and `menu` (what the game calls
 its LAN mode). The variables are set for lobby games only.
 
+Some games take their port on every address of the PC, which leaves no room for the tunnel on the same
+port. Their `lan` has `port` in place of `ports`: the UDP port the other players are reached at, which
+can be any free one. `{lan:peers}` lists the other players as address:port, and `{lan:port}` is the port
+this player's game has to use. It is different for every player, 16 apart. `max_players` is the most
+players the game takes. RomBox versions that don't know `port` offer no LAN play for the game.
+
 ### Title updates and add-on content
 
 A game the library keeps as a folder can hold its title update and add-on content beside it:

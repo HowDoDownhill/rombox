@@ -38,6 +38,11 @@ public class RecompLan
 
     // What the game calls its LAN mode, such as "LAN Play".
     public string Menu { get; set; }
+
+    // For a game that takes its port on every address of the PC. The other players are then at
+    // this port, and the game itself uses another one, {lan:port}.
+    public int SharedPort { get; set; }
+    public int MaxPlayers { get; set; } = LanTunnel.MaxPlayers;
 }
 
 // A part of a game that can be built on its own, such as its Zombies.
@@ -602,35 +607,56 @@ public static class RecompSetup
     // The recipe's "lan" block, or null when it has none that can be used.
     public static RecompLan LanOf(CatalogRecomp entry)
     {
-        if (entry == null || RecompRecipes.Resolve(entry, out _)["lan"] is not JsonObject block || block["env"] is not JsonObject variables || block["ports"] is not JsonArray ports)
+        if (entry == null || RecompRecipes.Resolve(entry, out _)["lan"] is not JsonObject block || block["env"] is not JsonObject variables)
         {
             return null;
         }
 
-        var lan = new RecompLan { Match = TextOf(block["match"]) ?? "", Menu = TextOf(block["menu"]) };
+        int sharedPort = NumberOf(block["port"]);
+
+        if (sharedPort > HighestSharedPort)
+        {
+            return null;
+        }
+
+        var lan = new RecompLan { Match = TextOf(block["match"]) ?? "", Menu = TextOf(block["menu"]), SharedPort = sharedPort };
+
+        if (NumberOf(block["max_players"]) is > 1 and int maxPlayers)
+        {
+            lan.MaxPlayers = Math.Min(maxPlayers, LanTunnel.MaxPlayers);
+        }
 
         foreach (var (name, value) in variables)
         {
             lan.Environment[name] = TextOf(value) ?? "";
         }
 
-        foreach (JsonNode port in ports)
-        {
-            if (port is JsonValue value && value.TryGetValue(out int number) && number is > 0 and <= 65535)
-            {
-                lan.Ports.Add(number);
-            }
-        }
+        IEnumerable<JsonNode> ports = sharedPort > 0 ? new[] { block["port"] } : block["ports"] as JsonArray ?? Enumerable.Empty<JsonNode>();
+        lan.Ports.AddRange(ports.Select(NumberOf).Where(port => port > 0));
 
         return lan.Ports.Count > 0 ? lan : null;
     }
+
+    // A port number or a count, or 0.
+    private static int NumberOf(JsonNode node)
+    {
+        return node is JsonValue value && value.TryGetValue(out int number) && number is > 0 and <= 65535 ? number : 0;
+    }
+
+    // Every player's game gets ports of its own, so games in one home don't also find each other past the tunnel.
+    private const int PortsPerPlayer = 16;
+    private const int HighestSharedPort = 65535 - (PortsPerPlayer * 256);
 
     // Points the game at the other players. Its own settings for the network don't count this time.
     public static void UseLan(RecompRun run, RecompLan lan, LanTunnel tunnel)
     {
         foreach (var (name, value) in lan?.Environment ?? new Dictionary<string, string>())
         {
-            run.Environment[name] = value.Replace("{lan:address}", tunnel.LocalAddress).Replace("{lan:others}", string.Join(",", tunnel.OtherAddresses));
+            run.Environment[name] = value
+                .Replace("{lan:address}", tunnel.LocalAddress)
+                .Replace("{lan:others}", string.Join(",", tunnel.OtherAddresses))
+                .Replace("{lan:peers}", string.Join(",", tunnel.OtherAddresses.Select(address => $"{address}:{lan.SharedPort}")))
+                .Replace("{lan:port}", (lan.SharedPort + (PortsPerPlayer * tunnel.LocalNumber)).ToString());
         }
     }
 
