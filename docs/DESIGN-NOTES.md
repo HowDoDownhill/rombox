@@ -1152,6 +1152,12 @@ The two platforms need completely different mechanisms:
   path with the value `GpuPreference=2;`. This is the same key the Windows Graphics Settings UI
   writes. It is registered for each emulator as it launches, and for our own executable at startup.
 
+Ports, PC games and RecompLauncher get the registry value too, since 2026-12-31. They also start with
+`SHIM_MCCOMPAT=0x800000001`, an undocumented NVIDIA variable that child programs inherit, because the
+program RomBox starts is often a launcher or script. Port kits measured it on a laptop with an RTX 3060
+and an Intel card: SSX Tricky went from 11-20 to a steady 60 fps. Only the variable was measured. On AMD
+laptops only the registry value applies, and only to the program RomBox starts itself.
+
 ### The registry call is isolated in its own method on purpose
 `Microsoft.Win32.Registry` is Windows-only. A platform check *inside* a method does not stop the JIT
 from having to resolve the type when that method is compiled, so the registry work lives in

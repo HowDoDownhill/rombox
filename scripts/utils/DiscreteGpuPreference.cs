@@ -102,6 +102,32 @@ public static class DiscreteGpuPreference
         processStartInfo.Environment["DRI_PRIME"] = "1";
     }
 
+    // Asks NVIDIA's driver for the fast card, for a program and everything it starts. NVIDIA doesn't
+    // document it, and other cards ignore it.
+    private const string NvidiaChoiceVariable = "SHIM_MCCOMPAT";
+    private const string NvidiaFastCard = "0x800000001";
+
+    // A port or PC game on Windows. Its program is often a launcher or a script, which Windows' own
+    // setting doesn't see past, so the driver is asked too. A value the port sets itself stays. On
+    // Linux the game gets RomBox's own variables.
+    public static void ApplyToGame(ProcessStartInfo processStartInfo, bool preferDiscreteGpu)
+    {
+        if (processStartInfo == null || !OperatingSystem.IsWindows())
+        {
+            return;
+        }
+
+        if (string.Equals(System.IO.Path.GetExtension(processStartInfo.FileName), ".exe", StringComparison.OrdinalIgnoreCase))
+        {
+            RegisterWindowsGpuPreference(processStartInfo.FileName, preferDiscreteGpu);
+        }
+
+        if (preferDiscreteGpu && !processStartInfo.Environment.ContainsKey(NvidiaChoiceVariable))
+        {
+            processStartInfo.Environment[NvidiaChoiceVariable] = NvidiaFastCard;
+        }
+    }
+
     public static void RegisterWindowsGpuPreference(string executablePath, bool preferDiscreteGpu)
     {
         if (!OperatingSystem.IsWindows() || string.IsNullOrEmpty(executablePath))
