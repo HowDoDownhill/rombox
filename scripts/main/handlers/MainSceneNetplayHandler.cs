@@ -3,7 +3,7 @@ using System.Linq;
 using System.Net;
 using System.Net.NetworkInformation;
 
-public class MainSceneNetplayHandler
+public partial class MainSceneNetplayHandler
 {
     private readonly MainScene mainScene;
     private readonly AppInstance appInstance;
@@ -65,6 +65,8 @@ public class MainSceneNetplayHandler
             AddCopyBrowserLinkButton();
         }
 
+        AddLobbyModeButton();
+
         if (appInstance.downloadManager != null)
         {
             appInstance.downloadManager.DownloadCompleted += OnAnyDownloadCompleted;
@@ -97,6 +99,7 @@ public class MainSceneNetplayHandler
         }
 
         Input.JoyConnectionChanged -= OnControllersChanged;
+        CloseLanTunnel();
         StopStreaming();
         CloseBrowserGuests();
 
@@ -267,10 +270,12 @@ public class MainSceneNetplayHandler
         lastPushedRomId = selectedGame.Id;
         isLocallyReady = false;
 
-        string hostEmulatorName = appInstance.emulatorManager.GetMappedEmulator(selectedGame.System?.Slug ?? selectedGame.PlatformSlug);
+        (string lanSelection, string lanMatch) = ResolveLanSelection(selectedGame);
+        string hostEmulatorName = lanSelection ?? appInstance.emulatorManager.GetMappedEmulator(selectedGame.System?.Slug ?? selectedGame.PlatformSlug);
 
-        // Guests watch the stream, so no emulator version or game file has to match theirs.
-        appInstance.netplayLobby.SelectGame(selectedGame.Id, selectedGame.Name, hostEmulatorName, "", "");
+        // Guests watch the stream, so no emulator version or game file has to match theirs. A game
+        // that runs on every player's PC does ask for the same version.
+        appInstance.netplayLobby.SelectGame(selectedGame.Id, selectedGame.Name, hostEmulatorName, lanMatch ?? "", "");
         appInstance.netplayDiscovery?.UpdateAdvertisement(selectedGame.Id, selectedGame.Name, appInstance.netplayLobby.Members.Count);
 
         RefreshLobbyPanel();
@@ -633,6 +638,11 @@ public class MainSceneNetplayHandler
 
     private bool LocalPlayerHasGame()
     {
+        if (IsLanSelection)
+        {
+            return DescribeLanProblem() == null;
+        }
+
         // A guest needs nothing but the host's choice; the game runs on the host.
         if (IsGuest)
         {
@@ -971,6 +981,11 @@ public class MainSceneNetplayHandler
             return;
         }
 
+        if (RenewLanSelection())
+        {
+            return;
+        }
+
         bool isPrepared = LocalPlayerHasGame();
 
         if (isPrepared && readiesAutomatically && !isLocallyReady)
@@ -1081,19 +1096,28 @@ public class MainSceneNetplayHandler
 
         if (lobbyCopyBrowserLinkButton != null)
         {
-            lobbyCopyBrowserLinkButton.Visible = lobby.IsHosting && browserGuests != null;
+            lobbyCopyBrowserLinkButton.Visible = lobby.IsHosting && browserGuests != null && !IsLanSelection;
             lobbyCopyBrowserLinkButton.Text = CopyBrowserLinkText;
         }
 
         if (mainScene.lobbyStatusLabel != null)
         {
-            mainScene.lobbyStatusLabel.Text = DescribeLobbyState(lobby);
+            mainScene.lobbyStatusLabel.Text = DescribeLobbyState(lobby) + (DescribeLanMenu() is string menu ? "\n" + menu : "");
         }
 
         var focusedBeforeRefresh = mainScene.GetViewport().GuiGetFocusOwner() as Button;
 
+        bool wasActionUsable = IsLobbyButtonUsable(mainScene.lobbyActionButton);
         RebuildPlayerRows();
         RefreshLobbyActionButton();
+        RefreshLobbyModeButton();
+
+        // Leave Lobby only had the focus because nothing else could be pressed yet.
+        if (!wasActionUsable && !IsBrowsingForLobbyGame && focusedBeforeRefresh == mainScene.lobbyLeaveButton && focusedBeforeRefresh != null && IsLobbyButtonUsable(mainScene.lobbyActionButton))
+        {
+            mainScene.lobbyActionButton.GrabFocus();
+            return;
+        }
 
         if (IsBrowsingForLobbyGame || IsLobbyControlFocused())
         {
@@ -1132,6 +1156,13 @@ public class MainSceneNetplayHandler
 
         GD.Print("[Netplay] Starting the game because of --netplay-auto-start.");
         hasAutoStartedCurrentSelection = true;
+
+        if (IsLanSelection)
+        {
+            StartHostedLanGame();
+            return;
+        }
+
         StartHostedGame(selectedGame);
     }
 
@@ -1309,6 +1340,11 @@ public class MainSceneNetplayHandler
 
     private string DescribeLocalPreparedness()
     {
+        if (IsLanSelection)
+        {
+            return DescribeLanProblem() ?? (IsLocallyReadyOrHosting ? "Ready" : "Not ready");
+        }
+
         if (IsGuest)
         {
             if (appInstance.netplayLobby.SelectedRomId <= 0)
@@ -1380,6 +1416,14 @@ public class MainSceneNetplayHandler
         if (!lobby.IsHosting)
         {
             bool hostHasChosen = lobby.SelectedRomId > 0;
+
+            if (hostHasChosen && IsLanSelection && DescribeLanProblem() is string guestProblem)
+            {
+                mainScene.lobbyActionButton.Disabled = true;
+                mainScene.lobbyActionButton.Text = guestProblem;
+                return;
+            }
+
             mainScene.lobbyActionButton.Disabled = !hostHasChosen;
             mainScene.lobbyActionButton.Text = !hostHasChosen ? "Waiting For Host" : isLocallyReady ? "Not Ready" : "Ready";
             return;
@@ -1391,6 +1435,14 @@ public class MainSceneNetplayHandler
         {
             mainScene.lobbyActionButton.Disabled = true;
             mainScene.lobbyActionButton.Text = "Select A Game";
+            return;
+        }
+
+        if (IsLanSelection)
+        {
+            string problem = DescribeLanProblem();
+            mainScene.lobbyActionButton.Disabled = problem != null || !lobby.AllMembersReady;
+            mainScene.lobbyActionButton.Text = problem ?? (lobby.AllMembersReady ? "Start Game" : "Waiting For Players");
             return;
         }
 
@@ -1467,7 +1519,7 @@ public class MainSceneNetplayHandler
 
         if (lobby != null && !lobby.IsHosting)
         {
-            if (lobby.SelectedRomId > 0)
+            if (lobby.SelectedRomId > 0 && (isLocallyReady || LocalPlayerHasGame()))
             {
                 isLocallyReady = !isLocallyReady;
                 ReportPreparednessIfInLobby();
@@ -1480,6 +1532,16 @@ public class MainSceneNetplayHandler
 
         if (lobby == null || selectedGame == null)
         {
+            return;
+        }
+
+        if (IsLanSelection)
+        {
+            if (lobby.AllMembersReady && LocalPlayerHasGame())
+            {
+                StartHostedLanGame();
+            }
+
             return;
         }
 
@@ -1560,6 +1622,12 @@ public class MainSceneNetplayHandler
 
     private void OnEmulatorLaunchStateChanged()
     {
+        // The game ended or didn't start, so its connection to the other players goes too.
+        if (hasLanGameStarted && !appInstance.emulatorManager.IsEmulatorRunning && !appInstance.emulatorManager.IsEmulatorLaunching)
+        {
+            CloseLanTunnel();
+        }
+
         if (!IsLobbyVisible || appInstance.emulatorManager.IsEmulatorRunning || appInstance.emulatorManager.IsEmulatorLaunching)
         {
             return;
@@ -1797,6 +1865,11 @@ public class MainSceneNetplayHandler
     // the host knows which reserved controllers are this guest's.
     private void OnStartRequested(string hostAddress, int streamPort)
     {
+        if (TryJoinLanGame(hostAddress, streamPort))
+        {
+            return;
+        }
+
         string reachableHostAddress = string.IsNullOrEmpty(lobbyHostAddress) ? hostAddress : lobbyHostAddress;
 
         if (!IPAddress.TryParse(reachableHostAddress, out IPAddress address))

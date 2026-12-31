@@ -3486,6 +3486,9 @@ public partial class EmulatorManager : Node
         return failed;
     }
 
+    // The connection to the other players of a lobby, while the game that starts or runs uses it.
+    public LanTunnel LanSession { get; set; }
+
     private async Task LaunchRomBoxRecomp(Game game, RecompInstallRecord record, bool openLauncher)
     {
         try
@@ -3562,6 +3565,12 @@ public partial class EmulatorManager : Node
             }
 
             RecompRun run = openLauncher ? plan.Launcher : plan.Start;
+
+            if (LanSession != null && !openLauncher)
+            {
+                RecompSetup.UseLan(run, RecompSetup.LanOf(catalogEntry), LanSession);
+            }
+
             ProcessStartInfo startInfo = RecompSetup.ToStartInfo(appInstance.configManager, record, run, false);
 
             if (startInfo == null)

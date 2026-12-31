@@ -3621,6 +3621,9 @@ public partial class MainScene : Control
         appInstance.emulatorManager.LaunchEmulatorWithGame(game, recompId);
     }
 
+    // For a lobby whose players each run their own copy of a port.
+    public void StartRecompForLobby(Game game, string recompId) => StartRecomp(game, recompId);
+
     private static string WithNote(string name, string note) => string.IsNullOrEmpty(note) ? name : $"{name} ({note})";
 
     private void LaunchSelectedGame(string recompId = null)

@@ -274,7 +274,16 @@ public partial class NetplayLobby : Node
     {
         LeaveLobby();
         EmitSignal(SignalName.LobbyClosed, "The host left the lobby.");
-        appInstance?.emulatorManager?.CloseEmulator();
+        CloseGameOfSession();
+    }
+
+    // A game this player runs on their own PC stays open: it can have something to save.
+    private void CloseGameOfSession()
+    {
+        if (appInstance?.emulatorManager != null && appInstance.emulatorManager.LanSession == null)
+        {
+            appInstance.emulatorManager.CloseEmulator();
+        }
     }
 
     private void PruneDisconnectedMembers()
@@ -541,7 +550,7 @@ public partial class NetplayLobby : Node
     [Rpc(MultiplayerApi.RpcMode.Authority, CallLocal = false, TransferMode = MultiplayerPeer.TransferModeEnum.Reliable)]
     private void ReceiveHostLeaving()
     {
-        appInstance?.emulatorManager?.CloseEmulator();
+        CloseGameOfSession();
         EmitSignal(SignalName.LobbyClosed, "The host ended the session.");
     }
 }

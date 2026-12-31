@@ -477,7 +477,7 @@ public class MainScenePopupHandler
 
         // --netplay-local-only leaves the router alone, for tests on the home network.
         bool asksRouter = !OS.GetCmdlineUserArgs().Contains("--netplay-local-only");
-        bool portsMapped = asksRouter && appInstance.netplayPortMapper != null && await appInstance.netplayPortMapper.TryMapPortsAsync(hostPort, lobbyPort, hostPort + StreamProtocol.BrowserPortOffset);
+        bool portsMapped = asksRouter && appInstance.netplayPortMapper != null && await appInstance.netplayPortMapper.TryMapPortsAsync(hostPort, lobbyPort, hostPort + StreamProtocol.BrowserPortOffset, LanTunnel.DefaultPort);
         string externalAddress = portsMapped ? appInstance.netplayPortMapper.ExternalAddress : null;
         bool isInternetReachable = portsMapped
             && !string.IsNullOrEmpty(externalAddress)
@@ -497,7 +497,7 @@ public class MainScenePopupHandler
 
         string reachabilityNote = isInternetReachable
             ? $"Reachable from the internet at {externalAddress}:{hostPort}."
-            : $"Local network only. For internet play, forward ports {lobbyPort}, {hostPort} and {hostPort + StreamProtocol.BrowserPortOffset} (UDP and TCP) to {localAddress}. {appInstance.netplayPortMapper?.LastFailureReason}";
+            : $"Local network only. For internet play, forward ports {lobbyPort}, {hostPort}, {hostPort + StreamProtocol.BrowserPortOffset} and {LanTunnel.DefaultPort} (UDP and TCP) to {localAddress}. {appInstance.netplayPortMapper?.LastFailureReason}";
 
         if (mainScene.NetplayHandler == null || !mainScene.NetplayHandler.HostLobby(joinCode))
         {

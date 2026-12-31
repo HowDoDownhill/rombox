@@ -1,3 +1,13 @@
+RomBox - Version 1.6.37 Changelog
+
+✨ New Features
+
+    LAN Games: In a lobby, Mode switches between Stream and LAN. In LAN mode everyone plays their own copy and RomBox connects them, also over the internet. Mario Kart World is the first game that supports it. Every player needs its port, in the same version.
+
+🐛 Fixes
+
+    Lobby: The cursor of a player who joins starts on Ready.
+
 RomBox - Version 1.6.36 Changelog
 
 ✨ New Features

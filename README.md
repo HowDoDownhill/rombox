@@ -248,6 +248,11 @@ every system.
    can play on the keyboard.
 4. The host presses **Start Game**.
 
+**LAN games.** With **Mode** in the lobby set to **LAN**, everyone plays their own copy of the game
+and RomBox connects the copies as if they were on one network, also across the internet. No driver
+is needed. Every player needs the game's port, built from their own copy, in the same version. The
+lobby says what to choose in the game. Mario Kart World is the first game that supports it.
+
 **Settings > Session Settings** sets the picture quality (5 to 50 Mbit/s), the picture size (720p
 up to 4K) and how a game wider than 16:9 is sent.
 
@@ -255,8 +260,8 @@ Good to know:
 
 - **Windows hosts need the ViGEmBus driver.** RomBox explains it and asks before installing it the
   first time you host. Guests need no driver.
-- **Across the internet**, the host's router has to open UDP ports 55440, 55450 and 55451. RomBox
-  asks the router to do it. If the router refuses, forward those ports to the host.
+- **Across the internet**, the host's router has to open UDP ports 55440, 55450 and 55451, and
+  55470 for LAN games. RomBox asks the router to do it. If the router refuses, forward those ports to the host.
 - **Browser guests** need a host on Windows 11 or Linux, and should join before the host presses
   Start Game. Phones and tablets have no on-screen buttons yet.
 - **Linux guests** need FFmpeg installed (the `ffmpeg` package).

@@ -778,6 +778,9 @@ public class MainSceneSettingsHandler
 
         AddSettingsCategoryHeader(vbox, "Hosting");
 
+        AddSettingsChoice(vbox, "LAN Games Run On", new[] { "This PC Only", "Every Player's PC" }, config.LobbyGamesRunOnEveryPc ? 1 : 0,
+            index => config.SaveLobbyGamesRunOnEveryPc(index == 1));
+
         // A bitrate set by hand in config.cfg shows as the nearest choice.
         int qualityIndex = 0;
 

@@ -430,6 +430,9 @@ public partial class ConfigManager : Node
     // Guest: hold picture for a few milliseconds when the connection delivers frames unevenly.
     public bool StreamSmoothsArrival { get; private set; } = true;
 
+    // Host: a game that can play over a LAN runs on every player's PC. Other games are streamed.
+    public bool LobbyGamesRunOnEveryPc { get; private set; }
+
     // Guest: show frame rate, ping and delay at the top of the stream.
     public bool StreamShowsDetails { get; private set; } = true;
     public string ControllerMappingConsent { get; private set; }
@@ -754,6 +757,7 @@ public partial class ConfigManager : Node
         StreamSendsMiddleOfWideGames = (bool)configurationFile.GetValue("Streaming", "SendsMiddleOfWideGames", true);
         StreamSmoothsArrival = (bool)configurationFile.GetValue("Streaming", "SmoothsArrival", true);
         StreamShowsDetails = (bool)configurationFile.GetValue("Streaming", "ShowsDetails", true);
+        LobbyGamesRunOnEveryPc = (bool)configurationFile.GetValue("Streaming", "GamesRunOnEveryPc", false);
         ControllerMappingConsent = (string)configurationFile.GetValue("Input", "ControllerMappingConsent", ControllerMappingConsentUnasked);
         OfferSteamLaunch = (bool)configurationFile.GetValue("Steam", "OfferSteamLaunch", true);
         LibrarySource = (string)configurationFile.GetValue("Library", "Source", LibrarySources.RomM);
@@ -865,6 +869,7 @@ public partial class ConfigManager : Node
         StreamSendsMiddleOfWideGames = true;
         StreamSmoothsArrival = true;
         StreamShowsDetails = true;
+        LobbyGamesRunOnEveryPc = false;
         ControllerMappingConsent = ControllerMappingConsentUnasked;
         OfferSteamLaunch = true;
         LibrarySource = LibrarySources.RomM;
@@ -941,6 +946,7 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("Streaming", "SendsMiddleOfWideGames", StreamSendsMiddleOfWideGames);
         configurationFile.SetValue("Streaming", "SmoothsArrival", StreamSmoothsArrival);
         configurationFile.SetValue("Streaming", "ShowsDetails", StreamShowsDetails);
+        configurationFile.SetValue("Streaming", "GamesRunOnEveryPc", LobbyGamesRunOnEveryPc);
         configurationFile.SetValue("Input", "ControllerMappingConsent", ControllerMappingConsent ?? ControllerMappingConsentUnasked);
         configurationFile.SetValue("Steam", "OfferSteamLaunch", OfferSteamLaunch);
         configurationFile.SetValue("Library", "Source", LibrarySource);
@@ -1105,6 +1111,12 @@ public partial class ConfigManager : Node
     public void SaveStreamSmoothsArrival(bool enabled)
     {
         StreamSmoothsArrival = enabled;
+        SaveConfig();
+    }
+
+    public void SaveLobbyGamesRunOnEveryPc(bool enabled)
+    {
+        LobbyGamesRunOnEveryPc = enabled;
         SaveConfig();
     }
 

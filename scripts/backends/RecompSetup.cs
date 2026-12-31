@@ -28,6 +28,18 @@ public class RecompRun
     public List<string> RelaunchPrograms { get; } = new List<string>();
 }
 
+// How a port plays over a LAN: the variables that switch it on, the UDP ports it uses, and a value
+// that is the same on every PC whose copy can play with the others.
+public class RecompLan
+{
+    public Dictionary<string, string> Environment { get; } = new Dictionary<string, string>();
+    public List<int> Ports { get; } = new List<int>();
+    public string Match { get; set; }
+
+    // What the game calls its LAN mode, such as "LAN Play".
+    public string Menu { get; set; }
+}
+
 // A part of a game that can be built on its own, such as its Zombies.
 public class RecompPart
 {
@@ -585,6 +597,41 @@ public static class RecompSetup
         }
 
         return plan.Start == null ? null : plan;
+    }
+
+    // The recipe's "lan" block, or null when it has none that can be used.
+    public static RecompLan LanOf(CatalogRecomp entry)
+    {
+        if (entry == null || RecompRecipes.Resolve(entry, out _)["lan"] is not JsonObject block || block["env"] is not JsonObject variables || block["ports"] is not JsonArray ports)
+        {
+            return null;
+        }
+
+        var lan = new RecompLan { Match = TextOf(block["match"]) ?? "", Menu = TextOf(block["menu"]) };
+
+        foreach (var (name, value) in variables)
+        {
+            lan.Environment[name] = TextOf(value) ?? "";
+        }
+
+        foreach (JsonNode port in ports)
+        {
+            if (port is JsonValue value && value.TryGetValue(out int number) && number is > 0 and <= 65535)
+            {
+                lan.Ports.Add(number);
+            }
+        }
+
+        return lan.Ports.Count > 0 ? lan : null;
+    }
+
+    // Points the game at the other players. Its own settings for the network don't count this time.
+    public static void UseLan(RecompRun run, RecompLan lan, LanTunnel tunnel)
+    {
+        foreach (var (name, value) in lan?.Environment ?? new Dictionary<string, string>())
+        {
+            run.Environment[name] = value.Replace("{lan:address}", tunnel.LocalAddress).Replace("{lan:others}", string.Join(",", tunnel.OtherAddresses));
+        }
     }
 
     // The variables ports read to skip their own launcher.

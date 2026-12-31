@@ -129,6 +129,12 @@ reviewers, left out of the built file). A recipe holding only `accepted_dumps` a
 the setup alone and needs no `fullscreen`. Objects merge key by key; other values replace; a `null`
 removes what a lower layer said.
 
+`lan` (from 1.6.37) lets a lobby run the port on every player's PC, connected by `LanTunnel`:
+`env` with `{lan:address}` (this player's address, 127.77.0.<number>) and `{lan:others}` (the other
+players' addresses, separated by commas), `ports` (the UDP ports the game uses), `match` (a value that
+is the same for every build that can play together, on all systems) and `menu` (what the game calls
+its LAN mode). The variables are set for lobby games only.
+
 ### Title updates and add-on content
 
 A game the library keeps as a folder can hold its title update and add-on content beside it:
