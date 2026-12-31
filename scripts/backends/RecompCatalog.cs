@@ -216,6 +216,15 @@ public static class RecompCatalog
     // request for an unchanged catalog costs a few bytes.
     private static readonly TimeSpan RefreshInterval = TimeSpan.FromHours(1);
 
+    // The server's own list is one small file. Play asks for it every time, so a port updated there
+    // reaches the player at once.
+    private static readonly TimeSpan ServerRefreshInterval = TimeSpan.FromMinutes(1);
+
+    // How long Play waits for the server's list. An unreachable server is left alone for the
+    // interval above, so it holds up one Play and lets the next ones through.
+    private static readonly TimeSpan PlayPatience = TimeSpan.FromSeconds(3);
+    private static DateTime serverLastSilent = DateTime.MinValue;
+
     private static readonly HttpClient httpClient = CreateHttpClient();
     private static readonly SemaphoreSlim refreshTurn = new SemaphoreSlim(1, 1);
 
@@ -332,7 +341,8 @@ public static class RecompCatalog
     // Whether the last refresh couldn't read the public list or the server's.
     public static bool LastRefreshFailed { get; private set; }
 
-    // Downloads the catalog when the copy on disk is older than an hour, or when forced. Returns true
+    // Downloads the catalog when the copy on disk is older than an hour, or when forced. The server's
+    // own list is asked for after a minute. Returns true
     // when a different catalog was read. A failed download leaves the copy on disk in use.
     public static async Task<bool> RefreshAsync(ConfigManager configManager, RomMAPI romMAPI, bool force = false)
     {
@@ -343,7 +353,7 @@ public static class RecompCatalog
             Directory.CreateDirectory(CatalogDirectory(configManager));
             File.WriteAllText(Path.Combine(RecompInstallDirectory(configManager), ".gdignore"), "");
 
-            bool serverAnswered = await ServerRecomps.RefreshAsync(configManager, romMAPI, RefreshInterval, force);
+            bool serverAnswered = await ServerRecomps.RefreshAsync(configManager, romMAPI, ServerRefreshInterval, force);
 
             // Without a server that offers recomps none are shown, so the public lists aren't needed.
             if (!ServerRecomps.AreOffered(configManager))
@@ -375,6 +385,31 @@ public static class RecompCatalog
             LastRefreshFailed = outcome == CachedDownload.Outcome.Failed || !serverAnswered;
             bool recipesChanged = await RecompRecipes.RefreshAsync(configManager, httpClient, force);
             return LoadFromDisk(configManager) || recipesChanged;
+        }
+
+        finally
+        {
+            refreshTurn.Release();
+        }
+    }
+
+    // Reads the server's own list again before a port starts. Returns true when it changed.
+    public static async Task<bool> RefreshServerListAsync(ConfigManager configManager, RomMAPI romMAPI)
+    {
+        // A refresh already running may be downloading the big public list, which Play doesn't need.
+        if (DateTime.UtcNow - serverLastSilent < ServerRefreshInterval || !await refreshTurn.WaitAsync(PlayPatience))
+        {
+            return false;
+        }
+
+        try
+        {
+            if (!await ServerRecomps.RefreshAsync(configManager, romMAPI, ServerRefreshInterval, true, PlayPatience))
+            {
+                serverLastSilent = DateTime.UtcNow;
+            }
+
+            return LoadFromDisk(configManager);
         }
 
         finally

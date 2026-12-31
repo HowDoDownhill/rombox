@@ -293,6 +293,14 @@ public partial class MainScene : Control
 
                 var portRepliesTimer = new Timer { WaitTime = 600, Autostart = true };
                 portRepliesTimer.Timeout += CheckPortReplies;
+                portRepliesTimer.Timeout += () =>
+                {
+                    // The list is drawn again when it changed, which waits until nothing is on top of it.
+                    if (IsGameListInFront && !appInstance.emulatorManager.HasActiveSession)
+                    {
+                        RefreshRecompCatalog();
+                    }
+                };
                 AddChild(portRepliesTimer);
                 CheckPortReplies();
             }
@@ -2261,6 +2269,24 @@ public partial class MainScene : Control
 
         try
         {
+            // The port may have been updated on the server a moment ago.
+            if (recompId != null && RecompLibrary.FindCatalogEntry(recompId)?.FromServer == true)
+            {
+                bool wasInFront = IsGameListInFront;
+                bool listChanged = await System.Threading.Tasks.Task.Run(() => RecompCatalog.RefreshServerListAsync(appInstance.configManager, appInstance.rommApi));
+
+                // The player may have gone elsewhere in the meantime.
+                if (!IsInsideTree() || GameListHandler.currentlySelectedGame?.Id != game.Id || (wasInFront && !IsGameListInFront))
+                {
+                    return;
+                }
+
+                if (listChanged)
+                {
+                    RefreshRecomps();
+                }
+            }
+
             CatalogRecomp newerRecomp = recompId == null ? null : game.InstalledRecomps?.FirstOrDefault(recomp => recomp.Id == recompId)?.UpdateTo;
             ReleaseOption newerEmulator = recompId == null ? EmulatorUpdates.NewerRelease(emulatorName) : null;
             string name = newerRecomp?.ProjectName ?? (newerEmulator == null ? null : appInstance.emulatorManager.GetEmulatorDisplayName(emulatorName));

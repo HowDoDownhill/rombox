@@ -82,8 +82,9 @@ public static class ServerRecomps
 
     // Asks the server for its recomps once after each start and each change of server, and after
     // that when the copy on disk is older than maxAge.
-    // Returns false when a server that has offered recomps before couldn't be read.
-    public static async Task<bool> RefreshAsync(ConfigManager configManager, RomMAPI romMAPI, TimeSpan maxAge, bool force)
+    // Returns false when a server that has offered recomps before couldn't be read. patience is how
+    // long the server gets to answer, a minute when left out.
+    public static async Task<bool> RefreshAsync(ConfigManager configManager, RomMAPI romMAPI, TimeSpan maxAge, bool force, TimeSpan? patience = null)
     {
         string listPath = ListPath(configManager);
         string authorization = Authorization(romMAPI);
@@ -96,7 +97,7 @@ public static class ServerRecomps
         force |= askedListPath != listPath;
         askedListPath = listPath;
 
-        using var client = new HttpClient(HttpHandlers.CreateForApi()) { Timeout = TimeSpan.FromMinutes(1) };
+        using var client = new HttpClient(HttpHandlers.CreateForApi()) { Timeout = patience ?? TimeSpan.FromMinutes(1) };
         client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
         client.DefaultRequestHeaders.TryAddWithoutValidation("Authorization", authorization);
 
