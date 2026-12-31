@@ -712,7 +712,7 @@ public partial class MainScene : Control
 
             else
             {
-                exitCode = await System.Threading.Tasks.Task.Run(() => RecompInstaller.InstallAsync(appInstance, entry, installFile)) ? 0 : 1;
+                exitCode = await System.Threading.Tasks.Task.Run(() => RecompInstaller.InstallAsync(appInstance, entry, installFile)) == RecompInstallResult.Installed ? 0 : 1;
                 GD.Print($"[Recomps] install {installId}: {(exitCode == 0 ? "done" : "failed")}");
             }
         }
@@ -2470,12 +2470,12 @@ public partial class MainScene : Control
 
         // An update replaces a recomp that already had its chance at the game's files.
         bool isUpdate = IsRecompUpdate(game, recomp);
-        bool installed;
+        RecompInstallResult result;
         GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
 
         try
         {
-            installed = await System.Threading.Tasks.Task.Run(() => RecompInstaller.InstallAsync(appInstance, recomp));
+            result = await System.Threading.Tasks.Task.Run(() => RecompInstaller.InstallAsync(appInstance, recomp));
         }
 
         finally
@@ -2483,10 +2483,14 @@ public partial class MainScene : Control
             recompsBeingInstalled.Remove(recomp.Id);
         }
 
-        if (!installed)
+        if (result != RecompInstallResult.Installed)
         {
+            // The lists may have been read again on the way.
+            RefreshRecomps();
             GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
-            feed.Post(recomp.ProjectName, "The port didn't install. Check your connection and try again.", MessageKind.Problem);
+            feed.Post(recomp.ProjectName, result == RecompInstallResult.DownloadMissing
+                ? "The port didn't install. Its download is missing from the server. Try again later."
+                : "The port didn't install. Check your connection and try again.", MessageKind.Problem);
             return false;
         }
 

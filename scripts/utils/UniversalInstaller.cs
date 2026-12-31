@@ -720,7 +720,8 @@ public static class UniversalInstaller
     }
 
     // authorization is the login for a file on the player's own server. Every other download goes without one.
-    internal static async Task<bool> DownloadIntoTransferAsync(AppInstance appInstance, string downloadUrl, string destinationFilePath, DownloadManager.ExternalTransfer externalTransfer, string authorization = null)
+    // onRefused gets the answer of a server that didn't send the file.
+    internal static async Task<bool> DownloadIntoTransferAsync(AppInstance appInstance, string downloadUrl, string destinationFilePath, DownloadManager.ExternalTransfer externalTransfer, string authorization = null, Action<System.Net.HttpStatusCode> onRefused = null)
     {
         appInstance?.downloadManager?.ReportExternalTransferProgress(externalTransfer, 0, 0);
 
@@ -734,6 +735,12 @@ public static class UniversalInstaller
             }
 
             var httpResponse = await sharedHttpClient.SendAsync(request, HttpCompletionOption.ResponseHeadersRead);
+
+            if (!httpResponse.IsSuccessStatusCode)
+            {
+                onRefused?.Invoke(httpResponse.StatusCode);
+            }
+
             httpResponse.EnsureSuccessStatusCode();
 
             long totalBytes = httpResponse.Content.Headers.ContentLength ?? 0;

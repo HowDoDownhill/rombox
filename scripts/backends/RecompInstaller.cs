@@ -60,6 +60,15 @@ public class RecompInstallRecord
     [JsonIgnore] public bool OnlinePlay => OnlineChoice ?? true;
 }
 
+public enum RecompInstallResult
+{
+    Installed,
+    Failed,
+
+    // The file isn't on the server, and reading the lists again named no other.
+    DownloadMissing
+}
+
 // Installs, updates, removes and starts recomps from their GitHub releases, without RecompLauncher.
 // Each recomp lives in recomps/<id>/, laid out the way RecompLauncher's format expects: the release
 // is unpacked straight into that folder ({install}), and what the game writes goes in its
@@ -249,8 +258,10 @@ public static class RecompInstaller
     // place. Over an installed copy this is the update: files the old release had and the new one
     // doesn't are removed, and everything the game wrote stays. The old files come back if anything
     // fails partway.
+    // A download that is gone was usually replaced by a newer one after RomBox read the lists, so the
+    // lists are read again once and the release they name now is installed.
     // localFile, for testing, stands in for the download; it is checked like one.
-    public static async Task<bool> InstallAsync(AppInstance appInstance, CatalogRecomp recomp, string localFile = null)
+    public static async Task<RecompInstallResult> InstallAsync(AppInstance appInstance, CatalogRecomp recomp, string localFile = null)
     {
         ConfigManager configManager = appInstance.configManager;
         string why = WhyNotInstallable(recomp);
@@ -258,7 +269,7 @@ public static class RecompInstaller
         if (why != null)
         {
             GD.PrintErr($"[Recomps] {recomp?.Id} can't be installed: {why}");
-            return false;
+            return RecompInstallResult.Failed;
         }
 
         RecompReleaseFile releaseFile = ChooseReleaseFile(recomp, out bool throughProton);
@@ -273,35 +284,34 @@ public static class RecompInstaller
             DeleteFolder(stagingPath);
             Directory.CreateDirectory(stagingPath);
 
-            // The checksum check after the download is what makes a file from any address safe to unpack.
-            string downloadUrl = releaseFile.Url != null && releaseFile.Url.StartsWith("https://", StringComparison.OrdinalIgnoreCase)
-                ? releaseFile.Url
-                : $"https://github.com/{recomp.Repository}/releases/download/{Uri.EscapeDataString(recomp.ReleaseTag)}/{Uri.EscapeDataString(releaseFile.FileName)}";
-            string authorization = null;
-
-            if (recomp.FromServer)
-            {
-                downloadUrl = ServerRecomps.FileUrl(appInstance.rommApi, releaseFile.Url);
-                authorization = ServerRecomps.Authorization(appInstance.rommApi);
-
-                if (localFile == null && (downloadUrl == null || authorization == null))
-                {
-                    GD.PrintErr($"[Recomps] {recomp.Id} is on the server, and RomBox isn't signed in to it.");
-                    return false;
-                }
-            }
-
-            GD.Print($"[Recomps] downloading {recomp.Id} {recomp.ReleaseTag}: {downloadUrl}");
-
             if (localFile != null)
             {
                 GD.Print($"[Recomps] using {localFile} as the download.");
                 File.Copy(localFile, downloadPath, true);
             }
 
-            else if (!await UniversalInstaller.DownloadIntoTransferAsync(appInstance, downloadUrl, downloadPath, transfer, authorization))
+            else
             {
-                return false;
+                RecompInstallResult downloaded = await DownloadReleaseAsync(appInstance, recomp, releaseFile, downloadPath, transfer);
+
+                if (downloaded == RecompInstallResult.DownloadMissing)
+                {
+                    CatalogRecomp newer = await ReadListsAgainAsync(appInstance, recomp, releaseFile);
+
+                    if (newer == null)
+                    {
+                        return RecompInstallResult.DownloadMissing;
+                    }
+
+                    recomp = newer;
+                    releaseFile = ChooseReleaseFile(recomp, out throughProton);
+                    downloaded = await DownloadReleaseAsync(appInstance, recomp, releaseFile, downloadPath, transfer);
+                }
+
+                if (downloaded != RecompInstallResult.Installed)
+                {
+                    return downloaded;
+                }
             }
 
             appInstance.downloadManager?.ReportExternalTransferStage(transfer, "Checking");
@@ -310,7 +320,7 @@ public static class RecompInstaller
             if (!string.Equals(actualSha256, releaseFile.Sha256, StringComparison.OrdinalIgnoreCase))
             {
                 GD.PrintErr($"[Recomps] {releaseFile.FileName} does not match the catalog's checksum ({actualSha256} instead of {releaseFile.Sha256}). Nothing was installed.");
-                return false;
+                return RecompInstallResult.Failed;
             }
 
             appInstance.downloadManager?.ReportExternalTransferStage(transfer, DownloadIsInstaller(recomp) ? "Finish the installer" : "Unpacking");
@@ -318,7 +328,7 @@ public static class RecompInstaller
 
             if (unpackedRoot == null)
             {
-                return false;
+                return RecompInstallResult.Failed;
             }
 
             appInstance.downloadManager?.ReportExternalTransferStage(transfer, "Installing");
@@ -330,7 +340,7 @@ public static class RecompInstaller
             if (releaseFiles.Count == 0)
             {
                 GD.PrintErr($"[Recomps] {releaseFile.FileName} holds no files.");
-                return false;
+                return RecompInstallResult.Failed;
             }
 
             string installFolder = InstallFolder(configManager, recomp.Id);
@@ -381,13 +391,13 @@ public static class RecompInstaller
             WriteRecord(configManager, record);
             GD.Print($"[Recomps] installed {recomp.Id} {recomp.ReleaseTag}: {releaseFiles.Count} file(s), starts {record.Program ?? "from its manifest"}{(throughProton ? " through Proton" : "")}.");
             succeeded = true;
-            return true;
+            return RecompInstallResult.Installed;
         }
 
         catch (Exception exception)
         {
             GD.PrintErr($"[Recomps] installing {recomp.Id} failed: {exception.Message}");
-            return false;
+            return RecompInstallResult.Failed;
         }
 
         finally
@@ -396,6 +406,61 @@ public static class RecompInstaller
             DeleteFolder(stagingPath);
             appInstance.downloadManager?.CompleteExternalTransfer(transfer, succeeded);
         }
+    }
+
+    // Installed here means the file arrived.
+    private static async Task<RecompInstallResult> DownloadReleaseAsync(AppInstance appInstance, CatalogRecomp recomp, RecompReleaseFile releaseFile, string downloadPath, DownloadManager.ExternalTransfer transfer)
+    {
+        // The checksum check after the download is what makes a file from any address safe to unpack.
+        string downloadUrl = releaseFile.Url != null && releaseFile.Url.StartsWith("https://", StringComparison.OrdinalIgnoreCase)
+            ? releaseFile.Url
+            : $"https://github.com/{recomp.Repository}/releases/download/{Uri.EscapeDataString(recomp.ReleaseTag)}/{Uri.EscapeDataString(releaseFile.FileName)}";
+        string authorization = null;
+
+        if (recomp.FromServer)
+        {
+            downloadUrl = ServerRecomps.FileUrl(appInstance.rommApi, releaseFile.Url);
+            authorization = ServerRecomps.Authorization(appInstance.rommApi);
+
+            if (downloadUrl == null || authorization == null)
+            {
+                GD.PrintErr($"[Recomps] {recomp.Id} is on the server, and RomBox isn't signed in to it.");
+                return RecompInstallResult.Failed;
+            }
+        }
+
+        GD.Print($"[Recomps] downloading {recomp.Id} {recomp.ReleaseTag}: {downloadUrl}");
+        bool isMissing = false;
+        bool arrived = await UniversalInstaller.DownloadIntoTransferAsync(appInstance, downloadUrl, downloadPath, transfer, authorization,
+            answer => isMissing = answer is System.Net.HttpStatusCode.NotFound or System.Net.HttpStatusCode.Gone);
+
+        return arrived ? RecompInstallResult.Installed : isMissing ? RecompInstallResult.DownloadMissing : RecompInstallResult.Failed;
+    }
+
+    // The recomp as the lists name it now, or null when they still name the missing file, dropped the
+    // recomp or name a release this computer can't install.
+    private static async Task<CatalogRecomp> ReadListsAgainAsync(AppInstance appInstance, CatalogRecomp recomp, RecompReleaseFile missingFile)
+    {
+        GD.Print($"[Recomps] {missingFile.FileName} is gone. Reading the lists again.");
+        await RecompCatalog.RefreshAsync(appInstance.configManager, appInstance.rommApi, true);
+        CatalogRecomp current = RecompCatalog.Entries.FirstOrDefault(entry => string.Equals(entry.Id, recomp.Id, StringComparison.OrdinalIgnoreCase));
+        string why = WhyNotInstallable(current);
+
+        if (why != null)
+        {
+            GD.PrintErr($"[Recomps] {recomp.Id} can't be installed any more: {why}");
+            return null;
+        }
+
+        RecompReleaseFile currentFile = ChooseReleaseFile(current, out _);
+
+        if (current.ReleaseTag == recomp.ReleaseTag && currentFile.FileName == missingFile.FileName && currentFile.Url == missingFile.Url)
+        {
+            GD.PrintErr($"[Recomps] the lists still name {missingFile.FileName}.");
+            return null;
+        }
+
+        return current;
     }
 
     public static void WriteRecord(ConfigManager configManager, RecompInstallRecord record)
