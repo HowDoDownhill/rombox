@@ -262,9 +262,9 @@ choose in the game. It works with:
   their own copy, in the same version.
 
 **Friends.** **Start > Friends** shows who else on your RomM server is using RomBox: who is online, what
-they play and who is hosting. Choose a friend who is hosting to ask to join. They let you in or
-decline, and a request ends after two minutes. Your own status is a small public note on the server
-that everyone with an account there can read. When you let someone in, the note carries your join code
+they play and who is hosting. Choose a friend who is hosting to send a request to join. They
+accept or decline, and a request ends after two minutes. Your own status is a small public note on the server
+that everyone with an account there can read. When you accept someone, the note carries your join code
 encrypted, and only that player can open it. Turn off **Show When I'm Online** in the settings to
 remove the note.
 

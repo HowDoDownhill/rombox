@@ -2,12 +2,13 @@ RomBox - Version 1.6.42 Changelog
 
 ✨ New Features
 
-    Ask to Join: When a friend is hosting, choose them in Start > Friends and ask to join. They get a question, and you join as soon as they let you in. A request ends after two minutes. You both need RomBox 1.6.42.
+    Request to Join: When a friend is hosting, choose them in Start > Friends and send a request. They accept or decline, and you join as soon as they accept. A request ends after two minutes. You both need RomBox 1.6.42.
     GameCube LAN Play: Set Mode in the lobby to LAN to play Mario Kart: Double Dash, Kirby Air Ride and 1080 Avalanche with other players. Everyone needs RomBox 1.6.42, Dolphin and their own copy of the game. Choose LAN Mode in the game's menu.
 
 🔧 Changes
 
-    Your Status: The join code goes only to a player you let in. It is encrypted, so nobody else on your RomM server can read it.
+    In-Game Overlay: The menu over your game has the same glass look, selection and button prompts as the rest of RomBox.
+    Your Status: The join code goes only to a player you accept. It is encrypted, so nobody else on your RomM server can read it.
 
 RomBox - Version 1.6.41 Changelog
 
