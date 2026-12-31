@@ -414,8 +414,11 @@ To move games, saves, BIOS or emulators to another drive, see
   and 55451, or forward them to the host.
 - **Guests can watch but can't play**: on a Windows host, install the ViGEmBus driver when RomBox
   offers it. Browser guests have to join before the game starts.
-- **Report a problem**: open an
-  [issue](https://github.com/HowDoDownhill/rombox/issues) and include
+- **Report a problem**: choose **Start > Report a Problem**. If your server offers ports, the
+  report goes to the person who runs it as a private note, with RomBox's recent log. Known names,
+  addresses and codes are taken out first. Answers show under **Start > Report Replies**.
+  Otherwise RomBox saves a report file and opens GitHub, where you can attach it. You can also
+  open an [issue](https://github.com/HowDoDownhill/rombox/issues) yourself and include
   `rombox.console.exe` output on Windows, or the terminal output of `rombox.sh`
   on Linux.
 

@@ -325,6 +325,14 @@ public partial class MainScene : Control
                 startMenuPanel.AboutToOpen += UpdatePcProgramMenuOption;
             }
 
+            if (startMenuPanel.quitButton != null)
+            {
+                var reportProblemButton = new Button { Text = "Report a Problem", ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left };
+                startMenuPanel.quitButton.AddSibling(reportProblemButton);
+                reportProblemButton.GetParent().MoveChild(reportProblemButton, startMenuPanel.quitButton.GetIndex());
+                reportProblemButton.Pressed += OnReportProblemPressed;
+            }
+
             if (startMenuPanel.quitButton != null) startMenuPanel.quitButton.Pressed += PopupHandler.OnQuitPressed;
             if (startMenuPanel.randomGameButton != null) startMenuPanel.randomGameButton.Pressed += PopupHandler.OnRandomGamePressed;
         }
@@ -1157,6 +1165,11 @@ public partial class MainScene : Control
                 GD.Print("[Report] sent: " + await appInstance.rommApi.AddRomNoteAsync(GameListHandler.currentlySelectedGame.Id, $"Port report: Test, {DateTime.Now:yyyy-MM-dd HH:mm:ss}",
                     PortReportText(new InstalledRecomp { Id = "test-kit", ReleaseTag = "v0" }, "test", "sent by a test run"), new[] { "rombox-port-report", "test", "test-kit" }));
                 break;
+            case "app-report": OnReportProblemPressed(); break;
+            case "app-report-file":
+                // Writes the report on RomBox to a file and reads nothing else.
+                GD.Print("[Report] saved: " + AppReport.Save(AppReport.Build(appInstance.configManager, "crash", GameListHandler.currentlySelectedGame, "test", "made by a test run")));
+                break;
             case "text-prompt": _ = overlays.PromptAsync("Details", CaptureArgument("--ui-capture-text=") ?? ""); break;
             case "title-update":
                 // Gets the selected game's title update, as a port that lacks it does.
@@ -1965,34 +1978,97 @@ public partial class MainScene : Control
         }
 
         (string kind, string label) = PortReportKinds[kindIndex];
-        string details = "";
+        string details = await AskForReportDetailsAsync(label);
 
-        // Done in the text box sends the report. Cancel there comes back to this choice.
+        if (details == null)
+        {
+            return;
+        }
+
+        bool sent = await appInstance.rommApi.AddRomNoteAsync(game.Id, $"Port report: {label}, {DateTime.Now:yyyy-MM-dd HH:mm:ss}", PortReportText(port, kind, details), new[] { "rombox-port-report", kind, port.Id });
+        feed.Post(port.ProjectName, sent ? "Report sent" : "The report couldn't be sent. Try it again.", sent ? MessageKind.Done : MessageKind.Problem);
+    }
+
+    // Done in the text box sends the report. Cancel there comes back to this choice. Null means
+    // the player changed their mind.
+    private async System.Threading.Tasks.Task<string> AskForReportDetailsAsync(string label, string body = null)
+    {
         while (true)
         {
-            int next = await overlays.ChooseAsync(label, new List<string> { "Send", "Add Details" });
+            int next = await overlays.ChooseAsync(label, new List<string> { "Send", "Add Details" }, body);
 
-            if (next < 0)
+            if (next <= 0)
             {
-                return;
-            }
-
-            if (next == 0)
-            {
-                break;
+                return next == 0 ? "" : null;
             }
 
             string typed = await overlays.PromptAsync("Details");
 
             if (typed != null)
             {
-                details = typed;
-                break;
+                return typed;
             }
         }
+    }
 
-        bool sent = await appInstance.rommApi.AddRomNoteAsync(game.Id, $"Port report: {label}, {DateTime.Now:yyyy-MM-dd HH:mm:ss}", PortReportText(port, kind, details), new[] { "rombox-port-report", kind, port.Id });
-        feed.Post(port.ProjectName, sent ? "Report sent" : "The report couldn't be sent. Try it again.", sent ? MessageKind.Done : MessageKind.Problem);
+    // A report about RomBox itself. A server that offers ports has someone who reads reports, and
+    // gets it as a private note. Everyone else is taken to RomBox's issue page.
+    private async void OnReportProblemPressed()
+    {
+        startMenuPanel?.Close();
+
+        int kindIndex = await overlays.ChooseAsync("Report a Problem", AppReport.Kinds.Select(kind => kind.Label).ToList());
+
+        if (kindIndex < 0)
+        {
+            return;
+        }
+
+        (string kind, string label) = AppReport.Kinds[kindIndex];
+        Game selected = GameListHandler?.currentlySelectedGame;
+        string emulator = selected == null ? "" : appInstance.emulatorManager.GetMappedEmulator(selected.PlatformSlug) ?? "none";
+
+        // RomM keeps notes on games only, so the report goes on the selected game, or on any game.
+        Game noteGame = !ServerRecomps.AreOffered(appInstance.configManager) ? null
+            : selected is { Id: > 0 } ? selected
+            : GameListHandler?.games?.Values.Where(list => list != null).SelectMany(list => list).FirstOrDefault(game => game.Id > 0);
+
+        if (noteGame == null)
+        {
+            await ReportOnGitHubAsync(kind, label, selected, emulator);
+            return;
+        }
+
+        string details = await AskForReportDetailsAsync(label, "RomBox's log is sent with the report. The person who runs your server can read it.");
+
+        if (details == null)
+        {
+            return;
+        }
+
+        string text = AppReport.Build(appInstance.configManager, kind, selected, emulator, details);
+        bool sent = await appInstance.rommApi.AddRomNoteAsync(noteGame.Id, $"{AppReport.TitlePrefix}: {label}, {DateTime.Now:yyyy-MM-dd HH:mm:ss}", text, new[] { AppReport.Tag, kind });
+        feed.Post(label, sent ? "Report sent" : "The report couldn't be sent. Try it again.", sent ? MessageKind.Done : MessageKind.Problem);
+    }
+
+    private async System.Threading.Tasks.Task ReportOnGitHubAsync(string kind, string label, Game selected, string emulator)
+    {
+        int next = await overlays.ChooseAsync(label, new List<string> { "Open GitHub" }, "RomBox saves a report file for you to attach. Issues on GitHub are public.");
+
+        if (next != 0)
+        {
+            return;
+        }
+
+        string saved = AppReport.Save(AppReport.Build(appInstance.configManager, kind, selected, emulator, ""));
+
+        if (saved != null)
+        {
+            OS.ShellShowInFileManager(saved);
+        }
+
+        OS.ShellOpen(AppReport.IssueAddress(label));
+        feed.Post(label, saved != null ? "Report file saved" : "The report file couldn't be saved.", saved != null ? MessageKind.Done : MessageKind.Problem);
     }
 
     private Button portRepliesButton;
@@ -2060,21 +2136,16 @@ public partial class MainScene : Control
 
     private static string PortReportText(InstalledRecomp port, string kind, string details)
     {
-        Vector2I screen = DisplayServer.ScreenGetSize();
         var lines = new List<string>
         {
             $"port: {port.Id}",
             $"version: {port.ReleaseTag}",
             $"installed by: {(port.InstalledByRomBox ? "RomBox" : "RecompLauncher")}",
-            $"report: {kind}",
-            $"rombox: {AppUpdater.CurrentVersion}",
-            $"system: {(OS.GetDistributionName() == OS.GetName() ? OS.GetName() : OS.GetName() + " " + OS.GetDistributionName())} {OS.GetVersion()}".Trim(),
-            $"processor: {OS.GetProcessorName()}",
-            $"graphics: {RenderingServer.GetVideoAdapterName()}",
-            $"screen: {screen.X}x{screen.Y}",
-            $"details: {details.Trim()}"
+            $"report: {kind}"
         };
 
+        lines.AddRange(AppReport.AboutThisPc());
+        lines.Add($"details: {details.Trim()}");
         return string.Join("\n", lines);
     }
 
