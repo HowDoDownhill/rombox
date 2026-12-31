@@ -11,15 +11,16 @@ public static class GameScreenshot
     public static bool IsSupportedHere => OperatingSystem.IsWindows();
 
     // The game's window, in Godot's screen coordinates as GameWindowBounds gives them.
-    public static Image Capture(Rect2I bounds)
+    // A shrink of 4 gives a picture a quarter as wide and high, for uses where detail doesn't matter.
+    public static Image Capture(Rect2I bounds, int shrink = 1)
     {
         if (!IsSupportedHere || bounds.Size.X <= 0 || bounds.Size.Y <= 0)
         {
             return null;
         }
 
-        int width = bounds.Size.X;
-        int height = bounds.Size.Y;
+        int width = Math.Max(1, bounds.Size.X / shrink);
+        int height = Math.Max(1, bounds.Size.Y / shrink);
         int left = bounds.Position.X + GetSystemMetrics(VirtualScreenLeft);
         int top = bounds.Position.Y + GetSystemMetrics(VirtualScreenTop);
 
@@ -31,7 +32,11 @@ public static class GameScreenshot
 
         try
         {
-            if (!BitBlt(memory, 0, 0, width, height, screen, left, top, SourceCopy))
+            bool copied = shrink == 1
+                ? BitBlt(memory, 0, 0, width, height, screen, left, top, SourceCopy)
+                : StretchBlt(memory, 0, 0, width, height, screen, left, top, bounds.Size.X, bounds.Size.Y, SourceCopy);
+
+            if (!copied)
             {
                 return null;
             }
@@ -149,6 +154,9 @@ public static class GameScreenshot
 
     [DllImport("gdi32.dll")]
     private static extern bool BitBlt(IntPtr destination, int x, int y, int width, int height, IntPtr source, int sourceX, int sourceY, uint operation);
+
+    [DllImport("gdi32.dll")]
+    private static extern bool StretchBlt(IntPtr destination, int x, int y, int width, int height, IntPtr source, int sourceX, int sourceY, int sourceWidth, int sourceHeight, uint operation);
 
     [DllImport("gdi32.dll")]
     private static extern int GetDIBits(IntPtr deviceContext, IntPtr bitmap, uint startLine, uint lines, byte[] bits, ref BitmapInfoHeader info, uint usage);

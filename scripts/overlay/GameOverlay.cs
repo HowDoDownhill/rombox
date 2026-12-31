@@ -14,13 +14,24 @@ public partial class GameOverlay : Node
 {
     private const double ChordHoldSeconds = 1.0;
     private const double HintSeconds = 4.0;
-    private const double HintFadeSeconds = 0.4;
+    private const double HintLeaveSeconds = 0.4;
+    private const float HintLeaveDistance = 200.0f;
     private const double WindowSearchSeconds = 20.0;
     private const double WindowSearchInterval = 0.5;
     private const double WindowSettleSeconds = 1.0;
     private const double ScreenshotSettleSeconds = 0.25;
     private const double ReleaseWaitSeconds = 1.0;
     private const float StickDown = 0.6f;
+    private const int MenuWidth = 560;
+
+    // As dark as FishUI's own pop-ups make the page behind them.
+    private static readonly Color MenuShade = new Color(0, 0, 0, 0.45f);
+
+    // Godot's own transparent colour is white underneath, and this window would show the white.
+    private static readonly Color NoShade = new Color(0, 0, 0, 0);
+
+    // The picture behind the glass is blurred, so a quarter of the game's size is plenty.
+    private const int PictureShrink = 4;
 
     // For the close hold: holding Back must not close a frozen game while the menu is open.
     public static bool MenuIsOpen { get; private set; }
@@ -41,8 +52,9 @@ public partial class GameOverlay : Node
     private readonly List<Button> items = new List<Button>();
     private readonly List<Action> itemActions = new List<Action>();
     private int selectedItem;
-    private StyleBoxFlat selectedStyle;
-    private StyleBoxFlat unselectedStyle;
+    private Button hintPrompt;
+    private TextureRect gamePicture;
+    private ColorRect shade;
     private Tween hintTween;
 
     private readonly ProcessFreezer freezer = new ProcessFreezer();
@@ -184,7 +196,7 @@ public partial class GameOverlay : Node
 
         if (window != null)
         {
-            menu.Visible = false;
+            HideMenu();
             hint.Visible = false;
             quitting.Visible = false;
             isQuitting = false;
@@ -283,8 +295,7 @@ public partial class GameOverlay : Node
     }
 
     // RomBox stops drawing once the overlay is put away, so whatever the window showed last stays in
-    // it. The last frame of the hint's fade is still faintly visible, and on some systems it stayed on
-    // the screen. The window is drawn empty first, then moved away.
+    // it, and on some systems that stayed on the screen. The window is drawn empty first, then moved away.
     private async void Conceal(bool immediately = false)
     {
         int conceal = ++revealCount;
@@ -409,15 +420,22 @@ public partial class GameOverlay : Node
         }
 
         hintShownThisGame = true;
+        PictureTheGame(bounds);
+        shade.Color = NoShade;
+
+        // The glyphs only show while a controller was used last.
+        hintPrompt.Text = hintPrompt.Icon != null ? "Hold for RomBox Menu" : "Hold L3 + R3 for RomBox Menu";
         hint.Visible = true;
-        hint.Modulate = Colors.White;
+        hint.Position = Vector2.Zero;
         Reveal(bounds, takeFocus: false);
         GD.Print($"[Overlay] showing the hint over {(bounds != null ? $"the game's window at {bounds.Value}" : "RomBox's screen; the game's window wasn't found")}.");
 
         hintTween?.Kill();
         hintTween = hint.CreateTween();
         hintTween.TweenInterval(HintSeconds);
-        hintTween.TweenProperty(hint, "modulate:a", 0.0f, HintFadeSeconds);
+
+        // Glass can't fade, so the hint slides off the top.
+        hintTween.TweenProperty(hint, "position:y", -HintLeaveDistance, HintLeaveSeconds).SetTrans(Tween.TransitionType.Cubic).SetEase(Tween.EaseType.In);
         hintTween.TweenCallback(Callable.From(() =>
         {
             hint.Visible = false;
@@ -427,6 +445,14 @@ public partial class GameOverlay : Node
                 Conceal();
             }
         }));
+    }
+
+    // Leaves the window see-through: the picture behind the glass and the shade go with the menu.
+    private void HideMenu()
+    {
+        menu.Visible = false;
+        gamePicture.Visible = false;
+        shade.Color = NoShade;
     }
 
     // Some emulators keep a small window for a while before going fullscreen; the hint moves with it.
@@ -512,15 +538,16 @@ public partial class GameOverlay : Node
         hintTween?.Kill();
         hint.Visible = false;
 
-        gameNameLabel.Text = emulatorManager.ActiveGame?.Name ?? "";
-        gameNameLabel.Visible = gameNameLabel.Text.Length > 0;
+        gameNameLabel.Text = string.IsNullOrEmpty(emulatorManager.ActiveGame?.Name) ? "RomBox" : emulatorManager.ActiveGame.Name;
         GameWindow? gameWindow = GameWindowBounds.Find(game);
         gameWindowHandle = gameWindow?.Handle ?? IntPtr.Zero;
         BuildItems(emulatorManager.ActiveGame);
         DescribeSession();
         ShowStatus("");
-        Select(0);
+        PictureTheGame(gameWindow?.Bounds);
+        shade.Color = MenuShade;
         menu.Visible = true;
+        Select(0);
         window.Unfocusable = false;
 
         // The menu takes the focus once it is drawn and in place.
@@ -567,10 +594,14 @@ public partial class GameOverlay : Node
         hint.Visible = false;
         menu.Visible = false;
         quitting.Visible = true;
+        shade.Color = NoShade;
 
+        // Over the menu or the hint, the picture taken for those is still behind the glass.
         if (!isOnScreen)
         {
-            Reveal(GameWindowBounds.Find(appInstance.emulatorManager.ActiveEmulatorProcess)?.Bounds, takeFocus: false);
+            Rect2I? bounds = GameWindowBounds.Find(appInstance.emulatorManager.ActiveEmulatorProcess)?.Bounds;
+            PictureTheGame(bounds);
+            Reveal(bounds, takeFocus: false);
         }
     }
 
@@ -578,7 +609,7 @@ public partial class GameOverlay : Node
     // that chose Resume doesn't reach the game as well.
     private void CloseMenu(Action then)
     {
-        menu.Visible = false;
+        HideMenu();
         afterButtonsReleased = () =>
         {
             then();
@@ -643,17 +674,13 @@ public partial class GameOverlay : Node
 
     private void Select(int index)
     {
-        selectedItem = index;
-
-        for (int item = 0; item < items.Count; item++)
+        if (selectedItem < items.Count)
         {
-            StyleBoxFlat style = item == index ? selectedStyle : unselectedStyle;
-
-            foreach (string state in new[] { "normal", "hover", "pressed", "focus" })
-            {
-                items[item].AddThemeStyleboxOverride(state, style);
-            }
+            SelectionHighlighter.Set(items[selectedItem], items[selectedItem], false);
         }
+
+        selectedItem = index;
+        SelectionHighlighter.Set(items[index], items[index], true);
     }
 
     // Up (-1) or down (1) when a controller's stick went there since the last frame, else 0.
@@ -756,6 +783,8 @@ public partial class GameOverlay : Node
         root.SetAnchorsPreset(Control.LayoutPreset.FullRect);
         window.AddChild(root);
 
+        BuildBackdrop(root);
+
         hint = BuildHint();
         root.AddChild(hint);
 
@@ -766,107 +795,110 @@ public partial class GameOverlay : Node
         root.AddChild(quitting);
     }
 
-    private StyleBoxFlat PanelStyle()
+    // Glass has to have something to frost. This window is see-through and Godot can't read what lies
+    // under it, so a picture of the game is drawn first and copied for the panels. The shade then
+    // replaces the picture, and the game itself shows through again everywhere but behind the panels.
+    private void BuildBackdrop(Control root)
     {
-        var style = (StyleBoxFlat)Appearance.SurfaceStyle.Duplicate();
-        style.BgColor = new Color(style.BgColor, 0.96f);
-        style.SetContentMarginAll(28);
-        return style;
+        gamePicture = new TextureRect
+        {
+            ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize,
+            StretchMode = TextureRect.StretchModeEnum.Scale,
+            MouseFilter = Control.MouseFilterEnum.Ignore,
+            Visible = false
+        };
+        root.AddChild(gamePicture);
+        Ui.Fill(gamePicture);
+
+        root.AddChild(new BackBufferCopy { CopyMode = BackBufferCopy.CopyModeEnum.Viewport });
+
+        var replace = new Shader { Code = "shader_type canvas_item;\nrender_mode blend_disabled;" };
+        shade = new ColorRect { Color = NoShade, Material = new ShaderMaterial { Shader = replace }, MouseFilter = Control.MouseFilterEnum.Ignore };
+        root.AddChild(shade);
+        Ui.Fill(shade);
+    }
+
+    // The Simple style draws its panels flat and needs no picture.
+    private void PictureTheGame(Rect2I? bounds)
+    {
+        Image picture = Appearance.IsSimple ? null : GameScreenshot.Capture(bounds ?? ScreenOfRomBox(), PictureShrink);
+        gamePicture.Texture = picture != null ? ImageTexture.CreateFromImage(picture) : null;
+        gamePicture.Visible = picture != null;
+    }
+
+    private static PanelContainer BuildPanel(Control content, int padX, int padY)
+    {
+        var panel = new PanelContainer { MouseFilter = Control.MouseFilterEnum.Ignore };
+        Ui.Raise(panel);
+        panel.AddChild(Ui.Pad(content, padX, padY, padX, padY));
+        return panel;
     }
 
     private Control BuildQuitting()
     {
         var center = new CenterContainer { Visible = false, MouseFilter = Control.MouseFilterEnum.Ignore };
         center.SetAnchorsPreset(Control.LayoutPreset.FullRect);
-
-        var panel = new PanelContainer { MouseFilter = Control.MouseFilterEnum.Ignore };
-        panel.AddThemeStyleboxOverride("panel", PanelStyle());
-        PanelLight.Attach(panel, Ui.PanelRadius);
-        center.AddChild(panel);
-
-        var text = new Label { Text = "Quitting..." };
-        text.AddThemeFontSizeOverride("font_size", 32);
-        panel.AddChild(text);
+        center.AddChild(BuildPanel(Ui.Label("Quitting...", variation: "TitleLabel"), 32, 24));
         return center;
     }
 
     private Control BuildHint()
     {
-        var panel = new PanelContainer { Visible = false, MouseFilter = Control.MouseFilterEnum.Ignore };
-        panel.AddThemeStyleboxOverride("panel", PanelStyle());
-        PanelLight.Attach(panel, Ui.PanelRadius);
-        panel.SetAnchorsPreset(Control.LayoutPreset.TopRight);
-        panel.GrowHorizontal = Control.GrowDirection.Begin;
-        panel.Position = new Vector2(-48, 48);
+        hintPrompt = Ui.ChordHint("", null, PadInput.L3, PadInput.R3);
+        PanelContainer panel = BuildPanel(hintPrompt, 24, 14);
+        panel.SizeFlagsHorizontal = Control.SizeFlags.ShrinkEnd;
+        panel.SizeFlagsVertical = Control.SizeFlags.ShrinkBegin;
 
-        var text = new Label { Text = "Hold in both sticks to open the RomBox menu" };
-        text.AddThemeFontSizeOverride("font_size", 26);
-        panel.AddChild(text);
-        return panel;
+        MarginContainer corner = Ui.Pad(panel, 48, 48, 48, 48);
+        corner.Visible = false;
+        corner.SetAnchorsPreset(Control.LayoutPreset.FullRect);
+        return corner;
     }
+
+    // Lines the text up with the buttons' labels.
+    private const int TextInset = 18 + Ui.SelectionRoom;
 
     private Control BuildMenu()
     {
-        var layer = new Control { Visible = false };
-        layer.SetAnchorsPreset(Control.LayoutPreset.FullRect);
-
-        var dim = new ColorRect { Color = new Color(0, 0, 0, 0.55f), MouseFilter = Control.MouseFilterEnum.Ignore };
-        dim.SetAnchorsPreset(Control.LayoutPreset.FullRect);
-        layer.AddChild(dim);
-
-        var center = new CenterContainer();
+        var center = new CenterContainer { Visible = false, MouseFilter = Control.MouseFilterEnum.Ignore };
         center.SetAnchorsPreset(Control.LayoutPreset.FullRect);
-        layer.AddChild(center);
 
-        var panel = new PanelContainer { CustomMinimumSize = new Vector2(560, 0) };
-        panel.AddThemeStyleboxOverride("panel", PanelStyle());
-        PanelLight.Attach(panel, Ui.PanelRadius);
-        center.AddChild(panel);
+        var column = new VBoxContainer { CustomMinimumSize = new Vector2(MenuWidth, 0) };
+        column.AddThemeConstantOverride("separation", 8);
+        center.AddChild(BuildPanel(column, 14 - Ui.SelectionRoom, 16));
 
-        var column = new VBoxContainer();
-        column.AddThemeConstantOverride("separation", 10);
-        panel.AddChild(column);
+        gameNameLabel = Ui.Label("", variation: "TitleLabel");
+        sessionLabel = Ui.Label("", 22);
+        statusLabel = Ui.Label("", 22);
 
-        var caption = new Label { Text = "RomBox", ThemeTypeVariation = "CaptionLabel" };
-        column.AddChild(caption);
+        itemsColumn = new VBoxContainer { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill };
+        itemsColumn.AddThemeConstantOverride("separation", 5);
 
-        gameNameLabel = new Label { AutowrapMode = TextServer.AutowrapMode.WordSmart };
-        gameNameLabel.AddThemeFontSizeOverride("font_size", 32);
-        column.AddChild(gameNameLabel);
+        var prompts = new HBoxContainer();
+        prompts.AddThemeConstantOverride("separation", 28);
+        prompts.AddChild(Ui.Hint("Select", "Select", 22));
+        prompts.AddChild(Ui.Hint("Back", "Back", 22));
 
-        sessionLabel = new Label { AutowrapMode = TextServer.AutowrapMode.WordSmart, Visible = false };
-        sessionLabel.AddThemeFontSizeOverride("font_size", 22);
-        column.AddChild(sessionLabel);
+        AddText(column, gameNameLabel);
+        AddText(column, sessionLabel);
+        column.AddChild(Ui.Pad(itemsColumn, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom));
+        AddText(column, statusLabel);
+        column.AddChild(Ui.Pad(prompts, TextInset, 6, TextInset, 0));
+        return center;
+    }
 
-        column.AddChild(new Control { CustomMinimumSize = new Vector2(0, 8) });
-
-        selectedStyle = new StyleBoxFlat { BgColor = new Color(Appearance.Accent, 0.18f), BorderColor = Appearance.Accent, AntiAliasing = true };
-        selectedStyle.SetBorderWidthAll(2);
-        selectedStyle.SetCornerRadiusAll(10);
-        selectedStyle.SetContentMarginAll(14);
-        unselectedStyle = new StyleBoxFlat { BgColor = new Color(0, 0, 0, 0), AntiAliasing = true };
-        unselectedStyle.SetCornerRadiusAll(10);
-        unselectedStyle.SetContentMarginAll(14);
-
-        itemsColumn = new VBoxContainer();
-        itemsColumn.AddThemeConstantOverride("separation", 10);
-        column.AddChild(itemsColumn);
-
-        column.AddChild(new Control { CustomMinimumSize = new Vector2(0, 8) });
-
-        statusLabel = new Label { AutowrapMode = TextServer.AutowrapMode.WordSmart, Visible = false };
-        statusLabel.AddThemeFontSizeOverride("font_size", 22);
-        column.AddChild(statusLabel);
-
-        var help = new Label { Text = "A: choose     B: back to the game", ThemeTypeVariation = "CaptionLabel" };
-        column.AddChild(help);
-        return layer;
+    private static void AddText(Container column, Label label)
+    {
+        label.AutowrapMode = TextServer.AutowrapMode.WordSmart;
+        label.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
+        column.AddChild(Ui.Pad(label, TextInset, 0, TextInset, 0));
     }
 
     private void AddItem(string text, Action action)
     {
-        var button = new Button { Text = text, Alignment = HorizontalAlignment.Left, FocusMode = Control.FocusModeEnum.None };
-        button.AddThemeFontSizeOverride("font_size", 28);
+        Button button = Ui.Button(text);
+        button.Alignment = HorizontalAlignment.Left;
+        button.FocusMode = Control.FocusModeEnum.None;
         itemsColumn.AddChild(button);
         items.Add(button);
         itemActions.Add(action);
@@ -994,7 +1026,7 @@ public partial class GameOverlay : Node
 
         // The menu steps aside while the picture is taken.
         isBusy = true;
-        menu.Visible = false;
+        HideMenu();
         Conceal();
         await ToSignal(GetTree().CreateTimer(ScreenshotSettleSeconds), SceneTreeTimer.SignalName.Timeout);
 
@@ -1008,6 +1040,8 @@ public partial class GameOverlay : Node
             return;
         }
 
+        PictureTheGame(gameWindow.Value.Bounds);
+        shade.Color = MenuShade;
         menu.Visible = true;
         Reveal(gameWindow.Value.Bounds, takeFocus: true);
         ShowStatus(savedTo != null ? "Screenshot saved in RomBox's screenshots folder." : "The screenshot didn't work.");
