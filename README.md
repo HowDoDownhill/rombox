@@ -262,8 +262,8 @@ choose in the game. It works with:
   so it suits players who live near each other.
 - **PSP games with an Ad Hoc mode.** Everyone needs their own copy of the game and PPSSPP 2.0 or
   newer. Up to 16 players, if the game allows it.
-- **Ports with LAN play.** Mario Kart World and Halo 3 have it. Every player needs the port, built
-  from their own copy, in the same version.
+- **Ports with LAN play.** Mario Kart World, Halo: Combat Evolved, Halo 3 and MechAssault have it.
+  Every player needs the port, built from their own copy, in the same version.
 
 **Friends.** **Start > Friends** shows who else on your RomM server is using RomBox: who is online, what
 they play and who is hosting. Choose a friend who is hosting to send a request to join. They

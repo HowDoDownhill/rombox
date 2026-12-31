@@ -1,3 +1,10 @@
+RomBox - Version 1.6.45 Changelog
+
+✨ New Features
+
+    Halo LAN Play: The Halo: Combat Evolved port can be played over the lobby. Set Mode to LAN, and everyone picks System Link in the game. Everyone needs RomBox 1.6.45 or newer and the same version of the port.
+    MechAssault LAN Play: The MechAssault port can be played over the lobby, on Windows and Linux. Set Mode to LAN, and everyone picks LAN / Virtual LAN in the game. Everyone needs RomBox 1.6.44 or newer and the same version of the port.
+
 RomBox - Version 1.6.44 Changelog
 
 ✨ New Features
