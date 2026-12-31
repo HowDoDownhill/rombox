@@ -225,7 +225,9 @@ back to an earlier one. If a save changed on two devices, the newer one is kept 
 stays in RomM's history.
 With RomM 5.5 or later, a game whose only save on RomM came from a different emulator gets that
 save converted for yours the first time you play it, on the systems RomM can convert (Game Boy,
-GBA, DS, Mega Drive, Master System, 32X and others).
+GBA, DS, PS1, PSP, 3DS, Mega Drive, Master System, 32X and others). PSP saves also move between
+PPSSPP and RetroArch. DuckStation finds a converted save only when the game's file name matches
+DuckStation's own title for the game.
 
 **BIOS files** are downloaded from RomM's firmware section. With a local library, put them in the
 `bios` folder under the system's name. If a system has more than one, choose it from
@@ -258,6 +260,8 @@ choose in the game. It works with:
 - **GameCube games with a LAN mode:** Mario Kart: Double Dash, Kirby Air Ride and 1080 Avalanche.
   Everyone needs their own copy of the game and Dolphin. Double Dash wants a very quick connection,
   so it suits players who live near each other.
+- **PSP games with an Ad Hoc mode.** Everyone needs their own copy of the game and PPSSPP 2.0 or
+  newer. Up to 16 players, if the game allows it.
 - **Ports with LAN play.** Mario Kart World is the first one. Every player needs the port, built from
   their own copy, in the same version.
 

@@ -287,6 +287,14 @@ adapter on, for that game only, and carries the traffic between the players. The
 the game's menu. Dolphin's adapter normally needs the XLink Kai program; RomBox takes its place, so
 there is nothing to install. All players need RomBox 1.6.42 or newer.
 
+### PSP LAN games (PPSSPP)
+
+PSP games with an Ad Hoc mode can be played over the lobby. Host a session, set **Mode** in the lobby to
+**LAN** and choose the game. RomBox starts PPSSPP for everyone with its ad hoc settings filled in, for
+that game only, and the host's PPSSPP runs the ad hoc server. Then choose Ad Hoc in the game's menu.
+PPSSPP doesn't save setting changes made during a LAN game. All players need RomBox 1.6.43 or newer
+and PPSSPP 2.0 or newer.
+
 ### Wii Bluetooth adapter (Dolphin)
 
 **Use a Wii Bluetooth Adapter for Wii Remotes** hands a USB Bluetooth adapter to Dolphin, such as

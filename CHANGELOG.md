@@ -1,3 +1,20 @@
+RomBox - Version 1.6.43 Changelog
+
+✨ New Features
+
+    PSP LAN Play: Set Mode in the lobby to LAN to play PSP games that have an Ad Hoc mode with other players. Everyone needs RomBox 1.6.43, PPSSPP 2.0 or newer and their own copy of the game. Choose Ad Hoc in the game's menu.
+
+🔧 Changes
+
+    Ports and PC Games: The in-game menu shows the game's name, friends see what you're playing, and screenshots are saved under the game's own name.
+    Upload Saves Now: If your save hasn't changed, the message says there's nothing new to upload.
+
+🐛 Fixes
+
+    PSP and 3DS Saves From Another Emulator: PSP saves now move between PPSSPP and RetroArch, and converted PSP and 3DS saves go where the emulator reads them. 3DS saves can arrive before Azahar's first start.
+    Saves From Another Emulator: melonDS and DuckStation now get a game's save when RomM only has one from another emulator. This needs RomM 5.5 or later. DuckStation finds the save only when the game's file name matches its own title for the game.
+    mGBA: Turning off Start in Fullscreen opens games in a window.
+
 RomBox - Version 1.6.42 Changelog
 
 ✨ New Features
