@@ -364,9 +364,29 @@ public class ButtonMapper
             : $"{target}:{(goesUp ? "+" : "-")}a{axis}";
     }
 
+    private static readonly (string Target, int Direction)[] HatDirections = { ("dpup", 1), ("dpright", 2), ("dpdown", 4), ("dpleft", 8) };
+
+    // The D-pad directions the player skipped, on the hat that has the others. A guitar only has up and
+    // down, and a line with half a hat lost the whole D-pad in Steam.
+    private IEnumerable<string> RestOfHat()
+    {
+        List<string> used = bindings.Where(binding => binding != null).ToList();
+        List<string> onHat = used.Where(binding => binding.StartsWith("dp") && binding.Contains(":h")).ToList();
+        string hat = onHat.Count == 0 ? null : InputOf(onHat[0]).Split('.')[0];
+
+        // A hat that is turned or shared with something else stays as the player made it.
+        if (hat == null || onHat.Any(binding => !HatDirections.Any(place => binding == $"{place.Target}:{hat}.{place.Direction}")))
+        {
+            return Array.Empty<string>();
+        }
+
+        return HatDirections.Where(place => !used.Any(binding => binding.StartsWith(place.Target + ":") || InputOf(binding) == $"{hat}.{place.Direction}"))
+            .Select(place => $"{place.Target}:{hat}.{place.Direction}");
+    }
+
     public string MappingLine(string guid, string name)
     {
         string platform = OperatingSystem.IsWindows() ? "Windows" : OperatingSystem.IsMacOS() ? "Mac OS X" : "Linux";
-        return $"{ControllerMappings.PlainGuid(guid)},{name.Replace(',', ' ').Trim()},{string.Join(",", bindings.Where(binding => binding != null))},platform:{platform},";
+        return $"{ControllerMappings.PlainGuid(guid)},{name.Replace(',', ' ').Trim()},{string.Join(",", bindings.Where(binding => binding != null).Concat(RestOfHat()))},platform:{platform},";
     }
 }
