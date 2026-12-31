@@ -36,7 +36,8 @@ public sealed class StreamBrowserGuests : IDisposable
         {
             try
             {
-                return WebTransportListener.IsSupported;
+                // MsQuic opens its port on every address, whatever it is asked for.
+                return !TestPorts.IsLocalOnly && WebTransportListener.IsSupported;
             }
             catch (Exception)
             {
