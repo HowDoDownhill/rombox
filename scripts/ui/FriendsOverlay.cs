@@ -133,6 +133,12 @@ public partial class FriendsOverlay : Overlay
 
         var dot = new Panel { CustomMinimumSize = new Vector2(14, 14), SizeFlagsVertical = SizeFlags.ShrinkCenter, MouseFilter = MouseFilterEnum.Ignore };
         dot.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(DotColour(friend.State), Ui.Rounded(7))));
+        // The hosting dot has the accent colour, which a selected row can be filled with.
+        if (friend.State != FriendState.Hosting)
+        {
+            Ui.KeepColors(dot);
+        }
+
         line.AddChild(dot);
 
         Label name = Ui.Label(friend.Name, 28, variation: BoldText.Label);

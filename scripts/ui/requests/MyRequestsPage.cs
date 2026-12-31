@@ -252,6 +252,7 @@ public partial class MyRequestsPage : Control
             frame.AddChild(initial);
             frame.MoveChild(initial, 0);
             Ui.Fill(initial);
+            Ui.KeepColors(frame);
             row.AddChild(frame);
 
             var game = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill, Alignment = BoxContainer.AlignmentMode.Center, MouseFilter = MouseFilterEnum.Ignore };
@@ -266,7 +267,9 @@ public partial class MyRequestsPage : Control
             var facts = new VBoxContainer { CustomMinimumSize = new Vector2(400, 0), Alignment = BoxContainer.AlignmentMode.Center, MouseFilter = MouseFilterEnum.Ignore };
             facts.AddThemeConstantOverride("separation", 8);
             RequestState state = panel.StateOf(record);
-            facts.AddChild(Fact("Status", RequestStatus.Pill(state, 19)));
+            Control pill = RequestStatus.Pill(state, 19);
+            Ui.KeepColors(pill);
+            facts.AddChild(Fact("Status", pill));
             if (record.CreatedAt.HasValue) facts.AddChild(Fact("Requested", RequestUi.Text(record.CreatedAt.Value.ToLocalTime().ToString("MMMM d, yyyy"), 21)));
             if (record.UpdatedAt.HasValue && record.CreatedAt.HasValue && (record.UpdatedAt.Value - record.CreatedAt.Value).TotalMinutes > 1)
             {
