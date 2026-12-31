@@ -712,7 +712,7 @@ public partial class SaveSyncManager : Node
     }
 
     // Per platform: the layouts RomM can convert saves to, or null when it can't convert them.
-    private readonly Dictionary<string, HashSet<string>> saveLayoutsByPlatform = new Dictionary<string, HashSet<string>>();
+    private readonly Dictionary<string, Dictionary<string, RomMAPI.SaveLayout>> saveLayoutsByPlatform = new Dictionary<string, Dictionary<string, RomMAPI.SaveLayout>>();
 
     // When RomM has saves for this game only from other emulators, RomM 5.5 can convert the newest
     // one into the files this emulator reads. A file already on this device is never replaced.
@@ -742,7 +742,7 @@ public partial class SaveSyncManager : Node
             return;
         }
 
-        string layoutId = await ChooseSaveLayout(game.System.Slug);
+        (string layoutId, Dictionary<string, string> options) = await ChooseSaveLayout(game.System.Slug);
 
         if (layoutId == null)
         {
@@ -751,7 +751,7 @@ public partial class SaveSyncManager : Node
 
         int saveId = saveIdProperty.GetInt32();
         string sourceEmulator = newestOtherSave.TryGetProperty("emulator", out JsonElement emulatorProperty) ? emulatorProperty.GetString() : "another emulator";
-        RomMAPI.ConvertedSave converted = await appInstance.rommApi.DownloadConvertedSaveAsync(saveId, layoutId);
+        RomMAPI.ConvertedSave converted = await appInstance.rommApi.DownloadConvertedSaveAsync(saveId, layoutId, options);
 
         if (converted == null || converted.Content == null)
         {
@@ -783,18 +783,22 @@ public partial class SaveSyncManager : Node
     }
 
     // RetroArch takes the layout of its selected core, or the plain libretro one. A standalone
-    // emulator takes <name>_standalone. Anything else gets no conversion.
-    private async Task<string> ChooseSaveLayout(string platformSlug)
+    // emulator takes <name>_standalone. RomM uses the plain name for one without a RetroArch core
+    // of that name, such as duckstation. Where it lists both, the plain name is the core's. A name
+    // RomM doesn't list is never asked for, because RomM answers it with a RetroArch file.
+    private async Task<(string LayoutId, Dictionary<string, string> Options)> ChooseSaveLayout(string platformSlug)
     {
-        if (!saveLayoutsByPlatform.TryGetValue(platformSlug, out HashSet<string> layouts))
+        var noOptions = new Dictionary<string, string>();
+
+        if (!saveLayoutsByPlatform.TryGetValue(platformSlug, out Dictionary<string, RomMAPI.SaveLayout> layouts))
         {
-            layouts = await appInstance.rommApi.GetSimpleSaveLayoutsAsync(platformSlug);
+            layouts = await appInstance.rommApi.GetSaveLayoutsAsync(platformSlug);
             saveLayoutsByPlatform[platformSlug] = layouts;
         }
 
         if (layouts == null || layouts.Count == 0)
         {
-            return null;
+            return (null, noOptions);
         }
 
         string emulatorName = appInstance.emulatorManager.GetMappedEmulator(platformSlug);
@@ -802,18 +806,44 @@ public partial class SaveSyncManager : Node
 
         if (emulatorMetadata == null)
         {
-            return null;
+            return (null, noOptions);
         }
 
         string selectedCore = appInstance.emulatorManager.ResolveSelectedCore(emulatorMetadata, platformSlug);
 
         if (selectedCore != null)
         {
-            return layouts.Contains(selectedCore) ? selectedCore : layouts.Contains(LibretroLayout) ? LibretroLayout : null;
+            return (new[] { selectedCore, LibretroLayout }.FirstOrDefault(id => layouts.TryGetValue(id, out RomMAPI.SaveLayout found) && found.IsSimple), noOptions);
         }
 
-        string standaloneLayout = emulatorMetadata.SaveOwnerName(emulatorName).ToLowerInvariant() + "_standalone";
-        return layouts.Contains(standaloneLayout) ? standaloneLayout : null;
+        string plainName = emulatorMetadata.SaveOwnerName(emulatorName).ToLowerInvariant();
+        string layoutId = new[] { plainName + "_standalone", plainName }.FirstOrDefault(layouts.ContainsKey);
+
+        if (layoutId == null || layouts[layoutId].NeedsMore)
+        {
+            return (null, noOptions);
+        }
+
+        // RomM names the files by the emulator's settings, so each one that matters has to be a
+        // setting RomBox fixes itself.
+        var options = new Dictionary<string, string>();
+
+        foreach ((string key, string assumed) in layouts[layoutId].Options)
+        {
+            string value = emulatorMetadata.FixedSettingValue(key);
+
+            if (!string.IsNullOrEmpty(value))
+            {
+                options[key] = value;
+            }
+
+            else if (assumed != "")
+            {
+                return (null, noOptions);
+            }
+        }
+
+        return (layoutId, options);
     }
 
     private const string LibretroLayout = "libretro";
@@ -855,7 +885,8 @@ public partial class SaveSyncManager : Node
         }
     }
 
-    // A path from the server, kept inside the saves directory.
+    // A path from the server, kept inside the saves directory. For some emulators RomM starts it
+    // with the saves directory's own name, such as memcards/ for DuckStation.
     private static string ResolveInsideSavesDir(string savesDir, string relativePath)
     {
         if (string.IsNullOrWhiteSpace(relativePath) || Path.IsPathRooted(relativePath))
@@ -864,6 +895,13 @@ public partial class SaveSyncManager : Node
         }
 
         string root = Path.GetFullPath(savesDir).TrimEnd(Path.DirectorySeparatorChar) + Path.DirectorySeparatorChar;
+        string ownName = Path.GetFileName(root.TrimEnd(Path.DirectorySeparatorChar)) + "/";
+
+        if (relativePath.StartsWith(ownName, StringComparison.OrdinalIgnoreCase))
+        {
+            relativePath = relativePath[ownName.Length..];
+        }
+
         string targetPath = Path.GetFullPath(Path.Combine(savesDir, relativePath));
         return targetPath.StartsWith(root, StringComparison.OrdinalIgnoreCase) ? targetPath : null;
     }

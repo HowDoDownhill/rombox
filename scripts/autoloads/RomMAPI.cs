@@ -820,10 +820,21 @@ public partial class RomMAPI : Node
         return false;
     }
 
+    // One way RomM can write a converted save.
+    public class SaveLayout
+    {
+        // It needs a user profile, or a file the game already made.
+        public bool NeedsMore;
+        // The emulator settings the files depend on, with the value RomM assumes for each.
+        // An empty value means RomM can do without it.
+        public readonly Dictionary<string, string> Options = new Dictionary<string, string>();
+
+        public bool IsSimple => !NeedsMore && Options.Count == 0;
+    }
+
     // The save layouts RomM 5.5 can convert a platform's saves to, by the id its content route
-    // takes as `core`. Layouts that need core options, a profile or an existing file are left
-    // out. Null when the server can't convert this platform's saves, or predates conversion.
-    public async Task<HashSet<string>> GetSimpleSaveLayoutsAsync(string platformSlug)
+    // takes as `core`. Null when the server can't convert this platform's saves, or predates conversion.
+    public async Task<Dictionary<string, SaveLayout>> GetSaveLayoutsAsync(string platformSlug)
     {
         try
         {
@@ -835,21 +846,41 @@ public partial class RomMAPI : Node
             }
 
             using JsonDocument layouts = JsonDocument.Parse(await response.Content.ReadAsStringAsync());
-            var simpleLayouts = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+            var layoutsById = new Dictionary<string, SaveLayout>(StringComparer.OrdinalIgnoreCase);
 
             foreach (JsonElement layout in layouts.RootElement.EnumerateArray())
             {
-                bool needsMore = (layout.TryGetProperty("options", out JsonElement options) && options.ValueKind == JsonValueKind.Array && options.GetArrayLength() > 0)
-                    || (layout.TryGetProperty("profiles", out JsonElement profiles) && profiles.ValueKind == JsonValueKind.True)
-                    || (layout.TryGetProperty("needs_existing", out JsonElement needsExisting) && needsExisting.ValueKind == JsonValueKind.True);
-
-                if (!needsMore && layout.TryGetProperty("id", out JsonElement id) && id.ValueKind == JsonValueKind.String)
+                if (!layout.TryGetProperty("id", out JsonElement id) || id.ValueKind != JsonValueKind.String)
                 {
-                    simpleLayouts.Add(id.GetString());
+                    continue;
                 }
+
+                var saveLayout = new SaveLayout
+                {
+                    NeedsMore = (layout.TryGetProperty("profiles", out JsonElement profiles) && profiles.ValueKind == JsonValueKind.True)
+                        || (layout.TryGetProperty("needs_existing", out JsonElement needsExisting) && needsExisting.ValueKind == JsonValueKind.True)
+                };
+
+                if (layout.TryGetProperty("options", out JsonElement options) && options.ValueKind == JsonValueKind.Array)
+                {
+                    foreach (JsonElement option in options.EnumerateArray())
+                    {
+                        if (option.TryGetProperty("key", out JsonElement key) && key.ValueKind == JsonValueKind.String)
+                        {
+                            saveLayout.Options[key.GetString()] = option.TryGetProperty("default", out JsonElement assumed) && assumed.ValueKind == JsonValueKind.String ? assumed.GetString() : "";
+                        }
+
+                        else
+                        {
+                            saveLayout.NeedsMore = true;
+                        }
+                    }
+                }
+
+                layoutsById[id.GetString()] = saveLayout;
             }
 
-            return simpleLayouts;
+            return layoutsById;
         }
 
         catch (Exception exception)
@@ -868,11 +899,12 @@ public partial class RomMAPI : Node
 
     // A save converted by the server for one layout: one file named by X-Save-Path, or a zip of
     // several. Null when the server can't convert it.
-    public async Task<ConvertedSave> DownloadConvertedSaveAsync(int saveId, string layoutId)
+    public async Task<ConvertedSave> DownloadConvertedSaveAsync(int saveId, string layoutId, Dictionary<string, string> options)
     {
         try
         {
-            using HttpResponseMessage response = await httpClient.GetAsync($"{apiHostUrl}/api/saves/{saveId}/content?core={Uri.EscapeDataString(layoutId)}");
+            string optionQuery = string.Concat(options.Select(option => "&option=" + Uri.EscapeDataString($"{option.Key}:{option.Value}")));
+            using HttpResponseMessage response = await httpClient.GetAsync($"{apiHostUrl}/api/saves/{saveId}/content?core={Uri.EscapeDataString(layoutId)}{optionQuery}");
 
             if (!response.IsSuccessStatusCode)
             {

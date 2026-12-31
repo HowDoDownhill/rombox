@@ -674,6 +674,14 @@ public class EmulatorMeta
         return string.IsNullOrEmpty(SharesSavesWith) ? emulatorName : SharesSavesWith;
     }
 
+    // The value RomBox writes for one of the emulator's settings at every start. Null for a setting
+    // the player chooses, or one RomBox leaves alone.
+    public string FixedSettingValue(string configKey)
+    {
+        string operatingSystem = OS.GetName().ToLower();
+        return SettingsFields?.Find(field => field.Type == "hidden" && field.AppliesTo(operatingSystem) && field.ResolveConfigKey(operatingSystem) == configKey)?.DefaultValueString;
+    }
+
     // Xenia: before each launch, make sure a profile exists and is signed in, so the game starts
     // without asking for one and its saves have a known folder.
     [JsonPropertyName("xenia_profile")]

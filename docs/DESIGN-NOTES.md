@@ -2175,9 +2175,22 @@ not count as new progress.
 RomM 5.5 (sigil) converts a stored save into the files one core reads:
 `GET /api/saves/{id}/content?core=<layout>` returns one file named by `X-Save-Path`, or a zip of
 several. `GET /api/saves/layouts?platform=<slug>` lists the layouts. Most need nothing more. The
-ones with `options`, `profiles` or `needs_existing` need extra parameters, so RomBox leaves them
-out. RetroArch takes its selected core's layout when RomM has one, else `libretro`. A standalone
-emulator takes `<name>_standalone`, such as `mgba_standalone`. Anything else gets no conversion.
+ones with `profiles` or `needs_existing` need extra parameters, so RomBox leaves them out.
+RetroArch takes its selected core's layout when RomM has one without `options`, else `libretro`.
+
+A standalone emulator takes `<name>_standalone`, such as `mgba_standalone`. RomM uses the plain name
+for `melonds`, `duckstation` and, from 5.6, `gopher64`. Where RomM lists both, such as `pcsx2` and
+`pcsx2_standalone`, the plain name is the RetroArch core's, so it only counts when the other is
+missing. A layout RomM doesn't list is never asked for: RomM 5.5.2 answers an unknown `core` with
+the `libretro` file.
+
+A standalone layout with `options` is used when RomBox itself fixes every option that has a default
+(a `hidden` setting in the emulator's meta.json). It sends the value as `option=<key>:<value>`. That
+is DuckStation's `Card1Type`. PCSX2, Dolphin and Flycast stay out. DuckStation names a card after its
+own game database's title, so a converted card is only found when the ROM's file name matches it.
+
+`X-Save-Path` and zip paths can start with the emulator's save folder, such as `memcards/` or
+`saves/`. RomBox drops that part when the saves directory has the same name.
 
 The conversion runs before launch only when no server save belongs to this emulator, untagged ones
 included: those are pre-tagging data that downloads as it is. It takes the newest save tagged with
