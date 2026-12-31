@@ -39,10 +39,28 @@ public class MainSceneSettingsHandler
 
         if (sectionName != null && FocusNavEntry(sectionName))
         {
+            ShowSelectedSection();
             return;
         }
 
         CycleFocusInContainer(mainScene.settingsSectionsTree, 0);
+        ShowSelectedSection();
+    }
+
+    // The list scrolls to its selected entry before it has its size. With a large interface size it
+    // then stands past the entry, so it scrolls again once everything is in place.
+    private async void ShowSelectedSection()
+    {
+        await mainScene.ToSignal(mainScene.GetTree(), SceneTree.SignalName.ProcessFrame);
+        await mainScene.ToSignal(mainScene.GetTree(), SceneTree.SignalName.ProcessFrame);
+
+        Control selected = mainScene.GetViewport().GuiGetFocusOwner();
+
+        if (selected != null && mainScene.settingsSectionsTree.IsAncestorOf(selected)
+            && mainScene.settingsSectionsTree.GetParent()?.GetParent() is ScrollContainer scroll)
+        {
+            scroll.EnsureControlVisible(selected);
+        }
     }
 
     // Opens the settings screen on one page, such as a system's.
