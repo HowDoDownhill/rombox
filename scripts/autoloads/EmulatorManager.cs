@@ -3252,6 +3252,7 @@ public partial class EmulatorManager : Node
             : $"Setting up {record.ProjectName}: {plan.PrepareLabel.TrimEnd('.')}.";
         RecompSetupName = record.ProjectName;
         RecompSetupId = record.Id;
+        startingBuildRecompId = null;
         RecompSetupGameId = game.Id;
         RecompSetupEntryName = SetupEntryName(record.ProjectName);
         recompSetupStopped = false;
@@ -3334,6 +3335,9 @@ public partial class EmulatorManager : Node
     private readonly List<WaitingBuild> waitingBuilds = new List<WaitingBuild>();
     private bool isStartingQueuedBuild;
 
+    // The build that was just taken out of the line and has not begun yet.
+    private string startingBuildRecompId;
+
     // The names of the builds in line, first one first. The one that runs isn't among them.
     public List<string> WaitingBuildNames => waitingBuilds.Select(build => build.EntryName).ToList();
 
@@ -3344,6 +3348,7 @@ public partial class EmulatorManager : Node
     public bool IsRecompBuildInLine(string recompId)
     {
         return string.Equals(RecompSetupId, recompId, StringComparison.OrdinalIgnoreCase)
+            || (startingBuildRecompId != null && string.Equals(startingBuildRecompId, recompId, StringComparison.OrdinalIgnoreCase))
             || waitingBuilds.Any(build => string.Equals(build.RecompId, recompId, StringComparison.OrdinalIgnoreCase));
     }
 
@@ -3411,6 +3416,7 @@ public partial class EmulatorManager : Node
         {
             waitingBuilds.Remove(next);
             isStartingQueuedBuild = true;
+            startingBuildRecompId = next.RecompId;
             RunQueuedBuild(next);
             BuildQueueChanged?.Invoke();
         }
@@ -3471,6 +3477,7 @@ public partial class EmulatorManager : Node
             }
 
             isStartingQueuedBuild = false;
+            startingBuildRecompId = null;
             EmitSignal(SignalName.EmulatorLaunchStateChanged);
             BuildQueueChanged?.Invoke();
         }

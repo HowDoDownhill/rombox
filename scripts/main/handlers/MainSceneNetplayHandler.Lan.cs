@@ -15,6 +15,7 @@ public partial class MainSceneNetplayHandler
 {
     private const string LanSelectionPrefix = "lan:";
     private const string NeedsGame = "Needs game";
+    private const string NeedsBuild = "Needs to build";
     private const string LanStartPrefix = "lan|";
 
     // --lan-subnet=2 gives this copy addresses of its own, for a test with two copies on one PC.
@@ -189,7 +190,7 @@ public partial class MainSceneNetplayHandler
             return NeedsGame;
         }
 
-        return plan.Prepare != null ? $"Needs to build {name}" : null;
+        return plan.Prepare != null ? $"{NeedsBuild} {name}" : null;
     }
 
     private async void StartHostedLanGame()

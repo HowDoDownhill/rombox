@@ -69,6 +69,7 @@ public partial class MainSceneNetplayHandler
         {
             appInstance.emulatorManager.EmulatorInstallationCompleted += OnEmulatorInstallationCompleted;
             appInstance.emulatorManager.EmulatorLaunchStateChanged += OnEmulatorLaunchStateChanged;
+            appInstance.emulatorManager.BuildQueueChanged += ReportPreparednessIfInLobby;
         }
 
         appInstance.netplayDiscovery?.StartListening();
@@ -106,6 +107,7 @@ public partial class MainSceneNetplayHandler
         {
             appInstance.emulatorManager.EmulatorInstallationCompleted -= OnEmulatorInstallationCompleted;
             appInstance.emulatorManager.EmulatorLaunchStateChanged -= OnEmulatorLaunchStateChanged;
+            appInstance.emulatorManager.BuildQueueChanged -= ReportPreparednessIfInLobby;
         }
     }
 
@@ -1379,6 +1381,9 @@ public partial class MainSceneNetplayHandler
         return waiting.Count == 1 ? $"Waiting for {waiting[0].Username}" : waiting.Count > 1 ? $"Waiting for {waiting.Count} players" : "Waiting for players";
     }
 
+    // False while the selected main button can't be pressed, such as during a download.
+    public bool CanSelect => IsBrowsingForLobbyGame || !lobbyView.Action.Disabled || mainScene.GetViewport().GuiGetFocusOwner() != lobbyView.Action;
+
     // What A does on the selected row, for the footer.
     public string DescribeSelect()
     {
@@ -1403,6 +1408,7 @@ public partial class MainSceneNetplayHandler
         if (IsLobbyVisible && mainScene.actionBtn != null)
         {
             mainScene.actionBtn.Text = DescribeSelect();
+            mainScene.actionBtn.Disabled = !CanSelect;
         }
     }
 

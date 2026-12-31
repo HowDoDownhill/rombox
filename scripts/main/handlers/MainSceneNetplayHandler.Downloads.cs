@@ -63,6 +63,19 @@ public partial class MainSceneNetplayHandler
     {
         share = 0;
 
+        if (IsLanSelection && LanPortId is { Length: > 0 } portId && appInstance.emulatorManager.IsRecompBuildInLine(portId))
+        {
+            EmulatorManager emulators = appInstance.emulatorManager;
+
+            if (!string.Equals(emulators.RecompSetupId, portId, StringComparison.OrdinalIgnoreCase))
+            {
+                return "Waiting to build";
+            }
+
+            share = emulators.RecompSetupPercent / 100f;
+            return share > 0 ? $"Building {emulators.RecompSetupPercent / step * step}%" : "Building";
+        }
+
         // Another game may have been picked since.
         string name = lobbyDownloads.Keys.FirstOrDefault(IsStillForLobbyGame);
 
@@ -113,6 +126,20 @@ public partial class MainSceneNetplayHandler
         return game != null && appInstance.Library.Has(LibraryFeatures.Downloads) && !mainScene.GameListHandler.CheckIfGameIsDownloaded(game) ? game : null;
     }
 
+    // The installed port that still has to be built on this PC, and isn't being built already.
+    private RecompInstallRecord FindPortToBuild(out Game game)
+    {
+        game = null;
+
+        if (!IsLanSelection || DescribeLanProblem()?.StartsWith(NeedsBuild) != true || appInstance.emulatorManager.IsRecompBuildInLine(LanPortId))
+        {
+            return null;
+        }
+
+        game = ResolveLanGame();
+        return RecompInstaller.ReadRecord(appInstance.configManager, LanPortId);
+    }
+
     // The main button gets what this player lacks for a LAN game. False when there is nothing to get.
     private bool ShowLanInstall()
     {
@@ -125,6 +152,12 @@ public partial class MainSceneNetplayHandler
         if (FindGameToDownload() is Game game)
         {
             lobbyView.ShowAction($"Download {game.Name}", true);
+            return true;
+        }
+
+        if (FindPortToBuild(out _) is RecompInstallRecord installed)
+        {
+            lobbyView.ShowAction($"Build {installed.ProjectName}", true);
             return true;
         }
 
@@ -147,6 +180,12 @@ public partial class MainSceneNetplayHandler
         if (FindGameToDownload() is Game game)
         {
             mainScene.DownloadHandler.DownloadGame(game);
+            return true;
+        }
+
+        if (FindPortToBuild(out Game builtGame) is RecompInstallRecord installed)
+        {
+            _ = mainScene.BuildRecompForLobby(builtGame, installed.Id);
             return true;
         }
 

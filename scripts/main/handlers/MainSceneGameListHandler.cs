@@ -1904,7 +1904,7 @@ public partial class MainSceneGameListHandler
             if (isInLobby)
             {
                 mainScene.actionBtn.Text = mainScene.NetplayHandler.DescribeSelect();
-                mainScene.actionBtn.Disabled = false;
+                mainScene.actionBtn.Disabled = !mainScene.NetplayHandler.CanSelect;
             }
 
             else
