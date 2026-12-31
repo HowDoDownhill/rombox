@@ -1,0 +1,155 @@
+using System;
+using System.Collections.Generic;
+using System.Linq;
+
+// What this player still downloads for the lobby's game: the game itself, its port or its emulator.
+// The main button shows it, and the player's row tells everyone else.
+public partial class MainSceneNetplayHandler
+{
+    // The other players hear about it in steps, so a download doesn't fill the lobby's connection.
+    private const int PreparednessStep = 5;
+
+    // The share done, 0 to 1, by the name each download has in Installs.
+    private readonly Dictionary<string, float> lobbyDownloads = new Dictionary<string, float>();
+    private int shownDownloadPercent = -1;
+    private int reportedDownloadPercent = -1;
+
+    private void OnLobbyDownloadProgress(string fileName, long currentBytes, long totalBytes, string gameId)
+    {
+        if (!IsLobbyVisible || !IsForLobbyGame(fileName, gameId))
+        {
+            return;
+        }
+
+        float share = totalBytes > 0 ? Math.Clamp((float)currentBytes / totalBytes, 0f, 1f) : 0f;
+        bool isNew = !lobbyDownloads.ContainsKey(fileName);
+        lobbyDownloads[fileName] = share;
+        int percent = (int)(share * 100);
+
+        if (isNew || percent / PreparednessStep != reportedDownloadPercent / PreparednessStep)
+        {
+            reportedDownloadPercent = percent;
+            shownDownloadPercent = percent;
+            ReportPreparednessIfInLobby();
+        }
+        else if (percent != shownDownloadPercent)
+        {
+            shownDownloadPercent = percent;
+            RefreshLobbyActionButton();
+        }
+    }
+
+    private bool IsForLobbyGame(string fileName, string gameId)
+    {
+        Game game = ResolveSelectedLobbyGame() ?? (IsLanSelection ? ResolveLanGame() : null);
+
+        if (game != null && gameId == game.Id.ToString())
+        {
+            return true;
+        }
+
+        if (IsLanSelection)
+        {
+            return fileName == RecompLibrary.FindCatalogEntry(LanPortId)?.ProjectName;
+        }
+
+        return IsHostingLobby && game != null && fileName == ResolveEmulatorDisplayName(ResolveLobbyGameAction()?.EmulatorName);
+    }
+
+    private bool IsHostingLobby => appInstance.netplayLobby?.IsHosting == true;
+
+    // Null when nothing for this game is on its way. step rounds the percentage down.
+    private string DescribeLobbyDownload(out float share, int step = 1)
+    {
+        share = 0;
+
+        // Another game may have been picked since.
+        string name = lobbyDownloads.Keys.FirstOrDefault(IsStillForLobbyGame);
+
+        if (name == null)
+        {
+            return null;
+        }
+
+        share = lobbyDownloads[name];
+
+        if (appInstance.downloadManager.IsWaiting(name))
+        {
+            return "Waiting to download";
+        }
+
+        return share >= 1 ? "Installing" : $"Downloading {(int)(share * 100) / step * step}%";
+    }
+
+    private bool IsStillForLobbyGame(string name)
+    {
+        string gameId = (ResolveSelectedLobbyGame() ?? (IsLanSelection ? ResolveLanGame() : null))?.Id.ToString();
+        return IsForLobbyGame(name, appInstance.downloadManager.GameIdOf(name) is string id && id == gameId ? id : null);
+    }
+
+    // The port this player lacks for a LAN game, when their own library offers it.
+    private CatalogRecomp FindPortToInstall(out Game game)
+    {
+        game = null;
+        string portId = LanPortId;
+
+        if (string.IsNullOrEmpty(portId) || RecompInstaller.ReadRecord(appInstance.configManager, portId) != null)
+        {
+            return null;
+        }
+
+        CatalogRecomp Offered(Game candidate) => candidate?.AvailableRecomps?.FirstOrDefault(port => IsSamePort(port.Id, portId));
+        Game selected = ResolveSelectedLobbyGame();
+        game = Offered(selected) != null
+            ? selected
+            : appInstance.dataBus.gameCache.Where(cached => cached.Key >= 0 && cached.Value != null).SelectMany(cached => cached.Value).FirstOrDefault(candidate => Offered(candidate) != null);
+        return Offered(game);
+    }
+
+    // The game this player's port still needs for a LAN game, when it can be downloaded.
+    private Game FindGameToDownload()
+    {
+        Game game = IsLanSelection && DescribeLanProblem() == NeedsGame ? ResolveLanGame() : null;
+        return game != null && appInstance.Library.Has(LibraryFeatures.Downloads) && !mainScene.GameListHandler.CheckIfGameIsDownloaded(game) ? game : null;
+    }
+
+    // The main button gets what this player lacks for a LAN game. False when there is nothing to get.
+    private bool ShowLanInstall()
+    {
+        if (FindPortToInstall(out _) is CatalogRecomp port)
+        {
+            lobbyView.ShowAction($"Install {port.ProjectName}", true);
+            return true;
+        }
+
+        if (FindGameToDownload() is Game game)
+        {
+            lobbyView.ShowAction($"Download {game.Name}", true);
+            return true;
+        }
+
+        return false;
+    }
+
+    private bool StartLanInstall()
+    {
+        if (!IsLanSelection)
+        {
+            return false;
+        }
+
+        if (FindPortToInstall(out Game portGame) is CatalogRecomp port)
+        {
+            mainScene.InstallPickedRecomp(portGame, port.Id);
+            return true;
+        }
+
+        if (FindGameToDownload() is Game game)
+        {
+            mainScene.DownloadHandler.DownloadGame(game);
+            return true;
+        }
+
+        return false;
+    }
+}

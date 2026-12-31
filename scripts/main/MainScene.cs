@@ -2538,7 +2538,7 @@ public partial class MainScene : Control
         LaunchSelectedGame(recompId);
     }
 
-    private void InstallPickedRecomp(Game game, string recompId)
+    public void InstallPickedRecomp(Game game, string recompId)
     {
         CatalogRecomp recomp = game?.AvailableRecomps?.FirstOrDefault(available => available.Id == recompId);
 
@@ -4354,10 +4354,13 @@ public partial class MainScene : Control
             return;
         }
 
-        gameList?.GrabFocus();
+        if (NetplayHandler?.TakeFocusInLobby() != true)
+        {
+            gameList?.GrabFocus();
+        }
     }
 
-    private bool IsAnyMenuOpen()
+    public bool IsAnyMenuOpen()
     {
         return panelStack.HasOpenPanel
             || (settingsMenuContainer != null && settingsMenuContainer.IsOpen)

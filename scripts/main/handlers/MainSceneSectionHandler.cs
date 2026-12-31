@@ -188,7 +188,11 @@ public class MainSceneSectionHandler
 
         if (target == Section.GameList && mainScene.gameList != null)
         {
-            mainScene.gameList.GrabFocus();
+            if (mainScene.NetplayHandler?.TakeFocusInLobby() != true)
+            {
+                mainScene.gameList.GrabFocus();
+            }
+
             mainScene.GameListHandler.OnGameSelected(mainScene.ActiveGameList?.SelectedIndex ?? 0);
         }
     }

@@ -520,7 +520,10 @@ public partial class MainSceneGameListHandler
             if (mainScene.downloadsListContainer != null && !mainScene.downloadsListContainer.IsOpen &&
                 (mainScene.settingsMenuContainer == null || !mainScene.settingsMenuContainer.IsOpen))
             {
-                mainScene.gameList.GrabFocus();
+                if (mainScene.NetplayHandler?.TakeFocusInLobby() != true)
+                {
+                    mainScene.gameList.GrabFocus();
+                }
             }
 
             mainScene.UpdateHeaderLabel();

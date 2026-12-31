@@ -721,6 +721,9 @@ public partial class DownloadManager : Node
         return activeDownloadEntries.Any(entry => entry.fileName == fileName);
     }
 
+    // The game a download belongs to, by the download's name. Null when it is gone or has no game.
+    public string GameIdOf(string name) => activeDownloadEntries.FirstOrDefault(entry => entry.fileName == name)?.gameId;
+
     public bool IsDownloadingGame(string gameId)
     {
         if (string.IsNullOrEmpty(gameId))

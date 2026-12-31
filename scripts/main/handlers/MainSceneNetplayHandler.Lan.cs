@@ -14,6 +14,7 @@ using System.Net;
 public partial class MainSceneNetplayHandler
 {
     private const string LanSelectionPrefix = "lan:";
+    private const string NeedsGame = "Needs game";
     private const string LanStartPrefix = "lan|";
 
     // --lan-subnet=2 gives this copy addresses of its own, for a test with two copies on one PC.
@@ -51,30 +52,35 @@ public partial class MainSceneNetplayHandler
 
     private bool IsLanSelection => appInstance.netplayLobby?.RequiredEmulatorName?.StartsWith(LanSelectionPrefix) == true;
 
-    // The installed port of this game that can play over a LAN, for a host who wants that.
+    // The way to play as the lobby shows it. Before a game is picked it is the host's own choice.
+    private bool IsLanMode => appInstance.netplayLobby?.SelectedRomId > 0
+        ? IsLanSelection
+        : appInstance.netplayLobby?.IsHosting == true && appInstance.configManager.LobbyGamesRunOnEveryPc;
+
+    // The port to play over a LAN when the host chose that. A game without one is announced without
+    // a name, so everyone sees that it can't be played this way.
     private (string Selection, string Match) ResolveLanSelection(Game game)
     {
         return appInstance.configManager.LobbyGamesRunOnEveryPc ? FindLanPort(game) : (null, null);
     }
 
+    // An installed port comes before one the host still has to install.
     private static (string Selection, string Match) FindLanPort(Game game)
     {
-        if (game?.InstalledRecomps == null)
-        {
-            return (null, null);
-        }
+        IEnumerable<string> installed = game?.InstalledRecomps?.Where(port => port.InstalledByRomBox).Select(port => port.Id) ?? Enumerable.Empty<string>();
+        IEnumerable<string> available = game?.AvailableRecomps?.Select(port => port.Id) ?? Enumerable.Empty<string>();
 
-        foreach (InstalledRecomp installed in game.InstalledRecomps.Where(installed => installed.InstalledByRomBox))
+        foreach (string portId in installed.Concat(available))
         {
-            RecompLan lan = RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(installed.Id));
+            RecompLan lan = RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(portId));
 
             if (lan != null)
             {
-                return (LanSelectionPrefix + installed.Id, lan.Match);
+                return (LanSelectionPrefix + portId, lan.Match);
             }
         }
 
-        return (null, null);
+        return (LanSelectionPrefix, "");
     }
 
     // A port was installed or removed, which can change what this player is ready for.
@@ -83,17 +89,16 @@ public partial class MainSceneNetplayHandler
     // The host switches between the two ways to play. Guests see which one it is.
     private void RefreshLobbyMode()
     {
-        Game selected = ResolveSelectedLobbyGame();
+        bool isHosting = appInstance.netplayLobby.IsHosting;
 
-        if (selected == null && appInstance.netplayLobby.SelectedRomId <= 0)
+        if (!isHosting && appInstance.netplayLobby.SelectedRomId <= 0)
         {
             lobbyView.Mode.Hide();
             return;
         }
 
-        bool isHosting = appInstance.netplayLobby.IsHosting;
-        bool canSwitch = isHosting && !hasHostedGameRunning && FindLanPort(selected).Selection != null;
-        lobbyView.Mode.Show(IsLanSelection ? "LAN" : "Stream", canSwitch, dimmed: isHosting && !canSwitch);
+        bool canSwitch = isHosting && !hasHostedGameRunning;
+        lobbyView.Mode.Show(IsLanMode ? "LAN" : "Stream", canSwitch, dimmed: isHosting && !canSwitch);
     }
 
     private void SwitchLobbyMode()
@@ -103,7 +108,7 @@ public partial class MainSceneNetplayHandler
             return;
         }
 
-        appInstance.configManager.SaveLobbyGamesRunOnEveryPc(!IsLanSelection);
+        appInstance.configManager.SaveLobbyGamesRunOnEveryPc(!IsLanMode);
         ReportPreparednessIfInLobby();
         lobbyView.Mode.GrabFocus();
     }
@@ -154,6 +159,12 @@ public partial class MainSceneNetplayHandler
     private string DescribeLanProblem()
     {
         string portId = LanPortId;
+
+        if (string.IsNullOrEmpty(portId))
+        {
+            return "No LAN play for this game";
+        }
+
         CatalogRecomp entry = RecompLibrary.FindCatalogEntry(portId);
         RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, portId);
         string name = record?.ProjectName ?? entry?.ProjectName ?? "the port";
@@ -175,7 +186,7 @@ public partial class MainSceneNetplayHandler
 
         if (plan == null)
         {
-            return "Needs game";
+            return NeedsGame;
         }
 
         return plan.Prepare != null ? $"Needs to build {name}" : null;

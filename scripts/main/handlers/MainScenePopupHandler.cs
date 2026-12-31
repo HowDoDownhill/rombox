@@ -2,6 +2,7 @@ using Godot;
 using System;
 using System.Linq;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 
 public class MainScenePopupHandler
 {
@@ -341,7 +342,7 @@ public class MainScenePopupHandler
             return;
         }
 
-        bool isAlreadyInSession = appInstance.netplayLobby != null && appInstance.netplayLobby.IsInLobby;
+        bool isAlreadyInSession = isOpeningLobby || (appInstance.netplayLobby != null && appInstance.netplayLobby.IsInLobby);
 
         // A session streams the host's game, so it works with any library source.
         bool sourceSupportsNetplay = true;
@@ -366,17 +367,19 @@ public class MainScenePopupHandler
     // told why first and chooses what to do; nothing is installed without that choice.
     public void OnHostNetplayPressed()
     {
-        if (appInstance.netplayManager == null || appInstance.netplayLobby == null || appInstance.netplayLobby.IsInLobby)
+        if (appInstance.netplayManager == null || appInstance.netplayLobby == null || appInstance.netplayLobby.IsInLobby || isOpeningLobby)
         {
             return;
         }
+
+        mainScene.startMenuPanel?.Close();
 
         string cannotHost = StreamSupport.WhyCannotHost(AppDirectory);
 
         if (cannotHost != null)
         {
             GD.Print($"[Stream] cannot host: {cannotHost}");
-            mainScene.startMenuPanel?.ShowNetplayView("Can't Host", $"{cannotHost}\nPress Back to return.");
+            mainScene.feed?.Post(CouldNotHostTitle, cannotHost, MessageKind.Problem, HostingMessageKey);
             return;
         }
 
@@ -453,12 +456,52 @@ public class MainScenePopupHandler
 
     private const string DriverTitle = "Controller Driver";
 
+    private const string CouldNotHostTitle = "Couldn't Host";
+    private const string HostingMessageKey = "hosting";
+
+    // The router can take a few seconds to answer. The menu is closed by then, so nothing else may host or join.
+    private bool isOpeningLobby;
+
     private async void HostSession()
     {
-        if (appInstance.netplayManager == null || appInstance.netplayLobby == null || appInstance.netplayLobby.IsInLobby)
+        if (appInstance.netplayManager == null || appInstance.netplayLobby == null || appInstance.netplayLobby.IsInLobby || isOpeningLobby)
         {
             return;
         }
+
+        isOpeningLobby = true;
+        FeedMessage message = mainScene.feed?.Begin("Hosting", "Opening the lobby...", HostingMessageKey);
+
+        try
+        {
+            string problem = await OpenHostedLobby();
+
+            if (problem == null)
+            {
+                // The lobby itself shows that it worked.
+                message?.Dismiss();
+            }
+
+            else
+            {
+                message?.Finish(CouldNotHostTitle, problem, MessageKind.Problem);
+            }
+        }
+        catch (Exception exception)
+        {
+            GD.PrintErr($"[Netplay] Hosting failed: {exception}");
+            message?.Finish(CouldNotHostTitle, "The lobby couldn't be opened. Try it again.", MessageKind.Problem);
+        }
+        finally
+        {
+            isOpeningLobby = false;
+            RefreshNetplayMenuOption();
+        }
+    }
+
+    // Null when the lobby is open; otherwise a sentence saying why it isn't.
+    private async Task<string> OpenHostedLobby()
+    {
 
         // The port guests receive the stream on. The join code carries it.
         int hostPort = StreamProtocol.DefaultPort;
@@ -467,11 +510,8 @@ public class MainScenePopupHandler
 
         if (string.IsNullOrEmpty(localAddress))
         {
-            mainScene.startMenuPanel?.ShowNetplayView("Failed", "No local network address was found, so a join code cannot be generated.\nPress Back to return.");
-            return;
+            return "This device isn't connected to a network.";
         }
-
-        mainScene.startMenuPanel?.ShowNetplayView("Hosting", "Starting the session and asking the router to open a port...");
 
         int lobbyPort = appInstance.netplayLobby.ResolveLobbyPort();
 
@@ -491,8 +531,8 @@ public class MainScenePopupHandler
         {
             appInstance.netplayManager.EndSession();
             appInstance.netplayPortMapper?.ReleasePorts();
-            mainScene.startMenuPanel?.ShowNetplayView("Failed", $"Could not build a join code for {codeAddress}.\nPress Back to return.");
-            return;
+            GD.PrintErr($"[Netplay] Could not build a join code for {codeAddress}.");
+            return "The join code couldn't be made.";
         }
 
         string reachabilityNote = isInternetReachable
@@ -504,14 +544,14 @@ public class MainScenePopupHandler
             appInstance.netplayManager.EndSession();
             appInstance.netplayPortMapper?.ReleasePorts();
             GD.PrintErr($"[Netplay] Could not open the lobby on port {lobbyPort}; not handing out a join code.");
-            mainScene.startMenuPanel?.ShowNetplayView("Failed", $"Could not open the lobby on port {lobbyPort}.\nAnother copy of this app may already be hosting.\nPress Back to return.");
-            return;
+            return "The lobby couldn't be opened. Another copy of RomBox may already be hosting.";
         }
 
-        mainScene.startMenuPanel?.ShowMenuView();
+        // The menu may have been opened again while the router answered.
         mainScene.startMenuPanel?.Close();
 
         GD.Print($"[Netplay] Lobby open with code {joinCode}. {reachabilityNote}");
+        return null;
     }
 
     private static string AppDirectory => System.IO.Path.GetDirectoryName(OS.GetExecutablePath());

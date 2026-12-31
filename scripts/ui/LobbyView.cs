@@ -37,6 +37,7 @@ public class LobbyView
     private readonly Label hint;
     private readonly Label playersHeading;
     private readonly GridContainer players;
+    private readonly Panel progress;
 
     public LobbyView(Control panel)
     {
@@ -93,6 +94,11 @@ public class LobbyView
         Action.ClipText = true;
         Action.AddThemeFontOverride("font", Bold);
         Action.AddThemeFontSizeOverride("font_size", 30);
+
+        // Behind the button's own box, so the text and the selection stay on top.
+        progress = new Panel { ShowBehindParent = true, MouseFilter = Control.MouseFilterEnum.Ignore, Visible = false };
+        progress.AddThemeStyleboxOverride("panel", Ui.Box(Ui.AccentDim));
+        Action.AddChild(progress);
         Leave = Ui.Button("Leave Lobby");
         Leave.Name = "LobbyLeave";
         Leave.CustomMinimumSize = new Vector2(0, 54);
@@ -166,11 +172,23 @@ public class LobbyView
     // The main button keeps a face of its own, also while it isn't selected.
     public void ShowAction(string text, bool usable)
     {
+        progress.Visible = false;
+        Action.RemoveThemeColorOverride("font_disabled_color");
         Action.Text = text;
         Action.Disabled = !usable;
         Action.AddThemeStyleboxOverride("normal", Ui.Box(Ui.SurfaceHi, padX: 18));
         Action.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi, padX: 18));
         Action.AddThemeStyleboxOverride("disabled", Ui.Box(Ui.Surface, padX: 18));
+    }
+
+    // The main button while something for the game is on its way. share runs from 0 to 1.
+    public void ShowDownload(string text, float share)
+    {
+        ShowAction(text, false);
+        Action.AddThemeColorOverride("font_disabled_color", Ui.Text);
+        progress.Visible = share > 0;
+        progress.AnchorRight = share;
+        progress.AnchorBottom = 1;
     }
 
     private static Control PlayerRow(Player player)

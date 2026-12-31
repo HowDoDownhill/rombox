@@ -61,6 +61,7 @@ public partial class MainSceneNetplayHandler
         if (appInstance.downloadManager != null)
         {
             appInstance.downloadManager.DownloadCompleted += OnAnyDownloadCompleted;
+            appInstance.downloadManager.DownloadProgressUpdated += OnLobbyDownloadProgress;
         }
 
         if (appInstance.emulatorManager != null)
@@ -400,7 +401,13 @@ public partial class MainSceneNetplayHandler
         }
 
         IsBrowsingForLobbyGame = true;
-        mainScene.gameList?.GrabFocus();
+
+        // The lobby can open while a menu is up. The list takes the selection when that closes.
+        if (!mainScene.IsAnyMenuOpen())
+        {
+            mainScene.gameList?.GrabFocus();
+        }
+
         RefreshLobbyPanel();
         mainScene.GameListHandler.UpdateDetailsPanelButtons(mainScene.GameListHandler.currentlySelectedGame);
     }
@@ -459,6 +466,18 @@ public partial class MainSceneNetplayHandler
 
     // The row that got the focus because the main button couldn't take it, until the player moves.
     private Button focusedInPlaceOfAction;
+
+    // True when the lobby takes the selection, for a menu that closed over it.
+    public bool TakeFocusInLobby()
+    {
+        if (!IsLobbyVisible || IsBrowsingForLobbyGame)
+        {
+            return false;
+        }
+
+        FocusFirstAvailableLobbyControl();
+        return true;
+    }
 
     private void FocusFirstAvailableLobbyControl()
     {
@@ -904,6 +923,7 @@ public partial class MainSceneNetplayHandler
 
     private void OnAnyDownloadCompleted(string fileName, bool wasSuccessful)
     {
+        lobbyDownloads.Remove(fileName);
         OnLocalRomLibraryChanged();
     }
 
@@ -1079,7 +1099,7 @@ public partial class MainSceneNetplayHandler
             lobbyView.Code.Show(activeJoinCode, usable: true);
         }
 
-        if (lobby.IsHosting && browserGuests != null && !IsLanSelection)
+        if (lobby.IsHosting && browserGuests != null && !IsLanMode)
         {
             lobbyView.BrowserLink.Show("Copy", usable: true);
         }
@@ -1095,6 +1115,12 @@ public partial class MainSceneNetplayHandler
         RefreshLobbyActionButton();
         RefreshLobbyMode();
         RefreshSelectPrompt();
+
+        // A menu over the lobby keeps the selection. TakeFocusInLobby runs when it closes.
+        if (mainScene.HasOpenPanel || mainScene.IsAnyMenuOpen())
+        {
+            return;
+        }
 
         // Another row only had the focus because the main button couldn't be pressed yet. A row the
         // player went to keeps it.
@@ -1325,6 +1351,11 @@ public partial class MainSceneNetplayHandler
 
     private string DescribeLocalPreparedness()
     {
+        if (DescribeLobbyDownload(out _, PreparednessStep) is string download)
+        {
+            return download;
+        }
+
         if (IsLanSelection)
         {
             return DescribeLanProblem() ?? (IsLocallyReadyOrHosting ? "Ready" : "Not ready");
@@ -1393,12 +1424,23 @@ public partial class MainSceneNetplayHandler
     {
         var lobby = appInstance.netplayLobby;
 
+        if (DescribeLobbyDownload(out float share) is string download)
+        {
+            lobbyView.ShowDownload(download, share);
+            return;
+        }
+
         if (!lobby.IsHosting)
         {
             bool hostHasChosen = lobby.SelectedRomId > 0;
 
             if (hostHasChosen && IsLanSelection && DescribeLanProblem() is string guestProblem)
             {
+                if (ShowLanInstall())
+                {
+                    return;
+                }
+
                 lobbyView.ShowAction(guestProblem, false);
                 return;
             }
@@ -1418,6 +1460,12 @@ public partial class MainSceneNetplayHandler
         if (IsLanSelection)
         {
             string problem = DescribeLanProblem();
+
+            if (problem != null && ShowLanInstall())
+            {
+                return;
+            }
+
             lobbyView.ShowAction(problem ?? (lobby.AllMembersReady ? "Start Game" : DescribeWaiting()), problem == null && lobby.AllMembersReady);
             return;
         }
@@ -1484,6 +1532,11 @@ public partial class MainSceneNetplayHandler
     private void OnLobbyActionPressed()
     {
         var lobby = appInstance.netplayLobby;
+
+        if (StartLanInstall())
+        {
+            return;
+        }
 
         if (lobby != null && !lobby.IsHosting)
         {
