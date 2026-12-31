@@ -279,6 +279,14 @@ in `settings_fields`, and each of its values has a layout: `ports` lists the por
 player gets, in player order, and `config_values` are `Section/Key` entries written to the
 controller config file before every launch.
 
+### GameCube LAN games (Dolphin)
+
+Mario Kart: Double Dash, Kirby Air Ride and 1080 Avalanche have a LAN mode. Host a session, set **Mode**
+in the lobby to **LAN** and choose one of them. RomBox starts Dolphin for everyone with its network
+adapter on, for that game only, and carries the traffic between the players. Then choose LAN Mode in
+the game's menu. Dolphin's adapter normally needs the XLink Kai program; RomBox takes its place, so
+there is nothing to install. All players need RomBox 1.6.42 or newer.
+
 ### Wii Bluetooth adapter (Dolphin)
 
 **Use a Wii Bluetooth Adapter for Wii Remotes** hands a USB Bluetooth adapter to Dolphin, such as

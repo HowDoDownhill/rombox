@@ -255,13 +255,18 @@ choose in the game. It works with:
 
 - **Original Xbox games with System Link**, such as Halo. Everyone needs their own copy of the game
   and [xbased](https://github.com/crazyriddler/xbased), up to 9 players.
+- **GameCube games with a LAN mode:** Mario Kart: Double Dash, Kirby Air Ride and 1080 Avalanche.
+  Everyone needs their own copy of the game and Dolphin. Double Dash wants a very quick connection,
+  so it suits players who live near each other.
 - **Ports with LAN play.** Mario Kart World is the first one. Every player needs the port, built from
   their own copy, in the same version.
 
 **Friends.** **Start > Friends** shows who else on your RomM server is using RomBox: who is online, what
-they play and who is hosting. To join a host, ask them for the join code. Your own status is a small
-public note on the server that everyone with an account there can read. It never holds your join code
-or address. Turn off **Show When I'm Online** in the settings to remove it.
+they play and who is hosting. Choose a friend who is hosting to ask to join. They let you in or
+decline, and a request ends after two minutes. Your own status is a small public note on the server
+that everyone with an account there can read. When you let someone in, the note carries your join code
+encrypted, and only that player can open it. Turn off **Show When I'm Online** in the settings to
+remove the note.
 
 **Settings > Session Settings** sets the picture quality (5 to 50 Mbit/s), the picture size (720p
 up to 4K) and how a game wider than 16:9 is sent.
