@@ -937,6 +937,8 @@ public partial class MainScene : Control
 
                 break;
             case "confirm": PopupHandler.OnUninstallEmulatorPressed(true); break;
+            case "app-update": changelogPanel.ShowUpdate("9.9.9", string.Join("\n", Enumerable.Range(1, 30).Select(line => $"- Change {line} in this version."))); break;
+            case "steam-fix": SteamHandler.OfferToFixEntryAndRestartSteam(); break;
             case "menu-chord":
                 IsAutomatedInputRunning = true;
                 Input.ParseInputEvent(new InputEventJoypadButton { ButtonIndex = JoyButton.LeftShoulder, Pressed = true });

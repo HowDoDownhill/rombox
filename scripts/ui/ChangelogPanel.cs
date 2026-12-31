@@ -1,12 +1,28 @@
 using Godot;
 using System.Collections.Generic;
 
+// RomBox's questions at start, before hosting and before an update. It is built like the questions in
+// OverlayHost: a title, the text, then the choices as rows.
 [GlobalClass]
 public partial class ChangelogPanel : UiPanel
 {
-    [Export] public RichTextLabel notesLabel;
-    [Export] public Button acceptButton;
-    [Export] public Button cancelButton;
+    private const int ContentWidth = 680;
+    private const int ReleaseNotesHeight = 520;
+    // Lines the text up with the labels of the choices.
+    private const int TextInset = 18 + Ui.SelectionRoom;
+
+    private Label titleLabel;
+    private RichTextLabel notesLabel;
+    private VBoxContainer choiceList;
+    private HBoxContainer buttonRow;
+    private Button acceptButton;
+    private Button cancelButton;
+    private Control lastFocusedChoice;
+
+    public ChangelogPanel()
+    {
+        BackdropDim = 0.45f;
+    }
 
     [Signal]
     public delegate void AcceptedEventHandler();
@@ -18,22 +34,71 @@ public partial class ChangelogPanel : UiPanel
     {
         base._Ready();
 
-        if (notesLabel != null)
+        var column = new VBoxContainer();
+        column.AddThemeConstantOverride("separation", 8);
+        ContentRoot.AddChild(Ui.Pad(column, 14 - Ui.SelectionRoom, 16, 14 - Ui.SelectionRoom, 16 - Ui.SelectionRoom));
+
+        titleLabel = Ui.Label("", variation: "TitleLabel");
+        titleLabel.AutowrapMode = TextServer.AutowrapMode.WordSmart;
+        titleLabel.CustomMinimumSize = new Vector2(ContentWidth, 0);
+        column.AddChild(Ui.Pad(titleLabel, TextInset, 0, TextInset, 0));
+
+        notesLabel = new RichTextLabel { BbcodeEnabled = true };
+        notesLabel.AddThemeFontSizeOverride("normal_font_size", 24);
+        notesLabel.AddThemeFontSizeOverride("bold_font_size", 24);
+        notesLabel.AddThemeFontOverride("bold_font", titleLabel.GetThemeFont("font"));
+        column.AddChild(Ui.Pad(notesLabel, TextInset, 0, TextInset, 4));
+
+        choiceList = new VBoxContainer();
+        choiceList.AddThemeConstantOverride("separation", 5);
+        column.AddChild(Ui.Pad(choiceList, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom));
+
+        buttonRow = new HBoxContainer();
+        acceptButton = AddRowButton("Select", EmitAccepted);
+        cancelButton = AddRowButton("Back", EmitDismissed);
+        column.AddChild(Ui.Pad(buttonRow, Ui.SelectionRoom, 0, Ui.SelectionRoom, Ui.SelectionRoom));
+
+        GetViewport().GuiFocusChanged += OnFocusChanged;
+    }
+
+    public override void _ExitTree()
+    {
+        GetViewport().GuiFocusChanged -= OnFocusChanged;
+    }
+
+    private Button AddRowButton(string actionName, System.Action pressed)
+    {
+        var button = new Button { ThemeTypeVariation = "TitleButton", SizeFlagsHorizontal = SizeFlags.ExpandFill, ExpandIcon = true, Alignment = HorizontalAlignment.Left };
+        button.Pressed += pressed;
+        buttonRow.AddChild(button);
+        ControllerGlyph.Apply(button, actionName);
+        return button;
+    }
+
+    // The library can finish refreshing while a question is open, and the game list then takes the
+    // focus. The question takes it back, unless a newer question lies on top of this one.
+    private void OnFocusChanged(Control focused)
+    {
+        if (!IsOpen || !IsShowingChoices)
         {
-            notesLabel.BbcodeEnabled = true;
+            return;
         }
 
-        if (acceptButton != null)
+        if (focused.GetParent() == choiceList)
         {
-            acceptButton.Pressed += EmitAccepted;
-            ControllerGlyph.Apply(acceptButton, "Select");
+            lastFocusedChoice = focused;
+            return;
         }
 
-        if (cancelButton != null)
+        for (Node ancestor = focused; ancestor != null; ancestor = ancestor.GetParent())
         {
-            cancelButton.Pressed += EmitDismissed;
-            ControllerGlyph.Apply(cancelButton, "Back");
+            if (ancestor is Overlay)
+            {
+                return;
+            }
         }
+
+        lastFocusedChoice?.CallDeferred(Control.MethodName.GrabFocus);
     }
 
     public enum PromptSubject
@@ -55,100 +120,79 @@ public partial class ChangelogPanel : UiPanel
 
     public void ShowUpdate(string version, string releaseNotes)
     {
-        ActiveSubject = PromptSubject.ApplicationUpdate;
-        // An earlier prompt in this session may have left its list of choices in the panel.
-        RemoveChoices();
-
-        if (notesLabel != null)
-        {
-            string sanitizedNotes = EscapeMarkup(releaseNotes.Replace("\r", "").Replace("\b", ""));
-            notesLabel.Text = $"[b]A new version ({version}) of RomBox is available.[/b]\n\nRelease Notes:\n{sanitizedNotes}";
-        }
-
-        if (acceptButton != null) acceptButton.Text = "Install";
-        if (cancelButton != null) cancelButton.Text = "Close";
-
+        string sanitizedNotes = EscapeMarkup(releaseNotes.Replace("\r", "").Replace("\b", ""));
+        ShowText(PromptSubject.ApplicationUpdate, $"[b]A new version ({version}) of RomBox is available.[/b]\n\nRelease Notes:\n{sanitizedNotes}");
+        // Release notes can be longer than the window, so they scroll in a box of a set height.
+        notesLabel.FitContent = false;
+        notesLabel.CustomMinimumSize = new Vector2(ContentWidth, ReleaseNotesHeight);
+        acceptButton.Text = "Install";
+        cancelButton.Text = "Close";
         Open();
     }
 
     public void ShowPrompt(PromptSubject subject, string bodyText, string acceptText, string declineText)
     {
-        ActiveSubject = subject;
-        RemoveChoices();
-
-        if (notesLabel != null)
-        {
-            notesLabel.Text = bodyText;
-        }
-
-        if (acceptButton != null) acceptButton.Text = acceptText;
-        if (cancelButton != null) cancelButton.Text = declineText;
-
+        ShowText(subject, bodyText);
+        acceptButton.Text = acceptText;
+        cancelButton.Text = declineText;
         Open();
     }
 
     [Signal]
     public delegate void ChoiceMadeEventHandler(int choiceIndex);
 
-    private VBoxContainer choiceList;
-
-    public bool IsShowingChoices => choiceList != null;
+    public bool IsShowingChoices => choiceList.GetChildCount() > 0;
 
     public void ShowChoices(PromptSubject subject, string bodyText, IReadOnlyList<string> choiceTexts, int focusedChoiceIndex)
     {
-        ActiveSubject = subject;
-        RemoveChoices();
-
-        if (notesLabel != null)
-        {
-            notesLabel.Text = bodyText;
-        }
-
-        Control buttonRow = acceptButton?.GetParent<Control>();
-        Node promptLayout = buttonRow?.GetParent();
-
-        if (promptLayout == null)
-        {
-            return;
-        }
-
-        choiceList = new VBoxContainer();
-        choiceList.AddThemeConstantOverride("separation", 5);
+        ShowText(subject, bodyText);
 
         for (int choiceIndex = 0; choiceIndex < choiceTexts.Count; choiceIndex++)
         {
             int pressedChoiceIndex = choiceIndex;
-            var choiceButton = new Button();
-            choiceButton.ThemeTypeVariation = "ListButton";
-            choiceButton.Text = choiceTexts[choiceIndex];
-            choiceButton.Pressed += () => EmitSignal(SignalName.ChoiceMade, pressedChoiceIndex);
+            Button choiceButton = Ui.Button(choiceTexts[choiceIndex], () => EmitSignal(SignalName.ChoiceMade, pressedChoiceIndex));
+            choiceButton.Alignment = HorizontalAlignment.Left;
             choiceList.AddChild(choiceButton);
         }
 
-        promptLayout.AddChild(choiceList);
-        promptLayout.MoveChild(choiceList, buttonRow.GetIndex());
-        buttonRow.Visible = false;
+        choiceList.GetParent<Control>().Visible = true;
+        buttonRow.GetParent<Control>().Visible = false;
 
         Open();
 
-        Button focusedChoice = choiceList.GetChild<Button>(System.Math.Clamp(focusedChoiceIndex, 0, choiceTexts.Count - 1));
-        focusedChoice.CallDeferred(Control.MethodName.GrabFocus);
+        lastFocusedChoice = choiceList.GetChild<Control>(System.Math.Clamp(focusedChoiceIndex, 0, choiceTexts.Count - 1));
+        lastFocusedChoice.CallDeferred(Control.MethodName.GrabFocus);
+    }
+
+    // Puts the text in place with the two buttons under it. The first bold line, when an empty line
+    // follows it, is the title.
+    private void ShowText(PromptSubject subject, string text)
+    {
+        const string titleStart = "[b]";
+        const string titleEnd = "[/b]\n\n";
+        ActiveSubject = subject;
+        RemoveChoices();
+
+        int titleLength = text.StartsWith(titleStart) ? text.IndexOf(titleEnd) : -1;
+        titleLabel.Text = titleLength < 0 ? "" : text.Substring(titleStart.Length, titleLength - titleStart.Length);
+        titleLabel.GetParent<Control>().Visible = titleLength >= 0;
+        notesLabel.Text = (titleLength < 0 ? text : text.Substring(titleLength + titleEnd.Length)).TrimEnd('\n');
+        notesLabel.FitContent = true;
+        notesLabel.CustomMinimumSize = new Vector2(ContentWidth, 0);
     }
 
     private void RemoveChoices()
     {
-        if (choiceList == null)
+        lastFocusedChoice = null;
+
+        foreach (Node choice in choiceList.GetChildren())
         {
-            return;
+            choiceList.RemoveChild(choice);
+            choice.QueueFree();
         }
 
-        choiceList.QueueFree();
-        choiceList = null;
-
-        if (acceptButton?.GetParent() is Control buttonRow)
-        {
-            buttonRow.Visible = true;
-        }
+        choiceList.GetParent<Control>().Visible = false;
+        buttonRow.GetParent<Control>().Visible = true;
     }
 
     public override bool HandleInput(InputEvent inputEvent)
