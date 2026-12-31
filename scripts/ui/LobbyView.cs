@@ -16,7 +16,6 @@ public class LobbyView
     private const int RowPadding = 16;
 
     private static Color ReadyDot => new Color(Appearance.IsLight ? "2e9e55" : "58c77a");
-    private static readonly Font Bold = GD.Load<Font>("res://assets/fonts/Inter-Bold.woff2");
 
     public LobbyRow Code { get; }
     public LobbyRow BrowserLink { get; }
@@ -54,14 +53,12 @@ public class LobbyView
         Ui.Fill(coverPicture);
         CardShine.Attach(cover, cover);
 
-        title = Ui.Label("", 38, variation: "TitleLabel");
-        title.AddThemeFontOverride("font", Bold);
+        title = Ui.Label("", 38, variation: BoldText.TitleLabel);
         title.AutowrapMode = TextServer.AutowrapMode.WordSmart;
         title.MaxLinesVisible = 2;
         title.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
         system = Ui.Label("", 24, variation: "CaptionLabel");
-        hint = Ui.Label("", 24, variation: "AccentLabel");
-        hint.AddThemeFontOverride("font", Bold);
+        hint = Ui.Label("", 24, variation: BoldText.AccentLabel);
 
         var facts = new VBoxContainer { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, SizeFlagsVertical = Control.SizeFlags.ShrinkCenter };
         facts.AddThemeConstantOverride("separation", 4);
@@ -92,7 +89,7 @@ public class LobbyView
         Action.Name = "LobbyAction";
         Action.CustomMinimumSize = new Vector2(0, 74);
         Action.ClipText = true;
-        Action.AddThemeFontOverride("font", Bold);
+        Action.ThemeTypeVariation = BoldText.ListButton;
         Action.AddThemeFontSizeOverride("font_size", 30);
 
         // The main button keeps a face of its own, also while it isn't selected.
@@ -197,8 +194,7 @@ public class LobbyView
         var dot = new Panel { CustomMinimumSize = new Vector2(13, 13), SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, MouseFilter = Control.MouseFilterEnum.Ignore };
         dot.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(player.IsReady ? ReadyDot : Appearance.WarningText, Ui.Rounded(7))));
 
-        Label name = Ui.Label(player.Name);
-        name.AddThemeFontOverride("font", Bold);
+        Label name = Ui.Label(player.Name, variation: BoldText.Label);
         Label tag = Ui.Label(player.Tag, 19, variation: "CaptionLabel");
         Label state = Ui.Label(player.State, 23, variation: "CaptionLabel");
         state.HorizontalAlignment = HorizontalAlignment.Right;

@@ -12,7 +12,6 @@ public partial class FriendsOverlay : Overlay
     private const int PageWidth = 820;
     private const int Inset = 18;
 
-    private static readonly Font Bold = GD.Load<Font>("res://assets/fonts/Inter-Bold.woff2");
 
     public event Action Closed;
 
@@ -136,8 +135,7 @@ public partial class FriendsOverlay : Overlay
         dot.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(DotColour(friend.State), Ui.Rounded(7))));
         line.AddChild(dot);
 
-        Label name = Ui.Label(friend.Name, 28);
-        name.AddThemeFontOverride("font", Bold);
+        Label name = Ui.Label(friend.Name, 28, variation: BoldText.Label);
         name.SizeFlagsHorizontal = SizeFlags.ExpandFill;
         name.SizeFlagsStretchRatio = 1f;
         name.SizeFlagsVertical = SizeFlags.ShrinkCenter;
@@ -145,7 +143,8 @@ public partial class FriendsOverlay : Overlay
         line.AddChild(name);
 
         bool isAsked = friend.Name == askedName;
-        Label doing = Ui.Label(isAsked ? "Request sent" : Describe(friend, DateTimeOffset.UtcNow), 24, variation: friend.State == FriendState.Hosting ? "AccentLabel" : "CaptionLabel");
+        string doingLook = friend.State == FriendState.Hosting ? "AccentLabel" : "CaptionLabel";
+        Label doing = Ui.Label(isAsked ? "Request sent" : Describe(friend, DateTimeOffset.UtcNow), 24, variation: doingLook);
         doing.SizeFlagsHorizontal = SizeFlags.ExpandFill;
         doing.SizeFlagsStretchRatio = 1.6f;
         doing.SizeFlagsVertical = SizeFlags.ShrinkCenter;
@@ -158,7 +157,10 @@ public partial class FriendsOverlay : Overlay
         {
             askHint.Text = isAsked ? TakeBackText : AskText;
             askHint.Visible = canAsk;
+            // Some styles fill the selected row with the accent colour, which hides accent text.
+            doing.ThemeTypeVariation = "";
         };
+        row.FocusExited += () => doing.ThemeTypeVariation = doingLook;
         row.Pressed += () =>
         {
             if (canAsk)
