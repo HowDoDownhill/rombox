@@ -59,6 +59,14 @@ else
     echo "tools/ffmpeg/windows is missing; this Windows build cannot host or join a stream."
 fi
 
+# Mapping a controller reads it through this. It is kept out of git; tools/sdl/README.md says
+# where it comes from. Linux uses the system's SDL3.
+if [ -f "tools/sdl/windows/SDL3.dll" ]; then
+    cp "tools/sdl/windows/SDL3.dll" "build/windows/data_rombox_windows_x86_64/SDL3.dll"
+else
+    echo "tools/sdl/windows is missing; this Windows build can only map controllers with an emulator's SDL3.dll."
+fi
+
 echo "Exporting game to Linux..."
 mkdir -p build/linux
 rm -rf build/linux/data_rombox_*

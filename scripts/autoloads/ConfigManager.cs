@@ -489,6 +489,7 @@ public partial class ConfigManager : Node
         appInstance.configManager = this;
 
         DetermineApplicationRootDirectory();
+        ControllerMappings.Load(ApplicationRootDirectory);
         EnsureRequiredDirectoriesExist();
         LoadThemes();
         LoadConfiguration();

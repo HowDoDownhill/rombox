@@ -57,6 +57,13 @@ if not exist "build\linux\data_rombox_linuxbsd_x86_64\GodotSharp.dll" (
     goto :fail
 )
 
+echo Copying SDL to the Windows build...
+if exist "tools\sdl\windows\SDL3.dll" (
+    copy /y "tools\sdl\windows\SDL3.dll" "build\windows\data_rombox_windows_x86_64\SDL3.dll" >nul
+) else (
+    echo tools\sdl\windows is missing; this Windows build can only map controllers with an emulator's SDL3.dll.
+)
+
 echo Copying install_scripts and tools to Linux build...
 xcopy "install_scripts" "build\linux\install_scripts" /E /I /Y /Q
 if exist "build\linux\tools" rmdir /s /q "build\linux\tools"

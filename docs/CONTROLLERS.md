@@ -29,6 +29,23 @@ The app's own menus work with any controller under both methods. Button prompts 
 every controller: face buttons show their position (top, right, bottom, left), and Start shows
 the Xbox, PlayStation and Nintendo symbols side by side.
 
+## Mapping a controller
+
+**Settings > Input Settings > Map a Controller** is for a controller whose buttons come out wrong, such
+as an old gamepad or a guitar on an adapter. Choose **Controller** or **Guitar** and press each button
+as it is shown. Hold any button to skip one your controller doesn't have. RomBox offers this by itself the
+first time a controller it doesn't know is plugged in.
+
+RomBox keeps one mapping per controller model, in `controller_mappings.txt` in the app folder, and uses
+it in two places:
+
+- RomBox's own menus.
+- Ports and PC games that read controllers through SDL. They get it when they start.
+
+Emulators keep their own controller settings. Ports that only read Xbox controllers don't see the
+mapping; use Steam Input for those. While Steam Input handles a controller, games see Steam's
+virtual pad and the mapping does nothing, so turn Steam Input off for a controller you map here.
+
 ## Adding RomBox to Steam
 
 On Windows and Linux, RomBox offers at startup to add itself to your Steam library and restart

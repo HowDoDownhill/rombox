@@ -353,6 +353,8 @@ Any controller your PC recognises works in the app. For games:
 - **Linux**: emulators use your controller directly, and the app points Dolphin and gopher64 at
   each player's controller when a game starts.
 - **Wii** games use real Wii Remotes over Bluetooth. Press 1+2 on the remote while the game runs.
+- **Ports and PC games**: if a controller's buttons come out wrong, choose **Map a Controller** in
+  **Settings > Input Settings** and press each button as it's shown. Guitars work too.
 
 System settings pages have more controller options:
 

@@ -1,3 +1,10 @@
+RomBox - Version 1.6.46 Changelog
+
+✨ New Features
+
+    Map a Controller: Settings > Input Settings has a new button for controllers whose buttons come out wrong, such as old gamepads and guitars on an adapter. Press each button as it's shown. RomBox uses the mapping in its own menus and gives it to ports and PC games. Emulators keep their own controller settings.
+    Ports That Need a File from You: A port can now ask for a file of your own, such as the keys from your Switch. You pick it in RomBox with a controller or mouse, and RomBox remembers where it is.
+
 RomBox - Version 1.6.45 Changelog
 
 ✨ New Features

@@ -399,6 +399,7 @@ public partial class MainScene : Control
         RunBiosUpdateIfRequested();
         RunBenchmarkIfRequested();
         RunRedrawProbeIfRequested();
+        WatchForUnknownControllers();
         WriteControllerReportIfRequested();
     }
 
@@ -1232,6 +1233,7 @@ public partial class MainScene : Control
                 // Writes the report on RomBox to a file and reads nothing else.
                 GD.Print("[Report] saved: " + AppReport.Save(AppReport.Build(appInstance.configManager, "crash", GameListHandler.currentlySelectedGame, "test", "made by a test run")));
                 break;
+            case "map-controller": await MapPretendControllerAsync(); break;
             case "text-prompt": _ = overlays.PromptAsync("Details", CaptureArgument("--ui-capture-text=") ?? ""); break;
             case "title-update":
                 // Gets the selected game's title update, as a port that lacks it does.
@@ -3733,6 +3735,11 @@ public partial class MainScene : Control
             appInstance.emulatorManager.QueueRecompBuild(game, recompId, record.ProjectName);
             feed.Post(record.ProjectName, "Waiting to build");
             return;
+        }
+
+        if (entry?.XboxControllersOnly == true && ControllerMappings.OnlyMappedControllersConnected())
+        {
+            feed.Post(record?.ProjectName ?? game.Name, "This port only works with Xbox controllers. Your mapped controller needs Steam Input.", MessageKind.Problem);
         }
 
         gameStartedAsRecomp = game;

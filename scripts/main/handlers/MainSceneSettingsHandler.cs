@@ -1141,6 +1141,23 @@ public class MainSceneSettingsHandler
         controllerSetupEntry.Visible = OperatingSystem.IsWindows() && !OS.HasFeature("android");
         vbox.AddChild(controllerSetupEntry);
 
+        HBoxContainer mapControllerBox = new HBoxContainer();
+        Label mapControllerLabel = new Label();
+        mapControllerLabel.Text = "Controller Buttons";
+        mapControllerLabel.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
+        mapControllerBox.AddChild(mapControllerLabel);
+
+        Button mapControllerButton = new Button();
+        mapControllerButton.ThemeTypeVariation = "ListButton";
+        mapControllerButton.Text = "Map a Controller";
+        mapControllerButton.Pressed += mainScene.OnMapControllerPressed;
+        mapControllerBox.AddChild(mapControllerButton);
+
+        var mapControllerEntry = settingsListEntryScene.Instantiate<SettingsListEntry>();
+        mapControllerEntry.GetNode<MarginContainer>("PanelContainer/ContentMargin").AddChild(mapControllerBox);
+        mapControllerEntry.Visible = !OS.HasFeature("android");
+        vbox.AddChild(mapControllerEntry);
+
         HBoxContainer steamLibraryBox = new HBoxContainer();
         Label steamLibraryLabel = new Label();
         steamLibraryLabel.Text = "Steam Library";
