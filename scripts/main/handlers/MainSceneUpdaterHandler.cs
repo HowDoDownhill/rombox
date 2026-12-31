@@ -1,4 +1,5 @@
 using Godot;
+using System.Linq;
 using System;
 
 public class MainSceneUpdaterHandler
@@ -26,7 +27,11 @@ public class MainSceneUpdaterHandler
             appUpdater.UpdateDownloadProgress += OnUpdateDownloadProgress;
             appUpdater.UpdateDownloadCompleted += OnUpdateDownloadCompleted;
 
-            _ = appUpdater.CheckForUpdatesAsync();
+            // A question about an update would cover the picture that --ui-capture takes.
+            if (!OS.GetCmdlineUserArgs().Any(argument => argument.StartsWith("--ui-capture=")))
+            {
+                _ = appUpdater.CheckForUpdatesAsync();
+            }
         }
     }
 

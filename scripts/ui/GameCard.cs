@@ -268,6 +268,8 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     public override void _Ready()
     {
         EnsureSharedStyles();
+        // A selected card without a cover lies over its neighbours in the carousel. Their names must not show through.
+        CardPanel.SetInstanceShaderParameter("floating", 1.0f);
         shine = CardShine.Attach(this, CoverRect.GetParent<Control>());
         shine.Selected = selected;
         ring = CardRing.Attach(Body);

@@ -36,7 +36,7 @@ void vertex() {
 void fragment() {
     vec4 c = texture(TEXTURE, UV);
     vec2 corner = abs(local - size * 0.5) - (size * 0.5 - vec2(radius));
-    float outside = length(max(corner, 0.0)) - radius;
+    float outside = length(max(corner, 0.0)) + min(max(corner.x, corner.y), 0.0) - radius;
     float along = clamp(dot(local / size, direction), 0.0, 1.0);
     COLOR = vec4(c.rgb, c.a * clamp(0.5 - outside, 0.0, 1.0) * mix(start_opacity, end_opacity, along));
 }";

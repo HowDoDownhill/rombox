@@ -13,9 +13,6 @@ public partial class MainSceneGameListHandler
     // How many covers have to arrive before a wall that isn't full is made again.
     private const int WallCoversToRefill = 8;
 
-    // Fewer covers than this would show the same few games over and over. The wall keeps its blank cards.
-    private const int FewestWallCovers = 8;
-
     private bool isFillingWall;
     private int coversOnWall;
     private int coversSinceWall;
@@ -35,11 +32,7 @@ public partial class MainSceneGameListHandler
 
         isFillingWall = false;
         coversOnWall = covers.Count;
-
-        if (covers.Count >= FewestWallCovers)
-        {
-            CoverWall.Display(covers);
-        }
+        CoverWall.Display(covers);
     }
 
     private List<Image> LoadWallCovers(int[] gameIds)
