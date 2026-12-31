@@ -956,6 +956,23 @@ public partial class MainScene : Control
                 await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
                 SimulateAction("ui_cancel");
                 break;
+            case "delete":
+            case "delete-confirmed":
+                // The question before the selected game is deleted. delete-confirmed also answers it by holding A.
+                IsAutomatedInputRunning = true;
+                OnDeleteButtonPressed();
+
+                if (CaptureArgument("--ui-capture-view=") == "delete-confirmed")
+                {
+                    await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
+                    SimulateAction("ui_down");
+                    await ToSignal(GetTree().CreateTimer(0.3), SceneTreeTimer.SignalName.Timeout);
+                    Input.ParseInputEvent(new InputEventJoypadButton { ButtonIndex = JoyButton.A, Pressed = true });
+                    await ToSignal(GetTree().CreateTimer(1.5), SceneTreeTimer.SignalName.Timeout);
+                    Input.ParseInputEvent(new InputEventJoypadButton { ButtonIndex = JoyButton.A, Pressed = false });
+                }
+
+                break;
             case "bios":
                 // The menu's BIOS picker.
                 ToggleStartMenu();
@@ -2816,24 +2833,28 @@ public partial class MainScene : Control
             return;
         }
 
+        List<InstalledRecomp> ports = PortsRemovedWith(game);
         bool sure = await overlays.ConfirmHoldAsync($"Delete {game.Name}?",
-            "This removes the downloaded game from this device. Your saves stay, and you can download the game again.",
+            ports.Count == 0
+                ? "This removes the downloaded game from this device. Your saves stay, and you can download the game again."
+                : $"This removes the downloaded game and {PortNames(ports)} from this device. Your saves stay, and you can download the game again.",
             "Hold to delete", "Keep It");
 
-        if (!sure) return;
+        if (!sure || !UninstallPorts(game, ports)) return;
 
         GameListHandler.DeleteLocalGame(game);
-        GameListHandler.ApplyFiltersAndRefresh();
-        GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame);
+        ShowGameDeleted(ports);
     }
 
     private async System.Threading.Tasks.Task DeletePcGame(Game game)
     {
+        List<InstalledRecomp> ports = PortsRemovedWith(game);
         bool sure = await overlays.ConfirmHoldAsync($"Uninstall {game.Name}?",
-            "This removes the installed game from this device. Saves the game keeps inside its own folder go with it. You can install the game again.",
+            (ports.Count == 0 ? "This removes the installed game from this device." : $"This removes the installed game and {PortNames(ports)} from this device.")
+                + " Saves the game keeps inside its own folder go with it. You can install the game again.",
             "Hold to uninstall", "Keep It");
 
-        if (!sure) return;
+        if (!sure || !UninstallPorts(game, ports)) return;
 
         if (!PcGames.Uninstall(appInstance.configManager, game, out string failure))
         {
@@ -2841,8 +2862,85 @@ public partial class MainScene : Control
             return;
         }
 
+        ShowGameDeleted(ports);
+    }
+
+    private void ShowGameDeleted(List<InstalledRecomp> removedPorts)
+    {
         GameListHandler.ApplyFiltersAndRefresh();
+
+        if (removedPorts.Count > 0)
+        {
+            RefreshRecomps();
+        }
+
         GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame);
+    }
+
+    // The ports that go when this game is deleted. A port stays while another downloaded copy of
+    // the game uses it. One installed through RecompLauncher stays too: its saves are in its folder.
+    private List<InstalledRecomp> PortsRemovedWith(Game game)
+    {
+        if (!game.HasInstalledRecomp)
+        {
+            return new List<InstalledRecomp>();
+        }
+
+        var stillUsed = appInstance.dataBus.gameCache.Values
+            .SelectMany(games => games)
+            .Where(other => other.Id != game.Id && other.HasInstalledRecomp && GameListHandler.CheckIfGameIsDownloaded(other))
+            .SelectMany(other => other.InstalledRecomps)
+            .Select(port => port.Id)
+            .ToHashSet(StringComparer.OrdinalIgnoreCase);
+
+        return game.InstalledRecomps.Where(port => port.InstalledByRomBox && !stillUsed.Contains(port.Id)).ToList();
+    }
+
+    private static string PortNames(List<InstalledRecomp> ports)
+    {
+        return (ports.Count == 1 ? "its port, " : "its ports, ") + string.Join(", ", ports.Select(port => port.ProjectName)) + ",";
+    }
+
+    // False when a port could not be removed. The game is then left alone, so nothing is half gone.
+    private bool UninstallPorts(Game game, List<InstalledRecomp> ports)
+    {
+        if (ports.All(port => UninstallPort(game, port)))
+        {
+            return true;
+        }
+
+        RefreshRecomps();
+        return false;
+    }
+
+    private bool UninstallPort(Game game, InstalledRecomp port)
+    {
+        string removalFailure = null;
+
+        if (port.InstalledByRomBox)
+        {
+            RecompInstaller.Uninstall(appInstance.configManager, port.Id, out removalFailure);
+        }
+
+        else
+        {
+            var removal = RecompLauncher.UninstallRecomp(appInstance.configManager, port.Id);
+            removalFailure = removal.Succeeded ? null : removal.Error ?? "";
+        }
+
+        if (removalFailure != null)
+        {
+            feed.Post(port.ProjectName, $"The port was not removed. {removalFailure}", MessageKind.Problem);
+            return false;
+        }
+
+        // Kept as the default, a removed port would be installed again by the next press.
+        if (appInstance.configManager.GetPlayWithChoice(game.Id) == ConfigManager.PlayWithRecompPrefix + port.Id)
+        {
+            appInstance.configManager.SavePlayWithChoice(game.Id, null);
+        }
+
+        return true;
     }
 
     private async System.Threading.Tasks.Task RemoveRecomp(Game game, InstalledRecomp recomp)
@@ -2853,32 +2951,7 @@ public partial class MainScene : Control
                 : $"This removes the port of {game.Name} from this device. Your own copy of the game stays, and you can install the port again.",
             "Hold to remove", "Keep It");
 
-        if (!sure) return;
-
-        string removalFailure = null;
-
-        if (recomp.InstalledByRomBox)
-        {
-            RecompInstaller.Uninstall(appInstance.configManager, recomp.Id, out removalFailure);
-        }
-
-        else
-        {
-            var removal = RecompLauncher.UninstallRecomp(appInstance.configManager, recomp.Id);
-            removalFailure = removal.Succeeded ? null : removal.Error ?? "";
-        }
-
-        if (removalFailure != null)
-        {
-            feed.Post(recomp.ProjectName, $"The port was not removed. {removalFailure}", MessageKind.Problem);
-            return;
-        }
-
-        // Kept as the default, a removed recomp would be installed again by the next press.
-        if (appInstance.configManager.GetPlayWithChoice(game.Id) == ConfigManager.PlayWithRecompPrefix + recomp.Id)
-        {
-            appInstance.configManager.SavePlayWithChoice(game.Id, null);
-        }
+        if (!sure || !UninstallPort(game, recomp)) return;
 
         RefreshRecomps();
         GameListHandler.UpdateDetailsPanelButtons(GameListHandler.currentlySelectedGame ?? game);
