@@ -806,6 +806,12 @@ public class MainSceneSettingsHandler
 
         AddSettingsSwitch(vbox, "Smooth Out an Uneven Connection", config.StreamSmoothsArrival, config.SaveStreamSmoothsArrival);
         AddSettingsSwitch(vbox, "Show Connection Details", config.StreamShowsDetails, config.SaveStreamShowsDetails);
+
+        if (MainSceneFriendsHandler.IsOffered)
+        {
+            AddSettingsCategoryHeader(vbox, "Friends");
+            AddSettingsSwitch(vbox, "Show When I'm Online", config.ShowsStatusToFriends, config.SaveShowsStatusToFriends);
+        }
     }
 
     private void AddSettingsChoice(VBoxContainer vbox, string labelText, string[] choices, int selectedIndex, Action<int> onChosen)

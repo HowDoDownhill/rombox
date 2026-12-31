@@ -606,6 +606,36 @@ public class MainScenePopupHandler
         JoinResolvedLobby(hostAddress, appInstance.netplayLobby.ResolveLobbyPort(), $"{hostAddress}:{netplayPort}");
     }
 
+    // Joins the lobby a friend is hosting. Null when it is connecting; otherwise a sentence saying why it can't.
+    public string JoinFriend(string joinCode)
+    {
+        if (appInstance.netplayManager == null || appInstance.netplayLobby == null || mainScene.NetplayHandler == null)
+        {
+            return "This device can't join sessions.";
+        }
+
+        if (isOpeningLobby || appInstance.netplayLobby.IsInLobby)
+        {
+            return "Leave your lobby first.";
+        }
+
+        string cannotJoin = StreamSupport.WhyCannotJoin(AppDirectory);
+
+        if (cannotJoin != null)
+        {
+            return cannotJoin;
+        }
+
+        if (!appInstance.netplayManager.TryParseJoinCode(joinCode, out string hostAddress, out _)
+            || !mainScene.NetplayHandler.JoinLobby(hostAddress, appInstance.netplayLobby.ResolveLobbyPort()))
+        {
+            return "Their lobby couldn't be reached.";
+        }
+
+        GD.Print("[Netplay] Joining a friend's lobby.");
+        return null;
+    }
+
     private void JoinResolvedLobby(string hostAddress, int lobbyPort, string description)
     {
         if (mainScene.NetplayHandler == null || !mainScene.NetplayHandler.JoinLobby(hostAddress, lobbyPort))

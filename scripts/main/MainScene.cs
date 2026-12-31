@@ -86,6 +86,8 @@ public partial class MainScene : Control
     public MainSceneInstallHandler InstallHandler { get; private set; }
     public EmulatorUpdates EmulatorUpdates { get; private set; }
     public MainSceneNetplayHandler NetplayHandler { get; private set; }
+
+    public MainSceneFriendsHandler FriendsHandler { get; private set; }
     public MainSceneUpdaterHandler UpdaterHandler { get; private set; }
     public MainScenePopupHandler PopupHandler { get; private set; }
     public MainSceneSteamHandler SteamHandler { get; private set; }
@@ -383,6 +385,7 @@ public partial class MainScene : Control
         AddChild(overlays);
         feed = new MessageFeed { ZIndex = FeedLevel };
         AddChild(feed);
+        FriendsHandler = new MainSceneFriendsHandler(this, appInstance);
         AddChords();
 
         appInstance.saveSyncManager?.UploadUnfinishedSessionInBackground();
@@ -1328,6 +1331,8 @@ public partial class MainScene : Control
         {
             return;
         }
+
+        FriendsHandler?.SayGoodbye();
 
         if (appInstance.downloadManager != null && DownloadHandler != null)
         {

@@ -2030,6 +2030,7 @@ public partial class MainSceneNetplayHandler
         mainScene.RefreshBrowseSourceForLobby();
         mainScene.gameList?.GrabFocus();
 
+        mainScene.feed?.Post("Lobby closed", reason);
         GD.Print($"[Netplay] Lobby closed: {reason}");
     }
 }

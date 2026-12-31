@@ -1,0 +1,176 @@
+using Godot;
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using FishUI;
+
+// The Friends page: everyone else on the server who uses RomBox, with what they are doing.
+public partial class FriendsOverlay : Overlay
+{
+    private const int RowHeight = 76;
+    private const int RowsShown = 7;
+    private const int PageWidth = 820;
+    private const int Inset = 18;
+
+    private static readonly Font Bold = GD.Load<Font>("res://assets/fonts/Inter-Bold.woff2");
+
+    public event Action<Friend> JoinPressed;
+    public event Action Closed;
+
+    private readonly Dictionary<string, Button> rowsByName = new();
+    private VBoxContainer list;
+    private ScrollContainer scroll;
+    private Label empty;
+    private Button joinHint;
+    private IReadOnlyList<Friend> friends = Array.Empty<Friend>();
+    private string emptyText = "";
+
+    protected override void Build(PanelContainer panel)
+    {
+        var page = new VBoxContainer { CustomMinimumSize = new Vector2(PageWidth, 0) };
+        page.AddThemeConstantOverride("separation", 10);
+        panel.AddChild(Ui.Pad(page, 18, 20, 18, 16));
+        page.AddChild(Ui.Pad(Ui.Label("Friends", variation: "TitleLabel"), Inset, 0, Inset, 0));
+
+        empty = Ui.Label("", 26);
+        empty.AutowrapMode = TextServer.AutowrapMode.WordSmart;
+        empty.CustomMinimumSize = new Vector2(0, RowHeight);
+        page.AddChild(Ui.Pad(empty, Inset, 0, Inset, 0));
+
+        list = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill };
+        list.AddThemeConstantOverride("separation", 6);
+        scroll = new ScrollContainer { FollowFocus = true, HorizontalScrollMode = ScrollContainer.ScrollMode.Disabled };
+        scroll.AddChild(Ui.Pad(list, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom));
+        page.AddChild(scroll);
+
+        var hints = new HBoxContainer { Alignment = BoxContainer.AlignmentMode.End };
+        hints.AddThemeConstantOverride("separation", 20);
+        joinHint = Ui.Hint(Actions.Accept, "Join", 22);
+        hints.AddChild(joinHint);
+        hints.AddChild(Ui.Hint(Actions.Back, "Close", 22));
+        page.AddChild(Ui.Pad(hints, Inset, 4, Inset, 0));
+        Fill();
+    }
+
+    // Shows the newest list and keeps the selected player selected.
+    public void Show(IReadOnlyList<Friend> newest, string whenEmpty)
+    {
+        friends = newest;
+        emptyText = whenEmpty;
+
+        if (list != null)
+        {
+            Fill();
+        }
+    }
+
+    private void Fill()
+    {
+        string selected = rowsByName.FirstOrDefault(row => row.Value.HasFocus()).Key;
+        bool hadFocus = selected != null || Host?.Top == this;
+
+        foreach (Node row in list.GetChildren())
+        {
+            list.RemoveChild(row);
+            row.QueueFree();
+        }
+
+        rowsByName.Clear();
+
+        foreach (Friend friend in friends)
+        {
+            Button row = BuildRow(friend);
+            list.AddChild(row);
+            rowsByName[friend.Name] = row;
+        }
+
+        Ui.ConfineVertical(rowsByName.Values.ToList<Control>());
+        empty.Text = emptyText;
+        empty.GetParent<Control>().Visible = friends.Count == 0;
+        scroll.Visible = friends.Count > 0;
+        scroll.CustomMinimumSize = new Vector2(0, Math.Min(friends.Count, RowsShown) * (RowHeight + 6) - 6 + 2 * Ui.SelectionRoom);
+        joinHint.Visible = false;
+
+        if (hadFocus && IsInsideTree())
+        {
+            (selected != null && rowsByName.TryGetValue(selected, out Button same) ? same : rowsByName.Values.FirstOrDefault())?.GrabFocus();
+        }
+    }
+
+    private Button BuildRow(Friend friend)
+    {
+        Button row = Ui.Button("");
+        row.CustomMinimumSize = new Vector2(0, RowHeight);
+        row.Name = "Friend";
+
+        var line = new HBoxContainer { MouseFilter = MouseFilterEnum.Ignore };
+        line.AddThemeConstantOverride("separation", 16);
+        MarginContainer inset = Ui.Pad(line, Inset, 0, Inset, 0);
+        inset.MouseFilter = MouseFilterEnum.Ignore;
+        row.AddChild(inset);
+        Ui.Fill(inset);
+
+        var dot = new Panel { CustomMinimumSize = new Vector2(14, 14), SizeFlagsVertical = SizeFlags.ShrinkCenter, MouseFilter = MouseFilterEnum.Ignore };
+        dot.AddThemeStyleboxOverride("panel", Ui.Box(DotColour(friend.State), 7));
+        line.AddChild(dot);
+
+        Label name = Ui.Label(friend.Name, 28);
+        name.AddThemeFontOverride("font", Bold);
+        name.SizeFlagsHorizontal = SizeFlags.ExpandFill;
+        name.SizeFlagsStretchRatio = 1f;
+        name.SizeFlagsVertical = SizeFlags.ShrinkCenter;
+        name.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
+        line.AddChild(name);
+
+        Label doing = Ui.Label(Describe(friend, DateTimeOffset.UtcNow), 24, variation: friend.CanBeJoined ? "AccentLabel" : "CaptionLabel");
+        doing.SizeFlagsHorizontal = SizeFlags.ExpandFill;
+        doing.SizeFlagsStretchRatio = 1.6f;
+        doing.SizeFlagsVertical = SizeFlags.ShrinkCenter;
+        doing.HorizontalAlignment = HorizontalAlignment.Right;
+        doing.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
+        line.AddChild(doing);
+
+        row.FocusEntered += () => joinHint.Visible = friend.CanBeJoined;
+        row.Pressed += () =>
+        {
+            if (friend.CanBeJoined)
+            {
+                JoinPressed?.Invoke(friend);
+            }
+        };
+        return row;
+    }
+
+    private static Color DotColour(FriendState state) => state switch
+    {
+        FriendState.Offline => Appearance.Overlay(0.25f, 0.2f),
+        FriendState.Hosting => Appearance.Accent,
+        _ => new Color(Appearance.IsLight ? "2e9e55" : "58c77a")
+    };
+
+    public static string Describe(Friend friend, DateTimeOffset now) => friend.State switch
+    {
+        FriendState.Hosting => string.IsNullOrEmpty(friend.Game) ? "Hosting" : $"Hosting {friend.Game}",
+        FriendState.Playing => string.IsNullOrEmpty(friend.Game) ? "Playing" : $"Playing {friend.Game}",
+        FriendState.Online => "Online",
+        _ => $"Last online {Ago(now - friend.LastSeen)}"
+    };
+
+    private static string Ago(TimeSpan time)
+    {
+        if (time.TotalMinutes < 60)
+        {
+            return Count(Math.Max(1, (int)time.TotalMinutes), "minute");
+        }
+
+        return time.TotalHours < 24 ? Count((int)time.TotalHours, "hour") : Count((int)time.TotalDays, "day");
+    }
+
+    private static string Count(int amount, string unit) => amount == 1 ? $"1 {unit} ago" : $"{amount} {unit}s ago";
+
+    public override void FocusDefault() => rowsByName.Values.FirstOrDefault()?.GrabFocus();
+
+    public override void OnDismissed() => Closed?.Invoke();
+
+    public void Leave() => Dismiss();
+}

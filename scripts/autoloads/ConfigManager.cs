@@ -433,6 +433,25 @@ public partial class ConfigManager : Node
     // Host: a game that can play over a LAN runs on every player's PC. Other games are streamed.
     public bool LobbyGamesRunOnEveryPc { get; private set; }
 
+    // Other players on the same server see when this player is online and what they play.
+    public bool ShowsStatusToFriends { get; private set; } = true;
+
+    // Tells this RomBox's status apart from the same player's other PCs. Says nothing about the PC.
+    public string FriendsDeviceKey { get; private set; } = NewFriendsDeviceKey();
+
+    private bool isFriendsDeviceKeySaved;
+
+    // Called before the key is first used, so the next start finds the same note again.
+    public void KeepFriendsDeviceKey()
+    {
+        if (!isFriendsDeviceKeySaved)
+        {
+            SaveConfig();
+        }
+    }
+
+    private static string NewFriendsDeviceKey() => System.Guid.NewGuid().ToString("N")[..8];
+
     // Guest: show frame rate, ping and delay at the top of the stream.
     public bool StreamShowsDetails { get; private set; } = true;
     public string ControllerMappingConsent { get; private set; }
@@ -758,6 +777,9 @@ public partial class ConfigManager : Node
         StreamSmoothsArrival = (bool)configurationFile.GetValue("Streaming", "SmoothsArrival", true);
         StreamShowsDetails = (bool)configurationFile.GetValue("Streaming", "ShowsDetails", true);
         LobbyGamesRunOnEveryPc = (bool)configurationFile.GetValue("Streaming", "GamesRunOnEveryPc", false);
+        ShowsStatusToFriends = (bool)configurationFile.GetValue("Friends", "ShowsStatus", true);
+        isFriendsDeviceKeySaved = configurationFile.HasSectionKey("Friends", "DeviceKey");
+        FriendsDeviceKey = (string)configurationFile.GetValue("Friends", "DeviceKey", FriendsDeviceKey);
         ControllerMappingConsent = (string)configurationFile.GetValue("Input", "ControllerMappingConsent", ControllerMappingConsentUnasked);
         OfferSteamLaunch = (bool)configurationFile.GetValue("Steam", "OfferSteamLaunch", true);
         LibrarySource = (string)configurationFile.GetValue("Library", "Source", LibrarySources.RomM);
@@ -870,6 +892,7 @@ public partial class ConfigManager : Node
         StreamSmoothsArrival = true;
         StreamShowsDetails = true;
         LobbyGamesRunOnEveryPc = false;
+        ShowsStatusToFriends = true;
         ControllerMappingConsent = ControllerMappingConsentUnasked;
         OfferSteamLaunch = true;
         LibrarySource = LibrarySources.RomM;
@@ -947,6 +970,9 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("Streaming", "SmoothsArrival", StreamSmoothsArrival);
         configurationFile.SetValue("Streaming", "ShowsDetails", StreamShowsDetails);
         configurationFile.SetValue("Streaming", "GamesRunOnEveryPc", LobbyGamesRunOnEveryPc);
+        configurationFile.SetValue("Friends", "ShowsStatus", ShowsStatusToFriends);
+        configurationFile.SetValue("Friends", "DeviceKey", FriendsDeviceKey);
+        isFriendsDeviceKeySaved = true;
         configurationFile.SetValue("Input", "ControllerMappingConsent", ControllerMappingConsent ?? ControllerMappingConsentUnasked);
         configurationFile.SetValue("Steam", "OfferSteamLaunch", OfferSteamLaunch);
         configurationFile.SetValue("Library", "Source", LibrarySource);
@@ -1117,6 +1143,12 @@ public partial class ConfigManager : Node
     public void SaveLobbyGamesRunOnEveryPc(bool enabled)
     {
         LobbyGamesRunOnEveryPc = enabled;
+        SaveConfig();
+    }
+
+    public void SaveShowsStatusToFriends(bool enabled)
+    {
+        ShowsStatusToFriends = enabled;
         SaveConfig();
     }
 
