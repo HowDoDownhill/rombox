@@ -180,27 +180,58 @@ public class LobbyView
 
         Label name = Ui.Label(player.Name);
         name.AddThemeFontOverride("font", Bold);
+        Label tag = Ui.Label(player.Tag, 19, variation: "CaptionLabel");
+        Label state = Ui.Label(player.State, 23, variation: "CaptionLabel");
+        state.HorizontalAlignment = HorizontalAlignment.Right;
+
+        var line = new Control { SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, MouseFilter = Control.MouseFilterEnum.Ignore };
+        line.AddChild(name);
+        line.AddChild(tag);
+        line.AddChild(state);
+        line.Resized += () => LayOutPlayer(line.Size, name, tag, state);
 
         var row = new HBoxContainer { MouseFilter = Control.MouseFilterEnum.Ignore };
         row.AddThemeConstantOverride("separation", 14);
         row.AddChild(dot);
-        row.AddChild(name);
-
-        if (!string.IsNullOrEmpty(player.Tag))
-        {
-            row.AddChild(Ui.Label(player.Tag, 19, variation: "CaptionLabel"));
-        }
-
-        Label state = Ui.Label(player.State, 23, variation: "CaptionLabel");
-        state.HorizontalAlignment = HorizontalAlignment.Right;
-        state.SizeFlagsHorizontal = Control.SizeFlags.ExpandFill;
-        state.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
-        row.AddChild(state);
+        row.AddChild(line);
 
         var panel = new PanelContainer { CustomMinimumSize = new Vector2(0, 56), SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, MouseFilter = Control.MouseFilterEnum.Ignore };
         panel.AddThemeStyleboxOverride("panel", Ui.Box(Ui.Surface, padX: RowPadding));
         panel.AddChild(row);
         return panel;
+    }
+
+    // The most of a player's line that the state takes from a long name.
+    private const float LongestState = 0.72f;
+    private const float PlayerGap = 14;
+
+    // The name, the tag right behind it, and the state at the right edge. When they don't all fit, the
+    // name is cut short first, and the state only once it would fill most of the line.
+    private static void LayOutPlayer(Vector2 size, Label name, Label tag, Label state)
+    {
+        float nameWidth = FullWidth(name);
+        float tagWidth = tag.Text == "" ? 0 : FullWidth(tag) + PlayerGap;
+        float free = size.X - tagWidth - PlayerGap;
+        float stateWidth = Mathf.Min(FullWidth(state), Mathf.Max(free - nameWidth, free * LongestState));
+        nameWidth = Mathf.Max(0, Mathf.Min(nameWidth, free - stateWidth));
+
+        Place(name, 0, nameWidth, size.Y);
+        Place(tag, nameWidth + PlayerGap, tagWidth, size.Y);
+        Place(state, size.X - stateWidth, stateWidth, size.Y);
+    }
+
+    private static float FullWidth(Label label)
+    {
+        label.TextOverrunBehavior = TextServer.OverrunBehavior.NoTrimming;
+        return Mathf.Ceil(label.GetMinimumSize().X);
+    }
+
+    private static void Place(Label label, float left, float width, float height)
+    {
+        label.TextOverrunBehavior = TextServer.OverrunBehavior.TrimEllipsis;
+        label.VerticalAlignment = VerticalAlignment.Center;
+        label.Position = new Vector2(left, 0);
+        label.Size = new Vector2(width, height);
     }
 }
 

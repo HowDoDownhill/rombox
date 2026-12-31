@@ -457,6 +457,9 @@ public partial class MainSceneNetplayHandler
         FocusFirstAvailableLobbyControl();
     }
 
+    // The row that got the focus because the main button couldn't take it, until the player moves.
+    private Button focusedInPlaceOfAction;
+
     private void FocusFirstAvailableLobbyControl()
     {
         if (IsLobbyButtonUsable(lobbyView.Action))
@@ -470,6 +473,7 @@ public partial class MainSceneNetplayHandler
             if (IsLobbyButtonUsable(lobbyButton))
             {
                 lobbyButton.GrabFocus();
+                focusedInPlaceOfAction = lobbyButton;
                 return;
             }
         }
@@ -1092,8 +1096,9 @@ public partial class MainSceneNetplayHandler
         RefreshLobbyMode();
         RefreshSelectPrompt();
 
-        // Leave Lobby only had the focus because nothing else could be pressed yet.
-        if (!wasActionUsable && !IsBrowsingForLobbyGame && focusedBeforeRefresh == lobbyView.Leave && focusedBeforeRefresh != null && IsLobbyButtonUsable(lobbyView.Action))
+        // Another row only had the focus because the main button couldn't be pressed yet. A row the
+        // player went to keeps it.
+        if (!wasActionUsable && !IsBrowsingForLobbyGame && focusedBeforeRefresh != null && focusedBeforeRefresh == focusedInPlaceOfAction && IsLobbyButtonUsable(lobbyView.Action))
         {
             lobbyView.Action.GrabFocus();
             return;
@@ -1203,6 +1208,7 @@ public partial class MainSceneNetplayHandler
             return true;
         }
 
+        focusedInPlaceOfAction = null;
         int targetIndex = (focusedIndex + direction + navigableButtons.Count) % navigableButtons.Count;
         navigableButtons[targetIndex].GrabFocus();
 
@@ -1252,7 +1258,10 @@ public partial class MainSceneNetplayHandler
     private void ShowLobbyPlayers()
     {
         var lobby = appInstance.netplayLobby;
-        var shown = lobby.Members.Select(member => new LobbyView.Player(
+
+        // The host first, then everyone the lobby still waits for: a long list scrolls out of sight.
+        var members = lobby.Members.OrderBy(member => member.PeerId == NetplayLobby.HostPeerId ? 0 : member.IsReady ? 2 : 1);
+        var shown = members.Select(member => new LobbyView.Player(
             member.Username,
             member.PeerId == NetplayLobby.HostPeerId ? "Host" : member.PeerId == lobby.LocalPeerId ? "You" : null,
             DescribeMemberState(member),
