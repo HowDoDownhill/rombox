@@ -161,6 +161,49 @@ public class RecompSaves
     public void StageIn()
     {
         Recover();
+        CopyIn();
+    }
+
+    // The same while the game runs. It can be writing a save at that moment, so the copy only counts
+    // when the game's files still match it a little later. Returns false when they never held still.
+    // Nothing in the game's folder is changed.
+    public bool StageInDuringPlay()
+    {
+        for (int attempt = 0; attempt < PlayCopyAttempts && !File.Exists(UnfinishedPath); attempt++)
+        {
+            try
+            {
+                CopyIn();
+                Thread.Sleep(PlayCopySettleMilliseconds);
+
+                if (MatchesStagedCopy())
+                {
+                    return true;
+                }
+            }
+
+            // The game keeps a file to itself, or has just removed one.
+            catch (Exception failure) when (failure is IOException || failure is UnauthorizedAccessException)
+            {
+                Thread.Sleep(PlayCopySettleMilliseconds);
+            }
+        }
+
+        return false;
+    }
+
+    private const int PlayCopyAttempts = 8;
+    private const int PlayCopySettleMilliseconds = 1000;
+
+    private bool MatchesStagedCopy()
+    {
+        Dictionary<string, string> present = SyncedFiles(SavesFolder);
+        Dictionary<string, string> staged = SyncedFiles(StagedSave);
+        return present.Count == staged.Count && present.All(file => staged.TryGetValue(file.Key, out string copy) && SameFile(file.Value, copy));
+    }
+
+    private void CopyIn()
+    {
         DeleteFolder(StagingFolder);
         Directory.CreateDirectory(StagingFolder);
         Dictionary<string, string> present = SyncedFiles(SavesFolder);

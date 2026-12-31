@@ -285,8 +285,8 @@ public partial class SaveSyncManager
 
     // Uploads the recomp's save when it changed since it last synced, and records the play session.
     // A session left behind has no end time: its last written save is the closest there is. Returns
-    // whether the session is dealt with.
-    private async Task<bool> UploadRecompSession(Game game, DateTime sessionStart, DateTime? sessionEnd)
+    // whether the session is dealt with. isStaged: the saves to send are already in the staged copy.
+    private async Task<bool> UploadRecompSession(Game game, DateTime sessionStart, DateTime? sessionEnd, bool isStaged = false)
     {
         RecompSaves recompSaves = RecompSaves.For(appInstance.configManager, game.SaveRecompId);
 
@@ -295,7 +295,11 @@ public partial class SaveSyncManager
             return false;
         }
 
-        await Task.Run(recompSaves.StageIn);
+        if (!isStaged)
+        {
+            await Task.Run(recompSaves.StageIn);
+        }
+
         JsonElement serverSaves = await appInstance.rommApi.GetSavesAsync(game.Id);
 
         if (serverSaves.ValueKind != JsonValueKind.Array)
@@ -354,7 +358,33 @@ public partial class SaveSyncManager
             }, response.SessionId);
         }
 
+        savesUploadedLastTime = changed && reached ? 1 : 0;
         return reached;
+    }
+
+    // Upload Saves Now. The session's note stays, so the saves still go up if RomBox closes before the game.
+    private async Task<UploadDuringPlayOutcome> UploadRecompDuringPlay(Game game, DateTime sessionStart)
+    {
+        RecompSaves recompSaves = RecompSaves.For(appInstance.configManager, game.SaveRecompId);
+
+        if (recompSaves == null)
+        {
+            return UploadDuringPlayOutcome.NotSynced;
+        }
+
+        if (!await Task.Run(recompSaves.StageInDuringPlay))
+        {
+            GD.Print($"[Saves] {game.Name} kept writing its saves, so none were uploaded during play.");
+            return UploadDuringPlayOutcome.StillSaving;
+        }
+
+        // An end that equals the start records no play session yet.
+        if (!await UploadRecompSession(game, sessionStart, sessionStart, true))
+        {
+            return UploadDuringPlayOutcome.Failed;
+        }
+
+        return savesUploadedLastTime > 0 ? UploadDuringPlayOutcome.Uploaded : UploadDuringPlayOutcome.NothingNew;
     }
 
     // Each recomp's running session is noted in its own data folder, so copies of RomBox and other

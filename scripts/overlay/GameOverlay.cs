@@ -541,7 +541,7 @@ public partial class GameOverlay : Node
         gameNameLabel.Text = string.IsNullOrEmpty(emulatorManager.ActiveGame?.Name) ? "RomBox" : emulatorManager.ActiveGame.Name;
         GameWindow? gameWindow = GameWindowBounds.Find(game);
         gameWindowHandle = gameWindow?.Handle ?? IntPtr.Zero;
-        BuildItems(emulatorManager.ActiveEmulatorGame);
+        BuildItems(emulatorManager.ActiveSaveGame);
         DescribeSession();
         ShowStatus("");
         PictureTheGame(gameWindow?.Bounds);
@@ -987,7 +987,7 @@ public partial class GameOverlay : Node
 
     private async void UploadSavesNow()
     {
-        Game game = appInstance.emulatorManager.ActiveEmulatorGame;
+        Game game = appInstance.emulatorManager.ActiveSaveGame;
 
         if (isBusy || game == null)
         {
@@ -1001,7 +1001,8 @@ public partial class GameOverlay : Node
         ShowStatus(outcome switch
         {
             SaveSyncManager.UploadDuringPlayOutcome.Uploaded => "Your saves are on RomM.",
-            SaveSyncManager.UploadDuringPlayOutcome.NothingNew => "RomM already has your latest save. Save in the game first to upload a new one.",
+            SaveSyncManager.UploadDuringPlayOutcome.NothingNew => "There's nothing new to upload. Save in the game first.",
+            SaveSyncManager.UploadDuringPlayOutcome.StillSaving => "The game is still saving. Try again in a moment.",
             SaveSyncManager.UploadDuringPlayOutcome.NotSynced => "This game's saves don't sync with RomM.",
             _ => "The upload didn't finish. RomBox tries again when you quit."
         });

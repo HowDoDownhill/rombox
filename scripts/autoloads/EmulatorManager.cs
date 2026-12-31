@@ -4420,8 +4420,8 @@ public partial class EmulatorManager : Node
     // The game being played, in an emulator, as a port or as a PC game. Null when none is running.
     public Game ActiveGame => IsEmulatorRunning ? activePortOrPcGame ?? activeGame : null;
 
-    // The game an emulator is running, for its saves. Null for ports and PC games.
-    public Game ActiveEmulatorGame => IsEmulatorRunning ? activeGame : null;
+    // The game to hand to save sync while it runs. Null for PC games and for ports whose saves don't sync.
+    public Game ActiveSaveGame => IsEmulatorRunning ? activeGame ?? activeRecompSaveGame : null;
 
     public DateTime ActiveSessionStart => activeSessionStart;
 

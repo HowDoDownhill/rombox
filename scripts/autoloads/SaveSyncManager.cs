@@ -1019,6 +1019,7 @@ public partial class SaveSyncManager : Node
     {
         Uploaded,
         NothingNew,
+        StillSaving,
         Failed,
         NotSynced
     }
@@ -1046,6 +1047,11 @@ public partial class SaveSyncManager : Node
 
         try
         {
+            if (game.SaveRecompId != null)
+            {
+                return await UploadRecompDuringPlay(game, sessionStart);
+            }
+
             // An end that equals the start records no play session yet.
             bool reached = await UploadSessionSaves(game, sessionStart, sessionStart, preLaunchSnapshot);
 
