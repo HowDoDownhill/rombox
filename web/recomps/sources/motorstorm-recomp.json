@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "Djassie18698/motorstorm-recomp",
+  "name": "motorstorm-recomp",
+  "game": "MotorStorm",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "MotorStorm (PS3, 2006) for Windows by static recompilation with ps3recomp. Early work in progress, no game files included.",
+    "license": null,
+    "stars": 6,
+    "topics": [
+      "motorstorm",
+      "ps3",
+      "recomp",
+      "static-recompilation"
+    ],
+    "release": "v0.4.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "MotorStorm-v0.4.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

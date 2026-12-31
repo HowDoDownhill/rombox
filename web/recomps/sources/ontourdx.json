@@ -1,0 +1,46 @@
+{
+  "status": "listed",
+  "repo": "Jayar-0/OnTourDX",
+  "name": "OnTourDX",
+  "game": "Guitar Hero: On Tour",
+  "origin": "ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Guitar Hero: On Tour DX is a native Windows PC recompilation of the Nintendo DS classic, featuring enhanced graphics, Vulkan and OpenGL support, unlocked FPS, guitar controllers, experimental online multiplayer, and RecompLauncher integration.",
+    "license": null,
+    "stars": 1,
+    "topics": [
+      "game-preservation",
+      "guitar-controller",
+      "guitar-hero",
+      "guitar-hero-on-tour",
+      "guitar-hero-on-tour-dx",
+      "multiplayer",
+      "nds",
+      "nintendo-ds",
+      "opengl",
+      "pc-port",
+      "recomp",
+      "recompilation",
+      "recomplauncher",
+      "rhythm-game",
+      "static-recompilation",
+      "vulkan"
+    ],
+    "release": "v1.4.2",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "OnTourDX-v1.4.2-Windows-x64-Setup.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

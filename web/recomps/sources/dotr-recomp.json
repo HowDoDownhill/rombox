@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Justeeno13/dotr-recomp",
+  "name": "dotr-recomp",
+  "game": "Yu-Gi-Oh! The Duelists of the Roses",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Yu-Gi-Oh Duelist of the Roses PS2 recompiled into a native PC port. F1 will bring up options menu",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "dotr-recomp-v1.0.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

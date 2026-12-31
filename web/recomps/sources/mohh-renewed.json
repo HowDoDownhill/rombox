@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "mjs1994/mohh-renewed",
+  "name": "mohh-renewed",
+  "game": "Medal of Honor: Heroes",
+  "origin": "psp",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A PSP fan remake containing both legendary games, with some enhancements: Co-op campaign, splitscreen, and working multiplayer with dedicated servers. Built using Godot 3, with PS Vita, Switch, Android, iOS, Windows, Mac & Linux export targets.",
+    "license": "MIT",
+    "stars": 4,
+    "topics": [],
+    "release": "0.1.4",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "HeroesRenewed-v0.1.4-Windows-x64.zip",
+      "linux": "HeroesRenewed-v0.1.4-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "joao-rab/mario-luigi-dream-team-recomp",
+  "name": "mario-luigi-dream-team-recomp",
+  "game": "Mario & Luigi: Dream Team",
+  "origin": "3ds",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "MarioLuigiDreamTeam-v1.0-windows-x64.zip",
+      "linux": "MarioLuigiDreamTeam-v1.0-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

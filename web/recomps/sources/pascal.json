@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "devberry-m/pascal",
+  "name": "pascal",
+  "game": "Shin Megami Tensei",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native static-recompilation PC port of Shin Megami Tensei (1992, Super Famicom) for Windows, Linux, and Android",
+    "license": "NOASSERTION",
+    "stars": 32,
+    "topics": [
+      "game-preservation",
+      "megaten",
+      "shin-megami-tensei",
+      "snes",
+      "snesrecomp",
+      "static-recompilation"
+    ],
+    "release": "v0.1.6",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "pascal-0.1.6-windows-x64.zip",
+      "linux": "pascal-0.1.6-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

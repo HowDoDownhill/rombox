@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "kekgirl/re-siren-forbidden",
+  "name": "re-siren-forbidden",
+  "game": "Siren",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC version of Forbidden Siren (PS2, Europe), rebuilt from your own disc. HD, 16:9, any controller. Windows, with experimental Linux support. No game files included.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v1.0.1",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "re-siren-forbidden-windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

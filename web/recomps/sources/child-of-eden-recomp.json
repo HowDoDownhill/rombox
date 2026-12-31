@@ -1,0 +1,41 @@
+{
+  "status": "listed",
+  "repo": "psyrax/child-of-eden-recomp",
+  "name": "child-of-eden-recomp",
+  "game": "Child of Eden",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial static recompilation of Child of Eden (Xbox 360) for Linux, Windows and Xbox Series X|S (Developer Mode): build scripts, runtime patches, hooks and docs. No game code or data.",
+    "license": "NOASSERTION",
+    "stars": 12,
+    "topics": [
+      "child-of-eden",
+      "linux",
+      "recomp",
+      "recompilation",
+      "rexglue",
+      "rog-ally",
+      "static-recompilation",
+      "uwp",
+      "windows",
+      "xbox-360",
+      "xbox-series-x",
+      "xbox360"
+    ],
+    "release": "v0.3.0",
+    "released": "2026-12-25",
+    "files": {
+      "linux": "child-of-eden-recomp-0.3.0-linux-x86_64.tar.xz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

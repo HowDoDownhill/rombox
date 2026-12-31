@@ -1,0 +1,50 @@
+{
+  "status": "listed",
+  "repo": "kirklandsig/halo2-decompiled",
+  "name": "halo2-decompiled",
+  "game": "Halo 2",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Halo 2 decompilation, complete: the retail original Xbox game (2004) as readable C/C++ source, all 11,326 functions matching byte for byte, with a native PC port for Windows, Mac, Linux and Android. No game files; bring your own disc.",
+    "license": "GPL-3.0",
+    "stars": 288,
+    "topics": [
+      "android",
+      "bungie",
+      "cpp",
+      "decomp",
+      "decompilation",
+      "game-decompilation",
+      "game-preservation",
+      "halo",
+      "halo-2",
+      "halo2",
+      "matching-decompilation",
+      "msvc",
+      "native-port",
+      "original-xbox",
+      "pc-port",
+      "reverse-engineering",
+      "source-port",
+      "vulkan",
+      "xbox",
+      "xbox-decompilation"
+    ],
+    "release": "port-test-windows-2026-12-31b",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "halo2-port-windows-x86-2026-12-31b.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

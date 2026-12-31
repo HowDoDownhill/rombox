@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "AsukaNeo/bmx-after-dark",
+  "name": "BMX After Dark",
+  "game": "BMX XXX",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "BMX XXX for the original Xbox, recompiled to run natively on Windows, with levels and music from Aggressive Inline and Dave Mirra 2. Bring your own copy.",
+    "license": "MIT",
+    "stars": 4,
+    "topics": [
+      "bmx-xxx",
+      "direct3d11",
+      "game-port",
+      "game-preservation",
+      "original-xbox",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "release": "v1.3.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "BMXAfterDark-1.3.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

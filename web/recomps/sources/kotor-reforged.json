@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "napcos/Kotor-reforged",
+  "name": "Kotor-reforged",
+  "game": "Star Wars: Knights of the Old Republic",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A static recompilation of Star Wars: Knights of the Old Republic (PC, 2003)",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "topics": [],
+    "release": "v0.5",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "KOTOR-Reforged-Windows-x64.zip",
+      "linux": "KOTOR-Reforged-Linux-x64.appimage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

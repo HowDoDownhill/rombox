@@ -1,0 +1,37 @@
+{
+  "status": "listed",
+  "repo": "AsukaNeo/open-mountains-3",
+  "name": "Open Mountains 3",
+  "game": "SSX 3",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "SSX 3 for the original Xbox, recompiled to run natively on Windows, with the courses of SSX Tricky and SSX On Tour. Bring your own copies.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [
+      "game-port",
+      "game-preservation",
+      "original-xbox",
+      "recompilation",
+      "ssx-3",
+      "ssx-on-tour",
+      "ssx-tricky",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "release": "v1.0.1",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "OpenMountains3-1.0.1-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

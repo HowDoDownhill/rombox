@@ -1,0 +1,47 @@
+{
+  "status": "listed",
+  "repo": "pmarcus93/CaseZeroRecompForward",
+  "name": "CaseZeroRecompForward",
+  "game": "Dead Rising 2: Case Zero",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Case Zero Recomp Forward: play Dead Rising 2: Case Zero (Xbox 360) natively on Windows and Mac. Continues wivi514's port. You supply your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 2,
+    "topics": [
+      "apple-silicon",
+      "case-zero",
+      "dead-rising",
+      "dead-rising-2",
+      "game-preservation",
+      "macos",
+      "pc-port",
+      "powerpc",
+      "reverse-engineering",
+      "sdl2",
+      "static-recompilation",
+      "vulkan",
+      "windows",
+      "xbla",
+      "xbox-360",
+      "xenonrecomp"
+    ],
+    "release": "v1.6.1",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "CaseZeroRecompForward-windows-x86_64.zip",
+      "linux": "CaseZeroRecompForward-linux-x86_64.tar.zst"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of wivi514/Dead_Rising_2_Case_Zero_Xenon_Recomp"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

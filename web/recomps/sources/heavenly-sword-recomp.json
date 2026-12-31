@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "erikomis/heavenly-sword-recomp",
+  "name": "heavenly-sword-recomp",
+  "game": "Heavenly Sword",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static recompilation of Heavenly Sword (PS3, BCUS98132) for macOS, built on ps3recomp",
+    "license": "NOASSERTION",
+    "stars": 11,
+    "topics": [],
+    "release": "v0.1.5",
+    "released": "2026-12-26",
+    "files": {
+      "windows": "heavenly-sword-recomp_0.1.5_x64-setup.exe"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "only installers"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "linkssy4/hellboy-the-science-of-evil-bprd-edition",
+  "host": "gitlab.com",
+  "name": "Hellboy The Science of Evil BPRD Edition",
+  "game": "Hellboy: The Science of Evil",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Download v0.1.3 for Windows and Linux at https://gitlab.com/linkssy4/hellboy-the-science-of-evil-bprd-edition/-/releases/v0.1.3. Original game files are required and are not included.",
+    "license": null,
+    "stars": 1,
+    "topics": [],
+    "release": "v0.1.3",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Hellboy-BPRD-Windows-x86_64.zip",
+      "linux": "Hellboy-BPRD-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

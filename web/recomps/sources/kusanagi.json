@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "AsukaNeo/kusanagi",
+  "name": "Kusanagi",
+  "game": "Murakumo: Renegade Mech Pursuit",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Murakumo: Renegade Mech Pursuit for the original Xbox, recompiled to run natively on Windows. Bring your own copy.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [
+      "fromsoftware",
+      "game-port",
+      "game-preservation",
+      "murakumo",
+      "original-xbox",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "release": "v1.0.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Kusanagi-1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

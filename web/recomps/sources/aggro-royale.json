@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "AsukaNeo/aggro-royale",
+  "name": "Aggro Royale",
+  "game": "Aggressive Inline",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Aggressive Inline for the original Xbox, recompiled to run natively on Windows, with levels and music from Dave Mirra 2 and BMX XXX. Bring your own copy.",
+    "license": "MIT",
+    "stars": 8,
+    "topics": [
+      "aggressive-inline",
+      "direct3d11",
+      "game-port",
+      "game-preservation",
+      "original-xbox",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "release": "v1.3.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "AggroRoyale-1.3.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

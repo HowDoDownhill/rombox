@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Lustre-BDSP/Lustre",
+  "name": "Lustre",
+  "game": "Pokémon Brilliant Diamond and Shining Pearl",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Pokémon Brilliant Diamond and Shining Pearl, running natively on PC, built from your own copy of the game.",
+    "license": "NOASSERTION",
+    "stars": 14,
+    "topics": [],
+    "release": "release-1.1.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Lustre-win64-20261230_0937.zip",
+      "linux": "Lustre-linux64-20261230_0929.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "rules"
+}

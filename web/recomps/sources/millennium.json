@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "devberry-m/Millennium",
+  "name": "millennium",
+  "game": "Shin Megami Tensei II",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native static-recompilation PC port of Shin Megami Tensei II (1994, Super Famicom) for Windows, Linux, and Android",
+    "license": "NOASSERTION",
+    "stars": 13,
+    "topics": [
+      "game-preservation",
+      "megaten",
+      "shin-megami-tensei",
+      "snes",
+      "snesrecomp",
+      "static-recompilation"
+    ],
+    "release": "v0.1.6",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "millennium-0.1.6-windows-x64.zip",
+      "linux": "millennium-0.1.6-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

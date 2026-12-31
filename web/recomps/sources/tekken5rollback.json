@@ -1,0 +1,35 @@
+{
+  "status": "listed",
+  "repo": "TheWishin/tekken5rollback",
+  "name": "tekken5rollback",
+  "game": "Tekken 5",
+  "origin": "ps2",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Tekken 5 (PS2) as a Windows game with rollback online play. Built on your PC from your own USA disc.",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "topics": [
+      "fighting-game",
+      "playstation-2",
+      "ps2",
+      "recompilation",
+      "rollback-netcode",
+      "tekken",
+      "windows"
+    ],
+    "release": "v0.1.0-beta.4",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "Tekken5-Rollback-v0.1.0-beta.4-Windows-x64.zip",
+      "linux": "Tekken5-Rollback-v0.1.0-beta.4-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

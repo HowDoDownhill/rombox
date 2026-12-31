@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "Dvrkie13/Koppile",
+  "name": "Koppile",
+  "game": "Pikmin 3 Deluxe",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial PC recompilation of Pikmin 3 Deluxe. Bring your own legally dumped copy: no game data included.",
+    "license": "AGPL-3.0",
+    "stars": 17,
+    "topics": [
+      "pc-port",
+      "pikmin",
+      "recompilation",
+      "static-recompilation",
+      "vulkan",
+      "windows"
+    ],
+    "release": "v0.1.2",
+    "released": "2026-12-23",
+    "files": {
+      "windows": "Koppile.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

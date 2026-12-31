@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "Crosus97/gatcha-force",
+  "name": "gatcha-force",
+  "game": "Gotcha Force",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Port nativo no oficial de Gotcha Force (GameCube) a Linux/Steam Deck y Windows mediante recompilación estática",
+    "license": "GPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.3.0",
+    "released": "2026-12-31",
+    "files": {
+      "linux": "GatchaForce-0.3.0-Linux-x64.tar.xz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

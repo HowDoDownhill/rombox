@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "sergiomanzur/Project-Midas",
+  "name": "Project-Midas",
+  "game": "GoldenEye 007",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "PC port of GE for Windows and Linux, built from the N64 decompilation. Widescreen, mouse look, modern controller support and in-game settings. Co-op, netplay and mods in development.",
+    "license": "NOASSERTION",
+    "stars": 20,
+    "topics": [],
+    "release": "v1.2.1",
+    "released": "2026-12-25",
+    "files": {
+      "windows": "ProjectMidas-v1.2.1-windows.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of murkantor/Project-Midas"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

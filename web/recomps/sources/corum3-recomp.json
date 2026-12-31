@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "avalon-biskup/corum3-recomp",
+  "name": "corum3-recomp",
+  "game": "Corum III: Chaotic Magic",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Play Corum III (1999) on Mac, Windows and Linux, in English and widescreen, with a controller. Bring your own game files",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v1.0.1",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "Corum-III-Windows-x64.zip",
+      "linux": "Corum-III-Linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

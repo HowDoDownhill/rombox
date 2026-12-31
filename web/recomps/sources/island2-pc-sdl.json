@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "Torisutan/island2-pc-sdl",
+  "name": "island2-pc-sdl",
+  "game": "LEGO Island 2: The Brickster's Revenge",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Port of LEGO Island 2 (PC, 2001) to 64-bit Linux and Windows with SDL3, OpenGL and Vulkan, based on the Island-2 decompilation. Needs your own copy of the game",
+    "license": "LGPL-3.0",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.2.0",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "island2-v0.2.0-Windows-x64.zip",
+      "linux": "island2-v0.2.0-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of Shank-Mods/Island-2"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

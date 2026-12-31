@@ -1,0 +1,36 @@
+{
+  "status": "new",
+  "repo": "UC-Reloaded/UCMR",
+  "name": "UCMR",
+  "game": null,
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "UCMR - Multiplayer restoration for the Uncharted Collection",
+    "license": "GPL-2.0",
+    "stars": 59,
+    "topics": [
+      "coop",
+      "multiplayer",
+      "online",
+      "ps3",
+      "ps4",
+      "recomp",
+      "singleplayer",
+      "uncharted"
+    ],
+    "release": "v0.86.113",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "UCMR_windows_x64.zip",
+      "linux": "UCMR_linux_x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "game unknown"
+}
