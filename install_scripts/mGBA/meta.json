@@ -46,7 +46,7 @@
       "type": "boolean",
       "default_value_bool": true,
       "launch_arg_true": "-f",
-      "launch_arg_false": ""
+      "launch_arg_false": "-C fullscreen=0"
     },
     {
       "id": "video_scale",
