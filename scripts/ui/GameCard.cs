@@ -182,6 +182,7 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
             if (shine != null)
             {
                 shine.Selected = value;
+                ring.Selected = value;
             }
 
             if (changed || !value)
@@ -198,7 +199,9 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     }
 
     private bool focusStyleChosen;
+    // The selected card is marked by its lift, the shine moving on it, and the style's ring if it has one.
     private CardShine shine;
+    private CardRing ring;
 
     // The backing shows behind a card with no cover, where the game's name stands in for the art.
     private void ShowBacking()
@@ -232,6 +235,7 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     }
 
     // The scene's styles are shared by every card, so recolouring them once recolours all cards.
+    private const int ShadowSize = 13;
     private static StyleBoxFlat cardStyle;
     private static StyleBoxFlat shadowFocusStyle;
 
@@ -245,16 +249,20 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         cardStyle = CardPanel.GetThemeStylebox("panel") as StyleBoxFlat;
         shadowFocusStyle = FocusPanel.GetThemeStylebox("panel") as StyleBoxFlat;
 
-        foreach (StyleBoxFlat style in new[] { cardStyle, shadowFocusStyle, CoverRect.GetParent<Control>().GetThemeStylebox("panel") as StyleBoxFlat })
+        if (cardStyle != null)
         {
-            if (style != null)
-            {
-                Ui.Follow(style, box => box.SetCornerRadiusAll(Ui.CardRadius));
-            }
+            Ui.Follow(cardStyle, Ui.StyleCardFace);
         }
 
-        Appearance.Changed += RestyleSharedStyles;
-        RestyleSharedStyles();
+        if (shadowFocusStyle != null)
+        {
+            Ui.Follow(shadowFocusStyle, box => Ui.StyleCardShadow(box, ShadowSize));
+        }
+
+        if (CoverRect.GetParent<Control>().GetThemeStylebox("panel") is StyleBoxFlat clipStyle)
+        {
+            Ui.Follow(clipStyle, box => box.SetCornerRadiusAll(Ui.CardRadius));
+        }
     }
 
     public override void _Ready()
@@ -262,23 +270,8 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         EnsureSharedStyles();
         shine = CardShine.Attach(this, CoverRect.GetParent<Control>());
         shine.Selected = selected;
-    }
-
-    // The selected card is marked by its lift and the shine moving on it.
-    private static void RestyleSharedStyles()
-    {
-        if (cardStyle != null)
-        {
-            // Solid enough to keep the name readable over the cards stacked behind it.
-            cardStyle.BgColor = Appearance.IsLight ? new Color(1, 1, 1, 0.85f) : new Color(0.04f, 0.05f, 0.08f, 0.85f);
-        }
-
-        Color shadow = new Color(0, 0, 0, Appearance.IsLight ? 0.2f : 0.45f);
-
-        if (shadowFocusStyle != null)
-        {
-            shadowFocusStyle.ShadowColor = shadow;
-        }
+        ring = CardRing.Attach(Body);
+        ring.Selected = selected;
     }
 
     public void SetInstalledIcon(Texture2D icon)
