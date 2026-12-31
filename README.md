@@ -399,11 +399,12 @@ Open **Start > Settings**.
   this is also where you turn off **Download Box Art** and **Download Game Info**.
 - **General Settings**: your library and **Run Setup Again**, which switches between RomM and local
   folders; style, app theme, background style, interface size (useful on a TV or a
-  handheld), interface sounds, and on Windows a preference for the dedicated GPU. **Glass** has animated backgrounds and frosted panels.
-  The **Artwork** background shows the selected game's fan art when your RomM server has it, and
-  **Wallpaper** shows a picture you pick. **Simple** uses flat
+  handheld), interface sounds, and on Windows a preference for the dedicated GPU. The styles
+  are **Glass**, **Crystal**, **Neon**, **Outline**, **Retro** and **Simple**. **Simple** uses flat
   colours and redraws the screen only when something changes, which is easier on laptops and
-  handhelds.
+  handhelds. The others have animated backgrounds. The **Cover Wall** background is made of your own
+  games' covers, **Artwork** shows the selected game's fan art when your RomM server has it, and
+  **Wallpaper** shows a picture you pick.
 - **Input Settings**: the combination that closes an emulator and how long to hold it, the Steam
   Library row, and on Windows the Controller Setup method.
 - **Session Settings**: picture quality and size when you host, and smoothing and connection

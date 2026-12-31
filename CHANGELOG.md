@@ -1,3 +1,14 @@
+RomBox - Version 1.6.48 Changelog
+
+✨ New Features
+
+    New Styles: Crystal, Neon, Outline and Retro. Choose one in Settings > General Settings.
+    New Backgrounds: Stars, Nebula, Ribbon, Contours, Water, Hexagons, Facets, Sunset, Rain, Embers, Snow and Cover Wall, which is made of your own games' covers.
+
+🐛 Fixes
+
+    Settings: It opens with the selected entry in view at large interface sizes.
+
 RomBox - Version 1.6.47 Changelog
 
 🔧 Changes
