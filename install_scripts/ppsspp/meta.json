@@ -45,6 +45,26 @@
   },
   "launch_args_with_game": "--pause-menu-exit --escape-exit \"{rom_path}\"",
   "launch_args_without_game": "",
+  "lan": {
+    "args": "--no-save-config --appendconfig=\"{lan:config}\"",
+    "config": [
+      "[Network]",
+      "EnableWlan = True",
+      "EnableAdhocServer = {lan:hosts}",
+      "proAdhocServer = {lan:server}",
+      "AdhocServerRelayMode = 1",
+      "AdhocUseUdp = False",
+      "EnableUPnP = False",
+      "[SystemParam]",
+      "NickName = {lan:name}",
+      "MacAddress = {lan:console}"
+    ],
+    "server_ports": [27312, 27313],
+    "min_version": "2.0",
+    "max_players": 16,
+    "match": "1",
+    "menu": "Ad Hoc"
+  },
   "install_recipe": {
     "windows": {
       "type": "github_release",

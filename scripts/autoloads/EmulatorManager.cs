@@ -947,7 +947,9 @@ public class EmulatorLan
     // Added to the launch arguments for a LAN game only. {lan:port} is the emulator's own UDP port,
     // {lan:peers} the other players as address:port, and {lan:nobody} an address no player has,
     // for what would go to the real network. {lan:kai} is where XLink Kai answers, and {lan:console}
-    // a GameCube network address of this player's own.
+    // a console network address of this player's own. {lan:server} is where the host's server is reached
+    // from here, {lan:hosts} is True for the host, {lan:name} the player's name in letters and digits,
+    // and {lan:config} the file with the lines below.
     [JsonPropertyName("args")]
     public string Args { get; set; }
 
@@ -955,13 +957,25 @@ public class EmulatorLan
     [JsonPropertyName("uses_kai")]
     public bool UsesKai { get; set; }
 
+    // TCP ports of a server that runs with the host's game. The guests' games reach it at {lan:server}.
+    [JsonPropertyName("server_ports")]
+    public List<int> ServerPorts { get; set; }
+
+    // Settings for this game only, written to a file of their own next to the emulator.
+    [JsonPropertyName("config")]
+    public List<string> Config { get; set; }
+
+    // The first version of the emulator that can do this.
+    [JsonPropertyName("min_version")]
+    public string MinVersion { get; set; }
+
     // The games that have a LAN mode, by the start of their name. Without it every game is offered.
     [JsonPropertyName("games")]
     public List<string> Games { get; set; }
 
     public bool Has(Game game) => Games == null || (game?.Name != null && Games.Any(name => game.Name.StartsWith(name, StringComparison.OrdinalIgnoreCase)));
 
-    // The UDP port the other players are reached at.
+    // The UDP port the other players are reached at. An emulator with server ports needs none.
     [JsonPropertyName("port")]
     public int Port { get; set; }
 
@@ -979,13 +993,37 @@ public class EmulatorLan
     // Emulators that find their port taken use the next ones, so copies on one PC stay this far apart.
     private const int PortsPerCopy = 16;
 
-    public string FillArguments(LanTunnel tunnel)
+    private const string ConfigFileName = "rombox-lan.ini";
+    private const int MaxNameLength = 16;
+
+    public string FillArguments(LanTunnel tunnel, string emulatorDirectory, string playerName)
     {
-        return Args
+        string configPath = Path.Combine(emulatorDirectory, ConfigFileName);
+
+        if (Config != null)
+        {
+            File.WriteAllLines(configPath, Config.Select(line => Fill(line, tunnel, playerName)));
+        }
+
+        return Fill(Args, tunnel, playerName).Replace("{lan:config}", configPath);
+    }
+
+    private static string NameFor(string playerName, int number)
+    {
+        string name = new((playerName ?? "").Where(char.IsAsciiLetterOrDigit).Take(MaxNameLength).ToArray());
+        return name.Length < 3 ? $"Player{number}" : name;
+    }
+
+    private string Fill(string text, LanTunnel tunnel, string playerName)
+    {
+        return text
             .Replace("{lan:port}", (Port + (PortsPerCopy * (tunnel.Subnet + 1))).ToString())
             .Replace("{lan:peers}", string.Join(",", tunnel.OtherAddresses.Select(address => $"{address}:{Port}")))
             .Replace("{lan:nobody}", tunnel.UnusedAddress)
             .Replace("{lan:kai}", tunnel.UnusedAddress)
+            .Replace("{lan:server}", tunnel.IsHost ? "127.0.0.1" : tunnel.HostAddress)
+            .Replace("{lan:hosts}", tunnel.IsHost ? "True" : "False")
+            .Replace("{lan:name}", NameFor(playerName, tunnel.LocalNumber))
             .Replace("{lan:console}", $"00:09:bf:4d:{tunnel.Subnet:x2}:{tunnel.LocalNumber:x2}");
     }
 }
@@ -4263,7 +4301,7 @@ public partial class EmulatorManager : Node
 
             if (LanSession != null && emulatorMetadata.Lan != null)
             {
-                launchArguments += " " + emulatorMetadata.Lan.FillArguments(LanSession);
+                launchArguments += " " + emulatorMetadata.Lan.FillArguments(LanSession, emulatorInstallDirectory, appInstance.netplayManager?.ResolvePlayerName());
             }
 
             if (emulatorMetadata.SettingsFields != null)

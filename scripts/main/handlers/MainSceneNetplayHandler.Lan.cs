@@ -26,6 +26,7 @@ public partial class MainSceneNetplayHandler
 
     private LanTunnel lanTunnel;
     private KaiEngine lanKai;
+    private LanStreams lanStreams;
     private bool hasLanGameStarted;
 
     private string LanPortId
@@ -57,23 +58,23 @@ public partial class MainSceneNetplayHandler
         }
 
         EmulatorLan lan = appInstance.emulatorManager.LoadEmulatorMetadataFromDisk(emulatorName)?.Lan;
-        return lan?.Args != null && lan.Port is > 0 and < 60000 ? lan : null;
+        return lan?.Args != null && (lan.Port is > 0 and < 60000 || lan.ServerPorts?.Count > 0) ? lan : null;
     }
 
     // How the lobby's game reaches the other players, for a port and an emulator alike.
-    private record LanPlay(IReadOnlyList<int> Ports, string Match, string Menu, int MaxPlayers, bool FindsGame, bool UsesKai);
+    private record LanPlay(IReadOnlyList<int> Ports, string Match, string Menu, int MaxPlayers, bool FindsGame, bool UsesKai, IReadOnlyList<int> ServerPorts);
 
     private LanPlay ResolveLanPlay()
     {
         if (LanEmulatorName is string emulatorName)
         {
             return ReadEmulatorLan(emulatorName) is EmulatorLan emulator
-                ? new LanPlay(new[] { emulator.Port }, emulator.Match ?? "", emulator.Menu, System.Math.Clamp(emulator.MaxPlayers, 2, LanTunnel.MaxPlayers), true, emulator.UsesKai)
+                ? new LanPlay(emulator.Port > 0 ? new[] { emulator.Port } : System.Array.Empty<int>(), emulator.Match ?? "", emulator.Menu, System.Math.Clamp(emulator.MaxPlayers, 2, LanTunnel.MaxPlayers), true, emulator.UsesKai, emulator.ServerPorts)
                 : null;
         }
 
         return RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(LanPortId)) is RecompLan port
-            ? new LanPlay(port.Ports, port.Match, port.Menu, LanTunnel.MaxPlayers, false, false)
+            ? new LanPlay(port.Ports, port.Match, port.Menu, LanTunnel.MaxPlayers, false, false, null)
             : null;
     }
 
@@ -287,6 +288,12 @@ public partial class MainSceneNetplayHandler
             return emulators.IsEmulatorInstalling(emulatorName) ? $"Installing {name}" : $"Needs {name}";
         }
 
+        // Without a known version it gets the benefit of the doubt.
+        if (EmulatorUpdates.IsNewer(lan.MinVersion, emulators.GetInstalledVersion(emulatorName)))
+        {
+            return $"Needs {name} {lan.MinVersion} or newer";
+        }
+
         return appInstance.Library.Has(LibraryFeatures.Downloads) && !mainScene.GameListHandler.CheckIfGameIsDownloaded(game) ? NeedsGame : null;
     }
 
@@ -313,7 +320,7 @@ public partial class MainSceneNetplayHandler
         try
         {
             lanTunnel = LanTunnel.Host(LanTunnel.DefaultPort, key, numbers.Values, lan.Ports, LogLan, LanSubnet, lan.FindsGame);
-            lanKai = lan.UsesKai ? new KaiEngine(lanTunnel, lan.Ports[0], LogLan) : null;
+            OpenLanHelpers(lan);
         }
         catch (System.Exception exception)
         {
@@ -376,7 +383,7 @@ public partial class MainSceneNetplayHandler
 
             CloseLanTunnel();
             lanTunnel = LanTunnel.Join(new IPEndPoint(address, port), key, localNumber, numbers.Values, lan.Ports, LogLan, LanSubnet, lan.FindsGame);
-            lanKai = lan.UsesKai ? new KaiEngine(lanTunnel, lan.Ports[0], LogLan) : null;
+            OpenLanHelpers(lan);
             GD.Print($"[Lan] joining {LanEmulatorName ?? LanPortId} as player {localNumber} of {numbers.Count}.");
             LaunchLanGame(game);
         }
@@ -388,6 +395,13 @@ public partial class MainSceneNetplayHandler
         }
 
         return true;
+    }
+
+    // What an emulator needs on top of the tunnel.
+    private void OpenLanHelpers(LanPlay lan)
+    {
+        lanKai = lan.UsesKai ? new KaiEngine(lanTunnel, lan.Ports[0], LogLan) : null;
+        lanStreams = lan.ServerPorts?.Count > 0 ? new LanStreams(lanTunnel, lan.ServerPorts, LogLan) : null;
     }
 
     private static void LogLan(string line) => GD.Print($"[Lan] {line}");
@@ -425,6 +439,8 @@ public partial class MainSceneNetplayHandler
         appInstance.emulatorManager.LanSession = null;
         lanKai?.Dispose();
         lanKai = null;
+        lanStreams?.Dispose();
+        lanStreams = null;
         lanTunnel.Dispose();
         lanTunnel = null;
         hasLanGameStarted = false;

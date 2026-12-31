@@ -43,7 +43,12 @@ public sealed class LanTunnel : IDisposable
     private static readonly TimeSpan HelloInterval = TimeSpan.FromMilliseconds(500);
     private static readonly TimeSpan SilenceLimit = TimeSpan.FromSeconds(10);
 
-    private enum Kind : byte { Hello = 1, Welcome = 2, Data = 3, Bye = 4 }
+    private enum Kind : byte { Hello = 1, Welcome = 2, Data = 3, Bye = 4, Stream = 5 }
+
+    // Messages for LanStreams: kind, sender, receiver and its own bytes. They only go between a guest and the host.
+    internal const byte StreamKind = (byte)Kind.Stream;
+    internal Action<int, byte[]> StreamReceived { get; set; }
+    internal Action<int> PlayerLeft { get; set; }
 
     public class PlayerStatus
     {
@@ -89,6 +94,7 @@ public sealed class LanTunnel : IDisposable
     public int LocalNumber { get; }
     public bool IsHost => LocalNumber == HostNumber;
     public string LocalAddress => AddressOf(LocalNumber).ToString();
+    public string HostAddress => AddressOf(HostNumber).ToString();
     // An address of this session that no player has.
     public string UnusedAddress => AddressOf(255).ToString();
     public int Subnet => subnet;
@@ -177,7 +183,7 @@ public sealed class LanTunnel : IDisposable
 
     private static bool IsSilent(Remote remote) => Environment.TickCount64 - Interlocked.Read(ref remote.LastHeardTicks) > SilenceLimit.TotalMilliseconds;
 
-    private IPAddress AddressOf(int player) => new(new[] { (byte)127, (byte)77, (byte)subnet, (byte)player });
+    internal IPAddress AddressOf(int player) => new(new[] { (byte)127, (byte)77, (byte)subnet, (byte)player });
 
     internal static Socket OpenSocket(IPEndPoint endPoint)
     {
@@ -302,6 +308,8 @@ public sealed class LanTunnel : IDisposable
             SendTowards(player, message[..(DataHeaderLength + bytes.Length)]);
         }
     }
+
+    internal void SendStream(int player, ReadOnlySpan<byte> message) => SendTowards(player, message);
 
     private void SendTowards(int player, ReadOnlySpan<byte> message)
     {
@@ -428,12 +436,17 @@ public sealed class LanTunnel : IDisposable
                 {
                     remotes.TryRemove(sender, out _);
                     log($"player {sender} left.");
+                    PlayerLeft?.Invoke(sender);
                 }
 
                 return;
 
             case Kind.Data when message.Length >= DataHeaderLength:
                 TakeData(from, sender, message);
+                return;
+
+            case Kind.Stream when message.Length >= 3 && message[2] == LocalNumber && remotes.TryGetValue(sender, out Remote remote) && remote.EndPoint.Equals(from):
+                StreamReceived?.Invoke(sender, message.ToArray());
                 return;
         }
     }
@@ -586,6 +599,7 @@ public sealed class LanTunnel : IDisposable
                 if (IsSilent(entry.Value) && remotes.TryRemove(entry))
                 {
                     log($"player {entry.Key} is no longer answering.");
+                    PlayerLeft?.Invoke(entry.Key);
                 }
             }
 
