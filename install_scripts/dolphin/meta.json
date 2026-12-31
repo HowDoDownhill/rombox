@@ -53,6 +53,15 @@
   },
   "launch_args_with_game": "-u \"{emulator_dir}/User\" -b -e \"{rom_path}\"",
   "launch_args_without_game": "-u \"{emulator_dir}/User\"",
+  "lan": {
+    "args": "-C Dolphin.Core.SerialPort1=10 -C Dolphin.Core.BBA_XLINK_IP={lan:kai} -C Dolphin.Core.BBA_XLINK_CHAT_OSD=False -C Dolphin.Core.BBA_MAC={lan:console}",
+    "port": 30751,
+    "max_players": 8,
+    "match": "1",
+    "menu": "LAN Mode",
+    "uses_kai": true,
+    "games": ["Mario Kart: Double Dash", "Kirby Air Ride", "1080"]
+  },
   "settings_fields": [
     {
       "id": "fullscreen",

@@ -179,7 +179,7 @@ public sealed class LanTunnel : IDisposable
 
     private IPAddress AddressOf(int player) => new(new[] { (byte)127, (byte)77, (byte)subnet, (byte)player });
 
-    private static Socket OpenSocket(IPEndPoint endPoint)
+    internal static Socket OpenSocket(IPEndPoint endPoint)
     {
         var socket = new Socket(AddressFamily.InterNetwork, SocketType.Dgram, ProtocolType.Udp);
 

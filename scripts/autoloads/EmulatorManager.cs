@@ -946,9 +946,20 @@ public class EmulatorLan
 {
     // Added to the launch arguments for a LAN game only. {lan:port} is the emulator's own UDP port,
     // {lan:peers} the other players as address:port, and {lan:nobody} an address no player has,
-    // for what would go to the real network.
+    // for what would go to the real network. {lan:kai} is where XLink Kai answers, and {lan:console}
+    // a GameCube network address of this player's own.
     [JsonPropertyName("args")]
     public string Args { get; set; }
+
+    // The emulator plays through the XLink Kai program. RomBox stands in for it.
+    [JsonPropertyName("uses_kai")]
+    public bool UsesKai { get; set; }
+
+    // The games that have a LAN mode, by the start of their name. Without it every game is offered.
+    [JsonPropertyName("games")]
+    public List<string> Games { get; set; }
+
+    public bool Has(Game game) => Games == null || (game?.Name != null && Games.Any(name => game.Name.StartsWith(name, StringComparison.OrdinalIgnoreCase)));
 
     // The UDP port the other players are reached at.
     [JsonPropertyName("port")]
@@ -973,7 +984,9 @@ public class EmulatorLan
         return Args
             .Replace("{lan:port}", (Port + (PortsPerCopy * (tunnel.Subnet + 1))).ToString())
             .Replace("{lan:peers}", string.Join(",", tunnel.OtherAddresses.Select(address => $"{address}:{Port}")))
-            .Replace("{lan:nobody}", tunnel.UnusedAddress);
+            .Replace("{lan:nobody}", tunnel.UnusedAddress)
+            .Replace("{lan:kai}", tunnel.UnusedAddress)
+            .Replace("{lan:console}", $"00:09:bf:4d:{tunnel.Subnet:x2}:{tunnel.LocalNumber:x2}");
     }
 }
 

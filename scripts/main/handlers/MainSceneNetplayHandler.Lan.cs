@@ -25,6 +25,7 @@ public partial class MainSceneNetplayHandler
     private static readonly int LanSubnet = OS.GetCmdlineUserArgs().FirstOrDefault(argument => argument.StartsWith(LanSubnetArgument)) is string given && byte.TryParse(given[LanSubnetArgument.Length..], out byte subnet) ? subnet : 0;
 
     private LanTunnel lanTunnel;
+    private KaiEngine lanKai;
     private bool hasLanGameStarted;
 
     private string LanPortId
@@ -60,19 +61,19 @@ public partial class MainSceneNetplayHandler
     }
 
     // How the lobby's game reaches the other players, for a port and an emulator alike.
-    private record LanPlay(IReadOnlyList<int> Ports, string Match, string Menu, int MaxPlayers, bool FindsGame);
+    private record LanPlay(IReadOnlyList<int> Ports, string Match, string Menu, int MaxPlayers, bool FindsGame, bool UsesKai);
 
     private LanPlay ResolveLanPlay()
     {
         if (LanEmulatorName is string emulatorName)
         {
             return ReadEmulatorLan(emulatorName) is EmulatorLan emulator
-                ? new LanPlay(new[] { emulator.Port }, emulator.Match ?? "", emulator.Menu, System.Math.Clamp(emulator.MaxPlayers, 2, LanTunnel.MaxPlayers), true)
+                ? new LanPlay(new[] { emulator.Port }, emulator.Match ?? "", emulator.Menu, System.Math.Clamp(emulator.MaxPlayers, 2, LanTunnel.MaxPlayers), true, emulator.UsesKai)
                 : null;
         }
 
         return RecompSetup.LanOf(RecompLibrary.FindCatalogEntry(LanPortId)) is RecompLan port
-            ? new LanPlay(port.Ports, port.Match, port.Menu, LanTunnel.MaxPlayers, false)
+            ? new LanPlay(port.Ports, port.Match, port.Menu, LanTunnel.MaxPlayers, false, false)
             : null;
     }
 
@@ -112,7 +113,7 @@ public partial class MainSceneNetplayHandler
 
         string emulatorName = PcGames.IsPcGame(game) ? null : appInstance.emulatorManager.GetMappedEmulator(SystemSlugOf(game));
 
-        if (ReadEmulatorLan(emulatorName) is EmulatorLan emulator)
+        if (ReadEmulatorLan(emulatorName) is EmulatorLan emulator && emulator.Has(game))
         {
             return (LanEmulatorPrefix + emulatorName, emulator.Match ?? "");
         }
@@ -312,10 +313,12 @@ public partial class MainSceneNetplayHandler
         try
         {
             lanTunnel = LanTunnel.Host(LanTunnel.DefaultPort, key, numbers.Values, lan.Ports, LogLan, LanSubnet, lan.FindsGame);
+            lanKai = lan.UsesKai ? new KaiEngine(lanTunnel, lan.Ports[0], LogLan) : null;
         }
         catch (System.Exception exception)
         {
             GD.PrintErr($"[Lan] the tunnel could not open: {exception.Message}");
+            CloseLanTunnel();
             mainScene.feed.Post(game.Name, "The connection between the players couldn't be opened.");
             return;
         }
@@ -373,6 +376,7 @@ public partial class MainSceneNetplayHandler
 
             CloseLanTunnel();
             lanTunnel = LanTunnel.Join(new IPEndPoint(address, port), key, localNumber, numbers.Values, lan.Ports, LogLan, LanSubnet, lan.FindsGame);
+            lanKai = lan.UsesKai ? new KaiEngine(lanTunnel, lan.Ports[0], LogLan) : null;
             GD.Print($"[Lan] joining {LanEmulatorName ?? LanPortId} as player {localNumber} of {numbers.Count}.");
             LaunchLanGame(game);
         }
@@ -419,6 +423,8 @@ public partial class MainSceneNetplayHandler
 
         GD.Print($"[Lan] closing; {lanTunnel.DatagramsSent} datagrams went out and {lanTunnel.DatagramsReceived} came in.");
         appInstance.emulatorManager.LanSession = null;
+        lanKai?.Dispose();
+        lanKai = null;
         lanTunnel.Dispose();
         lanTunnel = null;
         hasLanGameStarted = false;
