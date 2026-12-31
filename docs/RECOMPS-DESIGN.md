@@ -205,16 +205,13 @@ A `file` input asks the player:
 RomBox asks when a port that is built on this PC is installed, and at Play when it has no working
 file. The folders are shown in RomBox's own list, so a controller works. Only the file's place is
 kept, in `config.cfg`. RomBox takes that place out of its logs, the setup log and the build output on
-screen, and never copies or uploads the file. A setup step that ends with one of `reject_codes` makes RomBox forget the file, so the
+screen, and never copies or uploads the file. The list opens in the
+system's folder inside the BIOS folder (`bios/switch`) when a file with one of the `extensions` is there,
+with the first one selected, so one copy can serve Eden and every port. Nothing is used until the player
+chooses it (decided 2026-12-31). A setup step that ends with one of `reject_codes` makes RomBox forget the file, so the
 next Play asks again; `prepare.exit_codes` says what the player reads. `label` names the line in the
 port's settings where the player can choose another file. `"optional": true` never asks, and drops the
 argument until a file is chosen there. RomBox 1.6.45 and older don't know this role, so set `needs_rombox`.
-
-`"bios": "switch/prod.keys"` names a place inside the player's BIOS folder. A file there is used without a
-question, so one copy serves Eden and every port. A file chosen for the port comes first. Without
-either, the question also says where the file can go. When a reject code refuses the file in the BIOS
-folder, RomBox asks, and tries that place again only once the file has changed. RomBox 1.6.46 and older
-ignore the field and always ask. The keys are the player's own to put there (decided 2026-12-31).
 
 **Mapped controllers.** Every port starts with the player's own SDL mapping lines at the end of
 `SDL_GAMECONTROLLERCONFIG`, after lines Steam or the recipe put there. A port that only reads XInput can't use

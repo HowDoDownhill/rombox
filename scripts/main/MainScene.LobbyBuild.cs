@@ -11,7 +11,7 @@ public partial class MainScene
         string failure = null;
         RecompLaunchPlan plan = record == null ? null : RecompSetup.Plan(appInstance.configManager, record, entry, game, out failure);
 
-        if (failure == RecompSetup.NeedsFileMessage && !isAskingBeforeRecompStart && await ChoosePortFilesAsync(entry))
+        if (failure == RecompSetup.NeedsFileMessage && !isAskingBeforeRecompStart && await ChoosePortFilesAsync(entry, game))
         {
             plan = RecompSetup.Plan(appInstance.configManager, record, entry, game, out _);
         }

@@ -2357,7 +2357,7 @@ public partial class MainScene : Control
             }
 
             int firstFile = extras.Count;
-            extras.AddRange(plan.FileInputs.Select(input => $"{input.Label}: {System.IO.Path.GetFileName(appInstance.configManager.PortFile(record.Id, input.Id, input.BiosFile)) ?? "None"}"));
+            extras.AddRange(plan.FileInputs.Select(input => $"{input.Label}: {System.IO.Path.GetFileName(appInstance.configManager.ChosenPortFile(record.Id, input.Id)) ?? "None"}"));
             extras.Add("Done");
 
             // A list with several groups opens on its groups; any other list shows its settings.
@@ -2385,7 +2385,7 @@ public partial class MainScene : Control
 
             else if (answer - count >= firstFile)
             {
-                await ChoosePortFileAsync(record.Id, plan.FileInputs[answer - count - firstFile]);
+                await ChoosePortFileAsync(record.Id, plan.FileInputs[answer - count - firstFile], game);
             }
 
             else if (record.OnlinePlay || await AgreesToOnlinePlay(game))
@@ -2791,7 +2791,7 @@ public partial class MainScene : Control
             builds = answer.Value;
 
             // Asked for now, while the player is here. The build may start long after.
-            if (builds && !await ChoosePortFilesAsync(recomp))
+            if (builds && !await ChoosePortFilesAsync(recomp, game))
             {
                 RecompSetup.ForgetPickedParts(recomp.Id);
                 return false;
@@ -2865,7 +2865,7 @@ public partial class MainScene : Control
         string failure = null;
         RecompLaunchPlan plan = record == null || !IsInsideTree() || !IsGameListInFront ? null : RecompSetup.Plan(appInstance.configManager, record, recomp, game, out failure);
 
-        if (failure == RecompSetup.NeedsFileMessage && await ChoosePortFilesAsync(recomp))
+        if (failure == RecompSetup.NeedsFileMessage && await ChoosePortFilesAsync(recomp, game))
         {
             plan = RecompSetup.Plan(appInstance.configManager, record, recomp, game, out _);
         }
@@ -3666,7 +3666,7 @@ public partial class MainScene : Control
         {
             if (failure == RecompSetup.NeedsFileMessage)
             {
-                if (!await ChoosePortFilesAsync(entry))
+                if (!await ChoosePortFilesAsync(entry, game))
                 {
                     return;
                 }

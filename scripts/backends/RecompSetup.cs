@@ -184,10 +184,6 @@ public class RecompFileInput
     public string Text { get; set; }
     public string Label { get; set; }
     public bool Optional { get; set; }
-
-    // Where the player can keep the file for good, inside the BIOS folder, such as switch/prod.keys.
-    public string BiosFile { get; set; }
-
     public List<string> Extensions { get; set; } = new List<string>();
 
     // Setup exit codes that mean the file was no good. RomBox forgets it, so the next Play asks again.
@@ -210,7 +206,6 @@ public class RecompFileInput
 //   inputs [{ "id": "keys", "role": "file", "title": "...", "text": "...", "label": "...",
 //             "extensions": [".keys"], "reject_codes": [12] }]
 //     a file the player chooses. RomBox keeps only where it is, and leaves that out of its logs
-//     "bios": "switch/prod.keys" uses that file in the BIOS folder first, and asks when it isn't there
 //   {game_folder}  the game's own folder
 //   {tools}  the folder every build kit keeps its downloaded build tools in
 //   {release}  the installed release's tag
@@ -268,7 +263,7 @@ public static class RecompSetup
             return new List<RecompFileInput>();
         }
 
-        return ReadFileInputs(RecompRecipes.Resolve(entry, out _)).Where(input => !input.Optional && configManager.PortFile(entry.Id, input.Id, input.BiosFile) == null).ToList();
+        return ReadFileInputs(RecompRecipes.Resolve(entry, out _)).Where(input => !input.Optional && configManager.ChosenPortFile(entry.Id, input.Id) == null).ToList();
     }
 
     private static List<RecompFileInput> ReadFileInputs(JsonObject setup)
@@ -285,7 +280,6 @@ public static class RecompSetup
                     Title = TextOf(input["title"]) ?? "Choose a File",
                     Text = TextOf(input["text"]),
                     Label = TextOf(input["label"]) ?? "File",
-                    BiosFile = TextOf(input["bios"]),
                     Optional = input["optional"] is JsonValue optional && optional.TryGetValue(out bool isOptional) && isOptional,
                     Extensions = ReadTexts(input["extensions"]).Select(extension => "." + extension.TrimStart('*', '.')).ToList(),
                     RejectCodes = (input["reject_codes"] as JsonArray ?? new JsonArray()).Select(code => code?.ToString()).ToList()
@@ -454,7 +448,7 @@ public static class RecompSetup
 
         foreach (RecompFileInput input in fileInputs)
         {
-            context.FileInputs[input.Id] = configManager.PortFile(record.Id, input.Id, input.BiosFile);
+            context.FileInputs[input.Id] = configManager.ChosenPortFile(record.Id, input.Id);
         }
 
         JsonObject chosenGame = ChooseGame(setup, game, context, out failure);
@@ -2163,7 +2157,7 @@ public static class RecompSetup
 
                 foreach (RecompFileInput input in plan.FileInputs.Where(input => input.RejectCodes.Contains(exitCode.ToString())))
                 {
-                    configManager.RefusePortFile(plan.Record.Id, input.Id, input.BiosFile);
+                    configManager.SaveChosenPortFile(plan.Record.Id, input.Id, null);
                 }
 
                 return plan.PrepareExitMessages.TryGetValue(exitCode, out string message) || (exitCode != 0 && plan.ExitMessages.TryGetValue(exitCode, out message))

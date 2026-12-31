@@ -10,11 +10,11 @@ using System.Threading.Tasks;
 public partial class MainScene
 {
     // False when the player went back without choosing.
-    private async Task<bool> ChoosePortFilesAsync(CatalogRecomp entry)
+    private async Task<bool> ChoosePortFilesAsync(CatalogRecomp entry, Game game)
     {
         foreach (RecompFileInput input in RecompSetup.MissingFiles(appInstance.configManager, entry))
         {
-            if (!await ChoosePortFileAsync(entry.Id, input))
+            if (!await ChoosePortFileAsync(entry.Id, input, game))
             {
                 return false;
             }
@@ -23,17 +23,9 @@ public partial class MainScene
         return true;
     }
 
-    private async Task<bool> ChoosePortFileAsync(string portId, RecompFileInput input)
+    private async Task<bool> ChoosePortFileAsync(string portId, RecompFileInput input, Game game)
     {
-        string text = input.Text;
-
-        if (appInstance.configManager.PathInBiosFolder(input.BiosFile) is string biosFile)
-        {
-            text = $"{text}\nIf you put it here, RomBox uses it by itself: {biosFile}".TrimStart();
-            MakeFolder(Path.GetDirectoryName(biosFile));
-        }
-
-        string path = await PickFileAsync(input.Title, text, input.Extensions);
+        string path = await PickFileAsync(input.Title, input.Text, input.Extensions, Path.GetFullPath(Path.Combine(appInstance.configManager.BiosPath, game?.System?.Slug ?? game?.PlatformSlug ?? "")));
 
         if (path == null)
         {
@@ -44,36 +36,38 @@ public partial class MainScene
         return true;
     }
 
-    // The folder is there for the player to find.
-    private static void MakeFolder(string folder)
-    {
-        try
-        {
-            Directory.CreateDirectory(folder);
-        }
-
-        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
-        {
-            GD.PrintErr($"[Recomps] couldn't make {folder}: {exception.Message}");
-        }
-    }
-
     private sealed record FolderEntry(string Path, string Label, bool IsFile);
 
-    // Back goes up a folder, and out of the list from its first page. Null when the player left.
-    private async Task<string> PickFileAsync(string title, string text, List<string> extensions)
+    // Back goes up a folder, and out of the list from its first page. Null when the player left. The
+    // list opens in the system's BIOS folder when a file there fits, so that one press chooses it.
+    private async Task<string> PickFileAsync(string title, string text, List<string> extensions, string systemFolder)
     {
+        string biosFolder = appInstance.configManager.BiosPath;
         var way = new List<string>();
+
+        if (extensions.Count > 0 && await Task.Run(() => ReadFolder(systemFolder, extensions).Any(entry => entry.IsFile)))
+        {
+            way.Add(systemFolder);
+        }
+
+        bool isFirstPage = true;
         string cameFrom = null;
         string problem = null;
 
         while (true)
         {
             string folder = way.LastOrDefault();
-            List<FolderEntry> entries = await Task.Run(() => folder == null ? StartingFolders() : ReadFolder(folder, extensions));
+            List<FolderEntry> entries = await Task.Run(() => folder == null ? StartingFolders(biosFolder) : ReadFolder(folder, extensions));
             string wanted = extensions.Count == 0 ? "" : $" ({string.Join(", ", extensions)})";
             string body = folder == null ? text : entries.Any(entry => entry.IsFile) ? folder : $"{folder}\nNo matching files here{wanted}";
             List<string> labels = entries.Select(entry => entry.Label).Append(folder == null ? "Cancel" : "Back").ToList();
+
+            if (isFirstPage && folder != null)
+            {
+                body = $"{text}\n{body}".TrimStart();
+            }
+
+            isFirstPage = false;
             int answer = await overlays.ChooseAsync(title, labels, problem ?? body, selected: Math.Max(0, entries.FindIndex(entry => entry.Path == cameFrom)));
             problem = null;
             cameFrom = null;
@@ -106,7 +100,7 @@ public partial class MainScene
         }
     }
 
-    private static List<FolderEntry> StartingFolders()
+    private static List<FolderEntry> StartingFolders(string biosFolder)
     {
         string home = System.Environment.GetFolderPath(System.Environment.SpecialFolder.UserProfile);
         var folders = new List<FolderEntry>
@@ -114,7 +108,8 @@ public partial class MainScene
             new FolderEntry(OS.GetSystemDir(OS.SystemDir.Downloads), "Downloads", false),
             new FolderEntry(OS.GetSystemDir(OS.SystemDir.Desktop), "Desktop", false),
             new FolderEntry(OS.GetSystemDir(OS.SystemDir.Documents), "Documents", false),
-            new FolderEntry(home, "Home", false)
+            new FolderEntry(home, "Home", false),
+            new FolderEntry(Path.GetFullPath(biosFolder), "BIOS Folder", false)
         };
 
         try
