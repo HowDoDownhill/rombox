@@ -44,8 +44,11 @@ public partial class ControllerMapperOverlay : Overlay
 
         column.AddChild(Centered(Ui.Label(name, 24, variation: "CaptionLabel")));
 
-        icon = new TextureRect { CustomMinimumSize = new Vector2(0, 150), ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize, StretchMode = TextureRect.StretchModeEnum.KeepAspectCentered, SelfModulate = Appearance.IconTint };
+        icon = new TextureRect { CustomMinimumSize = new Vector2(0, 150), ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize, StretchMode = TextureRect.StretchModeEnum.KeepAspectCentered };
         column.AddChild(icon);
+        TintIcon();
+        Appearance.Changed += TintIcon;
+        TreeExiting += () => Appearance.Changed -= TintIcon;
 
         stepLabel = Centered(Ui.Label("", 36, variation: "TitleLabel"));
         column.AddChild(stepLabel);
@@ -67,6 +70,8 @@ public partial class ControllerMapperOverlay : Overlay
         column.AddChild(row);
         Refresh();
     }
+
+    private void TintIcon() => icon.SelfModulate = Appearance.IconTint;
 
     private static Label Centered(Label label)
     {
