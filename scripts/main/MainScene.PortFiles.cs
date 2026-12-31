@@ -25,7 +25,15 @@ public partial class MainScene
 
     private async Task<bool> ChoosePortFileAsync(string portId, RecompFileInput input)
     {
-        string path = await PickFileAsync(input.Title, input.Text, input.Extensions);
+        string text = input.Text;
+
+        if (appInstance.configManager.PathInBiosFolder(input.BiosFile) is string biosFile)
+        {
+            text = $"{text}\nIf you put it here, RomBox uses it by itself: {biosFile}".TrimStart();
+            MakeFolder(Path.GetDirectoryName(biosFile));
+        }
+
+        string path = await PickFileAsync(input.Title, text, input.Extensions);
 
         if (path == null)
         {
@@ -36,12 +44,25 @@ public partial class MainScene
         return true;
     }
 
+    // The folder is there for the player to find.
+    private static void MakeFolder(string folder)
+    {
+        try
+        {
+            Directory.CreateDirectory(folder);
+        }
+
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException)
+        {
+            GD.PrintErr($"[Recomps] couldn't make {folder}: {exception.Message}");
+        }
+    }
+
     private sealed record FolderEntry(string Path, string Label, bool IsFile);
 
     // Back goes up a folder, and out of the list from its first page. Null when the player left.
     private async Task<string> PickFileAsync(string title, string text, List<string> extensions)
     {
-        string biosFolder = Path.TrimEndingDirectorySeparator(Path.GetFullPath(appInstance.configManager.BiosPath));
         var way = new List<string>();
         string cameFrom = null;
         string problem = null;
@@ -49,7 +70,7 @@ public partial class MainScene
         while (true)
         {
             string folder = way.LastOrDefault();
-            List<FolderEntry> entries = await Task.Run(() => folder == null ? StartingFolders() : ReadFolder(folder, extensions, biosFolder));
+            List<FolderEntry> entries = await Task.Run(() => folder == null ? StartingFolders() : ReadFolder(folder, extensions));
             string wanted = extensions.Count == 0 ? "" : $" ({string.Join(", ", extensions)})";
             string body = folder == null ? text : entries.Any(entry => entry.IsFile) ? folder : $"{folder}\nNo matching files here{wanted}";
             List<string> labels = entries.Select(entry => entry.Label).Append(folder == null ? "Cancel" : "Back").ToList();
@@ -122,9 +143,8 @@ public partial class MainScene
         return folders.Where(folder => Directory.Exists(folder.Path)).GroupBy(folder => folder.Path).Select(same => same.First()).ToList();
     }
 
-    // The files that fit, then the folders, hidden ones last. The BIOS folder is left out: what is in
-    // it came from the server and belongs to whoever runs that.
-    private static List<FolderEntry> ReadFolder(string folder, List<string> extensions, string biosFolder)
+    // The files that fit, then the folders, hidden ones last.
+    private static List<FolderEntry> ReadFolder(string folder, List<string> extensions)
     {
         try
         {
@@ -134,7 +154,7 @@ public partial class MainScene
                 .OrderBy(file => file.Name, StringComparer.OrdinalIgnoreCase)
                 .Select(file => new FolderEntry(file.FullName, file.Name, true));
             var folders = places.OfType<DirectoryInfo>()
-                .Where(place => !place.Attributes.HasFlag(FileAttributes.System) && !string.Equals(place.FullName, biosFolder, StringComparison.OrdinalIgnoreCase))
+                .Where(place => !place.Attributes.HasFlag(FileAttributes.System))
                 .OrderBy(place => place.Attributes.HasFlag(FileAttributes.Hidden))
                 .ThenBy(place => place.Name, StringComparer.OrdinalIgnoreCase)
                 .Select(place => new FolderEntry(place.FullName, place.Name + "/", false));

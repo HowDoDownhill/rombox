@@ -2357,7 +2357,7 @@ public partial class MainScene : Control
             }
 
             int firstFile = extras.Count;
-            extras.AddRange(plan.FileInputs.Select(input => $"{input.Label}: {System.IO.Path.GetFileName(appInstance.configManager.ChosenPortFile(record.Id, input.Id)) ?? "None"}"));
+            extras.AddRange(plan.FileInputs.Select(input => $"{input.Label}: {System.IO.Path.GetFileName(appInstance.configManager.PortFile(record.Id, input.Id, input.BiosFile)) ?? "None"}"));
             extras.Add("Done");
 
             // A list with several groups opens on its groups; any other list shows its settings.

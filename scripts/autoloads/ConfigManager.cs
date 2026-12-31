@@ -803,6 +803,7 @@ public partial class ConfigManager : Node
         androidCoresSetUp = new System.Collections.Generic.HashSet<string>(((string)configurationFile.GetValue("Android", "CoresSetUp", "")).Split(',', System.StringSplitOptions.RemoveEmptyEntries));
         androidExitHintsShown = new System.Collections.Generic.HashSet<string>(((string)configurationFile.GetValue("Android", "ExitHintsShown", "")).Split(',', System.StringSplitOptions.RemoveEmptyEntries));
         chosenPortFiles = ReadChosenPortFiles((string)configurationFile.GetValue("Ports", "ChosenFiles", ""));
+        refusedBiosFiles = ReadChosenPortFiles((string)configurationFile.GetValue("Ports", "RefusedBiosFiles", ""));
         playWithChoices.Clear();
 
         if (configurationFile.HasSection("PlayWith"))
@@ -952,6 +953,7 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("UI", "DetailsLayout", DetailsLayout);
         configurationFile.SetValue("Android", "CoresSetUp", string.Join(",", androidCoresSetUp));
         configurationFile.SetValue("Ports", "ChosenFiles", System.Text.Json.JsonSerializer.Serialize(chosenPortFiles));
+        configurationFile.SetValue("Ports", "RefusedBiosFiles", System.Text.Json.JsonSerializer.Serialize(refusedBiosFiles));
         configurationFile.SetValue("Android", "ExitHintsShown", string.Join(",", androidExitHintsShown));
 
         if (configurationFile.HasSection("PlayWith"))
@@ -1297,6 +1299,67 @@ public partial class ConfigManager : Node
         SaveConfig();
     }
 
+    // Files in the BIOS folder that a port's setup refused, by port and input, as they were then. A
+    // file the player has replaced since gets another try.
+    private System.Collections.Generic.Dictionary<string, string> refusedBiosFiles = new System.Collections.Generic.Dictionary<string, string>();
+
+    // BIOS folder files given to ports in this run, for keeping them out of the logs.
+    private System.Collections.Generic.HashSet<string> usedBiosFiles = new System.Collections.Generic.HashSet<string>();
+
+    // The full path of a file inside the BIOS folder, there or not. Null for a place outside it.
+    public string PathInBiosFolder(string relativePath)
+    {
+        if (string.IsNullOrEmpty(relativePath))
+        {
+            return null;
+        }
+
+        string folder = System.IO.Path.TrimEndingDirectorySeparator(System.IO.Path.GetFullPath(BiosPath)) + System.IO.Path.DirectorySeparatorChar;
+        string path = System.IO.Path.GetFullPath(System.IO.Path.Combine(folder, relativePath));
+        return path.StartsWith(folder, System.StringComparison.Ordinal) ? path : null;
+    }
+
+    // The file a port uses for one of its inputs: the one the player chose for it, or the one in the
+    // BIOS folder. Null when the player has to be asked.
+    public string PortFile(string portId, string inputId, string biosFile)
+    {
+        if (ChosenPortFile(portId, inputId) is string chosen)
+        {
+            return chosen;
+        }
+
+        string path = PathInBiosFolder(biosFile);
+
+        if (path == null || !System.IO.File.Exists(path) || (refusedBiosFiles.TryGetValue($"{portId}/{inputId}", out string refused) && refused == StampOf(path)))
+        {
+            return null;
+        }
+
+        if (!usedBiosFiles.Contains(path))
+        {
+            usedBiosFiles = new System.Collections.Generic.HashSet<string>(usedBiosFiles) { path };
+        }
+
+        return path;
+    }
+
+    // The port's setup had no use for the file, so the next Play asks for another.
+    public void RefusePortFile(string portId, string inputId, string biosFile)
+    {
+        if (ChosenPortFile(portId, inputId) == null && PortFile(portId, inputId, biosFile) is string path)
+        {
+            refusedBiosFiles = new System.Collections.Generic.Dictionary<string, string>(refusedBiosFiles) { [$"{portId}/{inputId}"] = StampOf(path) };
+        }
+
+        SaveChosenPortFile(portId, inputId, null);
+    }
+
+    private static string StampOf(string path)
+    {
+        var file = new System.IO.FileInfo(path);
+        return $"{file.Length} {file.LastWriteTimeUtc.Ticks}";
+    }
+
     // Takes the places of the chosen files out of a text for a log or report.
     public string WithoutChosenPortFiles(string text)
     {
@@ -1305,7 +1368,7 @@ public partial class ConfigManager : Node
             return text;
         }
 
-        foreach (string path in chosenPortFiles.Values)
+        foreach (string path in System.Linq.Enumerable.Concat(chosenPortFiles.Values, usedBiosFiles))
         {
             string windowsPath = System.OperatingSystem.IsWindows() ? path.Replace('/', '\\') : ProtonRunner.ToWindowsPath(path);
 
