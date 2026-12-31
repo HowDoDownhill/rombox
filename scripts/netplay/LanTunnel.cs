@@ -22,7 +22,8 @@ using System.Threading.Tasks;
 //
 // An emulator that carries a console's whole network can listen on a port of its own choice and send
 // from 127.0.0.1. With findsGame on, the game is wherever its last datagram came from, and everyone
-// uses the one game port as the address of the other players.
+// uses the one game port as the address of the other players. Some games stay silent until another
+// player asks for them. ExpectGameAt says where such a game will be.
 public sealed class LanTunnel : IDisposable
 {
     public static readonly int DefaultPort = 55470 + TestPorts.Shift;
@@ -161,6 +162,11 @@ public sealed class LanTunnel : IDisposable
 
         _ = Task.Run(ReceiveFromOutside);
         _ = Task.Run(KeepAlive);
+    }
+
+    public void ExpectGameAt(int port)
+    {
+        foundGame = new IPEndPoint(IPAddress.Loopback, port);
     }
 
     public PlayerStatus[] Snapshot()

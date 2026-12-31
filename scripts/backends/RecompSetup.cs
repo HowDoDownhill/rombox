@@ -650,13 +650,20 @@ public static class RecompSetup
     // Points the game at the other players. Its own settings for the network don't count this time.
     public static void UseLan(RecompRun run, RecompLan lan, LanTunnel tunnel)
     {
+        int gamePort = lan?.SharedPort > 0 ? lan.SharedPort + (PortsPerPlayer * tunnel.LocalNumber) : 0;
+
+        if (gamePort > 0)
+        {
+            tunnel.ExpectGameAt(gamePort);
+        }
+
         foreach (var (name, value) in lan?.Environment ?? new Dictionary<string, string>())
         {
             run.Environment[name] = value
                 .Replace("{lan:address}", tunnel.LocalAddress)
                 .Replace("{lan:others}", string.Join(",", tunnel.OtherAddresses))
                 .Replace("{lan:peers}", string.Join(",", tunnel.OtherAddresses.Select(address => $"{address}:{lan.SharedPort}")))
-                .Replace("{lan:port}", (lan.SharedPort + (PortsPerPlayer * tunnel.LocalNumber)).ToString());
+                .Replace("{lan:port}", gamePort.ToString());
         }
     }
 
