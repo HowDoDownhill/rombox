@@ -259,7 +259,7 @@ public partial class SaveSyncManager
     {
         LocalSave staged = FindLocalSave(new[] { recompSaves.StagingFolder }, RecompSaveName(game));
 
-        if (staged == null && System.IO.Directory.Exists(Path.Combine(recompSaves.StagingFolder, game.SaveRecompId)))
+        if (staged == null && System.IO.Directory.Exists(Path.Combine(recompSaves.StagingFolder, RecompSaves.SharedId(game.SaveRecompId))))
         {
             throw new IOException("the staged copy of the saves can't be read");
         }

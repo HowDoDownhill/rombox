@@ -1069,7 +1069,7 @@ public partial class SaveSyncManager : Node
 
     private const string FolderSaveSuffix = ".folder.zip";
 
-    private static string RecompSaveName(Game game) => game.SaveRecompId + FolderSaveSuffix;
+    private static string RecompSaveName(Game game) => RecompSaves.SharedId(game.SaveRecompId) + FolderSaveSuffix;
 
     // The first copy of a save found in the saves folders, by the name RomM knows it by.
     private static LocalSave FindLocalSave(string[] savesDirs, string savedFileName)

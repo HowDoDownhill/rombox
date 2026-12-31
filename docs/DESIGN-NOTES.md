@@ -2221,6 +2221,14 @@ uploads under this emulator's name only once the player saves over it. Checked o
 RomM 5.5.2: RetroArch's Pokémon Emerald `.srm` came back as a 131072-byte `.sav` named after the ROM
 for `mgba_standalone`, with no hash recalculation needed.
 
+### A recomp's Windows and Linux builds share one save on RomM
+A recipe's `sync` rule turns on save sync for that recomp. The save is tagged `recomp-<id>` and sits in
+the slot `<id>.folder.zip`. The Linux build is listed as `<id>-linux`, so RomBox leaves that ending off
+in the tag, the slot and the zip. Both recipes need the same `include` and the same paths below their
+`folder`. Checked on 2026-12-31 with reGH2 on RomM 5.5.2 and two test copies, the second one also under
+the Linux id on Windows: the save arrived, changed, came back, and a change on both sides kept the newer
+one with the other in RomM's history. A real Linux build hasn't synced yet.
+
 ### RomM 5.5 changes that RomBox depends on
 - Uploads without a `slot` still overwrite the save with the same name. Only slotted saves were
   moved into channels by migration `0161_save_channels`, and a save a channel holds returns 409.

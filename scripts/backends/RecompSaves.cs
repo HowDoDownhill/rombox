@@ -37,10 +37,10 @@ public class RecompSaves
     public string RecompId { get; private set; }
     public string SavesFolder { get; private set; }
 
-    // Holds one folder, named after the recomp, which travels as one save.
+    // Holds one folder, named after the recomp without its system, which travels as one save.
     public string StagingFolder { get; private set; }
 
-    private string StagedSave => Path.Combine(StagingFolder, RecompId);
+    private string StagedSave => Path.Combine(StagingFolder, SharedId(RecompId));
     private string PreviousSave => Path.Combine(Path.GetDirectoryName(StagingFolder), "save-sync-previous");
 
     // There while the game's folder is being changed. Lists the files that are new to it.
@@ -58,7 +58,13 @@ public class RecompSaves
     private readonly List<Regex> includes = new List<Regex>();
     private readonly List<Regex> excludes = new List<Regex>();
 
-    public static string TagFor(string recompId) => TagPrefix + recompId;
+    private const string LinuxSuffix = "-linux";
+
+    // The Windows and Linux builds of a recomp are listed apart, as "name" and "name-linux", and
+    // share one save on RomM. Their sync rules have to name the same paths below their folders.
+    public static string SharedId(string recompId) => recompId.EndsWith(LinuxSuffix, StringComparison.OrdinalIgnoreCase) ? recompId[..^LinuxSuffix.Length] : recompId;
+
+    public static string TagFor(string recompId) => TagPrefix + SharedId(recompId);
 
     public static bool IsRecompTag(string emulatorName) => emulatorName != null && emulatorName.StartsWith(TagPrefix, StringComparison.OrdinalIgnoreCase);
 
