@@ -150,9 +150,11 @@ The **Start** menu slides in from the right with everything else, under these he
 - **Emulator**: launch, update or uninstall the current system's emulator, choose its BIOS, and
   download the system's BIOS files from RomM again.
 - **Library**: favorites, a random game, refreshing your library, and **Open ROMs Folder**.
-- **Ports**: get, update, remove and report on ports, when your server offers them.
+- **Ports**: get, update, remove and report on ports, and open a port's own launcher, when your
+  server offers them.
 - **Play Together**: host or join a session, and assign controllers to players.
-- **RomBox**: **Settings**, a shortcut to the current system's settings page, and **Quit**.
+- **RomBox**: **Settings**, a shortcut to the current system's settings page,
+  **Report a Problem**, and **Quit**.
 
 Deleting a game or uninstalling an emulator asks first, and you hold the button to confirm. Your
 saves stay.

@@ -1,3 +1,21 @@
+RomBox - Version 1.6.36 Changelog
+
+✨ New Features
+
+    Download Queue: Games and ports download one at a time. Move Up and Move Down in Installs change the order, and a paused download carries on where it stopped.
+    Port Builds: RomBox asks about building a port when you install it. The build starts once the port and its game have downloaded, and builds run one at a time.
+    Report a Problem: Send a report about any part of RomBox from the Start menu.
+    Port Launchers: A port with its own launcher gets a button for it in the Start menu.
+
+🔧 Changes
+
+    Port Updates: Play offers a new version of a port as soon as your server has it.
+    Messages: Adding RomBox to Steam, controller setup and new versions are asked about in the same style as RomBox's other questions.
+
+🐛 Fixes
+
+    Ports: Installing a port that was just updated on the server no longer fails with "404 Not Found".
+
 RomBox - Version 1.6.35 Changelog
 
 🔧 Changes
