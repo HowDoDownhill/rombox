@@ -113,6 +113,12 @@ public class RecompLaunchPlan
 
     public RecompRun Start { get; set; }
 
+    // The port's own launcher, which the player can open instead of the game. Null when it has none,
+    // and until the setup step has run.
+    public RecompRun Launcher { get; set; }
+    public string LauncherName { get; set; }
+    public bool LauncherNeedsMouse { get; set; }
+
     // What a non-zero exit code means, in the recomp's words.
     public Dictionary<int, string> ExitMessages { get; } = new Dictionary<int, string>();
 
@@ -160,6 +166,7 @@ public class RecompResolvedInput
 //   prepare.confirm  what the player is told and agrees to before the step runs
 //   prepare.confirm_title, prepare.confirm_button  the question above that text, and its yes
 //   prepare.start_after  false: say the game is ready once the step ends, and wait for Play
+//   launcher  { name, program, args, cwd, env, mouse }: the port's own launcher, written as start is
 //   start.manifest  the result file the setup step writes (recomp.json), which names the programs
 //   games[].mode  the entry of that file's modes which is this game. It starts with no question,
 //     and the setup step runs until the file lists it, so each game is set up at its first Play.
@@ -553,6 +560,11 @@ public static class RecompSetup
         plan.SettingsFolder = manifest?.Folder;
         plan.Start = BuildRun(programPath, startArguments, startEnvironment, start["cwd"], context, out failure);
 
+        if (plan.Start != null && plan.Prepare == null && setup["launcher"] is JsonObject launcher)
+        {
+            PlanLauncher(launcher, manifest, context, record, plan);
+        }
+
         if (plan.Start != null)
         {
             string follow = TextOf(start["follow"]);
@@ -573,6 +585,47 @@ public static class RecompSetup
         }
 
         return plan.Start == null ? null : plan;
+    }
+
+    // The variables ports read to skip their own launcher.
+    private static readonly string[] SkipLauncherVariables = { "RECOMPLAUNCHER", "RECOMPLAUNCHER_MODE", "RECOMPLAUNCHER_PAD" };
+
+    // A launcher RomBox can't start is left out, and the game starts as always.
+    private static void PlanLauncher(JsonObject launcher, RecompBuildManifest manifest, PlaceholderContext context, RecompInstallRecord record, RecompLaunchPlan plan)
+    {
+        string program = PickProgram(launcher["program"], plan.InstallFolder, record.ThroughProton);
+
+        if (program == null)
+        {
+            return;
+        }
+
+        var environment = (JsonObject)(launcher["env"] as JsonObject)?.DeepClone() ?? new JsonObject();
+
+        // With online play off, a game started from the launcher stays on this PC as well.
+        if (manifest != null && !record.OnlinePlay)
+        {
+            foreach (var variable in manifest.SoloEnvironment)
+            {
+                environment[variable.Key] = variable.Value;
+            }
+        }
+
+        plan.Launcher = BuildRun(program, (launcher["args"] as JsonArray)?.ToList() ?? new List<JsonNode>(), environment, launcher["cwd"], context, out string failure);
+
+        if (plan.Launcher == null)
+        {
+            Godot.GD.Print($"[Recomps] {record.Id}'s own launcher is left out: {failure}");
+            return;
+        }
+
+        foreach (string name in SkipLauncherVariables.Where(name => !environment.ContainsKey(name)))
+        {
+            plan.Launcher.Environment.Remove(name);
+        }
+
+        plan.LauncherName = TextOf(launcher["name"]) ?? $"{record.ProjectName} Launcher";
+        plan.LauncherNeedsMouse = launcher["mouse"] is JsonValue mouse && mouse.TryGetValue(out bool needsMouse) && needsMouse;
     }
 
     // True when the setup step has nothing left to do for the player's game. For a recomp of several
@@ -987,6 +1040,41 @@ public static class RecompSetup
         }
 
         return null;
+    }
+
+    // The programs running from a port's folder. Through Proton the running program is Wine, which
+    // names the port's program first on its command line.
+    public static List<System.Diagnostics.Process> FindProgramsIn(string installFolder)
+    {
+        string prefix = Path.TrimEndingDirectorySeparator(Path.GetFullPath(installFolder)) + Path.DirectorySeparatorChar;
+        var found = new List<System.Diagnostics.Process>();
+
+        foreach (System.Diagnostics.Process candidate in System.Diagnostics.Process.GetProcesses())
+        {
+            bool belongs = false;
+
+            try
+            {
+                belongs = candidate.MainModule?.FileName?.StartsWith(prefix, StringComparison.OrdinalIgnoreCase) == true
+                    || (OperatingSystem.IsLinux() && File.ReadAllText($"/proc/{candidate.Id}/cmdline").Split('\0')[0].Replace('\\', '/').Contains(prefix, StringComparison.Ordinal));
+                belongs = belongs && !candidate.HasExited;
+            }
+
+            // Programs of other users, and ones that ended meanwhile, can't be read.
+            catch (Exception) { }
+
+            if (belongs)
+            {
+                found.Add(candidate);
+            }
+
+            else
+            {
+                candidate.Dispose();
+            }
+        }
+
+        return found;
     }
 
     // ---- Inputs: what the player provides ----
@@ -1974,6 +2062,12 @@ public static class RecompSetup
             startInfo.RedirectStandardOutput = true;
             startInfo.RedirectStandardError = true;
             startInfo.CreateNoWindow = true;
+        }
+
+        // RomBox may have been started with these itself.
+        foreach (string name in SkipLauncherVariables)
+        {
+            startInfo.Environment.Remove(name);
         }
 
         foreach (var variable in run.Environment)

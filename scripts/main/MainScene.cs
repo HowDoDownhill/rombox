@@ -287,6 +287,10 @@ public partial class MainScene : Control
                 startMenuPanel.getRecompButton.AddSibling(reportRecompButton);
                 reportRecompButton.Pressed += OnReportRecompPressed;
 
+                portLauncherButton = new Button { Text = "Launch Port Launcher", ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
+                startMenuPanel.getRecompButton.AddSibling(portLauncherButton);
+                portLauncherButton.Pressed += OnPortLauncherPressed;
+
                 portRepliesButton = new Button { Text = "Report Replies", ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
                 reportRecompButton.AddSibling(portRepliesButton);
                 portRepliesButton.Pressed += OnPortRepliesPressed;
@@ -1165,6 +1169,11 @@ public partial class MainScene : Control
                 GD.Print("[Report] sent: " + await appInstance.rommApi.AddRomNoteAsync(GameListHandler.currentlySelectedGame.Id, $"Port report: Test, {DateTime.Now:yyyy-MM-dd HH:mm:ss}",
                     PortReportText(new InstalledRecomp { Id = "test-kit", ReleaseTag = "v0" }, "test", "sent by a test run"), new[] { "rombox-port-report", "test", "test-kit" }));
                 break;
+            case "port-launcher":
+                UpdateRecompMenuOptions();
+                GD.Print($"[Capture] launcher button: {(portLauncherButton.Visible ? portLauncherButton.Text : "none")}");
+                OnPortLauncherPressed();
+                break;
             case "app-report": OnReportProblemPressed(); break;
             case "app-report-file":
                 // Writes the report on RomBox to a file and reads nothing else.
@@ -1919,10 +1928,78 @@ public partial class MainScene : Control
             startMenuPanel.recompSettingsButton.Visible = FindRecompWithSettings(selectedGame) != null;
         }
 
+        if (portLauncherButton != null)
+        {
+            EmulatorManager emulators = appInstance.emulatorManager;
+            List<RecompLaunchPlan> launchers = PortLaunchersOf(selectedGame);
+            portLauncherButton.Visible = launchers.Count > 0;
+            portLauncherButton.Disabled = emulators.IsEmulatorLaunching || emulators.IsEmulatorRunning;
+            portLauncherButton.Text = launchers.Count == 1 ? $"Launch {LauncherLabel(launchers[0])}" : "Launch Port Launcher";
+        }
+
         if (reportRecompButton != null)
         {
             reportRecompButton.Visible = selectedGame != null && selectedGame.HasInstalledRecomp;
         }
+    }
+
+    private Button portLauncherButton;
+
+    private static string LauncherLabel(RecompLaunchPlan plan) => WithNote(plan.LauncherName, plan.LauncherNeedsMouse ? "Needs a Mouse" : null);
+
+    // The installed ports of a game that have a launcher of their own, ready to open. A port that is
+    // being built or replaced is left out.
+    private List<RecompLaunchPlan> PortLaunchersOf(Game game)
+    {
+        var plans = new List<RecompLaunchPlan>();
+
+        foreach (InstalledRecomp installed in game?.InstalledRecomps ?? new List<InstalledRecomp>())
+        {
+            RecompInstallRecord record = installed.InstalledByRomBox ? RecompInstaller.ReadRecord(appInstance.configManager, installed.Id) : null;
+
+            if (record != null && !recompsBeingInstalled.Contains(record.Id) && !appInstance.emulatorManager.IsRecompBuildInLine(record.Id)
+                && RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(record.Id), game, out _) is { Launcher: not null } plan)
+            {
+                plans.Add(plan);
+            }
+        }
+
+        return plans;
+    }
+
+    private async void OnPortLauncherPressed()
+    {
+        Game game = GameListHandler?.currentlySelectedGame;
+        List<RecompLaunchPlan> launchers = PortLaunchersOf(game);
+
+        if (launchers.Count == 0)
+        {
+            return;
+        }
+
+        startMenuPanel?.Close();
+        int pick = launchers.Count == 1 ? 0 : await overlays.ChooseAsync("Launch Port Launcher", launchers.Select(LauncherLabel).ToList());
+
+        if (pick < 0)
+        {
+            return;
+        }
+
+        gameStartedAsRecomp = game;
+        recompStartedWithGame = launchers[pick].Record.Id;
+        appInstance.emulatorManager.LaunchEmulatorWithGame(game, launchers[pick].Record.Id, openLauncher: true);
+    }
+
+    // A port that runs is neither updated nor removed.
+    private bool IsPortRunning(string recompId, string name)
+    {
+        if (!string.Equals(appInstance.emulatorManager.ActiveRecompId, recompId, StringComparison.OrdinalIgnoreCase))
+        {
+            return false;
+        }
+
+        feed.Post(name, "The port is running. Close it first.", MessageKind.Problem);
+        return true;
     }
 
     private Button reportRecompButton;
@@ -2593,6 +2670,11 @@ public partial class MainScene : Control
     // as it and the game are here. playerIsWaiting is for an update that Play starts right after.
     private async System.Threading.Tasks.Task<bool> InstallRecomp(Game game, CatalogRecomp recomp, bool playerIsWaiting = false)
     {
+        if (IsPortRunning(recomp.Id, NameOfPort(recomp.Id)))
+        {
+            return false;
+        }
+
         if (recomp.IsExperimental && !IsRecompUpdate(game, recomp)
             && await overlays.ChooseAsync($"Install the experimental port of {game.Name}?", new List<string> { "Install", "Not Now" }, $"Known problems: {recomp.KnownProblems}") != 0)
         {
@@ -3195,6 +3277,11 @@ public partial class MainScene : Control
 
     private bool UninstallPort(Game game, InstalledRecomp port)
     {
+        if (IsPortRunning(port.Id, port.ProjectName))
+        {
+            return false;
+        }
+
         appInstance.emulatorManager.CancelWaitingBuild(port.Id);
         string removalFailure = null;
 

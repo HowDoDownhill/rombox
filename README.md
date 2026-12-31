@@ -300,6 +300,7 @@ On a server with ports:
   Ports** lists them, marked Experimental, and RomBox says what goes wrong before you install one.
 - RomBox gives the port your copy of the game, fills in its settings and starts it fullscreen.
   N64 ports get a link to your ROM file, which takes no extra space.
+- A port with its own launcher has a button for it in the **Start** menu.
 - **Start > Get a Port** offers updates, and **Start > Remove a Port** removes one. Deleting a game
   removes its port as well. The port's saves and settings stay every time.
 - **Start > Report on This Port** tells your server how a port runs. Answers show under

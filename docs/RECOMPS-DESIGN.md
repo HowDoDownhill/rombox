@@ -120,7 +120,9 @@ missing or always), `place` (link or copy an input to a path, `convert: z64`),
 `start.cwd`/`prepare.cwd`, `start.follow` (the game's own program name, when `start` runs a
 launcher that starts it and exits; RomBox tracks that process for up to 90 s of looking),
 conditional arguments (`{"args": [...], "if_missing": path}` or `"if_exists"`, a path in the
-recomp's folder, checked at each start), `fullscreen` (see below), `vars` (extra placeholders) and
+recomp's folder, checked at each start), `launcher` (`name`, `program`, `args`, `cwd`, `env` and
+`mouse`, from 1.6.36: the port's own launcher, which the Start menu opens without the
+RECOMPLAUNCHER, RECOMPLAUNCHER_MODE and RECOMPLAUNCHER_PAD variables), `fullscreen` (see below), `vars` (extra placeholders) and
 the build-kit fields under "Build kits" below.
 A recipe adds `family`, `hide`, `accepted_dumps`, `rating`, `rating_note` and `notes` (for
 reviewers, left out of the built file). A recipe holding only `accepted_dumps` and `notes` leaves

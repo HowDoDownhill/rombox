@@ -1335,7 +1335,7 @@ public partial class EmulatorManager : Node
     {
         ServeBuildQueue();
 
-        if (activeEmulatorProcess == null || !HasActiveEmulatorExited(delta) || IsRecompRelaunching(delta))
+        if (activeEmulatorProcess == null || !HasActiveEmulatorExited(delta) || IsRecompRelaunching(delta) || IsLauncherSessionGoingOn())
         {
             return;
         }
@@ -1382,6 +1382,9 @@ public partial class EmulatorManager : Node
 
         activeRecompExitMessages = null;
         activeRecompRelaunchPrograms = null;
+        activeLauncherFolder = null;
+        launcherSearch = null;
+        ActiveRecompId = null;
         CloseLingeringLauncherProcess(activeEmulatorProcess);
 
         activeEmulatorProcess = null;
@@ -3177,7 +3180,8 @@ public partial class EmulatorManager : Node
     }
 
     // With a recomp id, the game's installed recomp starts instead of its emulator.
-    public async void LaunchEmulatorWithGame(Game game, string recompId = null)
+    // openLauncher opens that recomp's own launcher.
+    public async void LaunchEmulatorWithGame(Game game, string recompId = null, bool openLauncher = false)
     {
         if (game == null)
         {
@@ -3203,7 +3207,7 @@ public partial class EmulatorManager : Node
         {
             if (!string.IsNullOrEmpty(recompId))
             {
-                await LaunchRecomp(game, recompId);
+                await LaunchRecomp(game, recompId, openLauncher);
             }
 
             else if (PcGames.IsPcGame(game))
@@ -3482,12 +3486,18 @@ public partial class EmulatorManager : Node
         return failed;
     }
 
-    private async Task LaunchRomBoxRecomp(Game game, RecompInstallRecord record)
+    private async Task LaunchRomBoxRecomp(Game game, RecompInstallRecord record, bool openLauncher)
     {
         try
         {
             CatalogRecomp catalogEntry = RecompCatalog.Entries.FirstOrDefault(entry => string.Equals(entry.Id, record.Id, StringComparison.OrdinalIgnoreCase));
             RecompLaunchPlan plan = RecompSetup.Plan(appInstance.configManager, record, catalogEntry, game, out string failure);
+
+            if (openLauncher && failure == null && plan?.Launcher == null)
+            {
+                failure = $"RomBox couldn't find {record.ProjectName}'s launcher.";
+            }
+
             failure ??= plan == null ? null : await Task.Run(() => RecompSetup.WriteFiles(plan));
 
             if (failure == null && plan.Prepare != null && isRecompSetupRunning)
@@ -3551,7 +3561,8 @@ public partial class EmulatorManager : Node
                 return;
             }
 
-            ProcessStartInfo startInfo = RecompSetup.ToStartInfo(appInstance.configManager, record, plan.Start, false);
+            RecompRun run = openLauncher ? plan.Launcher : plan.Start;
+            ProcessStartInfo startInfo = RecompSetup.ToStartInfo(appInstance.configManager, record, run, false);
 
             if (startInfo == null)
             {
@@ -3570,7 +3581,7 @@ public partial class EmulatorManager : Node
 
             Game saveGame = saveSync?.SaveGame;
 
-            GD.Print($"[Recomps] starting {record.Id} {record.ReleaseTag} for {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
+            GD.Print($"[Recomps] starting {(openLauncher ? "the launcher of " : "")}{record.Id} {record.ReleaseTag} for {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
             Process recompProcess = Process.Start(startInfo);
 
             if (recompProcess == null)
@@ -3581,7 +3592,7 @@ public partial class EmulatorManager : Node
                 return;
             }
 
-            if (plan.Start.Follow != null)
+            if (run.Follow != null)
             {
                 Process followed = await Task.Run(() => RecompSetup.FindFollowedProcess(recompProcess, plan.Start.Follow, plan.InstallFolder, TimeSpan.FromSeconds(90)));
 
@@ -3601,8 +3612,10 @@ public partial class EmulatorManager : Node
             activeGame = null;
             activeRecompSaveGame = saveGame;
             activeSessionIsRecomp = true;
-            activeRecompExitMessages = plan.ExitMessages;
-            activeRecompRelaunchPrograms = plan.Start.RelaunchPrograms.Count > 0 ? plan.Start.RelaunchPrograms : null;
+            ActiveRecompId = record.Id;
+            activeLauncherFolder = openLauncher ? plan.InstallFolder : null;
+            activeRecompExitMessages = openLauncher ? null : plan.ExitMessages;
+            activeRecompRelaunchPrograms = run.RelaunchPrograms.Count > 0 ? run.RelaunchPrograms : null;
             activeRecompCloseRequested = false;
             secondsWaitingForRelaunch = 0.0;
             activeSessionStart = DateTime.UtcNow;
@@ -3744,6 +3757,77 @@ public partial class EmulatorManager : Node
         return secondsWaitingForRelaunch < RecompRelaunchWaitSeconds;
     }
 
+    // The port RomBox started that runs now, or null.
+    public string ActiveRecompId { get; private set; }
+
+    // The port's folder while its own launcher is open. The session lasts as long as any program
+    // from that folder runs, because a launcher may close once it has started the game.
+    private string activeLauncherFolder;
+    private Task<Process> launcherSearch;
+
+    private const int LauncherSearches = 4;
+    private const int LauncherSearchPauseMilliseconds = 500;
+
+    private bool IsLauncherSessionGoingOn()
+    {
+        if (activeLauncherFolder == null || activeRecompCloseRequested || !activeEmulatorProcess.HasExited)
+        {
+            return false;
+        }
+
+        string folder = activeLauncherFolder;
+        launcherSearch ??= Task.Run(() => FindNextProgramOfLauncher(folder));
+
+        if (!launcherSearch.IsCompleted)
+        {
+            return true;
+        }
+
+        Process next = launcherSearch.IsCompletedSuccessfully ? launcherSearch.Result : null;
+        launcherSearch = null;
+
+        if (next == null)
+        {
+            return false;
+        }
+
+        GD.Print($"[Recomps] the launcher's session carries on with process {next.Id}.");
+        activeEmulatorProcess = next;
+        return true;
+    }
+
+    private static Process FindNextProgramOfLauncher(string folder)
+    {
+        for (int search = 0; search < LauncherSearches; search++)
+        {
+            if (RecompSetup.FindProgramsIn(folder).FirstOrDefault() is Process next)
+            {
+                return next;
+            }
+
+            System.Threading.Thread.Sleep(LauncherSearchPauseMilliseconds);
+        }
+
+        return null;
+    }
+
+    // Ends the launcher and the game it may have started on its own.
+    private static void CloseProgramsOfLauncher(string folder)
+    {
+        foreach (Process program in RecompSetup.FindProgramsIn(folder))
+        {
+            try
+            {
+                program.Kill(true);
+            }
+
+            catch (Exception killFailure)
+            {
+                GD.PrintErr($"Could not close a program of the port: {killFailure.Message}");
+            }
+        }
+    }
+
     // What the running recomp's exit codes mean, from its setup.
     private Dictionary<int, string> activeRecompExitMessages;
 
@@ -3797,7 +3881,7 @@ public partial class EmulatorManager : Node
     // A recomp is its own program. One RomBox installed starts directly, so the session lasts as
     // long as the game's own process. One installed in RecompLauncher starts through its --play
     // process, which stays open until the game closes.
-    private async Task LaunchRecomp(Game game, string recompId)
+    private async Task LaunchRecomp(Game game, string recompId, bool openLauncher)
     {
         LastRecompStartFailure = null;
         FailedQueuedBuild = null;
@@ -3805,7 +3889,7 @@ public partial class EmulatorManager : Node
 
         if (record != null)
         {
-            await LaunchRomBoxRecomp(game, record);
+            await LaunchRomBoxRecomp(game, record, openLauncher);
             return;
         }
 
@@ -4226,7 +4310,7 @@ public partial class EmulatorManager : Node
     {
         get
         {
-            if (activeEmulatorProcess != null && !activeEmulatorProcess.HasExited)
+            if (activeEmulatorProcess != null && (!activeEmulatorProcess.HasExited || launcherSearch != null))
             {
                 return true;
             }
@@ -4254,6 +4338,11 @@ public partial class EmulatorManager : Node
             try
             {
                 closingProcess.Kill(true);
+
+                if (activeLauncherFolder is string launcherFolder)
+                {
+                    _ = Task.Run(() => CloseProgramsOfLauncher(launcherFolder));
+                }
             }
 
             catch (Exception killFailure)
