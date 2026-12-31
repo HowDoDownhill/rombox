@@ -290,7 +290,9 @@ public partial class LobbyRow : Button
         value.Text = hasChoices ? $"‹  {text}  ›" : text;
         Visible = true;
         Disabled = !usable;
-        Modulate = new Color(1, 1, 1, dimmed ? 0.5f : 1f);
+        // Modulate itself belongs to the selection, which darkens a selected row in some styles.
+        SelfModulate = new Color(1, 1, 1, dimmed ? 0.5f : 1f);
+        value.Modulate = SelfModulate;
         AddThemeColorOverride("font_disabled_color", Ui.Text);
     }
 
