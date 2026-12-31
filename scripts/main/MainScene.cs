@@ -508,6 +508,7 @@ public partial class MainScene : Control
     private const string LayoutCaptureBackgroundArgumentPrefix = "--ui-capture-background=";
     private const string LayoutCaptureStyleArgumentPrefix = "--ui-capture-style=";
 
+    private string previewStyleName;
     private string previewThemeName;
     private string previewBackgroundName;
 
@@ -515,7 +516,7 @@ public partial class MainScene : Control
 
     private string ActiveBackgroundName => previewBackgroundName ?? CaptureArgument(LayoutCaptureBackgroundArgumentPrefix) ?? appInstance.configManager.AppBackground;
 
-    private string ActiveStyleName => CaptureArgument(LayoutCaptureStyleArgumentPrefix) ?? appInstance.configManager.AppStyle;
+    private string ActiveStyleName => previewStyleName ?? CaptureArgument(LayoutCaptureStyleArgumentPrefix) ?? appInstance.configManager.AppStyle;
 
     public void PreviewAppearance(string themeName, string backgroundName)
     {
@@ -1274,6 +1275,8 @@ public partial class MainScene : Control
             await ToSignal(GetTree().CreateTimer(1.0), SceneTreeTimer.SignalName.Timeout);
         }
 
+        await CaptureLookTour();
+
         // --ui-capture-presses=ui_down,ui_accept presses those input actions in order, a moment apart.
         // pad-X is the controller's own button.
         if (CaptureArgument("--ui-capture-presses=") is string presses)
@@ -1426,6 +1429,7 @@ public partial class MainScene : Control
             ArtBackground.WallpaperPath = appInstance.configManager.AppWallpaper;
             Appearance.Apply(ActiveStyleName, ActiveBackgroundName, colors, panelLuminosityFloor);
             GameListHandler?.ShowFanArt();
+            GameListHandler?.ShowCoverWall();
         }
     }
 

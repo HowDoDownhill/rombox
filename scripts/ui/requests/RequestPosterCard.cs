@@ -5,7 +5,7 @@ using Godot;
 public partial class RequestPosterCard : Card
 {
     // The artwork's corner radius on FishUI's Card, and the gap from its edge to a tag.
-    private const int CoverRadius = 12;
+    private static int CoverRadius => Ui.CardRadius;
     private const int TagInset = 8;
 
     private static GradientTexture2D shade;
@@ -47,7 +47,7 @@ public partial class RequestPosterCard : Card
             MouseFilter = MouseFilterEnum.Ignore,
             Size = imageSize
         };
-        RequestUi.Rounded(gradient, imageSize, CoverRadius);
+        RequestUi.Rounded(gradient, imageSize, () => CoverRadius);
         caption.AddChild(gradient);
 
         var column = new VBoxContainer { MouseFilter = MouseFilterEnum.Ignore, Alignment = BoxContainer.AlignmentMode.End };
@@ -115,14 +115,14 @@ public partial class RequestPosterCard : Card
             Size = imageSize,
             MouseFilter = MouseFilterEnum.Ignore
         };
-        unplayableShade.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0.05f, 0.05f, 0.07f, canBeRequested ? 0f : 0.62f), CoverRadius));
+        unplayableShade.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(new Color(0.05f, 0.05f, 0.07f, canBeRequested ? 0f : 0.62f), CoverRadius)));
         body.AddChild(unplayableShade);
         body.MoveChild(unplayableShade, caption.GetIndex());
 
         var tag = new Label { Text = canBeRequested ? "Can't play yet" : "Can't request yet", MouseFilter = MouseFilterEnum.Ignore };
         tag.AddThemeFontSizeOverride("font_size", 15);
         tag.AddThemeColorOverride("font_color", Colors.White);
-        tag.AddThemeStyleboxOverride("normal", Ui.Box(new Color(0.1f, 0.1f, 0.12f, 0.9f), 10, padX: 10, padY: 3));
+        tag.AddThemeStyleboxOverride("normal", Ui.LiveBox(() => Ui.Box(new Color(0.1f, 0.1f, 0.12f, 0.9f), padX: 10, padY: 3)));
         tag.Position = new Vector2(TagInset, TagInset);
         unplayableShade.AddChild(tag);
 

@@ -618,17 +618,17 @@ public class MainSceneSettingsHandler
         for (int i = 0; i < ConfigManager.BackgroundStyles.Length; i++)
         {
             // A library without a server has no fan art to show.
-            if (ConfigManager.BackgroundStyles[i].Name == Palettes.Artwork && !appInstance.Library.Has(LibraryFeatures.Artwork))
+            if (ConfigManager.BackgroundStyles[i] == Palettes.Artwork && !appInstance.Library.Has(LibraryFeatures.Artwork))
             {
                 continue;
             }
 
-            if (ConfigManager.BackgroundStyles[i].Name == currentBackground)
+            if (ConfigManager.BackgroundStyles[i] == currentBackground)
             {
                 selectedBackgroundIdx = backgroundOptionButton.ItemCount;
             }
 
-            backgroundOptionButton.AddItem(ConfigManager.BackgroundStyles[i].Name, i);
+            backgroundOptionButton.AddItem(ConfigManager.BackgroundStyles[i], i);
         }
 
         backgroundOptionButton.Select(selectedBackgroundIdx);
@@ -653,7 +653,7 @@ public class MainSceneSettingsHandler
 
         ShowWallpaperEntry();
 
-        // Simple has one flat background, so the background choice only shows under Glass.
+        // Simple has one flat background, so the background choice is hidden there.
         styleOptionButton.ItemSelected += (long index) =>
         {
             string style = styleOptionButton.GetItemText((int)index);

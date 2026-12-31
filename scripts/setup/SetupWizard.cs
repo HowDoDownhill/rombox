@@ -281,7 +281,7 @@ public partial class SetupWizard : Control
     private void BuildLook()
     {
         titleLabel.Text = "Choose a Look";
-        bodyLabel.Text = "Glass has a moving background and see-through panels. Simple has flat colours and runs better on laptops and handhelds.";
+        bodyLabel.Text = "Simple has flat colours and runs best on laptops and handhelds. The other styles have a moving background.";
         nextButton.Text = "Next";
 
         CarouselButton styleButton = AddCarouselRow("Style", Appearance.Styles, config.AppStyle);

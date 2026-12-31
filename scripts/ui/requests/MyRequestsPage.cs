@@ -98,7 +98,7 @@ public partial class MyRequestsPage : Control
         for (int i = 0; i < filterButtons.Count; i++)
         {
             Button button = filterButtons[i];
-            button.AddThemeStyleboxOverride("normal", i == filterIndex ? Ui.CurrentMarker() : Ui.Box(new Color(1, 1, 1, 0), padX: 18, padY: 8));
+            button.AddThemeStyleboxOverride("normal", i == filterIndex ? Ui.CurrentMarker() : Ui.LiveBox(() => Ui.Box(new Color(1, 1, 1, 0), padX: 18, padY: 8)));
             RequestUi.StyleHover(button);
         }
     }
@@ -231,11 +231,11 @@ public partial class MyRequestsPage : Control
             ThemeTypeVariation = "ListButton";
             foreach (string box in new[] { "normal", "pressed", "hover_pressed", "focus" })
             {
-                AddThemeStyleboxOverride(box, box == "focus" ? new StyleBoxEmpty() : Ui.Box(Ui.Surface));
+                AddThemeStyleboxOverride(box, box == "focus" ? new StyleBoxEmpty() : Ui.LiveBox(() => Ui.Box(Ui.Surface)));
             }
-            AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi));
+            AddThemeStyleboxOverride("hover", Ui.LiveBox(() => Ui.Box(Ui.SurfaceHi)));
 
-            banner = RequestUi.Backdrop(Ui.Radius, 0.16f, true);
+            banner = RequestUi.Backdrop(() => Ui.Radius, 0.16f, true);
             AddChild(banner);
 
             var row = new HBoxContainer { MouseFilter = MouseFilterEnum.Ignore };
@@ -245,7 +245,7 @@ public partial class MyRequestsPage : Control
             AddChild(pad);
             Ui.Fill(pad);
 
-            Panel frame = RequestUi.CoverFrame(new Vector2(90, 135), 8, out cover);
+            Panel frame = RequestUi.CoverFrame(new Vector2(90, 135), () => Ui.Rounded(8), out cover);
             initial = Ui.Label(string.IsNullOrEmpty(record.Title) ? "" : record.Title.Substring(0, 1).ToUpperInvariant(), 44, variation: "MutedLabel");
             initial.HorizontalAlignment = HorizontalAlignment.Center;
             initial.VerticalAlignment = VerticalAlignment.Center;

@@ -118,10 +118,12 @@ public sealed class GameDetailsLayout
         };
         note.AddThemeFontSizeOverride("font_size", FactFontSize);
 
-        tint = PanelTint.Attach(mainScene.detailsPanel, Ui.PanelRadius);
-        PanelLight.RaiseEdge(mainScene.detailsPanel, Ui.PanelRadius);
+        tint = PanelTint.Attach(mainScene.detailsPanel);
+        PanelLight.RaiseEdge(mainScene.detailsPanel);
+        ringStyle.SetBorderWidthAll(ThumbnailRingWidth);
+        Ui.Follow(ringStyle, ring => ring.BorderColor = Appearance.Accent);
         noImage = NewFlatTexture(new Color(0, 0, 0, NoImageAlpha));
-        heroImage = new PanelArtwork(Ui.PanelRadius, ImageFade) { Texture = noImage };
+        heroImage = new PanelArtwork(null, ImageFade) { Texture = noImage };
         heroTree = BuildHeroTree(out heroLogoSlot, out heroTitleSlot, out heroDescriptionSlot, out heroStripSlot);
 
         coverPlaceholder = NewPlaceholder();
@@ -181,9 +183,7 @@ public sealed class GameDetailsLayout
     private static Panel NewPlaceholder()
     {
         var placeholder = new Panel { MouseFilter = Control.MouseFilterEnum.Ignore };
-        var style = new StyleBoxFlat { BgColor = new Color(0, 0, 0, PlaceholderAlpha) };
-        style.SetCornerRadiusAll(8);
-        placeholder.AddThemeStyleboxOverride("panel", style);
+        placeholder.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(new Color(0, 0, 0, PlaceholderAlpha), Ui.Rounded(8))));
         return placeholder;
     }
 
@@ -328,9 +328,6 @@ public sealed class GameDetailsLayout
 
     public void SelectThumbnail(int index)
     {
-        ringStyle.BorderColor = Appearance.Accent;
-        ringStyle.SetBorderWidthAll(ThumbnailRingWidth);
-
         for (int position = 0; position < thumbnails.Count; position++)
         {
             thumbnails[position].Ring.Visible = position == index;

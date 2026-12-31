@@ -11,7 +11,7 @@ public class LobbyView
 
     private const int CoverHeight = 132;
     private const int CoverWidth = 200;
-    private const int CoverRadius = 10;
+    private static int CoverRadius => Ui.Radius;
     private const int PlayersPerColumn = 5;
     private const int RowPadding = 16;
 
@@ -49,10 +49,10 @@ public class LobbyView
 
         coverPicture = new TextureRect { ExpandMode = TextureRect.ExpandModeEnum.IgnoreSize, StretchMode = TextureRect.StretchModeEnum.Scale, MouseFilter = Control.MouseFilterEnum.Ignore };
         cover = new Panel { ClipChildren = CanvasItem.ClipChildrenMode.Only, SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, MouseFilter = Control.MouseFilterEnum.Ignore, Visible = false };
-        cover.AddThemeStyleboxOverride("panel", Ui.Box(Colors.White, CoverRadius));
+        cover.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(Colors.White, CoverRadius)));
         cover.AddChild(coverPicture);
         Ui.Fill(coverPicture);
-        CardShine.Attach(cover, cover, CoverRadius);
+        CardShine.Attach(cover, cover);
 
         title = Ui.Label("", 38, variation: "TitleLabel");
         title.AddThemeFontOverride("font", Bold);
@@ -95,9 +95,14 @@ public class LobbyView
         Action.AddThemeFontOverride("font", Bold);
         Action.AddThemeFontSizeOverride("font_size", 30);
 
+        // The main button keeps a face of its own, also while it isn't selected.
+        Action.AddThemeStyleboxOverride("normal", Ui.LiveBox(() => Ui.Box(Ui.SurfaceHi, padX: 18)));
+        Action.AddThemeStyleboxOverride("hover", Ui.LiveBox(() => Ui.Box(Ui.SurfaceHi, padX: 18)));
+        Action.AddThemeStyleboxOverride("disabled", Ui.LiveBox(() => Ui.Box(Ui.Surface, padX: 18)));
+
         // Behind the button's own box, so the text and the selection stay on top.
         progress = new Panel { ShowBehindParent = true, MouseFilter = Control.MouseFilterEnum.Ignore, Visible = false };
-        progress.AddThemeStyleboxOverride("panel", Ui.Box(Ui.AccentDim));
+        progress.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(Ui.AccentDim)));
         Action.AddChild(progress);
         Leave = Ui.Button("Leave Lobby");
         Leave.Name = "LobbyLeave";
@@ -169,16 +174,12 @@ public class LobbyView
         }
     }
 
-    // The main button keeps a face of its own, also while it isn't selected.
     public void ShowAction(string text, bool usable)
     {
         progress.Visible = false;
         Action.RemoveThemeColorOverride("font_disabled_color");
         Action.Text = text;
         Action.Disabled = !usable;
-        Action.AddThemeStyleboxOverride("normal", Ui.Box(Ui.SurfaceHi, padX: 18));
-        Action.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi, padX: 18));
-        Action.AddThemeStyleboxOverride("disabled", Ui.Box(Ui.Surface, padX: 18));
     }
 
     // The main button while something for the game is on its way. share runs from 0 to 1.
@@ -194,7 +195,7 @@ public class LobbyView
     private static Control PlayerRow(Player player)
     {
         var dot = new Panel { CustomMinimumSize = new Vector2(13, 13), SizeFlagsVertical = Control.SizeFlags.ShrinkCenter, MouseFilter = Control.MouseFilterEnum.Ignore };
-        dot.AddThemeStyleboxOverride("panel", Ui.Box(player.IsReady ? ReadyDot : Appearance.WarningText, 7));
+        dot.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(player.IsReady ? ReadyDot : Appearance.WarningText, Ui.Rounded(7))));
 
         Label name = Ui.Label(player.Name);
         name.AddThemeFontOverride("font", Bold);
@@ -214,7 +215,7 @@ public class LobbyView
         row.AddChild(line);
 
         var panel = new PanelContainer { CustomMinimumSize = new Vector2(0, 56), SizeFlagsHorizontal = Control.SizeFlags.ExpandFill, MouseFilter = Control.MouseFilterEnum.Ignore };
-        panel.AddThemeStyleboxOverride("panel", Ui.Box(Ui.Surface, padX: RowPadding));
+        panel.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(Ui.Surface, padX: RowPadding)));
         panel.AddChild(row);
         return panel;
     }
@@ -275,7 +276,7 @@ public partial class LobbyRow : Button
 
         foreach (string state in new[] { "normal", "hover", "pressed", "hover_pressed", "disabled" })
         {
-            AddThemeStyleboxOverride(state, Ui.Box(new Color(1, 1, 1, 0), padX: 16));
+            AddThemeStyleboxOverride(state, Ui.LiveBox(() => Ui.Box(new Color(1, 1, 1, 0), padX: 16)));
         }
 
         value = Ui.Label("", 24, variation: "CaptionLabel");

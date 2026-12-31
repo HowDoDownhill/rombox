@@ -19,7 +19,7 @@ public static class RequestUi
     // Gives a button the wash for the current theme. Called again when the look changes.
     public static void StyleHover(Button button)
     {
-        button.AddThemeStyleboxOverride("hover", Ui.Box(Ui.SurfaceHi, padX: 18, padY: 8));
+        button.AddThemeStyleboxOverride("hover", Ui.LiveBox(() => Ui.Box(Ui.SurfaceHi, padX: 18, padY: 8)));
     }
 
     private const string RoundedCornersShader = @"shader_type canvas_item;
@@ -43,12 +43,19 @@ void fragment() {
 
     private static Shader roundedCorners;
 
-    // Cuts a picture to rounded corners.
-    public static ShaderMaterial Rounded(Control picture, Vector2 size, int radius)
+    // Cuts a picture to corners that follow the style.
+    public static ShaderMaterial Rounded(Control picture, Vector2 size, System.Func<int> radius)
     {
         roundedCorners ??= new Shader { Code = RoundedCornersShader };
         var material = new ShaderMaterial { Shader = roundedCorners };
-        material.SetShaderParameter("radius", (float)radius);
+        void FollowStyle() => material.SetShaderParameter("radius", (float)radius());
+        FollowStyle();
+        picture.TreeEntered += () =>
+        {
+            Appearance.Changed += FollowStyle;
+            FollowStyle();
+        };
+        picture.TreeExited += () => Appearance.Changed -= FollowStyle;
         material.SetShaderParameter("size", size);
         picture.Material = material;
         picture.Resized += () => material.SetShaderParameter("size", picture.Size);
@@ -56,10 +63,10 @@ void fragment() {
     }
 
     // A cover in a frame with rounded corners. The picture fills the frame, cut to its shape.
-    public static Panel CoverFrame(Vector2 size, int radius, out TextureRect image)
+    public static Panel CoverFrame(Vector2 size, System.Func<int> radius, out TextureRect image)
     {
         var frame = new Panel { CustomMinimumSize = size, MouseFilter = Control.MouseFilterEnum.Ignore, SizeFlagsVertical = Control.SizeFlags.ShrinkBegin };
-        frame.AddThemeStyleboxOverride("panel", Ui.Box(new Color(0, 0, 0, Appearance.IsLight ? 0.07f : 0.25f), radius));
+        frame.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(new Color(0, 0, 0, Appearance.IsLight ? 0.07f : 0.25f), radius())));
 
         TextureRect picture = Picture();
         Rounded(picture, size, radius);
@@ -70,7 +77,7 @@ void fragment() {
     }
 
     // Artwork laid faintly over a panel, behind its text. It fades away downwards or to the right.
-    public static TextureRect Backdrop(int radius, float opacity, bool sideways)
+    public static TextureRect Backdrop(System.Func<int> radius, float opacity, bool sideways)
     {
         TextureRect picture = Picture();
         picture.TextureFilter = CanvasItem.TextureFilterEnum.Linear;

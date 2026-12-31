@@ -133,7 +133,7 @@ public partial class FriendsOverlay : Overlay
         Ui.Fill(inset);
 
         var dot = new Panel { CustomMinimumSize = new Vector2(14, 14), SizeFlagsVertical = SizeFlags.ShrinkCenter, MouseFilter = MouseFilterEnum.Ignore };
-        dot.AddThemeStyleboxOverride("panel", Ui.Box(DotColour(friend.State), 7));
+        dot.AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(DotColour(friend.State), Ui.Rounded(7))));
         line.AddChild(dot);
 
         Label name = Ui.Label(friend.Name, 28);

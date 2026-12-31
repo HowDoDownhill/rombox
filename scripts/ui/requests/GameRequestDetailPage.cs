@@ -43,7 +43,7 @@ public partial class GameRequestDetailPage : Control
     {
         MouseFilter = MouseFilterEnum.Ignore;
 
-        backdrop = RequestUi.Backdrop(Ui.PanelRadius, 0.4f, false);
+        backdrop = RequestUi.Backdrop(() => Ui.PanelRadius, 0.4f, false);
         AddChild(backdrop);
 
         var columns = new HBoxContainer();
@@ -60,7 +60,7 @@ public partial class GameRequestDetailPage : Control
         header.AddThemeConstantOverride("separation", 40);
         page.AddChild(header);
 
-        Panel frame = RequestUi.CoverFrame(new Vector2(CoverWidth, CoverHeight), 12, out cover);
+        Panel frame = RequestUi.CoverFrame(new Vector2(CoverWidth, CoverHeight), () => Ui.CardRadius, out cover);
         initialLabel = Ui.Label("", 120, variation: "MutedLabel");
         initialLabel.HorizontalAlignment = HorizontalAlignment.Center;
         initialLabel.VerticalAlignment = VerticalAlignment.Center;

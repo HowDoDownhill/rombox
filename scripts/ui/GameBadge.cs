@@ -14,19 +14,27 @@ public partial class GameBadge : PanelContainer
         SizeFlagsVertical = SizeFlags.ShrinkCenter;
         Visible = false;
 
-        Color fill = Appearance.Accent;
-        var style = new StyleBoxFlat { BgColor = fill };
-        style.SetCornerRadiusAll(CornerRadius);
-        style.ContentMarginLeft = 8;
-        style.ContentMarginRight = 8;
-        style.ContentMarginTop = 2;
-        style.ContentMarginBottom = 2;
-        AddThemeStyleboxOverride("panel", style);
+        AddThemeStyleboxOverride("panel", Ui.LiveBox(() => Ui.Box(Appearance.Accent, Ui.Rounded(CornerRadius), padX: 8, padY: 2)));
 
         label.MouseFilter = MouseFilterEnum.Ignore;
         label.AddThemeFontSizeOverride("font_size", FontSize);
-        label.AddThemeColorOverride("font_color", fill.Luminance > 0.5f ? new Color(0.05f, 0.06f, 0.1f) : Colors.White);
         AddChild(label);
+    }
+
+    public override void _EnterTree()
+    {
+        Appearance.Changed += Restyle;
+        Restyle();
+    }
+
+    public override void _ExitTree()
+    {
+        Appearance.Changed -= Restyle;
+    }
+
+    private void Restyle()
+    {
+        label.AddThemeColorOverride("font_color", Appearance.Accent.Luminance > 0.5f ? new Color(0.05f, 0.06f, 0.1f) : Colors.White);
     }
 
     public string Text

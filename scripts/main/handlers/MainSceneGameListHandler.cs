@@ -158,6 +158,7 @@ public partial class MainSceneGameListHandler
     private void OnAssetDownloaded(int gameId, string assetType)
     {
         InvalidateCachedAssetTextures(gameId);
+        OnCoverForWallDownloaded(assetType);
 
         if ((assetType == "box3d" || assetType == "box2d") && cardByGameId.TryGetValue(gameId, out Control card))
         {

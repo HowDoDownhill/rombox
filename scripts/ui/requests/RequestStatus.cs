@@ -85,7 +85,7 @@ public static class RequestStatus
 
         Color color = ColorOf(state);
         var style = new StyleBoxFlat { BgColor = color.Darkened(0.2f), AntiAliasing = true };
-        style.SetCornerRadiusAll(Ui.Radius);
+        Ui.Follow(style, box => box.SetCornerRadiusAll(Ui.Radius));
         style.ContentMarginLeft = fontSize * 0.75f;
         style.ContentMarginRight = fontSize * 0.75f;
         style.ContentMarginTop = 2;

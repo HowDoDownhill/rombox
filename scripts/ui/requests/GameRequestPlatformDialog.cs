@@ -76,7 +76,7 @@ public partial class GameRequestPlatformDialog : Control
         titles.AddChild(titleLabel);
         headerRow.AddChild(titles);
 
-        Panel coverFrame = RequestUi.CoverFrame(new Vector2(84, 126), 8, out cover);
+        Panel coverFrame = RequestUi.CoverFrame(new Vector2(84, 126), () => Ui.Rounded(8), out cover);
         headerRow.AddChild(coverFrame);
 
         promptLabel = RequestUi.Text("Which console do you want it on?", 24, null, true);

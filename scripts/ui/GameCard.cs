@@ -231,9 +231,6 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
         liftTween.TweenProperty(Body, "scale", target, LiftDuration);
     }
 
-    // The scene's styles carry the same radius: the art's clip, the backing and the lift shadow.
-    public const int CardCornerRadius = 12;
-
     // The scene's styles are shared by every card, so recolouring them once recolours all cards.
     private static StyleBoxFlat cardStyle;
     private static StyleBoxFlat shadowFocusStyle;
@@ -247,6 +244,15 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
 
         cardStyle = CardPanel.GetThemeStylebox("panel") as StyleBoxFlat;
         shadowFocusStyle = FocusPanel.GetThemeStylebox("panel") as StyleBoxFlat;
+
+        foreach (StyleBoxFlat style in new[] { cardStyle, shadowFocusStyle, CoverRect.GetParent<Control>().GetThemeStylebox("panel") as StyleBoxFlat })
+        {
+            if (style != null)
+            {
+                Ui.Follow(style, box => box.SetCornerRadiusAll(Ui.CardRadius));
+            }
+        }
+
         Appearance.Changed += RestyleSharedStyles;
         RestyleSharedStyles();
     }
@@ -254,7 +260,7 @@ public partial class GameCard : Control, ICarouselItem, IGameListItem
     public override void _Ready()
     {
         EnsureSharedStyles();
-        shine = CardShine.Attach(this, CoverRect.GetParent<Control>(), CardCornerRadius);
+        shine = CardShine.Attach(this, CoverRect.GetParent<Control>());
         shine.Selected = selected;
     }
 

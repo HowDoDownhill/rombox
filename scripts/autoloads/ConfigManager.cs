@@ -235,33 +235,9 @@ public partial class ConfigManager : Node
 
     public static readonly string[] InterfaceSizes = { "Auto", "85%", "100%", "115%", "130%", "150%" };
 
-    public static readonly (string Name, string ShaderPath)[] BackgroundStyles = new (string, string)[]
-    {
-        ("Flow", "res://addons/fishui/assets/shaders/backgrounds/bg_flow.gdshader"),
-        ("Mesh", "res://addons/fishui/assets/shaders/backgrounds/bg_mesh.gdshader"),
-        ("Silk", "res://addons/fishui/assets/shaders/backgrounds/bg_silk.gdshader"),
-        ("Horizon", "res://addons/fishui/assets/shaders/backgrounds/bg_horizon.gdshader"),
-        ("Blobs", "res://addons/fishui/assets/shaders/backgrounds/bg_blobs.gdshader"),
-        ("Waves", "res://addons/fishui/assets/shaders/backgrounds/bg_waves.gdshader"),
-        ("Aurora", "res://addons/fishui/assets/shaders/backgrounds/bg_aurora.gdshader"),
-        ("Bokeh", "res://addons/fishui/assets/shaders/backgrounds/bg_bokeh.gdshader"),
-        ("Grid", "res://addons/fishui/assets/shaders/backgrounds/bg_grid.gdshader"),
-        ("Gradient", "res://addons/fishui/assets/shaders/backgrounds/bg_gradient.gdshader"),
-        ("Solid", "res://addons/fishui/assets/shaders/backgrounds/bg_solid.gdshader"),
-        // The selected game's fan art.
-        (Palettes.Artwork, "res://addons/fishui/assets/shaders/backgrounds/bg_artwork.gdshader"),
-        // One picture the player picks, kept in AppWallpaper.
-        (Palettes.Wallpaper, "res://addons/fishui/assets/shaders/backgrounds/bg_artwork.gdshader")
-    };
-
-    public static string BackgroundShaderPath(string styleName)
-    {
-        foreach (var style in BackgroundStyles)
-        {
-            if (style.Name == styleName) return style.ShaderPath;
-        }
-        return BackgroundStyles[0].ShaderPath;
-    }
+    // FishUI's own backgrounds, then the ones RomBox supplies pictures for: covers from the library, the
+    // selected game's fan art, and one picture the player picks, kept in AppWallpaper.
+    public static readonly string[] BackgroundStyles = [.. Palettes.Backgrounds, Palettes.CoverWall, Palettes.Artwork, Palettes.Wallpaper];
 
     public static readonly System.Collections.Generic.Dictionary<string, (Color Bg, Color Primary, Color Secondary, Color Panel)> Themes = new System.Collections.Generic.Dictionary<string, (Color Bg, Color Primary, Color Secondary, Color Panel)>();
 

@@ -312,9 +312,9 @@ public partial class StartMenuPanel : UiPanel
         {
             if (child is not Button button) continue;
 
-            button.AddThemeStyleboxOverride("normal", FishUI.Ui.Box(FishUI.Appearance.Overlay(0.10f, 0.07f), FishUI.Ui.Radius, padX: 14, padY: 6));
-            button.AddThemeStyleboxOverride("hover", FishUI.Ui.Box(FishUI.Appearance.Overlay(0.16f, 0.10f), FishUI.Ui.Radius, padX: 14, padY: 6));
-            button.AddThemeStyleboxOverride("pressed", FishUI.Ui.Box(FishUI.Appearance.Overlay(0.22f, 0.14f), FishUI.Ui.Radius, padX: 14, padY: 6));
+            button.AddThemeStyleboxOverride("normal", FishUI.Ui.LiveBox(() => FishUI.Ui.Box(FishUI.Appearance.Overlay(0.10f, 0.07f), padX: 14, padY: 6)));
+            button.AddThemeStyleboxOverride("hover", FishUI.Ui.LiveBox(() => FishUI.Ui.Box(FishUI.Appearance.Overlay(0.16f, 0.10f), padX: 14, padY: 6)));
+            button.AddThemeStyleboxOverride("pressed", FishUI.Ui.LiveBox(() => FishUI.Ui.Box(FishUI.Appearance.Overlay(0.22f, 0.14f), padX: 14, padY: 6)));
         }
 
         view.AddChild(row);
