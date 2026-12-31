@@ -1,3 +1,9 @@
+RomBox - Version 1.6.35 Changelog
+
+🔧 Changes
+
+    Ports: Deleting a game removes its port too. The port's saves and settings stay.
+
 RomBox - Version 1.6.34 Changelog
 
 ✨ New Features
