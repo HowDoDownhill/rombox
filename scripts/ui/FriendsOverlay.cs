@@ -37,8 +37,10 @@ public partial class FriendsOverlay : Overlay
 
         list = new VBoxContainer { SizeFlagsHorizontal = SizeFlags.ExpandFill };
         list.AddThemeConstantOverride("separation", 6);
-        scroll = new ScrollContainer { FollowFocus = true, HorizontalScrollMode = ScrollContainer.ScrollMode.Disabled };
-        scroll.AddChild(Ui.Pad(list, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom));
+        scroll = new ScrollContainer { HorizontalScrollMode = ScrollContainer.ScrollMode.Disabled, VerticalScrollMode = ScrollContainer.ScrollMode.ShowNever };
+        MarginContainer content = Ui.Pad(list, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom, Ui.SelectionRoom);
+        scroll.AddChild(content);
+        FocusScroller.KeepVisible(scroll, content, RowHeight / 2f, vertical: true);
         page.AddChild(scroll);
 
         var hints = new HBoxContainer { Alignment = BoxContainer.AlignmentMode.End };
@@ -84,7 +86,10 @@ public partial class FriendsOverlay : Overlay
         empty.Text = emptyText;
         empty.GetParent<Control>().Visible = friends.Count == 0;
         scroll.Visible = friends.Count > 0;
-        scroll.CustomMinimumSize = new Vector2(0, Math.Min(friends.Count, RowsShown) * (RowHeight + 6) - 6 + 2 * Ui.SelectionRoom);
+        
+        // Half of the next row shows when there are more than fit.
+        float rows = friends.Count > RowsShown ? RowsShown + 0.5f : friends.Count;
+        scroll.CustomMinimumSize = new Vector2(0, rows * (RowHeight + 6) - 6 + 2 * Ui.SelectionRoom);
 
         if (hadFocus && IsInsideTree())
         {
