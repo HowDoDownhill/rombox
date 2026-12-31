@@ -749,7 +749,7 @@ public partial class SaveSyncManager : Node
             return;
         }
 
-        (string layoutId, Dictionary<string, string> options) = await ChooseSaveLayout(game.System.Slug);
+        (string layoutId, Dictionary<string, string> options, string fileName) = await ChooseSaveLayout(game.System.Slug);
 
         if (layoutId == null)
         {
@@ -775,7 +775,8 @@ public partial class SaveSyncManager : Node
 
             else if (!string.IsNullOrEmpty(converted.RelativePath))
             {
-                wrote = WriteConvertedFile(converted.Content, savesDirs, converted.RelativePath);
+                string relativePath = string.IsNullOrEmpty(fileName) ? converted.RelativePath : fileName.Replace("{game_id}", game.Id.ToString());
+                wrote = WriteConvertedFile(converted.Content, savesDirs, relativePath);
             }
         }
 
@@ -794,7 +795,7 @@ public partial class SaveSyncManager : Node
     // emulator takes <name>_standalone. RomM uses the plain name for one without a RetroArch core
     // of that name, such as duckstation. Where it lists both, the plain name is the core's. A name
     // RomM doesn't list is never asked for, because RomM answers it with a RetroArch file.
-    private async Task<(string LayoutId, Dictionary<string, string> Options)> ChooseSaveLayout(string platformSlug)
+    private async Task<(string LayoutId, Dictionary<string, string> Options, string FileName)> ChooseSaveLayout(string platformSlug)
     {
         var noOptions = new Dictionary<string, string>();
 
@@ -806,7 +807,7 @@ public partial class SaveSyncManager : Node
 
         if (layouts == null || layouts.Count == 0)
         {
-            return (null, noOptions);
+            return (null, noOptions, null);
         }
 
         string emulatorName = appInstance.emulatorManager.GetMappedEmulator(platformSlug);
@@ -814,14 +815,19 @@ public partial class SaveSyncManager : Node
 
         if (emulatorMetadata == null)
         {
-            return (null, noOptions);
+            return (null, noOptions, null);
+        }
+
+        if (emulatorMetadata.ConvertedSaves != null && emulatorMetadata.ConvertedSaves.TryGetValue(platformSlug, out EmulatorMeta.ConvertedSaveRule rule))
+        {
+            return (layouts.ContainsKey(rule.Layout) ? rule.Layout : null, rule.Options ?? noOptions, rule.FileName);
         }
 
         string selectedCore = appInstance.emulatorManager.ResolveSelectedCore(emulatorMetadata, platformSlug);
 
         if (selectedCore != null)
         {
-            return (new[] { selectedCore, LibretroLayout }.FirstOrDefault(id => layouts.TryGetValue(id, out RomMAPI.SaveLayout found) && found.IsSimple), noOptions);
+            return (new[] { selectedCore, LibretroLayout }.FirstOrDefault(id => layouts.TryGetValue(id, out RomMAPI.SaveLayout found) && found.IsSimple), noOptions, null);
         }
 
         string plainName = emulatorMetadata.SaveOwnerName(emulatorName).ToLowerInvariant();
@@ -829,7 +835,7 @@ public partial class SaveSyncManager : Node
 
         if (layoutId == null || layouts[layoutId].NeedsMore)
         {
-            return (null, noOptions);
+            return (null, noOptions, null);
         }
 
         // RomM names the files by the emulator's settings, so each one that matters has to be a
@@ -847,11 +853,11 @@ public partial class SaveSyncManager : Node
 
             else if (assumed != "")
             {
-                return (null, noOptions);
+                return (null, noOptions, null);
             }
         }
 
-        return (layoutId, options);
+        return (layoutId, options, null);
     }
 
     private const string LibretroLayout = "libretro";

@@ -674,6 +674,25 @@ public class EmulatorMeta
         return string.IsNullOrEmpty(SharesSavesWith) ? emulatorName : SharesSavesWith;
     }
 
+    // How RomM's save converter reaches this emulator, per system, where the emulator's name alone
+    // doesn't say it.
+    [JsonPropertyName("converted_saves")]
+    public Dictionary<string, ConvertedSaveRule> ConvertedSaves { get; set; }
+
+    public class ConvertedSaveRule
+    {
+        // RomM's layout id, and the options to ask for with it.
+        [JsonPropertyName("layout")]
+        public string Layout { get; set; }
+
+        [JsonPropertyName("options")]
+        public Dictionary<string, string> Options { get; set; }
+
+        // The name this emulator opens the one file by, with {game_id}. RomM's own name without it.
+        [JsonPropertyName("file_name")]
+        public string FileName { get; set; }
+    }
+
     // The value RomBox writes for one of the emulator's settings at every start. Null for a setting
     // the player chooses, or one RomBox leaves alone.
     public string FixedSettingValue(string configKey)

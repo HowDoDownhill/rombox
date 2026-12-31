@@ -2186,7 +2186,7 @@ the `libretro` file.
 
 A standalone layout with `options` is used when RomBox itself fixes every option that has a default
 (a `hidden` setting in the emulator's meta.json). It sends the value as `option=<key>:<value>`. That
-is DuckStation's `Card1Type`. PCSX2, Dolphin and Flycast stay out. DuckStation names a card after its
+is DuckStation's `Card1Type`. Flycast stays out. DuckStation names a card after its
 own game database's title, so a converted card is only found when the ROM's file name matches it.
 
 `X-Save-Path` and zip paths can start at a folder above the saves directory: `memcards/`, `saves/`,
@@ -2196,6 +2196,13 @@ doesn't sync. RomM converts saves for the `3ds` platform and answers 400 for `ne
 
 A folder save (PSP, 3DS) is written whole or not at all. If any of the emulator's saves folders holds
 a file of it already, nothing is written, because mixed files make a broken save.
+
+PCSX2 and Dolphin have a rule in their meta.json (`converted_saves`). RomM counts every card of
+`pcsx2_standalone` as shared by all games and answers 400 `SHARED_CONTAINER`. The core's layout
+`pcsx2` with `pcsx2_shared_memory_cards:disabled` gives a whole 8 MB card with this game's saves,
+which PCSX2 opens as a file card under the name RomBox sets, `RomM_{game_id}.ps2`. Dolphin is asked
+for GCI files (`SlotA:8`), Dolphin's default and the only GameCube saves RomBox syncs. Checked on
+2026-12-31 against RomM 5.5.2: the save files in two converted PS2 cards matched the originals.
 
 RomM can't convert the PSP saves RomBox uploads: `<name>.folder.zip` leaves out the folder it was
 made from, and 5.5.2 answers `NO_TARGET`. PPSSPP and RetroArch's PPSSPP core keep the same files, so

@@ -266,6 +266,12 @@
       "User/Wii/title/00010001"
     ]
   },
+  "converted_saves": {
+    "ngc": {
+      "layout": "dolphin_standalone",
+      "options": { "SlotA": "8" }
+    }
+  },
   "controller_config": {
     "max_controllers": 4,
     "config_file_relative_path": "User/Config/GCPadNew.ini",

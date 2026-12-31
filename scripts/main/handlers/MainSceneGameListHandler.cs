@@ -695,7 +695,8 @@ public partial class MainSceneGameListHandler
 
     public void RefreshGameList()
     {
-        if (mainScene.gameList == null)
+        // The shown games stay null while the library has no system to show.
+        if (mainScene.gameList == null || currentlyShownGames == null)
         {
             return;
         }

@@ -24,6 +24,13 @@
   "relative_save_path": {
     "ps2": "memcards"
   },
+  "converted_saves": {
+    "ps2": {
+      "layout": "pcsx2",
+      "options": { "pcsx2_shared_memory_cards": "disabled" },
+      "file_name": "RomM_{game_id}.ps2"
+    }
+  },
   "launch_args_with_game": "-batch -fullscreen -portable -bigpicture -- \"{rom_path}\"",
   "launch_args_without_game": "-portable",
   "install_recipe": {
