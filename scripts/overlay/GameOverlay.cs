@@ -541,7 +541,7 @@ public partial class GameOverlay : Node
         gameNameLabel.Text = string.IsNullOrEmpty(emulatorManager.ActiveGame?.Name) ? "RomBox" : emulatorManager.ActiveGame.Name;
         GameWindow? gameWindow = GameWindowBounds.Find(game);
         gameWindowHandle = gameWindow?.Handle ?? IntPtr.Zero;
-        BuildItems(emulatorManager.ActiveGame);
+        BuildItems(emulatorManager.ActiveEmulatorGame);
         DescribeSession();
         ShowStatus("");
         PictureTheGame(gameWindow?.Bounds);
@@ -987,7 +987,7 @@ public partial class GameOverlay : Node
 
     private async void UploadSavesNow()
     {
-        Game game = appInstance.emulatorManager.ActiveGame;
+        Game game = appInstance.emulatorManager.ActiveEmulatorGame;
 
         if (isBusy || game == null)
         {

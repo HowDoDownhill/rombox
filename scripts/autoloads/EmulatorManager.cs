@@ -1364,6 +1364,9 @@ public partial class EmulatorManager : Node
     private Process activeEmulatorProcess = null;
     private Game activeGame = null;
 
+    // The running port's or PC game's game. activeGame stays null for those, so the emulator save sync leaves them alone.
+    private Game activePortOrPcGame = null;
+
     // The running recomp's game, for the upload when it ends. Null when its saves don't sync.
     private Game activeRecompSaveGame = null;
 
@@ -1480,6 +1483,7 @@ public partial class EmulatorManager : Node
 
         activeEmulatorProcess = null;
         activeGame = null;
+        activePortOrPcGame = null;
         activeRecompSaveGame = null;
         activeSessionIsRecomp = false;
         activeSessionIsPcGame = false;
@@ -3717,6 +3721,7 @@ public partial class EmulatorManager : Node
 
             activeEmulatorProcess = recompProcess;
             activeGame = null;
+            activePortOrPcGame = game;
             activeRecompSaveGame = saveGame;
             activeSessionIsRecomp = true;
             ActiveRecompId = record.Id;
@@ -3963,6 +3968,7 @@ public partial class EmulatorManager : Node
 
             activeEmulatorProcess = gameProcess;
             activeGame = null;
+            activePortOrPcGame = game;
             activeSessionIsPcGame = true;
             activeSessionStart = DateTime.UtcNow;
             BeginEmulatorLivenessGrace();
@@ -4022,6 +4028,7 @@ public partial class EmulatorManager : Node
 
             activeEmulatorProcess = recompProcess;
             activeGame = null;
+            activePortOrPcGame = game;
             activeSessionIsRecomp = true;
             activeSessionStart = DateTime.UtcNow;
             BeginEmulatorLivenessGrace();
@@ -4410,8 +4417,11 @@ public partial class EmulatorManager : Node
     // The running emulator, for capturing its window and sound. Null when none is running.
     public Process ActiveEmulatorProcess => IsEmulatorRunning ? activeEmulatorProcess : null;
 
-    // The game being played, for the in-game menu. Null when none is running.
-    public Game ActiveGame => IsEmulatorRunning ? activeGame : null;
+    // The game being played, in an emulator, as a port or as a PC game. Null when none is running.
+    public Game ActiveGame => IsEmulatorRunning ? activePortOrPcGame ?? activeGame : null;
+
+    // The game an emulator is running, for its saves. Null for ports and PC games.
+    public Game ActiveEmulatorGame => IsEmulatorRunning ? activeGame : null;
 
     public DateTime ActiveSessionStart => activeSessionStart;
 
