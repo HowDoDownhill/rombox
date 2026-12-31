@@ -115,6 +115,8 @@ public partial class MainSceneNetplayHandler
     private const string JoinSessionArgumentPrefix = "--netplay-join=";
     private const string AutoReadyArgument = "--netplay-auto-ready";
     private const string AutoStartArgument = "--netplay-auto-start";
+    // --netplay-players=3 has the automatic start wait for that many players.
+    private const string PlayersArgumentPrefix = "--netplay-players=";
     private const string AutoDownloadArgument = "--netplay-auto-download";
     private const string StartupGameArgumentPrefix = "--netplay-game=";
 
@@ -1218,7 +1220,9 @@ public partial class MainSceneNetplayHandler
             return;
         }
 
-        if (!appInstance.netplayLobby.AllMembersReady)
+        string wantedPlayers = OS.GetCmdlineUserArgs().FirstOrDefault(argument => argument.StartsWith(PlayersArgumentPrefix))?[PlayersArgumentPrefix.Length..];
+
+        if (!appInstance.netplayLobby.AllMembersReady || (int.TryParse(wantedPlayers, out int players) && appInstance.netplayLobby.Members.Count < players))
         {
             return;
         }
