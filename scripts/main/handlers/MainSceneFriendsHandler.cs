@@ -33,9 +33,6 @@ public class MainSceneFriendsHandler
     private DateTime lastReadAt = DateTime.MinValue;
     private DateTime notBefore = DateTime.MinValue;
 
-    // Off until it has been tried on the real server and seen on screen.
-    private const bool IsReleased = false;
-
     // Runs that only take pictures or check the library leave the server alone. --friends turns it on for tests.
     public static bool IsOffered
     {
@@ -43,7 +40,7 @@ public class MainSceneFriendsHandler
         {
             string[] arguments = OS.GetCmdlineUserArgs();
             return arguments.Contains("--friends")
-                || (IsReleased && !arguments.Any(argument => argument.StartsWith("--ui-capture") || argument.StartsWith("--library-sync")));
+                || !arguments.Any(argument => argument.StartsWith("--ui-capture") || argument.StartsWith("--library-sync"));
         }
     }
 
