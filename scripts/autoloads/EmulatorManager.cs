@@ -3719,7 +3719,7 @@ public partial class EmulatorManager : Node
 
             Game saveGame = saveSync?.SaveGame;
 
-            GD.Print($"[Recomps] starting {(openLauncher ? "the launcher of " : "")}{record.Id} {record.ReleaseTag} for {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
+            GD.Print(appInstance.configManager.WithoutChosenPortFiles($"[Recomps] starting {(openLauncher ? "the launcher of " : "")}{record.Id} {record.ReleaseTag} for {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}"));
             DiscreteGpuPreference.ApplyToGame(startInfo, appInstance.configManager.PreferDiscreteGpu);
             Process recompProcess = Process.Start(startInfo);
 

@@ -153,6 +153,12 @@ public static class RecompSettings
     // mode's own. Empty when there are none, or the file can't be read.
     public static Dictionary<string, string> ReadPicks(string folder, string modeId = null)
     {
+        // A port with no settings of its own has no folder for them.
+        if (folder == null)
+        {
+            return new Dictionary<string, string>();
+        }
+
         var picks = new Dictionary<string, string>();
 
         try

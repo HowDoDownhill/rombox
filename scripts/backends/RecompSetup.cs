@@ -159,6 +159,9 @@ public class RecompLaunchPlan
     // The folder that is the game's own, or null for a game that is one file.
     public string GameFolder { get; set; }
 
+    // The files the setup asks the player for.
+    public List<RecompFileInput> FileInputs { get; set; } = new List<RecompFileInput>();
+
     // What each update and dlc input stands for with this game, for the test command to print.
     public List<RecompResolvedInput> ResolvedInputs { get; } = new List<RecompResolvedInput>();
 }
@@ -171,6 +174,20 @@ public class RecompResolvedInput
     public string Role { get; set; }
     public bool Optional { get; set; }
     public string Path { get; set; }
+}
+
+// A file of the player's own that a port's setup asks for, such as keys from their console.
+public class RecompFileInput
+{
+    public string Id { get; set; }
+    public string Title { get; set; }
+    public string Text { get; set; }
+    public string Label { get; set; }
+    public bool Optional { get; set; }
+    public List<string> Extensions { get; set; } = new List<string>();
+
+    // Setup exit codes that mean the file was no good. RomBox forgets it, so the next Play asks again.
+    public List<string> RejectCodes { get; set; } = new List<string>();
 }
 
 // RomBox's recipe engine. It reads a recomp's setup and turns it into a launch plan: which program
@@ -186,6 +203,9 @@ public class RecompResolvedInput
 //   inputs [{ "id": "tu", "role": "update", "name": "tu*", "sha256": [...], "sha1": [...] }]
 //     the title update in the game's own folder, under update
 //   inputs [{ "id": "addons", "role": "dlc" }]  the dlc folder in the game's own folder
+//   inputs [{ "id": "keys", "role": "file", "title": "...", "text": "...", "label": "...",
+//             "extensions": [".keys"], "reject_codes": [12] }]
+//     a file the player chooses. RomBox keeps only where it is, and leaves that out of its logs
 //   {game_folder}  the game's own folder
 //   {tools}  the folder every build kit keeps its downloaded build tools in
 //   {release}  the installed release's tag
@@ -232,6 +252,43 @@ public static class RecompSetup
     public const string WrongUpdateMessage = "The title update beside the game in your library is a version it can't use.";
     public const string NeedsAddOnsMessage = "It needs the game's add-on content, and your library doesn't have any beside the game.";
     public const string NeedsGameFolderMessage = "It needs the game kept in a folder of its own in your library.";
+
+    public const string NeedsFileMessage = "It needs a file from you. Press Play to choose it.";
+
+    // The files this recomp asks the player for and has no working one of. An optional one isn't asked for.
+    public static List<RecompFileInput> MissingFiles(ConfigManager configManager, CatalogRecomp entry)
+    {
+        if (entry == null)
+        {
+            return new List<RecompFileInput>();
+        }
+
+        return ReadFileInputs(RecompRecipes.Resolve(entry, out _)).Where(input => !input.Optional && configManager.ChosenPortFile(entry.Id, input.Id) == null).ToList();
+    }
+
+    private static List<RecompFileInput> ReadFileInputs(JsonObject setup)
+    {
+        var files = new List<RecompFileInput>();
+
+        foreach (JsonObject input in (setup["inputs"] as JsonArray ?? new JsonArray()).OfType<JsonObject>())
+        {
+            if (TextOf(input["role"]) == FileRole && TextOf(input["id"]) is string id)
+            {
+                files.Add(new RecompFileInput
+                {
+                    Id = id,
+                    Title = TextOf(input["title"]) ?? "Choose a File",
+                    Text = TextOf(input["text"]),
+                    Label = TextOf(input["label"]) ?? "File",
+                    Optional = input["optional"] is JsonValue optional && optional.TryGetValue(out bool isOptional) && isOptional,
+                    Extensions = ReadTexts(input["extensions"]).Select(extension => "." + extension.TrimStart('*', '.')).ToList(),
+                    RejectCodes = (input["reject_codes"] as JsonArray ?? new JsonArray()).Select(code => code?.ToString()).ToList()
+                });
+            }
+        }
+
+        return files;
+    }
 
     // ---- The program, when nothing says which one starts the game ----
 
@@ -387,6 +444,13 @@ public static class RecompSetup
         };
 
         ReadInputs(setup, context);
+        List<RecompFileInput> fileInputs = ReadFileInputs(setup);
+
+        foreach (RecompFileInput input in fileInputs)
+        {
+            context.FileInputs[input.Id] = configManager.ChosenPortFile(record.Id, input.Id);
+        }
+
         JsonObject chosenGame = ChooseGame(setup, game, context, out failure);
 
         if (failure != null)
@@ -394,7 +458,7 @@ public static class RecompSetup
             return null;
         }
 
-        var plan = new RecompLaunchPlan { Record = record, InstallFolder = installFolder, DataFolder = dataFolder, GameFolder = context.GameFolder };
+        var plan = new RecompLaunchPlan { Record = record, InstallFolder = installFolder, DataFolder = dataFolder, GameFolder = context.GameFolder, FileInputs = fileInputs };
         ReadExitMessages(setup["exit_codes"], plan.ExitMessages);
         ListResolvedInputs(context, plan);
 
@@ -1239,6 +1303,7 @@ public static class RecompSetup
 
     private const string UpdateRole = "update";
     private const string AddOnRole = "dlc";
+    private const string FileRole = "file";
 
     // An input with the role update: the title update in the game's own folder. Name and the
     // checksum lists narrow the choice when that folder holds several files.
@@ -1473,7 +1538,7 @@ public static class RecompSetup
         // A manifest with inputs but none marked as the game: the first required one is the game.
         if (context.GameInputs.Count == 0)
         {
-            string firstRequired = inputs.Select(input => TextOf(input?["id"]))
+            string firstRequired = inputs.Where(input => input is JsonObject && TextOf(input["role"]) != FileRole).Select(input => TextOf(input["id"]))
                 .FirstOrDefault(id => id != null && !context.OptionalInputs.Contains(id) && !context.UpdateInputs.ContainsKey(id) && !context.AddOnInputs.Contains(id));
 
             if (firstRequired != null)
@@ -1988,7 +2053,7 @@ public static class RecompSetup
             startInfo.Environment[InstallPackagesVariable] = "1";
         }
 
-        Godot.GD.Print($"[Recomps] setting up {plan.Record.Id}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}");
+        Godot.GD.Print(configManager.WithoutChosenPortFiles($"[Recomps] setting up {plan.Record.Id}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}"));
         string lastLine = null;
         RecompBuildProgress progress = plan.PrepareStageLabels != null && report != null ? new RecompBuildProgress(plan.PrepareStageLabels, plan.PrepareStepLabels) : null;
 
@@ -2019,6 +2084,8 @@ public static class RecompSetup
 
             void Log(string line)
             {
+                line = configManager.WithoutChosenPortFiles(line);
+
                 if (line != null)
                 {
                     output?.Add(line.TrimEnd());
@@ -2087,6 +2154,12 @@ public static class RecompSetup
             if (exitCode != 0 || !doneFilesThere || !gameIsSetUp)
             {
                 Godot.GD.PrintErr($"[Recomps] {plan.Record.Id}'s setup ended with code {exitCode}{(doneFilesThere ? "" : " without making the files it should")}{(gameIsSetUp ? "" : $" without {plan.GameModeId} in its result")}. Last line: {lastLine}");
+
+                foreach (RecompFileInput input in plan.FileInputs.Where(input => input.RejectCodes.Contains(exitCode.ToString())))
+                {
+                    configManager.SaveChosenPortFile(plan.Record.Id, input.Id, null);
+                }
+
                 return plan.PrepareExitMessages.TryGetValue(exitCode, out string message) || (exitCode != 0 && plan.ExitMessages.TryGetValue(exitCode, out message))
                     ? message
                     : $"{plan.Record.ProjectName}'s setup didn't finish.";
@@ -2248,6 +2321,9 @@ public static class RecompSetup
         public string ReleaseTag;
         public Dictionary<string, string> Vars;
         public Dictionary<string, UpdateInput> UpdateInputs = new Dictionary<string, UpdateInput>(StringComparer.OrdinalIgnoreCase);
+
+        // The files the player chooses, by input. Null for one that isn't chosen or is gone.
+        public Dictionary<string, string> FileInputs = new Dictionary<string, string>(StringComparer.OrdinalIgnoreCase);
         public HashSet<string> AddOnInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public HashSet<string> GameInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
         public HashSet<string> OptionalInputs = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
@@ -2359,6 +2435,17 @@ public static class RecompSetup
                 case "game":
                 case "input":
                     string id = name == "game" ? "game" : inputId;
+
+                    if (name == "input" && context.FileInputs.TryGetValue(id, out string chosenFile))
+                    {
+                        if (chosenFile == null)
+                        {
+                            Mark(context.OptionalInputs.Contains(id) ? FillOutcome.LeaveOut : FillOutcome.Fails, NeedsFileMessage);
+                            return match.Value;
+                        }
+
+                        return context.Shown(chosenFile);
+                    }
 
                     // The title update and the add-on content sit in the game's own folder.
                     if (name == "input" && (context.UpdateInputs.ContainsKey(id) || context.AddOnInputs.Contains(id)))

@@ -178,6 +178,7 @@ The whole folder downloads with its layout kept. A recipe reaches those files th
 | `game` | The game itself: its file, or the file that starts it in its folder. |
 | `update` | The title update in `<game folder>/update`. |
 | `dlc` | The folder `<game folder>/dlc`. |
+| `file` | A file of the player's own, such as keys from their console. RomBox asks for it. |
 
 An `update` input may narrow the choice with `name`, a pattern for the file name with `*` and
 `?`, and with `sha256` or `sha1`, each one checksum or a list. A file fits when its name fits the
@@ -193,6 +194,22 @@ optional input the game lacks drops its argument, as other optional inputs do.
 
 `{game_folder}` stands for the game's own folder. A game kept as one file has none, and the start
 stops with a message saying the game needs a folder of its own.
+
+A `file` input asks the player:
+
+```json
+{ "id": "keys", "role": "file", "title": "Choose Your prod.keys", "text": "The game needs the prod.keys file from your own Switch.",
+  "label": "Key File", "extensions": [".keys"], "reject_codes": [12] }
+```
+
+RomBox asks when a port that is built on this PC is installed, and at Play when it has no working
+file. The folders are shown in RomBox's own list, so a controller works. Only the file's place is
+kept, in `config.cfg`. RomBox takes that place out of its logs, the setup log and the build output on
+screen, and never copies or uploads the file. The BIOS folder isn't shown, because its files came
+from the server. A setup step that ends with one of `reject_codes` makes RomBox forget the file, so the
+next Play asks again; `prepare.exit_codes` says what the player reads. `label` names the line in the
+port's settings where the player can choose another file. `"optional": true` never asks, and drops the
+argument until a file is chosen there. RomBox 1.6.45 and older don't know this role, so set `needs_rombox`.
 
 A role must be written out. An input named `update` with no role keeps its old meaning.
 `--recomp-plan=<id>` prints the game's folder and what each `update` and `dlc` input stands for.

@@ -579,7 +579,7 @@ public partial class MainScene : Control
             }
 
             GD.Print($"[Recomps] plan {recompId}: {label}: {run.Program}");
-            GD.Print($"[Recomps]   args: {string.Join(" | ", run.Arguments)}");
+            GD.Print(appInstance.configManager.WithoutChosenPortFiles($"[Recomps]   args: {string.Join(" | ", run.Arguments)}"));
             GD.Print($"[Recomps]   cwd: {run.WorkingDirectory}");
 
             if (run.Follow != null)
@@ -864,6 +864,50 @@ public partial class MainScene : Control
     private const double LayoutCaptureSettleSeconds = 8.0;
     private const double LayoutCaptureViewDelaySeconds = 4.0;
 
+    // --ui-capture-steps=ui_down,ui_accept presses those, one after the other. =to:<text> presses down
+    // until an entry that starts with the text has focus. --ui-capture-wait=<seconds> then waits.
+    private async System.Threading.Tasks.Task PressCaptureSteps()
+    {
+        foreach (string step in (CaptureArgument("--ui-capture-steps=") ?? "").Split(',', StringSplitOptions.RemoveEmptyEntries))
+        {
+            await ToSignal(GetTree().CreateTimer(0.6), SceneTreeTimer.SignalName.Timeout);
+            string wantedEntry = step.StartsWith("to:") ? step.Substring(3) : null;
+            string passed = "";
+            var stepTimer = System.Diagnostics.Stopwatch.StartNew();
+
+            // The question may still be on its way.
+            while (wantedEntry != null && GetViewport().GuiGetFocusOwner() is not Button { Text.Length: > 0 } && stepTimer.Elapsed.TotalSeconds < 15)
+            {
+                await ToSignal(GetTree().CreateTimer(0.05), SceneTreeTimer.SignalName.Timeout);
+            }
+
+            long waited = stepTimer.ElapsedMilliseconds;
+
+            for (int press = 0; press < (wantedEntry == null ? 1 : 40); press++)
+            {
+                string focused = (GetViewport().GuiGetFocusOwner() as Button)?.Text ?? "";
+
+                if (wantedEntry != null && focused.StartsWith(wantedEntry))
+                {
+                    break;
+                }
+
+                passed += $"{focused} | ";
+                string action = wantedEntry == null ? step : "ui_down";
+                Input.ParseInputEvent(new InputEventAction { Action = action, Pressed = true });
+                Input.ParseInputEvent(new InputEventAction { Action = action, Pressed = false });
+                await ToSignal(GetTree().CreateTimer(0.15), SceneTreeTimer.SignalName.Timeout);
+            }
+
+            GD.Print($"[Capture] step {step}, after {waited} ms: {passed}");
+        }
+
+        if (double.TryParse(CaptureArgument("--ui-capture-wait="), out double playWaitSeconds))
+        {
+            await ToSignal(GetTree().CreateTimer(playWaitSeconds), SceneTreeTimer.SignalName.Timeout);
+        }
+    }
+
     private async void CaptureLayoutIfRequested()
     {
         string[] userArguments = OS.GetCmdlineUserArgs();
@@ -1096,6 +1140,7 @@ public partial class MainScene : Control
                     else
                     {
                         OnRecompSettingsPressed();
+                        await PressCaptureSteps();
                     }
                 }
 
@@ -1108,6 +1153,16 @@ public partial class MainScene : Control
             case "recomp-play":
                 // Presses Play on the selected game's recomp, named by --ui-capture-recomp=<id>, to show what it asks.
                 StartRecomp(GameListHandler.currentlySelectedGame, CaptureArgument("--ui-capture-recomp="));
+                await PressCaptureSteps();
+                break;
+            case "recomp-install":
+                // Presses Install on the selected game's port, named by --ui-capture-recomp=<id>.
+                if (RecompLibrary.FindCatalogEntry(CaptureArgument("--ui-capture-recomp=")) is CatalogRecomp installEntry)
+                {
+                    _ = InstallRecomp(GameListHandler.currentlySelectedGame, installEntry);
+                    await PressCaptureSteps();
+                }
+
                 break;
             case "setup-failed":
                 ShowSetupFailure(CaptureArgument("--ui-capture-text=") ?? "The build failed partway. Press Play to try again. It carries on from where it stopped.");
@@ -2261,7 +2316,7 @@ public partial class MainScene : Control
         {
             RecompInstallRecord record = installed.InstalledByRomBox ? RecompInstaller.ReadRecord(appInstance.configManager, installed.Id) : null;
 
-            if (record != null && RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(record.Id), game, out _)is RecompLaunchPlan plan && (plan.HasOnlinePlay || plan.Settings.Count > 0))
+            if (record != null && RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(record.Id), game, out _)is RecompLaunchPlan plan && (plan.HasOnlinePlay || plan.Settings.Count > 0 || plan.FileInputs.Count > 0))
             {
                 return record;
             }
@@ -2299,6 +2354,8 @@ public partial class MainScene : Control
                 extras.Add($"Online Play: {(record.OnlinePlay ? "On" : "Off")}");
             }
 
+            int firstFile = extras.Count;
+            extras.AddRange(plan.FileInputs.Select(input => $"{input.Label}: {System.IO.Path.GetFileName(appInstance.configManager.ChosenPortFile(record.Id, input.Id)) ?? "None"}"));
             extras.Add("Done");
 
             // A list with several groups opens on its groups; any other list shows its settings.
@@ -2322,6 +2379,11 @@ public partial class MainScene : Control
             else if (answer < count)
             {
                 await ChangeSetting(plan.Settings[answer], plan.SettingsFolder);
+            }
+
+            else if (answer - count >= firstFile)
+            {
+                await ChoosePortFileAsync(record.Id, plan.FileInputs[answer - count - firstFile]);
             }
 
             else if (record.OnlinePlay || await AgreesToOnlinePlay(game))
@@ -2725,6 +2787,13 @@ public partial class MainScene : Control
             }
 
             builds = answer.Value;
+
+            // Asked for now, while the player is here. The build may start long after.
+            if (builds && !await ChoosePortFilesAsync(recomp))
+            {
+                RecompSetup.ForgetPickedParts(recomp.Id);
+                return false;
+            }
         }
 
         if (!recompsBeingInstalled.Add(recomp.Id))
@@ -2791,7 +2860,13 @@ public partial class MainScene : Control
     private async System.Threading.Tasks.Task BuildAfterUpdateAsync(Game game, CatalogRecomp recomp)
     {
         RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recomp.Id);
-        RecompLaunchPlan plan = record == null || !IsInsideTree() || !IsGameListInFront ? null : RecompSetup.Plan(appInstance.configManager, record, recomp, game, out _);
+        string failure = null;
+        RecompLaunchPlan plan = record == null || !IsInsideTree() || !IsGameListInFront ? null : RecompSetup.Plan(appInstance.configManager, record, recomp, game, out failure);
+
+        if (failure == RecompSetup.NeedsFileMessage && await ChoosePortFilesAsync(recomp))
+        {
+            plan = RecompSetup.Plan(appInstance.configManager, record, recomp, game, out _);
+        }
 
         if (plan?.Prepare != null && plan.PrepareConfirm != null && await AskToBuildAsync(recomp.Id, record.ProjectName, plan, record.PreparedStamp == null, "Not Now") == true)
         {
@@ -3572,7 +3647,8 @@ public partial class MainScene : Control
 
         RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
         CatalogRecomp entry = RecompLibrary.FindCatalogEntry(recompId);
-        RecompLaunchPlan plan = record == null ? null : RecompSetup.Plan(appInstance.configManager, record, entry, game, out _);
+        string failure = null;
+        RecompLaunchPlan plan = record == null ? null : RecompSetup.Plan(appInstance.configManager, record, entry, game, out failure);
 
         if (appInstance.emulatorManager.IsRecompBuildInLine(recompId))
         {
@@ -3581,11 +3657,23 @@ public partial class MainScene : Control
             return;
         }
 
-        bool builds = plan?.Prepare != null;
+        bool builds;
         isAskingBeforeRecompStart = true;
 
         try
         {
+            if (failure == RecompSetup.NeedsFileMessage)
+            {
+                if (!await ChoosePortFilesAsync(entry))
+                {
+                    return;
+                }
+
+                plan = RecompSetup.Plan(appInstance.configManager, record, entry, game, out _);
+            }
+
+            builds = plan?.Prepare != null;
+
             if (plan?.Prepare != null && plan.PrepareConfirm != null)
             {
                 if (await AskToBuildAsync(record.Id, record.ProjectName, plan, record.PreparedStamp == null, "Not Now") != true)

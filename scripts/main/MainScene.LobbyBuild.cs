@@ -8,7 +8,13 @@ public partial class MainScene
     {
         RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
         CatalogRecomp entry = RecompLibrary.FindCatalogEntry(recompId);
-        RecompLaunchPlan plan = record == null ? null : RecompSetup.Plan(appInstance.configManager, record, entry, game, out _);
+        string failure = null;
+        RecompLaunchPlan plan = record == null ? null : RecompSetup.Plan(appInstance.configManager, record, entry, game, out failure);
+
+        if (failure == RecompSetup.NeedsFileMessage && !isAskingBeforeRecompStart && await ChoosePortFilesAsync(entry))
+        {
+            plan = RecompSetup.Plan(appInstance.configManager, record, entry, game, out _);
+        }
 
         if (plan?.Prepare == null || isAskingBeforeRecompStart)
         {

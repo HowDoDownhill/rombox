@@ -801,6 +801,7 @@ public partial class ConfigManager : Node
         }
         androidCoresSetUp = new System.Collections.Generic.HashSet<string>(((string)configurationFile.GetValue("Android", "CoresSetUp", "")).Split(',', System.StringSplitOptions.RemoveEmptyEntries));
         androidExitHintsShown = new System.Collections.Generic.HashSet<string>(((string)configurationFile.GetValue("Android", "ExitHintsShown", "")).Split(',', System.StringSplitOptions.RemoveEmptyEntries));
+        chosenPortFiles = ReadChosenPortFiles((string)configurationFile.GetValue("Ports", "ChosenFiles", ""));
         playWithChoices.Clear();
 
         if (configurationFile.HasSection("PlayWith"))
@@ -949,6 +950,7 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("UI", "GameListView", GameListView);
         configurationFile.SetValue("UI", "DetailsLayout", DetailsLayout);
         configurationFile.SetValue("Android", "CoresSetUp", string.Join(",", androidCoresSetUp));
+        configurationFile.SetValue("Ports", "ChosenFiles", System.Text.Json.JsonSerializer.Serialize(chosenPortFiles));
         configurationFile.SetValue("Android", "ExitHintsShown", string.Join(",", androidExitHintsShown));
 
         if (configurationFile.HasSection("PlayWith"))
@@ -1250,6 +1252,69 @@ public partial class ConfigManager : Node
             playWithChoices[gameKey] = choice;
             SaveConfig();
         }
+    }
+
+    // Files of the player's own that ports asked for, by port and input. Only where they are is kept.
+    // Replaced as a whole on every change, because a setup's output is read on other threads.
+    private System.Collections.Generic.Dictionary<string, string> chosenPortFiles = new System.Collections.Generic.Dictionary<string, string>();
+
+    private static System.Collections.Generic.Dictionary<string, string> ReadChosenPortFiles(string text)
+    {
+        try
+        {
+            return System.Text.Json.JsonSerializer.Deserialize<System.Collections.Generic.Dictionary<string, string>>(text) ?? new System.Collections.Generic.Dictionary<string, string>();
+        }
+
+        catch (System.Text.Json.JsonException)
+        {
+            return new System.Collections.Generic.Dictionary<string, string>();
+        }
+    }
+
+    // The file the player chose for this port, or null when there is none or it is gone.
+    public string ChosenPortFile(string portId, string inputId)
+    {
+        return chosenPortFiles.TryGetValue($"{portId}/{inputId}", out string path) && System.IO.File.Exists(path) ? path : null;
+    }
+
+    // Null forgets the file.
+    public void SaveChosenPortFile(string portId, string inputId, string path)
+    {
+        var changed = new System.Collections.Generic.Dictionary<string, string>(chosenPortFiles);
+
+        if (path == null)
+        {
+            changed.Remove($"{portId}/{inputId}");
+        }
+
+        else
+        {
+            changed[$"{portId}/{inputId}"] = path;
+        }
+
+        chosenPortFiles = changed;
+        SaveConfig();
+    }
+
+    // Takes the places of the chosen files out of a text for a log or report.
+    public string WithoutChosenPortFiles(string text)
+    {
+        if (string.IsNullOrEmpty(text))
+        {
+            return text;
+        }
+
+        foreach (string path in chosenPortFiles.Values)
+        {
+            string windowsPath = System.OperatingSystem.IsWindows() ? path.Replace('/', '\\') : ProtonRunner.ToWindowsPath(path);
+
+            foreach (string form in new[] { path, windowsPath, windowsPath.Replace("\\", "\\\\"), windowsPath.Replace('\\', '/') })
+            {
+                text = text.Replace(form, "<chosen file>", System.StringComparison.OrdinalIgnoreCase);
+            }
+        }
+
+        return text;
     }
 
     private System.Collections.Generic.HashSet<string> androidExitHintsShown = new System.Collections.Generic.HashSet<string>();
