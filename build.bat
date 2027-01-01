@@ -23,6 +23,11 @@ if not exist "%GODOT_BIN%" (
 
 echo Using Godot: %GODOT_BIN%
 
+:: The editor loads the app's code from its Debug build, and exports wrongly without it. A fresh
+:: checkout has none.
+dotnet build gillcube.csproj -c Debug -v quiet -nologo
+if errorlevel 1 goto :fail
+
 :: The .NET runtime folder is regenerated on every export. Clearing it first stops stale assemblies,
 :: and the *.dll~RF*.TMP files Windows leaves when replacing a locked DLL, from reaching a release zip.
 

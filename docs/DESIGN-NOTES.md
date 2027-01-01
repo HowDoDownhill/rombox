@@ -2289,6 +2289,13 @@ player may need, and for many emulators it is in the right format. Skipped saves
 `emulatorScopedServerSaveIds`, so negotiation cannot download them either. Files already downloaded
 before this change are left in place.
 
+### A save list that can't be read stops the sync
+
+`GetSavesAsync` returns an array, which is empty when the game has no saves. Anything else means RomM
+could not be asked. GillCube once took that for an empty list and told RomM's sync that the device had
+no saves. RomM offered its own copy, which replaced a newer local save. Now the start leaves the
+device's saves alone, the feed says so, and an upload waits for the next try.
+
 ### The pre-launch file snapshot is taken even when sync fails
 `SyncAfterExit` uploads the files whose write time moved past the snapshot `SyncBeforeLaunch` takes.
 The snapshot used to be the last step of `SyncBeforeLaunch`, so a failed device lookup returned

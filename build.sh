@@ -23,6 +23,10 @@ fi
 
 echo "Using Godot: $GODOT_BIN"
 
+# The editor loads the app's code from its Debug build, and exports wrongly without it. A fresh
+# checkout has none.
+dotnet build gillcube.csproj -c Debug -v quiet -nologo
+
 require_assemblies() {
     if [ ! -f "$1/GodotSharp.dll" ]; then
         echo "$2 export produced no .NET assemblies in $1."
