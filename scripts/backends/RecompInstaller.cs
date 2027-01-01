@@ -50,6 +50,11 @@ public class RecompInstallRecord
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public string BuiltFromName { get; set; }
 
+    // The game's update and add-ons the setup step used, by input. Empty for one that wasn't there.
+    [JsonPropertyName("built_with")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public Dictionary<string, string> BuiltWith { get; set; }
+
     // The parts of the game the setup step built, such as zm for Zombies, when the player picked
     // some of them. Empty when it built the whole game.
     [JsonPropertyName("parts")] public List<string> Parts { get; set; }
@@ -409,6 +414,7 @@ public static class RecompInstaller
             record.PreparedStamp = previous?.PreparedStamp;
             record.BuiltFrom = previous?.BuiltFrom;
             record.BuiltFromName = previous?.BuiltFromName;
+            record.BuiltWith = previous?.BuiltWith;
             record.Parts = previous?.Parts;
             record.OnlineChoice = previous?.OnlineChoice;
             record.Mode = previous?.Mode;

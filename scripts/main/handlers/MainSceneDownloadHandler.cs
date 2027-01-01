@@ -212,9 +212,95 @@ public class MainSceneDownloadHandler
         return true;
     }
 
+    // Files the server has for a downloaded game and this device lacks, such as an update or DLC that
+    // came after the download. They are known for games that are a folder of their own.
+    public System.Collections.Generic.List<RomFile> MissingFilesOf(Game game)
+    {
+        var none = new System.Collections.Generic.List<RomFile>();
+
+        if (game?.Files == null || !appInstance.Library.Has(LibraryFeatures.Downloads) || PcGames.IsPcGame(game) || !string.IsNullOrEmpty(game.LocalPath)
+            || !RomLocation.IsFolderGame(game) || !mainScene.GameListHandler.CheckIfGameIsDownloaded(game))
+        {
+            return none;
+        }
+
+        string gameFolder = RomLocation.FolderFor(appInstance.configManager, game);
+        bool hasFolder = System.IO.Directory.Exists(gameFolder);
+        string looseFolder = System.IO.Path.GetDirectoryName(gameFolder);
+
+        var missing = game.Files.Where(file =>
+        {
+            string inside = PathInsideGame(game, file);
+            return !System.IO.File.Exists(System.IO.Path.Combine(gameFolder, inside)) && (hasFolder || inside != file.FileName || !System.IO.File.Exists(System.IO.Path.Combine(looseFolder, inside)));
+        }).ToList();
+
+        // The server has the game itself under another name. Getting that would leave two copies side by side.
+        if (hasFolder && missing.Any(file => PathInsideGame(game, file) == file.FileName))
+        {
+            var known = game.Files.Select(file => file.FileName).ToHashSet(System.StringComparer.OrdinalIgnoreCase);
+
+            if (System.IO.Directory.GetFiles(gameFolder).Any(file => !known.Contains(System.IO.Path.GetFileName(file))))
+            {
+                missing.RemoveAll(file => PathInsideGame(game, file) == file.FileName);
+            }
+        }
+
+        return missing;
+    }
+
+    // What those files are, as in "Download Update and DLC".
+    public static string DescribeFiles(Game game, System.Collections.Generic.IEnumerable<RomFile> files)
+    {
+        var folders = files.Select(file => RomLocation.Normalized(PathInsideGame(game, file)).Split('/')).Select(path => path.Length > 1 ? path[0].ToLowerInvariant() : "").ToHashSet();
+        bool hasUpdate = folders.Remove(LocalLibraryScanner.GameUpdateFolderName);
+        bool hasAddOns = folders.Remove(LocalLibraryScanner.GameAddOnFolderName);
+        return folders.Count > 0 || (!hasUpdate && !hasAddOns) ? "New Files" : hasUpdate && hasAddOns ? "Update and DLC" : hasUpdate ? "Update" : "DLC";
+    }
+
+    private readonly System.Collections.Generic.HashSet<int> gamesLookedUp = new System.Collections.Generic.HashSet<int>();
+
+    // The library's own check can miss files added to a game, so a downloaded game is looked up once
+    // while it is selected. True when its files changed.
+    public async System.Threading.Tasks.Task<bool> LookUpFilesAsync(Game game)
+    {
+        if (game == null || !appInstance.Library.Has(LibraryFeatures.Downloads) || !string.IsNullOrEmpty(game.LocalPath)
+            || PcGames.IsPcGame(game) || !mainScene.GameListHandler.CheckIfGameIsDownloaded(game) || !gamesLookedUp.Add(game.Id))
+        {
+            return false;
+        }
+
+        System.Collections.Generic.List<RomFile> before = game.Files;
+        await TakeCurrentFilesAsync(game);
+        return game.Files != before;
+    }
+
+    public System.Threading.Tasks.Task<bool> DownloadNewFilesAsync(Game game)
+    {
+        // What the installed ports were built with is noted before more comes along.
+        foreach (InstalledRecomp port in game.InstalledRecomps ?? new System.Collections.Generic.List<InstalledRecomp>())
+        {
+            if (RecompInstaller.ReadRecord(appInstance.configManager, port.Id) is RecompInstallRecord record
+                && RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(port.Id), game, out _) is RecompLaunchPlan plan)
+            {
+                RecompSetup.NoteGameFile(appInstance.configManager, plan);
+            }
+        }
+
+        return DownloadMissingFilesAsync(game, false, null, inPlace =>
+        {
+            if (!inPlace)
+            {
+                mainScene.feed?.Post(game.Name, "The download couldn't be saved. Try it again.", MessageKind.Problem, MessageKey(game));
+            }
+        });
+    }
+
     // Gets the title update files the server has beside a downloaded game and this device lacks.
     // onFinished hears whether they are in place. False when there is nothing to get.
-    public async System.Threading.Tasks.Task<bool> DownloadTitleUpdateAsync(Game game, System.Action<bool> onFinished)
+    public System.Threading.Tasks.Task<bool> DownloadTitleUpdateAsync(Game game, System.Action<bool> onFinished) =>
+        DownloadMissingFilesAsync(game, true, "Downloading the title update the port needs", onFinished);
+
+    private async System.Threading.Tasks.Task<bool> DownloadMissingFilesAsync(Game game, bool onlyUpdate, string startedText, System.Action<bool> onFinished)
     {
         if (game == null || !gamesBeingAskedAbout.Add(game.Id))
         {
@@ -234,16 +320,16 @@ public class MainSceneDownloadHandler
             string systemFolder = System.IO.Path.GetDirectoryName(gameFolder);
             string updatePrefix = LocalLibraryScanner.GameUpdateFolderName + "/";
             string stagingFolder = System.IO.Path.Combine(systemFolder, StagingFolderPrefix(game) + System.Guid.NewGuid().ToString("N"));
-            string stagedUpdateFolder = System.IO.Path.Combine(stagingFolder, LocalLibraryScanner.GameUpdateFolderName) + System.IO.Path.DirectorySeparatorChar;
+            string stagedFolder = (onlyUpdate ? System.IO.Path.Combine(stagingFolder, LocalLibraryScanner.GameUpdateFolderName) : stagingFolder) + System.IO.Path.DirectorySeparatorChar;
             var parts = new System.Collections.Generic.List<DownloadManager.DownloadPart>();
 
-            foreach (RomFile file in game.Files)
+            foreach (RomFile file in onlyUpdate ? game.Files : MissingFilesOf(game))
             {
                 string pathInside = RomLocation.Normalized(PathInsideGame(game, file));
                 string stagedPath = System.IO.Path.GetFullPath(System.IO.Path.Combine(stagingFolder, pathInside));
 
-                if (pathInside.StartsWith(updatePrefix, System.StringComparison.OrdinalIgnoreCase)
-                    && stagedPath.StartsWith(stagedUpdateFolder, System.StringComparison.OrdinalIgnoreCase)
+                if ((!onlyUpdate || pathInside.StartsWith(updatePrefix, System.StringComparison.OrdinalIgnoreCase))
+                    && stagedPath.StartsWith(stagedFolder, System.StringComparison.OrdinalIgnoreCase)
                     && !System.IO.File.Exists(System.IO.Path.Combine(gameFolder, pathInside)))
                 {
                     parts.Add(new DownloadManager.DownloadPart { Url = appInstance.rommApi.GetRomFileContentUrl(game, file), DestinationPath = stagedPath });
@@ -272,9 +358,9 @@ public class MainSceneDownloadHandler
             }
 
             string entryName = parts[0].DestinationPath.GetFile() + ".part";
-            GD.Print($"Downloading the title update of {game.Name}: {parts.Count} file(s)");
+            GD.Print($"Downloading the {(onlyUpdate ? "title update" : "new files")} of {game.Name}: {parts.Count} file(s)");
 
-            SetStartedText(game, "Downloading the title update the port needs");
+            SetStartedText(game, startedText);
 
             appInstance.downloadManager.DownloadFiles(entryName, parts, stagingFolder, appInstance.rommApi.GetAuthHeaders(), (_) =>
                 System.Threading.Tasks.Task.Run(() =>
@@ -293,7 +379,7 @@ public class MainSceneDownloadHandler
 
         catch (System.Exception exception)
         {
-            GD.PrintErr($"The title update of {game.Name} was not downloaded: {exception.Message}");
+            GD.PrintErr($"The {(onlyUpdate ? "title update" : "new files")} of {game.Name} were not downloaded: {exception.Message}");
             return false;
         }
 

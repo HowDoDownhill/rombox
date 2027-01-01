@@ -95,6 +95,12 @@ public class RecompLaunchPlan
     // has to run again. The player is told so in these words. Null when that isn't the reason.
     public string GameChange { get; set; }
 
+    // Only the game's update or add-ons changed, so the old build still plays this copy.
+    public bool OnlyAddOnsChanged { get; set; }
+
+    // The game's update and add-ons the setup step reads, by input: what they hold, or empty.
+    public Dictionary<string, string> AddOnFingerprints { get; } = new Dictionary<string, string>();
+
     // The setup step ran before, and its files are still there.
     public bool HasFinishedBuild { get; set; }
 
@@ -480,6 +486,7 @@ public static class RecompSetup
         ListResolvedInputs(context, plan);
 
         ReadGameFile(setup, context, plan, game);
+        ReadAddOns($"{setup["prepare"]?.ToJsonString()} {chosenGame?["prepare"]?.ToJsonString()}", plan);
         plan.GameModeId = TextOf(chosenGame?["mode"]);
 
         if (plan.GameModeId != null)
@@ -967,26 +974,43 @@ public static class RecompSetup
             || (match.Groups[1].Value == "input" && context.GameInputs.Contains(match.Groups[2].Value)));
     }
 
+    private static void ReadAddOns(string prepareText, RecompLaunchPlan plan)
+    {
+        foreach (RecompResolvedInput input in plan.ResolvedInputs.Where(input => prepareText.Contains($"{{input:{input.Id}}}")))
+        {
+            plan.AddOnFingerprints[input.Id] = (input.Path == null ? null
+                : Directory.Exists(input.Path) ? GameVersions.FolderFingerprintOf(input.Path)
+                : GameVersions.FingerprintOf(input.Path)) ?? "";
+        }
+    }
+
     // Builds the player plays as they are, by port and game file, until GillCube closes.
     private static readonly HashSet<string> buildsKept = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-    private static string KeptBuild(RecompLaunchPlan plan) => $"{plan.Record.Id}|{plan.GameFingerprint}";
+    private static string KeptBuild(RecompLaunchPlan plan) => $"{plan.Record.Id}|{plan.GameFingerprint}|{string.Join("|", plan.AddOnFingerprints.Values)}";
 
     public static void KeepBuild(RecompLaunchPlan plan) => buildsKept.Add(KeptBuild(plan));
 
     // Why a finished build doesn't fit the game's file, or null when it does.
     private static string DescribeGameChange(RecompInstallRecord record, RecompLaunchPlan plan)
     {
-        if (plan.GameFingerprint == null || plan.GameFingerprint == record.BuiltFrom || buildsKept.Contains(KeptBuild(plan)))
+        if (plan.GameFingerprint == null || buildsKept.Contains(KeptBuild(plan)))
         {
             return null;
+        }
+
+        if (plan.GameFingerprint == record.BuiltFrom || (record.BuiltFrom == null && !plan.HasOtherVersions))
+        {
+            string change = DescribeAddOnChange(record, plan);
+            plan.OnlyAddOnsChanged = change != null;
+            return change;
         }
 
         // A port from before GillCube kept this note is taken to be built from the one version there
         // is. With several, nothing tells which it was.
         if (record.BuiltFrom == null)
         {
-            return plan.HasOtherVersions ? "The library has several versions of this game, and GillCube doesn't know which one this port was built with." : null;
+            return "The library has several versions of this game, and GillCube doesn't know which one this port was built with.";
         }
 
         string now = GameVersions.LabelOf(plan.GameFileName);
@@ -1004,13 +1028,48 @@ public static class RecompSetup
         return GameVersions.LabelOf(playsBuild ? plan.Record.BuiltFromName : game?.LocalFilename);
     }
 
+    // An update or add-ons that came after the build. Ones that are gone don't ask for a new build.
+    private static string DescribeAddOnChange(RecompInstallRecord record, RecompLaunchPlan plan)
+    {
+        foreach ((string id, string now) in plan.AddOnFingerprints)
+        {
+            if (now == "" || record.BuiltWith == null || !record.BuiltWith.TryGetValue(id, out string before) || before == now)
+            {
+                continue;
+            }
+
+            string what = plan.ResolvedInputs.First(input => input.Id == id).Role == AddOnRole ? "DLC" : "update";
+            return before == "" ? $"This port was built without the game's {what}, which is here now." : $"The game's {what} changed since this port was built.";
+        }
+
+        return null;
+    }
+
     // Notes the game's file for a finished build that has no such note yet.
     public static void NoteGameFile(ConfigManager configManager, RecompLaunchPlan plan)
     {
-        if (plan.HasFinishedBuild && plan.Record.BuiltFrom == null && plan.Prepare == null && plan.GameFingerprint != null && !plan.HasOtherVersions)
+        if (!plan.HasFinishedBuild || plan.Prepare != null || plan.GameFingerprint == null)
+        {
+            return;
+        }
+
+        bool notesGame = plan.Record.BuiltFrom == null && !plan.HasOtherVersions;
+        List<string> newAddOns = plan.AddOnFingerprints.Keys.Where(id => plan.Record.BuiltWith?.ContainsKey(id) != true).ToList();
+
+        if (notesGame)
         {
             plan.Record.BuiltFrom = plan.GameFingerprint;
             plan.Record.BuiltFromName = plan.GameFileName;
+        }
+
+        foreach (string id in newAddOns)
+        {
+            plan.Record.BuiltWith ??= new Dictionary<string, string>();
+            plan.Record.BuiltWith[id] = plan.AddOnFingerprints[id];
+        }
+
+        if (notesGame || newAddOns.Count > 0)
+        {
             RecompInstaller.WriteRecord(configManager, plan.Record);
         }
     }
@@ -2281,6 +2340,7 @@ public static class RecompSetup
         plan.Record.PreparedStamp = plan.PrepareStamp;
         plan.Record.BuiltFrom = plan.GameFingerprint;
         plan.Record.BuiltFromName = plan.GameFileName;
+        plan.Record.BuiltWith = plan.AddOnFingerprints.Count == 0 ? null : plan.AddOnFingerprints;
         plan.Record.Parts = plan.ChosenParts;
         RecompInstaller.WriteRecord(configManager, plan.Record);
         SaveFoldersInside(configManager, plan.Record.Id, entry);

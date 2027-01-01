@@ -39,7 +39,7 @@ public static class GameVersions
         }
 
         string name = VersionTag.Replace(WithoutExtension(game.LocalFilename), " ");
-        string letters = new string(name.ToLowerInvariant().Where(char.IsLetterOrDigit).ToArray());
+        string letters = new string(name.ToLowerInvariant().Where(letter => char.IsLetterOrDigit(letter) || letter is '+' or '&').ToArray());
         return letters.Length == 0 ? null : letters;
     }
 
@@ -156,6 +156,26 @@ public static class GameVersions
 
                 return $"{stream.Length}:{Convert.ToHexString(hash.GetHashAndReset())[..32].ToLowerInvariant()}";
             });
+        }
+
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException || exception is ArgumentException)
+        {
+            return null;
+        }
+    }
+
+    // Names what a folder of add-ons holds, by the names and sizes of its files. Null without any.
+    public static string FolderFingerprintOf(string folder)
+    {
+        try
+        {
+            string[] files = new DirectoryInfo(folder).EnumerateFiles("*", SearchOption.AllDirectories)
+                .Where(file => !file.Name.StartsWith('.'))
+                .Select(file => $"{Path.GetRelativePath(folder, file.FullName).Replace('\\', '/')}|{file.Length}")
+                .OrderBy(name => name, StringComparer.Ordinal)
+                .ToArray();
+
+            return files.Length == 0 ? null : Convert.ToHexString(SHA256.HashData(System.Text.Encoding.UTF8.GetBytes(string.Join("\n", files))))[..32].ToLowerInvariant();
         }
 
         catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException || exception is ArgumentException)

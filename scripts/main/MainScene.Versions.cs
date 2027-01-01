@@ -8,7 +8,10 @@ using Godot;
 // when they first get it, and can change it from the game's menu.
 public partial class MainScene
 {
+    private const double LookUpDelaySeconds = 1.0;
+
     private Button gameVersionButton;
+    private Button newFilesButton;
     private bool isAskingForVersion;
 
     private void AddGameVersionButton()
@@ -16,7 +19,91 @@ public partial class MainScene
         gameVersionButton = new Button { Text = "Game Version", ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
         startMenuPanel.getRecompButton.AddSibling(gameVersionButton);
         gameVersionButton.Pressed += async () => await AskForVersionAsync(GameListHandler.currentlySelectedGame);
-        startMenuPanel.AboutToOpen += () => gameVersionButton.Visible = GameListHandler?.VersionsToChooseFrom(GameListHandler.currentlySelectedGame).Count > 1;
+
+        newFilesButton = new Button { ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
+        gameVersionButton.AddSibling(newFilesButton);
+        newFilesButton.Pressed += () => _ = DownloadHandler.DownloadNewFilesAsync(GameListHandler.currentlySelectedGame);
+
+        startMenuPanel.AboutToOpen += () =>
+        {
+            Game game = GameListHandler?.currentlySelectedGame;
+            gameVersionButton.Visible = game != null && GameListHandler.VersionsToChooseFrom(game).Count > 1;
+            List<RomFile> missing = game == null ? new List<RomFile>() : DownloadHandler.MissingFilesOf(game);
+            newFilesButton.Visible = missing.Count > 0 && !appInstance.downloadManager.IsDownloadingGame(game.Id.ToString());
+            newFilesButton.Text = $"Download {MainSceneDownloadHandler.DescribeFiles(game, missing)}";
+        };
+    }
+
+    // The newest version in the library, when this one is on this device and that one isn't.
+    public Game NewerVersionOf(Game game)
+    {
+        Game newest = GameListHandler.VersionsToChooseFrom(game).FirstOrDefault();
+        return newest == null || newest.Id == game.Id || GameListHandler.CheckIfGameIsDownloaded(newest) ? null : newest;
+    }
+
+    // Once the player stays on a downloaded game, its files are compared with the server's.
+    public async void LookUpSelectedGame()
+    {
+        Game game = GameListHandler.currentlySelectedGame;
+        await ToSignal(GetTree().CreateTimer(LookUpDelaySeconds), SceneTreeTimer.SignalName.Timeout);
+
+        if (IsInsideTree() && GameListHandler.currentlySelectedGame == game && await DownloadHandler.LookUpFilesAsync(game)
+            && IsInsideTree() && GameListHandler.currentlySelectedGame == game)
+        {
+            GameListHandler.UpdateDetailsPanelButtons(game);
+        }
+    }
+
+    // Asks about a newer version of the game, or files it got on the server since it was downloaded.
+    // True when the game can start. Each is offered once.
+    private async Task<bool> AskAboutGameUpdateAsync(Game game)
+    {
+        ConfigManager config = appInstance.configManager;
+        string name = GameVersions.DetailsOf(game).Name;
+        string versionKey = GameVersions.KeyOf(game);
+
+        if (GameListHandler.CheckIfGameIsDownloaded(game) && NewerVersionOf(game) is Game newer && config.MayAskAboutGameUpdate(versionKey, newer.LocalFilename))
+        {
+            string label = GameVersions.ShownLabelOf(newer);
+            int answer = await overlays.ChooseAsync($"Get {label} of {name}?", new List<string> { $"Get {label}", "Play Without Updating" }, $"You have {GameVersions.ShownLabelOf(game)}.");
+
+            if (answer == 0)
+            {
+                GameListHandler.ChooseVersion(newer);
+                DownloadHandler.DownloadGame(newer);
+            }
+
+            if (answer != 1)
+            {
+                return false;
+            }
+
+            config.SkipGameUpdate(versionKey, newer.LocalFilename);
+        }
+
+        List<RomFile> missing = DownloadHandler.MissingFilesOf(game);
+        string filesKey = $"files/{versionKey}/{game.LocalFilename}";
+        string offered = string.Join(",", missing.Select(file => file.Id).OrderBy(id => id));
+
+        if (missing.Count > 0 && config.MayAskAboutGameUpdate(filesKey, offered))
+        {
+            string what = MainSceneDownloadHandler.DescribeFiles(game, missing);
+            int answer = await overlays.ChooseAsync($"Download the {(what == "New Files" ? "new files" : what == "DLC" ? what : what.Replace("Update", "update"))} for {name}?", new List<string> { "Download", "Play Without Downloading" });
+
+            if (answer == 0)
+            {
+                _ = DownloadHandler.DownloadNewFilesAsync(game);
+            }
+
+            if (answer != 1)
+            {
+                return false;
+            }
+
+            config.SkipGameUpdate(filesKey, offered);
+        }
+
+        return true;
     }
 
     // True when the pressed button would get the game, and the player hasn't said which version.

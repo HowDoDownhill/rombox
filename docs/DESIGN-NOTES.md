@@ -5060,3 +5060,28 @@ H.264 decoder, so it cannot serve as the guest's decoder.
 - **Tests without a controller.** `--ui-capture-view=map-controller` with `--ui-capture-map=guitar`,
   `--ui-capture-map-inputs=b0,h0.1,+a2,skip` and `--ui-capture-map-rests=` presses SDL's virtual joystick and
   prints what a game sees for each input.
+
+## Game versions, updates and rebuilds (2027-01-01)
+
+- **Versions of one game.** `GameVersions` groups library games of one system whose file names are the
+  same once a version tag (`v1.8.0`, `Rev 1`) is taken out. Regions and discs differ in more than that and
+  stay apart. Two files with the same version, or none, are copies and stay apart too.
+- **One card.** The list shows the chosen version, else one that is on this device, else the one IGDB
+  matched, else the newest. Name, pictures and description come from `DetailsOf`, a version with a cover.
+  Downloads, saves and ports use the shown version's own entry, so server saves are per version.
+- **What a port was built from.** The port's record keeps `built_from` (size and samples of the game's
+  file), `built_from_name`, and `built_with` for the update and DLC inputs its `prepare` names. Another value
+  asks for a new build. A file that is gone never does, so a built port still plays without the game.
+  A setup that refuses a file leaves the note as it was, and the old version still plays.
+- **Ports from before the note.** They are noted as built from what is there at the next start. With
+  several versions in the library nothing tells which one it was, so the setup runs once more.
+- **New files on the server.** `MissingFilesOf` compares a folder game with the server's file list. Files
+  are looked up again once per session while a downloaded game is selected, because RomM leaves the game's
+  time of change alone when a file is added. When the game itself has another name on the server, only the
+  files in its subfolders are offered.
+- **Asked once.** A turned-down version or set of files is kept under `[Games] SkippedUpdates` and asked
+  about again when something else is new.
+- **Lobbies.** The host's version travels with the game selection. A guest with another version is told,
+  and gets the download when their library has the host's version.
+- **Tests.** `bo2-e2e\versions`: `unit` for names and fingerprints, `run.sh <cases>` for one copy and
+  `lobby.sh build|reads` for two, all against a stand-in RomM and port.

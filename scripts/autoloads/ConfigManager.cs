@@ -780,6 +780,7 @@ public partial class ConfigManager : Node
         androidExitHintsShown = new System.Collections.Generic.HashSet<string>(((string)configurationFile.GetValue("Android", "ExitHintsShown", "")).Split(',', System.StringSplitOptions.RemoveEmptyEntries));
         chosenPortFiles = ReadChosenPortFiles((string)configurationFile.GetValue("Ports", "ChosenFiles", ""));
         chosenGameVersions = ReadChosenPortFiles((string)configurationFile.GetValue("Games", "ChosenVersions", ""));
+        skippedGameUpdates = ReadChosenPortFiles((string)configurationFile.GetValue("Games", "SkippedUpdates", ""));
         playWithChoices.Clear();
 
         if (configurationFile.HasSection("PlayWith"))
@@ -930,6 +931,7 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("Android", "CoresSetUp", string.Join(",", androidCoresSetUp));
         configurationFile.SetValue("Ports", "ChosenFiles", System.Text.Json.JsonSerializer.Serialize(chosenPortFiles));
         configurationFile.SetValue("Games", "ChosenVersions", System.Text.Json.JsonSerializer.Serialize(chosenGameVersions));
+        configurationFile.SetValue("Games", "SkippedUpdates", System.Text.Json.JsonSerializer.Serialize(skippedGameUpdates));
         configurationFile.SetValue("Android", "ExitHintsShown", string.Join(",", androidExitHintsShown));
 
         if (configurationFile.HasSection("PlayWith"))
@@ -1283,6 +1285,18 @@ public partial class ConfigManager : Node
     public void SaveChosenGameVersion(string gameKey, string fileName)
     {
         chosenGameVersions[gameKey] = fileName;
+        SaveConfig();
+    }
+
+    private System.Collections.Generic.Dictionary<string, string> skippedGameUpdates = new System.Collections.Generic.Dictionary<string, string>();
+
+    // A newer version of a game, or files of it that are new on the server, which the player turned
+    // down. They are asked again when something else is new.
+    public bool MayAskAboutGameUpdate(string key, string offered) => !skippedGameUpdates.TryGetValue(key, out string skipped) || skipped != offered;
+
+    public void SkipGameUpdate(string key, string offered)
+    {
+        skippedGameUpdates[key] = offered;
         SaveConfig();
     }
 

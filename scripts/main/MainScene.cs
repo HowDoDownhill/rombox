@@ -2608,6 +2608,11 @@ public partial class MainScene : Control
                 }
             }
 
+            if (!await AskAboutGameUpdateAsync(game) || !IsInsideTree() || GameListHandler.currentlySelectedGame?.Id != game.Id)
+            {
+                return;
+            }
+
             CatalogRecomp newerRecomp = recompId == null ? null : game.InstalledRecomps?.FirstOrDefault(recomp => recomp.Id == recompId)?.UpdateTo;
             ReleaseOption newerEmulator = recompId == null ? EmulatorUpdates.NewerRelease(emulatorName) : null;
             string name = newerRecomp?.ProjectName ?? (newerEmulator == null ? null : appInstance.emulatorManager.GetEmulatorDisplayName(emulatorName));
@@ -3677,7 +3682,7 @@ public partial class MainScene : Control
             string explanation = plan.GameChange + " Building it again keeps your saves." + (plan.PrepareConfirm == null ? "" : "\n\n" + plan.PrepareConfirm);
             var options = new List<string> { "Build Again", refusal };
 
-            if (canPlayOldBuild && !plan.StartReadsGame)
+            if (canPlayOldBuild && (!plan.StartReadsGame || plan.OnlyAddOnsChanged))
             {
                 options.Insert(1, "Play the Old Build");
             }

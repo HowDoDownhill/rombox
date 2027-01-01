@@ -115,7 +115,8 @@ public partial class MainSceneGameListHandler
         DetailsLayout.SetFacts(status, status == "Installed" || status == "Port Installed", new[]
         {
             ("System", game.PlatformDisplayName ?? game.System?.Name),
-            ("Version", GameVersions.Of(game).Count > 1 ? GameVersions.ShownLabelOf(game) : null),
+            ("Version", GameVersions.Of(game).Count < 2 ? null : GameVersions.ShownLabelOf(game) + (mainScene.NewerVersionOf(game) is Game newer ? $" ({GameVersions.ShownLabelOf(newer)} available)" : "")),
+            ("Not Downloaded", mainScene.DownloadHandler?.MissingFilesOf(game) is { Count: > 0 } missing ? MainSceneDownloadHandler.DescribeFiles(game, missing) : null),
             ("Released", game.ReleaseYear ?? GameVersions.DetailsOf(game).ReleaseYear),
             ("Company", game.Company ?? GameVersions.DetailsOf(game).Company),
             ("Size", sizeIsMeaningful ? DownloadProgressDisplay.FormatBytes(game.FileSizeBytes) : null),
@@ -636,6 +637,13 @@ public partial class MainSceneGameListHandler
         }
 
         config.SaveChosenGameVersion(GameVersions.KeyOf(version), version.LocalFilename);
+
+        // Picking an older one answers the question about the newer one.
+        if (mainScene.NewerVersionOf(version) is Game newer)
+        {
+            config.SkipGameUpdate(GameVersions.KeyOf(version), newer.LocalFilename);
+        }
+
         ApplyFiltersAndRefresh();
         SelectGameById(version.Id);
     }
@@ -1026,6 +1034,7 @@ public partial class MainSceneGameListHandler
         ShowGameDetails(currentlySelectedGame);
         ShowFanArt();
         mainScene.NetplayHandler?.PushHostBrowsingGame(currentlySelectedGame);
+        mainScene.LookUpSelectedGame();
 
         await mainScene.ToSignal(mainScene.GetTree(), "process_frame");
 
