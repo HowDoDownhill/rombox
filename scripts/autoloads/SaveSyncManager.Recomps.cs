@@ -173,6 +173,7 @@ public partial class SaveSyncManager
         if (serverSaves.ValueKind != JsonValueKind.Array)
         {
             GD.PrintErr($"[Saves] {game.Name}: RomM's saves can't be read, so the saves on this device stay as they are.");
+            SavesNotFetched?.Invoke(game);
             return;
         }
 
@@ -230,7 +231,13 @@ public partial class SaveSyncManager
 
         int saveId = serverSave.Value.GetProperty("id").GetInt32();
 
-        if (!await DownloadSaveIntoDirs(saveId, RecompSaveName(game), new[] { recompSaves.StagingFolder }, "temp_op_", deviceId, null, attempt.Progress) || !attempt.Claim())
+        if (!await DownloadSaveIntoDirs(saveId, RecompSaveName(game), new[] { recompSaves.StagingFolder }, "temp_op_", deviceId, null, attempt.Progress))
+        {
+            SavesNotFetched?.Invoke(game);
+            return;
+        }
+
+        if (!attempt.Claim())
         {
             return;
         }

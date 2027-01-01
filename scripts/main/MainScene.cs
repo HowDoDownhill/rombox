@@ -391,6 +391,7 @@ public partial class MainScene : Control
         if (appInstance.saveSyncManager != null)
         {
             appInstance.saveSyncManager.SaveNotMatched += OnSaveNotMatched;
+            appInstance.saveSyncManager.SavesNotFetched += OnSavesNotFetched;
         }
 
         appInstance.saveSyncManager?.UploadUnfinishedSessionInBackground();
@@ -1395,6 +1396,11 @@ public partial class MainScene : Control
         ActiveGameList?.SelectIndex(selectedIndex, true);
     }
 
+    private void OnSavesNotFetched(Game game)
+    {
+        feed.Post(game.Name, "GillCube couldn't get your saves from the server, so your newest save may be missing", MessageKind.Problem);
+    }
+
     private void OnSaveNotMatched(Game game)
     {
         feed.Post(game.Name, "GillCube couldn't tell which PSP save on the server is for this game", MessageKind.Problem);
@@ -1412,6 +1418,7 @@ public partial class MainScene : Control
         if (appInstance.saveSyncManager != null)
         {
             appInstance.saveSyncManager.SaveNotMatched -= OnSaveNotMatched;
+            appInstance.saveSyncManager.SavesNotFetched -= OnSavesNotFetched;
         }
 
         if (appInstance.downloadManager != null && DownloadHandler != null)

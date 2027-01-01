@@ -332,11 +332,21 @@ public partial class SaveSyncManager : Node
         string emulatorName = GetMappedEmulatorForGame(game);
         var emulatorMetadata = GetEmulatorMetadataForGame(game);
         JsonElement serverSavesJson = await appInstance.rommApi.GetSavesAsync(game.Id);
+
+        // Without the list, this device's saves can't be told to RomM. Its sync would then take them
+        // for missing and offer its own copies in their place.
+        if (serverSavesJson.ValueKind != JsonValueKind.Array)
+        {
+            GD.PrintErr($"[Saves] {game.Name}: RomM's saves can't be read, so the saves on this device stay as they are.");
+            SavesNotFetched?.Invoke(game);
+            return;
+        }
+
         ServerSaveIndex index = IndexServerSaves(serverSavesJson, emulatorName, emulatorMetadata, game);
 
         await BringInUnslottedSaves(game, index, savesDirs);
 
-        if (!index.HasAny && game.SaveRecompId == null && serverSavesJson.ValueKind == JsonValueKind.Array)
+        if (!index.HasAny && game.SaveRecompId == null)
         {
             await DownloadSaveConvertedFromAnotherEmulator(game, serverSavesJson, emulatorName, savesDirs);
         }
@@ -347,6 +357,7 @@ public partial class SaveSyncManager : Node
         {
             GD.PrintErr("[Saves] RomM did not register this device, so saves are only fetched where missing.");
             await DownloadMissingSlotSaves(index, savesDirs, null, null);
+            ReportNewerServerSaves(game, index, savesDirs);
             return;
         }
 
@@ -368,12 +379,14 @@ public partial class SaveSyncManager : Node
         if (response?.Operations == null)
         {
             await DownloadMissingSlotSaves(index, savesDirs, deviceId, null);
+            ReportNewerServerSaves(game, index, savesDirs);
             return;
         }
 
         var slotHashes = new Dictionary<string, string>(StringComparer.Ordinal);
         int completed = 0;
         int failed = 0;
+        bool downloadFailed = false;
 
         foreach (SyncOperationSchema operation in response.Operations.Where(operation => operation.RomId == game.Id))
         {
@@ -396,6 +409,7 @@ public partial class SaveSyncManager : Node
 
                     else
                     {
+                        downloadFailed = true;
                         failed++;
                     }
 
@@ -445,6 +459,11 @@ public partial class SaveSyncManager : Node
                     GD.Print($"[Saves] {game.Name}: RomM removed {operation.FileName}. The copy on this device stays.");
                     break;
             }
+        }
+
+        if (downloadFailed)
+        {
+            SavesNotFetched?.Invoke(game);
         }
 
         await appInstance.rommApi.CompleteSyncAsync(new SyncCompletePayload
@@ -541,6 +560,13 @@ public partial class SaveSyncManager : Node
             return true;
         }
 
+        // RomM was not told of this copy, so it could not compare the two.
+        if (local == null && FindLocalSave(savesDirs, localName) is LocalSave untold
+            && !string.Equals(untold.ContentHash, operation.ServerContentHash, StringComparison.OrdinalIgnoreCase))
+        {
+            BackUpLocalSave(game, untold);
+        }
+
         // With no sync history, RomM decides by time alone, so this device's copy is kept first.
         if (local != null && operation.Reason != null && operation.Reason.Contains("no sync history", StringComparison.OrdinalIgnoreCase)
             && !string.Equals(local.ContentHash, operation.ServerContentHash, StringComparison.OrdinalIgnoreCase))
@@ -594,6 +620,27 @@ public partial class SaveSyncManager : Node
             if (FindLocalSave(savesDirs, named.Key) == null)
             {
                 await DownloadSaveIntoDirs(index.NewestInSlot[named.Value].GetProperty("id").GetInt32(), named.Key, savesDirs, "temp_", deviceId, sessionId);
+            }
+        }
+    }
+
+    // The saves on the server could not be fetched before a game's start, so it may not have its newest one.
+    public event Action<Game> SavesNotFetched;
+
+    // Without RomM's sync, a save this device already has is not replaced, even by a newer one.
+    private void ReportNewerServerSaves(Game game, ServerSaveIndex index, string[] savesDirs)
+    {
+        foreach (KeyValuePair<string, string> named in index.SlotByName)
+        {
+            JsonElement serverSave = index.NewestInSlot[named.Value];
+            LocalSave local = FindLocalSave(savesDirs, named.Key);
+
+            if (local == null || (UpdatedAtOf(serverSave) > local.UpdatedAt
+                && !string.Equals(StringProperty(serverSave, "content_hash"), local.ContentHash, StringComparison.OrdinalIgnoreCase)))
+            {
+                GD.PrintErr($"[Saves] {game.Name}: RomM's sync did not answer, so its newer {named.Key} is not on this device.");
+                SavesNotFetched?.Invoke(game);
+                return;
             }
         }
     }
@@ -1392,7 +1439,16 @@ public partial class SaveSyncManager : Node
         }
 
         string deviceId = await appInstance.rommApi.GetOrCreateDeviceAsync();
-        ServerSaveIndex index = IndexServerSaves(await appInstance.rommApi.GetSavesAsync(game.Id), emulatorName, emulatorMetadata, game);
+        JsonElement serverSavesJson = await appInstance.rommApi.GetSavesAsync(game.Id);
+
+        // The list says which slot each save belongs in. The session stays noted, so this is tried again.
+        if (changed.Count > 0 && serverSavesJson.ValueKind != JsonValueKind.Array)
+        {
+            GD.PrintErr($"[Saves] {game.Name}: RomM's saves can't be read, so the changed saves go up later.");
+            return false;
+        }
+
+        ServerSaveIndex index = IndexServerSaves(serverSavesJson, emulatorName, emulatorMetadata, game);
         var bySlot = new Dictionary<string, LocalSave>(StringComparer.Ordinal);
 
         foreach (LocalSave local in changed.Values)

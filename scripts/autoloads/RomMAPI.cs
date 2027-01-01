@@ -962,25 +962,43 @@ public partial class RomMAPI : Node
         }
     }
 
+    // An array, which is empty when the game has no saves. Anything else means RomM could not be asked,
+    // and must not be taken for a game without saves. A connection that drops is tried once more; one
+    // that took long to fail is not, so a server that is off holds the game up only once.
     public async Task<JsonElement> GetSavesAsync(int romId)
     {
-        try
+        for (int attempt = 1; ; attempt++)
         {
-            var response = await httpClient.GetAsync($"{apiHostUrl}/api/saves?rom_id={romId}");
+            var elapsed = System.Diagnostics.Stopwatch.StartNew();
+            bool canRetry;
 
-            if (response.IsSuccessStatusCode)
+            try
             {
-                string responseBody = await response.Content.ReadAsStringAsync();
-                return JsonSerializer.Deserialize(responseBody, RommJsonContext.Default.JsonElement);
+                using var response = await httpClient.GetAsync($"{apiHostUrl}/api/saves?rom_id={romId}");
+
+                if (response.IsSuccessStatusCode)
+                {
+                    string responseBody = await response.Content.ReadAsStringAsync();
+                    return JsonSerializer.Deserialize(responseBody, RommJsonContext.Default.JsonElement);
+                }
+
+                GD.PrintErr($"GetSavesAsync failed: {(int)response.StatusCode}");
+                canRetry = (int)response.StatusCode >= 500;
             }
-        }
 
-        catch (Exception ex)
-        {
-            GD.PrintErr($"GetSavesAsync error: {ex.Message}");
-        }
+            catch (Exception ex)
+            {
+                GD.PrintErr($"GetSavesAsync error: {ex.Message}");
+                canRetry = true;
+            }
 
-        return default;
+            if (!canRetry || attempt == 2 || elapsed.Elapsed > TimeSpan.FromSeconds(5))
+            {
+                return default;
+            }
+
+            await Task.Delay(1000);
+        }
     }
 
     private async Task<bool> DeviceStillExistsAsync(string deviceId)
