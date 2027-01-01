@@ -1,3 +1,16 @@
+GillCube - Version 1.7.0 Changelog
+
+🔧 Changes
+
+    New Name: RomBox is now called GillCube. Your games, saves and settings stay where they are. Windows may ask about the firewall once more.
+    Steam: GillCube offers to update its Steam entry and brings your controller layouts along.
+    Multiplayer: Everyone in a lobby now plays on the same GillCube version. If yours is older, the lobby offers the update.
+
+🐛 Fixes
+
+    PSP saves from RetroArch: GillCube now finds the right save by the game's title when the server has a different ID for the game, and tells you when it can't.
+    Map a Controller: Mapping a guitar without left and right on its D-pad now saves a complete D-pad.
+
 RomBox - Version 1.6.48 Changelog
 
 ✨ New Features
