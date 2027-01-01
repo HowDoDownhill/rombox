@@ -1,3 +1,13 @@
+GillCube - Version 1.7.1 Changelog
+
+🔧 Changes
+
+    Saves: GillCube now tells you when a game's saves couldn't be uploaded. They stay on your device and go up later.
+
+🐛 Fixes
+
+    Steam: Controllers work again after GillCube restarts Steam. If yours stopped working after the update to 1.7.0, exit Steam and open it again.
+
 GillCube - Version 1.7.0 Changelog
 
 🔧 Changes
