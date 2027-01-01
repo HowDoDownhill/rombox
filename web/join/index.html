@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
-<title>RomBox</title>
+<title>GillCube</title>
 <style>
   :root { color-scheme: dark; }
   html, body { margin: 0; height: 100%; background: #000; color: #e8e8ec; font: 16px/1.5 system-ui, "Segoe UI", sans-serif; overflow: hidden; }
@@ -30,7 +30,7 @@
 <canvas id="picture"></canvas>
 <div id="start">
   <div id="card">
-    <h1>Join a RomBox game</h1>
+    <h1>Join a GillCube game</h1>
     <p id="startNote">Plug in a controller, then join.</p>
     <button id="join">Join</button>
     <div id="keys">No controller? Arrow keys are the D-pad, I J K L the left stick,<br>Z X A S the face buttons, Q W the shoulders, Enter is Start, Backspace is Select.</div>
@@ -50,8 +50,8 @@
 // The address can be several, separated by commas: the host's internet address and its address
 // on the home network. A guest in the host's own home usually cannot reach the internet address,
 // because many routers do not pass such a connection back inside. All are tried at once.
-// The page connects straight to the host's RomBox with WebTransport. Messages are the packets
-// RomBox guests exchange with a host by UDP (see StreamProtocol.cs), one message per stream.
+// The page connects straight to the host's GillCube with WebTransport. Messages are the packets
+// GillCube guests exchange with a host by UDP (see StreamProtocol.cs), one message per stream.
 
 const Type = { Hello: 1, Welcome: 2, VideoFormat: 3, VideoChunk: 4, KeyframeRequest: 5, Ping: 6, Pong: 7, Bye: 8, GuestInput: 9, Audio: 10 };
 const HeaderSize = 4;
@@ -95,7 +95,7 @@ function isOnLocalNetwork(address) {
 function notice(text) { element('notice').textContent = text; }
 
 function log(text) {
-  console.log('[RomBox] ' + text);
+  console.log('[GillCube] ' + text);
   if (link && link.reportsToLocalServer) fetch('report?' + encodeURIComponent(text)).catch(() => {});
 }
 
