@@ -1,3 +1,19 @@
+GillCube - Version 1.7.2 Changelog
+
+✨ New Features
+
+    Game Versions: Several versions of a game now share one card. GillCube asks which one you want when you get the game, and you can change it under Game Version in the game's menu.
+    Updates and DLC: GillCube tells you when your library has a newer version, an update or DLC for a game you already downloaded, and downloads only what's missing.
+    Ports: When the game, its update or its DLC changed, GillCube offers to build the port again. Your saves stay.
+
+🔧 Changes
+
+    Multiplayer: The lobby tells players when their version of the game differs from the host's.
+
+🐛 Fixes
+
+    Multiplayer: Closing the update question in a lobby now selects Update GillCube. Before, Leave Lobby was selected.
+
 GillCube - Version 1.7.1 Changelog
 
 🔧 Changes
