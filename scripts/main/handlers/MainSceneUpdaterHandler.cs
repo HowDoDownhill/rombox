@@ -72,7 +72,9 @@ public class MainSceneUpdaterHandler
         }
         else
         {
+            IsUpdating = false;
             updateMessage?.Finish(UpdateTitle, "The download didn't finish. Try again later.", MessageKind.Problem);
+            mainScene.NetplayHandler?.RefreshAfterUpdateChange();
         }
     }
 
@@ -85,10 +87,11 @@ public class MainSceneUpdaterHandler
     private bool IsBusy => appInstance.emulatorManager.IsEmulatorLaunching
         || appInstance.emulatorManager.IsEmulatorRunning
         || appInstance.downloadManager.HasUnfinishedTransfers
-        || appInstance.netplayLobby?.IsInLobby == true;
+        || appInstance.netplayLobby is { IsInLobby: true, NeedsOwnUpdate: false };
 
     // The player can use GillCube while the update downloads, so a game or another download may be
-    // running when it is done. The restart waits for both.
+    // running when it is done. The restart waits for both. It also waits for a lobby, except one this
+    // player can only play in after the update.
     private async System.Threading.Tasks.Task RestartOnceIdle()
     {
         if (IsBusy)
@@ -131,13 +134,40 @@ public class MainSceneUpdaterHandler
     {
         mainScene.changelogPanel?.Close();
 
-        if (!string.IsNullOrEmpty(pendingUpdateVersion))
-        {
-            shownUpdatePercent = 0;
-            updateMessage = mainScene.feed?.Begin(UpdateTitle, "Downloading...", UpdateMessageKey);
+        StartUpdate();
+    }
 
-            _ = appUpdater.DownloadUpdateAsync(pendingUpdateVersion);
+    // True from the start of the download until the restart, or until the download fails.
+    public bool IsUpdating { get; private set; }
+
+    // A copy run from the Godot editor is the project folder itself, so it never updates.
+    public static bool CanUpdate => !OS.HasFeature("editor");
+
+    // Gets the version the other players in the lobby have.
+    public void UpdateForLobby(string version)
+    {
+        if (!CanUpdate || IsUpdating)
+        {
+            return;
         }
+
+        pendingUpdateVersion = version;
+        StartUpdate();
+        mainScene.NetplayHandler?.RefreshAfterUpdateChange();
+    }
+
+    private void StartUpdate()
+    {
+        if (appUpdater == null || IsUpdating || string.IsNullOrEmpty(pendingUpdateVersion))
+        {
+            return;
+        }
+
+        IsUpdating = true;
+        shownUpdatePercent = 0;
+        updateMessage = mainScene.feed?.Begin(UpdateTitle, "Downloading...", UpdateMessageKey);
+
+        _ = appUpdater.DownloadUpdateAsync(pendingUpdateVersion);
     }
 
     public void OnCancelUpdatePressed()

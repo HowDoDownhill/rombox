@@ -29,6 +29,8 @@ public partial class NetplayLobby : Node
         public long PeerId;
         public string Username;
         public string RommHost;
+        // The member's GillCube version, such as 1.6.49. Empty for 1.6.48 and earlier, which never sent one.
+        public string AppVersion;
         public bool HasGame;
         public bool IsReady;
         public string Status;
@@ -105,7 +107,33 @@ public partial class NetplayLobby : Node
 
     public IReadOnlyList<LobbyMember> Members => membersByPeerId.Values.OrderBy(member => member.PeerId).ToList();
 
-    public bool AllMembersReady => membersByPeerId.Count > 1 && membersByPeerId.Values.All(member => member.IsReady);
+    public bool AllMembersReady => membersByPeerId.Count > 1 && membersByPeerId.Values.All(member => member.IsReady && !NeedsUpdate(member));
+
+    // Everyone in a lobby plays on the same version, which is the newest one among them.
+    public System.Version NewestVersion => membersByPeerId.Values.Select(member => ParseVersion(member.AppVersion)).Append(OwnVersion).Max();
+
+    public bool NeedsUpdate(LobbyMember member) => !NewestVersion.Equals(ParseVersion(member.AppVersion));
+
+    public bool NeedsOwnUpdate => IsInLobby && !NewestVersion.Equals(OwnVersion);
+
+    public bool HostNeedsUpdate => membersByPeerId.TryGetValue(HostPeerId, out LobbyMember host) && NeedsUpdate(host);
+
+    private static readonly System.Version OwnVersion = ParseVersion(AppUpdater.CurrentVersion);
+
+    private static System.Version ParseVersion(string version) => System.Version.TryParse(version?.TrimStart('v', 'V'), out System.Version parsed) ? parsed : null;
+
+    // The version travels behind the server's address. A message of its own, or one more value in an
+    // existing message, would keep 1.6.48 and earlier from understanding the lobby at all, and then
+    // nobody could tell those players to update.
+    private const char VersionSeparator = '\n';
+
+    private static string PackServerAndVersion(LobbyMember member) => $"{member.RommHost}{VersionSeparator}{member.AppVersion}";
+
+    private static (string RommHost, string AppVersion) UnpackServerAndVersion(string packed)
+    {
+        string[] parts = (packed ?? "").Split(VersionSeparator, 2);
+        return (parts[0], parts.Length > 1 ? parts[1] : "");
+    }
 
     public int ResolveLobbyPort() => DefaultLobbyPort;
 
@@ -203,6 +231,7 @@ public partial class NetplayLobby : Node
             PeerId = peerId,
             Username = appInstance?.netplayManager?.ResolvePlayerName() ?? "Player",
             RommHost = appInstance?.rommApi?.ApiHost ?? "",
+            AppVersion = OwnVersion.ToString(),
             HasGame = false,
             IsReady = false,
             Status = "",
@@ -276,7 +305,7 @@ public partial class NetplayLobby : Node
     {
         var localMember = BuildLocalMember(Multiplayer.GetUniqueId());
         GD.Print($"[Lobby] connected as peer {Multiplayer.GetUniqueId()}, sending identity user={localMember.Username} host={localMember.RommHost}");
-        RpcId(HostPeerId, MethodName.ReceiveMemberIdentity, localMember.Username, localMember.RommHost);
+        RpcId(HostPeerId, MethodName.ReceiveMemberIdentity, localMember.Username, PackServerAndVersion(localMember));
     }
 
     private void OnConnectionFailed()
@@ -329,7 +358,7 @@ public partial class NetplayLobby : Node
         var orderedMembers = Members;
         var peerIds = orderedMembers.Select(member => (int)member.PeerId).ToArray();
         var usernames = orderedMembers.Select(member => member.Username ?? "").ToArray();
-        var rommHosts = orderedMembers.Select(member => member.RommHost ?? "").ToArray();
+        var rommHosts = orderedMembers.Select(PackServerAndVersion).ToArray();
         var hasGameFlags = orderedMembers.Select(member => member.HasGame ? 1 : 0).ToArray();
         var readyFlags = orderedMembers.Select(member => member.IsReady ? 1 : 0).ToArray();
         var statuses = orderedMembers.Select(member => member.Status ?? "").ToArray();
@@ -341,7 +370,7 @@ public partial class NetplayLobby : Node
     }
 
     [Rpc(MultiplayerApi.RpcMode.AnyPeer, CallLocal = false, TransferMode = MultiplayerPeer.TransferModeEnum.Reliable)]
-    private void ReceiveMemberIdentity(string username, string rommHost)
+    private void ReceiveMemberIdentity(string username, string packedRommHost)
     {
         if (!IsHosting)
         {
@@ -350,8 +379,9 @@ public partial class NetplayLobby : Node
 
         long senderPeerId = Multiplayer.GetRemoteSenderId();
         secondsAwaitingIdentityByPeerId.Remove(senderPeerId);
+        (string rommHost, string appVersion) = UnpackServerAndVersion(packedRommHost);
 
-        GD.Print($"[Lobby] identity from peer {senderPeerId}: user={username} host=\"{rommHost}\" localHost=\"{appInstance?.rommApi?.ApiHost}\"");
+        GD.Print($"[Lobby] identity from peer {senderPeerId}: user={username} version=\"{appVersion}\" host=\"{rommHost}\" localHost=\"{appInstance?.rommApi?.ApiHost}\"");
 
         // Guests watch the host's stream, so they need neither the host's server nor its games.
         membersByPeerId[senderPeerId] = new LobbyMember
@@ -359,6 +389,7 @@ public partial class NetplayLobby : Node
             PeerId = senderPeerId,
             Username = username,
             RommHost = rommHost,
+            AppVersion = appVersion,
             HasGame = false,
             IsReady = false,
             Status = "",
@@ -377,11 +408,14 @@ public partial class NetplayLobby : Node
 
         for (int memberIndex = 0; memberIndex < peerIds.Length; memberIndex++)
         {
+            (string rommHost, string appVersion) = UnpackServerAndVersion(rommHosts[memberIndex]);
+
             membersByPeerId[peerIds[memberIndex]] = new LobbyMember
             {
                 PeerId = peerIds[memberIndex],
                 Username = usernames[memberIndex],
-                RommHost = rommHosts[memberIndex],
+                RommHost = rommHost,
+                AppVersion = appVersion,
                 HasGame = hasGameFlags[memberIndex] != 0,
                 IsReady = readyFlags[memberIndex] != 0,
                 Status = memberIndex < statuses.Length ? statuses[memberIndex] : "",

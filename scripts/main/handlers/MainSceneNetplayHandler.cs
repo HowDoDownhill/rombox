@@ -692,6 +692,11 @@ public partial class MainSceneNetplayHandler
 
     private bool LocalPlayerHasGame()
     {
+        if (DescribeVersionProblem() != null)
+        {
+            return false;
+        }
+
         if (IsLanSelection)
         {
             return DescribeLanProblem() == null;
@@ -1365,7 +1370,7 @@ public partial class MainSceneNetplayHandler
             member.Username,
             member.PeerId == NetplayLobby.HostPeerId ? "Host" : member.PeerId == lobby.LocalPeerId ? "You" : null,
             DescribeMemberState(member),
-            member.IsReady)).ToList();
+            member.IsReady && !lobby.NeedsUpdate(member))).ToList();
 
         // Guests in a web browser. They need nothing installed, so they are always ready.
         StreamBrowserGuests.Guest[] inBrowsers = lobby.IsHosting && browserGuests != null && !IsLanSelection ? browserGuests.Snapshot() : System.Array.Empty<StreamBrowserGuests.Guest>();
@@ -1381,6 +1386,13 @@ public partial class MainSceneNetplayHandler
     // Who the host still waits for.
     private string DescribeWaiting()
     {
+        var outdated = appInstance.netplayLobby.Members.Where(appInstance.netplayLobby.NeedsUpdate).ToList();
+
+        if (outdated.Count > 0)
+        {
+            return outdated.Count == 1 ? $"Waiting for {outdated[0].Username} to update" : $"Waiting for {outdated.Count} players to update";
+        }
+
         var waiting = appInstance.netplayLobby.Members.Where(member => !member.IsReady && member.PeerId != NetplayLobby.HostPeerId).ToList();
         return waiting.Count == 1 ? $"Waiting for {waiting[0].Username}" : waiting.Count > 1 ? $"Waiting for {waiting.Count} players" : "Waiting for players";
     }
@@ -1416,8 +1428,13 @@ public partial class MainSceneNetplayHandler
         }
     }
 
-    private static string DescribeMemberState(NetplayLobby.LobbyMember member)
+    private string DescribeMemberState(NetplayLobby.LobbyMember member)
     {
+        if (appInstance.netplayLobby.NeedsUpdate(member))
+        {
+            return NeedsAppUpdate;
+        }
+
         // A status with controllers reads "Ready, 1 controller".
         if (!string.IsNullOrEmpty(member.Status) && (!member.IsReady || member.Status.StartsWith("Ready")))
         {
@@ -1427,8 +1444,23 @@ public partial class MainSceneNetplayHandler
         return member.IsReady ? "Ready" : "Waiting";
     }
 
+    // Why this player can't play yet because of a GillCube version, or null. The host's own version
+    // counts for everyone. An outdated guest only holds back the host's start.
+    private string DescribeVersionProblem()
+    {
+        NetplayLobby lobby = appInstance.netplayLobby;
+        return lobby.NeedsOwnUpdate ? NeedsAppUpdate : !lobby.IsHosting && lobby.HostNeedsUpdate ? "Waiting for the host to update" : null;
+    }
+
+    private const string NeedsAppUpdate = "Needs to update GillCube";
+
     private string DescribeLocalPreparedness()
     {
+        if (DescribeVersionProblem() is string versionProblem)
+        {
+            return versionProblem;
+        }
+
         if (DescribeLobbyDownload(out _, PreparednessStep) is string download)
         {
             return download;
@@ -1501,6 +1533,14 @@ public partial class MainSceneNetplayHandler
     private void RefreshLobbyActionButton()
     {
         var lobby = appInstance.netplayLobby;
+
+        if (DescribeVersionProblem() is string versionProblem)
+        {
+            bool canUpdate = lobby.NeedsOwnUpdate && MainSceneUpdaterHandler.CanUpdate;
+            bool isUpdating = canUpdate && mainScene.UpdaterHandler.IsUpdating;
+            lobbyView.ShowAction(isUpdating ? "Updating GillCube" : canUpdate ? "Update GillCube" : versionProblem, canUpdate && !isUpdating);
+            return;
+        }
 
         if (DescribeLobbyDownload(out float share) is string download)
         {
@@ -1607,9 +1647,22 @@ public partial class MainSceneNetplayHandler
         }
     }
 
+    // An update started from the lobby began or failed.
+    public void RefreshAfterUpdateChange() => ReportPreparednessIfInLobby();
+
     private void OnLobbyActionPressed()
     {
         var lobby = appInstance.netplayLobby;
+
+        if (lobby != null && DescribeVersionProblem() != null)
+        {
+            if (lobby.NeedsOwnUpdate)
+            {
+                mainScene.UpdaterHandler.UpdateForLobby($"v{lobby.NewestVersion}");
+            }
+
+            return;
+        }
 
         if (StartLanInstall())
         {
@@ -1970,6 +2023,13 @@ public partial class MainSceneNetplayHandler
     // the host knows which reserved controllers are this guest's.
     private void OnStartRequested(string hostAddress, int streamPort)
     {
+        // A host on 1.6.48 or earlier doesn't compare versions.
+        if (DescribeVersionProblem() is string versionProblem)
+        {
+            GD.Print($"[Netplay] not joining the game: {versionProblem}.");
+            return;
+        }
+
         if (TryJoinLanGame(hostAddress, streamPort))
         {
             return;
