@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "ffccmmorpg/FFCCOnline",
+  "name": "FFCCOnline",
+  "game": "Final Fantasy: Crystal Chronicles",
+  "origin": "gc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "WiiCompiled with a native PC port of Final Fantasy Crystal Chronicles, multiplayer without GBAs, online multiplayer and multiplayer QoL changes + optimizations & extended graphical settings.",
+    "license": "GPL-3.0",
+    "stars": 21,
+    "topics": [],
+    "release": "v0.4.1",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "FFCCOnline-0.4.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "fork of luiscota99/Wiicompiled"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

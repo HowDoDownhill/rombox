@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "AsukaNeo/swordstoagunfight2",
+  "name": "Swords to a Gunfight 2",
+  "game": "Unreal Championship 2: The Liandri Conflict",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unreal Championship 2: The Liandri Conflict for the original Xbox, recompiled to run natively on Windows. Beta. Bring your own copy.",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [
+      "arena-shooter",
+      "recompilation",
+      "static-recompilation",
+      "windows",
+      "xbox",
+      "xboxrecomp"
+    ],
+    "release": "v1.0.0",
+    "released": "2026-12-30",
+    "files": {
+      "windows": "swordstoagunfight2-1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,28 @@
+{
+  "status": "new",
+  "repo": "FoxFlashFR/MARVEL-ALLIES",
+  "name": "MARVEL-ALLIES",
+  "game": null,
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 3,
+    "topics": [],
+    "release": "v0.3.9",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "MARVEL-ALLIES-v0.3.9-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "waiting": "game unknown"
+}

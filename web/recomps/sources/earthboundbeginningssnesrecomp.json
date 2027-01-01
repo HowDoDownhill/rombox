@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "rages4calm/EarthBoundBeginningsSNESRecomp",
+  "name": "EarthBoundBeginningsSNESRecomp",
+  "game": "EarthBound Beginnings Remake",
+  "origin": "snes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "NO ROMs, ROM hacks, patches, graphics, music or text from any company are included. Bring your own. Unofficial PC port of the EarthBound Beginnings Remake, the EBBR team's fan remake of Mother 1. Play the original first: https://ebbr.neocities.org. Also plays ShadowOne333's Redux. Every extra is optional.",
+    "license": "NOASSERTION",
+    "stars": 20,
+    "topics": [],
+    "release": "v0.3.7",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "earthbound-beginnings-0.3.7-windows-x64.zip",
+      "linux": "earthbound-beginnings-0.3.7-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

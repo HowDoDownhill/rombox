@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "SomeoneIsWorking/fantastic-quest",
+  "name": "fantastic-quest",
+  "game": "Final Fantasy Adventure",
+  "origin": "gb",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fantastic Quest: a 3D remake of Final Fantasy Adventure (Mystic Quest) that reads its data from your own ROM",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [],
+    "release": "v0.6.3",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "fantastic-quest-windows-x64.zip",
+      "linux": "fantastic-quest-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

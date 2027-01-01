@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "FoxFlashFR/Fox-Craft-360",
+  "name": "Fox-Craft-360",
+  "game": "Minecraft: Xbox 360 Edition",
+  "origin": "x360",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": null,
+    "stars": 1,
+    "topics": [],
+    "release": "v1.0.3",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "Fox-Craft-360-v1.0.3-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

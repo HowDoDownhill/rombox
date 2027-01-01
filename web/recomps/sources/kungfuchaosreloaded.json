@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "BigPod2792/KungFuChaosReloaded",
+  "name": "KungFuChaosReloaded",
+  "game": "Kung Fu Chaos",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recomp projects",
+    "license": "MIT",
+    "stars": 1,
+    "topics": [],
+    "release": "kungfuchaos-v0.1.1",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "KungFuChaos-v0.1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

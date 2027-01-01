@@ -1,0 +1,27 @@
+{
+  "status": "listed",
+  "repo": "tisquantum/alph",
+  "name": "alph",
+  "game": "Pikmin 3 Deluxe",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.5.3",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "Alph-v0.5.3-Windows-x64.zip",
+      "linux": "Alph-v0.5.3-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

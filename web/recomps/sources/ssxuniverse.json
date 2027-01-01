@@ -1,0 +1,27 @@
+{
+  "status": "rejected",
+  "repo": "SSX-Universe/SSXUniverse",
+  "name": "SSXUniverse",
+  "game": null,
+  "origin": null,
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "In-engine launcher for the SSX games",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.0.9",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "SSX-Universe-0.0.9-windows-x64.zip",
+      "linux": "SSX-Universe-0.0.9-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
+}

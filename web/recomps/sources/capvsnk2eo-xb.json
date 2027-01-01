@@ -1,0 +1,41 @@
+{
+  "status": "listed",
+  "repo": "dalves408/CapVSnk2EO-XB",
+  "name": "CapVSnk2EO-XB",
+  "game": "Capcom vs. SNK 2 EO",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Capcom vs. SNK 2 EO (Original Xbox) as a native game for Windows, Linux and Android. Static recompilation, not an emulator: rollback online, rooms with spectators and chat, hi-res textures, replays, Dreamcast or Xbox EO rules. Bring your own USA disc; no game files included.",
+    "license": "GPL-3.0",
+    "stars": 4,
+    "topics": [
+      "android",
+      "capcom-vs-snk-2",
+      "fighting-game",
+      "game-port",
+      "linux",
+      "netplay",
+      "original-xbox",
+      "raspberry-pi",
+      "recompilation",
+      "rollback-netcode",
+      "static-recompilation",
+      "windows",
+      "xbox"
+    ],
+    "release": "v1.0.2",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "CvS2-Server-Windows-x64.zip",
+      "linux": "CvS2-Recomp-1.0.2-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,37 @@
+{
+  "status": "listed",
+  "repo": "Recomp-Persona-5/Persona5-Recomp",
+  "name": "Persona5-Recomp",
+  "game": "Persona 5",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Persona 5 (PS3) en jeu Windows natif, par recompilation statique. Votre propre disque est nécessaire.",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [
+      "game-port",
+      "persona-5",
+      "ps3",
+      "ps3recomp",
+      "recompilation",
+      "static-recomp",
+      "static-recompilation"
+    ],
+    "release": "v0.1.0-beta.6",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "Persona5Recomp-v0.1.0-beta.6-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

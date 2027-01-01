@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "tijayfly/mi_n64_exe",
+  "name": "mi_n64_exe",
+  "game": "Mission: Impossible",
+  "origin": "n64",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Windows build & fixes/QOL, sent as PRs. Claude assisted.",
+    "license": "GPL-3.0",
+    "stars": 7,
+    "topics": [],
+    "release": "windows-test-1",
+    "released": "2026-10-30",
+    "files": {
+      "windows": "MIRecompiled-win64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "fork of nickallevato/mi_n64_exe"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

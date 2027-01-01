@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "reBIG-dev/ReTricky",
+  "name": "ReTricky",
+  "game": "SSX Tricky",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "ReTricky is a definitive version of SSX Tricky, built from the ground up for Windows, Mac & Linux using the Xbox USA Disk.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "topics": [
+      "linux",
+      "macos",
+      "recomp",
+      "ssx-tricky",
+      "ultrawide-support",
+      "windows"
+    ],
+    "release": "v1.1",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "ReTricky-1.1-windows-x64.rar"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

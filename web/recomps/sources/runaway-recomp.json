@@ -1,0 +1,29 @@
+{
+  "status": "new",
+  "repo": "naparuba-retro/runaway-recomp",
+  "name": "runaway-recomp",
+  "game": null,
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Recompilation tool for the 3 runaway, with touch version, and integrated walkthrough",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0-beta",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "runaway-recomp-0.1.0-beta-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "waiting": "game unknown"
+}

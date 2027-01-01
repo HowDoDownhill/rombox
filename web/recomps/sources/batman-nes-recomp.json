@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "quarantaeric-eng/batman-nes-recomp",
+  "name": "batman-nes-recomp",
+  "game": "Batman: The Video Game",
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Patch de recompilation Windows pour Batman NES (Japon) avec 16/9, manette Xbox et menus multilingues. ROM personnelle requise.",
+    "license": null,
+    "stars": 5,
+    "topics": [],
+    "release": "v0.2.15",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "Batman-NES-v0.2.15-Windows-x64.zip",
+      "linux": "Batman-NES-v0.2.15-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

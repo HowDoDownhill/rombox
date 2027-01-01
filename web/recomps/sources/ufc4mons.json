@@ -1,0 +1,34 @@
+{
+  "status": "listed",
+  "repo": "monscriser/UFC4MONS",
+  "name": "UFC4MONS",
+  "game": "EA Sports UFC 4",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native PC runtime for UFC 4 (PS4) on Windows, Linux and the ROG Ally. You need your own copy of the game.",
+    "license": "GPL-2.0",
+    "stars": 2,
+    "topics": [
+      "linux-gaming",
+      "ps4",
+      "rog-ally",
+      "ufc4",
+      "ufc4mons",
+      "vulkan"
+    ],
+    "release": "1.0.0",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "UFC4MONS-Windows-x64.zip",
+      "linux": "UFC4MONS-Linux-x64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}
