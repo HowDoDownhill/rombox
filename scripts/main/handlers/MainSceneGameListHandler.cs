@@ -115,8 +115,8 @@ public partial class MainSceneGameListHandler
         DetailsLayout.SetFacts(status, status == "Installed" || status == "Port Installed", new[]
         {
             ("System", game.PlatformDisplayName ?? game.System?.Name),
-            ("Version", GameVersions.Of(game).Count < 2 ? null : GameVersions.ShownLabelOf(game) + (mainScene.NewerVersionOf(game) is Game newer ? $" ({GameVersions.ShownLabelOf(newer)} available)" : "")),
-            ("Not Downloaded", mainScene.DownloadHandler?.MissingFilesOf(game) is { Count: > 0 } missing ? MainSceneDownloadHandler.DescribeFiles(game, missing) : null),
+            ("Version", mainScene.DescribeVersion(game)),
+            ("Not Downloaded", mainScene.DownloadHandler?.MissingFilesOf(game) is { Count: > 0 } missing ? MainSceneDownloadHandler.DescribeFiles(game, missing) + " available" : null),
             ("Released", game.ReleaseYear ?? GameVersions.DetailsOf(game).ReleaseYear),
             ("Company", game.Company ?? GameVersions.DetailsOf(game).Company),
             ("Size", sizeIsMeaningful ? DownloadProgressDisplay.FormatBytes(game.FileSizeBytes) : null),

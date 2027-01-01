@@ -17,7 +17,9 @@ public partial class MainScene
     private void AddGameVersionButton()
     {
         gameVersionButton = new Button { Text = "Game Version", ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
-        startMenuPanel.getRecompButton.AddSibling(gameVersionButton);
+        // Among the library's entries, above Jump to Random Game.
+        startMenuPanel.randomGameButton.AddSibling(gameVersionButton);
+        startMenuPanel.randomGameButton.GetParent().MoveChild(gameVersionButton, startMenuPanel.randomGameButton.GetIndex());
         gameVersionButton.Pressed += async () => await AskForVersionAsync(GameListHandler.currentlySelectedGame);
 
         newFilesButton = new Button { ThemeTypeVariation = "ListButton", Alignment = HorizontalAlignment.Left, Visible = false };
@@ -40,6 +42,26 @@ public partial class MainScene
         Game newest = GameListHandler.VersionsToChooseFrom(game).FirstOrDefault();
         return newest == null || newest.Id == game.Id || GameListHandler.CheckIfGameIsDownloaded(newest) ? null : newest;
     }
+
+    // The version for the game's facts. All of them while the player has neither picked nor downloaded one.
+    public string DescribeVersion(Game game)
+    {
+        IReadOnlyList<Game> versions = GameListHandler.VersionsToChooseFrom(game);
+
+        if (versions.Count < 2)
+        {
+            return null;
+        }
+
+        if (GameListHandler.CheckIfGameIsDownloaded(game))
+        {
+            return GameVersions.ShownLabelOf(game) + (NewerVersionOf(game) is Game newer ? $" ({GameVersions.ShownLabelOf(newer)} available)" : "");
+        }
+
+        return HasChosenVersion(game) ? GameVersions.ShownLabelOf(game) : string.Join(", ", versions.Select(GameVersions.ShownLabelOf));
+    }
+
+    private bool HasChosenVersion(Game game) => appInstance.configManager.ChosenGameVersion(GameVersions.KeyOf(game)) == game.LocalFilename;
 
     // Once the player stays on a downloaded game, its files are compared with the server's.
     public async void LookUpSelectedGame()
@@ -149,7 +171,9 @@ public partial class MainScene
         try
         {
             List<string> labels = versions.Select(version => GameVersions.ShownLabelOf(version) + (GameListHandler.CheckIfGameIsDownloaded(version) ? " · Installed" : "")).ToList();
-            int picked = await overlays.ChooseAsync($"Which version of {GameVersions.DetailsOf(game).Name}?", labels, selected: Math.Max(0, versions.ToList().FindIndex(version => version.Id == game.Id)));
+            bool isInUse = HasChosenVersion(game) || GameListHandler.CheckIfGameIsDownloaded(game);
+            int selected = isInUse ? Math.Max(0, versions.ToList().FindIndex(version => version.Id == game.Id)) : 0;
+            int picked = await overlays.ChooseAsync($"Which version of {GameVersions.DetailsOf(game).Name}?", labels, selected: selected);
 
             if (picked < 0 || !IsInsideTree())
             {
