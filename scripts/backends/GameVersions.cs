@@ -12,20 +12,23 @@ using System.Text.RegularExpressions;
 public static class GameVersions
 {
     private static readonly Regex VersionTag = new Regex(
-        @"[\(\[]\s*(?<version>v\d[\w.]*|(?:rev|revision|ver|version)\.?\s*[\w.]+)\s*[\)\]]|(?<=[\s_-])(?<version>v\d+(?:\.\d+)+)(?=$|[\s_\)\]-])",
+        @"[\(\[]\s*(?<version>v\d[\w.]*|(?:rev|revision|ver|version)\.?\s*(?:\d[\w.]*|[a-z]))\s*[\)\]]|(?<=[\s_-])(?<version>v\d+(?:\.\d+)+)(?=$|[\s_\)\]-])",
         RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
+    // A folder's name has no extension, so the end of "Game v1.20" stays.
+    private static string WithoutExtension(string fileName) => Regex.Replace(fileName ?? "", @"\.(?=[A-Za-z0-9]*[A-Za-z])[A-Za-z0-9]{2,4}$", "");
 
     // The version in a file's name, such as v1.8.0 or Rev 1. Null when the name has none.
     public static string LabelOf(string fileName)
     {
-        Match tag = VersionTag.Match(RecompLibrary.WithoutFileExtension(fileName));
+        Match tag = VersionTag.Match(WithoutExtension(fileName));
         return tag.Success ? tag.Groups["version"].Value : null;
     }
 
     public static string LabelOf(Game game) => LabelOf(game?.LocalFilename);
 
     // What a list of versions calls this one: its version, or its file's name when that has none.
-    public static string ShownLabelOf(Game game) => LabelOf(game) ?? RecompLibrary.WithoutFileExtension(game?.LocalFilename);
+    public static string ShownLabelOf(Game game) => LabelOf(game) ?? WithoutExtension(game?.LocalFilename);
 
     // The same for every version of a game, and different for any other game.
     private static string FamilyOf(Game game)
@@ -35,7 +38,7 @@ public static class GameVersions
             return null;
         }
 
-        string name = VersionTag.Replace(RecompLibrary.WithoutFileExtension(game.LocalFilename), " ");
+        string name = VersionTag.Replace(WithoutExtension(game.LocalFilename), " ");
         string letters = new string(name.ToLowerInvariant().Where(char.IsLetterOrDigit).ToArray());
         return letters.Length == 0 ? null : letters;
     }
@@ -70,6 +73,23 @@ public static class GameVersions
 
         versionsByGameId = found;
     }
+
+    public static bool HasAny => versionsByGameId.Count > 0;
+
+    // Names the game for the player's choice, the same for all its versions.
+    public static string KeyOf(Game game) => $"{game.System?.Slug ?? game.PlatformSlug}/{FamilyOf(game)}";
+
+    public static bool AreVersionsOfOneGame(Game one, Game other) => one != null && other != null && (one.Id == other.Id || Of(one).Any(version => version.Id == other.Id));
+
+    // The version whose name, pictures and description are shown for all of them. Libraries often
+    // recognise only one.
+    public static Game DetailsOf(Game game)
+    {
+        IReadOnlyList<Game> versions = Of(game);
+        return versions.Count == 0 || HasCover(game) ? game : versions.FirstOrDefault(HasCover) ?? game;
+    }
+
+    private static bool HasCover(Game game) => !string.IsNullOrEmpty(game.PathCover3d) || !string.IsNullOrEmpty(game.PathCoverLarge) || !string.IsNullOrEmpty(game.CoverArtUrl);
 
     // Every version of this game in the library, newest first. Empty when there is only one.
     public static IReadOnlyList<Game> Of(Game game)
@@ -130,7 +150,7 @@ public static class GameVersions
 
                 for (int sample = 1; sample <= SampleCount && stream.Length > HeadBytes; sample++)
                 {
-                    stream.Position = Math.Max(HeadBytes, (stream.Length - SampleBytes) / SampleCount * sample);
+                    stream.Position = Math.Max(HeadBytes, (stream.Length - SampleBytes) * sample / SampleCount);
                     hash.AppendData(buffer, 0, stream.ReadAtLeast(buffer.AsSpan(0, SampleBytes), SampleBytes, false));
                 }
 

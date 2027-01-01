@@ -779,6 +779,7 @@ public partial class ConfigManager : Node
         androidCoresSetUp = new System.Collections.Generic.HashSet<string>(((string)configurationFile.GetValue("Android", "CoresSetUp", "")).Split(',', System.StringSplitOptions.RemoveEmptyEntries));
         androidExitHintsShown = new System.Collections.Generic.HashSet<string>(((string)configurationFile.GetValue("Android", "ExitHintsShown", "")).Split(',', System.StringSplitOptions.RemoveEmptyEntries));
         chosenPortFiles = ReadChosenPortFiles((string)configurationFile.GetValue("Ports", "ChosenFiles", ""));
+        chosenGameVersions = ReadChosenPortFiles((string)configurationFile.GetValue("Games", "ChosenVersions", ""));
         playWithChoices.Clear();
 
         if (configurationFile.HasSection("PlayWith"))
@@ -928,6 +929,7 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("UI", "DetailsLayout", DetailsLayout);
         configurationFile.SetValue("Android", "CoresSetUp", string.Join(",", androidCoresSetUp));
         configurationFile.SetValue("Ports", "ChosenFiles", System.Text.Json.JsonSerializer.Serialize(chosenPortFiles));
+        configurationFile.SetValue("Games", "ChosenVersions", System.Text.Json.JsonSerializer.Serialize(chosenGameVersions));
         configurationFile.SetValue("Android", "ExitHintsShown", string.Join(",", androidExitHintsShown));
 
         if (configurationFile.HasSection("PlayWith"))
@@ -1270,6 +1272,17 @@ public partial class ConfigManager : Node
         }
 
         chosenPortFiles = changed;
+        SaveConfig();
+    }
+
+    private System.Collections.Generic.Dictionary<string, string> chosenGameVersions = new System.Collections.Generic.Dictionary<string, string>();
+
+    // The file name of the version the player chose, by GameVersions.KeyOf. Null when they chose none.
+    public string ChosenGameVersion(string gameKey) => chosenGameVersions.TryGetValue(gameKey, out string fileName) ? fileName : null;
+
+    public void SaveChosenGameVersion(string gameKey, string fileName)
+    {
+        chosenGameVersions[gameKey] = fileName;
         SaveConfig();
     }
 

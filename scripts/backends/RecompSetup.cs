@@ -95,6 +95,9 @@ public class RecompLaunchPlan
     // has to run again. The player is told so in these words. Null when that isn't the reason.
     public string GameChange { get; set; }
 
+    // The setup step ran before, and its files are still there.
+    public bool HasFinishedBuild { get; set; }
+
     // The library has the game in several versions.
     public bool HasOtherVersions { get; set; }
 
@@ -993,10 +996,18 @@ public static class RecompSetup
             : "This port was built with another copy of the game.";
     }
 
+    // The version of the game the port plays: the one it was built with when it never reads the
+    // game's file itself, and the file's own otherwise. Null when the file's name doesn't say.
+    public static string PlayedVersion(RecompLaunchPlan plan, Game game)
+    {
+        bool playsBuild = plan != null && plan.HasFinishedBuild && plan.GameChange == null && !plan.StartReadsGame && plan.Record.BuiltFromName != null;
+        return GameVersions.LabelOf(playsBuild ? plan.Record.BuiltFromName : game?.LocalFilename);
+    }
+
     // Notes the game's file for a finished build that has no such note yet.
     public static void NoteGameFile(ConfigManager configManager, RecompLaunchPlan plan)
     {
-        if (plan.Record.BuiltFrom == null && plan.Record.PreparedStamp != null && plan.Prepare == null && plan.GameFingerprint != null && !plan.HasOtherVersions)
+        if (plan.HasFinishedBuild && plan.Record.BuiltFrom == null && plan.Prepare == null && plan.GameFingerprint != null && !plan.HasOtherVersions)
         {
             plan.Record.BuiltFrom = plan.GameFingerprint;
             plan.Record.BuiltFromName = plan.GameFileName;
@@ -1042,6 +1053,7 @@ public static class RecompSetup
 
         if (doneFilesThere && (wantedStamp == null || record.PreparedStamp == wantedStamp) && GameIsSetUp(plan))
         {
+            plan.HasFinishedBuild = true;
             plan.GameChange = DescribeGameChange(record, plan);
 
             if (plan.GameChange == null)

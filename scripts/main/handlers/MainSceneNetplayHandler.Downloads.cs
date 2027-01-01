@@ -127,7 +127,15 @@ public partial class MainSceneNetplayHandler
     // The game this player's port still needs for a LAN game, when it can be downloaded.
     private Game FindGameToDownload()
     {
-        Game game = IsLanSelection && DescribeLanProblem() == NeedsGame ? ResolveLanGame() : null;
+        string problem = IsLanSelection ? DescribeLanProblem() : null;
+        Game game = problem == NeedsGame || problem?.Contains(HostHasAnother) == true ? ResolveLanGame() : null;
+
+        // Another version than the host's wouldn't help.
+        if (problem != NeedsGame && game != null && GameVersions.CompareLabels(GameVersions.LabelOf(game), appInstance.netplayLobby.SelectedGameVersion) != 0)
+        {
+            return null;
+        }
+
         return game != null && appInstance.Library.Has(LibraryFeatures.Downloads) && !mainScene.GameListHandler.CheckIfGameIsDownloaded(game) ? game : null;
     }
 

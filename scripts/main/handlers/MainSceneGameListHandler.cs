@@ -115,8 +115,9 @@ public partial class MainSceneGameListHandler
         DetailsLayout.SetFacts(status, status == "Installed" || status == "Port Installed", new[]
         {
             ("System", game.PlatformDisplayName ?? game.System?.Name),
-            ("Released", game.ReleaseYear),
-            ("Company", game.Company),
+            ("Version", GameVersions.Of(game).Count > 1 ? GameVersions.ShownLabelOf(game) : null),
+            ("Released", game.ReleaseYear ?? GameVersions.DetailsOf(game).ReleaseYear),
+            ("Company", game.Company ?? GameVersions.DetailsOf(game).Company),
             ("Size", sizeIsMeaningful ? DownloadProgressDisplay.FormatBytes(game.FileSizeBytes) : null),
             ("Emulator", !hasEmulator || string.IsNullOrEmpty(mappedEmulator) ? null : appInstance.emulatorManager.GetEmulatorDisplayName(mappedEmulator)),
             PortFact("Port Installed", game.InstalledRecomps?.Select(recomp => (recomp.ProjectName, RecompLibrary.FindCatalogEntry(recomp.Id)))),
@@ -170,7 +171,7 @@ public partial class MainSceneGameListHandler
             }
         }
 
-        if (currentlySelectedGame == null || currentlySelectedGame.Id != gameId)
+        if (GameVersions.DetailsOf(currentlySelectedGame)?.Id != gameId)
         {
             return;
         }
@@ -204,7 +205,7 @@ public partial class MainSceneGameListHandler
             return;
         }
 
-        int gameIndex = currentlyShownGames.FindIndex(game => game.Id == romId);
+        int gameIndex = FindShownIndex(romId);
 
         if (gameIndex < 0)
         {
@@ -228,7 +229,7 @@ public partial class MainSceneGameListHandler
             return;
         }
 
-        int index = currentlySelectedGame == null ? -1 : currentlyShownGames.FindIndex(game => game.Id == currentlySelectedGame.Id);
+        int index = currentlySelectedGame == null ? -1 : FindShownIndex(currentlySelectedGame.Id);
 
         if (index >= 0 && ReferenceEquals(currentlyShownGames[index], currentlySelectedGame))
         {
@@ -256,7 +257,7 @@ public partial class MainSceneGameListHandler
             return 0L;
         }
 
-        int requestedIndex = currentlyShownGames.FindIndex(game => game.Id == pendingRomIdToSelect);
+        int requestedIndex = FindShownIndex(pendingRomIdToSelect);
         pendingRomIdToSelect = 0;
 
         return requestedIndex < 0 ? 0L : requestedIndex;
@@ -293,19 +294,19 @@ public partial class MainSceneGameListHandler
         if (marqueeRefreshPending)
         {
             marqueeRefreshPending = false;
-            UpdateDetailsMarquee(currentlySelectedGame);
+            UpdateDetailsMarquee(GameVersions.DetailsOf(currentlySelectedGame));
         }
 
         if (coverRefreshPending)
         {
             coverRefreshPending = false;
-            UpdateDetailsCover(currentlySelectedGame);
+            UpdateDetailsCover(GameVersions.DetailsOf(currentlySelectedGame));
         }
 
         if (screenshotsRefreshPending)
         {
             screenshotsRefreshPending = false;
-            BeginDetailsScreenshotsLoad(currentlySelectedGame);
+            BeginDetailsScreenshotsLoad(GameVersions.DetailsOf(currentlySelectedGame));
         }
     }
 
@@ -547,10 +548,12 @@ public partial class MainSceneGameListHandler
 
         if (games.TryGetValue(system.Id, out List<Game> cachedGames))
         {
+            cachedGames = OneOfEachGame(cachedGames);
+
             // The filter reads the server's art paths, which a source without artwork never fills in.
             if (appInstance.configManager.HideGamesWithoutBoxArt && appInstance.Library.Has(LibraryFeatures.Artwork))
             {
-                currentlyShownGames = cachedGames.Where(g => !string.IsNullOrEmpty(g.PathCover3d) || !string.IsNullOrEmpty(g.PathCoverLarge) || !string.IsNullOrEmpty(g.CoverArtUrl)).ToList();
+                currentlyShownGames = cachedGames.Select(g => (Game: g, Details: GameVersions.DetailsOf(g))).Where(g => !string.IsNullOrEmpty(g.Details.PathCover3d) || !string.IsNullOrEmpty(g.Details.PathCoverLarge) || !string.IsNullOrEmpty(g.Details.CoverArtUrl)).Select(g => g.Game).ToList();
             }
             else
             {
@@ -572,7 +575,7 @@ public partial class MainSceneGameListHandler
 
             if (showOnlyInstalledGames && !IsFollowingALobby)
             {
-                currentlyShownGames = currentlyShownGames.Where(g => CheckIfGameIsDownloaded(g) || g.HasInstalledRecomp).ToList();
+                currentlyShownGames = currentlyShownGames.Where(g => CheckIfGameIsDownloaded(g) || g.HasInstalledRecomp || GameVersions.Of(g).Any(CheckIfGameIsDownloaded)).ToList();
             }
 
             GD.Print($"[Filter] index={currentGameSystemIndex} id={system.Id} name=\"{system.Name}\" cached={cachedGames.Count} shown={currentlyShownGames.Count} hideNoArt={appInstance.configManager.HideGamesWithoutBoxArt} installedOnly={showOnlyInstalledGames}");
@@ -585,6 +588,63 @@ public partial class MainSceneGameListHandler
             currentlyShownGames = new List<Game>();
             RefreshGameList();
         }
+    }
+
+    // A game in several versions takes one place in the list, where its first version stands.
+    private List<Game> OneOfEachGame(List<Game> listed)
+    {
+        if (!GameVersions.HasAny)
+        {
+            return listed;
+        }
+
+        var seen = new HashSet<int>();
+        return listed.Select(ShownVersion).Where(game => seen.Add(game.Id)).ToList();
+    }
+
+    // The versions that can be played or downloaded, newest first.
+    public IReadOnlyList<Game> VersionsToChooseFrom(Game game) =>
+        GameVersions.Of(game).Where(version => !version.MissingFromFs || CheckIfGameIsDownloaded(version)).ToList();
+
+    // The version the player chose. Before that it is one that is on this device, then the one the
+    // library recognised, then the newest.
+    public Game ShownVersion(Game game)
+    {
+        if (GameVersions.Of(game).Count == 0)
+        {
+            return game;
+        }
+
+        IReadOnlyList<Game> versions = VersionsToChooseFrom(game);
+        string chosen = appInstance.configManager.ChosenGameVersion(GameVersions.KeyOf(game));
+
+        return (chosen == null ? null : versions.FirstOrDefault(version => version.LocalFilename == chosen))
+            ?? versions.FirstOrDefault(CheckIfGameIsDownloaded)
+            ?? versions.FirstOrDefault(version => version.IgdbId != null)
+            ?? versions.FirstOrDefault()
+            ?? game;
+    }
+
+    public void ChooseVersion(Game version)
+    {
+        ConfigManager config = appInstance.configManager;
+
+        // How the player plays the game goes along to a version that has no choice of its own.
+        if (currentlySelectedGame != null && config.GetPlayWithChoice(version.Id) == null && GameVersions.AreVersionsOfOneGame(currentlySelectedGame, version))
+        {
+            config.SavePlayWithChoice(version.Id, config.GetPlayWithChoice(currentlySelectedGame.Id));
+        }
+
+        config.SaveChosenGameVersion(GameVersions.KeyOf(version), version.LocalFilename);
+        ApplyFiltersAndRefresh();
+        SelectGameById(version.Id);
+    }
+
+    // Where the list shows this game, or another version of it.
+    private int FindShownIndex(int romId)
+    {
+        int index = currentlyShownGames.FindIndex(game => game.Id == romId);
+        return index >= 0 || !GameVersions.HasAny ? index : currentlyShownGames.FindIndex(game => GameVersions.Of(game).Any(version => version.Id == romId));
     }
 
     public async void ApplyFiltersWithFade()
@@ -713,7 +773,7 @@ public partial class MainSceneGameListHandler
             int targetIndex = 0;
             if (currentlySelectedGame != null)
             {
-                targetIndex = currentlyShownGames.FindIndex(g => g.Id == currentlySelectedGame.Id);
+                targetIndex = FindShownIndex(currentlySelectedGame.Id);
                 if (targetIndex == -1) targetIndex = 0;
             }
 
@@ -811,11 +871,12 @@ public partial class MainSceneGameListHandler
 
         if (gameByCard.Remove(card, out Game game))
         {
-            appInstance.assetManager.CancelGameAssets(game.Id);
+            int detailsId = GameVersions.DetailsOf(game).Id;
+            appInstance.assetManager.CancelGameAssets(detailsId);
 
-            if (cardByGameId.TryGetValue(game.Id, out Control mappedCard) && mappedCard == card)
+            if (cardByGameId.TryGetValue(detailsId, out Control mappedCard) && mappedCard == card)
             {
-                cardByGameId.Remove(game.Id);
+                cardByGameId.Remove(detailsId);
             }
         }
 
@@ -869,10 +930,11 @@ public partial class MainSceneGameListHandler
     {
         var item = (IGameListItem)card;
         gameByCard[card] = game;
-        cardByGameId[game.Id] = card;
+        Game details = GameVersions.DetailsOf(game);
+        cardByGameId[details.Id] = card;
         cardsWithLoadedCover.Remove(card);
 
-        item.Title = game.Name;
+        item.Title = details.Name;
         item.Badge = RecompBadgeFor(game);
         // Cards are reused, so the second tag is set for every game.
         item.SecondBadge = game.HasInstalledRecomp ? AvailableBadgeFor(game) : null;
@@ -905,11 +967,11 @@ public partial class MainSceneGameListHandler
             return;
         }
 
-        string coverPath = ResolveExistingCoverPath(game.Id);
+        string coverPath = ResolveExistingCoverPath(GameVersions.DetailsOf(game).Id);
 
         if (coverPath == null)
         {
-            appInstance.assetManager.RequestGameAssets(game);
+            appInstance.assetManager.RequestGameAssets(GameVersions.DetailsOf(game));
             item.Reveal();
             return;
         }
@@ -926,7 +988,7 @@ public partial class MainSceneGameListHandler
 
         if (coverTexture == null)
         {
-            appInstance.assetManager.RequestGameAssets(game);
+            appInstance.assetManager.RequestGameAssets(GameVersions.DetailsOf(game));
             item.Reveal();
             return;
         }
@@ -982,13 +1044,13 @@ public partial class MainSceneGameListHandler
     {
         if (ArtBackground.Showing)
         {
-            appInstance.assetManager.SelectFanArt(currentlySelectedGame);
+            appInstance.assetManager.SelectFanArt(GameVersions.DetailsOf(currentlySelectedGame));
         }
     }
 
     public void ShowGameDetails(Game game)
     {
-        appInstance.assetManager.RequestGameAssets(game);
+        appInstance.assetManager.RequestGameAssets(GameVersions.DetailsOf(game));
 
         if (appInstance.Library.SourceId == LibrarySources.Local)
         {
@@ -1006,10 +1068,11 @@ public partial class MainSceneGameListHandler
     private void UpdateGameDetailsUI(Game game)
     {
         _ = DetailsLayout;
-        UpdateDetailsTitleAndDescription(game);
-        UpdateDetailsMarquee(game);
-        UpdateDetailsCover(game);
-        BeginDetailsScreenshotsLoad(game);
+        Game details = GameVersions.DetailsOf(game);
+        UpdateDetailsTitleAndDescription(details);
+        UpdateDetailsMarquee(details);
+        UpdateDetailsCover(details);
+        BeginDetailsScreenshotsLoad(details);
         UpdateDetailsDownloadIndicator(game);
         UpdateDetailsPanelButtons(game);
     }
@@ -1062,7 +1125,7 @@ public partial class MainSceneGameListHandler
 
         RequestAssetTexture(marqueePath, MarqueeMaximumWidth, marqueeTexture =>
         {
-            if (marqueeTexture == null || currentlySelectedGame == null || currentlySelectedGame.Id != game.Id)
+            if (marqueeTexture == null || GameVersions.DetailsOf(currentlySelectedGame)?.Id != game.Id)
             {
                 return;
             }
@@ -1096,7 +1159,7 @@ public partial class MainSceneGameListHandler
 
         RequestAssetTexture(coverPath, CoverMaximumWidth, coverTexture =>
         {
-            if (currentlySelectedGame != null && currentlySelectedGame.Id == game.Id)
+            if (GameVersions.DetailsOf(currentlySelectedGame)?.Id == game.Id)
             {
                 DetailsLayout.SetCover(coverTexture);
             }
@@ -1192,7 +1255,7 @@ public partial class MainSceneGameListHandler
     // The game's cover, when it is on disk.
     public void RequestCover(Game game, Action<ImageTexture> onReady)
     {
-        if (ResolveExistingCoverPath(game.Id) is string coverPath)
+        if (ResolveExistingCoverPath(GameVersions.DetailsOf(game).Id) is string coverPath)
         {
             RequestAssetTexture(coverPath, CoverMaximumWidth, onReady);
         }
@@ -1435,7 +1498,7 @@ public partial class MainSceneGameListHandler
     // With every screenshot checked and none found, the cover or a plain backdrop takes the large spot.
     private void ResolveFeaturedFallback()
     {
-        Game game = currentlySelectedGame;
+        Game game = GameVersions.DetailsOf(currentlySelectedGame);
 
         if (game == null || detailsLayout == null || featuredScreenshotPaths.Count > 0 || featuredFallbackGameId == game.Id)
         {
@@ -1453,7 +1516,7 @@ public partial class MainSceneGameListHandler
 
         RequestAssetTexture(coverPath, CoverMaximumWidth, coverTexture =>
         {
-            if (game == currentlySelectedGame && featuredScreenshotPaths.Count == 0)
+            if (game == GameVersions.DetailsOf(currentlySelectedGame) && featuredScreenshotPaths.Count == 0)
             {
                 DetailsLayout.SetFeaturedImage(coverTexture, false);
             }
@@ -1468,7 +1531,7 @@ public partial class MainSceneGameListHandler
             return;
         }
 
-        if (currentlySelectedGame == null || currentlySelectedGame.Id != pendingScreenshotsGameId)
+        if (GameVersions.DetailsOf(currentlySelectedGame)?.Id != pendingScreenshotsGameId)
         {
             pendingScreenshotPaths.Clear();
             return;

@@ -308,6 +308,7 @@ public partial class MainScene : Control
             if (startMenuPanel.getRecompButton != null)
             {
                 startMenuPanel.getRecompButton.Pressed += OnGetRecompPressed;
+                AddGameVersionButton();
                 startMenuPanel.AboutToOpen += UpdateRecompMenuOptions;
                 UpdateRecompMenuOptions();
             }
@@ -1000,7 +1001,7 @@ public partial class MainScene : Control
 
                 break;
             case "downloads": SectionHandler.ShowSection(MainSceneSectionHandler.Section.Downloads, false); break;
-            case "start": ToggleStartMenu(); break;
+            case "start": ToggleStartMenu(); await PressCaptureSteps(); break;
             case "requests": gameRequestPanel.OpenDiscover(); break;
             case "my-requests": gameRequestPanel.OpenMyRequests(); break;
             case "requests-search":
@@ -1085,12 +1086,9 @@ public partial class MainScene : Control
             case "action":
                 // Presses the Play, Download or Install button for the selected game, then waits
                 // --ui-capture-wait=<seconds> so an install or a launch shows in the picture.
+                // --ui-capture-steps= answers the questions on the way.
                 OnPlayDownloadButtonPressed();
-
-                if (double.TryParse(CaptureArgument("--ui-capture-wait="), out double actionWaitSeconds))
-                {
-                    await ToSignal(GetTree().CreateTimer(actionWaitSeconds), SceneTreeTimer.SignalName.Timeout);
-                }
+                await PressCaptureSteps();
 
                 break;
             case "setup-output":
@@ -1926,6 +1924,12 @@ public partial class MainScene : Control
         var gameAction = GameListHandler.ResolveGameAction(GameListHandler.currentlySelectedGame);
 
         if (gameAction.Disabled) return;
+
+        if (NeedsVersionChoice(GameListHandler.currentlySelectedGame, gameAction))
+        {
+            PlayAfterVersionQuestion(GameListHandler.currentlySelectedGame);
+            return;
+        }
 
         switch (gameAction.Kind)
         {
@@ -2805,6 +2809,17 @@ public partial class MainScene : Control
         if (IsPortRunning(recomp.Id, NameOfPort(recomp.Id)))
         {
             return false;
+        }
+
+        // The port downloads the game once it is installed.
+        if (!IsRecompUpdate(game, recomp) && NeedsVersionChoice(game, new GameActionState { Kind = GameActionKind.GetRecomp }))
+        {
+            if (!await AskForVersionAsync(game))
+            {
+                return false;
+            }
+
+            game = GameListHandler.ShownVersion(game);
         }
 
         if (recomp.IsExperimental && !IsRecompUpdate(game, recomp)
@@ -4612,7 +4627,7 @@ public partial class MainScene : Control
 
                 if (!string.IsNullOrEmpty(GameListHandler.fuzzySearchBuffer))
                 {
-                    int matchIndex = GameListHandler.currentlyShownGames.FindIndex(g => g.Name.ToLower().Contains(GameListHandler.fuzzySearchBuffer));
+                    int matchIndex = GameListHandler.currentlyShownGames.FindIndex(g => GameVersions.DetailsOf(g).Name.ToLower().Contains(GameListHandler.fuzzySearchBuffer));
 
                     if (matchIndex != -1)
                     {

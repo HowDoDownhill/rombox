@@ -192,7 +192,9 @@ public partial class MainSceneNetplayHandler
 
         string current = IsLanSelection ? appInstance.netplayLobby.RequiredEmulatorName : null;
 
-        if (ResolveLanSelection(selected).Selection == current)
+        string selection = ResolveLanSelection(selected).Selection;
+
+        if (selection == current && (selection == null || (PlayedVersion(selected, selection) ?? "") == (appInstance.netplayLobby.SelectedGameVersion ?? "")))
         {
             return false;
         }
@@ -202,18 +204,45 @@ public partial class MainSceneNetplayHandler
         return true;
     }
 
+    // The version of the game this player has for the lobby's port or emulator.
+    private string PlayedVersion(Game game, string selection)
+    {
+        string portId = selection.StartsWith(LanEmulatorPrefix) ? null : selection[LanSelectionPrefix.Length..];
+        RecompInstallRecord record = string.IsNullOrEmpty(portId) ? null : RecompInstaller.ReadRecord(appInstance.configManager, portId);
+        RecompLaunchPlan plan = record == null ? null : RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(portId), game, out _);
+        return RecompSetup.PlayedVersion(plan, game);
+    }
+
+    private const string HostHasAnother = " of the game, the host has ";
+
+    // What to say when this player's version of the game isn't the host's. Null when they match, or
+    // when one of them isn't known.
+    private string DescribeOtherGameVersion(string version)
+    {
+        string wanted = appInstance.netplayLobby.SelectedGameVersion;
+
+        return appInstance.netplayLobby.IsHosting || string.IsNullOrEmpty(wanted) || version == null || GameVersions.CompareLabels(wanted, version) == 0
+            ? null
+            : $"Has {version}{HostHasAnother}{wanted}";
+    }
+
+    // Of the versions this player's library has, the one the host plays. Otherwise the one they chose.
+    private Game LikeTheHosts(Game game) =>
+        game == null ? null : GameVersions.Of(game).FirstOrDefault(version => GameVersions.CompareLabels(GameVersions.LabelOf(version), appInstance.netplayLobby.SelectedGameVersion) == 0)
+            ?? mainScene.GameListHandler.ShownVersion(game);
+
     // This player's own copy of the game. A guest on another server has it under another id.
     private Game ResolveLanGame()
     {
         if (LanEmulatorName is string emulatorName)
         {
             string gameName = appInstance.netplayLobby.SelectedGameName;
-            bool IsSameGame(Game game) => string.Equals(game?.Name, gameName, System.StringComparison.OrdinalIgnoreCase) && appInstance.emulatorManager.GetSupportedEmulators(SystemSlugOf(game)).Contains(emulatorName);
+            bool IsSameGame(Game game) => string.Equals(GameVersions.DetailsOf(game)?.Name, gameName, System.StringComparison.OrdinalIgnoreCase) && appInstance.emulatorManager.GetSupportedEmulators(SystemSlugOf(game)).Contains(emulatorName);
             Game hosted = ResolveSelectedLobbyGame();
 
             return IsSameGame(hosted)
                 ? hosted
-                : appInstance.dataBus.gameCache.Where(cached => cached.Key >= 0 && cached.Value != null).SelectMany(cached => cached.Value).FirstOrDefault(IsSameGame);
+                : appInstance.dataBus.gameCache.Where(cached => cached.Key >= 0 && cached.Value != null).SelectMany(cached => cached.Value).Where(IsSameGame).Select(LikeTheHosts).FirstOrDefault();
         }
 
         string portId = LanPortId;
@@ -222,7 +251,7 @@ public partial class MainSceneNetplayHandler
 
         return HasPort(selected)
             ? selected
-            : appInstance.dataBus.gameCache.Where(cached => cached.Key >= 0 && cached.Value != null).SelectMany(cached => cached.Value).FirstOrDefault(HasPort);
+            : appInstance.dataBus.gameCache.Where(cached => cached.Key >= 0 && cached.Value != null).SelectMany(cached => cached.Value).Where(HasPort).Select(LikeTheHosts).FirstOrDefault();
     }
 
     // What keeps this player from starting the lobby's port, or null when nothing does.
@@ -264,7 +293,7 @@ public partial class MainSceneNetplayHandler
             return NeedsGame;
         }
 
-        return plan.Prepare != null ? $"{NeedsBuild} {name}" : null;
+        return DescribeOtherGameVersion(RecompSetup.PlayedVersion(plan, game)) ?? (plan.Prepare != null ? $"{NeedsBuild} {name}" : null);
     }
 
     private string DescribeLanEmulatorProblem(string emulatorName)
@@ -299,7 +328,7 @@ public partial class MainSceneNetplayHandler
             return $"Needs {name} {lan.MinVersion} or newer";
         }
 
-        return appInstance.Library.Has(LibraryFeatures.Downloads) && !mainScene.GameListHandler.CheckIfGameIsDownloaded(game) ? NeedsGame : null;
+        return DescribeOtherGameVersion(GameVersions.LabelOf(game)) ?? (appInstance.Library.Has(LibraryFeatures.Downloads) && !mainScene.GameListHandler.CheckIfGameIsDownloaded(game) ? NeedsGame : null);
     }
 
     private async void StartHostedLanGame()

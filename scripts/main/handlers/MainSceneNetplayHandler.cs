@@ -274,7 +274,7 @@ public partial class MainSceneNetplayHandler
 
         // Guests watch the stream, so no emulator version or game file has to match theirs. A game
         // that runs on every player's PC does ask for the same version.
-        appInstance.netplayLobby.SelectGame(selectedGame.Id, selectedGame.Name, hostEmulatorName, lanMatch ?? "", "");
+        appInstance.netplayLobby.SelectGame(selectedGame.Id, GameVersions.DetailsOf(selectedGame).Name, hostEmulatorName, lanMatch ?? "", "", lanSelection == null ? null : PlayedVersion(selectedGame, lanSelection));
         appInstance.netplayDiscovery?.UpdateAdvertisement(selectedGame.Id, selectedGame.Name, appInstance.netplayLobby.Members.Count);
 
         RefreshLobbyPanel();

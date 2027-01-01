@@ -73,6 +73,7 @@ public static class RecompLibrary
             return false;
         }
 
+        GameVersions.Index(dataBus.gameCache);
         var attachments = new HashSet<string>();
 
         if (AndroidApps.IsAvailable || !ServerRecomps.AreOffered(appInstance.configManager))

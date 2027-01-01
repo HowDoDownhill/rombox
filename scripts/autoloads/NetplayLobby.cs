@@ -19,6 +19,9 @@ public partial class NetplayLobby : Node
     public string RequiredEmulatorVersion { get; private set; }
     public string RequiredRomHash { get; private set; }
 
+    // The version of the game the host plays, such as v1.9.0. Empty when nothing says which it is.
+    public string SelectedGameVersion { get; private set; }
+
     private const double IdentityTimeoutSeconds = 10.0;
 
     private readonly Dictionary<long, LobbyMember> membersByPeerId = new Dictionary<long, LobbyMember>();
@@ -218,6 +221,7 @@ public partial class NetplayLobby : Node
         RequiredEmulatorName = null;
         RequiredEmulatorVersion = null;
         RequiredRomHash = null;
+        SelectedGameVersion = null;
         membersByPeerId.Clear();
         secondsAwaitingIdentityByPeerId.Clear();
 
@@ -281,7 +285,7 @@ public partial class NetplayLobby : Node
         }
 
         GD.Print($"[Lobby] sending selection {SelectedRomId} ({SelectedGameName}) to peer {peerId}.");
-        RpcId(peerId, MethodName.ReceiveGameSelection, SelectedRomId, SelectedGameName ?? "", RequiredEmulatorName ?? "", RequiredEmulatorVersion ?? "", RequiredRomHash ?? "");
+        RpcId(peerId, MethodName.ReceiveGameSelection, SelectedRomId, SelectedGameName ?? "", RequiredEmulatorName ?? "", RequiredEmulatorVersion ?? "", RequiredRomHash ?? "", SelectedGameVersion ?? "");
     }
 
     private void OnPeerDisconnected(long peerId)
@@ -444,7 +448,7 @@ public partial class NetplayLobby : Node
         EmitSignal(SignalName.HostBrowsingGameChanged, romId);
     }
 
-    public void SelectGame(int romId, string gameName, string emulatorName, string emulatorVersion, string romHash)
+    public void SelectGame(int romId, string gameName, string emulatorName, string emulatorVersion, string romHash, string gameVersion = null)
     {
         if (!IsHosting)
         {
@@ -456,6 +460,7 @@ public partial class NetplayLobby : Node
         RequiredEmulatorName = emulatorName;
         RequiredEmulatorVersion = emulatorVersion;
         RequiredRomHash = romHash;
+        SelectedGameVersion = gameVersion;
 
         foreach (var member in membersByPeerId.Values)
         {
@@ -463,19 +468,20 @@ public partial class NetplayLobby : Node
             member.IsReady = false;
         }
 
-        Rpc(MethodName.ReceiveGameSelection, romId, gameName ?? "", emulatorName ?? "", emulatorVersion ?? "", romHash ?? "");
+        Rpc(MethodName.ReceiveGameSelection, romId, gameName ?? "", emulatorName ?? "", emulatorVersion ?? "", romHash ?? "", gameVersion ?? "");
         BroadcastMembers();
         EmitSignal(SignalName.GameSelectionChanged, romId);
     }
 
     [Rpc(MultiplayerApi.RpcMode.Authority, CallLocal = false, TransferMode = MultiplayerPeer.TransferModeEnum.Reliable)]
-    private void ReceiveGameSelection(int romId, string gameName, string emulatorName, string emulatorVersion, string romHash)
+    private void ReceiveGameSelection(int romId, string gameName, string emulatorName, string emulatorVersion, string romHash, string gameVersion)
     {
         SelectedRomId = romId;
         SelectedGameName = gameName;
         RequiredEmulatorName = emulatorName;
         RequiredEmulatorVersion = emulatorVersion;
         RequiredRomHash = romHash;
+        SelectedGameVersion = gameVersion;
         EmitSignal(SignalName.GameSelectionChanged, romId);
     }
 
