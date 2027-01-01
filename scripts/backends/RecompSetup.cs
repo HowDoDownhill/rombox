@@ -87,6 +87,20 @@ public class RecompLaunchPlan
     // Written to the install record once the setup step has finished, so it doesn't run again.
     public string PrepareStamp { get; set; }
 
+    // What the game's file holds, as GameVersions names it, and the file's name. Null without the game.
+    public string GameFingerprint { get; set; }
+    public string GameFileName { get; set; }
+
+    // The finished build is from another version of the game than the one to play, so the setup step
+    // has to run again. The player is told so in these words. Null when that isn't the reason.
+    public string GameChange { get; set; }
+
+    // The library has the game in several versions.
+    public bool HasOtherVersions { get; set; }
+
+    // The build reads the game's file while it runs, so an old build can't play another version.
+    public bool StartReadsGame { get; set; }
+
     // What the setup step's own exit codes mean, in words for the player.
     public Dictionary<int, string> PrepareExitMessages { get; } = new Dictionary<int, string>();
 
@@ -462,6 +476,7 @@ public static class RecompSetup
         ReadExitMessages(setup["exit_codes"], plan.ExitMessages);
         ListResolvedInputs(context, plan);
 
+        ReadGameFile(setup, context, plan, game);
         plan.GameModeId = TextOf(chosenGame?["mode"]);
 
         if (plan.GameModeId != null)
@@ -932,6 +947,63 @@ public static class RecompSetup
         return arguments;
     }
 
+    private static void ReadGameFile(JsonObject setup, PlaceholderContext context, RecompLaunchPlan plan, Game game)
+    {
+        if (!context.HasGame)
+        {
+            return;
+        }
+
+        plan.GameFingerprint = GameVersions.FingerprintOf(context.RomPath);
+        plan.GameFileName = string.IsNullOrEmpty(game?.LocalFilename) ? Path.GetFileName(context.RomPath) : game.LocalFilename;
+        plan.HasOtherVersions = GameVersions.Of(game).Count > 1;
+
+        // Everything but the setup step and the list of inputs themselves.
+        string rest = string.Join("\n", setup.Where(part => part.Key != "prepare" && part.Key != "inputs" && part.Key != "game").Select(part => part.Value?.ToJsonString() ?? ""));
+        plan.StartReadsGame = Placeholder.Matches(rest).Any(match => match.Groups[1].Value is "game" or "game_folder"
+            || (match.Groups[1].Value == "input" && context.GameInputs.Contains(match.Groups[2].Value)));
+    }
+
+    // Builds the player plays as they are, by port and game file, until GillCube closes.
+    private static readonly HashSet<string> buildsKept = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
+
+    private static string KeptBuild(RecompLaunchPlan plan) => $"{plan.Record.Id}|{plan.GameFingerprint}";
+
+    public static void KeepBuild(RecompLaunchPlan plan) => buildsKept.Add(KeptBuild(plan));
+
+    // Why a finished build doesn't fit the game's file, or null when it does.
+    private static string DescribeGameChange(RecompInstallRecord record, RecompLaunchPlan plan)
+    {
+        if (plan.GameFingerprint == null || plan.GameFingerprint == record.BuiltFrom || buildsKept.Contains(KeptBuild(plan)))
+        {
+            return null;
+        }
+
+        // A port from before GillCube kept this note is taken to be built from the one version there
+        // is. With several, nothing tells which it was.
+        if (record.BuiltFrom == null)
+        {
+            return plan.HasOtherVersions ? "The library has several versions of this game, and GillCube doesn't know which one this port was built with." : null;
+        }
+
+        string now = GameVersions.LabelOf(plan.GameFileName);
+        string before = GameVersions.LabelOf(record.BuiltFromName);
+        return now != null && before != null && !string.Equals(now, before, StringComparison.OrdinalIgnoreCase)
+            ? $"This port was built with {before} of the game, and this is {now}."
+            : "This port was built with another copy of the game.";
+    }
+
+    // Notes the game's file for a finished build that has no such note yet.
+    public static void NoteGameFile(ConfigManager configManager, RecompLaunchPlan plan)
+    {
+        if (plan.Record.BuiltFrom == null && plan.Record.PreparedStamp != null && plan.Prepare == null && plan.GameFingerprint != null && !plan.HasOtherVersions)
+        {
+            plan.Record.BuiltFrom = plan.GameFingerprint;
+            plan.Record.BuiltFromName = plan.GameFileName;
+            RecompInstaller.WriteRecord(configManager, plan.Record);
+        }
+    }
+
     private static string PlanPrepare(JsonObject prepare, PlaceholderContext context, RecompInstallRecord record, RecompLaunchPlan plan)
     {
         if (prepare["done"] is JsonArray done)
@@ -970,7 +1042,12 @@ public static class RecompSetup
 
         if (doneFilesThere && (wantedStamp == null || record.PreparedStamp == wantedStamp) && GameIsSetUp(plan))
         {
-            return null;
+            plan.GameChange = DescribeGameChange(record, plan);
+
+            if (plan.GameChange == null)
+            {
+                return null;
+            }
         }
 
         string programPath = PickProgram(prepare["program"], context.InstallFolder, record.ThroughProton);
@@ -2190,6 +2267,8 @@ public static class RecompSetup
         }
 
         plan.Record.PreparedStamp = plan.PrepareStamp;
+        plan.Record.BuiltFrom = plan.GameFingerprint;
+        plan.Record.BuiltFromName = plan.GameFileName;
         plan.Record.Parts = plan.ChosenParts;
         RecompInstaller.WriteRecord(configManager, plan.Record);
         SaveFoldersInside(configManager, plan.Record.Id, entry);

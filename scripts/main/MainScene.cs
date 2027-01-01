@@ -603,6 +603,11 @@ public partial class MainScene : Control
             GD.Print($"[Recomps]   env: {string.Join(", ", run.Environment.Select(variable => variable.Key + "=" + variable.Value))}");
         }
 
+        if (plan.GameChange != null)
+        {
+            GD.Print($"[Recomps] plan {recompId}: {plan.GameChange}{(plan.StartReadsGame ? " It reads the game while it runs." : "")}");
+        }
+
         if (plan.Prepare != null && plan.PrepareConfirm != null)
         {
             GD.Print($"[Recomps] plan {recompId}: asks first: {plan.PrepareConfirm}");
@@ -2908,7 +2913,7 @@ public partial class MainScene : Control
             plan = RecompSetup.Plan(appInstance.configManager, record, recomp, game, out _);
         }
 
-        if (plan?.Prepare != null && plan.PrepareConfirm != null && await AskToBuildAsync(recomp.Id, record.ProjectName, plan, record.PreparedStamp == null, "Not Now") == true)
+        if (plan?.Prepare != null && (plan.PrepareConfirm != null || plan.GameChange != null) && await AskToBuildAsync(recomp.Id, record.ProjectName, plan, record.PreparedStamp == null, "Not Now") == true)
         {
             appInstance.emulatorManager.QueueRecompBuild(game, recomp.Id, record.ProjectName);
         }
@@ -3650,8 +3655,28 @@ public partial class MainScene : Control
     }
 
     // Asks before a port is built on this PC. True to build, false for the refusal, null for back.
-    private async System.Threading.Tasks.Task<bool?> AskToBuildAsync(string recompId, string projectName, RecompLaunchPlan plan, bool isFirstBuild, string refusal)
+    private async System.Threading.Tasks.Task<bool?> AskToBuildAsync(string recompId, string projectName, RecompLaunchPlan plan, bool isFirstBuild, string refusal, bool canPlayOldBuild = false)
     {
+        if (plan.GameChange != null)
+        {
+            string explanation = plan.GameChange + " Building it again keeps your saves." + (plan.PrepareConfirm == null ? "" : "\n\n" + plan.PrepareConfirm);
+            var options = new List<string> { "Build Again", refusal };
+
+            if (canPlayOldBuild && !plan.StartReadsGame)
+            {
+                options.Insert(1, "Play the Old Build");
+            }
+
+            int picked = await overlays.ChooseAsync($"Build {projectName} again?", options, explanation);
+
+            if (picked == 1 && options.Count == 3)
+            {
+                RecompSetup.KeepBuild(plan);
+            }
+
+            return picked < 0 ? null : picked == 0;
+        }
+
         // The first build of a game in several parts: all of it, or one part to begin with.
         if (plan.Parts.Count > 1 && isFirstBuild)
         {
@@ -3712,17 +3737,22 @@ public partial class MainScene : Control
                 plan = RecompSetup.Plan(appInstance.configManager, record, entry, game, out _);
             }
 
-            builds = plan?.Prepare != null;
-
-            if (plan?.Prepare != null && plan.PrepareConfirm != null)
+            if (plan?.Prepare != null && (plan.PrepareConfirm != null || plan.GameChange != null)
+                && await AskToBuildAsync(record.Id, record.ProjectName, plan, record.PreparedStamp == null, "Not Now", true) != true)
             {
-                if (await AskToBuildAsync(record.Id, record.ProjectName, plan, record.PreparedStamp == null, "Not Now") != true)
+                string change = plan.GameChange;
+                plan = change == null ? null : RecompSetup.Plan(appInstance.configManager, record, entry, game, out _);
+
+                // The player plays the old build, which makes the plan one without a setup step.
+                if (plan?.Start == null || plan.Prepare != null)
                 {
                     return;
                 }
             }
 
-            else if (plan?.Start != null && plan.Modes.Count + plan.MissingParts.Count > 1)
+            builds = plan?.Prepare != null;
+
+            if (plan?.Start != null && plan.Modes.Count + plan.MissingParts.Count > 1)
             {
                 // The built parts to play, then the ones that can still be built.
                 List<RecompMode> modes = plan.Modes.OrderBy(mode => mode.Id == plan.ModeId ? 0 : 1).ToList();

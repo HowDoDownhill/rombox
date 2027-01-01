@@ -1,0 +1,181 @@
+using System;
+using System.Collections.Generic;
+using System.IO;
+using System.Linq;
+using System.Security.Cryptography;
+using System.Text.RegularExpressions;
+
+// A library can hold several versions of one game as separate games, such as "Mario Kart World
+// (v1.8.0)" and "Mario Kart World (v1.9.0)". They are told apart by the version in the file's name.
+// Games whose names differ in anything else, such as the region or the disc, are never versions of
+// each other.
+public static class GameVersions
+{
+    private static readonly Regex VersionTag = new Regex(
+        @"[\(\[]\s*(?<version>v\d[\w.]*|(?:rev|revision|ver|version)\.?\s*[\w.]+)\s*[\)\]]|(?<=[\s_-])(?<version>v\d+(?:\.\d+)+)(?=$|[\s_\)\]-])",
+        RegexOptions.IgnoreCase | RegexOptions.CultureInvariant);
+
+    // The version in a file's name, such as v1.8.0 or Rev 1. Null when the name has none.
+    public static string LabelOf(string fileName)
+    {
+        Match tag = VersionTag.Match(RecompLibrary.WithoutFileExtension(fileName));
+        return tag.Success ? tag.Groups["version"].Value : null;
+    }
+
+    public static string LabelOf(Game game) => LabelOf(game?.LocalFilename);
+
+    // What a list of versions calls this one: its version, or its file's name when that has none.
+    public static string ShownLabelOf(Game game) => LabelOf(game) ?? RecompLibrary.WithoutFileExtension(game?.LocalFilename);
+
+    // The same for every version of a game, and different for any other game.
+    private static string FamilyOf(Game game)
+    {
+        if (string.IsNullOrEmpty(game?.LocalFilename))
+        {
+            return null;
+        }
+
+        string name = VersionTag.Replace(RecompLibrary.WithoutFileExtension(game.LocalFilename), " ");
+        string letters = new string(name.ToLowerInvariant().Where(char.IsLetterOrDigit).ToArray());
+        return letters.Length == 0 ? null : letters;
+    }
+
+    private static Dictionary<int, List<Game>> versionsByGameId = new Dictionary<int, List<Game>>();
+
+    // Looks the whole library over again. Call it when the library changes.
+    public static void Index(Dictionary<int, List<Game>> gamesBySystem)
+    {
+        var found = new Dictionary<int, List<Game>>();
+
+        foreach (List<Game> games in (gamesBySystem ?? new Dictionary<int, List<Game>>()).Where(entry => entry.Key >= 0 && entry.Value != null).Select(entry => entry.Value))
+        {
+            foreach (IGrouping<string, Game> family in games.Where(game => FamilyOf(game) != null).GroupBy(FamilyOf))
+            {
+                List<Game> versions = family.ToList();
+
+                // Two files with one version, or none, are copies. Nothing tells the player which is which.
+                if (versions.Count < 2 || versions.Select(LabelOf).Distinct(StringComparer.OrdinalIgnoreCase).Count() < versions.Count)
+                {
+                    continue;
+                }
+
+                versions.Sort((one, other) => CompareLabels(LabelOf(other), LabelOf(one)));
+
+                foreach (Game game in versions)
+                {
+                    found[game.Id] = versions;
+                }
+            }
+        }
+
+        versionsByGameId = found;
+    }
+
+    // Every version of this game in the library, newest first. Empty when there is only one.
+    public static IReadOnlyList<Game> Of(Game game)
+    {
+        return game != null && versionsByGameId.TryGetValue(game.Id, out List<Game> versions) ? versions : Array.Empty<Game>();
+    }
+
+    // By the numbers in them, so v1.10 comes after v1.9. A name without a version is the oldest.
+    public static int CompareLabels(string one, string other)
+    {
+        long[] first = Regex.Matches(one ?? "", @"\d+").Select(number => long.TryParse(number.Value, out long value) ? value : long.MaxValue).ToArray();
+        long[] second = Regex.Matches(other ?? "", @"\d+").Select(number => long.TryParse(number.Value, out long value) ? value : long.MaxValue).ToArray();
+
+        for (int index = 0; index < Math.Max(first.Length, second.Length); index++)
+        {
+            long left = index < first.Length ? first[index] : -1;
+            long right = index < second.Length ? second[index] : -1;
+
+            if (left != right)
+            {
+                return left.CompareTo(right);
+            }
+        }
+
+        return string.Compare(one, other, StringComparison.OrdinalIgnoreCase);
+    }
+
+    // ---- The content of a game's file ----
+
+    private static readonly System.Collections.Concurrent.ConcurrentDictionary<string, string> KnownFingerprints = new System.Collections.Concurrent.ConcurrentDictionary<string, string>();
+
+    private const int HeadBytes = 1024 * 1024;
+    private const int SampleBytes = 64 * 1024;
+    private const int SampleCount = 24;
+
+    private static readonly string[] IndexExtensions = { ".cue", ".m3u", ".gdi", ".ccd" };
+
+    // Names what a game's file holds: its size, its start and samples from the rest of it. A moved
+    // or renamed file keeps it, and another version of the game has another. Reading all of a large
+    // file would hold up every start. Null when the file can't be read.
+    public static string FingerprintOf(string path)
+    {
+        try
+        {
+            FileInfo file = MainFileOf(path, 0);
+
+            if (file == null)
+            {
+                return null;
+            }
+
+            return KnownFingerprints.GetOrAdd($"{file.FullName}|{file.Length}|{file.LastWriteTimeUtc.Ticks}", _ =>
+            {
+                using FileStream stream = file.Open(FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
+                using IncrementalHash hash = IncrementalHash.CreateHash(HashAlgorithmName.SHA256);
+                byte[] buffer = new byte[HeadBytes];
+                hash.AppendData(buffer, 0, stream.ReadAtLeast(buffer, HeadBytes, false));
+
+                for (int sample = 1; sample <= SampleCount && stream.Length > HeadBytes; sample++)
+                {
+                    stream.Position = Math.Max(HeadBytes, (stream.Length - SampleBytes) / SampleCount * sample);
+                    hash.AppendData(buffer, 0, stream.ReadAtLeast(buffer.AsSpan(0, SampleBytes), SampleBytes, false));
+                }
+
+                return $"{stream.Length}:{Convert.ToHexString(hash.GetHashAndReset())[..32].ToLowerInvariant()}";
+            });
+        }
+
+        catch (Exception exception) when (exception is IOException || exception is UnauthorizedAccessException || exception is ArgumentException)
+        {
+            return null;
+        }
+    }
+
+    // A disc's .cue and the like only list the files that hold the game, and a folder holds many.
+    // The largest one stands for the game.
+    private static FileInfo MainFileOf(string path, int depth)
+    {
+        if (string.IsNullOrEmpty(path))
+        {
+            return null;
+        }
+
+        if (Directory.Exists(path))
+        {
+            return new DirectoryInfo(path).EnumerateFiles("*", SearchOption.AllDirectories).OrderByDescending(file => file.Length).ThenBy(file => file.FullName, StringComparer.Ordinal).FirstOrDefault();
+        }
+
+        var chosen = new FileInfo(path);
+
+        if (!chosen.Exists)
+        {
+            return null;
+        }
+
+        if (depth < 2 && chosen.Length < HeadBytes && IndexExtensions.Contains(chosen.Extension, StringComparer.OrdinalIgnoreCase))
+        {
+            string text = File.ReadAllText(path);
+
+            return chosen.Directory.EnumerateFiles()
+                .Where(file => file.FullName != chosen.FullName && text.Contains(file.Name, StringComparison.OrdinalIgnoreCase))
+                .Select(file => MainFileOf(file.FullName, depth + 1))
+                .OrderByDescending(file => file.Length)
+                .FirstOrDefault() ?? chosen;
+        }
+
+        return chosen;
+    }
+}

@@ -40,6 +40,16 @@ public class RecompInstallRecord
     // Set once the recomp's one-time setup step has finished, to the version of the step that ran.
     [JsonPropertyName("prepared")] public string PreparedStamp { get; set; }
 
+    // The game file the setup step used: what GameVersions makes of its content, and its name. Null
+    // for a port set up before GillCube kept it.
+    [JsonPropertyName("built_from")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string BuiltFrom { get; set; }
+
+    [JsonPropertyName("built_from_name")]
+    [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
+    public string BuiltFromName { get; set; }
+
     // The parts of the game the setup step built, such as zm for Zombies, when the player picked
     // some of them. Empty when it built the whole game.
     [JsonPropertyName("parts")] public List<string> Parts { get; set; }
@@ -397,6 +407,8 @@ public static class RecompInstaller
             }
 
             record.PreparedStamp = previous?.PreparedStamp;
+            record.BuiltFrom = previous?.BuiltFrom;
+            record.BuiltFromName = previous?.BuiltFromName;
             record.Parts = previous?.Parts;
             record.OnlineChoice = previous?.OnlineChoice;
             record.Mode = previous?.Mode;

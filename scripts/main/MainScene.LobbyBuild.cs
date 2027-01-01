@@ -25,7 +25,7 @@ public partial class MainScene
 
         try
         {
-            if (plan.PrepareConfirm != null && await AskToBuildAsync(record.Id, record.ProjectName, plan, record.PreparedStamp == null, "Not Now") != true)
+            if ((plan.PrepareConfirm != null || plan.GameChange != null) && await AskToBuildAsync(record.Id, record.ProjectName, plan, record.PreparedStamp == null, "Not Now") != true)
             {
                 return;
             }

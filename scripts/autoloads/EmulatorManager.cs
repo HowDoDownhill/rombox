@@ -3722,6 +3722,7 @@ public partial class EmulatorManager : Node
             GD.Print(appInstance.configManager.WithoutChosenPortFiles($"[Recomps] starting {(openLauncher ? "the launcher of " : "")}{record.Id} {record.ReleaseTag} for {game.Name}: {startInfo.FileName} {string.Join(" ", startInfo.ArgumentList)}{startInfo.Arguments}"));
             DiscreteGpuPreference.ApplyToGame(startInfo, appInstance.configManager.PreferDiscreteGpu);
             ControllerMappings.ApplyToGame(startInfo);
+            RecompSetup.NoteGameFile(appInstance.configManager, plan);
             Process recompProcess = Process.Start(startInfo);
 
             if (recompProcess == null)
