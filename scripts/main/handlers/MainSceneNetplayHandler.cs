@@ -1182,13 +1182,12 @@ public partial class MainSceneNetplayHandler
 
         var focusedBeforeRefresh = mainScene.GetViewport().GuiGetFocusOwner() as Button;
 
-        bool wasActionUsable = IsLobbyButtonUsable(lobbyView.Action);
         ShowLobbyPlayers();
         RefreshLobbyActionButton();
         RefreshLobbyMode();
         RefreshSelectPrompt();
 
-        // A menu over the lobby keeps the selection. TakeFocusInLobby runs when it closes.
+        // A menu over the lobby keeps the selection. TakeFocusInLobby or this method runs when it closes.
         if (mainScene.HasOpenPanel || mainScene.IsAnyMenuOpen())
         {
             return;
@@ -1196,8 +1195,9 @@ public partial class MainSceneNetplayHandler
 
         // Another row only had the focus because the main button couldn't be pressed yet. A row the
         // player went to keeps it.
-        if (!wasActionUsable && !IsBrowsingForLobbyGame && focusedBeforeRefresh != null && focusedBeforeRefresh == focusedInPlaceOfAction && IsLobbyButtonUsable(lobbyView.Action))
+        if (!IsBrowsingForLobbyGame && focusedBeforeRefresh != null && focusedBeforeRefresh == focusedInPlaceOfAction && IsLobbyButtonUsable(lobbyView.Action))
         {
+            focusedInPlaceOfAction = null;
             lobbyView.Action.GrabFocus();
             return;
         }

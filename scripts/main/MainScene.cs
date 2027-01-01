@@ -354,6 +354,8 @@ public partial class MainScene : Control
             changelogPanel.Accepted += OnChangelogPanelAccepted;
             changelogPanel.Dismissed += OnChangelogPanelDismissed;
             changelogPanel.ChoiceMade += OnChangelogPanelChoiceMade;
+            // The lobby's main button may have become usable while the question was open.
+            changelogPanel.Closed += () => NetplayHandler?.RefreshLobbyPanel();
         }
 
         GameListHandler.SelectSystemByIndex(0);
