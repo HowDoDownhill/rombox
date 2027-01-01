@@ -38,7 +38,7 @@ public sealed class StreamHostSession : IDisposable
         public long LastHeardMs;
         public uint LastInputSequence;
         public bool HasInputSequence;
-        // Set for a guest in a web browser; null for a RomBox guest, which is sent UDP packets.
+        // Set for a guest in a web browser; null for a GillCube guest, which is sent UDP packets.
         public IStreamGuestLink Link;
     }
 
@@ -179,7 +179,7 @@ public sealed class StreamHostSession : IDisposable
         }
     }
 
-    // A guest in a web browser. Its messages are the same packets a RomBox guest sends by UDP,
+    // A guest in a web browser. Its messages are the same packets a GillCube guest sends by UDP,
     // handed over with Receive, and everything for it goes out through the link. endPoint only
     // has to tell this guest apart from the others.
     public void AddLink(IPEndPoint endPoint, IStreamGuestLink link)

@@ -5,7 +5,7 @@ using System.IO;
 using System.Linq;
 using System.Threading.Tasks;
 
-// Asks the player for a file of their own that a port needs. The folders are shown in RomBox's own
+// Asks the player for a file of their own that a port needs. The folders are shown in GillCube's own
 // list, so it works with a controller and in fullscreen.
 public partial class MainScene
 {
@@ -95,7 +95,7 @@ public partial class MainScene
 
             else
             {
-                problem = "RomBox can't open that file.";
+                problem = "GillCube can't open that file.";
             }
         }
     }

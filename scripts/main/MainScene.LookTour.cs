@@ -5,7 +5,7 @@ using System.Threading.Tasks;
 
 // For testing: --ui-capture-looks=<file> goes through the looks in a text file while the app runs, one
 // "style|background|theme" a line, and saves a picture of each next to --ui-capture's picture. The line's
-// number is the picture's name. It prints how long the graphics card and RomBox took for each frame.
+// number is the picture's name. It prints how long the graphics card and GillCube took for each frame.
 public partial class MainScene
 {
     private const double LookSettleSeconds = 1.2;

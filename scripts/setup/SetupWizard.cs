@@ -273,8 +273,8 @@ public partial class SetupWizard : Control
 
     private void BuildWelcome()
     {
-        titleLabel.Text = wasSetUpBefore ? "Set Up RomBox Again" : "Welcome to RomBox";
-        bodyLabel.Text = "Let's get RomBox ready. This takes about a minute, and you can change anything later in Settings.";
+        titleLabel.Text = wasSetUpBefore ? "Set Up GillCube Again" : "Welcome to GillCube";
+        bodyLabel.Text = "Let's get GillCube ready. This takes about a minute, and you can change anything later in Settings.";
         nextButton.Text = "Get Started";
     }
 
@@ -380,7 +380,7 @@ public partial class SetupWizard : Control
 
         if (!isSuccess)
         {
-            ShowStatus(errorMessage ?? "RomBox couldn't sign in.", true);
+            ShowStatus(errorMessage ?? "GillCube couldn't sign in.", true);
             return;
         }
 
@@ -392,7 +392,7 @@ public partial class SetupWizard : Control
     private void BuildLocal()
     {
         titleLabel.Text = "Choose Your Games Folder";
-        bodyLabel.Text = "Choose the folder that has a folder for each console inside it, like snes or psx. RomBox won't change or delete your games.";
+        bodyLabel.Text = "Choose the folder that has a folder for each console inside it, like snes or psx. GillCube won't change or delete your games.";
         nextButton.Text = "Next";
 
         string suggested = !string.IsNullOrEmpty(config.LocalLibraryPath) ? config.LocalLibraryPath : FindLikelyGamesFolder() ?? config.RomsPath ?? "";
@@ -430,7 +430,7 @@ public partial class SetupWizard : Control
         {
             ThemeTypeVariation = "MutedLabel",
             AutowrapMode = TextServer.AutowrapMode.WordSmart,
-            Text = "Box art comes from libretro. For game info, RomBox sends a code made from the game you select to Hasheous."
+            Text = "Box art comes from libretro. For game info, GillCube sends a code made from the game you select to Hasheous."
         });
 
         scanSummary = new RichTextLabel
@@ -513,7 +513,7 @@ public partial class SetupWizard : Control
         catch (Exception exception) when (exception is IOException or UnauthorizedAccessException or ArgumentException or NotSupportedException)
         {
             GD.PrintErr($"[Setup] Could not create console folders in {path}: {exception.Message}");
-            ShowStatus("RomBox couldn't create folders there. Choose another folder.", true);
+            ShowStatus("GillCube couldn't create folders there. Choose another folder.", true);
             return;
         }
 
@@ -656,11 +656,11 @@ public partial class SetupWizard : Control
         }
 
         SteamShortcutState state = SteamShortcuts.GetState();
-        titleLabel.Text = state == SteamShortcutState.Current ? "Start Through Steam" : "Add RomBox to Steam";
-        bodyLabel.Text = "Open RomBox from your Steam library and use your controllers in every game.\n\n"
+        titleLabel.Text = state == SteamShortcutState.Current ? "Start Through Steam" : "Add GillCube to Steam";
+        bodyLabel.Text = "Open GillCube from your Steam library and use your controllers in every game.\n\n"
             + (SteamShortcuts.IsSteamRunning() && state != SteamShortcutState.Current
-                ? "When you finish, RomBox will close Steam, add itself, and reopen from Steam."
-                : "When you finish, RomBox will reopen from Steam.");
+                ? "When you finish, GillCube will close Steam, add itself, and reopen from Steam."
+                : "When you finish, GillCube will reopen from Steam.");
         nextButton.Visible = false;
 
         string acceptLabel = state switch
@@ -670,7 +670,7 @@ public partial class SetupWizard : Control
             _ => "Add to Steam (Recommended)"
         };
 
-        Button accept = AddOptionButton(acceptLabel, "You can still open RomBox without Steam.");
+        Button accept = AddOptionButton(acceptLabel, "You can still open GillCube without Steam.");
         accept.Pressed += () =>
         {
             addToSteam = true;
@@ -684,7 +684,7 @@ public partial class SetupWizard : Control
         };
         firstFocus = accept;
 
-        Button skip = AddOptionButton("Not Now", "You'll set up your controllers in each emulator yourself. You can add RomBox to Steam later in Settings.");
+        Button skip = AddOptionButton("Not Now", "You'll set up your controllers in each emulator yourself. You can add GillCube to Steam later in Settings.");
         skip.Pressed += () =>
         {
             addToSteam = false;
@@ -706,8 +706,8 @@ public partial class SetupWizard : Control
             ? $"your games in [b]{EscapeBbcode(config.LocalLibraryPath)}[/b]"
             : $"your RomM server at [b]{EscapeBbcode(config.RomMHost)}[/b]";
         string steam = addToSteam ? " It will reopen from Steam first." : "";
-        bodyLabel.Text = $"RomBox will load {library}.{steam}\n\nYou can change any of this from Options > Settings.";
-        nextButton.Text = addToSteam ? "Finish and Restart Through Steam" : "Start RomBox";
+        bodyLabel.Text = $"GillCube will load {library}.{steam}\n\nYou can change any of this from Options > Settings.";
+        nextButton.Text = addToSteam ? "Finish and Restart Through Steam" : "Start GillCube";
     }
 
     private void GoNext()
@@ -772,7 +772,7 @@ public partial class SetupWizard : Control
     // Returns true when this copy is quitting so Steam's copy takes over.
     private async Task<bool> RestartThroughSteam()
     {
-        SetBusy(true, "Adding RomBox to Steam...");
+        SetBusy(true, "Adding GillCube to Steam...");
         SteamShortcutState state = SteamShortcuts.GetState();
         bool enableSteamInput = config.ControllerMappingConsent != ConfigManager.ControllerMappingConsentDeclined;
 
@@ -785,7 +785,7 @@ public partial class SetupWizard : Control
             if (SteamShortcuts.IsSteamRunning())
             {
                 SetBusy(false);
-                ShowStatus("Steam didn't close, so RomBox wasn't added. You can try again in Settings > Input Settings.", true);
+                ShowStatus("Steam didn't close, so GillCube wasn't added. You can try again in Settings > Input Settings.", true);
                 await ToSignal(GetTree().CreateTimer(SteamStatusSeconds * 2), SceneTreeTimer.SignalName.Timeout);
                 return false;
             }
@@ -798,13 +798,13 @@ public partial class SetupWizard : Control
             if (result == SteamShortcutResult.SteamNotFound || result == SteamShortcutResult.Failed)
             {
                 SetBusy(false);
-                ShowStatus("RomBox couldn't add itself to Steam. In Steam, choose Games > Add a Non-Steam Game to My Library.", true);
+                ShowStatus("GillCube couldn't add itself to Steam. In Steam, choose Games > Add a Non-Steam Game to My Library.", true);
                 await ToSignal(GetTree().CreateTimer(SteamStatusSeconds * 2), SceneTreeTimer.SignalName.Timeout);
                 return false;
             }
         }
 
-        SetBusy(true, "Starting RomBox through Steam...");
+        SetBusy(true, "Starting GillCube through Steam...");
         SteamShortcuts.LaunchThroughSteam();
         await ToSignal(GetTree().CreateTimer(SteamStatusSeconds), SceneTreeTimer.SignalName.Timeout);
         GD.Print("[Setup] quitting so Steam's copy takes over.");

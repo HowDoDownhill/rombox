@@ -76,7 +76,7 @@ public sealed class WebTransportListener : IDisposable
     {
         // Browsers accept a fingerprint only for this kind of key.
         using ECDsa key = ECDsa.Create(ECCurve.NamedCurves.nistP256);
-        var request = new CertificateRequest("CN=RomBox", key, HashAlgorithmName.SHA256);
+        var request = new CertificateRequest("CN=GillCube", key, HashAlgorithmName.SHA256);
         // A certificate with no extensions is written in the old version 1 form, which browsers
         // refuse to read. The name is never checked; the fingerprint is.
         var names = new SubjectAlternativeNameBuilder();
@@ -256,7 +256,7 @@ public sealed class WebTransportListener : IDisposable
         }
         catch (Exception)
         {
-            // The browser closed the connection, or RomBox is stopping.
+            // The browser closed the connection, or GillCube is stopping.
         }
         finally
         {

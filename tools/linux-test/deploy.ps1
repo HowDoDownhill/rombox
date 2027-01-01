@@ -36,7 +36,7 @@ if (-not $ConfigPath) { $ConfigPath = Join-Path $ScriptDir 'config.json' }
 
 # build/ is gitignored, so this marker does not survive a fresh checkout and has to be
 # recreated. Without it Godot scans the build output as project resources - screenshots
-# pulled back from the test machine get imported and packed into rombox.pck.
+# pulled back from the test machine get imported and packed into gillcube.pck.
 function Set-BuildDirectoryIgnored {
     New-Item -ItemType Directory -Force (Join-Path $ProjectRoot 'build') | Out-Null
     $ignoreMarker = Join-Path $ProjectRoot 'build\.gdignore'
@@ -125,7 +125,7 @@ function Export-LinuxBuild {
         '--headless',
         '--path', "`"$ProjectRoot`"",
         '--export-release', '"Linux Desktop"',
-        "`"$(Join-Path $LinuxBuildDir 'rombox.x86_64')`""
+        "`"$(Join-Path $LinuxBuildDir 'gillcube.x86_64')`""
     )
     $godotProcess = Start-Process -FilePath $godot -ArgumentList $godotArguments -NoNewWindow -Wait -PassThru
 
@@ -151,7 +151,7 @@ function Copy-RuntimeDataIntoBuild {
 
     # MsQuic, for guests in a web browser, goes beside the .NET assemblies as build.sh puts it.
     $msquic = Join-Path $ProjectRoot 'tools\msquic\linux\libmsquic.so.2'
-    $assemblies = Join-Path $LinuxBuildDir 'data_rombox_linuxbsd_x86_64'
+    $assemblies = Join-Path $LinuxBuildDir 'data_gillcube_linuxbsd_x86_64'
     if ((Test-Path $msquic) -and (Test-Path $assemblies)) { Copy-Item $msquic $assemblies -Force }
 }
 
@@ -159,11 +159,11 @@ function Copy-RuntimeDataIntoBuild {
 # with live credentials, roms, saves, caches) whenever the app is run in place.
 function Get-ShippedPaths {
     $shipped = @()
-    foreach ($name in 'rombox.x86_64', 'rombox.sh', 'rombox.pck', 'install_scripts', 'tools') {
+    foreach ($name in 'gillcube.x86_64', 'gillcube.sh', 'gillcube.pck', 'install_scripts', 'tools') {
         $path = Join-Path $LinuxBuildDir $name
         if (Test-Path $path) { $shipped += $path }
     }
-    $shipped += (Get-ChildItem $LinuxBuildDir -Filter 'data_rombox_*' | ForEach-Object { $_.FullName })
+    $shipped += (Get-ChildItem $LinuxBuildDir -Filter 'data_gillcube_*' | ForEach-Object { $_.FullName })
     return $shipped
 }
 
@@ -223,7 +223,7 @@ function Sync-WithScp {
     param([string[]]$Sources)
 
     Write-Host "rsync missing on one end - falling back to a full tarball copy." -ForegroundColor Yellow
-    $tarball = Join-Path $env:TEMP 'rombox-linux.tar'
+    $tarball = Join-Path $env:TEMP 'gillcube-linux.tar'
     if (Test-Path $tarball) { Remove-Item $tarball -Force }
 
     $names = $Sources | ForEach-Object { Split-Path $_ -Leaf }
@@ -239,7 +239,7 @@ function Push-Build {
     Copy-RuntimeDataIntoBuild
 
     $sources = Get-ShippedPaths
-    if (-not ($sources | Where-Object { $_ -like '*rombox.x86_64' })) {
+    if (-not ($sources | Where-Object { $_ -like '*gillcube.x86_64' })) {
         throw "No Linux build found in $LinuxBuildDir. Run without -SkipBuild first."
     }
 
@@ -249,7 +249,7 @@ function Push-Build {
     if (Test-RsyncAvailable) { Sync-WithRsync $sources } else { Sync-WithScp $sources }
 
     Invoke-Scp (Join-Path $ScriptDir 'remote-run.sh') "${Target}:$RemoteScript"
-    Invoke-RemoteCommand "sed -i 's/\r`$//' '$RemoteScript' && chmod +x '$RemoteScript' '$($Config.remoteDir)/rombox.x86_64'"
+    Invoke-RemoteCommand "sed -i 's/\r`$//' '$RemoteScript' && chmod +x '$RemoteScript' '$($Config.remoteDir)/gillcube.x86_64'"
 }
 
 # Only the RomM credentials travel. DeviceId is deliberately left behind: RomMAPI

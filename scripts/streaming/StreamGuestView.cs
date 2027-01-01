@@ -83,7 +83,7 @@ void fragment() {
     private readonly string appDirectory = System.IO.Path.GetDirectoryName(OS.GetExecutablePath());
 
     // True while a stream fills the screen. The controller then belongs to the host's game,
-    // so the rest of RomBox ignores it.
+    // so the rest of GillCube ignores it.
     public static bool IsOpen => openViews > 0;
     private static int openViews;
 
@@ -180,7 +180,7 @@ void fragment() {
 
             if (!decoder.Start(appDirectory))
             {
-                disconnectReason = "RomBox could not start the video decoder. " + (Libav.LoadError ?? "");
+                disconnectReason = "GillCube could not start the video decoder. " + (Libav.LoadError ?? "");
                 decoder.Dispose();
                 decoder = null;
             }

@@ -42,9 +42,9 @@ copy_tree() {
 # and the *.dll~RF*.TMP files Windows leaves when replacing a locked DLL, from reaching a release zip.
 echo "Exporting app to Windows..."
 mkdir -p build/windows
-rm -rf build/windows/data_rombox_*
-"$GODOT_BIN" --headless --export-release "Windows Desktop" "build/windows/rombox.exe"
-require_assemblies build/windows/data_rombox_windows_x86_64 Windows
+rm -rf build/windows/data_gillcube_*
+"$GODOT_BIN" --headless --export-release "Windows Desktop" "build/windows/gillcube.exe"
+require_assemblies build/windows/data_gillcube_windows_x86_64 Windows
 
 echo "Copying install_scripts and tools to Windows build..."
 copy_tree "install_scripts" "build/windows/install_scripts"
@@ -62,16 +62,16 @@ fi
 # Mapping a controller reads it through this. It is kept out of git; tools/sdl/README.md says
 # where it comes from. Linux uses the system's SDL3.
 if [ -f "tools/sdl/windows/SDL3.dll" ]; then
-    cp "tools/sdl/windows/SDL3.dll" "build/windows/data_rombox_windows_x86_64/SDL3.dll"
+    cp "tools/sdl/windows/SDL3.dll" "build/windows/data_gillcube_windows_x86_64/SDL3.dll"
 else
     echo "tools/sdl/windows is missing; this Windows build can only map controllers with an emulator's SDL3.dll."
 fi
 
 echo "Exporting game to Linux..."
 mkdir -p build/linux
-rm -rf build/linux/data_rombox_*
-"$GODOT_BIN" --headless --export-release "Linux Desktop" "build/linux/rombox.x86_64"
-require_assemblies build/linux/data_rombox_linuxbsd_x86_64 Linux
+rm -rf build/linux/data_gillcube_*
+"$GODOT_BIN" --headless --export-release "Linux Desktop" "build/linux/gillcube.x86_64"
+require_assemblies build/linux/data_gillcube_linuxbsd_x86_64 Linux
 
 echo "Copying install_scripts and tools to Linux build..."
 copy_tree "install_scripts" "build/linux/install_scripts"
@@ -82,14 +82,14 @@ copy_tree "tools/7zip" "build/linux/tools/7zip"
 # The library goes beside the .NET assemblies, where .NET looks for it first, and its license
 # files go in tools. It is kept out of git; tools/msquic/README.md says where it comes from.
 if [ -f "tools/msquic/linux/libmsquic.so.2" ]; then
-    cp "tools/msquic/linux/libmsquic.so.2" "build/linux/data_rombox_linuxbsd_x86_64/libmsquic.so.2"
+    cp "tools/msquic/linux/libmsquic.so.2" "build/linux/data_gillcube_linuxbsd_x86_64/libmsquic.so.2"
     mkdir -p "build/linux/tools/msquic/linux"
     cp tools/msquic/linux/*.txt "build/linux/tools/msquic/linux/"
 else
     echo "tools/msquic/linux is missing; browsers cannot join a game hosted by this Linux build."
 fi
 
-chmod +x "build/linux/rombox.x86_64" "build/linux/tools/7zip/linux/7zz"
+chmod +x "build/linux/gillcube.x86_64" "build/linux/tools/7zip/linux/7zz"
 
 # The macOS app keeps its data in Application Support, so install_scripts travels inside the
 # package as one zip. Godot skips folders holding a .gdignore, which install_scripts has.
@@ -107,9 +107,9 @@ mkdir -p bundled
 
 echo "Exporting app to macOS..."
 mkdir -p build/macos
-rm -f build/macos/rombox-macos.zip
-"$GODOT_BIN" --headless --export-release "macOS" "build/macos/rombox-macos.zip"
-if [ ! -f build/macos/rombox-macos.zip ]; then
+rm -f build/macos/gillcube-macos.zip
+"$GODOT_BIN" --headless --export-release "macOS" "build/macos/gillcube-macos.zip"
+if [ ! -f build/macos/gillcube-macos.zip ]; then
     echo "macOS export produced no zip."
     exit 1
 fi

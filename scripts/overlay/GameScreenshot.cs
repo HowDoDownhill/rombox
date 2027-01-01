@@ -4,7 +4,7 @@ using System.IO;
 using System.Runtime.InteropServices;
 
 // Screenshot in the in-game menu: copies what the screen shows where the game's window is and
-// saves it as a PNG in RomBox's screenshots folder. Windows only. The overlay is moved off the
+// saves it as a PNG in GillCube's screenshots folder. Windows only. The overlay is moved off the
 // game first, so it isn't in the picture.
 public static class GameScreenshot
 {
@@ -82,13 +82,13 @@ public static class GameScreenshot
         return Image.CreateFromData(width, height, false, Image.Format.Rgba8, pixels);
     }
 
-    // screenshots/<system>/<game> <date and time>.png under RomBox's folder. Returns the path, or
+    // screenshots/<system>/<game> <date and time>.png under GillCube's folder. Returns the path, or
     // null when it couldn't be written.
-    public static string Save(Image image, string romBoxFolder, Game game)
+    public static string Save(Image image, string gillCubeFolder, Game game)
     {
         string system = SafeName(game?.System?.Slug ?? "other");
         string name = SafeName(game?.Name ?? "Game");
-        string folder = Path.Combine(romBoxFolder, "screenshots", system);
+        string folder = Path.Combine(gillCubeFolder, "screenshots", system);
         string path = Path.Combine(folder, $"{name} {DateTime.Now:yyyy-MM-dd HH-mm-ss}.png");
 
         try

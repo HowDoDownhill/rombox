@@ -28,13 +28,13 @@ echo Using Godot: %GODOT_BIN%
 
 echo Exporting app to Windows...
 if not exist build\windows mkdir build\windows
-for /d %%D in ("build\windows\data_rombox_*") do rmdir /s /q "%%D"
-"%GODOT_BIN%" --headless --export-release "Windows Desktop" "build\windows\rombox.exe"
+for /d %%D in ("build\windows\data_gillcube_*") do rmdir /s /q "%%D"
+"%GODOT_BIN%" --headless --export-release "Windows Desktop" "build\windows\gillcube.exe"
 if errorlevel 1 (
     echo Windows export failed.
     goto :fail
 )
-if not exist "build\windows\data_rombox_windows_x86_64\GodotSharp.dll" (
+if not exist "build\windows\data_gillcube_windows_x86_64\GodotSharp.dll" (
     echo Windows export produced no .NET assemblies.
     goto :fail
 )
@@ -46,20 +46,20 @@ xcopy "tools\7zip" "build\windows\tools\7zip" /E /I /Y /Q
 
 echo Exporting game to Linux...
 if not exist build\linux mkdir build\linux
-for /d %%D in ("build\linux\data_rombox_*") do rmdir /s /q "%%D"
-"%GODOT_BIN%" --headless --export-release "Linux Desktop" "build\linux\rombox.x86_64"
+for /d %%D in ("build\linux\data_gillcube_*") do rmdir /s /q "%%D"
+"%GODOT_BIN%" --headless --export-release "Linux Desktop" "build\linux\gillcube.x86_64"
 if errorlevel 1 (
     echo Linux export failed.
     goto :fail
 )
-if not exist "build\linux\data_rombox_linuxbsd_x86_64\GodotSharp.dll" (
+if not exist "build\linux\data_gillcube_linuxbsd_x86_64\GodotSharp.dll" (
     echo Linux export produced no .NET assemblies.
     goto :fail
 )
 
 echo Copying SDL to the Windows build...
 if exist "tools\sdl\windows\SDL3.dll" (
-    copy /y "tools\sdl\windows\SDL3.dll" "build\windows\data_rombox_windows_x86_64\SDL3.dll" >nul
+    copy /y "tools\sdl\windows\SDL3.dll" "build\windows\data_gillcube_windows_x86_64\SDL3.dll" >nul
 ) else (
     echo tools\sdl\windows is missing; this Windows build can only map controllers with an emulator's SDL3.dll.
 )
@@ -73,7 +73,7 @@ xcopy "tools\7zip" "build\linux\tools\7zip" /E /I /Y /Q
 :: The library goes beside the .NET assemblies, where .NET looks for it first, and its license
 :: files go in tools. It is kept out of git; tools\msquic\README.md says where it comes from.
 if exist "tools\msquic\linux\libmsquic.so.2" (
-    copy /y "tools\msquic\linux\libmsquic.so.2" "build\linux\data_rombox_linuxbsd_x86_64\libmsquic.so.2" >nul
+    copy /y "tools\msquic\linux\libmsquic.so.2" "build\linux\data_gillcube_linuxbsd_x86_64\libmsquic.so.2" >nul
     if not exist "build\linux\tools\msquic\linux" mkdir "build\linux\tools\msquic\linux"
     copy /y "tools\msquic\linux\*.txt" "build\linux\tools\msquic\linux\" >nul
 ) else (
@@ -95,13 +95,13 @@ if not exist "bundled\install_scripts.zip" (
 
 echo Exporting app to macOS...
 if not exist build\macos mkdir build\macos
-if exist "build\macos\rombox-macos.zip" del "build\macos\rombox-macos.zip"
-"%GODOT_BIN%" --headless --export-release "macOS" "build\macos\rombox-macos.zip"
+if exist "build\macos\gillcube-macos.zip" del "build\macos\gillcube-macos.zip"
+"%GODOT_BIN%" --headless --export-release "macOS" "build\macos\gillcube-macos.zip"
 if errorlevel 1 (
     echo macOS export failed.
     goto :fail
 )
-if not exist "build\macos\rombox-macos.zip" (
+if not exist "build\macos\gillcube-macos.zip" (
     echo macOS export produced no zip.
     goto :fail
 )

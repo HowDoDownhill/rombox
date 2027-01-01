@@ -158,7 +158,7 @@ public static class BiosUpdate
         return result;
     }
 
-    // The small file RomBox keeps beside each downloaded firmware file.
+    // The small file GillCube keeps beside each downloaded firmware file.
     public static async Task WriteConfigFileAsync(string biosFolder, string fileName)
     {
         string configPath = Path.Combine(biosFolder, $"{Path.GetFileNameWithoutExtension(fileName)}.config.json");

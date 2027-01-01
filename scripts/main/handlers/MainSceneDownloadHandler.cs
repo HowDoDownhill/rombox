@@ -367,7 +367,7 @@ public class MainSceneDownloadHandler
         return $".downloading-{game.Id}-";
     }
 
-    // What a closed or crashed RomBox left of an earlier download of this game.
+    // What a closed or crashed GillCube left of an earlier download of this game.
     private static void RemoveAbandonedDownloads(string systemFolder, Game game)
     {
         foreach (string abandonedFolder in System.IO.Directory.GetDirectories(systemFolder, StagingFolderPrefix(game) + "*"))
@@ -513,7 +513,7 @@ public class MainSceneDownloadHandler
         });
     }
 
-    // A local library keeps the archive where the user put it. Installing unpacks a copy into RomBox's folder.
+    // A local library keeps the archive where the user put it. Installing unpacks a copy into GillCube's folder.
     public void InstallLocalPcGame(Game game)
     {
         string archivePath = RomLocation.For(appInstance.configManager, game);
@@ -654,7 +654,7 @@ public class MainSceneDownloadHandler
         return game?.Name ?? DownloadProgressDisplay.DescribeEntryName(fileName);
     }
 
-    // A port's setup has its own message, an app update restarts RomBox, and an emulator's firmware
+    // A port's setup has its own message, an app update restarts GillCube, and an emulator's firmware
     // and cores are parts of its install.
     private bool AnnouncesItself(string fileName) =>
         localInstallNames.Contains(fileName) || fileName == VirtualPadDriverInstaller.DriverDisplayName ||

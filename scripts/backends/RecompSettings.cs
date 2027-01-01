@@ -46,14 +46,14 @@ public class RecompSetting
     public string TextFor(string value) => !IsYesNo ? value : value == "true" ? TrueText : FalseText;
 }
 
-// The settings list of a result file, and the player's picks, which RomBox keeps in
+// The settings list of a result file, and the player's picks, which GillCube keeps in
 // recomp-settings.json beside it so that a new build leaves them alone.
 public static class RecompSettings
 {
     public const string PicksFileName = "recomp-settings.json";
     private const int MostNumbers = 60;
 
-    // Reads the list. An entry RomBox can't use is left out: the game then has its own way.
+    // Reads the list. An entry GillCube can't use is left out: the game then has its own way.
     // inside gives the full path of a path in the file, or null when it leaves the recomp's folder.
     public static List<RecompSetting> Read(JsonArray list, Func<string, string> inside, string modeId = null)
     {

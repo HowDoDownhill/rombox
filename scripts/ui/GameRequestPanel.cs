@@ -17,7 +17,7 @@ public partial class GameRequestPanel : UiPanel
     private enum Page { Discover, Search, Detail, MyRequests }
 
     private const int SidebarWidth = 300;
-    // As tall as the bars on RomBox's other pages.
+    // As tall as the bars on GillCube's other pages.
     private const int BarHeight = 80;
     private const int RowCoverWidth = 176;
     private const int GridCoverWidth = 160;
@@ -25,7 +25,7 @@ public partial class GameRequestPanel : UiPanel
     private const int MaximumQueryLength = 60;
     private const int MaximumResults = 60;
     private const double TypingPause = 0.6;
-    // The actions X and Y are bound to on RomBox's game pages, for their glyphs in the bar of prompts.
+    // The actions X and Y are bound to on GillCube's game pages, for their glyphs in the bar of prompts.
     private const string DeleteAction = "DeleteGame";
     private const string SearchAction = "ToggleDownloadsPage";
 
@@ -36,7 +36,7 @@ public partial class GameRequestPanel : UiPanel
     // What the library holds now. Read each time the panel opens.
     public Func<LibraryGameIndex> Library;
     public Func<long, Task<string>> LibraryCoverPath;
-    // RomM slugs of the consoles RomBox can play on this computer.
+    // RomM slugs of the consoles GillCube can play on this computer.
     public Func<HashSet<string>> PlayableSystems;
     public string ArtDirectory;
 
@@ -602,7 +602,7 @@ public partial class GameRequestPanel : UiPanel
         return RequestableConsolesFor(game).Where(console => !held.Any(system => LibraryGameIndex.IsSameConsole(system, console.SendAs))).ToList();
     }
 
-    // The consoles RomBox can play this game on.
+    // The consoles GillCube can play this game on.
     public List<RequestConsoles.Console> ConsolesFor(RequestableGame game)
     {
         return RequestConsoles.Playable(game?.Platforms, playableSlugs);
@@ -619,7 +619,7 @@ public partial class GameRequestPanel : UiPanel
     // Whether the server can fetch the game for at least one of its consoles.
     public bool CanBeRequested(RequestableGame game) => RequestableConsolesFor(game).Count > 0;
 
-    // Whether RomBox can play the game: it's in the library, or it came out on a console RomBox plays.
+    // Whether GillCube can play the game: it's in the library, or it came out on a console GillCube plays.
     public bool CanPlay(RequestableGame game)
     {
         return game != null && (StateOf(game) == RequestState.InLibrary || ConsolesFor(game).Count > 0);
@@ -793,7 +793,7 @@ public partial class GameRequestPanel : UiPanel
         }
         catch (Exception exception)
         {
-            problem = exception is GameRequestsException ? exception.Message : "The request server sent something RomBox couldn't read.";
+            problem = exception is GameRequestsException ? exception.Message : "The request server sent something GillCube couldn't read.";
         }
 
         if (ticket != discoverLoad || !IsInstanceValid(this)) return;

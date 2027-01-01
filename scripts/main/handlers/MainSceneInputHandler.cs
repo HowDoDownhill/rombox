@@ -51,7 +51,7 @@ public class MainSceneInputHandler
     }
 
     // The buttons seen down while a game runs, last frame, for the log: when the hold to close
-    // never fires, this shows whether RomBox saw the buttons at all.
+    // never fires, this shows whether GillCube saw the buttons at all.
     private string buttonsSeenWhileGameRuns = "";
 
     private void LogButtonsSeenWhileGameRuns()
@@ -208,7 +208,7 @@ public class MainSceneInputHandler
 
         if (!ControllerSetupMethod.IsLaunchedThroughSteam)
         {
-            body.Append("\nIf you choose Steam Input, RomBox will add itself to Steam and reopen from there.\n");
+            body.Append("\nIf you choose Steam Input, GillCube will add itself to Steam and reopen from there.\n");
         }
 
         body.Append("\nYou can change this later in Settings > Input Settings.");

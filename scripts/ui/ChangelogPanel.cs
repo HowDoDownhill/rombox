@@ -1,7 +1,7 @@
 using Godot;
 using System.Collections.Generic;
 
-// RomBox's questions at start, before hosting and before an update. It is built like the questions in
+// GillCube's questions at start, before hosting and before an update. It is built like the questions in
 // OverlayHost: a title, the text, then the choices as rows.
 [GlobalClass]
 public partial class ChangelogPanel : UiPanel
@@ -109,7 +109,7 @@ public partial class ChangelogPanel : UiPanel
         AndroidCoreSetup,
         AndroidExitHint,
         SteamRestart,
-        // Before closing RomBox and Steam to write the Steam library entry again.
+        // Before closing GillCube and Steam to write the Steam library entry again.
         SteamEntryFix,
         SteamLaunchOffer,
         // Before hosting: guests' controllers need something this computer lacks.
@@ -121,7 +121,7 @@ public partial class ChangelogPanel : UiPanel
     public void ShowUpdate(string version, string releaseNotes)
     {
         string sanitizedNotes = EscapeMarkup(releaseNotes.Replace("\r", "").Replace("\b", ""));
-        ShowText(PromptSubject.ApplicationUpdate, $"[b]A new version ({version}) of RomBox is available.[/b]\n\nRelease Notes:\n{sanitizedNotes}");
+        ShowText(PromptSubject.ApplicationUpdate, $"[b]A new version ({version}) of GillCube is available.[/b]\n\nRelease Notes:\n{sanitizedNotes}");
         // Release notes can be longer than the window, so they scroll in a box of a set height.
         notesLabel.FitContent = false;
         notesLabel.CustomMinimumSize = new Vector2(ContentWidth, ReleaseNotesHeight);

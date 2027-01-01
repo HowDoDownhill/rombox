@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d3sxppfr0jnl1"
-path="res://.godot/imported/rombox.png-b0894b42a7bcb833b5b48e4915c976da.ctex"
+uid="uid://cvunbkdb0u7wt"
+path="res://.godot/imported/gillcube.svg-12a5e8fae924c8a626c270d8c4379cbb.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/icons/rombox.png"
-dest_files=["res://.godot/imported/rombox.png-b0894b42a7bcb833b5b48e4915c976da.ctex"]
+source_file="res://assets/icons/gillcube.svg"
+dest_files=["res://.godot/imported/gillcube.svg-12a5e8fae924c8a626c270d8c4379cbb.ctex"]
 
 [params]
 
@@ -38,3 +38,6 @@ process/hdr_as_srgb=false
 process/hdr_clamp_exposure=false
 process/size_limit=0
 detect_3d/compress_to=1
+svg/scale=1.0
+editor/scale_with_editor_scale=false
+editor/convert_colors_with_editor_theme=false

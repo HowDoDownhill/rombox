@@ -8,7 +8,7 @@ using System.Net;
 // block, and for games that start in an emulator whose meta.json has one. Every other game is
 // streamed from the host as always.
 //
-// The lobby's messages keep their shape, so a RomBox without this still joins streamed games:
+// The lobby's messages keep their shape, so a GillCube without this still joins streamed games:
 // the game selection names the port as its emulator ("lan:<port id>") with the recipe's match
 // value as the version, and the start message carries the key and the players' numbers in place of
 // the host's address. An emulator is announced as "lan:emulator:<name>".
@@ -104,7 +104,7 @@ public partial class MainSceneNetplayHandler
     // An installed port comes first, then the game's emulator, then a port the host still has to install.
     private (string Selection, string Match) FindLanSelection(Game game)
     {
-        IEnumerable<string> installed = game?.InstalledRecomps?.Where(port => port.InstalledByRomBox).Select(port => port.Id) ?? Enumerable.Empty<string>();
+        IEnumerable<string> installed = game?.InstalledRecomps?.Where(port => port.InstalledByGillCube).Select(port => port.Id) ?? Enumerable.Empty<string>();
         IEnumerable<string> available = game?.AvailableRecomps?.Select(port => port.Id) ?? Enumerable.Empty<string>();
 
         if (FindLanPort(installed) is (string, string) installedPort)
@@ -275,7 +275,7 @@ public partial class MainSceneNetplayHandler
 
         if (ReadEmulatorLan(emulatorName) is not EmulatorLan lan || (lan.Match ?? "") != appInstance.netplayLobby.RequiredEmulatorVersion)
         {
-            return "Has another version of RomBox";
+            return "Has another version of GillCube";
         }
 
         if (game == null)

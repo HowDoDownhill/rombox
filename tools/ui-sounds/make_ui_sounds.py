@@ -1,4 +1,4 @@
-"""Synthesises RomBox's interface sounds into assets/sounds/.
+"""Synthesises GillCube's interface sounds into assets/sounds/.
 
 Run from the repository root: python tools/ui-sounds/make_ui_sounds.py
 Each sound is a few sine partials under a fast envelope, so they stay short and quiet.

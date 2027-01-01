@@ -31,7 +31,7 @@ public class LocalGameInfo
 }
 
 // Identifies a local game by its file hash through Hasheous, for the publisher and year. Hasheous also
-// returns an AI-written description, which RomBox leaves out.
+// returns an AI-written description, which GillCube leaves out.
 // The hash leaves this machine only for the game the player stays on, one lookup at a time.
 public sealed class GameInfoScraper
 {
@@ -68,7 +68,7 @@ public sealed class GameInfoScraper
     private static HttpClient CreateClient()
     {
         var client = new HttpClient(HttpHandlers.Create()) { Timeout = TimeSpan.FromSeconds(30) };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("GillCube/1.0");
         return client;
     }
 

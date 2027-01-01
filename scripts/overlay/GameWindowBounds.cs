@@ -120,8 +120,8 @@ public static class GameWindowBounds
         }
     }
 
-    // True when the window in front belongs to RomBox itself.
-    public static bool RomBoxIsInFront()
+    // True when the window in front belongs to GillCube itself.
+    public static bool GillCubeIsInFront()
     {
         if (!OperatingSystem.IsWindows())
         {
@@ -144,7 +144,7 @@ public static class GameWindowBounds
         return OperatingSystem.IsWindows() && window != IntPtr.Zero && GetForegroundWindow() == window;
     }
 
-    // Gives the game its focus back when the menu closes. RomBox is the program in front then, so
+    // Gives the game its focus back when the menu closes. GillCube is the program in front then, so
     // Windows allows it.
     public static void GiveFocusTo(IntPtr gameWindow)
     {

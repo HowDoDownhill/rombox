@@ -693,8 +693,8 @@ public class EmulatorMeta
         public string FileName { get; set; }
     }
 
-    // The value RomBox writes for one of the emulator's settings at every start. Null for a setting
-    // the player chooses, or one RomBox leaves alone.
+    // The value GillCube writes for one of the emulator's settings at every start. Null for a setting
+    // the player chooses, or one GillCube leaves alone.
     public string FixedSettingValue(string configKey)
     {
         string operatingSystem = OS.GetName().ToLower();
@@ -980,7 +980,7 @@ public class EmulatorLan
     [JsonPropertyName("args")]
     public string Args { get; set; }
 
-    // The emulator plays through the XLink Kai program. RomBox stands in for it.
+    // The emulator plays through the XLink Kai program. GillCube stands in for it.
     [JsonPropertyName("uses_kai")]
     public bool UsesKai { get; set; }
 
@@ -1556,7 +1556,7 @@ public partial class EmulatorManager : Node
 
     private bool isOverlayShowing;
 
-    // The in-game overlay is a RomBox window, so RomBox draws again while it shows, even with a game running.
+    // The in-game overlay is a GillCube window, so GillCube draws again while it shows, even with a game running.
     public void SetOverlayShowing(bool showing)
     {
         isOverlayShowing = showing;
@@ -1816,7 +1816,7 @@ public partial class EmulatorManager : Node
         return null;
     }
 
-    // Whether RomBox can run this console's games itself: PC games directly, every other console
+    // Whether GillCube can run this console's games itself: PC games directly, every other console
     // in an emulator it knows how to install. A console with no emulator shows only through the
     // recomps of its games. The library, the game's details and the Play button all ask here.
     public bool HasEmulatorFor(string systemSlug)
@@ -1919,7 +1919,7 @@ public partial class EmulatorManager : Node
         return new List<string>();
     }
 
-    // Consoles RomBox can play here: mapped to an emulator that installs on this system, with a
+    // Consoles GillCube can play here: mapped to an emulator that installs on this system, with a
     // core for that console when the emulator is RetroArch.
     public HashSet<string> GetPlayableSystems()
     {
@@ -3365,7 +3365,7 @@ public partial class EmulatorManager : Node
         WantsPackages
     }
 
-    // Runs a port's setup step as an item in the downloads list. The rest of RomBox stays usable.
+    // Runs a port's setup step as an item in the downloads list. The rest of GillCube stays usable.
     // transfer is its item when it waited there for its turn.
     private async Task<(SetupEnd End, string Failure)> RunRecompSetup(Game game, RecompInstallRecord record, RecompLaunchPlan plan, DownloadManager.ExternalTransfer transfer)
     {
@@ -3450,7 +3450,7 @@ public partial class EmulatorManager : Node
         public string EntryName;
         public DownloadManager.ExternalTransfer Transfer;
 
-        // RomBox already tried to download what the build reads, so it isn't tried again.
+        // GillCube already tried to download what the build reads, so it isn't tried again.
         public bool TriedDownload;
     }
 
@@ -3618,7 +3618,7 @@ public partial class EmulatorManager : Node
     // The connection to the other players of a lobby, while the game that starts or runs uses it.
     public LanTunnel LanSession { get; set; }
 
-    private async Task LaunchRomBoxRecomp(Game game, RecompInstallRecord record, bool openLauncher)
+    private async Task LaunchGillCubeRecomp(Game game, RecompInstallRecord record, bool openLauncher)
     {
         try
         {
@@ -3627,7 +3627,7 @@ public partial class EmulatorManager : Node
 
             if (openLauncher && failure == null && plan?.Launcher == null)
             {
-                failure = $"RomBox couldn't find {record.ProjectName}'s launcher.";
+                failure = $"GillCube couldn't find {record.ProjectName}'s launcher.";
             }
 
             failure ??= plan == null ? null : await Task.Run(() => RecompSetup.WriteFiles(plan));
@@ -3679,7 +3679,7 @@ public partial class EmulatorManager : Node
                 if (failure == null && plan.Start == null)
                 {
                     plan = RecompSetup.Plan(appInstance.configManager, record, catalogEntry, game, out failure);
-                    failure ??= plan?.Start == null ? $"RomBox couldn't tell which program starts {record.ProjectName}." : null;
+                    failure ??= plan?.Start == null ? $"GillCube couldn't tell which program starts {record.ProjectName}." : null;
 
                     // Its settings files belong to the finished build, so they are written now.
                     failure ??= RecompSetup.WriteFiles(plan);
@@ -3712,7 +3712,7 @@ public partial class EmulatorManager : Node
 
             if (saveSync?.Blocked == true)
             {
-                LastRecompStartFailure = $"RomBox couldn't put the newer save of {game.Name} in place. Close anything that uses its saves and try again."
+                LastRecompStartFailure = $"GillCube couldn't put the newer save of {game.Name} in place. Close anything that uses its saves and try again."
                     + (saveSync.CanStartOnSecondTry ? " If that doesn't help, the game starts with the saves on this PC." : "");
                 return;
             }
@@ -3744,7 +3744,7 @@ public partial class EmulatorManager : Node
 
                 else
                 {
-                    GD.PrintErr($"[Recomps] {plan.Start.Follow} didn't appear within 90 seconds; RomBox tracks the launcher instead.");
+                    GD.PrintErr($"[Recomps] {plan.Start.Follow} didn't appear within 90 seconds; GillCube tracks the launcher instead.");
                 }
             }
 
@@ -3856,7 +3856,7 @@ public partial class EmulatorManager : Node
     private double secondsWaitingForRelaunch;
     private double secondsSinceRelaunchCheck;
 
-    // How long RomBox looks for the game's next process after one ends, before the session is over.
+    // How long GillCube looks for the game's next process after one ends, before the session is over.
     private const double RecompRelaunchWaitSeconds = 6.0;
 
     // True while a recomp that starts itself again is between two processes, or has just moved to
@@ -3898,7 +3898,7 @@ public partial class EmulatorManager : Node
         return secondsWaitingForRelaunch < RecompRelaunchWaitSeconds;
     }
 
-    // The port RomBox started that runs now, or null.
+    // The port GillCube started that runs now, or null.
     public string ActiveRecompId { get; private set; }
 
     // The port's folder while its own launcher is open. The session lasts as long as any program
@@ -4012,7 +4012,7 @@ public partial class EmulatorManager : Node
         }
     }
 
-    // Why the last recomp RomBox tried to start didn't start, in words for the player.
+    // Why the last recomp GillCube tried to start didn't start, in words for the player.
     public string LastRecompStartFailure { get; private set; }
 
     public string TakeRecompStartFailure()
@@ -4022,7 +4022,7 @@ public partial class EmulatorManager : Node
         return failure;
     }
 
-    // A recomp is its own program. One RomBox installed starts directly, so the session lasts as
+    // A recomp is its own program. One GillCube installed starts directly, so the session lasts as
     // long as the game's own process. One installed in RecompLauncher starts through its --play
     // process, which stays open until the game closes.
     private async Task LaunchRecomp(Game game, string recompId, bool openLauncher)
@@ -4033,7 +4033,7 @@ public partial class EmulatorManager : Node
 
         if (record != null)
         {
-            await LaunchRomBoxRecomp(game, record, openLauncher);
+            await LaunchGillCubeRecomp(game, record, openLauncher);
             return;
         }
 
@@ -4075,7 +4075,7 @@ public partial class EmulatorManager : Node
     }
 
     // Opens RecompLauncher's full-screen view, where recomps are found, installed and set up.
-    // RomBox's game folders are added to its scan list first, so it can offer the player's own copies.
+    // GillCube's game folders are added to its scan list first, so it can offer the player's own copies.
     public bool OpenRecompLauncher(string recompId = null)
     {
         if (IsEmulatorLaunching || IsEmulatorRunning)
@@ -4208,7 +4208,7 @@ public partial class EmulatorManager : Node
         return string.IsNullOrEmpty(emulatorMetadata.AndroidExitHint) ? DefaultAndroidExitHint : emulatorMetadata.AndroidExitHint;
     }
 
-    private const string DefaultAndroidExitHint = "Use the emulator's own menu to leave the game, then switch back to RomBox from Recents.";
+    private const string DefaultAndroidExitHint = "Use the emulator's own menu to leave the game, then switch back to GillCube from Recents.";
 
     public bool OpenEmulatorAppForSystem(string systemSlug)
     {
@@ -4460,7 +4460,7 @@ public partial class EmulatorManager : Node
 
     public DateTime ActiveSessionStart => activeSessionStart;
 
-    // True from launch until RomBox has noticed the game end and started its save upload.
+    // True from launch until GillCube has noticed the game end and started its save upload.
     public bool HasActiveSession => activeEmulatorProcess != null;
 
     public bool IsEmulatorRunning

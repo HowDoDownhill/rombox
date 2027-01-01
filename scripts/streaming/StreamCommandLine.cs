@@ -11,11 +11,11 @@ using System.Net;
 //   --stream-height=<lines>  with --stream-host: the tallest picture to send, such as 2160
 //                            (default 1080); width follows at 16:9
 //   --stream-encoder=<name>  with --stream-host: use this ffmpeg encoder, such as h264_vaapi or
-//                            libx264, in place of the one RomBox would pick
+//                            libx264, in place of the one GillCube would pick
 //   --stream-test-input      with --stream-join: send a made-up controller that presses A twice
 //                            a second and swings the left stick
 //   --stream-no-input        with --stream-join: send no controllers, for tests beside a real session
-//   --stream-window=<x,y,w,h> put the RomBox window there instead of full screen, for tests
+//   --stream-window=<x,y,w,h> put the GillCube window there instead of full screen, for tests
 public static class StreamCommandLine
 {
     private const string HostPrefix = "--stream-host=";

@@ -45,7 +45,7 @@ public class RequestArt
         return GetCachedAsync(url, BlurredWidth, true);
     }
 
-    // The game's cover: the server's own, or the one RomBox already has for a library game.
+    // The game's cover: the server's own, or the one GillCube already has for a library game.
     public async Task<Texture2D> GetCoverAsync(RequestableGame game, int maximumWidth)
     {
         if (game == null)

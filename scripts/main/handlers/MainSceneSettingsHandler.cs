@@ -364,7 +364,7 @@ public class MainSceneSettingsHandler
         }
     }
 
-    // The empty address box shows the address RomBox uses for it.
+    // The empty address box shows the address GillCube uses for it.
     private static string GameRequestsHostPlaceholder(ConfigManager config)
     {
         if (config.LibrarySource != LibrarySources.RomM)

@@ -1595,7 +1595,7 @@ public partial class MainSceneNetplayHandler
         lobbyView.ShowAction(CanStartHostedGame ? "Start Game" : DescribeWaiting(), CanStartHostedGame);
     }
 
-    // The host can start once every guest with RomBox is ready. Guests in a browser have nothing
+    // The host can start once every guest with GillCube is ready. Guests in a browser have nothing
     // to get ready, so a lobby with only browser guests can start as soon as one has joined.
     private bool CanStartHostedGame
     {

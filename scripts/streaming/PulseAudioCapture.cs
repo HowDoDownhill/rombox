@@ -109,7 +109,7 @@ public sealed class PulseAudioCapture : IStreamAudioCapture
     }
 
     // The number PulseAudio gave the sound the game is playing, or -1. The game may run as a
-    // child of the program RomBox started.
+    // child of the program GillCube started.
     //
     // A sound's entry names its owner in one of two ways. PulseAudio programs carry
     // application.process.id on the sound itself. Programs that speak to PipeWire directly carry

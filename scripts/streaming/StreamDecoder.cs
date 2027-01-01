@@ -18,7 +18,7 @@ public sealed class DecodedFrame
     public uint HostTimeMs;
 }
 
-// Decodes H.264 inside RomBox through FFmpeg's libavcodec. Each frame comes back from the call
+// Decodes H.264 inside GillCube through FFmpeg's libavcodec. Each frame comes back from the call
 // that sent it, with nothing held back for later frames.
 public sealed class StreamDecoder : IDisposable
 {

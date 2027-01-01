@@ -19,11 +19,11 @@ public class RecompRun
     public string WorkingDirectory { get; set; }
 
     // The file name of the game's own program, when the program started is a launcher that starts
-    // it and exits. RomBox then tracks that one, to know when play ends and to close it.
+    // it and exits. GillCube then tracks that one, to know when play ends and to close it.
     public string Follow { get; set; }
 
     // The programs that are the game, when it closes and starts itself again as a new process,
-    // as a game does that changes mode from its own menus. RomBox carries on with the new process
+    // as a game does that changes mode from its own menus. GillCube carries on with the new process
     // as the same play session.
     public List<string> RelaunchPrograms { get; } = new List<string>();
 }
@@ -68,7 +68,7 @@ public class RecompPart
     public string Note { get; set; }
 }
 
-// Everything RomBox does to start one installed recomp for one game, worked out from its setup
+// Everything GillCube does to start one installed recomp for one game, worked out from its setup
 // (family, manifest and recipe) before anything runs.
 public class RecompLaunchPlan
 {
@@ -129,7 +129,7 @@ public class RecompLaunchPlan
     public string GameModeId { get; set; }
     public string ResultFilePath { get; set; }
 
-    // False for a long setup step: once it has finished RomBox says the game is ready, and the
+    // False for a long setup step: once it has finished GillCube says the game is ready, and the
     // player presses Play to start it.
     public bool StartAfterPrepare { get; set; } = true;
 
@@ -186,13 +186,13 @@ public class RecompFileInput
     public bool Optional { get; set; }
     public List<string> Extensions { get; set; } = new List<string>();
 
-    // Setup exit codes that mean the file was no good. RomBox forgets it, so the next Play asks again.
+    // Setup exit codes that mean the file was no good. GillCube forgets it, so the next Play asks again.
     public List<string> RejectCodes { get; set; } = new List<string>();
 }
 
-// RomBox's recipe engine. It reads a recomp's setup and turns it into a launch plan: which program
+// GillCube's recipe engine. It reads a recomp's setup and turns it into a launch plan: which program
 // runs, with which arguments and environment, after which one-time setup step, and which files are
-// written first. It reads RecompLauncher's recomplauncher.json format plus RomBox's own additions:
+// written first. It reads RecompLauncher's recomplauncher.json format plus GillCube's own additions:
 //
 //   files  [{ "path": "{install}/portable.txt", "text": "", "when": "missing" | "always" }]
 //   place  [{ "from": "{input:game}", "to": "{install}/{rom_name}.z64", "convert": "z64" }]
@@ -205,7 +205,7 @@ public class RecompFileInput
 //   inputs [{ "id": "addons", "role": "dlc" }]  the dlc folder in the game's own folder
 //   inputs [{ "id": "keys", "role": "file", "title": "...", "text": "...", "label": "...",
 //             "extensions": [".keys"], "reject_codes": [12] }]
-//     a file the player chooses. RomBox keeps only where it is, and leaves that out of its logs
+//     a file the player chooses. GillCube keeps only where it is, and leaves that out of its logs
 //   {game_folder}  the game's own folder
 //   {tools}  the folder every build kit keeps its downloaded build tools in
 //   {release}  the installed release's tag
@@ -246,7 +246,7 @@ public static class RecompSetup
     // Ids a manifest gives the input that is the game itself.
     private static readonly HashSet<string> GameInputIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase) { "game", "rom", "disc", "disc1", "base", "iso" };
 
-    public const string NeedsGameFilesMessage = "It needs more of the game's files than RomBox can give it yet.";
+    public const string NeedsGameFilesMessage = "It needs more of the game's files than GillCube can give it yet.";
     public const string NeedsDownloadMessage = "Download the game first. The port reads your copy each time it starts.";
     public const string NeedsUpdateMessage = "It needs the game's title update, and your library doesn't have one beside the game.";
     public const string WrongUpdateMessage = "The title update beside the game in your library is a version it can't use.";
@@ -532,7 +532,7 @@ public static class RecompSetup
             if (manifest == null)
             {
                 Godot.GD.PrintErr($"[Recomps] {record.Id}: {manifestPath} can't be used: {problem}.");
-                failure = $"RomBox couldn't read what {record.ProjectName}'s build made. Remove the port and install it again.";
+                failure = $"GillCube couldn't read what {record.ProjectName}'s build made. Remove the port and install it again.";
                 return null;
             }
 
@@ -572,7 +572,7 @@ public static class RecompSetup
 
         if (programPath == null)
         {
-            failure = $"RomBox couldn't tell which program starts {record.ProjectName}.";
+            failure = $"GillCube couldn't tell which program starts {record.ProjectName}.";
             return null;
         }
 
@@ -796,7 +796,7 @@ public static class RecompSetup
     // The variables ports read to skip their own launcher.
     private static readonly string[] SkipLauncherVariables = { "RECOMPLAUNCHER", "RECOMPLAUNCHER_MODE", "RECOMPLAUNCHER_PAD" };
 
-    // A launcher RomBox can't start is left out, and the game starts as always.
+    // A launcher GillCube can't start is left out, and the game starts as always.
     private static void PlanLauncher(JsonObject launcher, RecompBuildManifest manifest, PlaceholderContext context, RecompInstallRecord record, RecompLaunchPlan plan)
     {
         string program = PickProgram(launcher["program"], plan.InstallFolder, record.ThroughProton);
@@ -977,7 +977,7 @@ public static class RecompSetup
 
         if (programPath == null)
         {
-            return $"RomBox couldn't find the program that sets up {record.ProjectName}.";
+            return $"GillCube couldn't find the program that sets up {record.ProjectName}.";
         }
 
         // What the step can't run without, such as the game and its title update. Each is checked
@@ -1114,7 +1114,7 @@ public static class RecompSetup
                     run.Arguments.Add(filled);
                     break;
 
-                // An argument for something optional RomBox doesn't have is left out. When it is a
+                // An argument for something optional GillCube doesn't have is left out. When it is a
                 // value on its own, the flag before it goes too.
                 case FillOutcome.LeaveOut:
                     if (text.Trim().StartsWith("{") && run.Arguments.Count > 0)
@@ -1181,9 +1181,9 @@ public static class RecompSetup
         return run;
     }
 
-    // The game's own program, once the launcher RomBox started has started it: a process of the
+    // The game's own program, once the launcher GillCube started has started it: a process of the
     // followed name running from inside the install folder. Null when none appears in time, and
-    // RomBox keeps tracking the launcher.
+    // GillCube keeps tracking the launcher.
     public static System.Diagnostics.Process FindFollowedProcess(System.Diagnostics.Process launcher, string follow, string installFolder, TimeSpan timeout)
     {
         string name = Path.GetFileNameWithoutExtension(follow);
@@ -1211,7 +1211,7 @@ public static class RecompSetup
 
                 catch (Exception exception) when (exception is System.ComponentModel.Win32Exception || exception is InvalidOperationException)
                 {
-                    // A process RomBox can't read the path of, such as one running under Wine, is taken by its name.
+                    // A process GillCube can't read the path of, such as one running under Wine, is taken by its name.
                     return candidate;
                 }
             }
@@ -1240,7 +1240,7 @@ public static class RecompSetup
 
                 catch (Exception exception) when (exception is System.ComponentModel.Win32Exception || exception is InvalidOperationException)
                 {
-                    // A process that ended meanwhile, or one RomBox can't read.
+                    // A process that ended meanwhile, or one GillCube can't read.
                 }
             }
         }
@@ -1527,7 +1527,7 @@ public static class RecompSetup
             {
                 context.GameInputs.Add(id);
 
-                // The recomp wants the disc unpacked into its folder first. RomBox can't do that yet.
+                // The recomp wants the disc unpacked into its folder first. GillCube can't do that yet.
                 if (input["extract"] != null || input["into"] != null)
                 {
                     context.UnpackedInputs.Add(id);
@@ -1571,7 +1571,7 @@ public static class RecompSetup
 
         if (chosen == null)
         {
-            failure = $"RomBox couldn't tell which of its games {game?.Name} is.";
+            failure = $"GillCube couldn't tell which of its games {game?.Name} is.";
             return null;
         }
 
@@ -1774,7 +1774,7 @@ public static class RecompSetup
 
         if (InsideFolder(context.InstallFolder, path) == null)
         {
-            Godot.GD.Print($"[Recomps] leaving {path} alone: RomBox only writes inside the recomp's own folder.");
+            Godot.GD.Print($"[Recomps] leaving {path} alone: GillCube only writes inside the recomp's own folder.");
             return null;
         }
 
@@ -2008,7 +2008,7 @@ public static class RecompSetup
         catch (Exception exception)
         {
             Godot.GD.PrintErr($"[Recomps] setting up {plan.Record.Id} failed: {exception.Message}");
-            return $"RomBox couldn't set up {plan.Record.ProjectName}'s files.";
+            return $"GillCube couldn't set up {plan.Record.ProjectName}'s files.";
         }
     }
 
@@ -2020,7 +2020,7 @@ public static class RecompSetup
     // Every line the step prints goes to output, for the screen, and to setup-output.log in the
     // recomp's data folder.
     // A setup step that needs packages the system lacks prints ">> packages NAME NAME" and ends with
-    // this code, and RomBox asks the player. After a yes the step runs again with InstallPackagesVariable.
+    // this code, and GillCube asks the player. After a yes the step runs again with InstallPackagesVariable.
     private const int PackagesExitCode = 13;
     private const string AsksPackagesVariable = "ROMBOX_ASKS_PACKAGES";
     private const string InstallPackagesVariable = "ROMBOX_INSTALL_PACKAGES";
@@ -2201,7 +2201,7 @@ public static class RecompSetup
 
     private static volatile Process runningPrepare;
 
-    // Stops a setup step that is still running, with every program it started. RomBox does this
+    // Stops a setup step that is still running, with every program it started. GillCube does this
     // when it closes; a build kit carries on from where it stopped at the next Play.
     public static void StopRunningPrepare()
     {
@@ -2279,7 +2279,7 @@ public static class RecompSetup
             startInfo.CreateNoWindow = true;
         }
 
-        // RomBox may have been started with these itself.
+        // GillCube may have been started with these itself.
         foreach (string name in SkipLauncherVariables)
         {
             startInfo.Environment.Remove(name);
@@ -2299,7 +2299,7 @@ public static class RecompSetup
     {
         Filled,
 
-        // The text is for something optional RomBox doesn't have, and is left out.
+        // The text is for something optional GillCube doesn't have, and is left out.
         LeaveOut,
 
         // The text needs something the recomp can't do without.
@@ -2359,7 +2359,7 @@ public static class RecompSetup
         }
     }
 
-    // Fills placeholders with paths as RomBox reads them, which under Proton differ from the ones the
+    // Fills placeholders with paths as GillCube reads them, which under Proton differ from the ones the
     // recomp is given.
     private static string FillLocal(string text, PlaceholderContext context, out FillOutcome outcome, out string reason)
     {
@@ -2486,7 +2486,7 @@ public static class RecompSetup
                     {
                         if (context.UnpackedInputs.Contains(id))
                         {
-                            Mark(FillOutcome.Fails, "It needs the game unpacked into its folder, which RomBox can't do yet.");
+                            Mark(FillOutcome.Fails, "It needs the game unpacked into its folder, which GillCube can't do yet.");
                             return match.Value;
                         }
 

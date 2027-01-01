@@ -1,18 +1,18 @@
 # Game requests (trial, 2026-12-18)
 
-Players ask for games the library doesn't have. RomBox sends the request to **GG Requestz**, a
+Players ask for games the library doesn't have. GillCube sends the request to **GG Requestz**, a
 request server with its own accounts and approvals. An approved request goes from GG Requestz to
 **ROMarr**, which searches Prowlarr, downloads with qBittorrent or SABnzbd, and imports the game.
-RomBox never talks to ROMarr: ROMarr's key gives full control of it.
+GillCube never talks to ROMarr: ROMarr's key gives full control of it.
 
-## In RomBox
+## In GillCube
 
-- **Nothing to type.** With a RomM library, RomBox finds the request server and signs in by
+- **Nothing to type.** With a RomM library, GillCube finds the request server and signs in by
   itself. See "Setting itself up" below.
 - **Settings > Game Requests:** the request server's address and the player's account on it. All
   three boxes can stay empty. Anything typed is saved in `config.cfg` under `[Requests]` and is
   used as typed.
-- **Request a Game** (start menu, Library group) shows once RomBox has an address and a login,
+- **Request a Game** (start menu, Library group) shows once GillCube has an address and a login,
   typed or found. It opens a full-screen
   panel laid out like the Overseerr and Jellyseerr request apps, with a sidebar of three pages:
   - **Discover:** a search bar over rows of covers. "Your Requests", "Popular", "New Releases" and
@@ -36,7 +36,7 @@ RomBox never talks to ROMarr: ROMarr's key gives full control of it.
   button.
 - The request server names consoles the way IGDB does. `scripts/backends/RequestConsoles.cs` turns
   those names into RomM slugs, for every console in the emulator map, and holds the name each
-  console is sent under. "Nintendo 3DS" and "New Nintendo 3DS" both count as RomBox's
+  console is sent under. "Nintendo 3DS" and "New Nintendo 3DS" both count as GillCube's
   `new-nintendo-3ds`. "TurboGrafx-16/PC Engine" is sent as "TurboGrafx-16", the name ROMarr knows.
   The consoles RetroArch gained later (Famicom Disk System, PC Engine CD, SuperGrafx, Neo Geo CD,
   CD-i, Amiga CD32, Odyssey 2, Videopac G7400, MS-DOS and the home computers) are sent under
@@ -57,7 +57,7 @@ RomBox never talks to ROMarr: ROMarr's key gives full control of it.
 
 Both steps apply to a library that comes from RomM. A local library uses what is typed in Settings.
 
-**The address.** When the Request Server box is empty, RomBox asks the RomM server:
+**The address.** When the Request Server box is empty, GillCube asks the RomM server:
 
 ```
 GET <RomM address>/.well-known/rombox.json
@@ -70,13 +70,13 @@ The server admin puts this file beside RomM, served at exactly that path:
 ```
 
 - `requests_url` is the request server's full address, starting with `http://` or `https://`.
-- RomBox asks when the main screen opens, when the start menu opens and when Settings > Game
-  Requests opens. An answer is kept until RomBox closes and is never written to `config.cfg`.
-- A typed address always wins, and RomBox then skips the question.
+- GillCube asks when the main screen opens, when the start menu opens and when Settings > Game
+  Requests opens. An answer is kept until GillCube closes and is never written to `config.cfg`.
+- A typed address always wins, and GillCube then skips the question.
 - When the file is missing, is something other than that JSON, or the server can't be reached,
-  game requests stay "Not set up" and Request a Game stays hidden. RomBox asks again the next time
+  game requests stay "Not set up" and Request a Game stays hidden. GillCube asks again the next time
   one of those screens opens, at most once every 30 seconds. A RomM server answers an unknown path
-  with its own web page; RomBox reads that as "no file".
+  with its own web page; GillCube reads that as "no file".
 - With Caddy in front of RomM, one way to serve it:
 
   ```
@@ -91,13 +91,13 @@ The server admin puts this file beside RomM, served at exactly that path:
   }
   ```
 
-**The login.** When the Username and Password boxes are both empty, RomBox signs in to the request
+**The login.** When the Username and Password boxes are both empty, GillCube signs in to the request
 server with the RomM username and password it already has (`[RomM] Username` and `Password`). This
 needs the request server to hold the same accounts as RomM.
 
-- A typed username or password always wins. With either box filled in, RomBox uses the two boxes
+- A typed username or password always wins. With either box filled in, GillCube uses the two boxes
   as typed.
-- RomBox's RomM sign-in always stores a username and password next to the API key. A `config.cfg`
+- GillCube's RomM sign-in always stores a username and password next to the API key. A `config.cfg`
   holding only an API key has no password to offer, so the player types a login in Settings.
 - When the request server turns the RomM login down, the message asks the player to type their
   request account in Settings.
@@ -122,21 +122,21 @@ itself. It reads:
 
 Games carry `cover_url`, `summary`, `genres`, `platforms`, `release_date` and `rating`. Only the
 single-game endpoint adds `screenshots`, `companies` and `game_modes`. The request list has no
-IGDB id or cover. RomBox writes the id into the request's description, "Requested from RomBox
+IGDB id or cover. GillCube writes the id into the request's description, "Requested from GillCube
 (IGDB 673)", and reads it back from there. A request without one is found by searching its exact
-name. RomBox looks up three at a time.
-A request sent from RomBox includes the game's details in `game_data`, which fills the server's
+name. GillCube looks up three at a time.
+A request sent from GillCube includes the game's details in `game_data`, which fills the server's
 own game list.
 
 Pictures are kept in `assets/requests/` (at most 600 files, the oldest go first). Pictures on any
 site other than the request server and IGDB are skipped. A Recently Added game whose cover lives
-on another site shows the cover RomBox already has for it, when the library comes from RomM.
+on another site shows the cover GillCube already has for it, when the library comes from RomM.
 
 GG Requestz has no list of upcoming games, so there is no "Coming Soon" row.
 
-### Keeping the server to RomBox's consoles
+### Keeping the server to GillCube's consoles
 
-RomBox only offers its own consoles, but GG Requestz's website lets anyone request any console,
+GillCube only offers its own consoles, but GG Requestz's website lets anyone request any console,
 and ROMarr downloads whatever it is sent:
 
 - GG Requestz has no console list. A request's `platforms` is stored as sent. The only gate is
@@ -169,5 +169,5 @@ GG Requestz and ROMarr run beside RomM, each as its own service.
 
 - Requests from outside the home network need GG Requestz behind HTTPS (a DNS record and a Caddy
   site).
-- Games whose files were removed stay in RomM marked missing. RomBox could offer "Request again".
+- Games whose files were removed stay in RomM marked missing. GillCube could offer "Request again".
 - Moving imports from the test folder into the RomM library.

@@ -86,7 +86,7 @@ public static class RecompLibrary
         var installedById = new Dictionary<CatalogRecomp, InstalledRecomp>();
         var installedIds = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
-        // RomBox's own installs come first; a recomp installed both ways is started from RomBox's copy.
+        // GillCube's own installs come first; a recomp installed both ways is started from GillCube's copy.
         var installedRecomps = RecompInstaller.ReadInstalled(appInstance.configManager)
             .Select(record => new InstalledRecomp
             {
@@ -94,13 +94,13 @@ public static class RecompLibrary
                 ProjectName = record.ProjectName,
                 GameName = record.GameName,
                 Origin = record.Origin,
-                InstalledByRomBox = true,
+                InstalledByGillCube = true,
                 ReleaseTag = record.ReleaseTag
             })
             .ToList();
 
-        var romBoxIds = new HashSet<string>(installedRecomps.Select(installed => installed.Id), StringComparer.OrdinalIgnoreCase);
-        installedRecomps.AddRange(RecompLauncher.ReadInstalledRecomps(appInstance.configManager).Where(installed => !romBoxIds.Contains(installed.Id)));
+        var gillCubeIds = new HashSet<string>(installedRecomps.Select(installed => installed.Id), StringComparer.OrdinalIgnoreCase);
+        installedRecomps.AddRange(RecompLauncher.ReadInstalledRecomps(appInstance.configManager).Where(installed => !gillCubeIds.Contains(installed.Id)));
 
         foreach (InstalledRecomp installed in installedRecomps)
         {
@@ -118,7 +118,7 @@ public static class RecompLibrary
                 installed.ProjectName = entry.ProjectName;
             }
 
-            installed.UpdateTo = installed.InstalledByRomBox
+            installed.UpdateTo = installed.InstalledByGillCube
                 && !string.IsNullOrEmpty(entry.ReleaseTag)
                 && !string.Equals(entry.ReleaseTag, installed.ReleaseTag, StringComparison.Ordinal)
                 && RecompInstaller.CanInstall(entry)

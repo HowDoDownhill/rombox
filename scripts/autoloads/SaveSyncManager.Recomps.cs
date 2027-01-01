@@ -362,7 +362,7 @@ public partial class SaveSyncManager
         return reached;
     }
 
-    // Upload Saves Now. The session's note stays, so the saves still go up if RomBox closes before the game.
+    // Upload Saves Now. The session's note stays, so the saves still go up if GillCube closes before the game.
     private async Task<UploadDuringPlayOutcome> UploadRecompDuringPlay(Game game, DateTime sessionStart)
     {
         RecompSaves recompSaves = RecompSaves.For(appInstance.configManager, game.SaveRecompId);
@@ -387,7 +387,7 @@ public partial class SaveSyncManager
         return savesUploadedLastTime > 0 ? UploadDuringPlayOutcome.Uploaded : UploadDuringPlayOutcome.NothingNew;
     }
 
-    // Each recomp's running session is noted in its own data folder, so copies of RomBox and other
+    // Each recomp's running session is noted in its own data folder, so copies of GillCube and other
     // games never touch it. It is deleted once the saves are on RomM.
     private string RecompSessionPath(string recompId) => Path.Combine(RecompInstaller.DataFolder(appInstance.configManager, recompId), "save-sync-session.json");
 
@@ -430,7 +430,7 @@ public partial class SaveSyncManager
         }
     }
 
-    // The saves of recomps RomBox was closed during. Their rules come from the recomp catalog. On a
+    // The saves of recomps GillCube was closed during. Their rules come from the recomp catalog. On a
     // server that offers no recomps they wait until the player is back on one that does.
     private async Task UploadRecompSessionsLeftBehind()
     {
@@ -477,7 +477,7 @@ public partial class SaveSyncManager
                 return;
             }
 
-            GD.Print($"[Saves] RomBox closed during {session.GameName} last time. Checking the saves it left.");
+            GD.Print($"[Saves] GillCube closed during {session.GameName} last time. Checking the saves it left.");
             var game = new Game { Id = session.GameId, Name = session.GameName, SaveRecompId = recompId, System = new GameSystem { Slug = session.SystemSlug } };
 
             // A start that stopped waiting for this upload has noted its own session by now.
@@ -494,7 +494,7 @@ public partial class SaveSyncManager
 
         catch (Exception uploadFailure)
         {
-            GD.PrintErr($"[Saves] could not upload the saves {recompId} left last time. RomBox tries again later: {uploadFailure.Message}");
+            GD.PrintErr($"[Saves] could not upload the saves {recompId} left last time. GillCube tries again later: {uploadFailure.Message}");
         }
     }
 }

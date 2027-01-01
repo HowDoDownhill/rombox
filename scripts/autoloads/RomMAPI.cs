@@ -229,7 +229,7 @@ public partial class RomMAPI : Node
     }
 
     // What every request for games asks for: each game's files, and none of the bulky details
-    // RomBox doesn't read.
+    // GillCube doesn't read.
     public const string GameListOptions = "with_files=true&with_provider_metadata=false&with_char_index=false&with_filter_values=false";
 
     // The server's clock when it last answered GetSystemsAsync, from the Date header.

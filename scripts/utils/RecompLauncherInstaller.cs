@@ -5,7 +5,7 @@ using System.Linq;
 using System.Text.Json;
 using System.Threading.Tasks;
 
-// Puts RecompLauncher inside RomBox's own folder as a portable copy: the program, a marker file
+// Puts RecompLauncher inside GillCube's own folder as a portable copy: the program, a marker file
 // that tells it to keep its data beside itself, and nothing in the user's profile.
 public static class RecompLauncherInstaller
 {
@@ -26,22 +26,22 @@ public static class RecompLauncherInstaller
     private static System.Net.Http.HttpClient CreateHttpClient()
     {
         var client = new System.Net.Http.HttpClient();
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("GillCube/1.0");
         return client;
     }
 
     public static bool IsSupportedHere => OperatingSystem.IsWindows() || OperatingSystem.IsLinux();
 
-    public static bool HasCopyInsideRomBox(ConfigManager configManager)
+    public static bool HasCopyInsideGillCube(ConfigManager configManager)
     {
         string executablePath = RecompLauncher.FindExecutable(configManager);
         return executablePath != null && IsInside(executablePath, RecompLauncher.ManagedInstallDirectory(configManager));
     }
 
-    // A copy installed on this computer the usual way, which could be moved into RomBox.
-    public static bool CanMoveIntoRomBox(ConfigManager configManager)
+    // A copy installed on this computer the usual way, which could be moved into GillCube.
+    public static bool CanMoveIntoGillCube(ConfigManager configManager)
     {
-        return OperatingSystem.IsWindows() && !HasCopyInsideRomBox(configManager) && RecompLauncher.FindExecutable(configManager) != null;
+        return OperatingSystem.IsWindows() && !HasCopyInsideGillCube(configManager) && RecompLauncher.FindExecutable(configManager) != null;
     }
 
     private static bool IsInside(string path, string folder)
@@ -51,7 +51,7 @@ public static class RecompLauncherInstaller
         return fullPath.StartsWith(fullFolder, StringComparison.OrdinalIgnoreCase);
     }
 
-    // Downloads the newest RecompLauncher from its GitHub releases into RomBox's folder.
+    // Downloads the newest RecompLauncher from its GitHub releases into GillCube's folder.
     public static async Task<(bool Succeeded, string Error)> InstallAsync(AppInstance appInstance, Action<string> reportStatus)
     {
         ConfigManager configManager = appInstance.configManager;
@@ -155,10 +155,10 @@ public static class RecompLauncherInstaller
         });
     }
 
-    // Copies a RecompLauncher installed the usual way into RomBox's folder, with what it remembers:
+    // Copies a RecompLauncher installed the usual way into GillCube's folder, with what it remembers:
     // its library, settings, covers and save copies. Installed recomps stay where they are and keep
     // working. The old copy is left in place.
-    public static (bool Succeeded, string Error) MoveIntoRomBox(ConfigManager configManager)
+    public static (bool Succeeded, string Error) MoveIntoGillCube(ConfigManager configManager)
     {
         if (RecompLauncher.IsRunning())
         {
@@ -184,7 +184,7 @@ public static class RecompLauncherInstaller
             {
                 CopyData(sourceDataDirectory, Path.Combine(managedDirectory, "data"), true);
 
-                // The list of recomps is kept, so RomBox can match games before the launcher is next opened.
+                // The list of recomps is kept, so GillCube can match games before the launcher is next opened.
                 string catalogFilePath = Path.Combine(sourceDataDirectory, "cache", "pc-catalog.json");
 
                 if (File.Exists(catalogFilePath))

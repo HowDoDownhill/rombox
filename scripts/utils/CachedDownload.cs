@@ -5,7 +5,7 @@ using System.Net.Http;
 using System.Net.Http.Headers;
 using System.Threading.Tasks;
 
-// A file RomBox keeps a copy of and asks for again now and then, such as the recomp catalog. The
+// A file GillCube keeps a copy of and asks for again now and then, such as the recomp catalog. The
 // server's ETag is kept beside the copy, so asking for an unchanged file costs a few bytes, and the
 // time of the last ask is kept in a .checked file so an unchanged copy keeps its own date.
 public static class CachedDownload

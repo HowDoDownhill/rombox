@@ -1,4 +1,4 @@
-# RomBox's recomp list, published to gh-pages where RomBox downloads it.
+# GillCube's recomp list, published to gh-pages where GillCube downloads it.
 #
 #   publish  four times a day, and on every push to main that touches a listing or recipe:
 #            rebuilds recomps/index.json, asking GitHub about 450 recomps a run (new ones first,
@@ -9,16 +9,16 @@
 #            whose files came back clean.
 #   sync     nightly: lists everything new on RecompLauncher's published list straight onto main
 #            (decided 2026-12-18). Only files that pass the virus check are offered.
-#   discover nightly after sync, and when a request issue is opened: RomBox's own search for
+#   discover nightly after sync, and when a request issue is opened: GillCube's own search for
 #            recomps not listed yet, kept in one draft pull request. Nothing it finds is listed
 #            until a person merges it.
-# RomBox offers a recomp once its fork is finished (decided 2026-12-20). web/recomps/offered.json
-# names those. publish.sh writes the full list to recomps/index-full.json and the list RomBox
+# GillCube offers a recomp once its fork is finished (decided 2026-12-20). web/recomps/offered.json
+# names those. publish.sh writes the full list to recomps/index-full.json and the list GillCube
 # downloads to recomps/index.json, where every other recomp is listed without a download.
 # publish and scan read the full list from the gh-pages branch itself. The published copy can be up to
 # 10 minutes old, and a run that started from an old copy put back what the run before it changed.
 #
-# Secrets: VT_API_KEY (VirusTotal; without it files stay unchecked and RomBox won't install them),
+# Secrets: VT_API_KEY (VirusTotal; without it files stay unchecked and GillCube won't install them),
 # TWITCH_CLIENT_ID and TWITCH_CLIENT_SECRET (IGDB guesses; optional), GITLAB_TOKEN (raises GitLab's
 # rate limit; optional, public projects read without it).
 # Variable: SCAN_FIRST, recomp ids separated by spaces, whose files are looked up first (optional).

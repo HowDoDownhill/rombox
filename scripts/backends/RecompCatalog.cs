@@ -46,7 +46,7 @@ public enum RecompRomCheck
     // The recomp accepts this copy.
     Accepted,
 
-    // Either the recomp does not say which copies it accepts, or RomBox has no checksum for the copy.
+    // Either the recomp does not say which copies it accepts, or GillCube has no checksum for the copy.
     Unknown,
 
     // The recomp names the copies it accepts, and this is none of them.
@@ -85,7 +85,7 @@ public class CatalogRecomp
     // Offered by the player's own server, which also holds its files. See ServerRecomps.
     public bool FromServer { get; set; }
 
-    // What is known to go wrong in a recomp that didn't pass RomBox's tests, in a sentence for the
+    // What is known to go wrong in a recomp that didn't pass GillCube's tests, in a sentence for the
     // player. Null for a recomp that passed. See ConfigManager.ShowExperimentalRecomps.
     public string KnownProblems { get; set; }
 
@@ -95,7 +95,7 @@ public class CatalogRecomp
     // entry, so a port played on Windows can still be untested on Linux.
     public bool IsUntested { get; set; }
 
-    // Reads only Xbox controllers (XInput), so a mapping made in RomBox does nothing in it.
+    // Reads only Xbox controllers (XInput), so a mapping made in GillCube does nothing in it.
     public bool XboxControllersOnly { get; set; }
 
     // IGDB ids of the games this recomp plays. Most recomps play one game; a few play several.
@@ -138,7 +138,7 @@ public class CatalogRecomp
             .Where(checksum => checksum != null)
             .ToList();
 
-        // RomBox's recipe for the recomp, when it lists copies, knows better than the manifest.
+        // GillCube's recipe for the recomp, when it lists copies, knows better than the manifest.
         List<RecompAcceptedDump> acceptedDumps = RecompRecipes.AcceptedDumps(Id) ?? AcceptedDumps;
 
         if (acceptedDumps.Count > 0 && fileChecksums.Count > 0)
@@ -206,12 +206,12 @@ public class CatalogRecomp
     public bool RunsHere => Systems.Contains(RecompCatalog.CurrentOperatingSystem);
 }
 
-// The list of recomps that exist, synced from the catalog RecompLauncher publishes. RomBox uses its
+// The list of recomps that exist, synced from the catalog RecompLauncher publishes. GillCube uses its
 // download and setup details and leaves out its artwork: a recomp shows the art of the game it
 // converts, from the player's own library.
 public static class RecompCatalog
 {
-    // RomBox's own list, built by tools/recomps/build_index.py and published to gh-pages.
+    // GillCube's own list, built by tools/recomps/build_index.py and published to gh-pages.
     private const string CatalogUrl = "https://howdodownhill.github.io/rombox/recomps/index.json";
     private const string CatalogFileName = "index.json";
 
@@ -249,7 +249,7 @@ public static class RecompCatalog
     private static HttpClient CreateHttpClient()
     {
         var client = new HttpClient(HttpHandlers.CreateForApi()) { Timeout = TimeSpan.FromMinutes(5) };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("GillCube/1.0");
         return client;
     }
 
@@ -258,7 +258,7 @@ public static class RecompCatalog
         return Path.Combine(RecompInstallDirectory(configManager), "_catalog");
     }
 
-    // Where RomBox keeps the recomps it installs, one folder each, and its copy of the catalog.
+    // Where GillCube keeps the recomps it installs, one folder each, and its copy of the catalog.
     public static string RecompInstallDirectory(ConfigManager configManager)
     {
         return Path.Combine(configManager.ApplicationRootDirectory, "recomps");
@@ -509,8 +509,8 @@ public static class RecompCatalog
             }
         }
 
-        // Files a recomp's setup needs a newer RomBox for are listed under newer_files, with the
-        // version they need, so an older RomBox doesn't offer them.
+        // Files a recomp's setup needs a newer GillCube for are listed under newer_files, with the
+        // version they need, so an older GillCube doesn't offer them.
         string neededVersion = ReadString(appElement, "needs_rombox");
         string filesKey = neededVersion == null ? "files" : AppUpdater.IsAtLeast(neededVersion) ? "newer_files" : null;
 

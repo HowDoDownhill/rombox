@@ -6,7 +6,7 @@ using System.Net;
 
 // The guests who joined from a web page. They can connect before a game is running: a lobby
 // opens this when hosting starts, lists who has joined, and hands it to the stream once the game
-// starts. From then on each browser is a guest like any other, sending the same packets a RomBox
+// starts. From then on each browser is a guest like any other, sending the same packets a GillCube
 // guest sends by UDP and receiving the same picture and sound.
 public sealed class StreamBrowserGuests : IDisposable
 {

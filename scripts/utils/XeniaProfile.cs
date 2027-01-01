@@ -26,10 +26,10 @@ public static class XeniaProfile
     private const string NoProfileXuid = "0000000000000000";
 
     // An offline XUID in the range Xenia generates (0xE03 << 52, low 31 bits free). Every copy of
-    // RomBox makes the same one, so save headers name the same profile on each machine.
-    private const ulong RomBoxXuid = 0xE030000052424F58;
+    // GillCube makes the same one, so save headers name the same profile on each machine.
+    private const ulong GillCubeXuid = 0xE030000052424F58;
 
-    private const string DefaultGamertag = "RomBox";
+    private const string DefaultGamertag = "GillCube";
     private const int MaxGamertagLength = 15;
     private static readonly Regex ValidGamertag = new Regex("^[A-Za-z][A-Za-z0-9]*( [A-Za-z0-9]+)*$", RegexOptions.Compiled);
     private static readonly Regex XuidFolderName = new Regex("^[0-9A-F]{16}$", RegexOptions.Compiled);
@@ -63,11 +63,11 @@ public static class XeniaProfile
             }
 
             List<string> profiles = FindProfiles(contentDirectory);
-            string chosenXuid = profiles.Contains(RomBoxXuid.ToString("X16")) ? RomBoxXuid.ToString("X16") : profiles.FirstOrDefault();
+            string chosenXuid = profiles.Contains(GillCubeXuid.ToString("X16")) ? GillCubeXuid.ToString("X16") : profiles.FirstOrDefault();
 
             if (chosenXuid == null)
             {
-                chosenXuid = RomBoxXuid.ToString("X16");
+                chosenXuid = GillCubeXuid.ToString("X16");
                 string gamertag = GamertagFrom(preferredGamertag);
                 CreateProfile(contentDirectory, chosenXuid, gamertag);
                 GD.Print($"[Xenia] made the profile {gamertag} ({chosenXuid}).");

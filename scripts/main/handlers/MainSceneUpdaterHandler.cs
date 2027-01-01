@@ -76,7 +76,7 @@ public class MainSceneUpdaterHandler
         }
     }
 
-    private string UpdateTitle => $"RomBox {pendingUpdateVersion}";
+    private string UpdateTitle => $"GillCube {pendingUpdateVersion}";
 
     private const string UpdateMessageKey = "rombox update";
     private const float RestartNoticeSeconds = 3.0f;
@@ -87,13 +87,13 @@ public class MainSceneUpdaterHandler
         || appInstance.downloadManager.HasUnfinishedTransfers
         || appInstance.netplayLobby?.IsInLobby == true;
 
-    // The player can use RomBox while the update downloads, so a game or another download may be
+    // The player can use GillCube while the update downloads, so a game or another download may be
     // running when it is done. The restart waits for both.
     private async System.Threading.Tasks.Task RestartOnceIdle()
     {
         if (IsBusy)
         {
-            updateMessage?.Finish(UpdateTitle, "Download finished. RomBox restarts once games are closed and downloads are done.");
+            updateMessage?.Finish(UpdateTitle, "Download finished. GillCube restarts once games are closed and downloads are done.");
         }
 
         while (true)
@@ -103,7 +103,7 @@ public class MainSceneUpdaterHandler
                 if (!await WaitInScene(IdleCheckSeconds)) { return; }
             }
 
-            mainScene.feed?.Post(UpdateTitle, "Download finished. Restarting RomBox...", MessageKind.Done, UpdateMessageKey);
+            mainScene.feed?.Post(UpdateTitle, "Download finished. Restarting GillCube...", MessageKind.Done, UpdateMessageKey);
 
             if (!await WaitInScene(RestartNoticeSeconds)) { return; }
 

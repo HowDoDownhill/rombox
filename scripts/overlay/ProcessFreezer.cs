@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Runtime.InteropServices;
 
-// Freezes a running game, and every process it started, while RomBox's in-game menu is open, so
+// Freezes a running game, and every process it started, while GillCube's in-game menu is open, so
 // the game stands still and ignores the buttons pressed in the menu. Thaw undoes exactly what
 // Freeze did. A frozen game left behind would look like a hang, so callers thaw on every way out.
 public sealed class ProcessFreezer
@@ -74,7 +74,7 @@ public sealed class ProcessFreezer
 
         if (!OperatingSystem.IsWindows())
         {
-            // On Linux the game's own process is enough for the emulators RomBox starts directly.
+            // On Linux the game's own process is enough for the emulators GillCube starts directly.
             return tree;
         }
 

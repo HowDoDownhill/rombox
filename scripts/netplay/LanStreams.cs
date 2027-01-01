@@ -13,7 +13,7 @@ using System.Threading.Tasks;
 // Carries TCP connections from the guests' games to a server that runs with the host's game, through
 // a LanTunnel. PPSSPP needs it: the host's copy runs the ad hoc server and relays the players' packets.
 //
-// A guest's game connects to the host's address on its own PC. The host's RomBox connects to the
+// A guest's game connects to the host's address on its own PC. The host's GillCube connects to the
 // server from that guest's address, so the server sees every player apart. An emulator's server is at
 // 127.0.0.1. A port hosts at the host's own address in the tunnel.
 //

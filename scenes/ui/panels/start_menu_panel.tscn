@@ -214,10 +214,10 @@ text = "Assign Controllers"
 clip_text = true
 text_overrun_behavior = 3
 
-[node name="RomBoxHeading" type="Label" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
+[node name="GillCubeHeading" type="Label" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
 theme_type_variation = &"CaptionLabel"
 layout_mode = 2
-text = "RomBox"
+text = "GillCube"
 
 [node name="SettingsButton" type="Button" parent="Panel/StartMenuContainer/Scroll/StartMenu"]
 theme_type_variation = &"ListButton"

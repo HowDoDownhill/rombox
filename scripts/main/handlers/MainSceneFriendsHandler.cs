@@ -273,10 +273,10 @@ public partial class MainSceneFriendsHandler
     private void ShowFriends()
     {
         UpdateMenuButton();
-        page?.Show(friends, readFailed ? "The server couldn't be reached." : hasRead ? "Nobody else on this server has used RomBox yet." : "Looking for friends...", ownAsk?.HostName);
+        page?.Show(friends, readFailed ? "The server couldn't be reached." : hasRead ? "Nobody else on this server has used GillCube yet." : "Looking for friends...", ownAsk?.HostName);
     }
 
-    // Closing RomBox: the others see this player leave at once.
+    // Closing GillCube: the others see this player leave at once.
     public void SayGoodbye()
     {
         if (!HasServer || ownNoteId == 0 || statusGameId == 0 || lastSaid == null)

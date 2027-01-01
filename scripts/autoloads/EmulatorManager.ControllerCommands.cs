@@ -42,7 +42,7 @@ public class ControllerCommands
     public ControllerProfile Profile { get; set; }
 }
 
-// A button layout RomBox adds to an emulator that keeps named layouts in its config. Each player's
+// A button layout GillCube adds to an emulator that keeps named layouts in its config. Each player's
 // port is switched to it only while that port still uses the layout named in Replaces, so a
 // layout the player made and chose themselves is left alone. The layout is written once: if one
 // with this name is already there, edits made to it inside the emulator are kept.

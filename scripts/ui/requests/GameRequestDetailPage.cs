@@ -215,7 +215,7 @@ public partial class GameRequestDetailPage : Control
         bool hasConsole = panel.RequestableConsolesFor(game).Count > 0;
         playNote.Visible = !panel.CanPlay(game) || !hasConsole;
         playNote.Text = hasConsole
-            ? "RomBox has no emulator for this game's consoles yet. You can still request it, and it will be on the server when RomBox can play it."
+            ? "GillCube has no emulator for this game's consoles yet. You can still request it, and it will be on the server when GillCube can play it."
             : game.Platforms.Count == 0
                 ? "The request server doesn't say which consoles this game came out on, so it can't be requested."
                 : "The server can't fetch games for this game's consoles yet, so it can't be requested.";

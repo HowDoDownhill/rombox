@@ -7,8 +7,8 @@ using System.Text.Json.Nodes;
 using System.Threading.Tasks;
 
 // Recomps the player's own RomM server offers beside the public list. The server keeps them under
-// /rombox-recomps/ and answers only to someone signed in to RomM, so RomBox asks with the login it
-// already has. Someone whose server has no such folder sees no recomps anywhere in RomBox.
+// /rombox-recomps/ and answers only to someone signed in to RomM, so GillCube asks with the login it
+// already has. Someone whose server has no such folder sees no recomps anywhere in GillCube.
 //
 // recomps.json there holds apps (entries like the public list's), and families and recomps (setup
 // like the public recipes'). Each replaces the public one of the same id. An app's file url is
@@ -39,7 +39,7 @@ public static class ServerRecomps
         return Path.Combine(RecompCatalog.CatalogDirectory(configManager), safeName + ".json");
     }
 
-    // Whether RomBox shows recomps: it is signed in to a RomM server that offers them. The copy on
+    // Whether GillCube shows recomps: it is signed in to a RomM server that offers them. The copy on
     // disk answers, so they stay while the server is offline.
     public static bool AreOffered(ConfigManager configManager)
     {
@@ -53,7 +53,7 @@ public static class ServerRecomps
         return listPath != null && File.Exists(listPath);
     }
 
-    // Changes when the copy on disk does, or when RomBox is signed in to another server.
+    // Changes when the copy on disk does, or when GillCube is signed in to another server.
     public static string Stamp(ConfigManager configManager)
     {
         string listPath = ListPath(configManager);
@@ -77,7 +77,7 @@ public static class ServerRecomps
         }
     }
 
-    // The list asked for since RomBox started.
+    // The list asked for since GillCube started.
     private static string askedListPath;
 
     // Asks the server for its recomps once after each start and each change of server, and after
@@ -98,7 +98,7 @@ public static class ServerRecomps
         askedListPath = listPath;
 
         using var client = new HttpClient(HttpHandlers.CreateForApi()) { Timeout = patience ?? TimeSpan.FromMinutes(1) };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("GillCube/1.0");
         client.DefaultRequestHeaders.TryAddWithoutValidation("Authorization", authorization);
 
         CachedDownload.Outcome outcome = await CachedDownload.RefreshAsync(
@@ -140,7 +140,7 @@ public static class ServerRecomps
         return romMAPI.ApiHost + FolderPath + string.Join("/", relativeUrl.Split('/').Select(Uri.EscapeDataString));
     }
 
-    // The login RomBox sends the server, as "Bearer ...", or null when signed out.
+    // The login GillCube sends the server, as "Bearer ...", or null when signed out.
     public static string Authorization(RomMAPI romMAPI)
     {
         const string prefix = "Authorization: ";

@@ -96,7 +96,7 @@ public sealed class JoystickReader : IDisposable
 
         var places = new List<string> { Library, "libSDL3.so.0" };
 
-        // An emulator's own copy, for a RomBox without one.
+        // An emulator's own copy, for a GillCube without one.
         if (OperatingSystem.IsWindows() && Directory.Exists(emulatorsFolder))
         {
             places.AddRange(Directory.EnumerateFiles(emulatorsFolder, "SDL3.dll", new EnumerationOptions { RecurseSubdirectories = true, MaxRecursionDepth = 1, IgnoreInaccessible = true }));

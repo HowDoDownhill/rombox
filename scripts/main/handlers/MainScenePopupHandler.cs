@@ -398,7 +398,7 @@ public class MainScenePopupHandler
                 ChangelogPanel.PromptSubject.GuestControllerSetup,
                 "[b]Install a controller driver?[/b]\n\n"
                 + "For guests to play with their own controllers, this PC needs a small driver called ViGEmBus. "
-                + "It lets RomBox plug in a controller for each guest. RomBox downloads it from its maker, Nefarius, "
+                + "It lets GillCube plug in a controller for each guest. GillCube downloads it from its maker, Nefarius, "
                 + "and Windows asks for your permission once.\n\n"
                 + "Guests don't need it. Without it, guests can watch and listen but can't play.",
                 new[] { "Install the Driver (Recommended)", "Host Without Guest Controllers", "Cancel" },
@@ -409,7 +409,7 @@ public class MainScenePopupHandler
         mainScene.changelogPanel.ShowChoices(
             ChangelogPanel.PromptSubject.GuestControllerSetup,
             "[b]Guests won't be able to use controllers.[/b]\n\n"
-            + "RomBox isn't allowed to add controllers on this computer. Installing Steam, or the steam-devices package, "
+            + "GillCube isn't allowed to add controllers on this computer. Installing Steam, or the steam-devices package, "
             + "allows it; then host again.\n\n"
             + "You can host now anyway. Guests can watch and listen but can't play.",
             new[] { "Host Without Guest Controllers", "Cancel" },
@@ -558,7 +558,7 @@ public class MainScenePopupHandler
             appInstance.netplayManager.EndSession();
             appInstance.netplayPortMapper?.ReleasePorts();
             GD.PrintErr($"[Netplay] Could not open the lobby on port {lobbyPort}; not handing out a join code.");
-            return "The lobby couldn't be opened. Another copy of RomBox may already be hosting.";
+            return "The lobby couldn't be opened. Another copy of GillCube may already be hosting.";
         }
 
         // The menu may have been opened again while the router answered.

@@ -3,7 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.Threading.Tasks;
 
-// Offers to add RomBox to Steam and start it from there, and does the work when the user agrees:
+// Offers to add GillCube to Steam and start it from there, and does the work when the user agrees:
 // close Steam if a shortcut has to be written, write it with artwork and Steam Input turned on,
 // then start the shortcut through Steam and quit this copy.
 public class MainSceneSteamHandler
@@ -25,7 +25,7 @@ public class MainSceneSteamHandler
         this.appInstance = appInstance;
     }
 
-    private const string Benefits = "Open RomBox from your Steam library and use your controllers in every game.\n";
+    private const string Benefits = "Open GillCube from your Steam library and use your controllers in every game.\n";
 
     private const string WhatYouMiss = "If you skip this, you'll set up your controllers in each emulator yourself.";
 
@@ -33,14 +33,14 @@ public class MainSceneSteamHandler
     {
         string heading = state switch
         {
-            SteamShortcutState.Current => "[b]Open RomBox from Steam?[/b]\n\nRomBox is already in your Steam library.\n",
-            SteamShortcutState.Outdated => "[b]Fix RomBox's Steam shortcut?[/b]\n\nYour Steam shortcut is out of date.\n",
-            _ => "[b]Add RomBox to Steam?[/b]\n\n"
+            SteamShortcutState.Current => "[b]Open GillCube from Steam?[/b]\n\nGillCube is already in your Steam library.\n",
+            SteamShortcutState.Outdated => "[b]Fix GillCube's Steam shortcut?[/b]\n\nYour Steam shortcut is out of date.\n",
+            _ => "[b]Add GillCube to Steam?[/b]\n\n"
         };
 
         string howItWorks = state == SteamShortcutState.Current
-            ? "RomBox will close and reopen from Steam."
-            : "If Steam is open, it will restart. RomBox will then reopen from Steam.";
+            ? "GillCube will close and reopen from Steam."
+            : "If Steam is open, it will restart. GillCube will then reopen from Steam.";
 
         return heading + Benefits + "\n" + WhatYouMiss + "\n\n" + howItWorks;
     }
@@ -137,7 +137,7 @@ public class MainSceneSteamHandler
         {
             mainScene.changelogPanel?.ShowPrompt(
                 ChangelogPanel.PromptSubject.SteamRestart,
-                "[b]Restart Steam?[/b]\n\nRomBox will close Steam, add itself, and reopen from Steam.",
+                "[b]Restart Steam?[/b]\n\nGillCube will close Steam, add itself, and reopen from Steam.",
                 "Restart Steam",
                 "Not Now");
             return;
@@ -160,7 +160,7 @@ public class MainSceneSteamHandler
         await AddAndRelaunch();
     }
 
-    // Asks before closing RomBox and Steam to write the Steam library entry again.
+    // Asks before closing GillCube and Steam to write the Steam library entry again.
     public void OfferToFixEntryAndRestartSteam()
     {
         if (!SteamShortcuts.IsSupportedPlatform)
@@ -184,7 +184,7 @@ public class MainSceneSteamHandler
 
         mainScene.changelogPanel?.ShowPrompt(
             ChangelogPanel.PromptSubject.SteamEntryFix,
-            "[b]Fix the Steam entry and restart Steam?[/b]\n\nRomBox and Steam will close. RomBox writes its Steam library entry again" + steamInputPart + ". Steam then reopens and starts RomBox.",
+            "[b]Fix the Steam entry and restart Steam?[/b]\n\nGillCube and Steam will close. GillCube writes its Steam library entry again" + steamInputPart + ". Steam then reopens and starts GillCube.",
             "Fix and Restart Steam",
             "Cancel");
     }
@@ -193,7 +193,7 @@ public class MainSceneSteamHandler
     {
         if (!SteamShortcuts.StartFixAndRestartSteam(ShouldEnableSteamInput()))
         {
-            ShowOutcome("RomBox couldn't start the fix", "Nothing was changed. Close Steam yourself and try again.");
+            ShowOutcome("GillCube couldn't start the fix", "Nothing was changed. Close Steam yourself and try again.");
             return;
         }
 
@@ -210,7 +210,7 @@ public class MainSceneSteamHandler
 
     private async Task AddAndRelaunch()
     {
-        ShowStatus("Adding RomBox to Steam...");
+        ShowStatus("Adding GillCube to Steam...");
         SteamShortcutResult result = SteamShortcuts.AddOrUpdateThisApp(ShouldEnableSteamInput());
         ShortcutChanged?.Invoke();
 
@@ -223,7 +223,7 @@ public class MainSceneSteamHandler
 
             else
             {
-                ShowOutcome("RomBox couldn't add itself to Steam", "In Steam, choose Games > Add a Non-Steam Game to My Library and pick RomBox. Then choose Enable Steam Input in its Properties > Controller.");
+                ShowOutcome("GillCube couldn't add itself to Steam", "In Steam, choose Games > Add a Non-Steam Game to My Library and pick GillCube. Then choose Enable Steam Input in its Properties > Controller.");
             }
 
             SteamShortcuts.OpenSteamLibrary();
@@ -235,7 +235,7 @@ public class MainSceneSteamHandler
 
     private async Task RelaunchThroughSteam()
     {
-        ShowStatus("Starting RomBox through Steam...");
+        ShowStatus("Starting GillCube through Steam...");
         SteamShortcuts.LaunchThroughSteam();
         await mainScene.ToSignal(mainScene.GetTree().CreateTimer(StatusVisibleSeconds), "timeout");
         GD.Print("[Steam] quitting so Steam's copy takes over.");

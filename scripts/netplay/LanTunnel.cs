@@ -15,7 +15,7 @@ using System.Threading.Tasks;
 // Every player has a number, 1 for the host, and with it the loopback address 127.77.0.<number>.
 // The game is told to use its own player's address. For every other player this class listens on
 // that player's address and the game's ports. What the game sends there goes to that player's
-// RomBox, which hands it to the game there from the sender's address. So each game sees the
+// GillCube, which hands it to the game there from the sender's address. So each game sees the
 // others at the same addresses on every PC, also where the game writes addresses into its data.
 //
 // Guests reach each other through the host. Everything on the way is sealed with the lobby's key.

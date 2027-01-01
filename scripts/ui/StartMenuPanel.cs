@@ -189,7 +189,7 @@ public partial class StartMenuPanel : UiPanel
         backdrop.Size = new Vector2(windowSize.X + SlideDistance * 2, windowSize.Y);
     }
 
-    // A line under the last option while RomBox doesn't know whether a newer version is out.
+    // A line under the last option while GillCube doesn't know whether a newer version is out.
     private void ShowUpdateCheckNote()
     {
         bool checkFailed = GetNodeOrNull<AppUpdater>("/root/AppUpdater")?.LastCheckFailed == true;
@@ -202,7 +202,7 @@ public partial class StartMenuPanel : UiPanel
             updateCheckNote.AddThemeConstantOverride("margin_top", HeadingGap);
             updateCheckNote.AddChild(new Label
             {
-                Text = $"RomBox {AppUpdater.CurrentVersion.TrimStart('v')} couldn't check for updates. It tries again the next time you start it.",
+                Text = $"GillCube {AppUpdater.CurrentVersion.TrimStart('v')} couldn't check for updates. It tries again the next time you start it.",
                 AutowrapMode = TextServer.AutowrapMode.WordSmart
             });
             optionsList.AddChild(updateCheckNote);

@@ -6,7 +6,7 @@ using System.Text;
 
 // Puts search results in the order a player expects. The request server gives them by popularity
 // alone and also matches words in a game's description, so an unrelated hit can come out on top.
-// Here the name decides first, then how well known the game is, then whether RomBox can play it.
+// Here the name decides first, then how well known the game is, then whether GillCube can play it.
 public static class GameSearchRanking
 {
     // How well a name answers the search. A well-known game can still pass an obscure exact match:

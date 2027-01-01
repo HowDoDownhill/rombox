@@ -14,7 +14,7 @@ public partial class SaveSyncManager : Node
     private Dictionary<string, DateTime> preLaunchSnapshot;
     private Task uploadInProgress = Task.CompletedTask;
 
-    // Written when a game starts and deleted once its saves are uploaded. If RomBox is closed
+    // Written when a game starts and deleted once its saves are uploaded. If GillCube is closed
     // during a game (Steam ends it when another game starts, for one), the file is still there at
     // the next start and the saves the game wrote get uploaded then.
     private const string UnfinishedSessionPath = "user://unfinished_game_session.json";
@@ -76,7 +76,7 @@ public partial class SaveSyncManager : Node
         }
     }
 
-    // Starts uploading the saves of a game RomBox was closed during, if there was one.
+    // Starts uploading the saves of a game GillCube was closed during, if there was one.
     public void UploadUnfinishedSessionInBackground()
     {
         if (IsUploading)
@@ -176,7 +176,7 @@ public partial class SaveSyncManager : Node
         }
 
         var game = new Game { Id = session.GameId, Name = session.GameName, System = new GameSystem { Slug = session.SystemSlug } };
-        GD.Print($"[Saves] RomBox closed during {game.Name} last time. Uploading the saves it changed.");
+        GD.Print($"[Saves] GillCube closed during {game.Name} last time. Uploading the saves it changed.");
 
         try
         {
@@ -190,11 +190,11 @@ public partial class SaveSyncManager : Node
 
         catch (Exception uploadFailure)
         {
-            GD.PrintErr($"[Saves] could not upload the saves {game.Name} left last time. RomBox tries again at its next start: {uploadFailure.Message}");
+            GD.PrintErr($"[Saves] could not upload the saves {game.Name} left last time. GillCube tries again at its next start: {uploadFailure.Message}");
         }
     }
 
-    // When RomBox did not see the game end, the last save it wrote is the closest end time there is.
+    // When GillCube did not see the game end, the last save it wrote is the closest end time there is.
     private DateTime NewestSaveWriteTime(Game game, DateTime sessionStart)
     {
         DateTime newest = sessionStart;
@@ -221,7 +221,7 @@ public partial class SaveSyncManager : Node
     }
 
     // RomM 5.5 keeps each save in a slot. Every upload adds a version, and the slot's sync channel
-    // keeps the history. RomBox names a slot after the save's file, so a game can have several (a
+    // keeps the history. GillCube names a slot after the save's file, so a game can have several (a
     // cartridge save and a memory pak). A slot another app named keeps its name.
     private class ServerSaveIndex
     {
@@ -457,8 +457,8 @@ public partial class SaveSyncManager : Node
         await FoldUnslottedSaves(game, index, slotHashes);
     }
 
-    // Saves without a slot come from before RomM 5.5, or from a device still on an older RomBox.
-    // RomM's sync never offers them, so RomBox compares them itself. One this device lacks is
+    // Saves without a slot come from before RomM 5.5, or from a device still on an older GillCube.
+    // RomM's sync never offers them, so GillCube compares them itself. One this device lacks is
     // fetched. One newer than this device's copy, and newer than the slot's latest version, is
     // fetched too, after the local copy is backed up. The sync then files it as the slot's next
     // version. Without this, the first device to update would put its own copy in the slot, older
@@ -554,7 +554,7 @@ public partial class SaveSyncManager : Node
 
     // Both this device and another changed a save since they last synced. The newer one is kept.
     // RomM keeps the other in the slot's history; a local copy that loses is first copied to
-    // the backups folder in RomBox's saves folder.
+    // the backups folder in GillCube's saves folder.
     private async Task<bool> SettleConflictBeforeLaunch(Game game, SyncOperationSchema operation, LocalSave local, string slot, string emulatorName, string[] savesDirs, string deviceId, int sessionId, Dictionary<string, string> slotHashes)
     {
         bool keptAsBranch = operation.Reason != null && operation.Reason.Contains("branch", StringComparison.OrdinalIgnoreCase);
@@ -598,7 +598,7 @@ public partial class SaveSyncManager : Node
         }
     }
 
-    // A save uploaded before RomM 5.5 has no slot, so it sits beside the slot RomBox now uses.
+    // A save uploaded before RomM 5.5 has no slot, so it sits beside the slot GillCube now uses.
     // Once the slot holds the same bytes, the old copy is removed and RomM shows one save with its
     // history. A save another app uploaded without naming an emulator is left alone.
     private async Task FoldUnslottedSaves(Game game, ServerSaveIndex index, Dictionary<string, string> slotHashes)
@@ -839,7 +839,7 @@ public partial class SaveSyncManager : Node
         }
 
         // RomM names the files by the emulator's settings, so each one that matters has to be a
-        // setting RomBox fixes itself.
+        // setting GillCube fixes itself.
         var options = new Dictionary<string, string>();
 
         foreach ((string key, string assumed) in layouts[layoutId].Options)
@@ -936,7 +936,7 @@ public partial class SaveSyncManager : Node
 
     // A path from the server, kept inside the saves directory. For some emulators RomM starts it at
     // a folder above that, such as memcards/ for DuckStation and PSP/SAVEDATA/ for PPSSPP. Such a
-    // path has to lead into the saves directory. 3DS extdata doesn't, and RomBox doesn't sync it.
+    // path has to lead into the saves directory. 3DS extdata doesn't, and GillCube doesn't sync it.
     private string ResolveInsideSavesDir(string savesDir, string relativePath)
     {
         if (string.IsNullOrWhiteSpace(relativePath) || Path.IsPathRooted(relativePath))
@@ -968,9 +968,9 @@ public partial class SaveSyncManager : Node
         return targetPath.StartsWith(root, StringComparison.OrdinalIgnoreCase) ? targetPath : null;
     }
 
-    // PPSSPP and RetroArch's PPSSPP core keep the same files. RomBox uploads PPSSPP's one save folder
+    // PPSSPP and RetroArch's PPSSPP core keep the same files. GillCube uploads PPSSPP's one save folder
     // at a time and RetroArch's as the whole PSP folder. RomM can convert neither, because the zips
-    // leave out the folder they were made from, so RomBox puts them in place itself.
+    // leave out the folder they were made from, so GillCube puts them in place itself.
     private const string PspFolder = "PSP";
     private const string PspSavesPath = "PSP/SAVEDATA/";
     private const int PspGameIdLength = 9;
@@ -1325,7 +1325,7 @@ public partial class SaveSyncManager : Node
 
         catch (Exception uploadFailure)
         {
-            GD.PrintErr($"[Saves] could not upload the saves for {game.Name}. RomBox tries again at its next start: {uploadFailure.Message}");
+            GD.PrintErr($"[Saves] could not upload the saves for {game.Name}. GillCube tries again at its next start: {uploadFailure.Message}");
         }
     }
 
@@ -1456,7 +1456,7 @@ public partial class SaveSyncManager : Node
         {
             var playSessions = new List<SyncPlaySessionEntry>();
 
-            // RomM refuses a session that ends when it starts, which is what a session RomBox did
+            // RomM refuses a session that ends when it starts, which is what a session GillCube did
             // not see end looks like when the game wrote nothing.
             if (sessionEnd > sessionStart)
             {

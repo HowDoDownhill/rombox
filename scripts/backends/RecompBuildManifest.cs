@@ -101,7 +101,7 @@ public class RecompBuildManifest
 
             if (schemaVersion != SupportedSchemaVersion)
             {
-                problem = $"it is schema version {schemaVersion}, and this RomBox reads version {SupportedSchemaVersion}";
+                problem = $"it is schema version {schemaVersion}, and this GillCube reads version {SupportedSchemaVersion}";
                 return null;
             }
 

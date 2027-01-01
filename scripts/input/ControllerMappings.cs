@@ -94,7 +94,7 @@ public static class ControllerMappings
         }
     }
 
-    // ---- RomBox's own menus ----
+    // ---- GillCube's own menus ----
 
     public static bool IsKnownToGodot(string guid) =>
         Input.GetConnectedJoypads().Any(device => PlainGuid(Input.GetJoyGuid(device)) == PlainGuid(guid) && Input.IsJoyKnown(device) && !added.Contains(Input.GetJoyGuid(device)));

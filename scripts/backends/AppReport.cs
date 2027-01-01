@@ -6,8 +6,8 @@ using System.Text;
 using System.Text.RegularExpressions;
 using Godot;
 
-// A player's report about RomBox itself: what the PC is, what was selected, and the end of
-// RomBox's own log. Names, addresses and codes are taken out before anything is sent or saved.
+// A player's report about GillCube itself: what the PC is, what was selected, and the end of
+// GillCube's own log. Names, addresses and codes are taken out before anything is sent or saved.
 public static class AppReport
 {
     public const string TitlePrefix = "App report";
@@ -30,7 +30,7 @@ public static class AppReport
         ("other", "Something Else")
     };
 
-    // The lines that say which RomBox and which PC. Port reports have them too.
+    // The lines that say which GillCube and which PC. Port reports have them too.
     public static List<string> AboutThisPc()
     {
         Vector2I screen = DisplayServer.ScreenGetSize();
@@ -175,7 +175,7 @@ public static class AppReport
             && !Regex.IsMatch(line, @"^\s+\[(?:[6-9]|\d\d+)\] ");
     }
 
-    // Every name, address and secret RomBox knows of, longest first so that none hides part of another.
+    // Every name, address and secret GillCube knows of, longest first so that none hides part of another.
     private static List<string> PrivateWords(ConfigManager config)
     {
         var words = new List<string>

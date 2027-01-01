@@ -12,7 +12,7 @@ public partial class RomMAPI
 {
     private static readonly TimeSpan StatusRequestTime = TimeSpan.FromSeconds(10);
 
-    // The game every RomBox on this server keeps its status on: the one with the lowest number. 0 when there is none.
+    // The game every GillCube on this server keeps its status on: the one with the lowest number. 0 when there is none.
     public async Task<int> FindStatusGameAsync()
     {
         using var timeout = new CancellationTokenSource(StatusRequestTime);

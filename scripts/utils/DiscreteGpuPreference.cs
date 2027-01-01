@@ -109,7 +109,7 @@ public static class DiscreteGpuPreference
 
     // A port or PC game on Windows. Its program is often a launcher or a script, which Windows' own
     // setting doesn't see past, so the driver is asked too. A value the port sets itself stays. On
-    // Linux the game gets RomBox's own variables.
+    // Linux the game gets GillCube's own variables.
     public static void ApplyToGame(ProcessStartInfo processStartInfo, bool preferDiscreteGpu)
     {
         if (processStartInfo == null || !OperatingSystem.IsWindows())

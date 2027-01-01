@@ -193,21 +193,21 @@ being recorded with their sync session id.
 ### Saves sync through RomM 5.5 slots
 RomM 5.5 pairs a device's saves with its own on `(rom_id, slot)`. A save uploaded without a `slot` is
 archival: `/api/sync/negotiate` never pairs it, and RomM overwrites it in place with no history.
-Before this change RomBox uploaded every save that way, so 52 of 53 saves on the test server had no
+Before this change GillCube uploaded every save that way, so 52 of 53 saves on the test server had no
 slot and no sync channel.
 
-- **Slot name.** RomBox names a slot after the save as uploaded: the file name, or
+- **Slot name.** GillCube names a slot after the save as uploaded: the file name, or
   `<folder>.folder.zip`. One game can have several saves (an `.eep` and an `.mpk`), and each needs its
   own slot. When RomM already has a slot that writes the same file, under a name another app chose,
-  RomBox uses that slot.
+  GillCube uses that slot.
 - **Version names.** Each upload to a slot is stored as `name [YYYY-MM-DD_HH-MM-SS-mmm].ext`
-  (`utils/uploads.py`, `apply_datetime_tag`). RomBox strips the tag to get the local file name.
+  (`utils/uploads.py`, `apply_datetime_tag`). GillCube strips the tag to get the local file name.
 - **Content hash.** RomM's `content_hash` is the md5 of the file. For a zip it is the md5 of
   `name:md5` lines, one per file entry, sorted by name and joined by `\n`
   (`assets_handler.hash_zip_contents`). `SaveContentHash.OfFolder` computes the same value from the
   folder on disk. This was checked against all ten folder saves on the test server.
-- **Before launch.** RomBox lists each save RomM knows of that this device has, with its hash, and
-  sends `rom_ids`, `emulators` and `restore_unlisted: true`. RomBox never deletes saves itself, so a
+- **Before launch.** GillCube lists each save RomM knows of that this device has, with its hash, and
+  sends `rom_ids`, `emulators` and `restore_unlisted: true`. GillCube never deletes saves itself, so a
   missing one was lost and comes back. It then acts on each operation: `download`, `upload`,
   `conflict` or `no_op`. Downloads pass `device_id` and `session_id` so RomM records which version
   this device holds; without that, the next upload from this device is refused as outdated.
@@ -1041,10 +1041,10 @@ so user edits and `PreferredEmulators` overrides both survive.
 
 ## Controller handling
 
-### RomBox reaches Steam as a non-Steam shortcut it writes itself
-RomBox is not sold on Steam. A store release would have to follow the rules RetroArch lives under
+### GillCube reaches Steam as a non-Steam shortcut it writes itself
+GillCube is not sold on Steam. A store release would have to follow the rules RetroArch lives under
 there: no in-app downloads of emulators, and cores only as reviewed DLC, which is why RetroArch on
-Steam has no Dolphin, Citra or PCSX2 core. RomBox instead adds itself to the user's library and
+Steam has no Dolphin, Citra or PCSX2 core. GillCube instead adds itself to the user's library and
 restarts through it, which gives Steam Input, Game Mode, the overlay and Remote Play with one build
 and the full emulator list. Store discovery, Workshop, Steam Cloud and Steam auto-update are given
 up.
@@ -1070,25 +1070,25 @@ entry that is already current only gets artwork and Steam Input when Steam happe
 `TextVdf` keeps key order and escapes, and a parse-and-write of a real 190 KB `localconfig.vdf`
 came back byte-identical; `BinaryVdf` round-trips `shortcuts.vdf` the same way.
 
-The appid in the entry is authoritative. For entries it writes, RomBox stores
+The appid in the entry is authoritative. For entries it writes, GillCube stores
 `CRC32("\"<exe>\"" + name) | 0x80000000`, as Steam ROM Manager does. Entries added by hand in a
 current Windows client carry an id of Steam's own: none of three checked matched the CRC. So
 artwork, `localconfig.vdf` and `rungameid` all use the id read from the entry, and repairing an
 entry keeps its id, which keeps play time, collections and Steam's per-game controller settings.
 
 An entry counts as this app's when its `Exe` is the running executable. An outdated one is either
-`romm-frontend.exe` in this folder or an entry named RomBox or RomM Frontend whose executable no
-longer exists, which covers a moved folder. A second copy of RomBox that still exists elsewhere
+`rombox.exe` in this folder or an entry named GillCube or RomBox whose executable no
+longer exists, which covers a moved folder. A second copy of GillCube that still exists elsewhere
 keeps its own entry. A repair keeps any name the user gave the entry, except the old app name.
 
-Known gap: a user who added `romm-frontend.exe` to Steam by hand before the rename and only ever
+Known gap: a user who added `rombox.exe` to Steam by hand before the rename and only ever
 starts it from Steam runs through the bridge executable (see the rename note), and the offer never
 shows because the app is under Steam. It keeps working; the shortcut is fixed the first time
-RomBox starts outside Steam or from **Settings > Input Settings**, after which the old files go.
+GillCube starts outside Steam or from **Settings > Input Settings**, after which the old files go.
 Repairing from inside a Steam session would need Steam closed while its child is running.
 
 `ROMBOX_STEAM_ROOT` points every lookup at another folder holding `userdata/` and
-`config/loginusers.vdf`; with it set, the editor takes part too. `rombox -- --add-to-steam`
+`config/loginusers.vdf`; with it set, the editor takes part too. `gillcube -- --add-to-steam`
 writes the files and exits. Together they test the write path against a copy of real Steam data.
 
 ### Controller-config macros are disabled
@@ -1154,10 +1154,10 @@ The two platforms need completely different mechanisms:
 
 Ports, PC games and RecompLauncher get the registry value too, since 2026-12-31. They also start with
 `SHIM_MCCOMPAT=0x800000001`, an undocumented NVIDIA variable that child programs inherit, because the
-program RomBox starts is often a launcher or script. Port kits measured it on a laptop with an RTX 3060
+program GillCube starts is often a launcher or script. Port kits measured it on a laptop with an RTX 3060
 and an Intel card: SSX Tricky went from 11-20 to a steady 60 fps, with the variable alone and with the
 registry value alone. On AMD laptops, which nobody has tried, only the registry value applies, and only to
-the program RomBox starts itself.
+the program GillCube starts itself.
 
 ### The registry call is isolated in its own method on purpose
 `Microsoft.Win32.Registry` is Windows-only. A platform check *inside* a method does not stop the JIT
@@ -1517,7 +1517,7 @@ and year. The answer also carries an `AIDescription` attribute. It is machine-wr
 chose to leave it out, so local games have no description until the IGDB proxy below is in use.
 
 Hasheous's IGDB proxy would give human-written summaries, and it answers 401 without a
-`X-Client-API-Key`. Using it means registering RomBox for a key of its own.
+`X-Client-API-Key`. Using it means registering GillCube for a key of its own.
 
 - A lookup waits 700 ms for the selection to settle, keeps only the newest request, and leaves a second
   between requests. Hasheous publishes no numeric limits. A 429 pauses lookups for its `Retry-After`,
@@ -1929,6 +1929,24 @@ their query away.
 
 ## Configuration and paths
 
+### The rename to GillCube moves RomBox installs through a bridge zip
+The app was called RomBox up to 1.6.48. It was renamed on 2027-01-01 because other projects already
+use that name. Installs move over the way they did in the rename before it (next note): each release
+also carries `rombox-windows.zip` and `rombox-linux.zip`, the same build with the executable, console
+wrapper and `.pck` renamed back. `LegacyNameMigration` copies them to `gillcube.*`, starts that copy
+and deletes the old files, unless a Steam shortcut still starts `rombox.exe`. The migration from
+`romm-frontend` is gone; those installs could no longer update themselves anyway.
+
+Godot names the folder behind `user://` after the app, so the files in `app_userdata/RomBox` are
+moved too. One of them can be the note of a session whose saves still have to be uploaded.
+
+These keep the old name, because another copy, the server or a kit reads them: the friend status and
+report notes on RomM, the device name RomM knows, the join key text, `/.well-known/rombox.json`,
+`/rombox-recomps/`, `needs_rombox`, the `ROMBOX_*` variables, the marker and backup files in game
+folders, and the text that starts a game request. The repository and its web pages also keep their
+addresses: GitHub Pages doesn't forward a renamed repository's pages, and every installed copy reads
+its port list from there.
+
 ### The rename to RomBox moves old installs through a bridge zip
 The app shipped as RomM Frontend up to 1.2.2, with files named `romm-frontend.exe`,
 `romm-frontend.pck` and `data_romm-frontend_*`. Those installs update by downloading the release
@@ -2167,9 +2185,9 @@ skip it. Before each launch `XeniaProfile.EnsureSignedIn` keeps a slot-0 XUID th
 profile. Failing that it picks an existing profile, and failing that it writes one. The account
 file is Xenia's own format: an HMAC-SHA1 (retail XeKeys key 0x19) of an 8-byte confounder plus the
 0x17C-byte `X_XAMACCOUNTINFO`, then that body RC4-encrypted with a key derived from the hash. A new
-Xenia profile has every field zero except the UTF-16BE gamertag. The XUID RomBox writes is fixed,
+Xenia profile has every field zero except the UTF-16BE gamertag. The XUID GillCube writes is fixed,
 `E030000052424F58`, inside the range Xenia generates (`0xE03 << 52`, low 31 bits). Every device
-running RomBox then makes the same profile. Checked on 2026-12-09 against Xenia `47c5fe5`: Xenia
+running GillCube then makes the same profile. Checked on 2026-12-09 against Xenia `47c5fe5`: Xenia
 logged `Loaded <gamertag> (GUID: E030000052424F58) to slot 0`.
 
 A save header records the XUID that made it, as a big-endian u64 at offset 0x371. A save made under
@@ -2182,7 +2200,7 @@ not count as new progress.
 RomM 5.5 (sigil) converts a stored save into the files one core reads:
 `GET /api/saves/{id}/content?core=<layout>` returns one file named by `X-Save-Path`, or a zip of
 several. `GET /api/saves/layouts?platform=<slug>` lists the layouts. Most need nothing more. The
-ones with `profiles` or `needs_existing` need extra parameters, so RomBox leaves them out.
+ones with `profiles` or `needs_existing` need extra parameters, so GillCube leaves them out.
 RetroArch takes its selected core's layout when RomM has one without `options`, else `libretro`.
 
 A standalone emulator takes `<name>_standalone`, such as `mgba_standalone`. RomM uses the plain name
@@ -2191,13 +2209,13 @@ for `melonds`, `duckstation` and, from 5.6, `gopher64`. Where RomM lists both, s
 missing. A layout RomM doesn't list is never asked for: RomM 5.5.2 answers an unknown `core` with
 the `libretro` file.
 
-A standalone layout with `options` is used when RomBox itself fixes every option that has a default
+A standalone layout with `options` is used when GillCube itself fixes every option that has a default
 (a `hidden` setting in the emulator's meta.json). It sends the value as `option=<key>:<value>`. That
 is DuckStation's `Card1Type`. Flycast stays out. DuckStation names a card after its
 own game database's title, so a converted card is only found when the ROM's file name matches it.
 
 `X-Save-Path` and zip paths can start at a folder above the saves directory: `memcards/`, `saves/`,
-`PSP/SAVEDATA/` or `sdmc/Nintendo 3DS/<zeros>/<zeros>/title/`. RomBox lines such a path up with the
+`PSP/SAVEDATA/` or `sdmc/Nintendo 3DS/<zeros>/<zeros>/title/`. GillCube lines such a path up with the
 saves directory's own folders and leaves out what leads elsewhere, such as 3DS extdata, which it
 doesn't sync. RomM converts saves for the `3ds` platform and answers 400 for `new-nintendo-3ds`.
 
@@ -2207,20 +2225,20 @@ a file of it already, nothing is written, because mixed files make a broken save
 PCSX2 and Dolphin have a rule in their meta.json (`converted_saves`). RomM counts every card of
 `pcsx2_standalone` as shared by all games and answers 400 `SHARED_CONTAINER`. The core's layout
 `pcsx2` with `pcsx2_shared_memory_cards:disabled` gives a whole 8 MB card with this game's saves,
-which PCSX2 opens as a file card under the name RomBox sets, `RomM_{game_id}.ps2`. Dolphin is asked
-for GCI files (`SlotA:8`), Dolphin's default and the only GameCube saves RomBox syncs. Checked on
+which PCSX2 opens as a file card under the name GillCube sets, `RomM_{game_id}.ps2`. Dolphin is asked
+for GCI files (`SlotA:8`), Dolphin's default and the only GameCube saves GillCube syncs. Checked on
 2026-12-31 against RomM 5.5.2: the save files in two converted PS2 cards matched the originals.
 
-RomM can't convert the PSP saves RomBox uploads: `<name>.folder.zip` leaves out the folder it was
+RomM can't convert the PSP saves GillCube uploads: `<name>.folder.zip` leaves out the folder it was
 made from, and 5.5.2 answers `NO_TARGET`. PPSSPP and RetroArch's PPSSPP core keep the same files, so
-RomBox places those itself, on any RomM version. RetroArch's upload is the whole `PSP` folder with
-every game's saves. RomBox takes only the folders that start with this game's `title_id`, or all of
+GillCube places those itself, on any RomM version. RetroArch's upload is the whole `PSP` folder with
+every game's saves. GillCube takes only the folders that start with this game's `title_id`, or all of
 them when they share one id. RomM's id can belong to another release: it gives `ULJM05500` for a
-Monster Hunter Freedom Unite that saves under `ULUS10391`. So when no folder has that id, RomBox
+Monster Hunter Freedom Unite that saves under `ULUS10391`. So when no folder has that id, GillCube
 compares the title in each save's `PARAM.SFO` with the game's name. Only an exact title counts, apart
 from case, punctuation and bracketed tags, because a looser match would mix up Monster Hunter Freedom
 with its sequel. When no id or two ids have the title, nothing is written and the feed says so, once
-per game until RomBox closes.
+per game until GillCube closes.
 
 Azahar's two id folders are always zeros, so its `sync_save_path` names them outright. A save can
 then arrive before Azahar's first start.
@@ -2235,16 +2253,16 @@ for `mgba_standalone`, with no hash recalculation needed.
 
 ### A recomp's Windows and Linux builds share one save on RomM
 A recipe's `sync` rule turns on save sync for that recomp. The save is tagged `recomp-<id>` and sits in
-the slot `<id>.folder.zip`. The Linux build is listed as `<id>-linux`, so RomBox leaves that ending off
+the slot `<id>.folder.zip`. The Linux build is listed as `<id>-linux`, so GillCube leaves that ending off
 in the tag, the slot and the zip. Both recipes need the same `include` and the same paths below their
 `folder`. Checked on 2026-12-31 with reGH2 on RomM 5.5.2 and two test copies, the second one also under
 the Linux id on Windows: the save arrived, changed, came back, and a change on both sides kept the newer
 one with the other in RomM's history. A real Linux build hasn't synced yet.
 
-### RomM 5.5 changes that RomBox depends on
+### RomM 5.5 changes that GillCube depends on
 - Uploads without a `slot` still overwrite the save with the same name. Only slotted saves were
   moved into channels by migration `0161_save_channels`, and a save a channel holds returns 409.
-  RomBox never sends a slot.
+  GillCube never sends a slot.
 - `POST /api/sync/sessions/{id}/complete` returns 403 for `play_sessions` without
   `roms.user.write`. `CompleteSyncAsync` then completes the session without them.
 - Arcade folders named `mame`, `mame-advmame`, `fbneo` or `fba`, or after a board such as `naomi`
@@ -3958,7 +3976,7 @@ on the two pads while buttons were pressed showed where input stopped (2026-12-2
 
 | Focused window | Window | Steam overlay in the process | Physical pad | Steam virtual pad |
 |---|---|---|---|---|
-| RomBox | X11 (the app's own relaunch) | yes | 22 | 16 |
+| GillCube | X11 (the app's own relaunch) | yes | 22 | 16 |
 | Dolphin (sharun AppImage) | X11 | no | 212 | 0 |
 | xbased (SDL3) | native Wayland | yes | 6 | 0 |
 
@@ -4447,7 +4465,7 @@ Prototype in `scripts/streaming/`, measured 2026-11-10 on Windows 11 with an RTX
 The host runs `ffmpeg` with the `gfxcapture` source (Windows.Graphics.Capture), which finds a
 window by handle, title or program name (`window_exe=retroarch.exe`) and captures it even when
 other windows cover it. NVENC encodes with no B-frames, no look-ahead and a two-frame rate buffer,
-and ffmpeg writes FLV to its output. RomBox splits each frame into 1200-byte UDP packets with a
+and ffmpeg writes FLV to its output. GillCube splits each frame into 1200-byte UDP packets with a
 small header (`StreamProtocol`). The guest rebuilds frames (`FrameReassembler`) and decodes them
 in-process through libavcodec (`StreamDecoder`). The guest view uploads the three picture planes
 as textures each frame, and a shader converts them to colour.
@@ -4461,7 +4479,7 @@ out. Host and guest ran on the same PC.
 | Pipeline | Average behind the source |
 |---|---|
 | ffmpeg to ffmpeg over UDP, shown by `ffplay` | 2.6 frames, about 43 ms |
-| RomBox host to RomBox guest, decoded in-process | 1.1 frames, about 18 ms (120 samples) |
+| GillCube host to GillCube guest, decoded in-process | 1.1 frames, about 18 ms (120 samples) |
 
 Decoding takes about 3 ms per 1280x720 frame on one CPU thread.
 
@@ -4640,7 +4658,7 @@ are read when a game starts (`ConfigManager.BuildStreamEncoderSettings`). The pa
 with `--ui-capture-view=settings --ui-capture-settings="Session Settings"`; it has not been used
 with a controller, and 1440p has not been streamed.
 
-From 1.5.0 RomBox is a rolling release. The updater reads only GitHub's latest full release, and
+From 1.5.0 GillCube is a rolling release. The updater reads only GitHub's latest full release, and
 Get Test Builds Early, the go-back offer and the `[Updates]` section of `config.cfg` are gone; an
 existing `[Updates]` section is erased on the next save. 1.5.0 is numbered above the last test
 build (1.4.96), so every copy, test or full, is offered it.
@@ -4690,7 +4708,7 @@ Three rules came out of testing:
 - A guest that stops sending has its controller let go after 400 ms. Without this, a guest whose
   connection dropped while holding a direction kept holding it for the five seconds until the host
   timed the guest out.
-- While the stream view is open the rest of RomBox ignores the controller
+- While the stream view is open the rest of GillCube ignores the controller
   (`AppInstance.IsControllerInUseElsewhere`), and only the keyboard's Escape closes the view. Every
   controller button belongs to the host's game.
 - The guest sends a resting controller while its window is unfocused, because Godot keeps reading
@@ -4740,7 +4758,7 @@ lost, 30 to 60 ms waiting on the guest, and no skips or dry runs after startup. 
 it, and the delay from the host's speaker to the guest's has not been measured; sound and picture
 are not yet aligned with each other.
 
-### The lobby streams; guests need only RomBox
+### The lobby streams; guests need only GillCube
 
 Decided 2026-11-11 after a hand-run test where Dolphin gave the guest's controller no player: the
 controller was plugged in after Dolphin had started, and nothing had told Dolphin about a second
@@ -4800,7 +4818,7 @@ of one frame on four threads. Frame threading stays off because it holds frames 
 Measured with a 3840x2160 test window on the owner's PC (NVIDIA encoder) at 30 Mbit/s:
 
 - The host captured and encoded at the same rate as at 1080p and 1440p.
-- A RomBox guest on the same PC decoded a frame in 4.9 ms on one thread.
+- A GillCube guest on the same PC decoded a frame in 4.9 ms on one thread.
 - The Arch laptop (i7-11800H) decoded a frame in 8.5 ms on one thread and 7.2 ms with strips.
   It showed about 53.5 of 56 frames a second, against 55 of 56 at 1080p.
 - Edge as a browser guest showed every frame, 10 ms after the host sent it.
@@ -4821,7 +4839,7 @@ whole.
 ### Guests in a web browser
 
 A guest can join from a web page with nothing installed. The page is `web/join/index.html`: one
-file with no dependencies, which connects straight to the host's RomBox. The host shares a link
+file with no dependencies, which connects straight to the host's GillCube. The host shares a link
 from the lobby with "Copy Browser Link".
 
 **How the browser reaches the host.** The connection is WebTransport, which is HTTP/3 over QUIC,
@@ -4834,7 +4852,7 @@ router to open along with the others.
 signed, and a home PC cannot get a signed one. WebTransport has an exception made for this case:
 the page names the certificate's SHA-256 fingerprint when it connects, and the browser accepts
 exactly that certificate. Browsers attach conditions, all met in `MakeCertificate`: an ECDSA P-256
-key, a life of at most 14 days (RomBox makes a new certificate for every lobby and gives it 10),
+key, a life of at most 14 days (GillCube makes a new certificate for every lobby and gives it 10),
 and the version 3 form, which .NET only writes when the certificate has an extension. The first
 attempt had no extension and Chromium answered with the TLS alert "certificate unknown".
 
@@ -4845,7 +4863,7 @@ and never connected: the link held only the internet address, and the router did
 connection back inside.
 Everything after `#` stays in the browser and is never sent to the server that serves the page.
 The link is long because the fingerprint is 43 characters. A short code would need a service
-that looks codes up, and RomBox has none.
+that looks codes up, and GillCube has none.
 
 **Why the page must be served over HTTPS.** Browsers only offer WebTransport and the decoders to
 pages from a secure address. That rules out the host's own PC serving the page, for the same
@@ -4862,7 +4880,7 @@ sees the gap and restarts from that keyframe.
 **The messages are the UDP packets.** A browser guest sends and receives the packets in
 `StreamProtocol`, unchanged, so `StreamHostSession` treats it as a guest like any other:
 `AddLink` registers a way to reach it, `Receive` hands its packets to the same handler as UDP,
-and controllers, reserved pads and the five-second timeout all work as they do for a RomBox
+and controllers, reserved pads and the five-second timeout all work as they do for a GillCube
 guest. The one difference is the frame, sent whole as a single chunk.
 
 **Firefox needs one MsQuic setting.** Firefox opens a session only if the server's QUIC
@@ -4881,7 +4899,7 @@ page stays connected and waits for the next.
 **The page.** WebCodecs decodes the picture (`VideoDecoder`, given the avcC record as its
 description) and the sound (`AudioDecoder` for Opus, played by an `AudioWorklet`). Frame timing
 is `StreamPlayout`'s method, and the sound level follows `StreamGuestAudio`'s. Two things differ
-from the RomBox guest:
+from the GillCube guest:
 
 - A browser draws once per screen refresh. On a 60 Hz screen two frames often come due in one
   refresh and none in the next. Passing over the older one lost about six frames a second in the
@@ -4899,7 +4917,7 @@ page's test controller reached the host as an Xbox pad in both.
 **Limits.**
 
 - Hosting for browsers needs Windows 11 or Linux. .NET's QUIC does not run on Windows 10. Such
-  a host still serves RomBox guests, and the lobby hides the link button.
+  a host still serves GillCube guests, and the lobby hides the link button.
 - The page needs WebTransport and WebCodecs: current Chrome, Edge and Firefox. Safari is untried.
 - The host's router must let UDP 55451 in, as with the other ports. There is no relay.
 - Phones connect but have no on-screen buttons.
@@ -4923,7 +4941,7 @@ with a Windows guest: 60 fps, sound, and the guest's controller plugged in befor
 **The window.** ffmpeg's `x11grab` captures one X11 window by id. `X11Windows` finds the id: it
 reads the desktop's window list (`_NET_CLIENT_LIST`) and each window's owner (`_NET_WM_PID`)
 through libxcb and picks the largest window owned by the emulator or a program it started.
-AppImage emulators run as a child of what RomBox launched, so the whole family is searched.
+AppImage emulators run as a child of what GillCube launched, so the whole family is searched.
 libxcb was chosen over Xlib because Xlib ends the whole program when a window vanishes mid-query
 unless a process-wide error handler is installed, and Godot owns that handler.
 
@@ -4964,11 +4982,11 @@ Resizing a test window from 800x450 to 1280x720 mid-stream left the guest withou
 **Other graphics cards (2026-11-13).** Hardware shrinking exists for NVIDIA only. On the Arch
 box, forcing `libx264` with `--stream-encoder` on a 3840x2160 window gave 44 fps, while ffmpeg
 by itself grabbed and shrank the whole 3840x2400 display at a full 60 with the same filters, so
-the shortfall is the window capture and RomBox competing for the processor, and it only shows
+the shortfall is the window capture and GillCube competing for the processor, and it only shows
 above 1080p. VAAPI could not be tried there: the machine's two render devices are NVIDIA, which
 has no VAAPI encoder, and an Intel one that refused the encoder. `DeviceOptions` names
 `/dev/dri/renderD128` outright, which is wrong on a machine whose first device is another
-card; the encoder probe then fails and RomBox falls back to `libx264`.
+card; the encoder probe then fails and GillCube falls back to `libx264`.
 
 **Not done.** `--netplay-local-only` hosts without asking the
 router for ports, for tests on the home network. `ROMBOX_TEST_LOCAL=1` in the environment keeps
@@ -5024,7 +5042,7 @@ H.264 decoder, so it cannot serve as the guest's decoder.
 - **Two mappings per controller.** `Input.AddJoyMapping` also works on a controller that SDL already
   mapped: Godot then runs the mapped buttons through the new line. The raw line would scramble them,
   so the mapper records each press twice. The file keeps the raw line for games and a `# menus` line
-  for RomBox. A controller unknown to Godot needs only the raw line.
+  for GillCube. A controller unknown to Godot needs only the raw line.
 - **GUIDs.** SDL puts a checksum of the name in characters 5 to 8. Lines are kept with zeros there, which
   every SDL accepts. Godot compares the whole GUID, so the line gets the connected controller's own.
 - **Axes at rest.** Each step starts by learning where every axis is. An axis that rests at one end is

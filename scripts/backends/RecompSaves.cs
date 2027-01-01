@@ -326,7 +326,7 @@ public class RecompSaves
         }
     }
 
-    // The game can have run outside RomBox on saves that were half replaced. What it wrote is kept
+    // The game can have run outside GillCube on saves that were half replaced. What it wrote is kept
     // beside the staged copy. Copied files keep their old times, so a newer one is the game's.
     private void KeepSavesWrittenSince(DateTime changeStarted)
     {

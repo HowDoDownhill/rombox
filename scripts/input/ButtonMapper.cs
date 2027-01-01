@@ -103,7 +103,7 @@ public class ButtonMapper
         Restart();
     }
 
-    // ---- What RomBox's menus see ----
+    // ---- What GillCube's menus see ----
 
     // Godot has its own mapping for many controllers, and a mapping made here goes on top of it. So
     // the menus need the same presses as Godot reports them.

@@ -1,12 +1,12 @@
 name: List my recomp
-description: For a project's own developers. List your recomp in RomBox, or correct its listing.
+description: For a project's own developers. List your recomp in GillCube, or correct its listing.
 title: "List my recomp: "
 labels: ["recomp-listing"]
 body:
   - type: markdown
     attributes:
       value: |
-        RomBox downloads your release from GitHub or GitLab, checks it, and starts your program directly. A `recomplauncher.json` in your release or repository tells RomBox how to set it up and start it; without one, RomBox works it out and a person checks it.
+        GillCube downloads your release from GitHub or GitLab, checks it, and starts your program directly. A `recomplauncher.json` in your release or repository tells GillCube how to set it up and start it; without one, GillCube works it out and a person checks it.
   - type: input
     id: repo
     attributes:

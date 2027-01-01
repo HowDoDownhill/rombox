@@ -54,7 +54,7 @@ public class GameRequestResult
     public string Message { get; set; } = "";
 }
 
-// Talks to a GG Requestz server with the player's own account. RomBox never talks to ROMarr: an
+// Talks to a GG Requestz server with the player's own account. GillCube never talks to ROMarr: an
 // approved request reaches it from GG Requestz, and ROMarr adds the game to RomM.
 public class GameRequestsClient
 {
@@ -135,7 +135,7 @@ public class GameRequestsClient
         return HasRomMLogin(config) ? (config.RomMUsername.Trim(), config.RomMPassword, true) : ("", "", false);
     }
 
-    // RomBox keeps a RomM username and password only for a library that comes from RomM.
+    // GillCube keeps a RomM username and password only for a library that comes from RomM.
     public static bool HasRomMLogin(ConfigManager config)
     {
         return config != null
@@ -341,7 +341,7 @@ public class GameRequestsClient
         var handler = HttpHandlers.Create();
         handler.UseCookies = false;
         var client = new HttpClient(handler) { Timeout = TimeSpan.FromSeconds(30) };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("GillCube/1.0");
         return client;
     }
 
@@ -934,7 +934,7 @@ public class GameRequestsClient
         };
     }
 
-    private const string UnreadableAnswer = "The request server sent something RomBox couldn't read.";
+    private const string UnreadableAnswer = "The request server sent something GillCube couldn't read.";
 
     // The server's answer as a JSON object. A proxy in front of it can answer with a web page.
     private static JsonDocument ParseAnswer(string body)

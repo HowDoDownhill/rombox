@@ -10,7 +10,7 @@ using System.Text.RegularExpressions;
 using System.Threading.Tasks;
 using Godot;
 
-// What RomBox installed for one recomp: which release, and which files came from it.
+// What GillCube installed for one recomp: which release, and which files came from it.
 public class RecompInstallRecord
 {
     [JsonPropertyName("id")] public string Id { get; set; }
@@ -50,7 +50,7 @@ public class RecompInstallRecord
 
     // The player's choice of online play, or null when they haven't made one. Records written by
     // 1.6.6 and 1.6.7 always hold true or false, and keep it. A missing value is left out of the
-    // file, so an older RomBox still reads the record.
+    // file, so an older GillCube still reads the record.
     [JsonPropertyName("online")]
     [JsonIgnore(Condition = JsonIgnoreCondition.WhenWritingNull)]
     public bool? OnlineChoice { get; set; }
@@ -83,7 +83,7 @@ public static class RecompInstaller
     // Release files that are never the game: symbols, sources and checksums.
     private static readonly Regex ExtraFileName = new Regex(@"debug|symbols|\.pdb|source|\.sha256$|\.sig$|\.asc$", RegexOptions.IgnoreCase);
 
-    // A single .exe named like this is an installer: RomBox runs it and the player clicks through it.
+    // A single .exe named like this is an installer: GillCube runs it and the player clicks through it.
     private static readonly Regex InstallerProgramName = new Regex(@"setup|install", RegexOptions.IgnoreCase);
 
     // Programs in a release that are tools beside the game.
@@ -168,7 +168,7 @@ public static class RecompInstaller
         return null;
     }
 
-    // Why RomBox can't install this recomp, in words for the player, or null when it can.
+    // Why GillCube can't install this recomp, in words for the player, or null when it can.
     public static string WhyNotInstallable(CatalogRecomp recomp)
     {
         if (recomp == null || string.IsNullOrEmpty(recomp.Repository) || string.IsNullOrEmpty(recomp.ReleaseTag))
@@ -207,7 +207,7 @@ public static class RecompInstaller
 
         if (KindOf(releaseFile.FileName) == ReleaseKind.Unsupported)
         {
-            return "RomBox can't open its download.";
+            return "GillCube can't open its download.";
         }
 
         return null;
@@ -261,7 +261,7 @@ public static class RecompInstaller
     // place. Over an installed copy this is the update: files the old release had and the new one
     // doesn't are removed, and everything the game wrote stays. The old files come back if anything
     // fails partway.
-    // A download that is gone was usually replaced by a newer one after RomBox read the lists, so the
+    // A download that is gone was usually replaced by a newer one after GillCube read the lists, so the
     // lists are read again once and the release they name now is installed.
     // localFile, for testing, stands in for the download; it is checked like one.
     // The download waits in the queue. playerIsWaiting puts it first.
@@ -437,7 +437,7 @@ public static class RecompInstaller
 
             if (downloadUrl == null || authorization == null)
             {
-                GD.PrintErr($"[Recomps] {recomp.Id} is on the server, and RomBox isn't signed in to it.");
+                GD.PrintErr($"[Recomps] {recomp.Id} is on the server, and GillCube isn't signed in to it.");
                 return RecompInstallResult.Failed;
             }
         }
@@ -610,9 +610,9 @@ public static class RecompInstaller
     }
 
     // Runs a recomp's installer with the staging folder filled in as the place to install, brings its
-    // window in front of RomBox and waits for the player to finish. Inno Setup takes /DIR, NSIS /D and
+    // window in front of GillCube and waits for the player to finish. Inno Setup takes /DIR, NSIS /D and
     // Windows Installer packages INSTALLDIR and TARGETDIR. Another installer offers its own folder,
-    // nothing arrives in RomBox's, and the install fails with that in the log.
+    // nothing arrives in GillCube's, and the install fails with that in the log.
     private static async Task<bool> RunInstallerAsync(string downloadPath, string releaseFileName, string stagingPath)
     {
         bool isMsi = releaseFileName.EndsWith(".msi", StringComparison.OrdinalIgnoreCase);
@@ -644,7 +644,7 @@ public static class RecompInstaller
                 return false;
             }
 
-            // The installer opens behind RomBox's fullscreen window unless it is brought forward.
+            // The installer opens behind GillCube's fullscreen window unless it is brought forward.
             for (int tries = 0; tries < 40 && !installer.HasExited; tries++)
             {
                 await Task.Delay(250);
@@ -658,7 +658,7 @@ public static class RecompInstaller
 
             await installer.WaitForExitAsync();
             bool installedSomething = Directory.EnumerateFiles(stagingPath, "*", SearchOption.AllDirectories).Any();
-            GD.Print($"[Recomps] the installer closed (exit code {installer.ExitCode}); {(installedSomething ? "it installed into RomBox's folder" : "nothing arrived in RomBox's folder")}.");
+            GD.Print($"[Recomps] the installer closed (exit code {installer.ExitCode}); {(installedSomething ? "it installed into GillCube's folder" : "nothing arrived in GillCube's folder")}.");
             return installedSomething;
         }
 

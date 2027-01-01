@@ -32,7 +32,7 @@ public enum LibraryFeatures
     Cache = 1 << 7
 }
 
-// One source of systems and games. RomBox uses one source at a time, chosen in setup.
+// One source of systems and games. GillCube uses one source at a time, chosen in setup.
 public interface ILibraryBackend
 {
     string SourceId { get; }
@@ -70,7 +70,7 @@ public static class LibrarySources
     {
         return sourceId == Local
             ? "Your games are already on this computer or a connected drive."
-            : "Your games are on a RomM server. RomBox downloads a game when you want to play it.";
+            : "Your games are on a RomM server. GillCube downloads a game when you want to play it.";
     }
 
     public static ILibraryBackend Create(string sourceId, AppInstance appInstance)

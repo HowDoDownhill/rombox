@@ -4,13 +4,13 @@ using System.Linq;
 using System.Text.RegularExpressions;
 
 // The request server names consoles the way IGDB does ("Super Nintendo Entertainment System").
-// RomBox names them by RomM slug ("snes"). This table joins the two, for every console in the
-// emulator map, so the request screens know which consoles RomBox can play.
+// GillCube names them by RomM slug ("snes"). This table joins the two, for every console in the
+// emulator map, so the request screens know which consoles GillCube can play.
 public static class RequestConsoles
 {
     public sealed record Console(string Slug, string Name, string SendAs);
 
-    // Slug, the name RomBox shows, the name sent with a request, then every IGDB name for it.
+    // Slug, the name GillCube shows, the name sent with a request, then every IGDB name for it.
     // The sent name is one ROMarr files into the matching console's folder.
     // The emulator map also holds second slugs for consoles listed here: famicom, sfam, 3ds, gamegear,
     // sg1000, tg16, pc-fx, virtualboy, atari800, visual-memory-unit-slash-visual-memory-system, and mame,
@@ -31,7 +31,7 @@ public static class RequestConsoles
         ("gba", "Game Boy Advance", "Game Boy Advance", new[] { "Game Boy Advance" }),
         ("nds", "Nintendo DS", "Nintendo DS", new[] { "Nintendo DS" }),
         ("nintendo-dsi", "Nintendo DSi", "Nintendo DSi", new[] { "Nintendo DSi" }),
-        // RomBox plays every 3DS game through the New Nintendo 3DS console.
+        // GillCube plays every 3DS game through the New Nintendo 3DS console.
         ("new-nintendo-3ds", "Nintendo 3DS", "Nintendo 3DS", new[] { "Nintendo 3DS", "New Nintendo 3DS" }),
         ("ngc", "Nintendo GameCube", "Nintendo GameCube", new[] { "Nintendo GameCube", "GameCube" }),
         ("wii", "Wii", "Wii", new[] { "Wii", "Nintendo Wii" }),
@@ -140,13 +140,13 @@ public static class RequestConsoles
     // Every slug the table covers.
     public static IEnumerable<string> Slugs => Table.Select(entry => entry.Slug);
 
-    // The RomBox console for a platform name from the request server, or null when there is none.
+    // The GillCube console for a platform name from the request server, or null when there is none.
     public static Console Find(string platformName)
     {
         return string.IsNullOrWhiteSpace(platformName) ? null : ByName.GetValueOrDefault(Fold(platformName));
     }
 
-    // The consoles RomBox can play this game on, in the order the server lists them, each once.
+    // The consoles GillCube can play this game on, in the order the server lists them, each once.
     public static List<Console> Playable(IEnumerable<string> platformNames, ISet<string> playableSlugs)
     {
         var consoles = new List<Console>();
@@ -193,7 +193,7 @@ public static class RequestConsoles
 
     public static bool CanBeFetched(Console console) => console != null && Fetchable.Contains(Fold(console.SendAs));
 
-    // Every console of the game a request can name, each once: the ones RomBox can play first,
+    // Every console of the game a request can name, each once: the ones GillCube can play first,
     // then the rest. A console the server can't fetch is left out. A console outside the table
     // is sent under the server's own name for it.
     public static List<Console> Requestable(IEnumerable<string> platformNames, ISet<string> playableSlugs)

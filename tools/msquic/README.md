@@ -2,14 +2,14 @@
 
 A guest in a web browser connects with WebTransport, which runs over QUIC. .NET's QUIC support is
 a thin layer over Microsoft's MsQuic library. On Windows the library comes with .NET. On Linux it
-is a separate install that most systems lack, so RomBox ships it.
+is a separate install that most systems lack, so GillCube ships it.
 
 The binary is kept out of git. The platform folder is filled by hand.
 
 ## Linux
 
 Folder: `tools/msquic/linux/`. `build.sh`, `build.bat` and `tools/linux-test/deploy.ps1` copy
-`libmsquic.so.2` into the Linux build's `data_rombox_linuxbsd_x86_64` folder, beside
+`libmsquic.so.2` into the Linux build's `data_gillcube_linuxbsd_x86_64` folder, beside
 `System.Net.Quic.dll`, which is where .NET looks for it first.
 
 1. Download `libmsquic_2.4.20_amd64.deb` from
@@ -25,7 +25,7 @@ Folder: `tools/msquic/linux/`. `build.sh`, `build.bat` and `tools/linux-test/dep
 Use a 2.4 release: that is the line .NET 8 is tested with.
 
 The library needs `libcrypto.so.3` (OpenSSL 3) and `libnuma.so.1` from the system. Without them
-it does not load, RomBox logs that browsers cannot join, and everything else works as before.
+it does not load, GillCube logs that browsers cannot join, and everything else works as before.
 
 MsQuic is under the MIT license. A release that includes it carries the two text files in
 `tools/msquic/linux/`.

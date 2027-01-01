@@ -35,7 +35,7 @@ public partial class MainScene
 
         if (connected == null)
         {
-            feed.Post("Map a Controller", OperatingSystem.IsLinux() ? "This needs SDL3. Install your system's SDL3 package." : "RomBox can't read controllers on this computer.", MessageKind.Problem);
+            feed.Post("Map a Controller", OperatingSystem.IsLinux() ? "This needs SDL3. Install your system's SDL3 package." : "GillCube can't read controllers on this computer.", MessageKind.Problem);
             return;
         }
 
@@ -96,7 +96,7 @@ public partial class MainScene
                 if (reader == null)
                 {
                     ControllerMappings.StopTrying(joystick.Guid);
-                    feed.Post(joystick.Name, "RomBox can't read this controller", MessageKind.Problem);
+                    feed.Post(joystick.Name, "GillCube can't read this controller", MessageKind.Problem);
                     return;
                 }
 
@@ -133,7 +133,7 @@ public partial class MainScene
         }
     }
 
-    // ---- A controller RomBox doesn't know ----
+    // ---- A controller GillCube doesn't know ----
 
     private void WatchForUnknownControllers()
     {
@@ -179,7 +179,7 @@ public partial class MainScene
         {
             ControllerMappings.RememberAsked(guid);
 
-            if (await overlays.ChooseAsync("Map This Controller?", new List<string> { "Map It", "Not Now" }, $"RomBox doesn't know the buttons of {Input.GetJoyName(device)}.") != 0)
+            if (await overlays.ChooseAsync("Map This Controller?", new List<string> { "Map It", "Not Now" }, $"GillCube doesn't know the buttons of {Input.GetJoyName(device)}.") != 0)
             {
                 return;
             }
@@ -188,7 +188,7 @@ public partial class MainScene
 
             if (joystick == null)
             {
-                feed.Post(Input.GetJoyName(device), "RomBox can't read this controller", MessageKind.Problem);
+                feed.Post(Input.GetJoyName(device), "GillCube can't read this controller", MessageKind.Problem);
                 return;
             }
 

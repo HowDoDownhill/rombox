@@ -7,7 +7,7 @@ using System.Text.Json;
 using System.Text.Json.Nodes;
 using System.Threading.Tasks;
 
-// RomBox's own setup for recomps, downloaded from gh-pages beside the catalog. Nothing about a
+// GillCube's own setup for recomps, downloaded from gh-pages beside the catalog. Nothing about a
 // recomp's setup ships with the app: a fix reaches players within the hour, with no release.
 //
 // The file holds families (setup shared by every recomp built on one runtime) and recipes (one
@@ -19,7 +19,7 @@ public static class RecompRecipes
     private const string RecipesUrl = "https://howdodownhill.github.io/rombox/recomps/recipes.json";
     private const string RecipesFileName = "recipes.json";
 
-    // The recipe format this RomBox reads. A file of another format is ignored, and recomps fall
+    // The recipe format this GillCube reads. A file of another format is ignored, and recomps fall
     // back to their manifests, so a newer format never breaks an older app.
     public const int SupportedFormat = 1;
 
@@ -91,7 +91,7 @@ public static class RecompRecipes
 
             if (format != SupportedFormat)
             {
-                Godot.GD.PrintErr($"[Recomps] the recipes are format {format}; this RomBox reads format {SupportedFormat}. Recomps use their own manifests until RomBox is updated.");
+                Godot.GD.PrintErr($"[Recomps] the recipes are format {format}; this GillCube reads format {SupportedFormat}. Recomps use their own manifests until GillCube is updated.");
                 families = new Dictionary<string, JsonObject>(StringComparer.OrdinalIgnoreCase);
                 recipes = new Dictionary<string, JsonObject>(StringComparer.OrdinalIgnoreCase);
                 return true;
@@ -162,7 +162,7 @@ public static class RecompRecipes
         return objects;
     }
 
-    // Why RomBox leaves this recomp out, when its recipe says to. Null for every other recomp.
+    // Why GillCube leaves this recomp out, when its recipe says to. Null for every other recomp.
     public static string HiddenReason(string recompId)
     {
         return recompId != null && recipes.TryGetValue(recompId, out JsonObject recipe) && recipe["hide"] is JsonValue hide && hide.TryGetValue(out string reason) && !string.IsNullOrEmpty(reason)
@@ -170,7 +170,7 @@ public static class RecompRecipes
             : null;
     }
 
-    // How the recomp starts with RomBox's setup, from its recipe: gold (Play goes straight into the
+    // How the recomp starts with GillCube's setup, from its recipe: gold (Play goes straight into the
     // game), silver (through its own launcher or menu, all of it with a controller) or bronze (it
     // needs a mouse or keyboard). Null until someone has rated it.
     public static string Rating(string recompId)

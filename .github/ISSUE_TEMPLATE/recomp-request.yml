@@ -1,12 +1,12 @@
 name: Request a port
-description: Ask RomBox to list a PC port of a console game, such as a recomp or a decomp.
+description: Ask GillCube to list a PC port of a console game, such as a recomp or a decomp.
 title: "Port request: "
 labels: ["recomp-request"]
 body:
   - type: markdown
     attributes:
       value: |
-        RomBox lists ports that have a public GitHub or GitLab page with a release for Windows, Linux or macOS. Every listing is checked by a person before it reaches RomBox.
+        GillCube lists ports that have a public GitHub or GitLab page with a release for Windows, Linux or macOS. Every listing is checked by a person before it reaches GillCube.
   - type: input
     id: repo
     attributes:

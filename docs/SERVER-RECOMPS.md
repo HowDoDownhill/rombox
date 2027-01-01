@@ -1,17 +1,17 @@
 # Recomps from your own server
 
-A RomM server can offer recomps to its signed-in users. RomBox asks for them by itself: there is nothing to set up in the app. It adds them to its public list.
+A RomM server can offer recomps to its signed-in users. GillCube asks for them by itself: there is nothing to set up in the app. It adds them to its public list.
 
-RomBox shows recomps only while it is signed in to a server that offers them (`ServerRecomps.AreOffered`). Everyone else, and anyone with a local library, sees no trace of them: no badges, menu entries, settings or messages. The last list read counts, so they stay while the server is offline. A recomp already installed keeps its files and saves, and shows again once the player is back on a server that offers recomps.
+GillCube shows recomps only while it is signed in to a server that offers them (`ServerRecomps.AreOffered`). Everyone else, and anyone with a local library, sees no trace of them: no badges, menu entries, settings or messages. The last list read counts, so they stay while the server is offline. A recomp already installed keeps its files and saves, and shows again once the player is back on a server that offers recomps.
 
-## What RomBox reads
+## What GillCube reads
 
 `<RomM address>/rombox-recomps/recomps.json`, once an hour, with the RomM login it already has. The file holds:
 
 - `apps`: list entries in the form of the public list. Each takes the place of the public entry with the same id.
 - `recomps` and `families`: setup in the form of `web/recomps/recipes` and `web/recomps/families`.
 
-A file's `url` in `apps` is relative to `/rombox-recomps/`, such as `files/<id>/<name>.zip`. RomBox sends its login to the RomM address alone, and it checks every file against the list's SHA-256 before it unpacks it. A server without this folder offers no recomps of its own.
+A file's `url` in `apps` is relative to `/rombox-recomps/`, such as `files/<id>/<name>.zip`. GillCube sends its login to the RomM address alone, and it checks every file against the list's SHA-256 before it unpacks it. A server without this folder offers no recomps of its own.
 
 ## Writing the folder
 

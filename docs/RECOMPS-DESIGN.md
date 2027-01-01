@@ -1,7 +1,7 @@
 # Recomps without RecompLauncher
 
-RomBox finds, installs, sets up and starts recomps itself. RecompLauncher's public catalog says
-which recomps exist and where their releases are. RomBox's own recipes do the setup: they give the
+GillCube finds, installs, sets up and starts recomps itself. RecompLauncher's public catalog says
+which recomps exist and where their releases are. GillCube's own recipes do the setup: they give the
 recomp the player's ROM, set its defaults and controls, and tell save sync where its saves live.
 
 Decided on 2026-12-12. RecompLauncher integration (`RecompLauncher.cs`, `RecompLauncherInstaller.cs`)
@@ -9,25 +9,25 @@ stays until step 8 imports existing installs, then goes.
 
 ## Why
 
-RomBox currently reads and writes RecompLauncher's private `library.json`, starts games through its
+GillCube currently reads and writes RecompLauncher's private `library.json`, starts games through its
 `--play` wrapper, and sends players to its WebView2 window to install. Each of those broke at some
 point: the file format is undocumented, the wrapper process hides the game's own lifetime from the
 close hotkey, and the window loses the controller under Steam Input.
 
 ## Decisions
 
-- **Finished forks only (2026-12-20).** RomBox offers a recomp once its fork installs and starts
+- **Finished forks only (2026-12-20).** GillCube offers a recomp once its fork installs and starts
   with a controller alone and carries its own dependencies. `web/recomps/offered.json` names
-  those recomps. `tools/recomps/offer.py` writes the list RomBox downloads, `recomps/index.json`,
+  those recomps. `tools/recomps/offer.py` writes the list GillCube downloads, `recomps/index.json`,
   from the full list: every other recomp stays listed without its download files, so nothing
   offers it, and a copy already installed keeps its entry and setup recipe. The full list, with
   every file and virus check result, is published as `recomps/index-full.json`; the build and
   scan jobs read that one. An entry with `needs_rombox` has its files under `newer_files`, which
-  versions before 1.6.5 don't read, so a RomBox that can't set the recomp up doesn't offer it. Forks are worked in the order Xbox 360, Xbox, PS3, Wii U, Switch,
+  versions before 1.6.5 don't read, so a GillCube that can't set the recomp up doesn't offer it. Forks are worked in the order Xbox 360, Xbox, PS3, Wii U, Switch,
   Switch 2, and by game sales within each.
-- **Catalog.** From 1.5.0 RomBox reads only its own list (see "RomBox's own list" below),
+- **Catalog.** From 1.5.0 GillCube reads only its own list (see "GillCube's own list" below),
   `https://howdodownhill.github.io/rombox/recomps/index.json`, because RecompLauncher's catalog
-  states no license. RomBox asks for it at most once an hour with `If-None-Match`, so an unchanged
+  states no license. GillCube asks for it at most once an hour with `If-None-Match`, so an unchanged
   list costs a few bytes. The copy on disk is used when the site is down. Kept in
   `recomps/_catalog/index.json`. The RecompLauncher menu entries (install, move, open) were
   removed in 1.5.0; recomps already installed through RecompLauncher are still read from its
@@ -47,22 +47,22 @@ close hotkey, and the window loses the controller under Steam Input.
   installed recomp of that game by project name; Play uses the last one picked. Recomps not yet
   installed are offered under Get a Recomp.
 - **Consoles with no emulator (2026-12-19).** `EmulatorManager.HasEmulatorFor` is the one test for
-  "RomBox can play this console": PC games on Windows and Linux, and every console whose mapped
+  "GillCube can play this console": PC games on Windows and Linux, and every console whose mapped
   emulator has a recipe in `install_scripts`. The library, the details panel and the Play button
   all ask it. A console that fails it is listed when one of its games has a recomp, installed or
   to install, and shows those games only. Such a game's button is Get a Recomp, then Play once a
   recomp is installed (straight into the recomp when there is one, Play With when there are
-  several). The details carry one sentence: "RomBox has no emulator for <console> yet." followed
+  several). The details carry one sentence: "GillCube has no emulator for <console> yet." followed
   by what the button does. The game's file is never offered for download to play; a recomp that
   needs the game as its input still fetches it during its own setup. Show All Systems keeps its
   old meaning and lists every console and every game. Game requests stay limited to consoles
-  RomBox can play. Origins `xone` and `vita` map to RomM's `xboxone` and `psvita` from this date;
+  GillCube can play. Origins `xone` and `vita` map to RomM's `xboxone` and `psvita` from this date;
   `switch2`, `ps5` and `xseries` already had their slugs. `atari2600`, `jaguar` and `3do` gained
   their slugs too. `mobile` matches Android and iOS games. `other` still matches nothing, and `dos` recomps still match
   nothing because a `dos` library folder is matched to the `pc` origin.
-- **Recipes are downloaded.** RomBox's own setup for each recomp comes from a file it downloads
+- **Recipes are downloaded.** GillCube's own setup for each recomp comes from a file it downloads
   from gh-pages, kept up to date by the daily pass. Nothing about a recomp's setup ships with the app.
-- **Installs live in `recomps/<id>/`** inside RomBox's folder, with a portable marker where the
+- **Installs live in `recomps/<id>/`** inside GillCube's folder, with a portable marker where the
   recomp supports one, so its data stays beside it.
 
 ## What the catalog gives us
@@ -74,13 +74,13 @@ a `games` list with each game's own IGDB id. `soon` entries have nothing to down
 
 About a quarter of entries carry a `launcher` manifest (`recomplauncher.json`, format 1):
 
-| Field | Use in RomBox |
+| Field | Use in GillCube |
 | --- | --- |
 | `inputs` | What the player provides. `dumps` (name, size, crc32 per region, revision and byte order) feed the ROM check. `extract` names an unpacker (`xdvdfs`, `iso9660`). |
 | `prepare` | A one-time run of the recomp's own program with arguments, finished when every `done` file exists. |
 | `start` | Program per OS, arguments and environment, with `{install}`, `{data}`, `{input:<id>}` and a few other placeholders. |
 | `saves` | Paths for save sync. |
-| `config`, `settings` | Settings files, their defaults and choices. Candidates for RomBox's settings pages. |
+| `config`, `settings` | Settings files, their defaults and choices. Candidates for GillCube's settings pages. |
 | `exit_codes` | What a failed start means, for the message the player sees. |
 
 The download URL is `https://github.com/{repo}/releases/download/{tag}/{file}`, so installing needs
@@ -88,13 +88,13 @@ no GitHub API call and no rate limit applies. The sha256 is checked before anyth
 
 ## Recipes
 
-RomBox's own setup, layered over the manifest. Where both say something, the recipe wins.
+GillCube's own setup, layered over the manifest. Where both say something, the recipe wins.
 
-Recipes are never shipped with the app. RomBox downloads them the same way it downloads the
+Recipes are never shipped with the app. GillCube downloads them the same way it downloads the
 catalog: one file, `recomps/recipes.json` on gh-pages, asked for at most once an hour with
 `If-None-Match`. The last copy downloaded is kept beside the catalog only so an installed recomp
 can still start offline. A recipe fix or a recipe for a new recomp reaches players as soon as it is
-merged, with no RomBox release.
+merged, with no GillCube release.
 
 ```json
 {
@@ -109,16 +109,16 @@ merged, with no RomBox release.
   },
   "recomps": {
     "zelda64recomp": { "family": "n64recomp", "vars": { "game_id": "mm.n64.us.1.0" }, "accepted_dumps": [ ... ] },
-    "nx2navi": { "hide": "RomBox leaves it out: ..." }
+    "nx2navi": { "hide": "GillCube leaves it out: ..." }
   }
 }
 ```
 
 A family or recipe holds any manifest field (`start`, `prepare`, `config`, `inputs`, `saves`,
-`folders`, `games`, `exit_codes`, `game`) plus RomBox's own: `files` (text files to write, `when`
+`folders`, `games`, `exit_codes`, `game`) plus GillCube's own: `files` (text files to write, `when`
 missing or always), `place` (link or copy an input to a path, `convert: z64`),
 `start.cwd`/`prepare.cwd`, `start.follow` (the game's own program name, when `start` runs a
-launcher that starts it and exits; RomBox tracks that process for up to 90 s of looking),
+launcher that starts it and exits; GillCube tracks that process for up to 90 s of looking),
 conditional arguments (`{"args": [...], "if_missing": path}` or `"if_exists"`, a path in the
 recomp's folder, checked at each start), `launcher` (`name`, `program`, `args`, `cwd`, `env` and
 `mouse`, from 1.6.36: the port's own launcher, which the Start menu opens without the
@@ -139,17 +139,17 @@ Some games take their port on every address of the PC, which leaves no room for 
 port. Their `lan` has `port` in place of `ports`: the UDP port the other players are reached at, which
 can be any free one. `{lan:peers}` lists the other players as address:port, and `{lan:port}` is the port
 this player's game has to use. It is different for every player, 16 apart. `max_players` is the most
-players the game takes. RomBox versions that don't know `port` offer no LAN play for the game.
+players the game takes. GillCube versions that don't know `port` offer no LAN play for the game.
 
 Some games find other copies only at certain addresses of the PC, by a number given at the start.
 `args` adds arguments for lobby games, with `{lan:number}` as the player's number (1 is the host), and
 `addresses` names the first three numbers of the players' addresses, such as `127.0.0`. `guest_folders`
 lists folders such a game keeps apart for players 2 and up, and the player's own folder each leads to:
 `{"{install}/saves{lan:number}": "{install}/saves"}`. A block with `args` and no `env` is ignored by
-RomBox 1.6.43 and older.
+GillCube 1.6.43 and older.
 
 A game that also uses TCP writes every port with its kind: `"ports": ["5150/udp", "5151/udp", "5150/tcp"]`.
-The guests' connections go to the host's game, which has to host at `{lan:address}`. RomBox 1.6.44 and
+The guests' connections go to the host's game, which has to host at `{lan:address}`. GillCube 1.6.44 and
 older know plain numbers only and offer no LAN play for such a block.
 
 ### Title updates and add-on content
@@ -178,7 +178,7 @@ The whole folder downloads with its layout kept. A recipe reaches those files th
 | `game` | The game itself: its file, or the file that starts it in its folder. |
 | `update` | The title update in `<game folder>/update`. |
 | `dlc` | The folder `<game folder>/dlc`. |
-| `file` | A file of the player's own, such as keys from their console. RomBox asks for it. |
+| `file` | A file of the player's own, such as keys from their console. GillCube asks for it. |
 
 An `update` input may narrow the choice with `name`, a pattern for the file name with `*` and
 `?`, and with `sha256` or `sha1`, each one checksum or a list. A file fits when its name fits the
@@ -202,21 +202,21 @@ A `file` input asks the player:
   "label": "Key File", "extensions": [".keys"], "reject_codes": [12] }
 ```
 
-RomBox asks when a port that is built on this PC is installed, and at Play when it has no working
-file. The folders are shown in RomBox's own list, so a controller works. Only the file's place is
-kept, in `config.cfg`. RomBox takes that place out of its logs, the setup log and the build output on
+GillCube asks when a port that is built on this PC is installed, and at Play when it has no working
+file. The folders are shown in GillCube's own list, so a controller works. Only the file's place is
+kept, in `config.cfg`. GillCube takes that place out of its logs, the setup log and the build output on
 screen, and never copies or uploads the file. The list opens in the
 system's folder inside the BIOS folder (`bios/switch`) when a file with one of the `extensions` is there,
 with the first one selected, so one copy can serve Eden and every port. Nothing is used until the player
-chooses it (decided 2026-12-31). A setup step that ends with one of `reject_codes` makes RomBox forget the file, so the
+chooses it (decided 2026-12-31). A setup step that ends with one of `reject_codes` makes GillCube forget the file, so the
 next Play asks again; `prepare.exit_codes` says what the player reads. `label` names the line in the
 port's settings where the player can choose another file. `"optional": true` never asks, and drops the
-argument until a file is chosen there. RomBox 1.6.45 and older don't know this role, so set `needs_rombox`.
+argument until a file is chosen there. GillCube 1.6.45 and older don't know this role, so set `needs_rombox`.
 
 **Mapped controllers.** Every port starts with the player's own SDL mapping lines at the end of
 `SDL_GAMECONTROLLERCONFIG`, after lines Steam or the recipe put there. A port that only reads XInput can't use
-them: give its entry `"xbox_controllers_only": true` and RomBox says so when only a mapped controller is
-connected. Older versions of RomBox ignore the field.
+them: give its entry `"xbox_controllers_only": true` and GillCube says so when only a mapped controller is
+connected. Older versions of GillCube ignore the field.
 
 A role must be written out. An input named `update` with no role keeps its old meaning.
 `--recomp-plan=<id>` prints the game's folder and what each `update` and `dlc` input stands for.
@@ -229,37 +229,37 @@ files, with a controller alone. `bo2-360-nx` is the first. The family `families/
 holds everything the kits share, so a new kit's recipe is its family, its `inputs`, and
 `prepare.requires`.
 
-**The standard, as RomBox uses it.** It is written out in the fork's `docs/unattended.md`.
+**The standard, as GillCube uses it.** It is written out in the fork's `docs/unattended.md`.
 
 - The release is one zip. Its root, or one folder below it, holds `Unattended build.cmd`.
-- RomBox runs `"Unattended build.cmd" --game-files <game folder> --work <install>/work --out
+- GillCube runs `"Unattended build.cmd" --game-files <game folder> --work <install>/work --out
   <install>/build --tools <shared tools> --accept-msvc-license --portable-only`, hidden, and reads
   what it prints. The kit reads no input and downloads the tools it lacks.
 - It prints `>> stage N/M <name>: <text>` at each stage (`game-files`, `tools`, `check`,
   `disk-space`, `build`, `manifest`) and `>> progress <percent> <stage> <step>` each time the
-  percentage of the whole run, the stage or the build step changes. RomBox shows them in the setup
+  percentage of the whole run, the stage or the build step changes. GillCube shows them in the setup
   box as "Step 5 of 6: Building. Compiling shaders." with the percentage on the
   bar. A kit from before the progress lines prints `[n/m] <text>` parts and percent lines, which
-  RomBox reads until the first progress line arrives. The kit's `--progress-file` is unused: the
+  GillCube reads until the first progress line arrives. The kit's `--progress-file` is unused: the
   lines carry the same.
 - `network` in recomp.json names what keeps the game's network on this PC: `solo_arg`, an argument
   the modes carry, `solo_env`, variables to set, or `solo_ini`, a settings key with a solo and an
-  online value. RomBox shows Online Play under Options, Recomp Settings. Since 1.6.8 it is on until
+  online value. GillCube shows Online Play under Options, Recomp Settings. Since 1.6.8 it is on until
   the player turns it off: the game starts without the solo argument and without the solo
   variables, also when the mode's own `env` sets them, and the settings key gets its online value.
   Windows Firewall may then ask once whether the game may use the network. Off, the game starts
   with them, and Windows Firewall asks nothing. The choice is kept in the install record as
   `online`; a record without it has online play on. Records from 1.6.6 and 1.6.7 hold `false` from
   the old default and keep it. `network.enabled` is the kit's default for other launchers, and
-  RomBox ignores it. A game with no online play has none of these keys.
+  GillCube ignores it. A game with no online play has none of these keys.
 - Exit codes: 0 done, 1 unexpected error, 2 wrong command line, 10 game missing, 11 wrong game
   files, 12 title update missing, 20 tool missing, 21 download failed, 30 build failed, 40 too
   little disk space. The family gives each a sentence that says what happened and what to do.
 - It writes `<out>/recomp.json`, schema version 1: `modes` (id, name, program, working folder and
   arguments, with paths relative to the file), `default_mode`, `saves.path`, `network`, and
-  `process` (`relaunches`, `programs`). RomBox starts a mode with exactly its `args`. For Black
+  `process` (`relaunches`, `programs`). GillCube starts a mode with exactly its `args`. For Black
   Ops II they hold `--net_lan=false`, which keeps the game's sockets on this PC, so Windows
-  Firewall asks nothing; network play is off until RomBox offers a start without it
+  Firewall asks nothing; network play is off until GillCube offers a start without it
   (`network.solo_arg`). `RecompBuildManifest.cs` reads it and refuses any path outside the
   recomp's own folder.
 
@@ -268,17 +268,17 @@ holds everything the kits share, so a new kit's recipe is its family, its `input
 | Field | Meaning |
 | --- | --- |
 | `start.manifest` | The result file the setup step writes. The start program, its arguments and working folder come from the mode picked there, so the recipe names no program. `start.args` and `fullscreen.args` are added after the mode's own. |
-| `prepare.requires` | Texts with placeholders. The step runs only when each can be filled, so a missing game or title update gives RomBox's own message before a long build is offered. |
+| `prepare.requires` | Texts with placeholders. The step runs only when each can be filled, so a missing game or title update gives GillCube's own message before a long build is offered. |
 | `prepare.exit_codes` | What the step's own exit codes mean. `exit_codes` at the top stays for the game's. |
 | `prepare.stages` | Stage name to the text shown for it. Turns on reading of the stage and progress lines. |
 | `prepare.steps` | Build step name, from the progress lines, to the text shown for it. |
 | `prepare.confirm` | What the player is told before the step runs. Play shows it with Build It and Not Now. The Microsoft licence line lives here, and `--accept-msvc-license` is passed because the player chose Build It. |
-| `prepare.start_after` | `false`: when the step ends RomBox says "<name> is ready. Press Play to start it." A player who left during a half-hour build comes back to RomBox. |
+| `prepare.start_after` | `false`: when the step ends GillCube says "<name> is ready. Press Play to start it." A player who left during a half-hour build comes back to GillCube. |
 | `prepare.version` | Now takes placeholders. The family uses `{release}`, so a new release of the kit builds again. |
 | `{tools}` | `recomps/_tools`, one folder for the build tools of every kit (5.1 GB for the first). Allowed only as an argument of `prepare`. Removing a recomp deletes it when no other installed recomp's setup uses `{tools}`. |
 | `{release}` | The installed release's tag. |
 | `prepare.parts` | The parts of a game that can be built on their own: `list` (each `id`, `name`, `note` with the time it takes), `all_note`, and `args` with `{parts}` for the chosen ids, added when the player picks some of them. The first Play asks what to build; later the Play question offers the parts still missing. The install record keeps the built parts once a build has finished. |
-| Exit code 13 with a line `>> packages NAME NAME` | The step needs system packages. RomBox sets `ROMBOX_ASKS_PACKAGES=1` for every setup run, so the step stops here and RomBox asks the player, with the names. After Install the same step runs again with `ROMBOX_INSTALL_PACKAGES=1` and may install them. |
+| Exit code 13 with a line `>> packages NAME NAME` | The step needs system packages. GillCube sets `ROMBOX_ASKS_PACKAGES=1` for every setup run, so the step stops here and GillCube asks the player, with the names. After Install the same step runs again with `ROMBOX_INSTALL_PACKAGES=1` and may install them. |
 | `prepare.confirm_title`, `prepare.confirm_button` | The question above the confirm text and the button that says yes. Without them: "Build <name> on this PC?" and Build It. |
 
 **Modes.** When the result file lists several modes, Play asks which one (Zombies, Multiplayer,
@@ -286,8 +286,8 @@ Campaign), with the one played last on top, and remembers it in the install reco
 
 **One session across a relaunch.** With `process.relaunches`, the game ends its process and starts
 another of `process.programs` when the player changes mode in its own menus. When the followed
-process ends, RomBox looks for a running one of those programs for six seconds and carries on with
-it: the overlay, the close hotkey and the session's start time stay. Closing the game from RomBox
+process ends, GillCube looks for a running one of those programs for six seconds and carries on with
+it: the overlay, the close hotkey and the session's start time stay. Closing the game from GillCube
 skips the wait. Leaving the game from its own menu is noticed six seconds later.
 
 **Saves.** `saves.path` from the result file joins the recipe's `saves` list: removing the recomp
@@ -308,7 +308,7 @@ alike. While the step runs, the status box ends with "Press Y to see what it pri
 readout over the screen: the plain status line and the percentage on top, and below them the
 program's output in a fixed-width font, newest line last. It follows the newest line. Up and Down
 scroll, the readout stays where the player put it, and it follows again once they are back at the
-bottom. B closes it and the step carries on. RomBox keeps the last 2,000 lines in memory
+bottom. B closes it and the step carries on. GillCube keeps the last 2,000 lines in memory
 (`SetupOutputBuffer`) and writes all of them to `setup-output.log` in the recomp's data folder
 (`recompdata/`, which is kept on removal). When the step fails, the message names that file and
 the dialog offers See What It Printed, which opens the same readout.
@@ -317,7 +317,7 @@ the dialog offers See What It Printed, which opens the same readout.
 source tree marks each bundled library with an empty `.git` folder and its build stops without
 them. On an update, only folders the old release's files left empty are removed.
 
-**Limits.** A running build can't be cancelled from RomBox. Quitting RomBox stops it, and the next
+**Limits.** A running build can't be cancelled from GillCube. Quitting GillCube stops it, and the next
 Play carries on from the step it had reached.
 The kit unpacks Microsoft's SDK with `msiexec`, which refuses a tools folder reached through a
 junction or symbolic link (exit code 21), so `recomps/` must be a real folder.
@@ -329,7 +329,7 @@ pictures the failure dialog.
 When no Python 3.11 is installed, `Unattended build.cmd` puts its own Python in `tools/` inside
 the kit, outside the shared folder (13 MB).
 
-`format` is the recipe format version. A RomBox that does not know the format ignores the file and
+`format` is the recipe format version. A GillCube that does not know the format ignores the file and
 falls back to the catalog's manifest, so a newer format never breaks an older app.
 
 Most recomps share a runtime (N64Recomp/N64ModernRuntime, XenonRecomp/ReXGlue and a few others),
@@ -347,7 +347,7 @@ recomp's own folder. It cannot name a URL to download or a program outside the i
 COGBox plays four Xbox 360 Gears of War games from one install. Its fork's package holds a setup
 program, `CogBoxSetup.exe`, which downloads COGBox's own release and copies each game out of the
 player's disc image. Nothing compiles. The recipe is `recipes/cogbox.json`, and it uses two fields
-of a `games` entry. Both need RomBox 1.6.6.
+of a `games` entry. Both need GillCube 1.6.6.
 
 | Field | Meaning |
 | --- | --- |
@@ -358,13 +358,13 @@ of a `games` entry. Both need RomBox 1.6.6.
   A new release of the package runs the step once more, at the next Play of any of its games; that
   run renews COGBox for all of them.
 - **Exit code 0.** The setup ends with 0 when any game is ready. When the player's own game is
-  missing from the result, RomBox shows the message for code `0` in `prepare.exit_codes`.
+  missing from the result, GillCube shows the message for code `0` in `prepare.exit_codes`.
 - **Firewall.** `--local-only-runtime` keeps the games' ports on 127.0.0.1. With upstream's own
   runtime, Gears of War 3 and Judgment open a public port at their start and Windows shows a window
   that needs a mouse.
 - **Saves.** Each game's `saves` lists its `user` folder and the `user-p2` to `user-p4` folders of
   split-screen players. Removing COGBox keeps them and `settings.ini`.
-- **Setup programs in a release.** RomBox runs a release whose only program is named like an
+- **Setup programs in a release.** GillCube runs a release whose only program is named like an
   installer. A program the recipe names in `prepare.program` is left in place for the setup step.
 
 ## Build order
@@ -388,7 +388,7 @@ of a `games` entry. Both need RomBox 1.6.6.
    `RecompSetup.cs` turns the result into a launch plan: `files`, `place` (with `convert: z64`)
    and `config` (ini/toml/json; `new`, `ensure`, `always`, `game_path`) are written first, then
    `prepare` runs once (default options on, `timeout`, `done` files, `version`; the finish is
-   stamped in the install record), then `start`. Optional inputs RomBox lacks drop their arguments;
+   stamped in the install record), then `start`. Optional inputs GillCube lacks drop their arguments;
    required ones, and game inputs with `extract`/`into`, stop the start with a message.
    Inputs with the role `update` or `dlc` stand for the title update and the add-on folder in the
    game's own folder, and `{game_folder}` for that folder.
@@ -408,7 +408,7 @@ of a `games` entry. Both need RomBox 1.6.6.
    space; removing the link leaves the player's file; the runtime deletes a mismatching stored ROM,
    which then only removes the link) and copies only across drives or to convert. Verified on
    Star Fox 64 Recompiled 1.0.3: link made, XXH3-64 of the placed ROM matches `rom_hash`. Started
-   2026-12-13 with RomBox's planned program, folder and environment (run by hand, outside Play):
+   2026-12-13 with GillCube's planned program, folder and environment (run by hand, outside Play):
    it wrote its settings beside the program (portable mode took) and kept the linked ROM (the
    runtime deletes one that fails its check). Zelda64Recomp needs a Majora's Mask ROM to test.
 6. Family survey of the whole catalog, then the daily pass below.
@@ -467,21 +467,21 @@ builds from a private repo holding the game disc; recheck under the 2026-12-13 r
 branch), sms-launcher (downloads a toolchain and builds on the player's PC). AstroHybrid's Windows
 builds are made by hand with binaries committed; it stays listed, flagged for review.
 
-## RomBox's own list (2026-12-13)
+## GillCube's own list (2026-12-13)
 
 RecompLauncher's catalog states no license or terms (its launcher's code is GPL-3.0; the catalog,
 site and manifest schema say nothing), and recomp.fyi's table needs written permission to copy.
-So RomBox builds its own list from the original sources: GitHub, each project's own repo and
+So GillCube builds its own list from the original sources: GitHub, each project's own repo and
 releases, and IGDB. recomp.fyi is not used.
 
-**RecompLauncher's list in full (decided 2026-12-18).** RomBox is mostly for the project owner's
+**RecompLauncher's list in full (decided 2026-12-18).** GillCube is mostly for the project owner's
 friends, and the owner wants every recomp on RecompLauncher's published list. A nightly sync job
 (`discover.py --recomplauncher-only`, then `review.py --recomplauncher-only`) lists what is new on
-it straight onto main, under that list's game and console, with no review. RomBox's own search
+it straight onto main, under that list's game and console, with no review. GillCube's own search
 keeps looking for recomps that list doesn't have and proposes them through the pull request; it
 leaves the repositories on that list to the sync. Each release, its files, checksums, virus check
-and setup still come from RomBox's own tools, and only files that pass RomBox's own virus check are
-offered. The listings RomBox left out on purpose stay out: an author who asked launchers not to
+and setup still come from GillCube's own tools, and only files that pass GillCube's own virus check are
+offered. The listings GillCube left out on purpose stay out: an author who asked launchers not to
 include their project, builds that can't be matched to their source, and projects that download
 and build code on the player's computer. Before this, only the list's repository names were read
 (2026-12-13).
@@ -500,18 +500,18 @@ and build code on the player's computer. Before this, only the list's repository
   release, the Windows and Linux file with GitHub's published sha256, the license, stars, and
   `recomplauncher.json` from the release or the repo at that tag. A new release of a recomp whose
   current release was checked waits under `next`; the checked one stays on offer. A recomp seen
-  for the first time is offered at once with `pending` files, which RomBox won't install. An
+  for the first time is offered at once with `pending` files, which GillCube won't install. An
   unchanged release reuses yesterday's details (about one API request per recomp).
   Each run asks about at most 450 recomps (`--max-checks`): new ones first, then the ones with the
   oldest `checked` date. The rest keep their entry, with details from their listing. The Actions
   token allows 1,000 requests an hour, and the list passed 2,500 recomps on 2026-12-14, so every
   recomp is asked about every day or two.
   Output `recomps/index.json` keeps the catalog's field names and holds the recipes too, so
-  switching RomBox is a change of address.
+  switching GillCube is a change of address.
 - **GitLab** (2026-12-13): a listing with `"host": "gitlab.com"` is read through GitLab's API in
   the same shapes as GitHub's. Release files there are links; their sha256 and size come from the
   project's package registry, or a sibling `.sha256` file, or a one-time download. Index files from
-  outside GitHub carry `url`, which RomBox downloads from (the checksum check still applies).
+  outside GitHub carry `url`, which GillCube downloads from (the checksum check still applies).
   Discovery searches GitLab projects by topic and by "recomp"/"recompiled" (gitlab.com offers no
   public code search) and skips GitLab copies of GitHub repositories. Requests may link either.
 - **Virus checks** (`tools/recomps/scan.py`, hourly, though GitHub starts it only a few times a
@@ -523,7 +523,7 @@ and build code on the player's computer. Before this, only the list's repository
   retried every third day. The checks and the rebuild read the list from the gh-pages branch,
   since the published copy can be ten minutes old. 3+ engines red, any flag yellow, none green. Nothing is
   uploaded. A waiting release replaces the offered one once every file is green, or yellow with
-  its sha256 in the listing's `cleared` (which also marks it `reviewed` for RomBox). A flagged
+  its sha256 in the listing's `cleared` (which also marks it `reviewed` for GillCube). A flagged
   file records the engines and their verdicts in `flagged_by`. From 2026-12-14 only green files
   are offered: no new yellow file is cleared (project owner's decision).
 - **Review:** discovery commits to one standing branch, `recomps/found`, with one draft pull
@@ -600,7 +600,7 @@ and build code on the player's computer. Before this, only the list's repository
   Metal Slug 3, 5 and X and Real Bout Fatal Fury (arcade to neogeo), Super Baseball 2020 (arcade
   to neogeocd), Samurai Shodown 64 and Fatal Fury: Wild Ambition (n64 to arcade), Rogue (3ds to
   dos), Handkerchief (vita to pc), Moto Racer (psp to pc), Donkey Kong Country 3 (nes to snes).
-  RomBox's own table of consoles (`SystemSlugsByOrigin` in `scripts/backends/RecompLibrary.cs`)
+  GillCube's own table of consoles (`SystemSlugsByOrigin` in `scripts/backends/RecompLibrary.cs`)
   has no entry yet for `neogeo`, `neogeocd` or `dos`, so those recomps pair with no library game.
 - **Game names** (`GAME_IN_TEXT` and `tidy_game` in `review.py`, 2026-12-18): a name used to stop
   at the first full stop, a capital "The" was dropped, and a clause about the port stayed on the
@@ -612,7 +612,7 @@ and build code on the player's computer. Before this, only the list's repository
   again on each run, so these fixes reach candidates that already waited.
 - **Requests:** issue forms "Request a recomp" and "List my recomp". A labelled issue runs
   discovery for just the requests at once. `recomps/request/` on gh-pages forwards to the form
-  with `?game=` filled in, for a link from inside RomBox.
+  with `?game=` filled in, for a link from inside GillCube.
 - **Running:** `.github/workflows/recomp-list.yml`: the build at 00:17, 06:17, 12:17 and 18:17 UTC,
   discovery at 06:17, on every push to main
   that touches `web/recomps/` or `tools/recomps/`, and on request issues. The build publishes
@@ -633,7 +633,7 @@ Recompiled, with its other settings kept.
 ### Recipes written 2026-12-13
 
 45 recipes in `web/recomps/recipes/`, each read at the catalog's release tag with file:line in its
-`notes`; none started from RomBox yet except Star Fox 64 Recompiled. 27 gold, 12 silver, 1 bronze
+`notes`; none started from GillCube yet except Star Fox 64 Recompiled. 27 gold, 12 silver, 1 bronze
 (Uncharted: a one-time OK box on 1.00 copies), 5 hidden. Silver N64 games (Banjo, Bomberman 64 and
 Hero, Dr. Mario, Goemon, Harvest Moon, Mario Kart, Mega Man, Star Fox, Zelda) need one Start Game
 press until each ships runtime `--game`. Dusklight is silver for its one-time crash-report consent
@@ -656,9 +656,9 @@ Four drafts remain in `web/recomps/drafts/` (not built), each waiting on a decis
    min). sms-launcher is hidden for the same reason, while Wind Waker HD's recipe (a pinned,
    SHA-256-checked compiler) is listed: one policy for all four. From 2026-12-20 a fork that
    follows the build-kit standard (see "Build kits") is the way in for these.
-2. Nebula on Windows ships only a setup .exe, which RomBox refuses to install.
+2. Nebula on Windows ships only a setup .exe, which GillCube refuses to install.
 3. iss-pc can only be set to fullscreen in a file under `%APPDATA%`, outside its folder.
-4. OpenSmash also needs key files, a Build Tools license answered in RomBox, and a different
+4. OpenSmash also needs key files, a Build Tools license answered in GillCube, and a different
    release file than the catalog's.
 
 Hard links and the game's own writes: N64Recomp games write their stored ROM only after the player
@@ -672,15 +672,15 @@ games restate it.
 
 ### Ratings
 
-Each recipe can carry a `rating` and a `rating_note`, judged with RomBox's own setup applied and
+Each recipe can carry a `rating` and a `rating_note`, judged with GillCube's own setup applied and
 counting the first start:
 
-- **gold:** Play goes straight into the game. Any one-time setup is RomBox's and needs no input.
+- **gold:** Play goes straight into the game. Any one-time setup is GillCube's and needs no input.
 - **silver:** it goes through the recomp's own launcher or menu, and all of it works with a
   controller.
 - **bronze:** it needs a mouse or keyboard at some point.
 
-RomBox shows the rating after the recomp's name in Get a Recomp and Play With, and lists gold,
+GillCube shows the rating after the recomp's name in Get a Recomp and Play With, and lists gold,
 silver, unrated, then bronze. Recipes are what raise a rating, such as putting the ROM in place so
 the file picker never shows. The request forms ask how a recomp starts, as a first guess.
 

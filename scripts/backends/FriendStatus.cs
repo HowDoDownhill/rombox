@@ -7,7 +7,7 @@ using System.Text.Json.Nodes;
 
 public enum FriendState { Offline, Online, Playing, Hosting }
 
-// Another player on the same RomM server, as their RomBox last described them.
+// Another player on the same RomM server, as their GillCube last described them.
 // LobbyKey is there while they host and can let someone in. JoinKey says how asking works.
 public sealed record Friend(string Name, FriendState State, string Game, int Players, DateTimeOffset LastSeen,
     string LobbyKey = null, JoinAsk Ask = null, IReadOnlyList<JoinAnswer> Answers = null);
@@ -18,12 +18,12 @@ public sealed record JoinAsk(string Id, string Lobby, string Key);
 // The host's answer to a request. Without a sealed join code it is a no.
 public sealed record JoinAnswer(string Id, string SealedCode);
 
-// What this RomBox says about its own player.
+// What this GillCube says about its own player.
 public sealed record OwnStatus(FriendState State, string Game = null, int Players = 0,
     string LobbyKey = null, JoinAsk Ask = null, IReadOnlyList<JoinAnswer> Answers = null);
 
 // RomM has no list of who is online that an ordinary account can read. Every account can read the public
-// notes on a game, though, with their author and the time of the last change. So each RomBox keeps one
+// notes on a game, though, with their author and the time of the last change. So each GillCube keeps one
 // public note on the server's first game that says what its player is doing.
 //
 // A join code holds the host's IP address, so it only goes into a note sealed for the one player the host
@@ -33,10 +33,10 @@ public static class FriendStatus
     public const string TitlePrefix = "RomBox status ";
     public const string Tag = "rombox-status";
 
-    // A note is written at least this often while RomBox is open.
+    // A note is written at least this often while GillCube is open.
     public static readonly TimeSpan RenewEvery = TimeSpan.FromMinutes(2);
 
-    // Without news for this long, the player is offline: RomBox or the PC stopped without saying so.
+    // Without news for this long, the player is offline: GillCube or the PC stopped without saying so.
     public static readonly TimeSpan StaleAfter = TimeSpan.FromMinutes(5);
 
     private const int LongestText = 80;
@@ -186,7 +186,7 @@ public static class FriendStatus
                 .ToList()
             : new List<JoinAnswer>();
 
-    // Null when it is missing or longer than RomBox writes it.
+    // Null when it is missing or longer than GillCube writes it.
     private static string Limited(string text, int longest) => !string.IsNullOrEmpty(text) && text.Length <= longest ? text : null;
 
     private static bool IsSameName(string name, string other) => string.Equals(name?.Trim(), other?.Trim(), StringComparison.OrdinalIgnoreCase);

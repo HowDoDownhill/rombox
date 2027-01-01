@@ -1,6 +1,6 @@
 using Godot;
 
-// The look of the panels RomBox builds in its scenes. The top and bottom bars are raised panels of
+// The look of the panels GillCube builds in its scenes. The top and bottom bars are raised panels of
 // frosted glass with rounded corners, set in from the window edge as far as the page between them.
 // Panels inside a page have the same look. All follow the palette and the style, because FishUI
 // updates the shared frost material in place. The Simple style draws them flat.

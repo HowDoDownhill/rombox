@@ -149,7 +149,7 @@ public sealed class LibretroThumbnails : IArtworkScraper
     private static HttpClient CreateClient()
     {
         var client = new HttpClient(HttpHandlers.Create()) { Timeout = TimeSpan.FromSeconds(60) };
-        client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
+        client.DefaultRequestHeaders.UserAgent.ParseAdd("GillCube/1.0");
         return client;
     }
 

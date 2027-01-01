@@ -45,7 +45,7 @@ public partial class AppUpdater : Node
 
     public override void _Ready()
     {
-        httpClient.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("RomBoxUpdater", "1.0"));
+        httpClient.DefaultRequestHeaders.UserAgent.Add(new ProductInfoHeaderValue("GillCubeUpdater", "1.0"));
 
         appInstance = GetNode<AppInstance>("/root/AppInstance");
 
@@ -137,7 +137,7 @@ public partial class AppUpdater : Node
         return "The release notes couldn't be loaded.";
     }
 
-    // Whether this RomBox is the given version or a later one. False for text that is no version.
+    // Whether this GillCube is the given version or a later one. False for text that is no version.
     public static bool IsAtLeast(string version)
     {
         return Version.TryParse(version.TrimStart('v', 'V'), out Version needed)
@@ -159,7 +159,7 @@ public partial class AppUpdater : Node
         return cleanRemote != cleanLocal;
     }
 
-    // Releases also carry the zip under its romm-frontend name for installs from 1.2.2 and
+    // Releases also carry the zip under its rombox name for installs from 1.6.48 and
     // earlier, which only look for that name. See LegacyNameMigration.
     private async Task<HttpResponseMessage> RequestReleaseZipAsync(string version)
     {

@@ -4,7 +4,7 @@ using System.Collections.Generic;
 using System.Linq;
 using FishUI;
 
-// The Friends page: everyone else on the server who uses RomBox, with what they are doing.
+// The Friends page: everyone else on the server who uses GillCube, with what they are doing.
 public partial class FriendsOverlay : Overlay
 {
     private const int RowHeight = 76;

@@ -22,19 +22,30 @@ if not exist releases mkdir releases
 
 echo.
 echo Zipping Windows Release...
-if exist releases\rombox-windows.zip del releases\rombox-windows.zip
+if exist releases\gillcube-windows.zip del releases\gillcube-windows.zip
 pushd build\windows
-..\..\tools\7zip\windows\7za.exe a -tzip "..\..\releases\rombox-windows.zip" rombox.exe rombox.console.exe rombox.pck data_rombox_* install_scripts tools
+..\..\tools\7zip\windows\7za.exe a -tzip "..\..\releases\gillcube-windows.zip" gillcube.exe gillcube.console.exe gillcube.pck data_gillcube_* install_scripts tools
 popd
 
 echo.
 echo Zipping Linux Release...
-if exist releases\rombox-linux.zip del releases\rombox-linux.zip
+if exist releases\gillcube-linux.zip del releases\gillcube-linux.zip
 pushd build\linux
-..\..\tools\7zip\windows\7za.exe a -tzip "..\..\releases\rombox-linux.zip" rombox.x86_64 rombox.sh rombox.pck data_rombox_* install_scripts tools
+..\..\tools\7zip\windows\7za.exe a -tzip "..\..\releases\gillcube-linux.zip" gillcube.x86_64 gillcube.sh gillcube.pck data_gillcube_* install_scripts tools
+popd
+
+:: Installs up to 1.6.48 look for the rombox zips and restart the rombox executable.
+:: LegacyNameMigration moves those installs over.
+echo.
+echo Making the zips for installs under the old name...
+pushd releases
+copy /y gillcube-windows.zip rombox-windows.zip >nul
+copy /y gillcube-linux.zip rombox-linux.zip >nul
+..\tools\7zip\windows\7za.exe rn rombox-windows.zip gillcube.exe rombox.exe gillcube.console.exe rombox.console.exe gillcube.pck rombox.pck
+..\tools\7zip\windows\7za.exe rn rombox-linux.zip gillcube.x86_64 rombox.x86_64 gillcube.sh rombox.sh gillcube.pck rombox.pck
 popd
 
 echo.
 echo Release packages created successfully in the 'releases' folder!
-echo You can now upload 'rombox-windows.zip' and 'rombox-linux.zip' to GitHub Releases.
+echo You can now upload 'gillcube-windows.zip', 'gillcube-linux.zip', 'rombox-windows.zip' and 'rombox-linux.zip' to GitHub Releases.
 pause

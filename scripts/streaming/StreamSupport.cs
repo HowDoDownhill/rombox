@@ -16,8 +16,8 @@ public static class StreamSupport
         if (FfmpegTool.FindExecutable(appDirectory) == null)
         {
             return OperatingSystem.IsWindows()
-                ? "RomBox's FFmpeg files are missing, so it cannot send the game to guests. Reinstalling RomBox puts them back."
-                : "FFmpeg is not installed, so RomBox cannot send the game to guests. Install your system's ffmpeg package, then host again.";
+                ? "GillCube's FFmpeg files are missing, so it cannot send the game to guests. Reinstalling GillCube puts them back."
+                : "FFmpeg is not installed, so GillCube cannot send the game to guests. Install your system's ffmpeg package, then host again.";
         }
 
         if (OperatingSystem.IsLinux() && string.IsNullOrEmpty(Environment.GetEnvironmentVariable("DISPLAY")))
@@ -33,14 +33,14 @@ public static class StreamSupport
     {
         if (!OperatingSystem.IsWindows() && !OperatingSystem.IsLinux())
         {
-            return "Joining a session with RomBox works on Windows and Linux. On this device, ask the host for a browser link.";
+            return "Joining a session with GillCube works on Windows and Linux. On this device, ask the host for a browser link.";
         }
 
         if (!Libav.TryLoad(appDirectory, null))
         {
             return OperatingSystem.IsWindows()
-                ? "RomBox's FFmpeg files are missing, so it cannot show the host's game. Reinstalling RomBox puts them back."
-                : "FFmpeg is not installed, so RomBox cannot show the host's game. Install your system's ffmpeg package, then start RomBox again.";
+                ? "GillCube's FFmpeg files are missing, so it cannot show the host's game. Reinstalling GillCube puts them back."
+                : "FFmpeg is not installed, so GillCube cannot show the host's game. Install your system's ffmpeg package, then start GillCube again.";
         }
 
         return null;

@@ -49,7 +49,7 @@ public static class X11Windows
     public static string LastProblem { get; private set; }
 
     // The largest window owned by the process or by a program it started, or null. Emulators
-    // packed as an AppImage run as a child of the program RomBox launched.
+    // packed as an AppImage run as a child of the program GillCube launched.
     public static Found? FindForProcess(int processId)
     {
         try

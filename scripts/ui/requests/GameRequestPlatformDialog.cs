@@ -126,7 +126,7 @@ public partial class GameRequestPlatformDialog : Control
         }
 
         rows.Clear();
-        // Consoles RomBox can play come first. Each is sent under the name the server files it by.
+        // Consoles GillCube can play come first. Each is sent under the name the server files it by.
         // Consoles the library already has the game on are left out.
         List<RequestConsoles.Console> consoles = panel.ConsolesToRequest(game);
         bool inLibrary = panel.StateOf(game) == RequestState.InLibrary;

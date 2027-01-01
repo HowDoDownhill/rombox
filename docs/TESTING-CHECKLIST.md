@@ -22,16 +22,16 @@ filesystem, a real controller, a real OS difference.
 
 - [ ] `dotnet build` succeeds with 0 warnings, 0 errors.
 - [ ] `./build.sh` (or `build.bat`) exports **both** Windows and Linux without errors.
-- [ ] `build/<platform>/` contains the binary, the `.pck`, the `data_rombox_*` runtime folder,
+- [ ] `build/<platform>/` contains the binary, the `.pck`, the `data_gillcube_*` runtime folder,
       `install_scripts/` and `tools/7zip/`, and nothing else under `tools/` (the developer tools hold
       private test-machine details).
 - [ ] Run `build.sh` a second time without deleting `build/` — no nested `install_scripts/install_scripts`.
 - [ ] With Godot unavailable (unset `GODOT_BIN`, not on PATH, or a wrong path), `build.bat` and
       `build.sh` stop with a message before deleting anything, and `build-release` makes no zips.
-- [ ] Both release zips contain `data_rombox_*/GodotSharp.dll` (a good Windows zip is ~90 MB).
+- [ ] Both release zips contain `data_gillcube_*/GodotSharp.dll` (a good Windows zip is ~90 MB).
 - [ ] `build.sh`/`build.bat` also write `bundled/install_scripts.zip` and
-      `build/macos/rombox-macos.zip` (~140 MB). The zip holds one `RomBox.app` with
-      `Contents/Resources/data_rombox_macos_arm64/` and `..._x86_64/`, and the `.pck`
+      `build/macos/gillcube-macos.zip` (~140 MB). The zip holds one `GillCube.app` with
+      `Contents/Resources/data_gillcube_macos_arm64/` and `..._x86_64/`, and the `.pck`
       inside it contains `bundled/install_scripts.zip`.
 - [ ] Exported binary launches and reaches the login screen.
 
@@ -163,12 +163,12 @@ This is the section with the worst platform divergence. Do not skip it on either
       one (`Skipping untagged save ...` in the log); a game with only untagged saves still gets them.
 - [ ] With the RomM server unreachable at launch, exiting a RetroArch game uploads only that game's
       changed save. Other games' saves in the same folder stay out of the upload.
-- [ ] Close RomBox's window during a game: the game closes, `[Quit] asked to close during a game`
-      shows in the log, the changed save uploads, then RomBox closes.
-- [ ] End RomBox from Task Manager during a game after saving in-game. On the next start the log
-      shows `RomBox closed during <game> last time` and the save uploads to RomM.
+- [ ] Close GillCube's window during a game: the game closes, `[Quit] asked to close during a game`
+      shows in the log, the changed save uploads, then GillCube closes.
+- [ ] End GillCube from Task Manager during a game after saving in-game. On the next start the log
+      shows `GillCube closed during <game> last time` and the save uploads to RomM.
 - [ ] Started through Steam with a game running, start another game from Steam. Note what Steam
-      does to RomBox and the emulator, and that the save reaches RomM now or at the next start.
+      does to GillCube and the emulator, and that the save reaches RomM now or at the next start.
 - [ ] Xbox 360, fresh install: the first game starts with no "create a profile" prompt. The log
       shows `[Xenia] made the profile` and Xenia's own log shows `Loaded <gamertag> ... to slot 0`.
       `emulators/xenia/content` is a link into `saves/xenia/content`.
@@ -302,22 +302,22 @@ lobby from the command line, so one side can be the Linux test box (`docs/LINUX-
 - [ ] A config saved with `ControllerMappingConsent="accepted"` (the retired ViGEm method) shows the
       first-launch prompt again.
 - [ ] Started outside Steam with Steam installed (Windows and Linux), the startup offer **Play
-      RomBox through Steam?** appears before the Controller Setup prompt, with the full text visible
+      GillCube through Steam?** appears before the Controller Setup prompt, with the full text visible
       without scrolling. Not Now and Back go on to the Controller Setup prompt and the offer returns
       next launch; Don't Ask Again stops it for good
       (`OfferSteamLaunch=false` under `[Steam]` in `config.cfg`).
-- [ ] Add to Steam and Restart with Steam closed: `shortcuts.vdf` gains a `RomBox` entry pointing
+- [ ] Add to Steam and Restart with Steam closed: `shortcuts.vdf` gains a `GillCube` entry pointing
       at the running executable; `grid/` gains `<appid>p.png`, `<appid>.png`, `<appid>_hero.png`,
       `<appid>_logo.png` and `<appid>_icon.png`; `localconfig.vdf` has
       `"UseSteamControllerConfig" "2"` under `apps/<appid>`; both files have a `.rombox-backup`. Steam
-      starts, RomBox opens from it with artwork in the library, and the first copy quits.
+      starts, GillCube opens from it with artwork in the library, and the first copy quits.
 - [ ] The same with Steam running: Restart Steam closes Steam, then the steps above run. Not Now
       leaves Steam and its files untouched.
 - [ ] In the Steam-started copy, **Properties > Controller** shows Steam Input enabled, the offer
       does not appear, and the Steam Library row reads `Running Through Steam`.
-- [ ] Already in the library and started outside Steam: the offer reads **Start RomBox through
+- [ ] Already in the library and started outside Steam: the offer reads **Start GillCube through
       Steam?** and Restart Through Steam relaunches without restarting Steam.
-- [ ] Move the RomBox folder: the offer reads **Fix RomBox's Steam shortcut?**, and fixing it
+- [ ] Move the GillCube folder: the offer reads **Fix GillCube's Steam shortcut?**, and fixing it
       rewrites the same entry (same appid, play time kept) to the new path.
 - [ ] A download in progress: Add to Steam explains that downloads have to finish first.
 - [ ] With no Steam install, no offer appears, the Steam Library row reads `Steam Not Found`, and
@@ -375,7 +375,7 @@ lobby from the command line, so one side can be the Linux test box (`docs/LINUX-
 - [ ] No controller-mapping offer, and no Automatic Controller Mapping or Prefer Discrete GPU rows.
 - [ ] Games without cover art show a dark card with a readable title.
 - [ ] Installing an Android-ready emulator (Flycast) downloads its APK and opens the system
-      installer; the first time, Android asks to allow installs from RomBox. After installing
+      installer; the first time, Android asks to allow installs from GillCube. After installing
       and returning to the app, the button changes from "Install Flycast" to "Download".
 - [ ] Downloading a Dreamcast game saves it to `Documents/RomM/roms/dc`; the button becomes Play.
       The first Play explains folder access and opens the picker; choosing `Documents/RomM` starts
@@ -406,9 +406,9 @@ lobby from the command line, so one side can be the Linux test box (`docs/LINUX-
 
 ## 13. macOS
 
-Run on an Apple Silicon Mac and an Intel Mac. Unzip `rombox-macos.zip` from the build, move
-`RomBox.app` to /Applications, and keep Console.app or `log stream` open for the app's
-output. The data folder is `~/Library/Application Support/RomBox`.
+Run on an Apple Silicon Mac and an Intel Mac. Unzip `gillcube-macos.zip` from the build, move
+`GillCube.app` to /Applications, and keep Console.app or `log stream` open for the app's
+output. The data folder is `~/Library/Application Support/GillCube`.
 
 - [ ] The first open is blocked as unverified; **Open Anyway** in System Settings > Privacy &
       Security opens it, and later opens start straight away.
@@ -445,5 +445,5 @@ output. The data folder is `~/Library/Application Support/RomBox`.
 - [ ] A save made on the Mac uploads to RomM, and a save from another machine downloads into the
       emulator.
 - [ ] Netplay hosts and joins with a Windows or Linux machine.
-- [ ] The in-app update replaces `RomBox.app` and reopens it; with the copy made to fail
+- [ ] The in-app update replaces `GillCube.app` and reopens it; with the copy made to fail
       (for example the app folder made read-only), the old app stays and still opens.

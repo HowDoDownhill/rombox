@@ -3,14 +3,14 @@ using System;
 using System.IO;
 
 // The app's name in every form it takes on disk and on screen, plus the name it shipped under
-// up to 1.2.2. Installs from that time keep the old file names until LegacyNameMigration moves them.
+// up to 1.6.48. Installs from that time keep the old file names until LegacyNameMigration moves them.
 public static class AppIdentity
 {
-    public const string DisplayName = "RomBox";
-    public const string FileBaseName = "rombox";
+    public const string DisplayName = "GillCube";
+    public const string FileBaseName = "gillcube";
 
-    public const string LegacyDisplayName = "RomM Frontend";
-    public const string LegacyFileBaseName = "romm-frontend";
+    public const string LegacyDisplayName = "RomBox";
+    public const string LegacyFileBaseName = "rombox";
 
     public static string ReleasePlatformName =>
         OS.HasFeature("windows") ? "windows"

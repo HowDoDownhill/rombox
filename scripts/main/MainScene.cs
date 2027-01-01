@@ -538,7 +538,7 @@ public partial class MainScene : Control
     // running them (--recomp-game=<part of a name> picks the game, --recomp-rom=<path> the copy).
     // --recomp-play=<id> does what Play does for the library game --recomp-game names, with no
     // questions asked: it runs the setup step if it is due, or starts the game and waits for it to
-    // close (--recomp-mode=<id> picks the way in, such as zm). RomBox then quits.
+    // close (--recomp-mode=<id> picks the way in, such as zm). GillCube then quits.
     private bool PrintRecompPlan(string recompId, string gameNamePart, string romPath)
     {
         RecompInstallRecord record = RecompInstaller.ReadRecord(appInstance.configManager, recompId);
@@ -546,7 +546,7 @@ public partial class MainScene : Control
 
         if (record == null)
         {
-            GD.PrintErr($"[Recomps] plan {recompId}: not installed by RomBox.");
+            GD.PrintErr($"[Recomps] plan {recompId}: not installed by GillCube.");
             return false;
         }
 
@@ -664,7 +664,7 @@ public partial class MainScene : Control
 
         if (record == null || game == null)
         {
-            GD.PrintErr($"[Recomps] play {recompId}: {(record == null ? "not installed by RomBox" : "no library game matches --recomp-game")}.");
+            GD.PrintErr($"[Recomps] play {recompId}: {(record == null ? "not installed by GillCube" : "no library game matches --recomp-game")}.");
             return false;
         }
 
@@ -744,8 +744,8 @@ public partial class MainScene : Control
         GetTree().Quit(exitCode);
     }
 
-    // For testing save sync: --save-sync=<part of a game name, or RomM id@system[@name]> runs the sync RomBox does before the
-    // game starts, and --save-sync-after then runs the upload it does after the game ends. RomBox
+    // For testing save sync: --save-sync=<part of a game name, or RomM id@system[@name]> runs the sync GillCube does before the
+    // game starts, and --save-sync-after then runs the upload it does after the game ends. GillCube
     // then quits. --save-sync-recomp=<recomp id> syncs the saves of that recomp of the game instead.
     private async void RunSaveSyncIfRequested()
     {
@@ -831,7 +831,7 @@ public partial class MainScene : Control
 
     // For testing Update BIOS Files: --bios-update=<system slug> runs it for that system as the
     // menu option does. --bios-update-apply then puts the files into the folder of the system's
-    // emulator, as that emulator's next launch does. RomBox then quits.
+    // emulator, as that emulator's next launch does. GillCube then quits.
     private async void RunBiosUpdateIfRequested()
     {
         string systemSlug = CaptureArgument(BiosUpdateArgumentPrefix);
@@ -1089,7 +1089,7 @@ public partial class MainScene : Control
             case "setup-output":
                 // Starts the selected game's recomp with no questions asked, as --recomp-play
                 // does, waits --ui-capture-wait=<seconds> for its setup step to print, then opens
-                // the readout. --ui-capture-recomp=<id> names the recomp. RomBox stops the step
+                // the readout. --ui-capture-recomp=<id> names the recomp. GillCube stops the step
                 // when it quits after the picture.
                 if (GameListHandler.currentlySelectedGame != null && CaptureArgument("--ui-capture-recomp=") is string captureRecompId)
                 {
@@ -1240,7 +1240,7 @@ public partial class MainScene : Control
                 break;
             case "app-report": OnReportProblemPressed(); break;
             case "app-report-file":
-                // Writes the report on RomBox to a file and reads nothing else.
+                // Writes the report on GillCube to a file and reads nothing else.
                 GD.Print("[Report] saved: " + AppReport.Save(AppReport.Build(appInstance.configManager, "crash", GameListHandler.currentlySelectedGame, "test", "made by a test run")));
                 break;
             case "map-controller": await MapPretendControllerAsync(); break;
@@ -1397,7 +1397,7 @@ public partial class MainScene : Control
 
     private void OnSaveNotMatched(Game game)
     {
-        feed.Post(game.Name, "RomBox couldn't tell which PSP save on the server is for this game", MessageKind.Problem);
+        feed.Post(game.Name, "GillCube couldn't tell which PSP save on the server is for this game", MessageKind.Problem);
     }
 
     public override void _ExitTree()
@@ -1617,7 +1617,7 @@ public partial class MainScene : Control
         }
     }
 
-    // The consoles RomBox can play, and each console with no emulator that has a game with a
+    // The consoles GillCube can play, and each console with no emulator that has a game with a
     // recomp. Show All Systems lists every console and every game. So does a library where this
     // would leave nothing to show.
     private List<GameSystem> SystemsToList(out bool listsEveryGame)
@@ -2061,7 +2061,7 @@ public partial class MainScene : Control
 
         foreach (InstalledRecomp installed in game?.InstalledRecomps ?? new List<InstalledRecomp>())
         {
-            RecompInstallRecord record = installed.InstalledByRomBox ? RecompInstaller.ReadRecord(appInstance.configManager, installed.Id) : null;
+            RecompInstallRecord record = installed.InstalledByGillCube ? RecompInstaller.ReadRecord(appInstance.configManager, installed.Id) : null;
 
             if (record != null && !recompsBeingInstalled.Contains(record.Id) && !appInstance.emulatorManager.IsRecompBuildInLine(record.Id)
                 && RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(record.Id), game, out _) is { Launcher: not null } plan)
@@ -2194,8 +2194,8 @@ public partial class MainScene : Control
         }
     }
 
-    // A report about RomBox itself. A server that offers ports has someone who reads reports, and
-    // gets it as a private note. Everyone else is taken to RomBox's issue page.
+    // A report about GillCube itself. A server that offers ports has someone who reads reports, and
+    // gets it as a private note. Everyone else is taken to GillCube's issue page.
     private async void OnReportProblemPressed()
     {
         startMenuPanel?.Close();
@@ -2222,7 +2222,7 @@ public partial class MainScene : Control
             return;
         }
 
-        string details = await AskForReportDetailsAsync(label, "RomBox's log is sent with the report. The person who runs your server can read it.");
+        string details = await AskForReportDetailsAsync(label, "GillCube's log is sent with the report. The person who runs your server can read it.");
 
         if (details == null)
         {
@@ -2236,7 +2236,7 @@ public partial class MainScene : Control
 
     private async System.Threading.Tasks.Task ReportOnGitHubAsync(string kind, string label, Game selected, string emulator)
     {
-        int next = await overlays.ChooseAsync(label, new List<string> { "Open GitHub" }, "RomBox saves a report file for you to attach. Issues on GitHub are public.");
+        int next = await overlays.ChooseAsync(label, new List<string> { "Open GitHub" }, "GillCube saves a report file for you to attach. Issues on GitHub are public.");
 
         if (next != 0)
         {
@@ -2323,7 +2323,7 @@ public partial class MainScene : Control
         {
             $"port: {port.Id}",
             $"version: {port.ReleaseTag}",
-            $"installed by: {(port.InstalledByRomBox ? "RomBox" : "RecompLauncher")}",
+            $"installed by: {(port.InstalledByGillCube ? "GillCube" : "RecompLauncher")}",
             $"report: {kind}"
         };
 
@@ -2340,7 +2340,7 @@ public partial class MainScene : Control
 
         foreach (InstalledRecomp installed in (game?.InstalledRecomps ?? new List<InstalledRecomp>()).OrderBy(recomp => ConfigManager.PlayWithRecompPrefix + recomp.Id == pick ? 0 : 1))
         {
-            RecompInstallRecord record = installed.InstalledByRomBox ? RecompInstaller.ReadRecord(appInstance.configManager, installed.Id) : null;
+            RecompInstallRecord record = installed.InstalledByGillCube ? RecompInstaller.ReadRecord(appInstance.configManager, installed.Id) : null;
 
             if (record != null && RecompSetup.Plan(appInstance.configManager, record, RecompLibrary.FindCatalogEntry(record.Id), game, out _)is RecompLaunchPlan plan && (plan.HasOnlinePlay || plan.Settings.Count > 0 || plan.FileInputs.Count > 0))
             {
@@ -2751,7 +2751,7 @@ public partial class MainScene : Control
     private readonly HashSet<string> recompsBeingInstalled = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
 
     // The recomps the Get a Recomp list offers for a game: ones to install, then updates to ones
-    // RomBox installed. A recomp already installing is left out.
+    // GillCube installed. A recomp already installing is left out.
     private List<CatalogRecomp> RecompChoicesToGet(Game game)
     {
         var choices = new List<CatalogRecomp>();
@@ -2979,7 +2979,7 @@ public partial class MainScene : Control
         message.Finish(result, kind: failed ? MessageKind.Problem : MessageKind.Done);
     }
 
-    // Recomps installed or removed in RecompLauncher show up when RomBox is back in front.
+    // Recomps installed or removed in RecompLauncher show up when GillCube is back in front.
     public void RefreshRecomps()
     {
         if (GameListHandler == null || appInstance?.dataBus == null || !RecompLibrary.Merge(appInstance))
@@ -3383,7 +3383,7 @@ public partial class MainScene : Control
             .Select(port => port.Id)
             .ToHashSet(StringComparer.OrdinalIgnoreCase);
 
-        return game.InstalledRecomps.Where(port => port.InstalledByRomBox && !stillUsed.Contains(port.Id)).ToList();
+        return game.InstalledRecomps.Where(port => port.InstalledByGillCube && !stillUsed.Contains(port.Id)).ToList();
     }
 
     private static string PortNames(List<InstalledRecomp> ports)
@@ -3413,7 +3413,7 @@ public partial class MainScene : Control
         appInstance.emulatorManager.CancelWaitingBuild(port.Id);
         string removalFailure = null;
 
-        if (port.InstalledByRomBox)
+        if (port.InstalledByGillCube)
         {
             RecompInstaller.Uninstall(appInstance.configManager, port.Id, out removalFailure);
         }
@@ -3442,7 +3442,7 @@ public partial class MainScene : Control
     private async System.Threading.Tasks.Task RemoveRecomp(Game game, InstalledRecomp recomp)
     {
         bool sure = await overlays.ConfirmHoldAsync($"Remove {recomp.ProjectName}?",
-            recomp.InstalledByRomBox
+            recomp.InstalledByGillCube
                 ? $"This removes the port of {game.Name} from this device. Your copy of the game, and the port's saves and settings, stay. Install it again to carry on."
                 : $"This removes the port of {game.Name} from this device. Your own copy of the game stays, and you can install the port again.",
             "Hold to remove", "Keep It");
@@ -3534,7 +3534,7 @@ public partial class MainScene : Control
         gameWaitingForProgramChoice = game;
         launchAfterProgramChoice = launchAfterwards;
         pcProgramPickerPopup.Open();
-        pcProgramPickerPopup.PopulateChoices($"Which program starts {game.Name}?", "RomBox remembers your choice. Change it later from the menu.", pcProgramChoices);
+        pcProgramPickerPopup.PopulateChoices($"Which program starts {game.Name}?", "GillCube remembers your choice. Change it later from the menu.", pcProgramChoices);
     }
 
     private void OnPcProgramChosen(int index)
@@ -3614,7 +3614,7 @@ public partial class MainScene : Control
         recompWaitingForProgramChoice = record;
         gameWaitingForRecompProgram = game;
         recompProgramPickerPopup.Open();
-        recompProgramPickerPopup.PopulateChoices($"Which program starts {record.ProjectName}?", "RomBox remembers your choice.", recompProgramChoices);
+        recompProgramPickerPopup.PopulateChoices($"Which program starts {record.ProjectName}?", "GillCube remembers your choice.", recompProgramChoices);
         return false;
     }
 
@@ -3661,7 +3661,7 @@ public partial class MainScene : Control
 
     private bool isAskingBeforeRecompStart;
 
-    // Starts a recomp RomBox installed. One that is built on this PC first says what the build
+    // Starts a recomp GillCube installed. One that is built on this PC first says what the build
     // takes and waits for a yes. One whose build made several ways in, such as Zombies and
     // Campaign, asks which, with the one played last on top.
     private async void StartRecomp(Game game, string recompId)

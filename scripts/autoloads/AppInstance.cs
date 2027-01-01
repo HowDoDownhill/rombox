@@ -19,7 +19,7 @@ public partial class AppInstance : Node
     public NetplayPortMapper netplayPortMapper;
     public InputLayer inputLayer;
 
-    // A running game, controller session or stream from a host has the controller. RomBox still
+    // A running game, controller session or stream from a host has the controller. GillCube still
     // receives its events.
     public bool IsControllerInUseElsewhere =>
         (emulatorManager != null && emulatorManager.IsEmulatorRunning)
@@ -56,8 +56,10 @@ public partial class AppInstance : Node
         dataBus = GetNode<DataBus>("/root/DataBus");
         controllerManager = GetNode<ControllerManager>("/root/ControllerManager");
 
-        SteamShortcuts.Configure(AppIdentity.DisplayName, AppIdentity.FileBaseName, "res://assets/icons/rombox.png", "res://assets/steam/",
+        SteamShortcuts.Configure(AppIdentity.DisplayName, AppIdentity.FileBaseName, "res://assets/icons/gillcube.png", "res://assets/steam/",
             AppIdentity.LegacyDisplayName, AppIdentity.LegacyFileBaseName);
+
+        LegacyNameMigration.MoveUserData();
 
         if (LegacyNameMigration.RelaunchUnderNewNameIfNeeded())
         {
@@ -71,7 +73,7 @@ public partial class AppInstance : Node
             return;
         }
 
-        // Closing the window, or Windows or Steam asking RomBox to close, waits for a running game
+        // Closing the window, or Windows or Steam asking GillCube to close, waits for a running game
         // to close and its saves to upload. QuitOnceTheGameHasClosed then quits.
         GetTree().AutoAcceptQuit = false;
 
@@ -98,7 +100,7 @@ public partial class AppInstance : Node
         }
     }
 
-    // A game killed along with RomBox loses what it had not saved, and its saves would wait until the
+    // A game killed along with GillCube loses what it had not saved, and its saves would wait until the
     // next start to upload. Asking the emulator to close first lets it save on its way out.
     private async void QuitOnceTheGameHasClosed()
     {

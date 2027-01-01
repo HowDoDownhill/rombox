@@ -56,7 +56,7 @@ public static class PortReplies
         try
         {
             using var client = new HttpClient(HttpHandlers.CreateForApi()) { Timeout = TimeSpan.FromSeconds(30) };
-            client.DefaultRequestHeaders.UserAgent.ParseAdd("RomBox/1.0");
+            client.DefaultRequestHeaders.UserAgent.ParseAdd("GillCube/1.0");
             client.DefaultRequestHeaders.TryAddWithoutValidation("Authorization", authorization);
 
             string login = romMAPI.ApiHost + "\n" + authorization;

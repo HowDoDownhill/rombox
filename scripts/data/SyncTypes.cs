@@ -75,7 +75,7 @@ public class SyncNegotiatePayload
     [JsonPropertyName("emulators")]
     public List<string> Emulators { get; set; }
 
-    // Offer every server save the device did not list, even one it synced before. RomBox never
+    // Offer every server save the device did not list, even one it synced before. GillCube never
     // deletes saves itself, so a missing save was lost.
     [JsonPropertyName("restore_unlisted")]
     public bool RestoreUnlisted { get; set; }

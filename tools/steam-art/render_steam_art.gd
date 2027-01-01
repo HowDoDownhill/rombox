@@ -1,4 +1,4 @@
-# Renders the artwork RomBox writes to Steam's grid folder when it adds itself to Steam.
+# Renders the artwork GillCube writes to Steam's grid folder when it adds itself to Steam.
 # Run from the project folder with a window (it needs the GPU):
 #   godot --path . --script tools/steam-art/render_steam_art.gd
 # Re-run after changing the icon; the PNGs land in assets/steam/.
@@ -120,7 +120,7 @@ func _make_capsule() -> Array:
 	var viewport := _viewport(Vector2i(600, 900), false)
 	_background(viewport)
 	_glyph(viewport, Vector2(300, 360), 340)
-	_wordmark(viewport, "RomBox", 110, Vector2(0, 580), 600)
+	_wordmark(viewport, "GillCube", 110, Vector2(0, 580), 600)
 	return [viewport, "capsule.png"]
 
 # 920x430 wide capsule, shown in recent games and Big Picture.
@@ -128,7 +128,7 @@ func _make_wide_capsule() -> Array:
 	var viewport := _viewport(Vector2i(920, 430), false)
 	_background(viewport)
 	_glyph(viewport, Vector2(190, 215), 240)
-	_wordmark(viewport, "RomBox", 130, Vector2(330, 125), 560, HORIZONTAL_ALIGNMENT_LEFT)
+	_wordmark(viewport, "GillCube", 130, Vector2(330, 125), 560, HORIZONTAL_ALIGNMENT_LEFT)
 	return [viewport, "wide_capsule.png"]
 
 # 1920x620 hero behind the game page header. Steam draws the logo over it, so it carries no text.
@@ -147,5 +147,5 @@ func _make_hero() -> Array:
 func _make_logo() -> Array:
 	var viewport := _viewport(Vector2i(1280, 400), true)
 	_glyph(viewport, Vector2(200, 200), 300)
-	_wordmark(viewport, "RomBox", 200, Vector2(370, 60), 900, HORIZONTAL_ALIGNMENT_LEFT)
+	_wordmark(viewport, "GillCube", 200, Vector2(370, 60), 900, HORIZONTAL_ALIGNMENT_LEFT)
 	return [viewport, "logo.png"]

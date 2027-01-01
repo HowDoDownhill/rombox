@@ -154,7 +154,7 @@ public class MainSceneLibraryHandler
 
     // For testing: --library-sync-report waits for the check at start, compares the library on
     // screen and the saved copy with the server, logs the result and quits. Sign-in skips the
-    // password check on this run, so RomBox sends the server nothing but GET requests.
+    // password check on this run, so GillCube sends the server nothing but GET requests.
     // --library-sync-report=<png> also saves a picture of the screen two seconds after the check,
     // while its note is up.
     public async void RunReportIfRequested()

@@ -16,7 +16,7 @@ here can be left alone in normal use.
 
 ## config.cfg
 
-Created in the app folder on first run (on a Mac, `~/Library/Application Support/RomBox`).
+Created in the app folder on first run (on a Mac, `~/Library/Application Support/GillCube`).
 Close the app before editing it.
 
 ### `[Paths]`
@@ -54,7 +54,7 @@ always does and the data lands in the store.
 | `UiSounds` | `true` plays interface sounds |
 | `InterfaceSize` | `Auto`, `85%`, `100%`, `115%`, `130%`, `150%` |
 | `HideGamesWithoutBoxArt` | `true` or `false` |
-| `ShowAllSystems` | `true` also lists the consoles RomBox has no emulator for, with every game on them |
+| `ShowAllSystems` | `true` also lists the consoles GillCube has no emulator for, with every game on them |
 
 ### `[Library]` and `[Setup]`
 
@@ -176,7 +176,7 @@ Each emulator is a folder under `install_scripts/` with a `meta.json`, and optio
 
 ### Updating BIOS files
 
-When RomBox starts with a RomM library, it downloads each firmware file it has no file of that
+When GillCube starts with a RomM library, it downloads each firmware file it has no file of that
 name for yet. A file that changed on the server under the same name stays as it was on the device.
 
 **Start > Update BIOS Files** fetches the current system's files again. It asks RomM for that
@@ -198,7 +198,7 @@ in line:
   files already there;
 - `firmware_install` runs again when the firmware file itself changed.
 
-RomBox keeps its notes for this in `bios/<slug>/.update/`: `request.txt` for the latest update,
+GillCube keeps its notes for this in `bios/<slug>/.update/`: `request.txt` for the latest update,
 and one `applied-<emulator>.txt` per emulator that has taken it in.
 
 ### Install recipes
@@ -214,7 +214,7 @@ for a file that must survive updates, such as a disk image holding saves.
 On macOS, `executable_name` is the path to the binary inside the bundle, such as
 `Dolphin.app/Contents/MacOS/Dolphin`, and `executable_regex` matches that whole path. Zips, disk
 images (`.dmg`) and tarballs all unpack. The app's data folder on a Mac is
-`~/Library/Application Support/RomBox`, so keep the emulator's data inside its install with
+`~/Library/Application Support/GillCube`, so keep the emulator's data inside its install with
 a launch argument, a portable marker in `default_config/`, or `launch_env` setting `HOME` to
 `{emulator_dir}/home`. A `default_config/macos/` folder is copied over the shared one on a Mac, as
 `default_config/linux/` is on Linux.
@@ -273,7 +273,7 @@ select it once in Dolphin's own controller settings.
 DuckStation and PCSX2 have a **Multitap** setting on the system's settings page: Off, In Port 1 or
 In Port 2. Pick the port the game expects its multitap in. With a multitap in port 1, players 1 to
 4 sit on its four slots. With one in port 2, player 1 stays in port 1 and players 2 to 4 sit on the
-multitap. RomBox plays up to four controllers.
+multitap. GillCube plays up to four controllers.
 
 In `meta.json` this is `port_layouts` inside `controller_config`. `setting_id` names the dropdown
 in `settings_fields`, and each of its values has a layout: `ports` lists the port number each
@@ -283,17 +283,17 @@ controller config file before every launch.
 ### GameCube LAN games (Dolphin)
 
 Mario Kart: Double Dash, Kirby Air Ride and 1080 Avalanche have a LAN mode. Host a session, set **Mode**
-in the lobby to **LAN** and choose one of them. RomBox starts Dolphin for everyone with its network
+in the lobby to **LAN** and choose one of them. GillCube starts Dolphin for everyone with its network
 adapter on, for that game only, and carries the traffic between the players. Then choose LAN Mode in
-the game's menu. Dolphin's adapter normally needs the XLink Kai program; RomBox takes its place, so
-there is nothing to install. All players need RomBox 1.6.42 or newer.
+the game's menu. Dolphin's adapter normally needs the XLink Kai program; GillCube takes its place, so
+there is nothing to install. All players need GillCube 1.6.42 or newer.
 
 ### PSP LAN games (PPSSPP)
 
 PSP games with an Ad Hoc mode can be played over the lobby. Host a session, set **Mode** in the lobby to
-**LAN** and choose the game. RomBox starts PPSSPP for everyone with its ad hoc settings filled in, for
+**LAN** and choose the game. GillCube starts PPSSPP for everyone with its ad hoc settings filled in, for
 that game only, and the host's PPSSPP runs the ad hoc server. Then choose Ad Hoc in the game's menu.
-PPSSPP doesn't save setting changes made during a LAN game. All players need RomBox 1.6.43 or newer
+PPSSPP doesn't save setting changes made during a LAN game. All players need GillCube 1.6.43 or newer
 and PPSSPP 2.0 or newer.
 
 ### Wii Bluetooth adapter (Dolphin)
@@ -303,8 +303,8 @@ a Wii or Wii U Bluetooth module on a USB adapter board. Wii Remotes then connect
 console, with their speaker and add-ons working. It is offered on Windows and Linux.
 
 **Wii Bluetooth Adapter to Use** picks which adapter Dolphin takes. Automatic lets Dolphin take the
-first one it can open. The list shows the Bluetooth adapters RomBox finds when the settings page
-opens, so plug the adapter in before starting RomBox. On Windows the list also shows adapters that
+first one it can open. The list shows the Bluetooth adapters GillCube finds when the settings page
+opens, so plug the adapter in before starting GillCube. On Windows the list also shows adapters that
 were set up before and are unplugged now.
 
 Set the adapter up once before turning it on:
@@ -323,10 +323,10 @@ open **Controllers**, press **Sync**, then press the red button on the remote.
 ## Consoles RetroArch plays
 
 These consoles play in RetroArch. Keys are RomM's platform slugs. ROMarr files some of them under
-other names, given in brackets; RomBox reads RomM's slug, so those games play once RomM lists them
+other names, given in brackets; GillCube reads RomM's slug, so those games play once RomM lists them
 under its own slug.
 
-BIOS files go in the platform's firmware on RomM, or in `bios/<slug>/` for a local library. RomBox
+BIOS files go in the platform's firmware on RomM, or in `bios/<slug>/` for a local library. GillCube
 copies them into RetroArch's `system` folder before each launch, or into the folder named below.
 The cores themselves come with RetroArch on Windows and Linux and download on first use on a Mac.
 All of them are on the libretro build server for Windows, Linux, Mac (Intel and Apple) and Android.
@@ -393,12 +393,12 @@ All of them are on the libretro build server for Windows, Linux, Mac (Intel and 
 play in Flycast exactly as `naomi` does. NAOMI 2 games need `naomi2.zip` and GD-ROM games need
 `naomi.zip` in the platform's firmware. In RetroArch both files go in `system/dc`.
 
-RomM's slugs `tg16`, `pc-fx`, `sg1000`, `gamegear` and `virtualboy` play exactly as RomBox's older
+RomM's slugs `tg16`, `pc-fx`, `sg1000`, `gamegear` and `virtualboy` play exactly as GillCube's older
 `pce`, `pcfx`, `sg-1000`, `game-gear` and `virtual-boy` do, with the same cores and saves. The
 older slugs still work for local libraries and saved settings.
 
 **Saves inside a disk image.** Hatari, Atari800, VICE, PX68k, X Millennium and Neko Project II
-kai write a game's saves into the disk image itself, in RomBox's copy of the game. Those saves stay
+kai write a game's saves into the disk image itself, in GillCube's copy of the game. Those saves stay
 on this computer and do not reach RomM. Save states work as usual. The X68000's settings memory,
 `system/keropi/sram.dat`, is shared by every game and stays on this computer too.
 
@@ -406,7 +406,7 @@ on this computer and do not reach RomM. Save states work as usual. The X68000's 
 ST game. It goes up to RomM with the saves of the ST game you played last.
 
 **Neo Geo CD.** NeoCD keeps one save file for every game unless its Per-Game Saves option is on.
-RomBox turns it on before each launch, so each game's save is its own file.
+GillCube turns it on before each launch, so each game's save is its own file.
 
 **Choosing the machine.** A few consoles share a core with a bigger one, and the core starts as the
 bigger one. Open RetroArch's Quick Menu, then Core Options, and choose the machine. RetroArch keeps
@@ -441,13 +441,13 @@ folder, and those changes do not reach RomM.
 
 **Firmware.** RPCS3 needs Sony's PS3 system software, `PS3UPDAT.PUP`. With a RomM library, add it
 to the PlayStation 3 platform's firmware in RomM. With a local library, put it in `bios/ps3/`.
-RomBox installs it into RPCS3 the first time you start a PS3 game or open RPCS3 from the Start
+GillCube installs it into RPCS3 the first time you start a PS3 game or open RPCS3 from the Start
 menu. This takes a minute or two and shows on the downloads page. The first start of each game is
 slow too, while RPCS3 prepares the game.
 
 **Disc keys.** An encrypted disc image needs its key, a `.dkey` or `.key` file with the same name
 as the image: `Game (USA).iso` uses `Game (USA).dkey`. Keep the keys beside the firmware, in the
-PlayStation 3 platform's firmware on RomM or in `bios/ps3/`. RomBox copies them into RPCS3's
+PlayStation 3 platform's firmware on RomM or in `bios/ps3/`. GillCube copies them into RPCS3's
 `data/redump` folder before each launch. A decrypted image needs no key.
 
 **Games.** RPCS3 plays three kinds of copy:
@@ -473,7 +473,7 @@ Current Emulator** and set each player in **Pads**.
 shadPS4 is an early emulator. It runs a limited set of PS4 games, and many of those have glitches
 or slow spots. Check a game on the
 [shadPS4 compatibility list](https://github.com/shadps4-compatibility/shadps4-game-compatibility)
-before you set it up. PS4 emulation needs a fast computer. RomBox installs shadPS4's latest
+before you set it up. PS4 emulation needs a fast computer. GillCube installs shadPS4's latest
 release for Windows and Linux.
 
 **Games.** shadPS4 plays two kinds of copy:
@@ -494,28 +494,28 @@ It also leaves out files sitting beside an extracted game folder in a folder of 
 `.pkg` files the game came from, and `.zip`, `.7z` or `.rar` archives named with `-UPDATE`,
 `-patch` or `-mods`. Files directly in the `ps4` folder always list.
 
-**`.pkg` files do not play.** shadPS4 has no package installer and cannot open a `.pkg`. RomBox
+**`.pkg` files do not play.** shadPS4 has no package installer and cannot open a `.pkg`. GillCube
 still lists and downloads a `.pkg`, and starting one opens shadPS4, which closes straight away.
 Extract the package to a game folder on a computer first, with a PS4 package extraction tool, or
 dump the game as a folder from your own console, and add that folder to your library.
 
 **System files.** Some games need PS4 system modules, `.sprx` files dumped from your own console.
 shadPS4's README lists the ones it can load. With a RomM library, add them to the PlayStation 4
-platform's firmware in RomM. With a local library, put them in `bios/ps4/`. RomBox copies them
+platform's firmware in RomM. With a local library, put them in `bios/ps4/`. GillCube copies them
 into shadPS4's `sys_modules` folder before a PS4 game starts. A file already there is kept.
 System fonts go in by hand: copy the console's `font` and `font2` folders into shadPS4's `fonts`
 folder. A game missing them can show blank text.
 
 **Where shadPS4 keeps its files.** On Windows everything is in `emulators/shadPS4/user`, which is
-shadPS4's portable folder. On Linux RomBox points shadPS4's data at
+shadPS4's portable folder. On Linux GillCube points shadPS4's data at
 `emulators/shadPS4/data/shadPS4`. Settings, system files and shader caches survive a shadPS4
 update.
 
 **Saves.** shadPS4 keeps each game's saves in a folder named after the game's title ID, such as
-`CUSA00900`, in `home/1000/savedata`. `1000` is shadPS4's first user. RomBox uploads the folder
+`CUSA00900`, in `home/1000/savedata`. `1000` is shadPS4's first user. GillCube uploads the folder
 that changed while a game was running as that game's save, and puts a save from RomM back under
 the same name. Most games save under their own title ID. A re-release can use the original game's
-ID: Bloodborne Game of the Year Edition (`CUSA03173`) saves to `CUSA00207`. RomBox uploads
+ID: Bloodborne Game of the Year Edition (`CUSA03173`) saves to `CUSA00207`. GillCube uploads
 whichever save folder changed during the session, so those games sync too.
 
 **Controllers.** Xbox and PlayStation controllers work as soon as they are connected, with buttons
@@ -525,20 +525,20 @@ time a game starts. **Start > Launch Current Emulator** opens shadPS4's Big Pict
 
 ## Nintendo Switch (Eden)
 
-Switch games (RomM slug `switch`) start in [Eden](https://eden-emu.dev). RomBox installs Eden's
+Switch games (RomM slug `switch`) start in [Eden](https://eden-emu.dev). GillCube installs Eden's
 latest release from Eden's own server, `git.eden-emu.dev`: the Windows build that runs on any
 64-bit processor, and the Linux AppImage for AMD Ryzen and 4th-generation Intel processors or
 newer, which a Steam Deck runs too. Switch emulation needs a fast computer.
 
 **Games.** Eden plays `.nsp` and `.xci` files. A game can be one file, or a folder holding the
 base game with its update and add-on files, side by side or in folders such as `update` and `dlc`.
-The folder lists as one game and Eden is handed the base game file. RomBox finds the base game by
+The folder lists as one game and Eden is handed the base game file. GillCube finds the base game by
 the title ID in the file name, where a base game's ID ends in `000` and an update's in `800`. A
 name with no ID counts as an update or add-on when it says so: `[UPD]`, `(Update 1.2)`, `DLC`, or
 a version tag above zero such as `[v65536]`. A cartridge image is taken before an eShop file, and
 a larger file before a smaller one.
 
-**Updates and add-on content.** Before a game starts, RomBox gives Eden the game's folder as an
+**Updates and add-on content.** Before a game starts, GillCube gives Eden the game's folder as an
 external content folder, so Eden loads the update and add-on files in it with the game. Nothing is
 installed and nothing is copied. A game that is a single file has no folder of its own, so its
 update goes in by hand: open Eden from **Start > Launch Current Emulator** and choose **File >
@@ -548,7 +548,7 @@ games stay out of the game list.
 **Keys and firmware.** Eden needs `prod.keys` from your own console to open any game, and most
 games need the console's firmware, a set of `.nca` files. With a RomM library, add them to the
 Nintendo Switch platform's firmware in RomM. With a local library, put them in `bios/switch/`.
-RomBox takes them in these shapes:
+GillCube takes them in these shapes:
 
 | File | Goes to |
 |---|---|
@@ -556,19 +556,19 @@ RomBox takes them in these shapes:
 | `prod.keys` and `title.keys` as loose files | Eden's `keys` folder |
 | A zip holding the firmware's `.nca` files, at its top or in one folder | `nand/system/Contents/registered` |
 
-RomBox puts them in place before a Switch game starts. A file already in place is kept. To change
+GillCube puts them in place before a Switch game starts. A file already in place is kept. To change
 keys or firmware, delete Eden's `keys` folder or its `nand/system/Contents/registered` folder,
 replace the zip in your library and start a game. With no keys Eden asks for them when it opens,
 and with no firmware it warns before a game that needs it.
 
 **Where Eden keeps its files.** On Windows everything is in `emulators/eden/user`, which is Eden's
-portable folder. On Linux RomBox points Eden's data, settings and cache at `data`, `config` and
+portable folder. On Linux GillCube points Eden's data, settings and cache at `data`, `config` and
 `cache` inside `emulators/eden`. Settings, keys, firmware and shader caches survive an Eden
-update, and so do changes you make to the settings and profile RomBox ships.
+update, and so do changes you make to the settings and profile GillCube ships.
 
 **Saves.** Eden keeps each game's saves in a folder named after the game's title ID, inside a
 folder named after the player profile, in `nand/user/save/0000000000000000`. Eden arrives with one
-profile, `Eden`, whose folder is `6F3DF968861FC3C4497DCD7CAB3FEA07` on every computer. RomBox
+profile, `Eden`, whose folder is `6F3DF968861FC3C4497DCD7CAB3FEA07` on every computer. GillCube
 uploads the title folder that changed while a game was running as that game's save, and puts a
 save from RomM back under the same name. Saves made under a profile you add yourself stay on this
 computer. So do the saves of the few games that keep them for the console as a whole, such as
@@ -579,9 +579,9 @@ from **Start > Launch Current Emulator**, go to **Emulation > Configure > Contro
 your controller under **Input Device** for player 1. Eden fills in every button. The setting
 survives Eden updates. On a Steam Deck, pick **Steam Virtual Gamepad 0**.
 
-**Display.** On Linux RomBox starts Eden through X11, which Eden recommends over Wayland. Eden's
+**Display.** On Linux GillCube starts Eden through X11, which Eden recommends over Wayland. Eden's
 own update check is off, and Eden closes with no question when a game is running. Both are
-settings in the `qt-config.ini` RomBox ships.
+settings in the `qt-config.ini` GillCube ships.
 
 ## Wii U (Cemu)
 
@@ -600,24 +600,24 @@ Title Manager**. A game folder lists as one game, named after the folder, and Ce
 
 **Disc keys.** `keys.txt` holds one disc key per line, 32 hex characters each. With a RomM library,
 add it to the Wii U platform's firmware in RomM. With a local library, put it in `bios/wiiu/`.
-RomBox downloads the server's `keys.txt` into `bios/wiiu/` when it starts, and copies it into Cemu
+GillCube downloads the server's `keys.txt` into `bios/wiiu/` when it starts, and copies it into Cemu
 before every Wii U game whenever Cemu's copy differs. Keep every disc key in that one file. A key
 typed by hand into Cemu's own `keys.txt` (`emulators/cemu/portable/keys.txt`, on Linux
 `emulators/cemu/data/Cemu/keys.txt`) is lost at the next launch, because the whole file is
 replaced. The example `keys.txt` Cemu writes when it has none is replaced the same way.
 
 Cemu's "Could not decrypt title" message means the game's key is missing from the `keys.txt`
-RomBox holds. Add the key to the server's `keys.txt`, then choose **Start > Update BIOS Files**
-on Wii U. RomBox downloads the new `keys.txt` and Cemu gets it at the next launch. See
+GillCube holds. Add the key to the server's `keys.txt`, then choose **Start > Update BIOS Files**
+on Wii U. GillCube downloads the new `keys.txt` and Cemu gets it at the next launch. See
 [Updating BIOS files](#updating-bios-files).
 
 **Where Cemu keeps its files.** On Windows everything is in `emulators/cemu/portable`, which is
-Cemu's portable mode. On Linux RomBox points Cemu's settings, data and cache at `config`, `data`
+Cemu's portable mode. On Linux GillCube points Cemu's settings, data and cache at `config`, `data`
 and `cache` inside `emulators/cemu`. Settings, installed updates and shader caches survive a Cemu
 update.
 
 **Saves.** Cemu keeps each game's saves in a folder named after the game's title ID, in
-`mlc01/usr/save/00050000`. RomBox uploads the folder that changed while a game was running as that
+`mlc01/usr/save/00050000`. GillCube uploads the folder that changed while a game was running as that
 game's save, and puts a save from RomM back under the same name.
 
 **Controllers.** On Windows, Cemu comes set up with the first Xbox-style controller as the Wii U
@@ -641,15 +641,15 @@ xbased's own menu.
 **The Xbox dashboard (optional).** xbased can open the original Xbox dashboard, version 5960, to
 create or recover an Xbox Live account for Insignia. Zip the whole dashboard folder, with
 `xboxdash.xbe`, `fonts`, `xodash` and `xboxdashdata.185ead00`, and put the zip in your library's
-Xbox firmware folder. RomBox unpacks it into `hdd/Partition2`, the Xbox's C: drive, before the next
+Xbox firmware folder. GillCube unpacks it into `hdd/Partition2`, the Xbox's C: drive, before the next
 Xbox launch. Open it from xbased's own **Online** settings. With only `xboxdash.xbe` the dashboard
 starts and closes again.
 
 **System Link with friends.** Host a session, set **Mode** in the lobby to **LAN** and choose an Xbox
-game. RomBox starts xbased for everyone with System Link on, for that game only, and connects the
-players. Then choose System Link in the game's own multiplayer menu. RomBox can't tell which games
+game. GillCube starts xbased for everyone with System Link on, for that game only, and connects the
+players. Then choose System Link in the game's own multiplayer menu. GillCube can't tell which games
 have System Link, so the lobby offers LAN for every Xbox game. All players need the same version of
-RomBox or a newer one, from 1.6.40.
+GillCube or a newer one, from 1.6.40.
 
 xbased is a new emulator with several releases a week. A game that fails in it may run in xemu.
 
@@ -657,11 +657,11 @@ xbased is a new emulator with several releases a week. A game that fails in it m
 
 **Files you supply.** xemu needs two files from an Xbox: the MCPX boot ROM (`mcpx_1.0.bin`, exactly
 512 bytes) and a flash BIOS such as Complex 4627 (256 KB or 1 MB). With a RomM library, add both
-to the Xbox platform's firmware. With a local library, put them in `bios/xbox/`. RomBox copies
+to the Xbox platform's firmware. With a local library, put them in `bios/xbox/`. GillCube copies
 them into xemu and writes their paths into `xemu.toml` before each launch. It tells the two apart
 by size, so the file names can be anything ending in `.bin`.
 
-**Hard disk.** RomBox downloads xemu's free, empty Xbox hard disk image with the emulator and
+**Hard disk.** GillCube downloads xemu's free, empty Xbox hard disk image with the emulator and
 keeps it when xemu is updated. Game saves live inside that image, so they do not sync with RomM.
 
 **Games.** xemu plays XISO images, usually named `.iso`. A full Redump disc image has to be
@@ -677,10 +677,10 @@ so on.
 and Xbox Live Arcade or Games on Demand packages. A package is a file with no extension; keep its
 `.data` folder beside it.
 
-**Profile.** Before a game starts, RomBox signs a profile in so Xenia does not ask for one. When
-Xenia has no profile yet, RomBox makes one, with your RomM user name as its gamertag (or `RomBox`
+**Profile.** Before a game starts, GillCube signs a profile in so Xenia does not ask for one. When
+Xenia has no profile yet, GillCube makes one, with your RomM user name as its gamertag (or `GillCube`
 when the name is not a valid gamertag). A profile you made in Xenia is used instead. Switching
-profiles inside Xenia sticks: RomBox keeps whichever profile Xenia last signed in.
+profiles inside Xenia sticks: GillCube keeps whichever profile Xenia last signed in.
 
 **Saves.** Xenia's `content` folder lives in the save store at `saves/xenia/content`. Saves sync
 with RomM per game, one `<title id>.folder.zip` for each game, taken from the signed-in profile's
@@ -689,7 +689,7 @@ content and title updates sit in the same `content` folder and stay on this devi
 
 **Xbox Live Arcade games** run as full versions. Turn that off on the Xbox 360 settings page.
 
-**Linux.** RomBox installs Xenia's own Linux build by default. Xenia's developers call it
+**Linux.** GillCube installs Xenia's own Linux build by default. Xenia's developers call it
 experimental. The settings page has a second choice, **Xenia Canary (Windows Version)**, which runs
 the Windows release through Proton. It appears once Proton is installed from Steam's library under
 Tools, renders with Vulkan, and uses the same saves and profile as the Linux build. Its Windows
@@ -702,11 +702,11 @@ the Windows platform in RomM or in a `windows` or `pc` folder of a local library
 
 - **Install** downloads the archive and unpacks it into `roms/win/<archive name>/`. The downloaded
   archive is removed afterwards. With a local library your own archive stays where it is.
-- **Play** starts a program from that folder. When one program clearly matches the game, RomBox
+- **Play** starts a program from that folder. When one program clearly matches the game, GillCube
   uses it. Otherwise it lists the programs once and remembers your choice.
   **Start > Choose the Program That Starts This Game** changes it.
 - **Delete** removes the unpacked folder. Saves a game keeps inside its own folder go with it.
-  Most games keep saves in Documents or AppData, which RomBox leaves alone.
+  Most games keep saves in Documents or AppData, which GillCube leaves alone.
 - A game that installs through a setup program needs installing on a PC first; archive the
   installed folder.
 - `.rar` archives unpack on Linux only.
@@ -714,14 +714,14 @@ the Windows platform in RomM or in a `windows` or `pc` folder of a local library
 **Linux and Steam Deck.** PC games run through a Proton that Steam has installed: Proton
 Experimental when present, otherwise the newest one found, including GE-Proton in
 `compatibilitytools.d`. Install Proton from Steam's library under Tools. Each game gets its own
-Windows environment in `roms/win/<archive name>.proton/`. RomBox starts Proton inside the Steam
+Windows environment in `roms/win/<archive name>.proton/`. GillCube starts Proton inside the Steam
 Linux Runtime that Proton asks for when Steam has it installed.
 
 ## Recomps
 
-A recomp is a console game rebuilt as its own PC program. RomBox finds, installs, sets up,
+A recomp is a console game rebuilt as its own PC program. GillCube finds, installs, sets up,
 updates and starts them. It shows recomps only while you're signed in to a RomM server that offers
-them; see [Recomps from your own server](SERVER-RECOMPS.md). RomBox keeps its own list of recomps, built from each project's own releases
+them; see [Recomps from your own server](SERVER-RECOMPS.md). GillCube keeps its own list of recomps, built from each project's own releases
 and checked every hour, and its own setup recipe for each one. Both are published at
 `howdodownhill.github.io/rombox/recomps/`.
 
@@ -732,25 +732,25 @@ and checked every hour, and its own setup recipe for each one. Both are publishe
   **Start > Play With...** changes it.
 - A game that has a recomp you have not installed carries a **Recomp Available** badge. Select it
   and choose **Start > Get a Recomp** for the list of its recomps. Picking one downloads it from
-  the project's own releases and installs it into RomBox's `recomps` folder. It shows in
-  Downloads while it installs. The download is checked against the checksum in RomBox's list
+  the project's own releases and installs it into GillCube's `recomps` folder. It shows in
+  Downloads while it installs. The download is checked against the checksum in GillCube's list
   first, and only releases whose files passed a VirusTotal check are offered. On Linux, a recomp with only a
   Windows version runs through Proton.
-- A console RomBox has no emulator for (Switch 2, PS5, Xbox One, Xbox Series, PS Vita and any
+- A console GillCube has no emulator for (Switch 2, PS5, Xbox One, Xbox Series, PS Vita and any
   other console your library holds) is listed when a game on it has a recomp, and it lists those
-  games only. The details say "RomBox has no emulator for <console> yet." The button says
+  games only. The details say "GillCube has no emulator for <console> yet." The button says
   **Get a Recomp** until one is installed. After that **Play** starts the recomp, and asks which
   one when several are installed. **Show All Systems** in Settings lists the console's other games
   too; their button says **No Emulator For This System**. This needs a RomM library: a local
-  folder library only reads the folders of consoles RomBox can play.
-- Some recomps take the game as a folder (PS4 folder copies, extracted discs). RomBox downloads
+  folder library only reads the folders of consoles GillCube can play.
+- Some recomps take the game as a folder (PS4 folder copies, extracted discs). GillCube downloads
   such a game from RomM with its folders kept, into `roms/<system>/<game folder>`.
 - Recomps always start fullscreen. If you switch one to a window in its own menu, it goes back to
   fullscreen the next time you play.
-- Once RomBox has checked how a recomp starts, **Get a Recomp** and **Play With** say either
+- Once GillCube has checked how a recomp starts, **Get a Recomp** and **Play With** say either
   **Works with a controller** or **Needs a mouse and keyboard to set up** after its name. Recomps
   that work with a controller are listed first. A recomp nobody has checked yet shows no note.
-- A recomp that only comes as an installer (Windows): RomBox runs the installer with RomBox's
+- A recomp that only comes as an installer (Windows): GillCube runs the installer with GillCube's
   recomp folder filled in as the place to install, and brings its window to the front. Keep that
   folder. Inno Setup and NSIS installers take it, and so do Windows Installer packages. If the
   installed files end up somewhere else, the install fails and the log says so. These recomps
@@ -758,15 +758,15 @@ and checked every hour, and its own setup recipe for each one. Both are publishe
 - When an installed recomp has a newer release, **Get a Recomp** lists **Update** for it. An update
   keeps the recomp's saves and settings.
 - Some recomps need a setup step before their first start, such as checking your copy of the game
-  or building the game from it. RomBox runs it the first time you press Play and shows what it's
-  doing; after that, Play starts the game straight away. RomBox gives the recomp your copy of the
+  or building the game from it. GillCube runs it the first time you press Play and shows what it's
+  doing; after that, Play starts the game straight away. GillCube gives the recomp your copy of the
   game and writes its settings files, the way the recomp asks for them.
 - N64 recomps such as Zelda 64: Recompiled find your ROM without their file picker. When your ROM
-  is on the same drive as RomBox and already in the usual byte order, the recomp's folder gets a
+  is on the same drive as GillCube and already in the usual byte order, the recomp's folder gets a
   link to it, which takes no extra space; otherwise it gets a converted copy.
 - A recomp whose release holds several programs, with nothing saying which one starts the game,
   asks once which one to use.
-- A recomp that needs files RomBox can't give it yet, such as a console key or a second disc, says
+- A recomp that needs files GillCube can't give it yet, such as a console key or a second disc, says
   so when you press Play.
 - Recomps are only offered for a copy of the game they can use. Demos, prototypes, kiosk copies,
   hacks and bad dumps are left out, and so is any copy whose checksum the recomp doesn't list.
@@ -775,7 +775,7 @@ and checked every hour, and its own setup recipe for each one. Both are publishe
   again carries on where you left off. **Delete** only ever deletes the game itself.
 - Recomp saves stay on this computer for now.
 - Recomps you installed earlier with RecompLauncher still show on their game's card and start
-  from RomBox. RomBox no longer installs RecompLauncher.
+  from GillCube. GillCube no longer installs RecompLauncher.
 
 Holding the close hotkey closes the recomp. Some recomps use the View button for their own menu,
 such as Star Fox 64 Recompiled; quit those from their own menu if holding View doesn't close them.

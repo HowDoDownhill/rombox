@@ -6,7 +6,7 @@ using System.IO;
 using System.Linq;
 using System.Text.RegularExpressions;
 
-// A PC game arrives as one archive holding the game's folder. RomBox unpacks it into
+// A PC game arrives as one archive holding the game's folder. GillCube unpacks it into
 // roms/win/<archive name>/ and starts a program inside it. No emulator is involved.
 public static class PcGames
 {
@@ -59,7 +59,7 @@ public static class PcGames
         return Path.GetFullPath(Path.Combine(romsPath, SystemSlug, Path.GetFileNameWithoutExtension(archiveName)));
     }
 
-    // Where RomBox keeps the game's own Windows environment on Linux.
+    // Where GillCube keeps the game's own Windows environment on Linux.
     public static string ProtonPrefixFolder(ConfigManager configManager, Game game)
     {
         string installFolder = InstallFolder(configManager, game);

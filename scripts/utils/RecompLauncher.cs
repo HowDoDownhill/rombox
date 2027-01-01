@@ -20,8 +20,8 @@ public class InstalledRecomp
     // The catalog's id for the console the game came from, such as n64 or x360.
     public string Origin { get; set; }
 
-    // RomBox installed it itself, into recomps/<id>/. Otherwise it is one of RecompLauncher's.
-    public bool InstalledByRomBox { get; set; }
+    // GillCube installed it itself, into recomps/<id>/. Otherwise it is one of RecompLauncher's.
+    public bool InstalledByGillCube { get; set; }
 
     // The release installed, and the catalog's newer one when there is an update.
     public string ReleaseTag { get; set; }
@@ -30,7 +30,7 @@ public class InstalledRecomp
 }
 
 // RecompLauncher (github.com/elripalda/RecompLauncher) installs, sets up, updates and starts
-// recomps. RomBox reads its library file to list what is installed and starts games through it.
+// recomps. GillCube reads its library file to list what is installed and starts games through it.
 public static class RecompLauncher
 {
     private const string DataFolderName = "com.recomplauncher.app";
@@ -356,7 +356,7 @@ public static class RecompLauncher
             startInfo.ArgumentList.Add(argument);
         }
 
-        // Started from Steam with Steam Input on, RomBox is told to ignore every physical controller
+        // Started from Steam with Steam Input on, GillCube is told to ignore every physical controller
         // and read Steam's stand-in pad. That stand-in does not reach RecompLauncher, so with the
         // same instructions it sees no controller at all. Without them it reads the controllers itself.
         foreach (string steamControllerVariable in SteamControllerVariables)
@@ -474,13 +474,13 @@ public static class RecompLauncher
     private const long SmallestGameFileBytes = 8 * 1024;
 
     // RecompLauncher only looks through its game folders when asked to in its own window, and it
-    // offers the copies from its last look. RomBox writes that list for its own folders, in the
-    // launcher's format: each game file with its console, title, region and size. RomBox knows
+    // offers the copies from its last look. GillCube writes that list for its own folders, in the
+    // launcher's format: each game file with its console, title, region and size. GillCube knows
     // the console from the system folder a file sits in. Disc sets (.cue, .gdi, .m3u) and
     // archives are left for the launcher's own scan.
     private static bool WriteGameFiles(JsonNode libraryNode, IEnumerable<string> folderPaths)
     {
-        var romboxFolders = folderPaths
+        var gillCubeFolders = folderPaths
             .Where(folderPath => !string.IsNullOrEmpty(folderPath) && Directory.Exists(folderPath))
             .Select(folderPath => Path.GetFullPath(folderPath).TrimEnd('/', '\\'))
             .ToList();
@@ -493,16 +493,16 @@ public static class RecompLauncher
             {
                 string existingPath = existingGameFile?["path"]?.GetValue<string>() ?? "";
 
-                if (!romboxFolders.Any(romboxFolder => NormaliseFolder(existingPath).StartsWith(NormaliseFolder(romboxFolder) + "/", StringComparison.OrdinalIgnoreCase)))
+                if (!gillCubeFolders.Any(gillCubeFolder => NormaliseFolder(existingPath).StartsWith(NormaliseFolder(gillCubeFolder) + "/", StringComparison.OrdinalIgnoreCase)))
                 {
                     gameFilesNode.Add(existingGameFile.DeepClone());
                 }
             }
         }
 
-        foreach (string romboxFolder in romboxFolders)
+        foreach (string gillCubeFolder in gillCubeFolders)
         {
-            foreach (string systemFolder in Directory.GetDirectories(romboxFolder))
+            foreach (string systemFolder in Directory.GetDirectories(gillCubeFolder))
             {
                 string origin = RecompLibrary.OriginForSystemSlug(Path.GetFileName(systemFolder));
 

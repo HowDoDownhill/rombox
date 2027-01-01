@@ -4,12 +4,12 @@ using System.Diagnostics;
 using System.IO;
 using System.Threading.Tasks;
 
-// Moves a Windows or Linux install from the romm-frontend file names to the rombox ones.
+// Moves a Windows or Linux install from the rombox file names to the gillcube ones.
 //
-// Installs up to 1.2.2 update by extracting the release zip over the app folder and restarting
-// romm-frontend.exe. The release ships a bridge zip under the old asset name whose executable and
-// .pck carry the old names, so that restart runs current code. That copy places rombox.exe and
-// rombox.pck beside itself, starts them and quits. The rombox copy then deletes the old files,
+// Installs up to 1.6.48 update by extracting the release zip over the app folder and restarting
+// rombox.exe. The release ships a bridge zip under the old asset name whose executable and
+// .pck carry the old names, so that restart runs current code. That copy places gillcube.exe and
+// gillcube.pck beside itself, starts them and quits. The gillcube copy then deletes the old files,
 // unless a Steam shortcut still points at the old executable.
 public static class LegacyNameMigration
 {
@@ -23,6 +23,38 @@ public static class LegacyNameMigration
     };
 
     private static bool AppliesToThisBuild => !OS.HasFeature("editor") && (OS.HasFeature("windows") || OS.HasFeature("linux")) && !OS.HasFeature("android");
+
+    // Godot names the folder behind user:// after the app. It holds the note of a game session whose
+    // saves still have to be uploaded, so its files come along. Logs and caches stay behind.
+    public static void MoveUserData()
+    {
+        string userDataDirectory = OS.GetUserDataDir();
+        string legacyDirectory = Path.Combine(Path.GetDirectoryName(userDataDirectory) ?? "", AppIdentity.LegacyDisplayName);
+
+        if (!AppliesToThisBuild || !Directory.Exists(legacyDirectory))
+        {
+            return;
+        }
+
+        foreach (string legacyPath in Directory.GetFiles(legacyDirectory))
+        {
+            string newPath = Path.Combine(userDataDirectory, Path.GetFileName(legacyPath));
+
+            try
+            {
+                // Moved, so a session that was uploaded already doesn't come back at the next start.
+                if (!File.Exists(newPath))
+                {
+                    File.Move(legacyPath, newPath);
+                }
+            }
+
+            catch (Exception exception)
+            {
+                GD.PrintErr($"[Rename] Could not bring {legacyPath} along: {exception.Message}");
+            }
+        }
+    }
 
     // Returns true when a copy under the new name was started and this process should quit.
     public static bool RelaunchUnderNewNameIfNeeded()

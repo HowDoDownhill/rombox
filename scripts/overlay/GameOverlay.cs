@@ -4,7 +4,7 @@ using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 
-// RomBox's menu over a running game. Holding in both sticks (L3 + R3) for a second opens it, and a
+// GillCube's menu over a running game. Holding in both sticks (L3 + R3) for a second opens it, and a
 // short hint says so when a game starts. The menu sits in its own see-through window above the
 // game's window. The hint never takes focus. The menu does, so an emulator that ignores the
 // controller in the background stops seeing the menu's presses, and one set to pause when it loses
@@ -167,7 +167,7 @@ public partial class GameOverlay : Node
 
     public override void _Notification(int what)
     {
-        // A game left frozen would look like it hung, so every way out of RomBox thaws it.
+        // A game left frozen would look like it hung, so every way out of GillCube thaws it.
         if (what == NotificationWMCloseRequest || what == NotificationPredelete || what == NotificationExitTree)
         {
             freezer.Thaw();
@@ -248,7 +248,7 @@ public partial class GameOverlay : Node
         return DisplayServer.WindowGetNativeHandle(DisplayServer.HandleType.WindowHandle, window.GetWindowId());
     }
 
-    // The overlay window is never put on screen before RomBox has drawn into it, or it shows as a
+    // The overlay window is never put on screen before GillCube has drawn into it, or it shows as a
     // black frame for a moment. It opens off-screen, is drawn there, then moves over the game. After
     // each use it is drawn empty and hidden.
     private static readonly Vector2I OffScreen = new Vector2I(-32000, -32000);
@@ -258,7 +258,7 @@ public partial class GameOverlay : Node
     private async void Reveal(Rect2I? bounds, bool takeFocus)
     {
         int reveal = ++revealCount;
-        Rect2I target = KeepOffExactScreenSize(bounds ?? ScreenOfRomBox());
+        Rect2I target = KeepOffExactScreenSize(bounds ?? ScreenOfGillCube());
         appInstance.emulatorManager?.SetOverlayShowing(true);
 
         if (!isOnScreen)
@@ -294,7 +294,7 @@ public partial class GameOverlay : Node
         }
     }
 
-    // RomBox stops drawing once the overlay is put away, so whatever the window showed last stays in
+    // GillCube stops drawing once the overlay is put away, so whatever the window showed last stays in
     // it, and on some systems that stayed on the screen. The window is drawn empty first, then moved away.
     private async void Conceal(bool immediately = false)
     {
@@ -332,8 +332,8 @@ public partial class GameOverlay : Node
         }
     }
 
-    // Hiding the overlay window can make Windows put RomBox's main window in front of the game.
-    // For a moment after the overlay is put away, the game gets the front back whenever RomBox
+    // Hiding the overlay window can make Windows put GillCube's main window in front of the game.
+    // For a moment after the overlay is put away, the game gets the front back whenever GillCube
     // holds it. Another program in front is left alone.
     private const int FramesToWatchTheFront = 30;
 
@@ -348,7 +348,7 @@ public partial class GameOverlay : Node
                 return;
             }
 
-            if (!GameWindowBounds.RomBoxIsInFront())
+            if (!GameWindowBounds.GillCubeIsInFront())
             {
                 continue;
             }
@@ -358,7 +358,7 @@ public partial class GameOverlay : Node
             if (gameWindow != IntPtr.Zero)
             {
                 GameWindowBounds.GiveFocusTo(gameWindow);
-                GD.Print($"[Overlay] RomBox came to the front after the overlay was put away; the game has it back (in front now: {GameWindowBounds.HasFocus(gameWindow)}).");
+                GD.Print($"[Overlay] GillCube came to the front after the overlay was put away; the game has it back (in front now: {GameWindowBounds.HasFocus(gameWindow)}).");
             }
         }
     }
@@ -380,7 +380,7 @@ public partial class GameOverlay : Node
         return bounds;
     }
 
-    private static Rect2I ScreenOfRomBox()
+    private static Rect2I ScreenOfGillCube()
     {
         int screen = DisplayServer.WindowGetCurrentScreen();
         return new Rect2I(DisplayServer.ScreenGetPosition(screen), DisplayServer.ScreenGetSize(screen));
@@ -424,11 +424,11 @@ public partial class GameOverlay : Node
         shade.Color = NoShade;
 
         // The glyphs only show while a controller was used last.
-        hintPrompt.Text = hintPrompt.Icon != null ? "Hold for RomBox Menu" : "Hold L3 + R3 for RomBox Menu";
+        hintPrompt.Text = hintPrompt.Icon != null ? "Hold for GillCube Menu" : "Hold L3 + R3 for GillCube Menu";
         hint.Visible = true;
         hint.Position = Vector2.Zero;
         Reveal(bounds, takeFocus: false);
-        GD.Print($"[Overlay] showing the hint over {(bounds != null ? $"the game's window at {bounds.Value}" : "RomBox's screen; the game's window wasn't found")}.");
+        GD.Print($"[Overlay] showing the hint over {(bounds != null ? $"the game's window at {bounds.Value}" : "GillCube's screen; the game's window wasn't found")}.");
 
         hintTween?.Kill();
         hintTween = hint.CreateTween();
@@ -538,7 +538,7 @@ public partial class GameOverlay : Node
         hintTween?.Kill();
         hint.Visible = false;
 
-        gameNameLabel.Text = string.IsNullOrEmpty(emulatorManager.ActiveGame?.Name) ? "RomBox" : emulatorManager.ActiveGame.Name;
+        gameNameLabel.Text = string.IsNullOrEmpty(emulatorManager.ActiveGame?.Name) ? "GillCube" : emulatorManager.ActiveGame.Name;
         GameWindow? gameWindow = GameWindowBounds.Find(game);
         gameWindowHandle = gameWindow?.Handle ?? IntPtr.Zero;
         BuildItems(emulatorManager.ActiveSaveGame);
@@ -762,7 +762,7 @@ public partial class GameOverlay : Node
     {
         window = new Window
         {
-            Title = "RomBox",
+            Title = "GillCube",
             Visible = false,
             Borderless = true,
             Transparent = true,
@@ -821,7 +821,7 @@ public partial class GameOverlay : Node
     // The Simple style draws its panels flat and needs no picture.
     private void PictureTheGame(Rect2I? bounds)
     {
-        Image picture = Appearance.IsSimple ? null : GameScreenshot.Capture(bounds ?? ScreenOfRomBox(), PictureShrink);
+        Image picture = Appearance.IsSimple ? null : GameScreenshot.Capture(bounds ?? ScreenOfGillCube(), PictureShrink);
         gamePicture.Texture = picture != null ? ImageTexture.CreateFromImage(picture) : null;
         gamePicture.Visible = picture != null;
     }
@@ -1006,7 +1006,7 @@ public partial class GameOverlay : Node
             SaveSyncManager.UploadDuringPlayOutcome.NothingNew => "There's nothing new to upload. Save in the game first.",
             SaveSyncManager.UploadDuringPlayOutcome.StillSaving => "The game is still saving. Try again in a moment.",
             SaveSyncManager.UploadDuringPlayOutcome.NotSynced => "This game's saves don't sync with RomM.",
-            _ => "The upload didn't finish. RomBox tries again when you quit."
+            _ => "The upload didn't finish. GillCube tries again when you quit."
         });
         isBusy = false;
     }
@@ -1047,6 +1047,6 @@ public partial class GameOverlay : Node
         shade.Color = MenuShade;
         menu.Visible = true;
         Reveal(gameWindow.Value.Bounds, takeFocus: true);
-        ShowStatus(savedTo != null ? "Screenshot saved in RomBox's screenshots folder." : "The screenshot didn't work.");
+        ShowStatus(savedTo != null ? "Screenshot saved in GillCube's screenshots folder." : "The screenshot didn't work.");
     }
 }

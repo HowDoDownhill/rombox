@@ -103,7 +103,7 @@ public partial class RequestPosterCard : Card
         GetChild<Control>(0).AddChild(tag);
     }
 
-    // Tags the cover of a game RomBox has no emulator for. One the server can't fetch either is
+    // Tags the cover of a game GillCube has no emulator for. One the server can't fetch either is
     // dimmed as well.
     public void MarkUnplayable(bool canBeRequested = true)
     {
@@ -128,7 +128,7 @@ public partial class RequestPosterCard : Card
 
         if (State == RequestState.None)
         {
-            statusLabel.Text = canBeRequested ? "RomBox can't play it yet" : "The server can't fetch it yet";
+            statusLabel.Text = canBeRequested ? "GillCube can't play it yet" : "The server can't fetch it yet";
             statusLabel.AddThemeColorOverride("font_color", new Color(1, 1, 1, 0.75f));
             statusLabel.Visible = true;
         }

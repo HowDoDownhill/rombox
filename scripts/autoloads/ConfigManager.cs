@@ -235,7 +235,7 @@ public partial class ConfigManager : Node
 
     public static readonly string[] InterfaceSizes = { "Auto", "85%", "100%", "115%", "130%", "150%" };
 
-    // FishUI's own backgrounds, then the ones RomBox supplies pictures for: covers from the library, the
+    // FishUI's own backgrounds, then the ones GillCube supplies pictures for: covers from the library, the
     // selected game's fan art, and one picture the player picks, kept in AppWallpaper.
     public static readonly string[] BackgroundStyles = [.. Palettes.Backgrounds, Palettes.CoverWall, Palettes.Artwork, Palettes.Wallpaper];
 
@@ -412,7 +412,7 @@ public partial class ConfigManager : Node
     // Other players on the same server see when this player is online and what they play.
     public bool ShowsStatusToFriends { get; private set; } = true;
 
-    // Tells this RomBox's status apart from the same player's other PCs. Says nothing about the PC.
+    // Tells this GillCube's status apart from the same player's other PCs. Says nothing about the PC.
     public string FriendsDeviceKey { get; private set; } = NewFriendsDeviceKey();
 
     private bool isFriendsDeviceKeySaved;
@@ -432,7 +432,7 @@ public partial class ConfigManager : Node
     public bool StreamShowsDetails { get; private set; } = true;
     public string ControllerMappingConsent { get; private set; }
 
-    // False once the user picks Don't Ask Again on the offer to start RomBox through Steam.
+    // False once the user picks Don't Ask Again on the offer to start GillCube through Steam.
     public bool OfferSteamLaunch { get; private set; } = true;
     public Godot.Collections.Array EmulatorCloseHotkeys { get; private set; }
 
@@ -918,7 +918,7 @@ public partial class ConfigManager : Node
         configurationFile.SetValue("UI", "AppWallpaper", AppWallpaper);
         configurationFile.SetValue("UI", "AppStyle", AppStyle);
         configurationFile.SetValue("UI", "UiSounds", UiSoundsEnabled);
-        // RomBox had a test builds switch until 1.5.0. Every update is a full release now.
+        // GillCube had a test builds switch until 1.5.0. Every update is a full release now.
         if (configurationFile.HasSection("Updates"))
         {
             configurationFile.EraseSection("Updates");

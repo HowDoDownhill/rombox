@@ -139,11 +139,11 @@ public partial class MainSceneGameListHandler
         return (allUntested ? "Untested " + label : label, names);
     }
 
-    // What the details say about a game whose console RomBox cannot play.
+    // What the details say about a game whose console GillCube cannot play.
     private static string NoEmulatorNote(Game game)
     {
         string console = game.PlatformDisplayName ?? game.System?.Name ?? "this console";
-        string noEmulator = $"RomBox has no emulator for {console} yet.";
+        string noEmulator = $"GillCube has no emulator for {console} yet.";
 
         if (game.HasInstalledRecomp)
         {

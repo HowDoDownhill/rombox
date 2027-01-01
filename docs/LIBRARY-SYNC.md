@@ -1,6 +1,6 @@
 # Library check at start
 
-RomBox keeps a copy of the RomM library on disk and shows it at once when it starts. With the
+GillCube keeps a copy of the RomM library on disk and shows it at once when it starts. With the
 library on screen, it asks the server what is new, changed or gone, and brings the copy in line.
 When nothing changed this takes two small requests.
 
@@ -11,7 +11,7 @@ at start).
 
 ## The files
 
-All three sit in RomBox's data folder, next to `config.cfg`.
+All three sit in GillCube's data folder, next to `config.cfg`.
 
 | File | Holds |
 | --- | --- |
@@ -89,7 +89,7 @@ The check reads every console from the top, still in the background, in these ca
 
 RomM gives a file a new id when it is moved, replaced or added, and it can leave the game's own
 time of change as it was. The check at start then misses it, and asking for the old id is answered
-with 404. So RomBox asks for the game's current files at the start of every download
+with 404. So GillCube asks for the game's current files at the start of every download
 (`GET /api/roms?rom_ids=<id>`, up to 8 seconds) and saves the new list when it differs. When the
 server can't be asked, the saved list is used.
 
@@ -148,10 +148,10 @@ is where the numbers in the log come from.
 
 ## Testing
 
-`-- --library-sync-report` starts RomBox, waits for the check, compares the library on screen and
+`-- --library-sync-report` starts GillCube, waits for the check, compares the library on screen and
 the saved files with the server (`/api/platforms` counts and `/api/roms/identifiers`), logs
 `[LibraryReport]` lines ending in `result: PASS` or `result: FAIL`, and quits with exit code 0 or 1.
-On this run sign-in skips the password check, so RomBox sends the server nothing but GET requests.
+On this run sign-in skips the password check, so GillCube sends the server nothing but GET requests.
 `--library-sync-report=<png>` also saves a picture of the screen two seconds after the check, while
 the note is up.
 

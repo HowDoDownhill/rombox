@@ -6,7 +6,7 @@ public static class RequestUi
 {
     public const int PageMargin = 60;
 
-    // An action on a page, such as Request. It is bare until selected, as RomBox's other buttons are.
+    // An action on a page, such as Request. It is bare until selected, as GillCube's other buttons are.
     public static Button Action(string text, System.Action pressed, int fontSize = 24)
     {
         Button button = Ui.ActionButton(text, pressed);

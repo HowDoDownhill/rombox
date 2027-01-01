@@ -81,7 +81,7 @@ public static class Libav
 
             if (major < 60 || major > 63)
             {
-                loadError = $"avcodec {major} is not a version RomBox knows (60 to 63).";
+                loadError = $"avcodec {major} is not a version GillCube knows (60 to 63).";
                 log?.Invoke($"[Stream] {loadError}");
                 return false;
             }

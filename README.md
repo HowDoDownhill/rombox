@@ -1,14 +1,14 @@
-# RomBox
+# GillCube
 
 A couch-friendly game library for your emulated games. Browse with a controller, pick a game, and
-play it. RomBox installs and sets up the emulator for you.
+play it. GillCube installs and sets up the emulator for you.
 
 Your games can come from a [RomM](https://github.com/rommapp/romm) server or from folders on your
 computer. With RomM, your saves sync back to the server.
 
-RomBox is free and open source under the GPL-3.0. It is an independent project with no
-affiliation to or endorsement from the RomM project. Until version 1.2.2 it was called RomM
-Frontend.
+GillCube is free and open source under the GPL-3.0. It is an independent project with no
+affiliation to or endorsement from the RomM project. It used to be called RomBox,
+and RomM Frontend before that.
 
 ![Carousel view](docs/images/carousel-view.jpg)
 
@@ -40,28 +40,28 @@ Frontend.
 
 - **One press to play.** The first press of **A** installs the emulator, downloads the game and
   starts it.
-- **RomM or local folders.** Sign in to a RomM server, or point RomBox at a games folder laid out
+- **RomM or local folders.** Sign in to a RomM server, or point GillCube at a games folder laid out
   the way ES-DE, EmuDeck or RetroArch do it.
 - **Save sync** with RomM, and BIOS files fetched from RomM's firmware section.
-- **Play together by streaming.** The host runs the game and guests join from RomBox or from a web
+- **Play together by streaming.** The host runs the game and guests join from GillCube or from a web
   browser. Guests need no game files and no emulator.
-- **Controllers that work in every emulator** when RomBox runs from Steam with Steam Input.
+- **Controllers that work in every emulator** when GillCube runs from Steam with Steam Input.
 - **Emulator settings in one place.** Resolution, renderer, widescreen and more for each system,
   set with a controller.
 - **Ports**: console games rebuilt as PC programs, installed and set up for you when your RomM
   server offers them.
-- **Portable.** Everything RomBox downloads stays in its own folder.
+- **Portable.** Everything GillCube downloads stays in its own folder.
 
 ## Install
 
 You need a 64-bit PC running Windows 10/11 or Linux.
 
-1. Download `rombox-windows.zip` or `rombox-linux.zip` from
+1. Download `gillcube-windows.zip` or `gillcube-linux.zip` from
    [Releases](https://github.com/HowDoDownhill/rombox/releases/latest).
 2. Extract it to any folder you can write to.
-3. Run `rombox.exe` on Windows or `rombox.sh` on Linux.
+3. Run `gillcube.exe` on Windows or `gillcube.sh` on Linux.
 
-Nothing else needs installing. When a new release is out, RomBox offers to install it, and your
+Nothing else needs installing. When a new release is out, GillCube offers to install it, and your
 games, saves and settings stay.
 
 ## First launch
@@ -70,7 +70,7 @@ A new install opens a short setup that works with a controller, keyboard or mous
 
 1. **Look**: style, theme, game list view, game details layout and interface sounds.
 2. **Where your games are**: a RomM server or a folder on your computer.
-3. **Steam or controllers**: add RomBox to your Steam library, or choose how to set up controllers.
+3. **Steam or controllers**: add GillCube to your Steam library, or choose how to set up controllers.
 
 For RomM, enter your server details. All four are needed:
 
@@ -82,7 +82,7 @@ They are saved for next time. Your library, cover art and BIOS files then downlo
 background.
 
 For local games, choose the folder that has a folder for each console inside it, like `snes` or
-`psx`. Starting from nothing? **Create Console Folders** makes them for you. RomBox leaves your
+`psx`. Starting from nothing? **Create Console Folders** makes them for you. GillCube leaves your
 game files as they are.
 
 Box art, logos and screenshots for local games come from
@@ -114,20 +114,20 @@ each button does right now.
 | Start menu | Start, or LB and RB together | Escape (from the game list) |
 | Switch between systems and collections | View | Tab |
 | Search | | Type while the game list is selected |
-| RomBox menu during a game (Windows) | Hold in both sticks (L3 and R3) for a second | |
+| GillCube menu during a game (Windows) | Hold in both sticks (L3 and R3) for a second | |
 | Close a running emulator | Hold View for 2 seconds | |
 
 The mouse works too: click a game to select it and double-click to play it.
 
 ## The menu during a game
 
-*Windows.* Hold in both sticks for a second while a game runs, and RomBox's menu opens over the
+*Windows.* Hold in both sticks for a second while a game runs, and GillCube's menu opens over the
 game. A note in the corner says so for a few seconds each time a game starts. The menu has:
 
 - **Back to the Game**. **B** or **Start** also go back.
 - **Upload Saves Now** sends the save the game last wrote to RomM, so another device can pick it
   up without you quitting.
-- **Take a Screenshot** saves a picture of the game in RomBox's `screenshots` folder.
+- **Take a Screenshot** saves a picture of the game in GillCube's `screenshots` folder.
 - **Copy Join Code** and **Copy Browser Link** while you host a session, with who's playing.
 - **Quit Game** closes the game and uploads its saves. "Quitting..." shows until it has closed.
 
@@ -137,7 +137,7 @@ menu is open. Dolphin starts in borderless fullscreen so the menu can show over 
 
 ## Playing games
 
-Select a game and press **A**. RomBox installs the emulator if it is missing, then downloads the
+Select a game and press **A**. GillCube installs the emulator if it is missing, then downloads the
 game. Press **A** again to play. Progress shows on the Installs page (**Y**).
 
 A game with a port asks whether to use the emulator or the port. Hold **A** to choose again.
@@ -153,7 +153,7 @@ The **Start** menu slides in from the right with everything else, under these he
 - **Ports**: get, update, remove and report on ports, and open a port's own launcher, when your
   server offers them.
 - **Play Together**: host or join a session, and assign controllers to players.
-- **RomBox**: **Settings**, a shortcut to the current system's settings page,
+- **GillCube**: **Settings**, a shortcut to the current system's settings page,
   **Report a Problem**, and **Quit**.
 
 Deleting a game or uninstalling an emulator asks first, and you hold the button to confirm. Your
@@ -161,7 +161,7 @@ saves stay.
 
 ## Systems and emulators
 
-RomBox installs the emulator a system needs the first time you play one of its games.
+GillCube installs the emulator a system needs the first time you play one of its games.
 
 | Systems | Emulator | Alternative |
 |---|---|---|
@@ -184,7 +184,7 @@ RomBox installs the emulator a system needs the first time you play one of its g
 Each system's settings page lets you switch emulators and, for RetroArch, cores. The page also
 starts with a note on how much computer the system needs.
 
-PlayStation 3 needs Sony's system software file and, for encrypted disc images, disc keys. RomBox
+PlayStation 3 needs Sony's system software file and, for encrypted disc images, disc keys. GillCube
 installs both for you once they are in your library.
 [Advanced configuration](docs/ADVANCED.md#playstation-3-rpcs3) explains where to put them and
 which kinds of PS3 game copy work.
@@ -206,7 +206,7 @@ system files some games need and where saves go.
 
 Xbox games start in xbased, which needs no BIOS files, and their saves sync with RomM. xemu is the
 alternative and needs two files from a console; it keeps every save in one disk image, so those
-saves stay on this computer. Xbox 360 games start signed in to a profile RomBox makes for you, and
+saves stay on this computer. Xbox 360 games start signed in to a profile GillCube makes for you, and
 their saves sync with RomM.
 [Advanced configuration](docs/ADVANCED.md#xbox) covers all three.
 
@@ -237,21 +237,21 @@ next time they start.
 
 ## Play together
 
-One player hosts and RomBox streams their game to everyone else. Guests see and hear the game and
+One player hosts and GillCube streams their game to everyone else. Guests see and hear the game and
 play with their own controllers. Only the host needs the game and the emulator, and it works for
 every system.
 
 1. The host chooses **Start > Host Session**, then **Choose a Game** in the lobby. A join code is
    copied to the clipboard.
-2. Guests with RomBox choose **Start > Join Session**. Players on the same home network are found
+2. Guests with GillCube choose **Start > Join Session**. Players on the same home network are found
    automatically. Anyone else types or pastes the host's code.
-3. Guests without RomBox can join from Chrome, Edge or Firefox. The host chooses
+3. Guests without GillCube can join from Chrome, Edge or Firefox. The host chooses
    **Browser Link** in the lobby, which copies the link, and sends them the link. A browser guest with no controller
    can play on the keyboard.
 4. The host presses **Start Game**.
 
 **LAN games.** With **Mode** in the lobby set to **LAN**, everyone plays their own copy of the game
-and RomBox connects the copies as if they were on one network, also across the internet. No driver
+and GillCube connects the copies as if they were on one network, also across the internet. No driver
 is needed. The lobby's main button installs what a player is missing, and the lobby says what to
 choose in the game. It works with:
 
@@ -265,7 +265,7 @@ choose in the game. It works with:
 - **Ports with LAN play.** Mario Kart World, Halo: Combat Evolved, Halo 3 and MechAssault have it.
   Every player needs the port, built from their own copy, in the same version.
 
-**Friends.** **Start > Friends** shows who else on your RomM server is using RomBox: who is online, what
+**Friends.** **Start > Friends** shows who else on your RomM server is using GillCube: who is online, what
 they play and who is hosting. Choose a friend who is hosting to send a request to join. They
 accept or decline, and a request ends after two minutes. Your own status is a small public note on the server
 that everyone with an account there can read. When you accept someone, the note carries your join code
@@ -277,10 +277,10 @@ up to 4K) and how a game wider than 16:9 is sent.
 
 Good to know:
 
-- **Windows hosts need the ViGEmBus driver.** RomBox explains it and asks before installing it the
+- **Windows hosts need the ViGEmBus driver.** GillCube explains it and asks before installing it the
   first time you host. Guests need no driver.
 - **Across the internet**, the host's router has to open UDP ports 55440, 55450 and 55451, and
-  55470 for LAN games. RomBox asks the router to do it. If the router refuses, forward those ports to the host.
+  55470 for LAN games. GillCube asks the router to do it. If the router refuses, forward those ports to the host.
 - **Browser guests** need a host on Windows 11 or Linux, and should join before the host presses
   Start Game. Phones and tablets have no on-screen buttons yet.
 - **Linux guests** need FFmpeg installed (the `ffmpeg` package).
@@ -301,9 +301,9 @@ for it.
 ## Ports
 
 A port is a console game rebuilt as its own PC program, such as Zelda 64: Recompiled or
-Star Fox 64 Recompiled. RomBox finds, installs, sets up and updates them.
+Star Fox 64 Recompiled. GillCube finds, installs, sets up and updates them.
 
-Ports come from the RomM server you sign in to, and RomBox shows them only when that server
+Ports come from the RomM server you sign in to, and GillCube shows them only when that server
 offers them. On any other server, or with a local games folder, nothing about ports appears. A port
 you already installed stays on your computer and shows again when you sign back in to its server.
 [Offering ports from your own server](docs/SERVER-RECOMPS.md) explains how a server offers them.
@@ -317,21 +317,21 @@ On a server with ports:
   anything else. **Needs a mouse and keyboard to set up** means the first start, or the
   port's installer, has steps a controller can't do. Ports that work with a controller are
   listed first.
-- A few ports only come as an installer. RomBox opens it with RomBox's folder already filled
-  in. Click through it without changing the folder, and RomBox finishes the rest.
+- A few ports only come as an installer. GillCube opens it with GillCube's folder already filled
+  in. Click through it without changing the folder, and GillCube finishes the rest.
 - An installed port shows on its game's card with a **Port** badge. The first time you press
-  **A**, RomBox asks whether to use the emulator or the port, and remembers.
+  **A**, GillCube asks whether to use the emulator or the port, and remembers.
   **Start > Play With** changes it.
 - Ports that still have problems are hidden. **Settings > Game List Settings > Show Experimental
-  Ports** lists them, marked Experimental, and RomBox says what goes wrong before you install one.
-- RomBox gives the port your copy of the game, fills in its settings and starts it fullscreen.
+  Ports** lists them, marked Experimental, and GillCube says what goes wrong before you install one.
+- GillCube gives the port your copy of the game, fills in its settings and starts it fullscreen.
   N64 ports get a link to your ROM file, which takes no extra space.
 - A port with its own launcher has a button for it in the **Start** menu.
 - **Start > Get a Port** offers updates, and **Start > Remove a Port** removes one. Deleting a game
   removes its port as well. The port's saves and settings stay every time.
 - **Start > Report on This Port** tells your server how a port runs. Answers show under
   **Start > Report Replies**.
-- A game on a console RomBox has no emulator for yet, such as the Switch 2 or the PS5, is listed
+- A game on a console GillCube has no emulator for yet, such as the Switch 2 or the PS5, is listed
   when it has a port. Its button says **Get a Port**, and once one is installed, **Play**
   starts it. The game's own file is never downloaded to play.
 
@@ -345,7 +345,7 @@ Any controller your PC recognises works in the app. For games:
 
 - **Windows**: start the app from Steam with Steam Input on, and the app points each emulator at
   every player's controller. At first startup the app asks how to set up controllers:
-  - **Steam Input** (recommended). Outside Steam, this choice adds RomBox to your Steam library
+  - **Steam Input** (recommended). Outside Steam, this choice adds GillCube to your Steam library
     and restarts it from there.
   - **Manual**, to set up each emulator yourself.
 
@@ -370,8 +370,8 @@ System settings pages have more controller options:
 
 ## Steam
 
-RomBox is free and adds itself to your Steam library as a non-Steam game. On Windows and Linux,
-when RomBox starts outside Steam and finds Steam installed, it offers to do this and restart from
+GillCube is free and adds itself to your Steam library as a non-Steam game. On Windows and Linux,
+when GillCube starts outside Steam and finds Steam installed, it offers to do this and restart from
 Steam. That gets you:
 
 - **Steam Input**: every controller works, and each emulator gets the right one for every player.
@@ -382,9 +382,9 @@ If you skip it, games work the same and you set up controllers in each emulator 
 **Don't Ask Again** stops the offer. **Settings > Input Settings > Steam Library** has the same
 button.
 
-Steam only reads new library entries when it starts, so RomBox closes Steam if it is open, adds
+Steam only reads new library entries when it starts, so GillCube closes Steam if it is open, adds
 its shortcut with library artwork and Steam Input turned on, and starts itself again through
-Steam. If you move the RomBox folder, the offer comes back to fix the shortcut.
+Steam. If you move the GillCube folder, the offer comes back to fix the shortcut.
 
 **Fix Steam Entry and Restart Steam** on the same settings row writes the Steam
 library entry again with its artwork and reopens Steam. Use it when the entry lost its artwork or
@@ -424,7 +424,7 @@ Everything lives in the app folder.
 | `saves` | All saves, one folder per emulator |
 | `bios` | BIOS and firmware |
 | `emulators` | Installed emulators |
-| `recomps` | Ports RomBox installed, with their settings and saves |
+| `recomps` | Ports GillCube installed, with their settings and saves |
 | `screenshots` | Screenshots taken from the menu during a game, by system |
 | `config.cfg` | Your settings and login. It holds your password in plain text, so keep it private. |
 
@@ -442,14 +442,14 @@ To move games, saves, BIOS or emulators to another drive, see
   [Controller setup](docs/CONTROLLERS.md#when-a-controller-does-not-work).
 - **Guests can't connect to a session**: check the host's router allows UDP ports 55440, 55450
   and 55451, or forward them to the host.
-- **Guests can watch but can't play**: on a Windows host, install the ViGEmBus driver when RomBox
+- **Guests can watch but can't play**: on a Windows host, install the ViGEmBus driver when GillCube
   offers it. Browser guests have to join before the game starts.
 - **Report a problem**: choose **Start > Report a Problem**. If your server offers ports, the
-  report goes to the person who runs it as a private note, with RomBox's recent log. Known names,
+  report goes to the person who runs it as a private note, with GillCube's recent log. Known names,
   addresses and codes are taken out first. Answers show under **Start > Report Replies**.
-  Otherwise RomBox saves a report file and opens GitHub, where you can attach it. You can also
+  Otherwise GillCube saves a report file and opens GitHub, where you can attach it. You can also
   open an [issue](https://github.com/HowDoDownhill/rombox/issues) yourself and include
-  `rombox.console.exe` output on Windows, or the terminal output of `rombox.sh`
+  `gillcube.console.exe` output on Windows, or the terminal output of `gillcube.sh`
   on Linux.
 
 ## For emulator authors and tinkerers

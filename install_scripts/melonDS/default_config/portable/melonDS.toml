@@ -1,4 +1,4 @@
-# melonDS default configuration for RomBox.
+# melonDS default configuration for GillCube.
 #
 # The presence of this "portable" directory next to the executable is what puts
 # melonDS into portable mode (see pathInit() in src/frontend/qt_sdl/main.cpp) —
