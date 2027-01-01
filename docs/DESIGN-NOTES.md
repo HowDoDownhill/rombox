@@ -2215,7 +2215,12 @@ RomM can't convert the PSP saves RomBox uploads: `<name>.folder.zip` leaves out 
 made from, and 5.5.2 answers `NO_TARGET`. PPSSPP and RetroArch's PPSSPP core keep the same files, so
 RomBox places those itself, on any RomM version. RetroArch's upload is the whole `PSP` folder with
 every game's saves. RomBox takes only the folders that start with this game's `title_id`, or all of
-them when they share one id, and writes nothing when it can't tell.
+them when they share one id. RomM's id can belong to another release: it gives `ULJM05500` for a
+Monster Hunter Freedom Unite that saves under `ULUS10391`. So when no folder has that id, RomBox
+compares the title in each save's `PARAM.SFO` with the game's name. Only an exact title counts, apart
+from case, punctuation and bracketed tags, because a looser match would mix up Monster Hunter Freedom
+with its sequel. When no id or two ids have the title, nothing is written and the feed says so, once
+per game until RomBox closes.
 
 Azahar's two id folders are always zeros, so its `sync_save_path` names them outright. A save can
 then arrive before Azahar's first start.

@@ -975,6 +975,10 @@ public partial class SaveSyncManager : Node
     private const string PspSavesPath = "PSP/SAVEDATA/";
     private const int PspGameIdLength = 9;
 
+    // The server has saves of several PSP games in one folder, and none could be matched to this game.
+    public event Action<Game> SaveNotMatched;
+    private readonly HashSet<int> reportedUnmatchedSaves = new HashSet<int>();
+
     // False when the other emulator's saves weren't uploaded this way.
     private async Task<bool> DownloadPspFoldersFromAnotherEmulator(Game game, JsonElement serverSavesJson, string sourceEmulator, string[] savesDirs)
     {
@@ -1044,7 +1048,7 @@ public partial class SaveSyncManager : Node
 
         if (folderName != PspFolder)
         {
-            return names.Contains("PARAM.SFO", StringComparer.OrdinalIgnoreCase) ? name => PspSavesPath + folderName + "/" + name : null;
+            return names.Contains(PspSaves.InfoFileName, StringComparer.OrdinalIgnoreCase) ? name => PspSavesPath + folderName + "/" + name : null;
         }
 
         // RetroArch's folder holds every PSP game's saves. A save folder starts with its game's id.
@@ -1059,9 +1063,31 @@ public partial class SaveSyncManager : Node
         string[] gameIds = names.Select(GameIdOf).Where(id => id != null).Distinct().ToArray();
         string gameId = gameIds.Length == 1 ? gameIds[0] : (await appInstance.rommApi.GetTitleIdAsync(game.Id))?.Replace("-", "").ToUpperInvariant();
 
+        // RomM can have the id of another release of the game. The save itself has the game's title.
         if (gameId == null || !gameIds.Contains(gameId))
         {
-            GD.Print($"[Saves] {game.Name}: the uploaded PSP folder holds {gameIds.Length} games, and none could be matched to this one.");
+            string[] sameTitle = archive.Entries
+                .Where(entry => entry.Name.Equals(PspSaves.InfoFileName, StringComparison.OrdinalIgnoreCase))
+                .Select(entry => (Id: GameIdOf(entry.FullName.Replace('\\', '/')), Entry: entry))
+                .Where(save => save.Id != null && PspSaves.IsSameTitle(PspSaves.ReadTitle(save.Entry), game.Name))
+                .Select(save => save.Id).Distinct().ToArray();
+
+            gameId = sameTitle.Length == 1 ? sameTitle[0] : null;
+
+            if (gameId != null)
+            {
+                GD.Print($"[Saves] {game.Name}: matched the PSP save {gameId} by its title.");
+            }
+
+            else
+            {
+                GD.Print($"[Saves] {game.Name}: the uploaded PSP folder holds {gameIds.Length} games, and none could be matched to this one.");
+
+                if (gameIds.Length > 0 && reportedUnmatchedSaves.Add(game.Id))
+                {
+                    SaveNotMatched?.Invoke(game);
+                }
+            }
         }
 
         return name => gameId != null && GameIdOf(name) == gameId ? PspFolder + "/" + name : null;

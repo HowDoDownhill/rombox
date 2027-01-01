@@ -388,6 +388,11 @@ public partial class MainScene : Control
         FriendsHandler = new MainSceneFriendsHandler(this, appInstance);
         AddChords();
 
+        if (appInstance.saveSyncManager != null)
+        {
+            appInstance.saveSyncManager.SaveNotMatched += OnSaveNotMatched;
+        }
+
         appInstance.saveSyncManager?.UploadUnfinishedSessionInBackground();
         LibraryHandler.CheckServerIfDue();
         LibraryHandler.RunReportIfRequested();
@@ -739,7 +744,7 @@ public partial class MainScene : Control
         GetTree().Quit(exitCode);
     }
 
-    // For testing save sync: --save-sync=<part of a game name, or RomM id@system> runs the sync RomBox does before the
+    // For testing save sync: --save-sync=<part of a game name, or RomM id@system[@name]> runs the sync RomBox does before the
     // game starts, and --save-sync-after then runs the upload it does after the game ends. RomBox
     // then quits. --save-sync-recomp=<recomp id> syncs the saves of that recomp of the game instead.
     private async void RunSaveSyncIfRequested()
@@ -757,12 +762,12 @@ public partial class MainScene : Control
             .OrderBy(candidate => candidate.Name.Length)
             .FirstOrDefault();
 
-        // <RomM id>@<system slug> names a game the cache has not loaded.
+        // <RomM id>@<system slug>[@<name>] stands for a game the cache has not loaded.
         string[] idAndSystem = gameNamePart.Split('@');
 
-        if (idAndSystem.Length == 2 && int.TryParse(idAndSystem[0], out int rommId))
+        if (idAndSystem.Length is 2 or 3 && int.TryParse(idAndSystem[0], out int rommId))
         {
-            game = new Game { Id = rommId, Name = $"RomM game {rommId}", System = new GameSystem { Slug = idAndSystem[1] } };
+            game = new Game { Id = rommId, Name = idAndSystem.Length == 3 ? idAndSystem[2] : $"RomM game {rommId}", System = new GameSystem { Slug = idAndSystem[1] } };
         }
 
         if (game == null || appInstance.saveSyncManager == null)
@@ -817,7 +822,11 @@ public partial class MainScene : Control
             exitCode = 0;
         }
 
-        GetTree().Quit(exitCode);
+        // A --ui-capture run takes its picture first and quits by itself.
+        if (CaptureArgument(LayoutCaptureArgumentPrefix) == null)
+        {
+            GetTree().Quit(exitCode);
+        }
     }
 
     // For testing Update BIOS Files: --bios-update=<system slug> runs it for that system as the
@@ -1386,6 +1395,11 @@ public partial class MainScene : Control
         ActiveGameList?.SelectIndex(selectedIndex, true);
     }
 
+    private void OnSaveNotMatched(Game game)
+    {
+        feed.Post(game.Name, "RomBox couldn't tell which PSP save on the server is for this game", MessageKind.Problem);
+    }
+
     public override void _ExitTree()
     {
         if (appInstance == null)
@@ -1394,6 +1408,11 @@ public partial class MainScene : Control
         }
 
         FriendsHandler?.SayGoodbye();
+
+        if (appInstance.saveSyncManager != null)
+        {
+            appInstance.saveSyncManager.SaveNotMatched -= OnSaveNotMatched;
+        }
 
         if (appInstance.downloadManager != null && DownloadHandler != null)
         {
