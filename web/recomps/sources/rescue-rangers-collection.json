@@ -1,0 +1,26 @@
+{
+  "status": "rejected",
+  "repo": "thisismantraa/Rescue-Rangers-Collection",
+  "name": "Rescue-Rangers-Collection",
+  "game": null,
+  "origin": "nes",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Enhanced PC launcher for the two NES Chip 'n Dale: Rescue Rangers games: widescreen, HD up to 4K, rewind, cheats, 2 players. Bring your own ROMs.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "rescue-rangers-collection-1.0.0-windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "reason": "It's a launcher or library app for other ports. It has no game of its own."
+}

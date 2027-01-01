@@ -1,0 +1,46 @@
+{
+  "status": "new",
+  "repo": "svera/model1-recomps",
+  "name": "model1-recomps",
+  "game": null,
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Sega Model 1 games statically recompiled for Mac, Windows, Linux and Android: up to 6x, widescreen, smooth 120 fps. Bring your own roms.",
+    "license": "NOASSERTION",
+    "stars": 23,
+    "topics": [
+      "android",
+      "arcade",
+      "linux",
+      "macos",
+      "recompilation",
+      "sega",
+      "sega-model-1",
+      "star-wars",
+      "static-recompilation",
+      "steam-deck",
+      "steam-machine",
+      "virtua-racing",
+      "widescreen",
+      "windows",
+      "wing-war"
+    ],
+    "release": "v0.15.0",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "Model1Recomp-pack-Windows-x64.zip",
+      "linux": "Model1Recomp-pack-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license",
+      "fork of mr-finster/vf1-recomp"
+    ]
+  },
+  "waiting": "game unknown"
+}

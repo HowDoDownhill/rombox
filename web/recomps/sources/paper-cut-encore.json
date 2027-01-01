@@ -1,0 +1,42 @@
+{
+  "status": "listed",
+  "repo": "LLCOOLT/paper-cut-encore",
+  "name": "paper-cut-encore",
+  "game": "Paper Mario: The Thousand-Year Door",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Paper Cut Encore brings a remade paper adventure to PC and mobile platforms with a variety of fixes and improvements (AI-assisted)",
+    "license": "MIT",
+    "stars": 3,
+    "topics": [
+      "android",
+      "cpp",
+      "decompilation",
+      "ios",
+      "linux",
+      "macos",
+      "modding",
+      "nintendo-switch",
+      "sdl3",
+      "speedrun",
+      "vulkan",
+      "windows"
+    ],
+    "release": "v0.1.1",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "paper-cut-encore-0.1.1-windows-x64.zip",
+      "linux": "paper-cut-encore-0.1.1-linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

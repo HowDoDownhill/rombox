@@ -1,0 +1,33 @@
+{
+  "status": "listed",
+  "repo": "Linobob/choro-q3-port",
+  "name": "choro-q3-port",
+  "game": "Choro Q 3",
+  "origin": "ps1",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "An unofficial port of Choro Q 3 (Takara, PlayStation, Japan 1998) to 64-bit Windows and Linux.",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [
+      "choro-q",
+      "playstation",
+      "port",
+      "static-recompilation",
+      "translation"
+    ],
+    "release": "v0.9.0",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "ChoroQ3-v0.9.0-Windows-x64.zip",
+      "linux": "ChoroQ3-v0.9.0-Linux-x64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

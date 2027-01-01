@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "tijayfly/tocafix",
+  "name": "tocafix",
+  "game": "TOCA Touring Car Championship",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A modern-Windows layer for TOCA Touring Car Championship (PC, 1997). Claude assisted.",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "v1.1.0",
+    "released": "2026-12-24",
+    "files": {
+      "windows": "tocafix-v1.1.0.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

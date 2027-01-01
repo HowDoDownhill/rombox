@@ -1,0 +1,36 @@
+{
+  "status": "listed",
+  "repo": "devberry-m/Apocrypha",
+  "name": "Apocrypha",
+  "game": "Giten Megami Tensei: Tokyo Revelation",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Native PC port and English translation of Giten Megami Tensei: Tokyo Mokushiroku (1999, Windows) for Windows and Linux",
+    "license": "NOASSERTION",
+    "stars": 4,
+    "topics": [
+      "english-translation",
+      "game-preservation",
+      "giten-megami-tensei",
+      "megaten",
+      "sdl3",
+      "shin-megami-tensei"
+    ],
+    "release": "v0.2.0",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "apocrypha-0.2.0-english-windows-x64.zip",
+      "linux": "apocrypha-0.2.0-english-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

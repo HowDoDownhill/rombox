@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "kelvin-quida/mlb-17-pc",
+  "name": "mlb-17-pc",
+  "game": "MLB The Show 17",
+  "origin": "ps4",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "topics": [],
+    "release": "v0.6.4",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "mlb17-pc-v0.6.4-win64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "thisismantraa/captain-hope",
+  "name": "captain-hope",
+  "game": "Captain America in: The Doom Tube of Dr. Megalomann",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Captain America and the Avengers (Mega Drive) on PC, sharp up to 4K, with your own ROM: comic-book launcher, rewind, fast forward, cheats, 2 players. No ROM included.",
+    "license": "GPL-3.0",
+    "stars": 1,
+    "topics": [],
+    "release": "v1.4.0",
+    "released": "2026-12-27",
+    "files": {
+      "windows": "captain-hope-windows.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

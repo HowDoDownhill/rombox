@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "jeremybris/Mercenaries2-PS3-Recompiled",
+  "name": "Mercenaries2-PS3-Recompiled",
+  "game": "Mercenaries 2: World in Flames",
+  "origin": "ps3",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Unofficial native Windows port of Mercenaries 2: World in Flames (PlayStation 3) by static recompilation. No game files included; bring your own copy of the game.",
+    "license": "GPL-3.0",
+    "stars": 2,
+    "topics": [],
+    "release": "v0.1.5",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "Mercenaries2PS3-v0.1.5-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

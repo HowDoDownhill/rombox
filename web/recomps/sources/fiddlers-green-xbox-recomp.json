@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "papabearltxxp/fiddlers-green-xbox-recomp",
+  "name": "fiddlers-green-xbox-recomp",
+  "game": "Land of the Dead: Road to Fiddler's Green",
+  "origin": "xbox",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Static Recompilation of Land of The Dead Road to Fiddler's Green Xbox Original",
+    "license": "MIT",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.1",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "Land-of-the-Dead-v1.1-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ther34lgamers/UnrealGold-EpicFail",
+  "name": "UnrealGold-EpicFail",
+  "game": "Unreal Gold",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Alternate installers for Unreal Gold, supporting Windows, Mac, Linux, and Android with enhanced rendering and gamepad support",
+    "license": "NOASSERTION",
+    "stars": 3,
+    "topics": [],
+    "release": "v0.2.2",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "UnrealGold-v0.2.2-windows-x64.zip",
+      "linux": "UnrealGold-v0.2.2-linux-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

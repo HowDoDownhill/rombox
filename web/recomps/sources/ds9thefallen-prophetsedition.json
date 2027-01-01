@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "ther34lgamers/DS9TheFallen-ProphetsEdition",
+  "name": "DS9TheFallen-ProphetsEdition",
+  "game": "Star Trek: Deep Space Nine - The Fallen",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Installer for a complete port of DS9: The Fallen to Unreal v469e, with enhanced rendering and gamepad support",
+    "license": "NOASSERTION",
+    "stars": 1,
+    "topics": [],
+    "release": "0.1.21",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "DS9TheFallen-v0.1.21-windows-x86.zip",
+      "linux": "DS9TheFallen-v0.1.21-linux-amd64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

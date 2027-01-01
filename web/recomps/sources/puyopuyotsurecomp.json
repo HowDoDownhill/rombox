@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "kirby1237/PuyoPuyoTsuRecomp",
+  "name": "PuyoPuyoTsuRecomp",
+  "game": "Puyo Puyo 2",
+  "origin": "genesis",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "a static recompilation of Puyo Puyo Tsu made with segagenesisrecomp",
+    "license": null,
+    "stars": 0,
+    "topics": [],
+    "release": "v0.1.0",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "PuyoPuyoTsuRecomp-0.1.0-windows-x64.zip",
+      "linux": "PuyoPuyoTsuRecomp-0.1.0-linux-x64.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

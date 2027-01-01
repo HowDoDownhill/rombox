@@ -1,0 +1,30 @@
+{
+  "status": "listed",
+  "repo": "lbmeng/nabbit",
+  "name": "nabbit",
+  "game": "New Super Mario Bros. U Deluxe",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "New Super Mario Bros. U Deluxe experimental static recompilation for Windows / Linux",
+    "license": "MIT",
+    "stars": 2,
+    "topics": [],
+    "release": "nightly-20261227-af12c948271d",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "NabbitLauncher-windows-x86_64.zip",
+      "linux": "NabbitLauncher-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "newest release is a pre-release"
+    ]
+  },
+  "prerelease": true,
+  "listed_by": "recomplauncher"
+}

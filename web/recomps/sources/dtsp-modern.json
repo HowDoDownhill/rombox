@@ -1,0 +1,28 @@
+{
+  "status": "listed",
+  "repo": "tijayfly/DTSP-Modern",
+  "name": "DTSP-Modern",
+  "game": "Driving Test Success PRACTICAL",
+  "origin": "pc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Modernised driver training edutainment. Claude assisted.",
+    "license": "NOASSERTION",
+    "stars": 0,
+    "topics": [],
+    "release": "v1.0",
+    "released": "2026-12-22",
+    "files": {
+      "windows": "DTSP-Modern.zip"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

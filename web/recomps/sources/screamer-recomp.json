@@ -1,0 +1,27 @@
+{
+  "status": "new",
+  "repo": "avalon-biskup/screamer-recomp",
+  "name": "Screamer Recomp",
+  "game": "Screamer",
+  "origin": "dos",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Screamer, Screamer 2 and Screamer Rally for macOS, Windows and Linux",
+    "license": "GPL-3.0",
+    "stars": 3,
+    "topics": [],
+    "release": "v1.1.1",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "Screamer-Recomp-v1.1.1-windows-x64.zip",
+      "linux": "Screamer-Recomp-v1.1.1-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "waiting": "port of a PC game"
+}

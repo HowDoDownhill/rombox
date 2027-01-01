@@ -1,0 +1,26 @@
+{
+  "status": "listed",
+  "repo": "craigshaw/F355Recomp",
+  "name": "F355Recomp",
+  "game": "F355 Challenge",
+  "origin": "dc",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "A native, widescreen static recompilation of F355 Challenge – Passione Rossa (Dreamcast, USA) for Windows x64.",
+    "license": "GPL-2.0",
+    "stars": 5,
+    "topics": [],
+    "release": "v0.4.0",
+    "released": "2026-12-31",
+    "files": {
+      "windows": "F355Recomp-v0.4.0-Windows-x64.zip"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": []
+  },
+  "listed_by": "recomplauncher"
+}

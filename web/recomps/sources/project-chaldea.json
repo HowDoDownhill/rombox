@@ -1,0 +1,37 @@
+{
+  "status": "listed",
+  "repo": "Dimi-Sama/Project-Chaldea",
+  "name": "Project-Chaldea",
+  "game": "Fate/Grand Order Arcade",
+  "origin": "arcade",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "Fate/Grand Order Arcade as a native program for Windows, Linux and Steam Deck, with an experimental PS5 version. Bring your own game.",
+    "license": "GPL-3.0",
+    "stars": 38,
+    "topics": [
+      "fate-grand-order",
+      "game-preservation",
+      "recompilation",
+      "rust",
+      "static-recompilation",
+      "steam-deck",
+      "vulkan"
+    ],
+    "release": "v0.1.5",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "Project-Chaldea-v0.1.5-Windows-x64.zip",
+      "linux": "Project-Chaldea-v0.1.5-Linux-x86_64.tar.gz"
+    },
+    "has_recomplauncher_json": false,
+    "igdb_name": null,
+    "flags": [
+      "console still on sale"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}

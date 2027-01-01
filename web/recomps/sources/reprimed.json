@@ -1,0 +1,29 @@
+{
+  "status": "listed",
+  "repo": "gminustwo/reprimed",
+  "name": "reprimed",
+  "game": "Metroid Prime Remastered",
+  "origin": "switch",
+  "igdb": null,
+  "found": {
+    "where": [
+      "recomplauncher list"
+    ],
+    "description": "",
+    "license": "NOASSERTION",
+    "stars": 467,
+    "topics": [],
+    "release": "v1.0.0",
+    "released": "2027-01-01",
+    "files": {
+      "windows": "Reprimed-v1.0.0-windows-x64.zip",
+      "linux": "Reprimed-v1.0.0-linux-x86_64.AppImage"
+    },
+    "has_recomplauncher_json": true,
+    "igdb_name": null,
+    "flags": [
+      "no license"
+    ]
+  },
+  "listed_by": "recomplauncher"
+}
