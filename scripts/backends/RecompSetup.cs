@@ -277,9 +277,9 @@ public static class RecompSetup
                 files.Add(new RecompFileInput
                 {
                     Id = id,
-                    Title = TextOf(input["title"]) ?? "Choose a File",
-                    Text = TextOf(input["text"]),
-                    Label = TextOf(input["label"]) ?? "File",
+                    Title = ShownTextOf(input["title"]) ?? "Choose a File",
+                    Text = ShownTextOf(input["text"]),
+                    Label = ShownTextOf(input["label"]) ?? "File",
                     Optional = input["optional"] is JsonValue optional && optional.TryGetValue(out bool isOptional) && isOptional,
                     Extensions = ReadTexts(input["extensions"]).Select(extension => "." + extension.TrimStart('*', '.')).ToList(),
                     RejectCodes = (input["reject_codes"] as JsonArray ?? new JsonArray()).Select(code => code?.ToString()).ToList()
@@ -417,9 +417,9 @@ public static class RecompSetup
 
     private static void ReadQuestion(JsonObject prepare, RecompLaunchPlan plan)
     {
-        plan.PrepareConfirm = TextOf(prepare["confirm"]);
-        plan.PrepareConfirmTitle = TextOf(prepare["confirm_title"]);
-        plan.PrepareConfirmButton = TextOf(prepare["confirm_button"]);
+        plan.PrepareConfirm = ShownTextOf(prepare["confirm"]);
+        plan.PrepareConfirmTitle = ShownTextOf(prepare["confirm_title"]);
+        plan.PrepareConfirmButton = ShownTextOf(prepare["confirm_button"]);
     }
 
     // romPath stands in for the game's own copy, for testing.
@@ -909,7 +909,7 @@ public static class RecompSetup
         {
             if (TextOf(part?["id"]) is string id && TextOf(part["name"]) is string name)
             {
-                plan.Parts.Add(new RecompPart { Id = id, Name = name, Note = TextOf(part["note"]) });
+                plan.Parts.Add(new RecompPart { Id = id, Name = name, Note = ShownTextOf(part["note"]) });
             }
         }
 
@@ -1028,7 +1028,7 @@ public static class RecompSetup
             return failure;
         }
 
-        plan.PrepareLabel = TextOf(prepare["label"]);
+        plan.PrepareLabel = ShownTextOf(prepare["label"]);
         ReadQuestion(prepare, plan);
         plan.StartAfterPrepare = !(prepare["start_after"] is JsonValue startAfter && startAfter.TryGetValue(out bool startsAfter) && !startsAfter);
         ReadExitMessages(prepare["exit_codes"], plan.PrepareExitMessages);
@@ -1615,7 +1615,7 @@ public static class RecompSetup
 
         foreach (var (code, value) in codes)
         {
-            string message = TextOf(value);
+            string message = ShownTextOf(value);
 
             if (message == null || message == "ok" || !long.TryParse(code, out long number))
             {
@@ -2561,6 +2561,8 @@ public static class RecompSetup
         StringComparison comparison = OperatingSystem.IsWindows() ? StringComparison.OrdinalIgnoreCase : StringComparison.Ordinal;
         return string.Equals(fullPath, fullFolder, comparison) || fullPath.StartsWith(fullFolder + Path.DirectorySeparatorChar, comparison) ? fullPath : null;
     }
+
+    private static string ShownTextOf(JsonNode node) => AppIdentity.InShownText(TextOf(node));
 
     private static string TextOf(JsonNode node)
     {

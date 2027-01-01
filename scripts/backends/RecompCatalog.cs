@@ -478,12 +478,12 @@ public static class RecompCatalog
             ProjectName = ReadString(appElement, "name") ?? id,
             GameName = ReadString(appElement, "game"),
             Author = ReadString(appElement, "author"),
-            Summary = ReadString(appElement, "blurb"),
-            Needs = ReadString(appElement, "needs"),
+            Summary = AppIdentity.InShownText(ReadString(appElement, "blurb")),
+            Needs = AppIdentity.InShownText(ReadString(appElement, "needs")),
             Repository = ReadString(appElement, "repo"),
             ReleaseTag = ReadString(appElement, "tag"),
             Version = ReadString(appElement, "version"),
-            KnownProblems = ReadString(appElement, "experimental"),
+            KnownProblems = AppIdentity.InShownText(ReadString(appElement, "experimental")),
             IsUntested = ReadBool(appElement, "untested"),
             XboxControllersOnly = ReadBool(appElement, "xbox_controllers_only")
         };

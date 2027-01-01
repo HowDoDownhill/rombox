@@ -23,6 +23,10 @@ public static class AppIdentity
     // Godot loads the .pck that shares the executable's base name, so the two always move together.
     public static string ExecutableExtension => OS.HasFeature("windows") ? ".exe" : ".x86_64";
 
+    // Port recipes name the app in the texts players read, and older copies read the same recipes. Only
+    // for text on screen: paths, commands and anything compared keep what the recipe says.
+    public static string InShownText(string text) => text?.Replace(LegacyDisplayName, DisplayName);
+
     public static bool IsRunningUnderLegacyName()
     {
         string executableName = Path.GetFileNameWithoutExtension(OS.GetExecutablePath());
