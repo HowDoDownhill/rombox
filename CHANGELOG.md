@@ -8,6 +8,7 @@ GillCube - Version 1.7.0 Changelog
 
 🐛 Fixes
 
+    Saves: If the connection to your server drops before a game starts, GillCube tries again. If it still can't reach the server, it keeps the saves on this device and tells you.
     PSP saves from RetroArch: GillCube now finds the right save by the game's title when the server has a different ID for the game, and tells you when it can't.
     Map a Controller: Mapping a guitar without left and right on its D-pad now saves a complete D-pad.
 
