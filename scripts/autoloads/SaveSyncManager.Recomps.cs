@@ -369,6 +369,22 @@ public partial class SaveSyncManager
         return reached;
     }
 
+    // A session that couldn't be recorded can also be one that saved nothing new.
+    private bool RecompSaveIsWaiting(Game game)
+    {
+        try
+        {
+            RecompSaves recompSaves = RecompSaves.For(appInstance.configManager, game.SaveRecompId);
+            return recompSaves != null && StagedSaveOf(recompSaves, game) is LocalSave local && local.ContentHash != recompSaves.ReadState()?.LocalHash;
+        }
+
+        // The saves can't be read, so they can't have gone up either.
+        catch (Exception)
+        {
+            return true;
+        }
+    }
+
     // Upload Saves Now. The session's note stays, so the saves still go up if GillCube closes before the game.
     private async Task<UploadDuringPlayOutcome> UploadRecompDuringPlay(Game game, DateTime sessionStart)
     {

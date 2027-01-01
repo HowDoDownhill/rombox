@@ -626,6 +626,8 @@ public partial class SaveSyncManager : Node
 
     // The saves on the server could not be fetched before a game's start, so it may not have its newest one.
     public event Action<Game> SavesNotFetched;
+    // A game ended and its saves did not reach the server. They stay on this device and go up later.
+    public event Action<Game> SavesNotUploaded;
 
     // Without RomM's sync, a save this device already has is not replaced, even by a newer one.
     private void ReportNewerServerSaves(Game game, ServerSaveIndex index, string[] savesDirs)
@@ -1354,25 +1356,40 @@ public partial class SaveSyncManager : Node
             return;
         }
 
+        bool uploaded = false;
+
         try
         {
             if (game.SaveRecompId != null)
             {
-                if (await UploadRecompSession(game, sessionStart, sessionEnd))
+                uploaded = await UploadRecompSession(game, sessionStart, sessionEnd);
+
+                if (uploaded)
                 {
                     DiscardRecompSession(game.SaveRecompId);
                 }
             }
 
-            else if (await UploadSessionSaves(game, sessionStart, sessionEnd, snapshot))
+            else
             {
-                DeleteUnfinishedSession();
+                uploaded = await UploadSessionSaves(game, sessionStart, sessionEnd, snapshot);
+
+                if (uploaded)
+                {
+                    DeleteUnfinishedSession();
+                }
             }
         }
 
         catch (Exception uploadFailure)
         {
             GD.PrintErr($"[Saves] could not upload the saves for {game.Name}. GillCube tries again at its next start: {uploadFailure.Message}");
+        }
+
+        if (!uploaded && (game.SaveRecompId == null || RecompSaveIsWaiting(game)))
+        {
+            GD.PrintErr($"[Saves] {game.Name}: its saves are not on RomM yet.");
+            SavesNotUploaded?.Invoke(game);
         }
     }
 
