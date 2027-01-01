@@ -1940,6 +1940,9 @@ and deletes the old files, unless a Steam shortcut still starts `rombox.exe`. Th
 Godot names the folder behind `user://` after the app, so the files in `app_userdata/RomBox` are
 moved too. One of them can be the note of a session whose saves still have to be uploaded.
 
+Steam files controller layouts under the shortcut's name, so FishUI copies them from `rombox` to
+`gillcube` when it rewrites the shortcut. It only happens at that moment.
+
 These keep the old name, because another copy, the server or a kit reads them: the friend status and
 report notes on RomM, the device name RomM knows, the join key text, `/.well-known/rombox.json`,
 `/rombox-recomps/`, `needs_rombox`, the `ROMBOX_*` variables, the marker and backup files in game

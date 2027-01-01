@@ -56,6 +56,13 @@ public partial class AppInstance : Node
         dataBus = GetNode<DataBus>("/root/DataBus");
         controllerManager = GetNode<ControllerManager>("/root/ControllerManager");
 
+        // FishUI names this variable after the app. Test copies still set the old one, and without it they
+        // would work on the real Steam.
+        if (string.IsNullOrEmpty(System.Environment.GetEnvironmentVariable("GILLCUBE_STEAM_ROOT")))
+        {
+            System.Environment.SetEnvironmentVariable("GILLCUBE_STEAM_ROOT", System.Environment.GetEnvironmentVariable("ROMBOX_STEAM_ROOT"));
+        }
+
         SteamShortcuts.Configure(AppIdentity.DisplayName, AppIdentity.FileBaseName, "res://assets/icons/gillcube.png", "res://assets/steam/",
             AppIdentity.LegacyDisplayName, AppIdentity.LegacyFileBaseName);
 
