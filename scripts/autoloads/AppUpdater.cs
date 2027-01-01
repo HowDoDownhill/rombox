@@ -29,6 +29,10 @@ public partial class AppUpdater : Node
     // True when the newest check for updates got no usable answer.
     public bool LastCheckFailed { get; private set; }
 
+    // True when the newest download failed because the version was never released, such as a test build
+    // another player in the lobby runs.
+    public bool IsVersionMissing { get; private set; }
+
     private long updateBytesDownloaded;
     private long updateTotalBytes;
     private bool isDownloadingUpdate;
@@ -178,6 +182,7 @@ public partial class AppUpdater : Node
     public async Task DownloadUpdateAsync(string remoteVersion)
     {
         DownloadManager.ExternalTransfer externalTransfer = null;
+        IsVersionMissing = false;
 
         try
         {
@@ -228,6 +233,7 @@ public partial class AppUpdater : Node
         {
             Volatile.Write(ref isDownloadingUpdate, false);
             appInstance?.downloadManager?.CompleteExternalTransfer(externalTransfer, false);
+            IsVersionMissing = ex is HttpRequestException { StatusCode: HttpStatusCode.NotFound };
             GD.PrintErr($"Exception downloading update: {ex.Message}");
             CallDeferred(MethodName.EmitSignal, SignalName.UpdateDownloadCompleted, false);
         }

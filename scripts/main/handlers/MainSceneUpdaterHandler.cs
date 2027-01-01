@@ -73,7 +73,7 @@ public class MainSceneUpdaterHandler
         else
         {
             IsUpdating = false;
-            updateMessage?.Finish(UpdateTitle, "The download didn't finish. Try again later.", MessageKind.Problem);
+            updateMessage?.Finish(UpdateTitle, appUpdater.IsVersionMissing ? "This version can't be downloaded." : "The download didn't finish. Try again later.", MessageKind.Problem);
             mainScene.NetplayHandler?.RefreshAfterUpdateChange();
         }
     }
@@ -143,7 +143,7 @@ public class MainSceneUpdaterHandler
     // A copy run from the Godot editor is the project folder itself, so it never updates.
     public static bool CanUpdate => !OS.HasFeature("editor");
 
-    // Gets the version the other players in the lobby have.
+    // Gets the version the other players in the lobby have, written like its release tag: 1.6.49.
     public void UpdateForLobby(string version)
     {
         if (!CanUpdate || IsUpdating)

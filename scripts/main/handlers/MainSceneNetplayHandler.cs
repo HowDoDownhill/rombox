@@ -1658,7 +1658,7 @@ public partial class MainSceneNetplayHandler
         {
             if (lobby.NeedsOwnUpdate)
             {
-                mainScene.UpdaterHandler.UpdateForLobby($"v{lobby.NewestVersion}");
+                mainScene.UpdaterHandler.UpdateForLobby(lobby.NewestVersion.ToString());
             }
 
             return;
